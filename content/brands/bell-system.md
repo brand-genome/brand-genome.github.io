@@ -167,6 +167,91 @@ visual_term_image_urls: {}
 - The reproduction sheets and negatives with which you are provided utilizie both versions-all symbols ½ inch or less are Version Band all those larger are Version A. Do not reduce the larger (A) symbols below Ye inch, or enlarge the smaller (B) symbols above ½ inch.
 - The grid pattern below is intended for large reproduction of the symbol when photomechanical methods are impractical. It should be followed as accurately as possible. Also available from AT&T, Engineering Manager-Buildings are engineering specifications which permit the mechanical construction of the symbol with great accuracy.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Indigenous_population_by_census_division.svg/330px-Indigenous_population_by_census_division.svg.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A color-coded map of Canada showing regional data with a gradient scale, presented in a top-down view.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, transparent, light, monotone, analogous colors, bright colors, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/NEC_Supertower_2023.jpg/500px-NEC_Supertower_2023.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall modern skyscraper dominates the urban skyline with water and bridges in the background, captured from a low angle.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, blurred, textured, monotone, grayscale, two tone, architectural, landscape, cityscape, photorealism, symmetric, negative space, fully focused subject, wide angle shot, multiple focal points, vanishing point
+
+#### Image 3
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Senatorial_Round_House_by_Thomas_Nast_1886.jpg/250px-Senatorial_Round_House_by_Thomas_Nast_1886.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white illustration depicting a man with a smoking head playing a musical instrument in a room with other figures.
+- Keywords: dark, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, solid, grayscale, monotone, two tone, historical, illustration, still-life, vintage, cartoon, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://memorial.bellsystem.com/images/1959_princess_telephone.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage 1959 Princess telephone in turquoise, displayed against a solid blue background with descriptive text below.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, light, background as frame, pastel colors, monotone, two tone, product, still-life, historical, vintage, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/WikiLovesPride_2026_elementos-01.png/960px-WikiLovesPride_2026_elementos-01.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic design with bold text 'WikiLovesPride26' surrounded by geometric shapes and patterns in pastel and bright hues.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, pattern, solid, bright colors, pastel colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Bellsouth_Building_ATL.jpg/250px-Bellsouth_Building_ATL.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall gray skyscraper dominates the frame, viewed from a low angle with trees and buildings in the foreground under an overcast sky.
+- Keywords: natural, moderate, soft, low angle photo, vertical composition, centered composition, textured, blurred, dark, grayscale, monotone, two tone, architectural, street, amateur, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, partly focused subject, vanishing point, asymmetry, low contrast
+
+#### Image 7
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Map_of_Electric_Railway_Lines_in_Maine_c_1907.png/250px-Map_of_Electric_Railway_Lines_in_Maine_c_1907.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style grayscale map of Maine showing railroads, electric lines, and major towns with a legend and inset.
+- Keywords: moderate, natural, light on subject, bird eye view, centered composition, vertical composition, solid, textured, dark, grayscale, monotone, two tone, historical, illustration, graphic design, text heavy, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/195_Broadway_revolving_door_jeh.jpg/500px-195_Broadway_revolving_door_jeh.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person enters a golden-framed revolving door at address 195, with ornate architectural details and natural lighting.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, solid, textured, transparent, monotone, two tone, analogous colors, architectural, street, candid, photorealism, vintage, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Seal_of_the_Federal_Communications_Commission.svg/250px-Seal_of_the_Federal_Communications_Commission.svg.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Seal of the United States Federal Communications Commission featuring an eagle, shield, and communication symbols in a circular design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, textured, dark, two tone, complementary colors, monotone, still-life, graphic design, historical, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Great_Seal_of_the_United_States_%28obverse%29.svg/330px-Great_Seal_of_the_United_States_%28obverse%29.svg.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Seal of the United States featuring an eagle with shield, olive branch, arrows, and a banner with 'E PLURIBUS UNUM' above a starry crest.
+- Keywords: bright, light on subject, soft, centered composition, framed image, vertical composition, solid, background as frame, light, bright colors, complementary colors, two tone, still-life, historical, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

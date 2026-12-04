@@ -71,6 +71,91 @@ visual_term_image_urls: {}
 - [https://alfabank.ua](https://alfabank.ua)
 - [https://sensebank.com.ua](https://sensebank.com.ua)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://sensebank.ua/uploads/thumb/15621-1-atb.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white QR code with a grid pattern and three large square markers at the corners.
+- Keywords: bright, light on subject, high contrast, centered composition, vertical composition, bird eye view, solid, pattern, dark, monotone, grayscale, two tone, abstract, still-life, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, pixelated image
+
+#### Image 2
+
+<img src="https://sensebank.ua/uploads/thumb/19061-1-1440_904_travneva_piatdesiatka.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant blue illustration featuring a cartoon character with a phone, celebrating '1000 x50' with confetti and 3D text.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, high angle photo, gradient, solid, dark, monotone, bright colors, analogous colors, product, staged, graphic design, illustration, typography, cartoon, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://sensebank.ua/uploads/thumb/14205-1-povna_konfidencijnist.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue 'sense bank' card with rolled currency notes forming a 3D shape, set against a white background.
+- Keywords: bright, studio, light on subject, centered composition, altered perspective, corner shot, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, cut-out
+
+#### Image 4
+
+<img src="https://sensebank.ua/uploads/thumb/18357-1-1440_904_vv4.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A doctor examines a smiling boy with a stethoscope while his father looks on, in a bright, modern clinic setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, solid, blurred, light, pastel colors, analogous colors, bright colors, staged, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://sensebank.ua/uploads/thumb/14576-1-zarplati_ta_viplati_main_920x972.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black smartwatch with a digital heart rate display, shown against a clean white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, corner shot, solid, transparent, dark, monotone, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://sensebank.ua/uploads/thumb/14462-1-baner_04_1_920x972.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized blue and white globe centered on Africa and Europe, with a soft shadow beneath, set against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, two tone, complementary colors, bright colors, product, abstract, still-life, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, symmetric, negative space
+
+#### Image 7
+
+<img src="https://sensebank.ua/uploads/thumb/19167-1-1440_904_1.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon banana character relaxes in a camping chair by a lake, with a tent and mountains in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, landscape, staged, still-life, cartoon, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://sensebank.ua/uploads/thumb/14137-1-card_882_543_white.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white credit card with 'sense bank' text, chip, and 'CARDHOLDER' label, presented in a clean, professional product shot.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, grayscale, monotone, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, low contrast
+
+#### Image 9
+
+<img src="https://sensebank.ua/uploads/thumb/3711-1-0_kreditovanie_920h972.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spherical globe made of Ukrainian hryvnia and Euro banknotes, symbolizing global finance and currency integration.
+- Keywords: bright, studio, light on subject, centered composition, altered perspective, point of view shot, solid, transparent, bright colors, analogous colors, complementary colors, still-life, staged, abstract, graphic design, illustration, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, artificial shadow
+
+#### Image 10
+
+<img src="https://sensebank.ua/uploads/thumb/18424-1-vyhoda_1.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue Sense Bank Visa card with 'ВИГОДА' and 'ЕПІЦЕНТР' logos, placed on an orange circular background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, colored, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

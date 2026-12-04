@@ -307,3 +307,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sap.com/dam/application/shared/photos/homepage/sapphire_joule_hero.jpg/_jcr_content/renditions/sapphire_joule_hero_homepage_1920_0686.jpg.adapt.1920_686.false.false.false.false.jpg/1778243850921.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometric blue abstract shape with glowing edges on a soft lavender gradient background.
+- Keywords: bright, colored, light on subject, corner shot, altered perspective, centered composition, gradient, solid, light, pastel colors, analogous colors, two tone, abstract, product, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://www.sap.com/dam/application/shared/photos/homepage/sapphire_joule_hero.jpg/_jcr_content/renditions/sapphire_joule_hero_homepage_1599_0686.jpg.adapt.1599_686.true.false.false.false.jpg/1778243850790.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometric abstract design with blue and purple gradients, sharp edges, and glowing lines on a light background.
+- Keywords: colored, soft, light on subject, corner shot, altered perspective, centered composition, gradient, solid, light, analogous colors, pastel colors, two tone, abstract, product, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high saturation
+
+#### Image 3
+
+<img src="https://www.sap.com/media_1452906643970c8c7cc43e59cd7e3b811ab3cc5a7.png?width=750&amp;format=png&amp;optimize=medium" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of blue geometric and symbolic shapes arranged vertically on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, bright colors, analogous colors, abstract, still-life, product, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.sap.com/dam/application/shared/photos/homepage/292830-sap-now-Kazakhstan.jpg/_jcr_content/renditions/292830-sap-now-Kazakhstan_homepage_1920_0686.jpg.adapt.1920_686.false.false.false.false.jpg/1780001152486.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A finger touches a glowing digital screen against a purple gradient background with sparkling effects.
+- Keywords: colored, light on subject, soft, corner shot, framed image, point of view shot, gradient, solid, dark, analogous colors, galaxy colors, bright colors, abstract, product, staged, graphic design, incomplete art, illustration, close up shot, isolated focal point, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.sap.com/dam/application/shared/graphics/sap-sapphire-2026-splash-tile-orlando-alt.png/_jcr_content/renditions/original.adapt.1280_853.false.false.false.false.png/1768598028022.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live stage event with a speaker on stage, large screens displaying SAP branding, and an audience in a dimly lit auditorium.
+- Keywords: colored, dark, light on subject, audience perspective, centered composition, low angle photo, gradient, blurred, pastel colors, two tone, analogous colors, live stage, staged, group, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, silhouette, high contrast, negative space
+
+#### Image 6
+
+<img src="https://rmkcdn.successfactors.com/84a30c28/ef70e972-b2df-4c9a-827b-1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometric abstract design with layered horizontal color blocks and a V-shaped cutout in the center, resembling a stylized envelope or crown.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, bright colors, analogous colors, two tone, abstract, graphic design, still-life, illustration, fully focused subject, isolated focal point, wide angle shot, negative space, high saturation
+
+#### Image 7
+
+<img src="https://www.sap.com/dam/application/shared/photos/homepage/296677-sap-now-Tokyo.jpg/_jcr_content/renditions/296677-sap-now-Tokyo_homepage_1599_0686.jpg.adapt.1599_686.false.false.false.false.jpg/1780669188161.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a corner cut-out frame against a blue-to-purple gradient background with sparkling accents.
+- Keywords: natural, soft, light on subject, corner shot, framed image, altered perspective, gradient, blurred, solid, analogous colors, galaxy colors, two tone, portrait, candid, staged, graphic design, incomplete art, photorealism, shallow depth of field, bokeh effect, isolated focal point, cut-out, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.sap.com/dam/application/shared/photos/homepage/300016-sap-now-ANZ.jpg/_jcr_content/renditions/300016-sap-now-ANZ_homepage_1920_0686.jpg.adapt.1920_686.false.false.false.false.jpg/1780000969886.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling blonde woman in a blazer is framed within a diagonal cut-out on a blue-to-purple gradient background with white sparkles.
+- Keywords: natural, soft, light on subject, framed image, corner shot, rule of third, gradient, solid, blurred, analogous colors, bright colors, monotone, portrait, candid, staged, graphic design, photorealism, incomplete art, shallow depth of field, fully focused subject, isolated focal point, cut-out, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://partneredge.sap.com/en/welcome/_jcr_content/sectionContainer/par/section_1875170071/par-section/login/overlayImage.adapt.544_450.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling professionals, a woman with arms crossed and a man holding a laptop, against a colorful geometric background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, solid, gradient, bright colors, complementary colors, two tone, portrait, staged, group, graphic design, photorealism, cut-out, fully focused subject, isolated focal point, mid shot, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.sap.com/dam/application/shared/photos/homepage/301433-sap-now-Hungary.jpg/_jcr_content/renditions/301433-sap-now-Hungary_homepage_1920_0686.jpg.adapt.1920_686.false.false.false.false.jpg/1780001073988.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a winding road through green forest beside a lake, set against a purple gradient background with star accents.
+- Keywords: natural, bright, light on subject, bird eye view, corner shot, framed image, gradient, solid, background as frame, complementary colors, bright colors, galaxy colors, landscape, abstract, botanical, graphic design, incomplete art, photorealism, fully focused subject, wide angle shot, multiple focal points, cut-out, asymmetry, negative space
+
