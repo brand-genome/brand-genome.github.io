@@ -450,6 +450,83 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.se.com/us/en/assets/v2/739/media/229712/560/easy_landing_pict-IC-2400x706.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two engineers in a factory setting, wearing safety glasses, examining equipment together.
+- Keywords: bright, natural, light on subject, rule of third, panorama view, audience perspective, blurred, textured, bright colors, analogous colors, two tone, candid, staged, interior, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.se.com/us/en/assets/v2/739/media/56003/560/arc_flash-2560x600.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in protective gear, including a welding helmet and yellow gloves, operates a control panel on industrial equipment.
+- Keywords: moderate, light on subject, soft, point of view shot, centered composition, audience perspective, textured, solid, dark, monotone, two tone, analogous colors, staged, action, product, photorealism, incomplete art, vintage, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.se.com/us/en/assets/v2/739/media/486057/560/Banner1-Product_07312024-IC-1920x540.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of industrial electrical panels with control switches and labels, captured with shallow depth of field and muted lighting.
+- Keywords: dark, moderate, soft, panorama view, centered composition, audience perspective, blurred, textured, grayscale, monotone, two tone, architectural, interior, still-life, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, low saturation, low contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.se.com/us/en/assets/v2/739/media/25911/560/896263646_product_spotlight-IC-2560x600.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow hard hat and safety vest smiles in a bright industrial setting, viewed from the side with a blurred foreground.
+- Keywords: bright, light on subject, soft, rule of third, point of view shot, framed image, blurred, gradient, light, bright colors, analogous colors, two tone, portrait, candid, staged, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.se.com/us/en/assets/v2/739/media/222762/560/Smart-UPS-1-IC-1920x1080.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair and glasses uses a laptop in a bright, modern kitchen setting.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright colors, analogous colors, pastel colors, portrait, candid, interior, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.se.com/us/en/assets/v2/739/media/59925/560/SE_HIVE_779-2560x600.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a modern glass building with a green Schneider Electric sign against a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, altered perspective, solid, transparent, bright colors, analogous colors, two tone, architectural, sky, product, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.se.com/us/en/assets/v2/739/media/319597/560/516074750-IC-1920x1080.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a white shirt holding a tablet in a warehouse, with workers in safety gear blurred in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, portrait, staged, group, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.se.com/us/en/assets/v2/739/media/319632/560/DEI-3522715-IC-1920x540.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two construction professionals in hard hats review plans and a tablet on a building site, with scaffolding in the background.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, point of view shot, blurred, textured, bright colors, complementary colors, analogous colors, architectural, candid, staged, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.se.com/us/en/assets/v2/739/media/180971/560/CH-WD-Promo_Block-for-Inserted_Asset-1180x414.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person plugs in a phone at a desk with office supplies, clock, and jars, under soft natural light.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, corner shot, solid, textured, light, pastel colors, analogous colors, monotone, candid, interior, still-life, photorealism, incomplete art, vintage, mid shot, fully focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

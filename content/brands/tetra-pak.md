@@ -318,6 +318,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/man-holding-packaging-design.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat holds a milk carton at a bright, modern desk with lab equipment and a laptop, smiling at the camera.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, transparent, monotone, bright colors, analogous colors, portrait, staged, product, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/fy25-GHG-emission.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing CO2 emissions and equipment usage between FY19 and FY25, showing percentage reductions across categories.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, rule of third, solid, transparent, light, two tone, complementary colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.tetrapak.com/content/dam/tetrapak/publicweb/gb/en/corporate/Tetra_Pak_Org_chart_nov_2025.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A corporate organizational chart with a blue and white color scheme, showing hierarchical structure from President & CEO to various departments.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, two tone, bright colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/executive-leadership-team-fy25.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured organizational chart with blue boxes and dotted lines showing hierarchy from President & CEO to various departments.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, two tone, bright colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://go.tetrapak.com/l/857883/2023-03-20/3hrp14/857883/1679306826HJmZrl3r/women_looking_at_screen_1.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in a professional setting, one pointing at a digital display with diagrams and text, smiling and engaged in discussion.
+- Keywords: bright, soft, light on subject, rule of third, vertical composition, point of view shot, transparent, solid, pastel colors, aquatic colors, analogous colors, staged, portrait, group, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/our-operations-delivery.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A forklift operator loads a pallet of boxes into a truck at a warehouse, with red crates stacked in the background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, textured, solid, pattern, bright colors, complementary colors, two tone, candid, action, industrial, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/family_in_kitchen.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of four gathers around a kitchen island, preparing breakfast with fresh ingredients and juice, in a bright, modern kitchen.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, solid, bright colors, analogous colors, autumnal colors, staged, group, interior, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/nature-drought.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cracked, dry field with patches of green grass under a golden sunset sky, with distant vehicles and water in the background.
+- Keywords: natural, soft, colored, low angle photo, rule of third, centered composition, textured, blurred, gradient, sunset colors, analogous colors, bright colors, landscape, sky, botanical, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://www.tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/young-girls-playing-carton.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young girls sitting on a basketball court, one holding a juice box, with a colorful mural in the background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, gradient, bright colors, complementary colors, pastel colors, candid, group, portrait, photorealism, graphic design, wave pattern, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/Ffy25-resource_inflows_Pie.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular infographic showing material types and percentages of packaging materials purchased in 2025, totaling 2,683 kilo tonnes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, two tone, bright colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

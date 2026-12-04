@@ -453,6 +453,59 @@ visual_term_image_urls: {}
 
 - Branded Samples Print, online, advertising, events
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.dow.com/adobe/dynamicmedia/deliver/dm-aid--08007a6c-8295-46e8-9b48-c29a117c07a5/c-teal-24765-8575-webheaders-2000px.jpg?preferwebp=true&amp;quality=82" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red dress swings on a rope swing in a lush green jungle setting.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, green, bright colors, complementary colors, analogous colors, portrait, action, candid, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.dow.com/adobe/dynamicmedia/deliver/dm-aid--6f91204e-6921-4949-9de1-578fdcd77862/e-teal-24765-8575-webheaders-2000px.jpg?quality=82&amp;preferwebp=true" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of wind turbines in a green landscape under bright sunlight with a graphic overlay on the right.
+- Keywords: bright, natural, light glare, bird eye view, panorama view, high angle photo, blurred, textured, bright colors, analogous colors, pastel colors, landscape, sky, staged, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.dow.com/adobe/dynamicmedia/deliver/dm-aid--a85b6d0d-4a50-45ab-9df6-e57ede4913cd/dow-94085335617.jpg?quality=82&amp;preferwebp=true" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of yellow paint dripping from a stir stick into an open can, surrounded by other paint cans on a dark surface.
+- Keywords: bright, light on subject, soft, bird eye view, centered composition, vertical composition, textured, dark, solid, bright colors, analogous colors, two tone, still-life, product, staged, photorealism, text heavy, incomplete art, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.dow.com/adobe/dynamicmedia/deliver/dm-aid--db5f5e10-e146-48da-8912-07358c5d789a/adobestock-188222981.jpg?width=380&amp;preferwebp=true&amp;quality=82" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a plaid shirt places a cardboard box into a blue recycling bin outside a suburban home.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, amateur, still-life, photorealism, staged, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.dow.com/adobe/dynamicmedia/deliver/dm-aid--abfd516d-ecb4-44fa-ad21-67b2168c4f33/a-teal-24765-8575-webheaders-2000px.jpg?preferwebp=true&amp;quality=82" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a winding road beside a lake, surrounded by autumn-colored trees, with cars driving along the road.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, gradient, autumnal colors, bright colors, analogous colors, landscape, aerial, botanical, photorealism, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://www.dow.com/adobe/dynamicmedia/deliver/dm-aid--6c8cd354-0da2-4556-8a14-6bc6c1ea5ac9/dow-83154773604-aerial-winding-river-1400x1000.jpg?quality=82&amp;preferwebp=true" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of winding turquoise rivers through lush green mangrove forests, showcasing natural patterns and vibrant colors.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, bright colors, aquatic colors, analogous colors, landscape, botanical, abstract, photorealism, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

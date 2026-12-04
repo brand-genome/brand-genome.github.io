@@ -310,3 +310,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Amga.jpg/250px-Amga.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a river winding through a valley, framed by a rocky cliff on the right under a cloudy sky.
+- Keywords: natural, moderate, soft, high angle photo, corner shot, rule of third, textured, gradient, blurred, monotone, analogous colors, aquatic colors, landscape, sky, historical, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Chapelle_Vend%C3%B4me.jpg/250px-Chapelle_Vend%C3%B4me.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed view of a Gothic cathedral's stone facade with stained glass windows and sculpted figures.
+- Keywords: natural, moderate, light on subject, vertical composition, centered composition, low angle photo, textured, dark, solid, monotone, grayscale, two tone, architectural, historical, still-life, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Reims_2008_-Veuve_Clicquot_Ponsardin-_by-RaBoe_02.jpg/250px-Reims_2008_-Veuve_Clicquot_Ponsardin-_by-RaBoe_02.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a golden Veuve Clicquot Ponsardin champagne sign mounted on a textured stone wall.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, high angle photo, textured, pattern, solid, monotone, two tone, bright colors, still-life, product, architectural, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/PontGardappuiechafaudage.jpg/250px-PontGardappuiechafaudage.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of an ancient stone aqueduct under a clear blue sky, showcasing its arches and weathered texture.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, framed image, textured, solid, monotone, bright colors, analogous colors, architectural, historical, landscape, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Hautvillers%2C_view_to_%C3%89pernay.jpg/330px-Hautvillers%2C_view_to_%C3%89pernay.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle landscape view of a rural valley with fields, trees, a winding river, and distant towns under bright natural light.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, blurred, gradient, analogous colors, bright colors, autumnal colors, landscape, amateur, botanical, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, vanishing point, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Taittinger1.JPG" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wet parking lot in front of a Taittinger building with cars and bollards under an overcast sky.
+- Keywords: natural, soft, moderate, centered composition, audience perspective, high angle photo, textured, solid, dark, monotone, grayscale, two tone, architectural, street, amateur, text heavy, typography, photorealism, wide angle shot, fully focused subject, multiple focal points, low saturation, low contrast, asymmetry
+
+#### Image 7
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Rangs_taxonomiques.svg/960px-Rangs_taxonomiques.svg.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hierarchical diagram of biological classification from 'Monde vivant' to 'Espèce' using pastel-colored boxes and connecting lines.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, bird eye view, solid, transparent, light, pastel colors, two tone, analogous colors, still-life, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/2005-08-24-Carcassonne-Tours_gallo-romaines.jpg/500px-2005-08-24-Carcassonne-Tours_gallo-romaines.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of a historic stone fortress with a round tower under a clear blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, corner shot, textured, solid, monotone, analogous colors, bright colors, architectural, historical, landscape, photorealism, vintage, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 9
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Seine-et-Marne_et_provinces.svg/250px-Seine-et-Marne_et_provinces.svg.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of northern France showing regions like Ile-de-France and Champagne with labeled cities and green-blue shaded areas.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, two tone, pastel colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/View_of_the_canal_locks_from_Mont_Saint-Michel_-_P1000129.jpg/250px-View_of_the_canal_locks_from_Mont_Saint-Michel_-_P1000129.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a canal under construction with a red crane, surrounded by green fields and wetlands under overcast skies.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, rule of third, textured, blurred, gradient, monotone, analogous colors, pastel colors, landscape, architectural, historical, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, partly focused subject, vanishing point, negative space, low saturation
+

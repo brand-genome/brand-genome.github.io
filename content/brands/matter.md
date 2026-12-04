@@ -343,3 +343,88 @@ visual_term_image_urls: {}
 - Avoid porous, bumpy, or wrinkled substrates
 - Consider useability risks e.g. could the Setup Code wear over time, or get damaged during product installation?
 - Manufacturer is responsible for ensuring the QR is readable by popular devices and apps
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Huawei_Voorburg.jpg/250px-Huawei_Voorburg.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern glass and steel office buildings under a clear sky, featuring corporate logos and structured urban architecture.
+- Keywords: natural, bright, moderate, centered composition, vertical composition, high angle photo, solid, textured, monotone, two tone, grayscale, architectural, interior, still-life, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Amazon_Virtual_Private_Cloud.svg/500px-Amazon_Virtual_Private_Cloud.svg.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram showing Amazon EC2 connected to legacy infrastructure via IPsec VPN within a Virtual Private Cloud (VPC).
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/HVAC_Ventilation_Exhaust.jpg/500px-HVAC_Ventilation_Exhaust.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two large industrial fans in motion, housed in a metal enclosure, captured with motion blur from a high angle.
+- Keywords: natural, moderate, light on subject, centered composition, framed image, high angle photo, textured, dark, solid, grayscale, monotone, two tone, architectural, still-life, street, photorealism, symmetric, incomplete art, motion blur, partly focused subject, multiple focal points, long exposure, motion capture
+
+#### Image 4
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Amazon_HQ2.jpg/250px-Amazon_HQ2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass skyscraper under a clear blue sky, with street-level traffic and trees in the foreground.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, centered composition, solid, gradient, monotone, bright colors, analogous colors, architectural, street, landscape, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/20080409_Blackstone_Hotel_Exterior2.JPG/250px-20080409_Blackstone_Hotel_Exterior2.JPG" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall red-brick building with green-tiled roof stands prominently in an urban setting under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, textured, solid, analogous colors, two tone, bright colors, architectural, street, historical, photorealism, vintage, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 6
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Apple_Airport_Extreme_802.11g_card.jpg/250px-Apple_Airport_Extreme_802.11g_card.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of an Apple AirPort Extreme device inside its casing, showing internal components and text labels.
+- Keywords: moderate, light on subject, soft, bird eye view, centered composition, vertical composition, textured, solid, dark, grayscale, monotone, two tone, product, still-life, technical, text heavy, photorealism, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Photospirp.jpg/250px-Photospirp.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of an electronic circuit board with labeled components and a ruler for scale.
+- Keywords: bright, light on subject, hard, bird eye view, centered composition, vertical composition, pattern, solid, textured, monotone, grayscale, two tone, product, still-life, technical, photorealism, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Nest_Mini_2nd_gen._cropped_image.jpg/250px-Nest_Mini_2nd_gen._cropped_image.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a gray fabric-covered smart speaker on a wooden surface with a white cable, illuminated softly from above.
+- Keywords: moderate, soft, light on subject, centered composition, high angle photo, vertical composition, wood, textured, solid, monotone, grayscale, two tone, product, still-life, interior, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Chromecast_%283rd_generation%29.jpg/500px-Chromecast_%283rd_generation%29.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black circular device with a curved arm and USB connector, photographed against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, artificial shadow, negative space, high contrast
+
+#### Image 10
+
+<img src="https://upload.wikimedia.org/wikipedia/en/d/da/IMDb_homepage.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a streaming platform homepage featuring a movie poster with two men, overlaid with text and thumbnails.
+- Keywords: moderate, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, dark, textured, two tone, complementary colors, staged, portrait, group, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+

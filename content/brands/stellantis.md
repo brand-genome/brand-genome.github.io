@@ -86,6 +86,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.media.stellantis.com/cache/7/d/b/8/f/7db8ff51731f0e8396120e199ab664046d11f8b0.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style illustration of a red Fiat 500 car with bold typography and artistic background, showcasing classic automotive design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, textured, gradient, bright colors, two tone, complementary colors, product, historical, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, cut-out
+
+#### Image 2
+
+<img src="https://www.media.stellantis.com/cache/1/e/d/e/a/1edea62fd3567202f96f08ca16bce9ca82f50c3a.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A racing car speeds on a track with a blurred grandstand in the background, captured from a low angle during daylight.
+- Keywords: natural, moderate, light on subject, low angle photo, rule of third, centered composition, blurred, textured, pattern, bright colors, complementary colors, analogous colors, action, sports, live stage, photorealism, motion capture, graphic design, shallow depth of field, motion blur, partly focused subject, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.media.stellantis.com/cache/9/8/c/5/8/98c58711a8cf09965a45fab8e9891a6317dd780d.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light blue Maserati convertible on display under a branded canopy at an outdoor event with people in the background.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, framed image, solid, blurred, pastel colors, two tone, bright colors, product, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.media.stellantis.com/cache/6/5/9/a/3/659a35bba77fbf1f3e5baef977cebd7203b45ade.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of vintage Alfa Romeo memorabilia including photos, logos, and model cars arranged in a framed, text-heavy layout.
+- Keywords: studio, soft, light on subject, framed image, centered composition, altered perspective, solid, dark, background as frame, grayscale, monotone, two tone, historical, product, still-life, vintage, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.media.stellantis.com/cache/a/1/d/f/1/a1df19e96c591434643c949a42865e1cd7a7e6b1.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White electric cars parked in front of a modern glass building with a curved roof and digital signage.
+- Keywords: natural, moderate, light on subject, centered composition, rule of third, audience perspective, transparent, textured, bright, monotone, pastel colors, bright colors, architectural, product, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.media.stellantis.com/cache/2/f/c/b/6/2fcb6ea960d524a4ce72015a5409b973ca82ae1b.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green-lit C5 Aircross SUV on display at an event with a cityscape backdrop and prominent branding.
+- Keywords: colored, light on subject, studio, low angle photo, centered composition, audience perspective, solid, dark, blurred, monotone, two tone, product, staged, architectural, photorealism, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, artificial shadow
+
+#### Image 7
+
+<img src="https://www.stellantis.com/content/dam/stellantis-corporate/sustainability/engaging-our-stakeholders/employees/Employees-card-2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Women working under a raised vehicle in a workshop, using tools with focused expressions.
+- Keywords: light on subject, moderate, soft, low angle photo, centered composition, point of view shot, blurred, textured, dark, analogous colors, bright colors, complementary colors, candid, action, staged, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.media.stellantis.com/cache/a/0/0/f/f/a00ff315d0b9d51e61bab4843e03d9caf66b0646.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people pose with a blue luxury car in a well-lit showroom with branded walls and modern decor.
+- Keywords: studio, bright, light on subject, centered composition, audience perspective, vertical composition, solid, light, textured, bright colors, complementary colors, analogous colors, product, group, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.stellantis.com/content/dam/stellantis-corporate/brands/vauxhall/gallery/Vauxhall-Frontera.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant red Frontera SUV is showcased in a studio setting with neon lighting and a charging cable, emphasizing its modern, electric design.
+- Keywords: studio, colored, light on subject, high angle photo, centered composition, corner shot, gradient, solid, bright, bright colors, sunset colors, analogous colors, product, staged, abstract, photorealism, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, high saturation, high contrast, artificial shadow
+
+#### Image 10
+
+<img src="https://www.media.stellantis.com/cache/9/f/2/a/1/9f2a103d577bc0b5bde60255c96f88d31fb960f4.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green Alfa Romeo sports car in motion on a track, surrounded by trees and hay bales, captured with shallow depth of field.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, framed image, blurred, textured, pattern, bright colors, analogous colors, aquatic colors, action, staged, product, photorealism, graphic design, shallow depth of field, fully focused subject, bokeh effect, motion capture, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

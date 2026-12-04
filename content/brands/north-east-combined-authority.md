@@ -322,6 +322,91 @@ visual_term_image_urls: {}
 - Body copy (Black on White, White on Black or Black on 15% of secondary brand colour) should be a minimum of 10pt Hanken Grotesk Regular.
 - Text on colour should be white only and a minimum of 14pt Hanken Grotesk Regular.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Coat_of_arms_of_the_United_Kingdom_%282024%2C_lesser_arms%29.svg/250px-Coat_of_arms_of_the_United_Kingdom_%282024%2C_lesser_arms%29.svg.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed illustration of the British Royal Coat of Arms featuring a lion, unicorn, crown, and shield with heraldic symbols and motto.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, transparent, solid, bright colors, complementary colors, analogous colors, historical, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, high saturation
+
+#### Image 2
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/OlivaRO2150524_%2823%29_%2853726273467%29_%28cropped%29.jpg/250px-OlivaRO2150524_%2823%29_%2853726273467%29_%28cropped%29.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three performers on stage, center in black sequined outfit with fishnet stockings, flanked by two in pink, under stage lights.
+- Keywords: light on subject, colored, bright, vertical composition, centered composition, audience perspective, dark, solid, blurred, bright colors, complementary colors, analogous colors, live stage, group, fashion, photorealism, staged, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/1835_threepence_obverse.jpg/250px-1835_threepence_obverse.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up photograph of a vintage silver coin featuring a profile portrait and inscribed text around the edge.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, point of view shot, solid, textured, dark, grayscale, monotone, two tone, still-life, historical, product, vintage, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, low saturation
+
+#### Image 4
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Cecil_Beaton_Photographs-_Tyneside_Shipyards%2C_1943_DB46.jpg/500px-Cecil_Beaton_Photographs-_Tyneside_Shipyards%2C_1943_DB46.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white photo of a construction site with cranes, scaffolding, and a walkway, showing an industrial building in progress.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, textured, dark, solid, grayscale, monotone, two tone, architectural, historical, amateur, vintage, photorealism, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 5
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/England_Combined_Authority_Greater_Manchester_map.svg/250px-England_Combined_Authority_Greater_Manchester_map.svg.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of England with a highlighted red region in the Midlands, showing administrative boundaries and surrounding seas.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, light, monotone, two tone, pastel colors, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Heart_of_Wessex_Combined_Authority.svg/500px-Heart_of_Wessex_Combined_Authority.svg.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of England highlighting a region in red, with surrounding areas in light beige and blue water.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, light, transparent, monotone, two tone, pastel colors, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/1913_Third_Farthing_Obverse.png/250px-1913_Third_Farthing_Obverse.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up photograph of a vintage coin featuring a profile portrait and inscribed text around the edge.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, point of view shot, solid, dark, textured, monotone, grayscale, two tone, still-life, historical, product, vintage, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, low saturation
+
+#### Image 8
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Mayoral_Council_geographic_representation.png/250px-Mayoral_Council_geographic_representation.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of England with certain regions highlighted in red, showing a geographic distribution pattern.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/East_Midlands_Mayor_Councils.svg/500px-East_Midlands_Mayor_Councils.svg.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of Derbyshire regions with red labels on a light background, emphasizing geographic divisions.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, pastel colors, abstract, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/England_Combined_Authority_Cambridgeshire_and_Peterborough_map.svg/250px-England_Combined_Authority_Cambridgeshire_and_Peterborough_map.svg.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of England with a highlighted red region in the southeast, showing county boundaries and surrounding seas.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, transparent, light, monotone, two tone, pastel colors, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

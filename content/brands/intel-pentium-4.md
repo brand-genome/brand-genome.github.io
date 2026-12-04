@@ -176,6 +176,91 @@ visual_term_image_urls: {}
 - Again, please note: The files are raster, NOT VECTOR.
 - The Web versions use standard Web-safe colors; as a result, the colors of the Web versions are slightly different from the printed versions.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://designintools.intel.com/media/wysiwyg/topmarquee.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic circuit board with glowing chips receding into a blue-lit horizon, creating a digital landscape.
+- Keywords: colored, dark, light on subject, centered composition, altered perspective, point of view shot, blurred, gradient, two tone, complementary colors, aquatic colors, abstract, still-life, product, illustration, graphic design, photorealism, shallow depth of field, isolated focal point, partly focused subject, vanishing point, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.intel.com/content/dam/www/central-libraries/us/en/images/adobestock-82237387.jpeg.rendition.intel.web.720.405.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nighttime long-exposure shot of a complex highway interchange with light trails from moving vehicles.
+- Keywords: colored, dark, light on subject, bird eye view, high angle photo, altered perspective, blurred, textured, complementary colors, aquatic colors, two tone, architectural, street, abstract, photorealism, motion capture, shallow depth of field, motion blur, partly focused subject, long exposure, high contrast
+
+#### Image 3
+
+<img src="https://www.intel.com/content/dam/www/public/us/en/include/2025-ai-pc-b2b/aipc-featured-thumb-zoom.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a striped shirt is in a video call, with a child in the background; green audio waveforms frame the screen.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, light, pastel colors, bright colors, analogous colors, portrait, candid, interior, photorealism, wave pattern, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.intel.com/content/dam/www/public/us/en/include/2025-ai-pc/aipc-feature-app-civ7.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed illustration of a wooden sailing ship on calm blue waters near a snowy coastline with crew aboard.
+- Keywords: natural, bright, light on subject, high angle photo, bird eye view, centered composition, textured, blurred, gradient, aquatic colors, bright colors, analogous colors, landscape, staged, historical, illustration, photorealism, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://www.intel.com/content/dam/developer/articles/tool/opencl-drivers/graphics-implementation-501945.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized diagram of a CPU with four cores and a graphics section, overlaid with bold text on a blue and yellow circuit-like background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, pattern, textured, dark, aquatic colors, analogous colors, bright colors, product, abstract, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, pixelated image
+
+#### Image 6
+
+<img src="https://www.intel.com/content/dam/www/central-libraries/us/en/images/istock-912808702.jpg.rendition.intel.web.720.405.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic financial scene with glowing coins and digital charts, illuminated in blue tones, symbolizing technology and investment.
+- Keywords: colored, light on subject, soft, low angle photo, centered composition, altered perspective, blurred, gradient, textured, aquatic colors, analogous colors, monotone, abstract, still-life, product, graphic design, illustration, typography, shallow depth of field, bokeh effect, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.intel.com/content/dam/www/central-libraries/us/en/images/2023-12/splash-4x3.jpg.rendition.intel.web.720.405.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage red car with a child in front and inside, split into quadrants with red background overlays.
+- Keywords: natural, moderate, light on subject, centered composition, point of view shot, vertical composition, solid, textured, blurred, bright colors, monotone, two tone, amateur, candid, historical, vintage, graphic design, incomplete art, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, cut-out
+
+#### Image 8
+
+<img src="https://www.intel.com/content/dam/www/central-libraries/us/en/images/adobestock-258831811.jpeg.rendition.intel.web.1648.927.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of modern skyscrapers overlaid with a network of interconnected business-related text and lines, symbolizing digital connectivity and innovation.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, altered perspective, textured, gradient, dark, monotone, analogous colors, aquatic colors, architectural, abstract, staged, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 9
+
+<img src="https://www.intel.com/content/dam/www/central-libraries/us/en/images/adobestock-428958710.jpeg.rendition.intel.web.336.252.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a modern office smiles while working on a computer with data visualizations on the screen.
+- Keywords: soft, natural, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, wood, pastel colors, analogous colors, bright colors, portrait, interior, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.intel.com/content/dam/developer/articles/guide/simics-simulator-get-started/screenshot-simics-getting-started-in-action-rwd.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A computer screen displaying Simics simulator documentation and multiple console windows with UEFI boot interface.
+- Keywords: bright, moderate, light on subject, point of view shot, centered composition, audience perspective, solid, dark, transparent, monotone, two tone, bright colors, still-life, product, abstract, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

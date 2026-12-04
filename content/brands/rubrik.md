@@ -83,6 +83,91 @@ visual_term_image_urls: {}
 - [https://www.rubrik.com/fr](https://www.rubrik.com/fr)
 - [https://www.rubrik.com/de](https://www.rubrik.com/de)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.rubrik.com/content/dam/rubrik/fr/images/img-homepage-100x-faster-recovery-fr.png.imgt.1200.1200.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gradient background with white text promoting 'Preemptive Recovery Engine™' and '100x plus rapide' in a clean, modern design.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, framed image, gradient, textured, dark, two tone, aquatic colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.rubrik.com/content/dam/rubrik/redesign/zerotrust/zerotrust-hero.png.imgo.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed data protection dashboard interface showing inventory of cloud and on-premises systems with compliance and alert information.
+- Keywords: dark, moderate, colored, centered composition, altered perspective, corner shot, solid, gradient, monotone, analogous colors, product, graphic design, abstract, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.rubrik.com/content/dam/rubrik/products/cloud-vault/redesign/rcv-landing-page-hero.png.imgt.1200.1200.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed dashboard interface for Rubrik Cloud Vault showing consumption, entitlement, and archival locations with blue and white text.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, audience perspective, solid, gradient, monotone, two tone, aquatic colors, product, abstract, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.rubrik.com/content/dam/rubrik/blog/author-bio/mallika-swaminathan-headshot.png.imgt.1200.1200.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a woman with long dark hair, wearing a green top and black blazer, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.rubrik.com/content/dam/rubrik/lp/img-rubrik-cdp-radar.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A GigaOm Radar chart for Cloud Data Protection, showing vendor positions by maturity, innovation, feature play, and platform play.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, dark, light, monotone, two tone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.rubrik.com/content/dam/rubrik/images/img-wp-preemptive-recovery-engine-600x600.png.imgt.1200.1200.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue abstract design with concentric circular lines and a central geometric pattern, featuring a gradient background and symmetrical composition.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, pattern, solid, monotone, analogous colors, aquatic colors, abstract, graphic design, still-life, illustration, wave pattern, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, negative space
+
+#### Image 7
+
+<img src="https://www.rubrik.com/content/dam/rubrik/solutions/vmware/vmware-hero-2x.png.imgo.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed digital dashboard displaying ransomware investigation data with tables, filters, and interactive elements.
+- Keywords: dark, colored, soft, centered composition, vertical composition, audience perspective, solid, gradient, monotone, two tone, aquatic colors, product, abstract, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.rubrik.com/content/dam/rubrik/home-page/promo-tile-1-1000x480.png.imgt.1200.1200.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue graphic with pink text stating 90% of companies experienced a cyber attack last year, featuring diagonal striped background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, pattern, gradient, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.rubrik.com/content/dam/rubrik/blog/author-bio/Varun-Grover-headshot.jpg.imgt.1200.1200.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man with glasses and beard, wearing a pink shirt and black blazer against a solid dark blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, pastel colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.rubrik.com/content/dam/rubrik/blog/image/square/img-blog-forward-2026.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic featuring a smiling man in a colorful, abstract background with text about Rubrik Forward and cybersecurity.
+- Keywords: bright, natural, light on subject, centered composition, framed image, vertical composition, pattern, gradient, background as frame, bright colors, complementary colors, pastel colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -246,6 +246,91 @@ visual_term_image_urls: {}
 - Always designing for people means we never stop reimagining a better world at work where everyone can focus on doing what they do best. And it means we're designing for tomorrow creating platforms that will transform how great work gets done, so together we can unlock a world of opportunity. It must also be accompanied by the attribution clause, "ADP, the ADP logo, and Always Designing for People are trademarks of ADP, LLC."
 - The ADP tagline should appear in ADP Navy whenever possible.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.adp.com/-/media/adp/resourcehub/images/articles/what-is-hcm_616px.jpg?rev=1996820a7963473eac0ff26f7ae33136&amp;hash=B2F199DF4A5A63C29B81EDA544984E26" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair looking up, captured from a low angle with a blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, low angle photo, point of view shot, centered composition, blurred, solid, light, bright colors, analogous colors, portrait, candid, fashion, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.adp.com/-/media/adp/refresh2025/images/who-we-serve/mid_586w_en.jpg?rev=d434795a43d54c92b0e3e8392cd61ee7&amp;la=en&amp;h=330&amp;w=586&amp;hash=2FB154C08E32CB8A3A6A91CA7F742D94" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a building with a delivery truck, tree, and interface overlay, using bold colors and clean lines.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, bright colors, complementary colors, two tone, architectural, abstract, still-life, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, cut-out
+
+#### Image 3
+
+<img src="https://www.adp.com/-/media/adp/resourcehub/rh2/images/case-study/hero/case_study_people_at_work_hero_448_en.png?rev=e8622462ff2d48cb9b184226363f1ecd&amp;la=en&amp;h=446&amp;w=448&amp;hash=D99091D6B524057BB0CE77D439A4C85D" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man with glasses and gray hair, wearing a black shirt, set against a blurred dark background with a circular frame.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, blurred, solid, dark, monotone, grayscale, two tone, portrait, staged, professional, photorealism, graphic design, cut-out, close up shot, fully focused subject, shallow depth of field, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.adp.com/-/media/adp/resourcehub/rh2/images/tool_hcm_evaluation_template_thumbnail_293_en.jpg?rev=01d64dfde8124c179a77d3ed121fa074&amp;la=en&amp;h=294&amp;w=586&amp;hash=FEF1DACE40E6926B763D7ADA17997425" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design presentation of a Human Capital Management evaluation template with overlaid text and professional images of a team in a meeting.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, solid, gradient, dark, bright colors, complementary colors, two tone, product, group, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.adp.com/-/media/adp/refresh2025/images/who-we-serve/midsized-business-50-1000/wws_mid_hero_620w_en.png?rev=8b93bca5bc9b44cdafd6c949e28d9935&amp;la=en&amp;h=551&amp;w=620&amp;hash=B9874E3301ED665603E4AF0CC134624E" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration depicting digital collaboration, business growth, and human interaction with vibrant colors and symbolic elements.
+- Keywords: bright, soft, light on subject, altered perspective, centered composition, vertical composition, transparent, solid, bright colors, complementary colors, two tone, illustration, abstract, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, asymmetry, high contrast, artificial shadow
+
+#### Image 6
+
+<img src="https://www.adp.com/-/media/adp/redesign2018/images/resources/diversity-inclusion/dei_1_agency.jpg?rev=f1b92b3cab2943819f7dc6e48c4144b0&amp;la=en&amp;h=836&amp;w=1320&amp;hash=D20D735EF3FC72003905B8007985C377" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A data visualization chart showing percentage of hires by race/ethnicity from 2019 to 2022 with stacked bar graphs and legend.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, bright colors, complementary colors, analogous colors, graphic design, abstract, still-life, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.adp.com/-/media/adp/reskin2022/images/whatweoffer/benefits/benefits-administration/benefits-administration-hero-660.jpg?rev=6a0dcd22011b4c7c999aaee2ece7f5ca&amp;la=en&amp;h=620&amp;w=620&amp;hash=C2DCD776762EE0B421C68B42A6B99639" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals collaborates in a bright office, smiling and focused on a computer screen.
+- Keywords: bright, natural, light on subject, point of view shot, framed image, rule of third, blurred, transparent, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://s205.q4cdn.com/887941133/files/images/banner/ADP_Illustration_Payroll_New_white.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated scene of two people working with digital tools, charts, and devices, emphasizing productivity and data analysis.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, transparent, bright colors, complementary colors, two tone, illustration, graphic design, abstract, cartoon, fully focused subject, multiple focal points, isolated focal point, artificial shadow, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.adp.com/-/media/adp/refresh2025/images/what-we-offer/payroll-overview/wwo_payrolloverview_wfnproductcard_480w_en.png?rev=2a6d934d55b64befa9c03d20a83e6540&amp;hash=1B00358FF9B8DCF4CBF85F30A175DEAE" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged product shot of a laptop, smartphone, and smartwatch displaying a unified digital workspace interface with personalized dashboards.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, point of view shot, solid, gradient, light, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.adp.com/-/media/adp/resourcehub/images/articles-revamp/401k-for-small-business-owners/401ksmallbusiness_cta1_300w_en.jpg?rev=a1e0dfc767c94daf97204fb6e7ecb9dd&amp;hash=BE1BDE989D18939B433C0FA3B5D8DBF4" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an apron smiles while using a laptop and holding a coffee cup in a cozy, plant-filled wooden interior.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, wood, textured, blurred, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, staged, vintage, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

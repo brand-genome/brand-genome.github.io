@@ -179,6 +179,91 @@ visual_term_image_urls: {}
 - When the blue version cannot be used due to printing or media limitations, black is the only other colour to be used. For example, if printed on material with a limited number of spot colours or in black and white advertisements and in press.
 - As per the BPAY blue portrait logo there is also a border around the BPAY mono portrait logo which is only visible once on a black background (see Figure 1.3).
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/UPI_APRIL_APP_MARKET_SHARE.svg/960px-UPI_APRIL_APP_MARKET_SHARE.svg.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful pie chart displaying market share percentages of various digital payment platforms, with labels and percentages clearly marked.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, bright colors, complementary colors, analogous colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Apple_Pay_Availability.svg/1280px-Apple_Pay_Availability.svg.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A world map with countries colored in blue and gray, showing a global distribution pattern.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, centered composition, solid, transparent, light, two tone, monotone, grayscale, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Barclays_Tower.jpg/250px-Barclays_Tower.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of modern glass skyscrapers under a clear blue sky, with a small red-roofed structure in the foreground.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, centered composition, solid, gradient, monotone, aquatic colors, analogous colors, architectural, landscape, sky, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/BKash_Head_Office.jpg/250px-BKash_Head_Office.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass and stone building captured from a low angle under a partly cloudy sky, emphasizing its architectural design.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, gradient, textured, monotone, two tone, bright colors, architectural, landscape, sky, photorealism, graphic design, asymmetry, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Koisque_Orange_Money_Cameroun.jpg/500px-Koisque_Orange_Money_Cameroun.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An orange and black Orange Money kiosk outdoors on grass, with text instructions and a white vehicle in the background.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, textured, blurred, bright colors, two tone, complementary colors, product, street, still-life, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/36/Apple_Wallet_screenshot.png/250px-Apple_Wallet_screenshot.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone and smartwatch displaying digital wallet and flight apps with colorful interfaces against a clean, bright background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, gradient, bright colors, pastel colors, complementary colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Sophia_Julia_H%C3%A4fner_by_Christian_Ursilva.jpg/250px-Sophia_Julia_H%C3%A4fner_by_Christian_Ursilva.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in black plays violin on a city sidewalk, with a festive mannequin in the background and a tip box in front.
+- Keywords: moderate, light on subject, natural, vertical composition, centered composition, audience perspective, pattern, textured, bright, bright colors, two tone, complementary colors, street, candid, live stage, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Payoneer_entrance.jpg/500px-Payoneer_entrance.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a modern building with a rainbow flag, outdoor umbrella, and tropical plants under a bright blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, textured, solid, bright colors, analogous colors, two tone, architectural, botanical, still-life, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Access_to_a_financial_account_or_services%2C_OWID.svg/330px-Access_to_a_financial_account_or_services%2C_OWID.svg.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line graph showing access to financial accounts or services by country from 2005 to 2014, with data labels and regional groupings.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ingenico_terminal.png/250px-Ingenico_terminal.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A payment terminal displaying a $2.60 transaction with a Ingenico card placed above it, set against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, monotone, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/styles/card_small_550_310/public/2025-08/click_drop.png?h=47850bc0&amp;itok=D9DEI-9l" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of a 'Click & Drop' store with a woman holding a package, shelves of boxes, and a laptop, set against a patterned background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, pattern, solid, textured, bright colors, analogous colors, complementary colors, still-life, product, staged, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/styles/540_x_303/public/2019-07/delivery-matters-top-reasons-506x311.jpg?itok=u82QW9eO" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three colorful shopping bags with percentages and text highlighting benefits like price comparison, choice, and ease of search and buy.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, illustration, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/styles/540_x_303/public/2024-03/uso-delivery-posting-540x303.jpg?h=d362f67c&amp;itok=9a2CCK0J" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style illustration of a person running with mail, a child peeking from a red mailbox, and city buildings in the background.
+- Keywords: bright, light on subject, soft, centered composition, rule of third, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, illustration, action, staged, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/styles/card_large_720_450/public/2025-06/warehouse-order-management-720x450.png?h=12a5d9ea&amp;itok=Mq1Wjbco" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of a woman holding a box, standing behind shelves with locked boxes and a laptop, against a pink patterned background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, pattern, bright colors, pastel colors, complementary colors, still-life, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/styles/promo_card/public/2019-09/familymakingcard540-303.jpg?itok=1SQnJBYF" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl in a red and white striped shirt writes on a letter at a table, surrounded by colorful craft supplies.
+- Keywords: bright, natural, light on subject, high angle photo, rule of third, point of view shot, solid, light, blurred, bright colors, two tone, complementary colors, candid, portrait, amateur, text heavy, incomplete art, typography, close up shot, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/2025-07/business_parcels_hero_with_strip_1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stack of five orange boxes arranged in a pyramid shape with white labels, set against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, monotone, bright colors, analogous colors, still-life, product, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/styles/540_x_303/public/2019-04/royal-mail-staff-sorting-letters-in-mail-centre-1920x1440.jpg?itok=ihxrV1HC" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a blue shirt and gloves handles a crate in a brightly lit retail store aisle.
+- Keywords: bright, light on subject, soft, rule of third, point of view shot, audience perspective, blurred, textured, bright colors, analogous colors, two tone, candid, street, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/styles/540_x_303/public/2026-04/doordrop-promo-2-540x303.jpg?h=d362f67c&amp;itok=jY1dcch2" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a red shirt gestures on stage with colorful, text-heavy background projections behind him.
+- Keywords: light on subject, colored, bright, low angle photo, centered composition, audience perspective, solid, blurred, bright colors, complementary colors, analogous colors, live stage, portrait, candid, text heavy, graphic design, typography, fully focused subject, shallow depth of field, isolated focal point, high contrast, high saturation, artificial shadow
+
+#### Image 9
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/styles/540_x_303/public/2025-07/special-delivery-parcel-collection-business-customer-1920x1440.jpg?h=2f83cd36&amp;itok=QcCLq6JZ" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a red shirt places a white bag with a red '6' into a green mesh bag, with stacked packages in the blurred background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, solid, bright colors, two tone, analogous colors, candid, still-life, product, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.royalmail.com/sites/royalmail.com/files/styles/carousel_item/public/2025-03/05ab18405545fbcdd4035813a9744bc0_10.png?h=63824662&amp;itok=N-4sisTD" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style illustration of a man with a laptop, boxes, and a lock, set against a soft pink background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, pastel colors, bright colors, analogous colors, illustration, graphic design, still-life, cartoon, fully focused subject, isolated focal point, mid shot, negative space, asymmetry, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

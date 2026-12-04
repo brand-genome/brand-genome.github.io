@@ -198,6 +198,91 @@ visual_term_image_urls: {}
 - Don't change the size or pro­portional relationships of the elements.
 - Always use the official master artwork files issued by the Imperial Oil Foundation to reproduce the signature. Neither alter or add to the signature, nor create your own version of it.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.esso.ca/-/media/project/wep/esso/esso-retail-ca/ca-fuel-delivery/ca-map/canadian-station-map-v3/canadian-station-map-v3-screen-xl.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated map of North America with red dots marking locations across various regions.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, transparent, bright colors, analogous colors, pastel colors, abstract, graphic design, illustration, typography, fully focused subject, multiple focal points, wide angle shot, high saturation, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.esso.ca/wholesale-fuels/-/media/project/wep/esso/esso-wholesale-fuels-ca/expert-insights/fuelease-q1-updates/keeping-it-moving/keeping-it-moving-screen-xl.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker connects a green hose to a blue utility truck in a parking lot, with blurred background and focused foreground action.
+- Keywords: natural, moderate, light on subject, rule of third, low angle photo, point of view shot, blurred, textured, dark, bright colors, analogous colors, two tone, candid, action, street, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.esso.ca/wholesale-fuels/-/media/amer/ca/wholesale-fuels/expert-insights/check-fs-sm.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue checkmark inside a dark gray square frame on a white background, symbolizing confirmation or approval.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, bright colors, complementary colors, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.esso.no/-/media/eame/it/images/synergy/fueling-trailer/fueling-trailer-fs-md.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black car towing a boat at a gas station at night, illuminated by bright lights with a dark, blurred background.
+- Keywords: bright, light on subject, colored, rule of third, centered composition, audience perspective, dark, blurred, gradient, two tone, complementary colors, aquatic colors, staged, product, landscape, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.esso.ca/wholesale-fuels/-/media/global/wholesale-fuels/fuel-supply-reliability-terminal-efficiency/worker-golden-pass-lng-screen-xl.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in safety gear operates industrial valves outdoors under a clear sky, with a distant industrial landscape in the background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, framed image, blurred, textured, light, monotone, analogous colors, bright colors, candid, portrait, action, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.esso.ca/wholesale-fuels/-/media/global/wholesale-fuels/ca-english/terminal-customer-experience/writing/writing-surface-sm.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands interacting with a tablet, emphasizing business or technology use in a professional setting.
+- Keywords: bright, soft, light on subject, close up shot, point of view shot, centered composition, blurred, solid, light, monotone, two tone, bright colors, staged, portrait, still-life, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.esso.co.uk/-/media/eame/fr/images/city/landscape-city-fs-md.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial night view of a city with illuminated streets and buildings under a dramatic sky.
+- Keywords: dark, natural, colored, bird eye view, high angle photo, panorama view, textured, blurred, sunset colors, analogous colors, complementary colors, landscape, architectural, cityscape, photorealism, vintage, graphic design, wide angle shot, multiple focal points, motion blur, long exposure, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.esso.co.uk/-/media/project/wep/esso/esso-retail-uk/uk-br-12-images/kh15189_esso_web_audit_star_surfacre-md_679x318.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant comic-style graphic promoting 5p off per litre with Esso and Nectar logos, using teal and white radial lines.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, pattern, textured, bright colors, analogous colors, aquatic colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, radial blur, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://wholesalefuels.esso.co.uk/-/media/project/wep/shared/product/lubricant/lorry-drives-away-from-sunset-fs-md.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver semi-truck drives down a rural road at sunset, with golden light illuminating the scene and fields on either side.
+- Keywords: natural, light on subject, light glare, low angle photo, centered composition, point of view shot, textured, blurred, bright, sunset colors, bright colors, analogous colors, landscape, action, staged, photorealism, illustration, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://www.esso.ca/wholesale-fuels/-/media/project/wep/exxonmobil/exxonmobil-wholesale-fuels-us/home-page/worker-at-fuels-factory-clip/worker-at-fuels-factory-clip-fs-md.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in silhouette overlooks a brightly lit industrial complex at dusk, with the ocean in the distance.
+- Keywords: dark, natural, light on subject, point of view shot, rule of third, framed image, blurred, gradient, textured, monotone, two tone, sunset colors, architectural, landscape, candid, photorealism, silhouette, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

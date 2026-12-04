@@ -190,3 +190,88 @@ visual_term_image_urls: {}
 - Must remain dark gray, without logos or livery elements. Ford paint code: GXT / GXTEWHA "Tarnish Dark Anodized"
 - Do not: Use diagonal lines, color palette or general layout of the Ford works team truck (Appendix A)
 - *Care should be taken to use a contrasting color to the livery to ensure maximum legibility
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.fordracing.com/content/dam/fordPerformance/homepage/mobile/2025/banner-promo-large-our-story.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three racing cars speeding on a wet track with spectators in the background, captured in black and white.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, rule of third, blurred, textured, dark, grayscale, monotone, two tone, action, historical, candid, vintage, photorealism, motion blur, multiple focal points, partly focused subject, motion capture, high contrast, long exposure
+
+#### Image 2
+
+<img src="https://d2tuu282vmsvlk.cloudfront.net/yokohama/images/banners/250423115717525.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a branded t-shirt stands beside a white off-road vehicle in a desert landscape under bright sunlight.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, audience perspective, textured, blurred, light, monotone, analogous colors, bright colors, candid, landscape, action, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.fordracing.com/content/dam/fordPerformance/performance-cars/mobile/Ford-GT-MK-IV-v1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue Ford racing car with a large rear wing, shown in a studio setting with a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, low angle photo, vertical composition, solid, transparent, bright colors, two tone, analogous colors, product, staged, action, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, artificial shadow, cut-out, high contrast
+
+#### Image 4
+
+<img src="https://performance.ford.com/content/dam/fordracing/series/mustang-cup/images/2024/8/4.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Ford Mustang GT with blue racing stripes speeds around a track, captured in motion with blurred background and sharp focus on the car.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, blurred, textured, bright colors, complementary colors, two tone, action, staged, product, photorealism, graphic design, text heavy, motion blur, fully focused subject, isolated focal point, long exposure, motion capture, high contrast
+
+#### Image 5
+
+<img src="https://d2tuu282vmsvlk.cloudfront.net/yokohama/images/banners/250423115745131.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and red race car with number 22 drives on a winding mountain road at dusk, headlights on, with blurred rocky background.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, rule of third, blurred, textured, gradient, two tone, analogous colors, dark, action, staged, product, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.fordracing.com/content/dam/fordPerformance/performance-cars/mobile/Formula-1-Car-ORBO-RB22-v1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek, purple and yellow Formula 1 race car with prominent sponsor logos, displayed in a studio setting against a transparent background.
+- Keywords: studio, bright, light on subject, centered composition, low angle photo, rule of third, transparent, solid, bright colors, galaxy colors, complementary colors, product, staged, action, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, artificial shadow
+
+#### Image 7
+
+<img src="https://performance.ford.com/content/dam/fordracing/series/mustang-cup/images/2024/8/6.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white sports car with blue stripes speeds along a racetrack, captured with motion blur under a bright sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, altered perspective, blurred, textured, gradient, bright colors, complementary colors, two tone, action, staged, product, photorealism, motion capture, graphic design, motion blur, radial blur, fully focused subject, long exposure, high contrast
+
+#### Image 8
+
+<img src="https://www.fordracing.com/content/dam/fordPerformance/performance-cars/mobile/F-150-truck-v1.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow and red Ford racing truck with number 68, featuring sponsor logos, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, low angle photo, rule of third, solid, transparent, bright colors, complementary colors, two tone, product, staged, action, graphic design, text heavy, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high contrast
+
+#### Image 9
+
+<img src="https://performance.ford.com/content/dam/fordracing/series/mustang-cup/images/2024/8/1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and blue Ford Mustang races on a track with vibrant motion blur and colorful curbs under bright daylight.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, blurred, textured, pattern, bright colors, complementary colors, two tone, action, staged, product, photorealism, graphic design, text heavy, motion blur, fully focused subject, isolated focal point, long exposure, motion capture, high contrast
+
+#### Image 10
+
+<img src="https://www.fordracing.com/content/dam/fordPerformance/performance-cars/mobile/F-150-Raptor-v1.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue Ford racing truck with sponsor decals, lifted suspension, and off-road tires, presented in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, low angle photo, altered perspective, solid, transparent, bright colors, two tone, analogous colors, product, staged, action, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, cut-out, high contrast
+
