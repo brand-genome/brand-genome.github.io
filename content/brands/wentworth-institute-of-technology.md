@@ -73,6 +73,90 @@ visual_term_image_urls: {}
 - [https://catalog.wit.edu](https://catalog.wit.edu)
 - [http://www.wit.edu](http://www.wit.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://pro.wit.edu/template/wit/images/WIT-Wordmark-Tag-UofO.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow text design with 'Wentworth' and 'Opportunity' on a white background, arranged in a clean, modern typography layout.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, corner shot, solid, transparent, monotone, bright colors, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://sites.wit.edu/cdrc/files/2025/02/WIT-Full-Wordmark_White_PNG.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://apply-wit-edu.cdn.technolutions.net/www/images/WB_Portal/hero_2.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass building with a grassy foreground and people, under a bright blue sky, showcasing architectural design and campus life.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, corner shot, textured, transparent, bright colors, complementary colors, autumnal colors, architectural, candid, street, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 4
+
+<img src="https://sites.wit.edu/cdrc/files/2026/03/01_Thomas-M.-Menino-YMCA-Hyde-Park-Community-Streetscape-1024x681.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern urban seating area with concrete benches and wooden slats, arranged along a tiled walkway beside a brick wall.
+- Keywords: natural, bright, moderate, corner shot, rule of third, audience perspective, textured, pattern, solid, monotone, two tone, grayscale, architectural, street, interior, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://apply-wit-edu.cdn.technolutions.net/www/images/WB_Portal/thumbnail.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman in a gray hoodie with yellow text, captured at night with blurred city lights in the background.
+- Keywords: soft, light on subject, colored, centered composition, vertical composition, point of view shot, blurred, dark, textured, monotone, analogous colors, portrait, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, bokeh effect, isolated focal point, low saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://sites.wit.edu/branded-theme/files/2025/02/WIT-Wordmark-Tag-UofO-300x58.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, text-based graphic with yellow typography on a white background, featuring the words 'Wentworth Opportunity'.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, corner shot, solid, transparent, monotone, bright colors, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 7
+
+<img src="https://apply-wit-edu.cdn.technolutions.net/www/images/WB_Portal/assets/know_new_1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four students studying together on a grassy lawn, laughing and using laptops and notebooks under a blue sky.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://apply-wit-edu.cdn.technolutions.net/www/images/WB_Portal/assets/know_new_ww2.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Crowd walking toward Fenway Park entrance under bright daylight, with banners and urban buildings in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, point of view shot, textured, blurred, bright colors, complementary colors, analogous colors, street, candid, amateur, photorealism, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 9
+
+<img src="https://www.juicer.io/api/posts/508490223/poster_images.jpg?external_id=DZVNjHajjKz&s=f79fe70ea526f3846ce630979a09ca4557938a19" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular logo of Wentworth Institute of Technology featuring a yellow panther head with black outline and surrounding text.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, bright colors, monotone, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.juicer.io/api/posts/508670421/poster_images.jpg?external_id=DZsLESqt86j&s=b52daeb40268fafb2358e54924b8d4bf27f7987a" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular logo of Wentworth Institute of Technology featuring a yellow panther head with black outline and surrounding text.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, bright colors, monotone, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

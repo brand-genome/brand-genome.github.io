@@ -272,3 +272,87 @@ visual_term_image_urls: {}
 ##### Signage Guidelines
 
 - The full nikau palm and pohutukawa logo is used in full colour on all wayfinding, location, and information signage at the gardens.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://tanijpn.com/cdn/shop/files/download_2.png?v=1744408369&width=1946" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white hoodie with pink cherry blossom embroidery on the shoulder and sleeve, displayed against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, pastel colors, two tone, bright colors, product, fashion, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://taniaustralia.com.au/cdn/shop/files/72.jpg?v=1772416819&width=1610" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a maroon top and black pants smiles gently while touching her hair, standing in a cozy room with patterned wall art and soft lighting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, solid, autumnal colors, analogous colors, two tone, fashion, portrait, product, photorealism, graphic design, fully focused subject, mid shot, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 3
+
+<img src="https://tanijpn.com/cdn/shop/files/download_4.png?v=1744408437&width=1946" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White wide-leg pants with pink cherry blossom embroidery on the lower legs, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, pastel colors, two tone, product, fashion, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://tanijpn.com/cdn/shop/files/Sakura_Jeans_Front.jpg?v=1746043998&width=1946" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blue wide-leg jeans with hand-painted pink cherry blossom branches on the left leg, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, analogous colors, two tone, product, fashion, still-life, illustration, graphic design, vintage, fully focused subject, wide angle shot, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.tanicomfort.com/cdn/shop/files/SS26_Hero_May.webp?v=1779336789&width=2000" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman pose barefoot against a white wall, wearing white tops and patterned bottoms, with natural light casting grid shadows.
+- Keywords: natural, bright, soft, corner shot, centered composition, vertical composition, solid, light, monotone, two tone, grayscale, fashion, staged, portrait, photorealism, graphic design, wave pattern, fully focused subject, mid shot, wide angle shot, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://tanijpn.com/cdn/shop/files/Sakura_Sweatpants_PP_2.jpg?v=1744496725&width=1946" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of white fabric with pink cherry blossom embroidery, soft lighting, blurred background.
+- Keywords: soft, natural, light on subject, vertical composition, close up shot, centered composition, blurred, solid, light, pastel colors, two tone, analogous colors, fashion, product, still-life, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://tanijpn.com/cdn/shop/files/Edited_1.jpg?v=1746045756&width=3840" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in white attire leans against a white Honda Civic in a parking lot with a blue glass building reflecting a historic structure in the background.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, rule of third, transparent, solid, textured, monotone, two tone, pastel colors, fashion, staged, product, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://tanijpn.com/cdn/shop/files/download_1_2688d7cc-9624-482f-90ba-7eb6c6128ac2.png?v=1744408369&width=1946" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White hoodie with pink cherry blossom embroidery on back and sleeves, displayed flat against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, pastel colors, two tone, product, fashion, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://taniaustralia.com.au/cdn/shop/files/preview_images/585a1ab209654e5da3cf0ac5ad104f80.thumbnail.0000000000.jpg?v=1770795699&width=778" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman stands outdoors in a garden, wearing a dark top and pants, with blurred greenery in the background.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, dark, monotone, two tone, portrait, fashion, candid, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, low saturation, low contrast, blurred background
+
+#### Image 10
+
+<img src="https://tanijpn.com/cdn/shop/files/download_5.png?v=1744408437&width=1946" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White pants with pink cherry blossom embroidery and a pink character on the pocket, displayed against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, pastel colors, two tone, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast

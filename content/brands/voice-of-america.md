@@ -82,6 +82,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://projects.voanews.com/presidential-demographics/img/mugshots/mugshot__georgewashington.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a man with white powdered hair, wearing a dark coat and white cravat, set against a dark, blurred background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, solid, dark, blurred, monotone, grayscale, two tone, portrait, historical, staged, vintage, photorealism, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://projects.voanews.com/lewis-clark/img/03-oregon-still-0m25s_2x.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a sandy beach under a cloudy sky, with driftwood in the foreground and waves meeting the shore.
+- Keywords: natural, moderate, soft, panorama view, high angle photo, rule of third, textured, gradient, blurred, monotone, analogous colors, aquatic colors, landscape, sky, amateur, photorealism, wave pattern, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://projects.voanews.com/all-over-the-map/vietnamese-bayou/img/07-result04-1stgal.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of vintage black-and-white photos depicting Vietnamese families, religious ceremonies, and a welcome sign for Vietnamese friends.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, rule of third, blurred, textured, solid, grayscale, monotone, two tone, candid, group, historical, vintage, photorealism, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://projects.voanews.com/obama-foreign-policy/img/rectangle__9x5.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://projects.voanews.com/inaugural-comparison/img/bunting.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three red, white, and blue patriotic fan decorations with stars, arranged side by side on a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, two tone, still-life, product, graphic design, illustration, wave pattern, fully focused subject, close up shot, isolated focal point, symmetric, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://projects.voanews.com/adrift-african-diaspora/img/10-gallery-eritrean-migrants-sicily_thumb_1200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of humanitarian aid scenes showing migrants, Red Cross workers, and medical personnel on a ship and dock.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, textured, wood, blurred, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://projects.voanews.com/mosul/img/mugshot__heather-murdock.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a woman with dark hair and green turtleneck, softly lit against a dark wooden background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, textured, wood, dark, monotone, analogous colors, portrait, candid, amateur, photorealism, incomplete art, vintage, close up shot, fully focused subject, shallow depth of field, low saturation, low contrast, asymmetry
+
+#### Image 8
+
+<img src="https://gdb.voanews.com/0F2CDD8B-5D80-49FA-9013-6432CFA474E4_w400.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white portrait of a man standing with arms crossed, overlooking a town from an elevated position.
+- Keywords: natural, light on subject, moderate, centered composition, vertical composition, high angle photo, textured, blurred, dark, grayscale, monotone, two tone, portrait, historical, amateur, vintage, photorealism, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://projects.voanews.com/off-the-highway/img/mugshot__trucker__schmitz.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man with glasses and a cap, wearing a denim shirt and jacket, in a softly lit, blurred workshop background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, wood, analogous colors, bright colors, two tone, portrait, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://projects.voanews.com/south-china-sea/img/map/map__static_base.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of Southeast Asia and the South China Sea with labeled countries, cities, and maritime boundaries.
+- Keywords: bright, natural, soft, bird eye view, centered composition, panorama view, textured, gradient, solid, pastel colors, aquatic colors, analogous colors, illustration, graphic design, historical, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

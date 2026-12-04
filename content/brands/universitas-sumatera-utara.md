@@ -194,6 +194,90 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://konten.usu.ac.id/storage/posts/29093/newsmenu-usu-spirit-kunjungi--university-of-peradeniya--pvfx.webp?w=768&q=75" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in white shirts pose for a photo in front of a lush mountain backdrop with banners on either side.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, horizontal composition, textured, blurred, monotone, bright colors, analogous colors, group, landscape, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://konten.usu.ac.id/storage/posts/Mar-2026/61232/DSC_1975.webp?w=3840&q=75" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A medical presentation is being given to an audience in a hospital setting, with a projector screen displaying health information.
+- Keywords: bright, natural, light on subject, audience perspective, point of view shot, high angle photo, solid, textured, bright colors, pastel colors, complementary colors, candid, group, amateur, text heavy, graphic design, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://konten.usu.ac.id/storage/satker/0/statis/diktisaintek/mahasiswa-berdampak.webp?w=16&q=75" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man writes in a notebook at a desk with a laptop, mouse, and flowers, in a softly lit, blurred background setting.
+- Keywords: soft, natural, light on subject, rule of third, audience perspective, corner shot, blurred, solid, light, pastel colors, monotone, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, low saturation, low contrast, asymmetry
+
+#### Image 4
+
+<img src="https://konten.usu.ac.id/storage/satker/0/usuacid/about/biro-usu.webp?w=3840&q=75" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of a white administrative building with green landscaping and visible text on the facade.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, monotone, bright colors, two tone, architectural, landscape, historical, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://konten.usu.ac.id/storage/satker/0/statis/fasilitas/linus_1.webp?w=16&q=75" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white LINTAS USU bus with green text is captured on a street, surrounded by trees and buildings under bright daylight.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, textured, blurred, two tone, bright colors, analogous colors, street, candid, amateur, text heavy, photorealism, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://konten.usu.ac.id/storage/satker/0/statis/fasilitas/Auditorium.webp?w=768&q=75" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern green and white building with symmetrical pathways and greenery under an overcast sky.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, centered composition, textured, solid, dark, monotone, two tone, analogous colors, architectural, landscape, historical, photorealism, symmetric, wave pattern, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 7
+
+<img src="https://konten.usu.ac.id/storage/posts/1912/fisip_usu2.jpg?w=16&q=75" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five young adults walking and laughing outside a building with visible signage, captured in natural daylight.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, solid, bright colors, analogous colors, complementary colors, group, candid, portrait, photorealism, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://konten.usu.ac.id/storage/satker/0/statis/fasilitas/intercafe_1.webp?w=768&q=75" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a hijab stands at a glass door of a café, holding the handle, with text on the door and interior visible behind her.
+- Keywords: natural, soft, light on subject, framed image, centered composition, audience perspective, transparent, blurred, textured, monotone, grayscale, two tone, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://konten.usu.ac.id/storage/satker/0/statis/fakultas/RI1fkFWDPZcTudkRC4h4hjOttKvMA7.webp?w=16&q=75" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dentist examines a patient's teeth using a dental microscope in a bright, modern clinic setting.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, solid, bright colors, pastel colors, analogous colors, candid, interior, portrait, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://konten.usu.ac.id/storage/satker/0/usuacid/direktori/dosen-1.webp?w=1280&q=75" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman wearing a maroon hijab and glasses, smiling against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

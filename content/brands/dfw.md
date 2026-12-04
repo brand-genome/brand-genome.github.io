@@ -301,6 +301,90 @@ visual_term_image_urls: {}
 - Do not remove the divider line.
 - Do not create co-branded lockups with logos other than the primary DFW logo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/40QG4VQp4JoDC8nVANH9So/0ce5c3ff17e383c8db0bc71bc359ed80/Terminal_D_006.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three commercial airplanes parked at an airport terminal under a clear blue sky with control tower in background.
+- Keywords: bright, natural, light on subject, rule of third, low angle photo, horizontal composition, solid, gradient, bright colors, complementary colors, analogous colors, architectural, landscape, sky, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/6F5stL1nBXlvo9Mf4mVGBp/4ddf6dae8dc5a779ae2c6c7067eb2bba/Header_remote_shuttle.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two orange DFW buses parked in a lot under a clear blue sky with flags and trees in the background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, low angle photo, textured, solid, bright colors, analogous colors, two tone, architectural, product, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/4v6qfbNg61pp78FBP9i9JD/c0da7fdf8c3f918ec582344336a1d3cd/Terminal_D_North_Village_002.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern airport terminal with a large metallic sculpture, seating areas, and blurred travelers in motion.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, pattern, textured, monotone, grayscale, two tone, architectural, interior, candid, photorealism, graphic design, text heavy, wide angle shot, motion blur, multiple focal points, long exposure, motion capture, high contrast
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/7He2QRbhXfEVImYWp8lpUc/d6407bf705eb0d7b9493efd2d010437b/Bluebonnets_02.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant field of bluebonnet flowers under a bright blue sky with scattered clouds, captured from a low angle.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, botanical, landscape, sky, photorealism, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/4BWUvrlIOjFIwtTd0OHDZ5/6709a92a1b0024205e4dd76cc62a52bd/OverallDFW13.JPG" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An airport tarmac with American Airlines planes, a Skylink train on an overpass, and terminal buildings in the background.
+- Keywords: natural, moderate, soft, high angle photo, bird eye view, rule of third, textured, blurred, gradient, monotone, two tone, grayscale, architectural, landscape, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/3mFyatsjKOA3faoewvH7ec/6ff54421bbbdca25f61f0a6c557f49af/DFW_Airport_Aerial_new_sky__1_.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a large airport with runways, terminals, and surrounding infrastructure under a clear blue sky.
+- Keywords: bright, natural, vignette, bird eye view, panorama view, high angle photo, gradient, textured, monotone, bright colors, analogous colors, architectural, landscape, sky, photorealism, graphic design, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/6PZbKFBqMqxGGYZbhk4IDx/fcd2c92f52584cf92d48fe864b4d173d/Top100_TerminalB_AJ_3.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouetted travelers at an airport Skylink station with escalators, large windows, and strong backlighting creating dramatic shadows.
+- Keywords: natural, hard, light glare, audience perspective, rule of third, framed image, transparent, bright, textured, monotone, two tone, grayscale, architectural, candid, street, photorealism, silhouette, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/QQfx8yae7WR0UTChtGEWz/56e78a016e13ddc1c7c4a24616c1f9f5/Terminal_A_Interior_001.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A busy airport terminal with a digital A33 gate sign, Kiehl's store, and travelers in motion, captured with long exposure.
+- Keywords: bright, soft, light on subject, corner shot, audience perspective, centered composition, blurred, textured, pattern, bright colors, analogous colors, two tone, architectural, interior, candid, photorealism, text heavy, graphic design, motion blur, multiple focal points, wide angle shot, long exposure, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/7m57yPlMKf7tuTTTr9BSzK/6bee3a223283931cc1adf64035cf40a1/General_Aviation_Freightwaves_12.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle rear view of a commercial airplane on a runway, centered with yellow and blue lines, under a cloudy sky.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, point of view shot, solid, textured, blurred, monotone, two tone, analogous colors, action, sky, landscape, photorealism, incomplete art, symmetric, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/m2p70vmwc019/5efO2s3ZBUwxv4jAvBsvxo/d81d9b9d05b463eee319ec7e2bb87d25/Skylink_Station_004.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man ascends an escalator in a bright, modern airport terminal with white structural beams and blue signage.
+- Keywords: bright, natural, soft, centered composition, point of view shot, vertical composition, transparent, textured, monotone, two tone, grayscale, architectural, interior, candid, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

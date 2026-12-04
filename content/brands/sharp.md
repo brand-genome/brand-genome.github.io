@@ -76,6 +76,90 @@ visual_term_image_urls: {}
 - [https://global.sharp](https://global.sharp)
 - [https://corporate.jp.sharp](https://corporate.jp.sharp)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_fit,f_auto,q_auto:good,w_200,h_200/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/d5af7cf6-8fa8-11f0-82d7-760d01dec318.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern bedroom with a smart TV displaying streaming apps, surrounded by books, plants, and decor in a well-lit, minimalist setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, high angle photo, textured, solid, light, monotone, pastel colors, analogous colors, interior, product, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_fit,f_auto,q_auto:good,w_200,h_200/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/7037151a-88b8-11f0-8dbe-ca31fba11f64.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern living room with a large TV displaying streaming apps, surrounded by neutral-toned furniture and natural light.
+- Keywords: natural, bright, soft, centered composition, audience perspective, corner shot, textured, wood, solid, monotone, pastel colors, analogous colors, interior, product, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_auto,f_auto,q_auto:good,w_980/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/a3e88636-f471-11ef-a790-82fa80d908c9.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technical diagram of a 55-inch Sharp TV showing dimensions from front and side views with measurement labels.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, grayscale, two tone, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_auto,f_auto,q_auto:good,w_980/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/037811f4-6965-11ef-b766-3654452754e1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 55-inch Sharp TV with dimensions shown, featuring a vibrant abstract screen display and a sleek stand, presented in a clean product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, light, bright colors, complementary colors, sunset colors, product, staged, still-life, graphic design, wave pattern, text heavy, fully focused subject, isolated focal point, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_fit,f_auto,q_auto:good,w_200,h_200/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/497fe912-34b5-11f0-9338-0253b784d645.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern living room with a large TV displaying a streaming interface, set against a bright, minimalist interior with natural light.
+- Keywords: natural, bright, soft, audience perspective, centered composition, rule of third, solid, light, blurred, monotone, bright colors, analogous colors, interior, product, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_fit,f_auto,q_auto:good,w_200,h_200/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/95012056-474d-11ee-9f60-5ec19be99876.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern minimalist living room with large windows, dark furniture, and a TV displaying a streaming interface.
+- Keywords: natural, soft, moderate, corner shot, centered composition, audience perspective, textured, solid, dark, monotone, analogous colors, interior, architectural, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_fit,f_auto,q_auto:good,w_200,h_200/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/45635c4e-6ded-11f0-b4bb-ee43dc8d0364.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern living room with a large TV displaying a seagull in flight over a blurred blue sky, surrounded by plants and wooden decor.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, corner shot, textured, wood, solid, aquatic colors, complementary colors, bright colors, interior, product, staged, photorealism, wave pattern, graphic design, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, motion blur
+
+#### Image 8
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_fit,f_auto,q_auto:good,w_200,h_200/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/09e792f0-8d66-11f0-b32d-de64007b27e8.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern bedroom with a TV displaying a streaming interface, surrounded by decor and a bed in the foreground.
+- Keywords: bright, natural, soft, centered composition, audience perspective, low angle photo, solid, textured, wood, monotone, analogous colors, pastel colors, interior, product, staged, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_fit,f_auto,q_auto:good,w_200,h_200/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/f3425578-1f68-11f0-928a-4eb769d160b3.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern living room with a smart TV displaying streaming apps, flanked by a lamp and plant on a white console.
+- Keywords: bright, soft, natural, centered composition, audience perspective, corner shot, solid, light, textured, monotone, bright colors, analogous colors, interior, product, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, artificial shadow, negative space, symmetric
+
+#### Image 10
+
+<img src="https://res.cloudinary.com/dnpkvlbae/image/fetch/c_auto,f_auto,q_auto:good,w_980/https://s3.infra.brandquad.io/accounts-media/SHRP/DAM/origin/371b675e-f895-11ee-80d1-26f7aaf9a3bd.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek TV displaying vibrant, flowing wave patterns in bright, complementary colors against a dark background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, solid, dark, gradient, bright colors, complementary colors, galaxy colors, product, abstract, still-life, graphic design, wave pattern, illustration, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
 ## Additional Properties
 
 | Property | Value |

@@ -268,6 +268,74 @@ visual_term_image_urls: {}
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i0.wp.com/sac.usal.es/wp-content/uploads/2018/04/usal_sac_musica_antigua_161213_coro_usal_45.jpg?resize=400%2C300&ssl=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A choir performs on stage, holding black folders, dressed in white and maroon robes, with a wooden background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, wood, textured, blurred, two tone, analogous colors, bright colors, group, live stage, candid, photorealism, text heavy, incomplete art, partly focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://i0.wp.com/sci.usal.es/wp-content/uploads/2026/03/IIJornadaTransAcles2026-1-e1773838669115.png?fit=768%2C466&ssl=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract illustration of connected laptops and buildings, symbolizing digital networks and urban connectivity.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, high angle photo, gradient, pattern, bright colors, complementary colors, sunset colors, abstract, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://i0.wp.com/sac.usal.es/wp-content/uploads/2020/11/usal_sac_musica_tuna_universitaria_imagen_6.jpg?resize=400%2C300&ssl=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven people in red and black medieval-style costumes pose in front of Mont Saint-Michel under bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, bright colors, analogous colors, two tone, group, portrait, amateur, photorealism, vintage, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://i0.wp.com/sci.usal.es/wp-content/uploads/2025/05/Poster-OTE-Junio-Julio-2026-e1777369106532.png?fit=768%2C719&ssl=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Oxford English exams at Universidad de Salamanca, featuring red and white design with text-heavy layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, two tone, bright colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://i0.wp.com/sac.usal.es/wp-content/uploads/2020/11/usal_sac_musica_tuna_femenina_IMG-20190410-WA0008.jpg?resize=400%2C300&ssl=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of women in matching red and black outfits pose with guitars on a grassy lawn under trees, with flags in the background.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, textured, blurred, bright, analogous colors, bright colors, autumnal colors, group, staged, portrait, photorealism, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://i0.wp.com/sci.usal.es/wp-content/uploads/2025/05/foto-examen-e1761208163905.png?fit=768%2C768&ssl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students seated at desks in a bright, spacious classroom with arched windows and white walls, focused on writing.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, audience perspective, solid, light, textured, monotone, pastel colors, bright colors, interior, group, candid, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://i0.wp.com/sac.usal.es/wp-content/uploads/2018/04/usal_sac_musica_161218_big_band_04.jpg?resize=400%2C300&ssl=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live jazz ensemble performs on stage, with saxophonists and percussionists illuminated under dim, focused lighting.
+- Keywords: dark, light on subject, soft, low angle photo, audience perspective, corner shot, blurred, textured, monotone, analogous colors, live stage, group, candid, photorealism, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://i0.wp.com/sci.usal.es/wp-content/uploads/2025/07/Cursos-Senior-Recto-apaisada.png?fit=300%2C169&ssl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling older women in a classroom setting, with text overlay promoting annual 120-hour courses.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, wood, light, bright colors, pastel colors, analogous colors, candid, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

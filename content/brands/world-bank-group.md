@@ -84,6 +84,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.vsemirnyjbank.org/ext/ru/media_182258f49d87f561df157ec8448f33ed55fa93cbb.png?width=750&format=png&optimize=medium" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white background with no visible subjects or text, appearing blank and uniform.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/BvaAktRcVT/screenshot-2025-07-01-230932-thumbnail.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals stands outside Türkiye İş Bankası, with one woman pointing, under bright daylight.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, solid, textured, bright colors, complementary colors, analogous colors, group, candid, portrait, photorealism, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/xqJ8FQ6Kdo/screenshot-2025-10-02-182124-thumbnail.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a cityscape at sunset with a river, tall buildings, and boats, bathed in warm golden light.
+- Keywords: natural, soft, colored, bird eye view, high angle photo, panorama view, blurred, gradient, textured, sunset colors, bright colors, analogous colors, architectural, landscape, cityscape, photorealism, vintage, graphic design, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, vanishing point
+
+#### Image 4
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/JVj2zYEwzE/weaving-the-future-cover-story-1400-x-600-px-2-thumbnail.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in an orange apron smiles while using her phone at a market stall with fruits and vegetables in the background.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, textured, wood, solid, bright colors, complementary colors, two tone, candid, portrait, street, photorealism, vintage, incomplete art, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/zwKwCQOEGI/data-driven-trendlines-for-smarter-investing-thumbnail-thumbnail.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Pedestrians walk past the World Bank Group building, captured with motion blur against a modern concrete facade.
+- Keywords: natural, moderate, soft, centered composition, low angle photo, audience perspective, textured, solid, light, monotone, grayscale, two tone, architectural, street, candid, typography, text heavy, photorealism, motion blur, partly focused subject, multiple focal points, motion capture, negative space, long exposure
+
+#### Image 6
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/BvaAktRcVT/pizzacouple-2560x1649-thumbnail.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman pose in front of a colorful mural featuring wings and feathers with 'Ciao Ciao Pizza' text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, bright colors, complementary colors, sunset colors, portrait, group, staged, illustration, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/xqJ8FQ6Kdo/ifc_jordan_wind_farm_final_edit_008-4096x2731-thumbnail.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands in a desert under a clear blue sky, looking up at wind turbines in the distance.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, horizontal composition, solid, textured, gradient, monotone, analogous colors, bright colors, landscape, portrait, candid, photorealism, staged, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/JVj2zYEwzE/weaving-the-future-cover-story-1400-x-600-px-3-thumbnail.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling farmer in a field with a green tractor under bright daylight, wearing a hat and sunglasses.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, blurred, light, bright colors, analogous colors, complementary colors, portrait, candid, landscape, photorealism, staged, vintage, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/zwKwCQOEGI/7165383694_83a3006d51_k-thumbnail-thumbnail.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female construction engineer in a white hard hat holds blueprints at a building site with exposed concrete and a crane in the background.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, low angle photo, textured, blurred, dark, monotone, two tone, grayscale, portrait, architectural, staged, photorealism, incomplete art, illustration, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/xqJ8FQ6Kdo/warehouse-wideifc04868-2200x1467-thumbnail.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Workers in orange uniforms load goods onto a yellow forklift in a large warehouse with high shelves and organized inventory.
+- Keywords: bright, light on subject, natural, rule of third, centered composition, audience perspective, textured, solid, dark, bright colors, complementary colors, analogous colors, candid, action, interior, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

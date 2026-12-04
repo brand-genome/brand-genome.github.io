@@ -308,3 +308,87 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://framerusercontent.com/images/eq0aLPhOMwoW0HDEPhJzIMAzr4.png?width=1500&height=640" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract wave pattern in monotone lines on a white background, forming a corner design with concentric curves.
+- Keywords: bright, soft, light on subject, corner shot, vertical composition, centered composition, solid, transparent, light, monotone, grayscale, two tone, abstract, graphic design, still-life, wave pattern, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://framerusercontent.com/images/ud2y5puRurwKklfSrvzxyyoWVws.jpg?width=1536&height=2048" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green gradient background with metallic green streamers floating around the edges, creating a festive, abstract frame.
+- Keywords: bright, soft, colored, centered composition, vertical composition, framed image, gradient, solid, background as frame, monotone, analogous colors, bright colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, multiple focal points, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 3
+
+<img src="https://framerusercontent.com/images/k5k0Cokuhn2wVQsWiVjIp4xjp0Q.png?width=1489&height=1201" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of colorful plastic keys arranged in a cluster against a white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, vertical composition, solid, transparent, bright colors, pastel colors, analogous colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, cut-out
+
+#### Image 4
+
+<img src="https://framerusercontent.com/images/WZ4GHRm2vHzm8NCTuGhJ60VnE.png?width=1024&height=1024" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, colorful illustration of dollar coins arranged in a flower-like pattern with a transparent background.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, vertical composition, transparent, solid, bright colors, pastel colors, galaxy colors, still-life, product, abstract, illustration, graphic design, typography, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, cut-out
+
+#### Image 5
+
+<img src="https://framerusercontent.com/images/WYvoa5EmKDWSK8nKSccZNGfZEg.jpg?width=578&height=437" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D-rendered safe with percentage coins, symbolizing financial security or interest rates, set against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, altered perspective, corner shot, solid, dark, two tone, monotone, analogous colors, product, still-life, staged, graphic design, illustration, photorealism, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://framerusercontent.com/images/dj86tFd4Bb1h082d3wzltcQOYc.webp?width=1656&height=1561" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for a $30K giveaway featuring prizes like a bicycle, TV, watch, and gift cards arranged around a treasure chest.
+- Keywords: bright, studio, light on subject, centered composition, altered perspective, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://framerusercontent.com/images/zY8l0XnYNNF1xuUj7jTOqt9p6Y.png?width=2528&height=349" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful circular objects with central holes arranged diagonally on a white background, resembling washers or decorative elements.
+- Keywords: bright, soft, light on subject, corner shot, high angle photo, centered composition, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, abstract, graphic design, illustration, incomplete art, fully focused subject, close up shot, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://framerusercontent.com/images/e4PvGUcxVtdVz2Ija2dMCbJBpA.png?width=4096&height=4096" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular yellow and black badge with text stating 'Trusted by over 65,000 members and growing' with five stars.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, transparent, two tone, bright colors, high contrast, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, cut-out
+
+#### Image 9
+
+<img src="https://framerusercontent.com/images/gRs2aUUw4vijPnGu9rMpQYh3iEo.png?width=600&height=557" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for a $30K giveaway featuring prizes like a bicycle, travel voucher, and cash, arranged around a treasure chest.
+- Keywords: bright, studio, light on subject, centered composition, altered perspective, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://framerusercontent.com/images/9BqYZ9aKGAlL0yUBmEL980debY.png?width=500&height=500" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A burlap money bag with a dollar sign, tied at the top, isolated on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space

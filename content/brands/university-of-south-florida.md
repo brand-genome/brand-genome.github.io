@@ -72,6 +72,74 @@ visual_term_image_urls: {}
 - [https://gousfbulls.com](https://gousfbulls.com)
 - [http://www.usf.edu](http://www.usf.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img.cdn4dd.com/p/fit=cover,width=1200,height=1200,format=auto,quality=90/media/photosV2/e9f36f92-6592-4c7a-869e-617d34195c33-retina-large.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a fresh chicken salad sandwich with tomatoes and green onions on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/Ukhuob7cYlQ/hqdefault.jpg?sqp=-oaymwE9CPYBEIoBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYRCBOKGUwDw==&rs=AOn4CLCxNkYDuHK5DcaKumcYm905k0Quvg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with short blonde hair sits in a beige chair, speaking into a microphone in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, solid, blurred, light, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, vintage, incomplete art, mid shot, fully focused subject, shallow depth of field, asymmetry, low contrast, negative space
+
+#### Image 3
+
+<img src="https://img.cdn4dd.com/p/fit=cover,width=1200,height=1200,format=auto,quality=90/media/photosV2/7fe2d271-6219-493b-be18-85fcf5108004-retina-large.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a sandwich with ham, lettuce, and tomato on a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 4
+
+<img src="https://i.ytimg.com/vi/QkzcQ8ScBLY/hqdefault.jpg?sqp=-oaymwE9CPYBEIoBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYZSBaKFMwDw==&rs=AOn4CLB6FG8ypUAxQAbPf4p3PDYQ8udK5w" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with short blonde hair sits in a beige chair, speaking into a microphone in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, solid, blurred, light, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, vintage, incomplete art, mid shot, fully focused subject, shallow depth of field, asymmetry, low contrast, negative space
+
+#### Image 5
+
+<img src="https://img.cdn4dd.com/p/fit=cover,width=1200,height=1200,format=auto,quality=90/media/photosV2/57868c9f-fad7-4ab1-98c6-a7ef0e691af6-retina-large.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a fresh submarine sandwich with lettuce, tomatoes, and meat on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://i.ytimg.com/vi/9_ADyoFDr5U/hqdefault.jpg?sqp=-oaymwE9CPYBEIoBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYZSBaKEowDw==&rs=AOn4CLC_CsBVPQySWqQoQi0_UjECUZaeag" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with short blonde hair sits in a beige chair, speaking into a microphone in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, solid, blurred, light, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, vintage, incomplete art, mid shot, fully focused subject, shallow depth of field, asymmetry, low contrast, negative space
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi/nYf-mVGKIwg/hqdefault.jpg?sqp=-oaymwE9CPYBEIoBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYHyBXKH8wDw==&rs=AOn4CLDgIlPbZZORvWfo2NU4SWlrlpvAUA" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with short blonde hair sits in a beige chair, speaking into a microphone in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, solid, blurred, light, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, vintage, incomplete art, mid shot, fully focused subject, shallow depth of field, asymmetry, low contrast, negative space
+
+#### Image 8
+
+<img src="https://img.cdn4dd.com/p/fit=contain,width=1200,height=76,format=auto,quality=95/media/restaurant/cover_square/63400df8-e262-4b7e-a9ad-472b441a18e0.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, centered logo of Jersey Mike's Subs with red, white, and blue colors in a circular frame.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, two tone, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+
 ## Additional Properties
 
 | Property | Value |

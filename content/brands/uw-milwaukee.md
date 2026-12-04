@@ -78,6 +78,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://apps.uwm.edu/directory/storage/images/locations/vvEYMFeuLGMIJmcAFJhzuI7gSUEdwiUJDW7oLeP5.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle architectural photo of a red brick building with columns, flowerbeds, and clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, textured, solid, bright colors, analogous colors, two tone, architectural, historical, botanical, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://www.wisconsin.edu/about-new/wp-content/uploads/sites/366/2026/01/BritzJohannes_175x250px-e1769723231697.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling older man with glasses, wearing a blue shirt and dark jacket against a plain light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.wisconsin.edu/all-in-wisconsin-new/wp-content/uploads/sites/378/2025/11/STO_alumna.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of four people engaged in conversation indoors, with one woman smiling and others listening attentively in a casual office setting.
+- Keywords: bright, light on subject, soft, point of view shot, audience perspective, rule of third, solid, light, blurred, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.wisconsin.edu/about-new/wp-content/uploads/sites/366/2026/02/dsc-2514-948-1-edited-scaled.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with glasses and a red pendant focuses on her laptop in a softly lit, blurred indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, analogous colors, two tone, dark, portrait, candid, interior, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.wisconsin.edu/education-reports-statistics-new/wp-content/uploads/sites/364/2025/09/chart-column-solid-full.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design of blue vertical bars of varying heights on a white background, resembling a bar chart or abstract pattern.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, aquatic colors, two tone, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.wisconsin.edu/all-in-wisconsin-new/wp-content/uploads/sites/378/2025/10/OSH_nursing-poverty-sim-01-threestudentsnecklaces-1024x675-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students interact at a table during an event, reviewing materials and wearing name tags in a conference-style room.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, solid, blurred, monotone, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, incomplete art, multiple focal points, fully focused subject, mid shot, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.wisconsin.edu/about-new/wp-content/uploads/sites/366/2026/01/AroundCampus_282-e1457625899297-1-e1530035713394-768x506-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of a modern conference center with large glass windows and landscaped grounds under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, solid, textured, bright colors, analogous colors, two tone, architectural, landscape, sky, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://apps.uwm.edu/directory/storage/images/locations/nokUnjZv7SYSSWvvrqQqAmZCmVJ1kEAqdujO2k2h.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A corner view of a historic multi-story building with awnings and storefronts under bright natural light.
+- Keywords: natural, bright, light on subject, corner shot, low angle photo, centered composition, textured, pattern, solid, monotone, analogous colors, bright colors, architectural, street, historical, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.wisconsin.edu/all-in-wisconsin-new/wp-content/uploads/sites/378/2025/11/SUP_TNL-Day-UWS_-52_900x600.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gather around a large silver and yellow semi-truck in a parking lot on an overcast day.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, blurred, solid, two tone, analogous colors, bright colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.wisconsin.edu/about-new/wp-content/uploads/sites/366/2026/02/UWSA-Belong-edited.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling people at an event, with a patterned wall in the background featuring logos and text.
+- Keywords: bright, soft, light on subject, rule of third, audience perspective, centered composition, pattern, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

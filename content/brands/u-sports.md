@@ -190,6 +190,90 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.tsn.ca/resizer/v2/6QCKFQ7NTJAJTAXWVNQOEDOHEE.png?focal=827%2C444&auth=1c05e2cefcd04f8b85fafa94609c5a7656c2a29ee04dfd248824dac5253900e6&width=800&height=450" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blue stylized text logos on an ice rink surface with a goal net in the background.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, textured, solid, light, monotone, two tone, aquatic colors, still-life, abstract, staged, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.tsn.ca/resizer/v2/CXG7PG4RHZNLULYIGSOI6DPX6A.jpg?smart=true&auth=52b16356e5f8a3a208ba1d3d166a8ec11fad8e64604bd268abc3db19c77a51cb&width=1920&height=1080" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golfer in mid-swing wearing a white cap and shirt, captured against a blurred natural background with mountains in the distance.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, vertical composition, blurred, gradient, light, pastel colors, monotone, two tone, action, portrait, sports, photorealism, staged, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://images.tou.tv/v1/ici-tou-tv/taxonomy/perso/827fc0ae-380d-28e7-a3da-4f02f291ef41-44150.png?impolicy=ott&im=Resize%3D400&quality=100" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.tsn.ca/resizer/v2/RFXJ5IR3BFENNF6DM2KOTYNXOQ.jpg?smart=true&auth=0c14b14cf84f1aa18b62b2ae13de93f9011e800a6f287ad28c9095afe78bbcb8&width=800&height=450" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Canadian curler in action during a match at the Milano Cortina Olympics, delivering a stone with focus and precision.
+- Keywords: bright, light on subject, studio, low angle photo, rule of third, centered composition, textured, blurred, solid, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.tsn.ca/resizer/v2/56HKNRKYHAAXQQY2HVPWZBVQLA.jpg?auth=08f2f777fe3f5b771de01b446a980d5eeacd3b66a7737222756ad127e8e92438&smart=true&width=800&height=450" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A commemorative stamp featuring hockey player Bryan Trottier, with a close-up portrait and a background image of him holding the Stanley Cup over the ocean.
+- Keywords: bright, natural, light on subject, centered composition, altered perspective, point of view shot, gradient, blurred, textured, two tone, complementary colors, aquatic colors, portrait, action, staged, graphic design, typography, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, cut-out, asymmetry
+
+#### Image 6
+
+<img src="https://www.tsn.ca/resizer/v2/MU23UBJLZFE2AVCIQQHJOORM4Q.jpg?smart=true&auth=abb4c5bb39496705c5b32955e1c2e11554f43ef4163235ceec95092524356522&width=800&height=450" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female soccer player in a white and blue uniform mid-action, with a blurred red background and partial view of another player.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, solid, blurred, bright colors, two tone, complementary colors, action, candid, sports, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.tsn.ca/resizer/v2/AWJQFYJTCBCP5BHUODKFPPAXZU.jpg?auth=25114a0354f4d4278fb1f39daf07e94f39ed27ac2b3c6f66cf8b4f01bf948231&smart=true&width=800&height=450" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a man with short hair and beard, wearing a red hoodie, against a dark blurred background.
+- Keywords: light on subject, soft, moderate, centered composition, vertical composition, point of view shot, blurred, dark, solid, two tone, analogous colors, monotone, portrait, candid, live stage, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://images.gem.cbc.ca/v1/synps-cbc/season/perso/cbc_madmen_ott_background_v02.jpg?impolicy=ott&im=Resize%3D1920&quality=75" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit and fedora stands sharply in focus amidst a blurred crowd in a vintage, dimly lit interior setting.
+- Keywords: soft, light on subject, natural, centered composition, audience perspective, framed image, blurred, textured, dark, monotone, grayscale, two tone, portrait, staged, historical, vintage, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, motion blur, negative space
+
+#### Image 9
+
+<img src="https://www.tsn.ca/resizer/v2/XMSLML5VGZAKNOD35JAZW4CMO4.jpg?auth=94fc7a3eb01ccf8e435054988c879b98bb271684deb4a86302c5a44d16b32596&width=274" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively crowd at a sports event, featuring a man in an orange jersey and sunglasses, surrounded by fans in team colors.
+- Keywords: bright, natural, light on subject, audience perspective, point of view shot, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.tsn.ca/resizer/v2/IU3264GEAB2TB6RH2MBUJNK4AE.jpg?smart=true&auth=6e6bd2e9583f5b44398a5ee6486c072f608684852b06f8d1217066c20f1c19dc&width=800&height=450" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A law enforcement officer detains a man at an outdoor event under a tent, with bystanders and barriers in the background.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, textured, background as frame, bright colors, analogous colors, complementary colors, street, candid, action, photorealism, live stage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

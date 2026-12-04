@@ -262,6 +262,90 @@ visual_term_image_urls: {}
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.airtrfx.com/media-em/vn/62fa63bb2d31e_Ha_Noi.jpg?height=170&quality=80&fit=crop&format=auto&opt=true" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant red bridge over water at dusk, surrounded by lush greenery and warm lighting, creating a serene landscape scene.
+- Keywords: colored, natural, light on subject, panorama view, centered composition, low angle photo, textured, blurred, dark, autumnal colors, bright colors, complementary colors, landscape, architectural, botanical, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, long exposure, high saturation, high contrast
+
+#### Image 2
+
+<img src="https://assets.airtrfx.com/media-em/vn/homepage-default.jpg?height=170&quality=80&fit=crop&format=auto&opt=true" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Vietnam Airlines airplane in flight over a calm blue ocean, captured from a high angle with clear skies and bright lighting.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, gradient, solid, light, aquatic colors, two tone, bright colors, action, sky, product, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, high saturation, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.vietnamairlines.com/content/dam/vna/vna-assets/global/images/footer/app-download-container-all.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A QR code and two app store download buttons for Google Play and App Store, displayed on a white background.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, grayscale, product, graphic design, still-life, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://assets.airtrfx.com/media-em/vn/62fa63fa62a8d_Hue.jpg?height=170&quality=80&fit=crop&format=auto&opt=true" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a traditional temple surrounded by lush greenery and water lilies, showcasing serene natural and architectural beauty.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, high angle photo, textured, bright colors, analogous colors, aquatic colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.vietnamairlines.com/content/dam/vna/vna-assets/global/images/footer/app-download-container-vi.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A QR code and app store download buttons for Google Play and App Store on a dark background.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, grayscale, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://assets.airtrfx.com/media-em/vn/62fa641d28f87_Da_Nang.jpg?height=170&quality=80&fit=crop&format=auto&opt=true" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden walkway leads toward large stone hand sculptures under a pastel sky at dusk.
+- Keywords: natural, soft, colored, worm eye view, panorama view, altered perspective, gradient, textured, blurred, pastel colors, sunset colors, analogous colors, landscape, architectural, historical, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://assets.airtrfx.com/media-em/vn/62fa6477ced02_Nha_Trang.jpg?height=170&quality=80&fit=crop&format=auto&opt=true" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene sunset over a rocky coastline with smooth water and warm sky hues, captured with long exposure.
+- Keywords: natural, soft, colored, low angle photo, rule of third, corner shot, blurred, gradient, textured, sunset colors, analogous colors, bright colors, landscape, sky, still-life, photorealism, wave pattern, incomplete art, long exposure, motion blur, multiple focal points, neutral density filter, motion capture
+
+#### Image 8
+
+<img src="https://assets.airtrfx.com/media-em/vn/62fa649e19a3d_Phu_Quoc.jpg?height=170&quality=80&fit=crop&format=auto&opt=true" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of three elephants on stilts against a vibrant sunset over calm water.
+- Keywords: natural, soft, colored, centered composition, low angle photo, vertical composition, gradient, bright, textured, sunset colors, analogous colors, bright colors, landscape, sky, staged, photorealism, abstract, incomplete art, fully focused subject, multiple focal points, wide angle shot, silhouette, high contrast, negative space
+
+#### Image 9
+
+<img src="https://assets.airtrfx.com/media-em/vn/62fa63d86c890_Hai_Phong.jpg?height=170&quality=80&fit=crop&format=auto&opt=true" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a turquoise bay surrounded by rocky cliffs with boats anchored in calm waters.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, underwater, amateur, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.vietnamairlines.com/content/dam/vna/vna-assets/global/images/footer/world-travel-awards-mobile.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Golden logo of World Travel Awards featuring a globe, human profile, and hands, with bold text on a clean background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, pastel colors, analogous colors, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

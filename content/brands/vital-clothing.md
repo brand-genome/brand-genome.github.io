@@ -180,3 +180,87 @@ visual_term_image_urls: {}
 - Photography that shows visitor experiences within the context of land are encouraged.
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/unisex-staple-t-shirt-black-front-62813a3d34540_1024x1024.jpg?v=1652636394" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black t-shirt with a vibrant purple triangular graphic featuring a skull and snake, displayed on a hanger against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, bright colors, complementary colors, two tone, product, fashion, still-life, graphic design, illustration, cartoon, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/spod-1058329094-2-1_1024x1024.png?v=1643073213" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black hoodie with white 'VITAL' text, where the 'I' is replaced by a knife, displayed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, monotone, two tone, grayscale, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, artificial shadow, symmetric
+
+#### Image 3
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/unisex-staple-t-shirt-white-front-61c5867f434cc_1024x1024.png?v=1653091473" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white t-shirt with colorful 'FREE YOURSELF.' text printed on the front, displayed flat against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, complementary colors, two tone, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/unisex-fleece-pullover-charcoal-heather-front-61d2ac61ceca8_600x.jpg?v=1641401604" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gray sweatshirt with a colorful 'OPEN YOUR MIND' graphic and a cartoon eye design, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, bright colors, complementary colors, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/unisex-staple-t-shirt-black-front-62794d41e0663_1024x1024.jpg?v=1652116815" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black t-shirt with a white mystical illustration featuring sun, moon, hands, and celestial symbols in a centered, framed design.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, grayscale, monotone, two tone, product, still-life, staged, illustration, graphic design, vintage, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/womens-crop-tee-black-front-62807620eb11e_1024x1024.jpg?v=1652586021" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black crop top with a colorful triangular graphic featuring a snake, skull, and flowers.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, bright colors, complementary colors, aquatic colors, product, fashion, still-life, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/embroidered-champion-packable-jacket-scarlet-front-61db270247aed_medium.png?v=1641752328" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright red hooded jacket with 'VITAL' text on chest, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, monotone, two tone, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/PhotoRoom_20200912_025517_1024x1024.png?v=1599894325" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, colorful t-shirt with a cartoon-style ice cream and candy pattern, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, dark, bright colors, complementary colors, analogous colors, product, fashion, still-life, graphic design, cartoon, illustration, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/womens-crop-tee-black-front-6286f26d5c1b0_1024x1024.jpg?v=1653058906" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black crop top with white triangular graphic featuring a skull, snake, and flowers in a monochrome design.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, grayscale, monotone, two tone, product, fashion, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.vitalclothingofficial.com/cdn/shop/products/unisex-staple-t-shirt-white-front-61c5867f434cc_600x.png?v=1653091473" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white t-shirt with colorful 'FREE YOURSELF.' text, displayed flat against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright colors, two tone, complementary colors, product, still-life, fashion, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, symmetric, negative space

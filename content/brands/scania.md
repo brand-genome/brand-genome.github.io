@@ -88,6 +88,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi_webp/JAA_vKvW100/maxresdefault.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue blazer stands in front of colorful, blurred beverage dispensers outdoors.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi_webp/hrJIq0ghGC8/maxresdefault.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of an orange Scania engine against a dark textured background, showcasing its mechanical components and branding.
+- Keywords: studio, light on subject, soft, centered composition, high angle photo, vertical composition, textured, dark, solid, bright colors, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://i.ytimg.com/vi_webp/sHbVN1cPTRM/maxresdefault.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Scania L-Series truck is displayed in a studio setting with text overlays promoting safety and a 5-star rating.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, two tone, bright colors, product, staged, architectural, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://i.ytimg.com/vi_webp/B2lXWKX0e4c/maxresdefault.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a winding road through a forest with vehicles navigating sharp curves.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, centered composition, textured, pattern, analogous colors, autumnal colors, two tone, landscape, architectural, action, photorealism, wave pattern, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi_webp/7XhR0ihE8Fs/maxresdefault.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men seated in an auditorium, one covering his face, with bold text overlay promoting 'Master the Road with Prodriver, EP-3'.
+- Keywords: soft, natural, light on subject, audience perspective, centered composition, rule of third, textured, wood, blurred, monotone, two tone, analogous colors, candid, portrait, staged, typography, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://i.ytimg.com/vi_webp/4LcUQKGfd-8/maxresdefault.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio-lit, orange and black industrial engine with a fan, hoses, and intricate components, displayed against a gradient background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, gradient, solid, dark, bright colors, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi/HuAiyXLPnv4/sddefault.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaking on stage with a blurred projection screen in the background, illuminated by soft lighting.
+- Keywords: light on subject, soft, moderate, centered composition, audience perspective, vertical composition, blurred, gradient, solid, monotone, analogous colors, dark, live stage, portrait, candid, text heavy, typography, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://i.ytimg.com/vi_webp/xSdOruUHr6c/maxresdefault.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman stands beside a black Scania truck in a bright showroom, holding a tablet and smiling.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, blurred, solid, monotone, two tone, high contrast, product, staged, portrait, photorealism, text heavy, typography, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://i.ytimg.com/vi_webp/Yd1XG2h8xgM/maxresdefault.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An autonomous Scania truck being loaded by a yellow excavator in a large open-pit mine under clear blue skies.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, rule of third, textured, solid, dark, autumnal colors, two tone, bright colors, landscape, action, staged, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 10
+
+<img src="https://i.ytimg.com/vi_webp/pZa_C6jIWm4/maxresdefault.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a river cascading through dense green forest with white rapids and rocky banks.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, textured, dark, analogous colors, aquatic colors, monotone, landscape, action, botanical, photorealism, wave pattern, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

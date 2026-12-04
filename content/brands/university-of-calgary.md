@@ -191,6 +191,90 @@ visual_term_image_urls: {}
 - • The single-colour negative (white, reverse, knocked-out) graphic may be used on other background colours, and is typically reserved for single-colour applications such as newspapers or single-screen t-shirts.
 - Do not skew or distort the graphics. Do not use tints of the colours. Do not place the lock-up or wordmark inside another graphic shape. Do not change the colours of the graphics. Do not pull the graphic apart into separate pieces. Do not recolour as a single-colour graphic except black or white. Do not use any other typefaces to try and recreate the mark. Do not use drop shadows, 3D and other effects. Do not redraw any part of the graphic. Do not add text elements to the graphic. Do not rotate the graphics. Do not remove the sub-text 'at the University of Calgary'.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://discover-ucalgary-ca.cdn.technolutions.net/www/images/workshops.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in red shirts hand out flyers at a university open house event with colorful banners in the background.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, pattern, textured, bright colors, complementary colors, analogous colors, candid, amateur, group, text heavy, graphic design, typography, mid shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://careers.ucalgary.ca/system/production/assets/418216/original/careers-home__category--01.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Nighttime city street scene with University of Calgary building, light trails from traffic, and pedestrians near modern architecture.
+- Keywords: bright, colored, light on subject, corner shot, low angle photo, rule of third, textured, blurred, dark, complementary colors, bright colors, two tone, architectural, street, action, photorealism, text heavy, typography, motion blur, multiple focal points, partly focused subject, long exposure, motion capture, high contrast
+
+#### Image 3
+
+<img src="https://profiles.ucalgary.ca/sites/default/files/styles/ucws_profile_picture/public/2023-01/MK2_8015.jpg?h=2bf52dba&itok=DBGAAMwB" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a beard, glasses, and a black cap stands in a blurred indoor setting, wearing a dark t-shirt, captured in a centered portrait shot.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, dark, monotone, two tone, portrait, staged, amateur, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://discover-ucalgary-ca.cdn.technolutions.net/www/images/Undergraduate/campustours.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students walks through a brightly lit indoor hallway with colorful banners and tiled columns.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, textured, solid, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://careers.ucalgary.ca/system/production/assets/418217/original/careers-home__category--02.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern multi-level health sciences building interior with people walking, bright lighting, and bold pink graphic overlays.
+- Keywords: bright, natural, soft, low angle photo, altered perspective, centered composition, textured, blurred, pattern, bright colors, complementary colors, two tone, architectural, candid, interior, graphic design, wave pattern, text heavy, wide angle shot, motion blur, multiple focal points, motion capture, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://profiles.ucalgary.ca/sites/default/files/styles/ucws_profile_picture/public/2024-11/Reece.jpg?h=ee316831&itok=6pntzC8q" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a branded vest stands with arms crossed in a well-lit indoor space, with blurred background elements suggesting a technical or industrial environment.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, light, monotone, two tone, analogous colors, portrait, staged, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://discover-ucalgary-ca.cdn.technolutions.net/www/images/Undergraduate/discoveryapp-phone-sml.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying the University of Calgary app with a bright yellow header and campus exploration options.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, bright colors, complementary colors, two tone, product, staged, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://careers.ucalgary.ca/system/production/assets/418218/original/careers-home__category--03.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red rock covered in handwritten messages and hearts, set outdoors on a sunny day with a blurred green background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, blurred, textured, bright colors, two tone, analogous colors, candid, street, still-life, text heavy, typography, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://profiles.ucalgary.ca/sites/default/files/styles/ucws_profile_picture/public/2023-01/MK2_8624.jpg?h=a03ebae6&itok=UeWVelHp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man with gray hair wearing a black hoodie, standing with arms crossed against a blurred background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, point of view shot, blurred, textured, dark, monotone, two tone, portrait, staged, professional, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://discover-ucalgary-ca.cdn.technolutions.net/www/images/Undergraduate/TFDLLink_011A0837_F.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blurred figures walk through a modern, bright indoor corridor with large windows and exposed ceiling ducts.
+- Keywords: natural, bright, soft, point of view shot, rule of third, vertical composition, blurred, transparent, textured, monotone, two tone, grayscale, architectural, candid, interior, photorealism, graphic design, incomplete art, motion blur, partly focused subject, multiple focal points, long exposure, motion capture, vanishing point
+
 ## Additional Properties
 
 | Property | Value |

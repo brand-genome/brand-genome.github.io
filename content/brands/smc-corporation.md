@@ -81,6 +81,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/zgs.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of two black electronic devices with blue antennas on a white base, viewed from above against a clean background.
+- Keywords: studio, bright, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, two tone, monotone, bright colors, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/ams-001.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white industrial device with digital displays and connectors, mounted on a bracket, photographed against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/sensors-switch.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two digital pressure gauges with illuminated displays, shown in a clean studio setting against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/macm-004.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a metallic SMC industrial component with a polished top and mounting flanges, set against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, negative space
+
+#### Image 5
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/wireless-expert-report.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized abstract image of a human silhouette overlaid with cityscape and network lines, representing wireless technology in modern production.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, altered perspective, transparent, blurred, gradient, monotone, two tone, aquatic colors, abstract, graphic design, portrait, typography, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/msq-001.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a metallic pneumatic actuator with two ports and a central circular component, set against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/rs2h-001.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a metallic industrial component with a lever mechanism, isolated on a white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/ler-001.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a metallic industrial device with cables and a label, set against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, corner shot, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/mhm-x6400.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a metallic linear actuator with visible text and cables, set against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://static.smc.eu/binaries/content/gallery/smc_global/global-products/jsy-007.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white industrial connector with blue and gray components, photographed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

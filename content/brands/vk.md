@@ -93,6 +93,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://r.mradx.net/cms/4A/E392BB.png?w=1080&q=100" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a light blue shirt stands using a laptop, with a world map in the background, illuminated by soft, directional light.
+- Keywords: soft, light on subject, dark, rule of third, vertical composition, point of view shot, pattern, textured, monotone, analogous colors, portrait, candid, interior, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://r.mradx.net/cms/5a/329659487a973bd89b0e9739211cbe1723ef4b.png?w=3840&q=90" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three characters stand on a balcony overlooking a futuristic city with vibrant fireworks and neon lights under a snowy night sky.
+- Keywords: colored, bright, light on subject, panorama view, centered composition, high angle photo, blurred, textured, bright colors, complementary colors, galaxy colors, landscape, staged, illustration, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://r.mradx.net/cms/ba/b6588174f55e097507efd835a9a91f1a3c2144.png?w=3840&q=90" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displays a live stream with two women, surrounded by floating 3D logos and vibrant blue and pink gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, bright colors, complementary colors, galaxy colors, product, staged, graphic design, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://r.mradx.net/cms/e7/af4378b631e37c57433f07f2035d00ecd6ef9a.png?w=3840&q=100" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D blue megaphone surrounded by labeled prompts in black and blue tags on a light grid background.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, corner shot, solid, transparent, light, two tone, bright colors, analogous colors, abstract, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://r.mradx.net/cms/ae/3fe9a2a6101ef427208be7c1f8361f498c66b9.png?w=3840&q=100" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D blue folder with a pink document inside, surrounded by colorful cubes and pills on a bright blue background.
+- Keywords: bright, studio, light on subject, centered composition, altered perspective, vertical composition, solid, colored, bright colors, complementary colors, two tone, product, still-life, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://r.mradx.net/cms/ad/ab8a16e815742e2226f743f1bc177c3c341d02.png?w=3840&q=90" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-dressed man in a tan coat walks past a store window, checking his phone on a rainy city street.
+- Keywords: natural, moderate, light on subject, rule of third, point of view shot, audience perspective, textured, transparent, blurred, monotone, two tone, analogous colors, street, fashion, candid, photorealism, vintage, incomplete art, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://sun9-9.userapi.com/impg/IuC-nhR-lWo9fQ6EFY5yg9o55r0oO4u_rMKJfA/M_iq095JiRw.jpg?size=270x184&quality=95&crop=0,25,800,544&sign=91c62bade7fdb10c11114ed220e9a4bd&c_uniq_tag=DohsW_4U1QHpaQy2hqPM7SNq7n9UFDxHsam5YwGoX1I" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic with two white user icons on a purple gradient background, centered and symmetrical.
+- Keywords: dark, colored, vignette, centered composition, vertical composition, symmetric, gradient, solid, monotone, analogous colors, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, negative space
+
+#### Image 8
+
+<img src="https://sun9-84.userapi.com/impg/P7OMjXl-uT8Vjyw2FSQo4kw0dHJ2fNF3Fhmwdw/9UV6t1Q1fsE.jpg?quality=96&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360&sign=de80479dc05fe5fd1342cbf1e0f1f259&u=W6K9-Ee_FeOSMGFMMwf2ykQkOOm9i865upriOxt9mTg&cs=100x100" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist cartoon bear face with sunglasses and a stitched eye, set against a light solid background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, grayscale, two tone, abstract, product, graphic design, illustration, cartoon, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://sun9-9.userapi.com/impg/DBaBMtthTj-OOfJb6t3IbLmwntHz_5UWAucKkA/4hqK4bspJO8.jpg?size=368x368&quality=90&sign=addb91d1ce2fb1eed2eeadc3bf657ce3" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A historical monument with a statue and arched gateway, surrounded by greenery under soft natural light.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, vertical composition, textured, blurred, gradient, monotone, analogous colors, pastel colors, architectural, historical, landscape, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 10
+
+<img src="https://sun1-84.userapi.com/impg/VXHH2_6tjSbURvx-WXnWBB7eQwEQ20_dfJUBhQ/wghzkPSfZx0.jpg?size=414x736&quality=95&sign=d74921f11c172201d818a0dbed7c8c5e&type=app" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mobile app advertisement for VK Dating featuring a young man's portrait with gradient background and text overlay.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, framed image, gradient, solid, blurred, bright colors, complementary colors, galaxy colors, portrait, staged, product, graphic design, text heavy, photorealism, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

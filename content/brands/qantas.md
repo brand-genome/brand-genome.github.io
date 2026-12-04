@@ -82,6 +82,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dynamic-media.tacdn.com/media/attractions-splice-spp-674x446/12/31/ac/92.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A herd of bison grazing in a grassy field with a forested hillside and cloudy sky in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, high angle photo, textured, blurred, gradient, analogous colors, bright colors, landscape, candid, wildlife, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/fxj8pp39f3px/3hD1kcl6jsGwurU3cpwpkW/e5b015f31e60fd852176f2bcae39f760/earn-hub-points-calculator__1_.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged interior view of an airplane cabin with passengers, overlaid with graphic icons and text elements.
+- Keywords: bright, soft, light on subject, point of view shot, altered perspective, centered composition, solid, transparent, light, monotone, two tone, bright colors, staged, interior, product, graphic design, photorealism, text heavy, fully focused subject, multiple focal points, isolated focal point, cut-out, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/fxj8pp39f3px/3IobL5M6arTD3NKXjEvPPs/4ab1aaa77cdcac0122c816b767743240/qantas-lounge-couple.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people conversing on a curved sofa in a modern interior with blue gradient carpet, marble tables, and a wooden planter with plants.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, dark, aquatic colors, analogous colors, two tone, interior, staged, architectural, photorealism, wave pattern, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/fxj8pp39f3px/2P7F6yPaVi1D1V7Aq7bJ1G/5bb1711f00a7099ff4a353dda186ed87/Earn_points_tile.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A father holds his daughter while they look at a produce scale in a well-lit grocery store with colorful fruits and vegetables in the background.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, autumnal colors, candid, portrait, interior, photorealism, staged, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/fxj8pp39f3px/28KVz5ltIT08hbRg7KPPwl/7552cee73eec981d25f0692628bf47e0/cq5dam.web.1280.1280.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Qantas airplane flies above a sea of clouds during sunrise, with vibrant sky and soft lighting.
+- Keywords: natural, bright, light on subject, bird eye view, rule of third, high angle photo, gradient, textured, sunset colors, bright colors, analogous colors, landscape, sky, staged, photorealism, illustration, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/fxj8pp39f3px/0Kv1j2HAimCNjcLJISsbE/4d1b606fce6ac0b3ba3f2655d0ce48fc/QLCSM-3509_MM_TAD_Points-Burst-Assets_June-26_Promo_1518x1012_v1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male lion roaring in a golden savanna under a clear blue sky, captured in sharp focus with a blurred background.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, blurred, gradient, textured, autumnal colors, analogous colors, bright colors, wildlife, action, landscape, photorealism, candid, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://dynamic-media.tacdn.com/media/attractions-splice-spp-674x446/12/2e/16/f8.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Eiffel Tower at sunrise with Seine River and boats, framed by green trees under a clear blue sky.
+- Keywords: natural, bright, light on subject, centered composition, framed image, low angle photo, blurred, textured, bright colors, analogous colors, sunset colors, architectural, landscape, historical, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/fxj8pp39f3px/W2jjuBBcdfqHIa4GtW0zA/012037722fc68bc4cef22419440e8b71/points-club.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue blazer sips coffee in an airport lounge, with Points Club logos overlaid and planes visible through the window.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright, analogous colors, bright colors, aquatic colors, staged, portrait, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/fxj8pp39f3px/cgsb8nnWUnRQYgX83ifcI/38892d262b0357a4f4f2df7b346b0e7a/Silver.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist grayscale illustration of a bird in flight against a light gradient background, positioned in the upper left corner.
+- Keywords: soft, moderate, light on subject, corner shot, rule of third, high angle photo, gradient, solid, light, grayscale, monotone, two tone, abstract, still-life, product, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, cut-out
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/fxj8pp39f3px/4di2d60cz0JUgjrd7YcD2H/08ad7274e176ded5ce68f0bf53d88f63/usepointsstaticgrid.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grandfather and granddaughter at an airport terminal, looking at planes through a large window, with the girl pointing excitedly.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, framed image, blurred, transparent, textured, analogous colors, autumnal colors, bright colors, candid, portrait, group, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

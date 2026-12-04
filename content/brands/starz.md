@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://carousels.imgix.net/PROD/blockimgs/1779892741506_listeners-ta.png?fit=clip&auto=format,compress&w=354" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white background with no visible subjects or text, appearing blank and uniform.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://carousels.imgix.net/PROD/blockimgs/1770331377801_TTL_3216812_TTL_Website_Tile_Wall_Refresh_2026.jpg?fit=max&auto=format,compress&w=288" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of character portraits from TV shows, arranged diagonally with dark, blue-toned lighting and overlaid text.
+- Keywords: dark, colored, light on subject, altered perspective, corner shot, point of view shot, gradient, blurred, aquatic colors, monotone, portrait, staged, abstract, graphic design, text heavy, photorealism, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, vignette
+
+#### Image 3
+
+<img src="https://carousels.imgix.net/PROD/blockimgs/1770331377801_TTL_3216812_TTL_Website_Tile_Wall_Refresh_2026.jpg?fit=max&auto=format,compress&w=355" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of character portraits from TV shows, arranged diagonally with a dark blue gradient background and overlaid text.
+- Keywords: dark, colored, light on subject, altered perspective, corner shot, audience perspective, gradient, blurred, aquatic colors, monotone, portrait, staged, abstract, graphic design, text heavy, photorealism, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://imgstarz.imgix.net/top10/v3/prod/shadow-1.png?fit=max&auto=format,compress&w=290&h=360" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized number '1' in teal with a soft shadow on a white background, designed with graphic typography.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, aquatic colors, two tone, abstract, product, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+
+#### Image 5
+
+<img src="https://carousels.imgix.net/PROD/blockimgs/1779895456914_boynextdoor-ta.png?fit=clip&auto=format,compress&w=354" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A faint, white-on-white typographic design with the letters 'N' and 'R' visible, appearing as a minimalist, high-key graphic.
+- Keywords: bright, light glare, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, monotone, grayscale, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, low contrast, low saturation, negative space
+
+#### Image 6
+
+<img src="https://carousels.imgix.net/PROD/blockimgs/1766087289059_div1-oos.jpg?fit=max&auto=format,compress&w=448" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, neon-lit promotional image featuring a man in a stylish outfit with bold text 'Down in the Valley' and a glowing background.
+- Keywords: colored, bright, light on subject, centered composition, altered perspective, low angle photo, blurred, gradient, textured, bright colors, complementary colors, sunset colors, staged, portrait, fashion, typography, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, silhouette
+
+#### Image 7
+
+<img src="https://carousels.imgix.net/PROD/blockimgs/1779894532520_shelter_ta.png?fit=clip&auto=format,compress&w=354" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://imgstarz.imgix.net/top10/v3/prod/shadow-2.png?fit=max&auto=format,compress&w=290&h=360" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized number '2' in teal with a soft shadow on a white background, featuring clean typography and graphic design elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, monotone, aquatic colors, two tone, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+
+#### Image 9
+
+<img src="https://carousels.imgix.net/PROD/blockimgs/1768951778596_ADS1_KA_OOS_2560x1440.jpg?fit=max&auto=format,compress&w=448" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in period costumes, one in red, one in blue, with a burning piano, promoting 'Amadeus' on Starz.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, blurred, solid, light, bright colors, complementary colors, autumnal colors, staged, historical, portrait, typography, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, motion capture
+
+#### Image 10
+
+<img src="https://carousels.imgix.net/PROD/blockimgs/FTL1_KA_OOS_2560x1440.jpg?fit=max&auto=format,compress&w=448" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A muscular boxer in red trunks holds money in a dimly lit ring, with bold 'FIGHTLAND' text and 'ONLY ON STARZ' overlay.
+- Keywords: dark, hard, light on subject, low angle photo, centered composition, framed image, blurred, solid, two tone, high contrast, staged, action, portrait, text heavy, graphic design, typography, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

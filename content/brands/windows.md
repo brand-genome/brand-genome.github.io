@@ -82,6 +82,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.techcommunity.microsoft.com/assets/Blade/Local_Event_Blade2.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals collaborate at a wooden table with laptops, surrounded by bright windows and modern office decor.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, blurred, transparent, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high saturation
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/oaw3z7v3x0ep/e4Y0Y14bxMplEK5yN2m1S/46399eb713cbee6e1e88125adaa17ab4/Windows-Homepage-Hero-Gaming-Static__2_.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red sports car speeds at night on a highway, illuminated by headlights with motion blur and urban surroundings.
+- Keywords: dark, light on subject, light glare, low angle photo, point of view shot, rule of third, textured, blurred, monotone, two tone, action, street, staged, photorealism, motion capture, incomplete art, motion blur, multiple focal points, partly focused subject, long exposure, high contrast
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/oaw3z7v3x0ep/1vZ4kKIA4eyzpOCPaRYS5G/5a73a0db0ba95369beaee378f7eae82b/Windows-Shop-Collections-Blade-Productivity-2.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying colorful data charts and graphs on a bright, clean background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, pastel colors, complementary colors, product, still-life, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, wide angle shot, symmetric, high saturation, negative space
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/oaw3z7v3x0ep/29zv6SLOLRyi6PSIMsxeiY/d6086585d1fc6f80fd35f0eb434e3f3e/Windows-Shop-Collections-Blade-Performance-1.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying a 3D architectural design with a modern wooden building, surrounded by software interface panels.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, solid, dark, blurred, bright colors, analogous colors, complementary colors, architectural, product, interior, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://cms-assets.xboxservices.com/assets/c4/98/c4982f22-034b-49b5-b7d9-fc2805daf6d2.jpg?n=2408_1_DayOne.jpg&q=90&o=f&w=480&h=270" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of diverse images including racing cars, fantasy art, portraits, and a village scene, showcasing varied lighting, perspectives, and artistic styles.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, blurred, textured, gradient, bright colors, complementary colors, sunset colors, action, portrait, illustration, graphic design, text heavy, motion blur, multiple focal points, partly focused subject, high contrast, motion capture, asymmetry
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/oaw3z7v3x0ep/4Cc2neg0uJz5h0ryvGfcI3/f0ee82f62fc0173d017c833f3f889ecd/Windows-Shop-Video_card-Carousel-Gaming-1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, stylized gaming scene with a controller, headset, and chat bubbles floating on a floating island against a gradient sky.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, point of view shot, gradient, solid, bright colors, complementary colors, pastel colors, staged, product, abstract, graphic design, illustration, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/oaw3z7v3x0ep/b899833CEksraB8CWSOnI/f1d260fdb7b92ab724fcfe0f176d9a67/Windows_Help_Lifestyle_Setup_mobile.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses works on a laptop at a wooden desk in a bright, modern home office setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, light, textured, pastel colors, analogous colors, bright colors, portrait, interior, candid, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high saturation
+
+#### Image 8
+
+<img src="https://news.microsoft.com/source/wp-content/uploads/2026/06/microsoft-imecemobil-pinar-unsal-farmer-1024x576.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman inspects flowering plants in a greenhouse, surrounded by rows of potted shrubs under a translucent roof.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, transparent, bright colors, analogous colors, botanical, candid, portrait, photorealism, staged, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/oaw3z7v3x0ep/2GHeXj4QXGTitCiiT28vXK/3403d3417cd00ddc83871933cf8f32b6/image__1_.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soft, abstract white cloud-like shape on a transparent background with subtle texture and gentle edges.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, panorama view, transparent, solid, light, monotone, grayscale, pastel colors, abstract, still-life, sky, incomplete art, graphic design, fully focused subject, wide angle shot, isolated focal point, negative space, low contrast, asymmetry
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/oaw3z7v3x0ep/1C6pHS9RrGtNtnGGqMqjTH/5a0ae27c0661b6ec755c2999ef835649/Windows-Shop-Collections-Blade-Gaming-3.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a gaming setup with monitor, PC, keyboard, and mouse, displaying vibrant in-game graphics against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, complementary colors, galaxy colors, product, still-life, staged, graphic design, photorealism, illustration, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

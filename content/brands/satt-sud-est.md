@@ -308,3 +308,71 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.satt.fr/wp-content/uploads/2025/10/la-successstory-du-mois-3.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men stand confidently in a bright office setting, featured in a promotional success story graphic with bold text and branding.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, bright colors, complementary colors, analogous colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.satt.fr/wp-content/uploads/2024/04/la-successstory-du-mois-3.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men stand confidently in a bright office setting, featured in a promotional success story graphic with bold text and branding.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, bright colors, complementary colors, analogous colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.satt.fr/wp-content/uploads/2023/10/la-successstory-du-mois-3.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men stand confidently in a bright office setting, featured in a promotional success story graphic with bold text and branding.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, bright colors, complementary colors, analogous colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.satt.fr/wp-content/uploads/2022/02/la-successstory-du-mois-3-min.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men stand in front of a building with text overlay promoting MECWARE as the monthly success story.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, complementary colors, two tone, portrait, group, staged, graphic design, typography, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.satt.fr/wp-content/uploads/2024/09/la-successstory-du-mois-3.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men stand confidently in a bright office setting, featured in a promotional success story graphic with bold text and branding.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, bright colors, complementary colors, analogous colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.satt.fr/wp-content/uploads/2020/10/la-successstory-du-mois-3.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of the Catsalyze team in front of a window and banners, celebrating their success story as a SAYENS-supported startup.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, transparent, blurred, bright colors, complementary colors, galaxy colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.satt.fr/wp-content/uploads/2024/05/la-successstory-du-mois-3.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five professionals pose outdoors in front of a modern glass building, highlighted as a monthly success story by Réseau SATT.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, transparent, blurred, bright colors, complementary colors, galaxy colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.satt.fr/wp-content/uploads/2020/06/la-successstory-du-mois-3.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men stand confidently in a bright office setting, featured in a promotional success story graphic with bold text and branding.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, bright colors, complementary colors, analogous colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric

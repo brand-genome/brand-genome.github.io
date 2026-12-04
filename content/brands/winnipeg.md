@@ -79,6 +79,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://wpl.winnipeg.ca/library/images/backpages/newsandhighlights.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a modern building with exposed wooden ceiling, black beams, and hanging lights, showcasing architectural design.
+- Keywords: natural, bright, soft, high angle photo, centered composition, vertical composition, wood, textured, monotone, analogous colors, bright colors, architectural, interior, still-life, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://wpl.winnipeg.ca/library/images/backpages/homeworkhelp.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young girls studying together at a table, focused on an open book, in a bright, naturally lit indoor setting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, horizontal composition, blurred, solid, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, incomplete art, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://libapps-ca.s3.amazonaws.com/customers/282/images/cardasp.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling young people looking at a laptop together in a bright, casual setting.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, centered composition, blurred, solid, light, pastel colors, bright colors, analogous colors, group, candid, portrait, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://wpl.winnipeg.ca/library/images/backpages/libcatalogue-materials-grid.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of colorful book covers arranged diagonally with a search bar overlay, showcasing diverse titles and designs.
+- Keywords: bright, soft, light on subject, bird eye view, corner shot, altered perspective, pattern, textured, transparent, bright colors, complementary colors, analogous colors, product, still-life, graphic design, text heavy, illustration, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high saturation, negative space
+
+#### Image 5
+
+<img src="https://wpl.winnipeg.ca/library/images/backpages/posters1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright green pushpin with a metallic tip is shown in close-up against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, bright colors, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, incomplete art, close up shot, fully focused subject, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 6
+
+<img src="https://wpl.winnipeg.ca/library/images/backpages/booked.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized graphic with the word 'Booked' in white, distressed font over a layered circular pattern in blue and brown tones.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, altered perspective, pattern, textured, gradient, two tone, analogous colors, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://libapps-ca.s3.amazonaws.com/customers/282/images/cardanc.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a dictionary page highlighting the word 'genealogy' with blurred surrounding text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, solid, grayscale, monotone, two tone, still-life, abstract, product, typography, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://wpl.winnipeg.ca/library/images/backpages/diglib.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of seven people standing in a line, each holding a tablet or smartphone, against a white brick wall background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, textured, solid, bright colors, complementary colors, analogous colors, group, staged, portrait, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://wpl.winnipeg.ca/library/images/backpages/emailnews.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman uses her smartphone with floating email icons, set against a softly blurred background.
+- Keywords: soft, light on subject, bright, point of view shot, rule of third, centered composition, blurred, transparent, pastel colors, bright colors, analogous colors, candid, portrait, product, graphic design, illustration, photorealism, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://wpl.winnipeg.ca/library/images/backpages/Libraries-Webcard-TSRWP-En.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful text reading 'Talk Sing Read Write Play' arranged in two lines on a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

@@ -80,6 +80,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://tufts-admissions.s3.amazonaws.com/files/dogwood/posts/140402-13847-excollege269.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students sits in a circle in a classroom, engaged in discussion with laptops and notebooks.
+- Keywords: natural, bright, soft, high angle photo, bird eye view, audience perspective, solid, light, textured, analogous colors, pastel colors, bright colors, candid, group, amateur, photorealism, text heavy, illustration, wide angle shot, fully focused subject, multiple focal points, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://tufts-admissions.s3.amazonaws.com/files/dogwood/posts/140402-13847-excollege345-2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women laughing and discussing in a classroom setting, seated at desks with notebooks and pens.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, solid, blurred, light, analogous colors, bright colors, two tone, candid, group, amateur, photorealism, incomplete art, graphic design, fully focused subject, mid shot, multiple focal points, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://tufts-admissions.s3.amazonaws.com/files/pages/jacob-food.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up overhead shot of a plate with macaroni and cheese and a kale salad with radishes and quinoa.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, dark, textured, bright colors, complementary colors, analogous colors, still-life, product, food, photorealism, staged, illustration, close up shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://tufts-admissions.s3.amazonaws.com/files/dogwood/posts/180411-4968-baxter154.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people in a modern lab with a red robotic arm, laptop, and equipment, under natural light from large windows.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, staged, portrait, interior, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://tufts-admissions.s3.amazonaws.com/files/modules/wide-xsml_2019-new-image-anthrotree.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people sit under a tree in a rural setting with hills in the background, one with a camera, surrounded by chairs and equipment.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, gradient, analogous colors, autumnal colors, candid, landscape, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://embed-ssl.wistia.com/deliveries/48793a2700c97150d38f5fe0d2d60fc3.webp?image_crop_resized=960x540" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a cap examines a device while a man in headphones gestures in the background near a window.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, solid, light, monotone, two tone, dark, candid, amateur, portrait, photorealism, incomplete art, asymmetry, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://tufts-admissions.s3.amazonaws.com/files/dogwood/posts/160130-1186-maker001-2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand interacting with colorful electronic components and cables on a wooden table, with boxes and tools in the background.
+- Keywords: bright, soft, light on subject, high angle photo, rule of third, point of view shot, textured, wood, light, bright colors, complementary colors, analogous colors, still-life, product, candid, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://tufts-admissions.s3.amazonaws.com/files/pages/180425-4483-springstock105.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of students working at tables in a modern study space with laptops and backpacks.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, altered perspective, textured, wood, solid, monotone, bright colors, analogous colors, candid, interior, architectural, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://tufts-admissions.s3.amazonaws.com/files/dogwood/posts/screenshot-2019-09-02-18-13-45.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snow-covered campus with bare trees framing a red brick Gothic-style building under a clear blue sky.
+- Keywords: bright, natural, light on subject, framed image, centered composition, rule of third, textured, background as frame, bright colors, complementary colors, analogous colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://embed-ssl.wistia.com/deliveries/95efe5698b1a876614f30e44fc45e9e3.webp?image_crop_resized=1280x720" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab wearing glasses and gloves examines a device up close, with a blurred background of lab equipment.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, framed image, blurred, solid, light, bright colors, analogous colors, two tone, portrait, staged, product, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

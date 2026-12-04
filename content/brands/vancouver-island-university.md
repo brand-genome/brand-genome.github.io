@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://news.viu.ca//sites/default/files/styles/viu_google_schema_square_style/public/images/0042_june8am_2025.JPG?h=622ba2d5&itok=ilJhkijx" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in caps and gowns toss their hats in the air in front of a modern building on a sunny day.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, altered perspective, textured, solid, bright colors, analogous colors, two tone, group, candid, portrait, photorealism, staged, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, motion capture, negative space
+
+#### Image 2
+
+<img src="https://news.viu.ca/sites/default/files/styles/contact_image/public/contact/2023/05/cheryl-warsh1a.jpg?h=6690e2de&itok=YBXiHTTa" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair in a maroon turtleneck and pearl necklace stands with arms crossed against a blurred green background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, green, analogous colors, autumnal colors, two tone, portrait, staged, fashion, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://news.viu.ca//sites/default/files/styles/viu_google_schema_square_style/public/images/Meylin.jpeg?h=887d0ff6&itok=HdLrLLOh" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up selfie of a smiling woman with long brown hair, wearing a light blue top and a beaded necklace with text, against a wooden background.
+- Keywords: natural, soft, light on subject, point of view shot, vertical composition, centered composition, wood, solid, textured, pastel colors, bright colors, analogous colors, selfie, portrait, candid, photorealism, text heavy, typography, close up shot, fully focused subject, shallow depth of field, high saturation, asymmetry
+
+#### Image 4
+
+<img src="https://news.viu.ca//sites/default/files/styles/viu_google_schema_square_style/public/images/EmmaRampanen.png?h=313a5c7e&itok=vynMx3HO" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in blue scrubs holding a card, standing indoors with a blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, analogous colors, bright colors, two tone, portrait, staged, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://news.viu.ca//sites/default/files/styles/viu_google_schema_square_style/public/images/Tlaamin-Marie-Wilson-SocialMedia-2160x1080.png?h=ffdefa77&itok=6JbbElyN" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster with red background, white text, and logos, featuring a partial portrait of a person in the corner.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, solid, pattern, bright colors, two tone, complementary colors, portrait, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://news.viu.ca//sites/default/files/styles/viu_google_schema_square_style/public/fundamentals-of-farming-2.png?h=e75e7434&itok=fgQcX4P_" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pair of hands cradles a small green seedling in dark soil, symbolizing growth and care.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, textured, dark, solid, monotone, analogous colors, botanical, still-life, staged, photorealism, vintage, illustration, close up shot, fully focused subject, isolated focal point, high contrast, low saturation, negative space
+
+#### Image 7
+
+<img src="https://news.viu.ca//sites/default/files/styles/viu_google_schema_square_style/public/images/casey6.jpg?h=476030cb&itok=zYzz-j3H" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with blonde hair and glasses stands with arms crossed in a bright, modern indoor setting with blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, bright, transparent, monotone, two tone, analogous colors, portrait, staged, fashion, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, bokeh effect, negative space, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://news.viu.ca//sites/default/files/styles/viu_google_schema_square_style/public/images/_X0A0997.jpg?h=d3ae8032&itok=5BjfJeS0" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling at a laptop with a microphone on a white table near a bright window.
+- Keywords: natural, bright, soft, centered composition, audience perspective, rule of third, blurred, solid, monotone, pastel colors, bright colors, portrait, group, staged, photorealism, illustration, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://news.viu.ca/sites/default/files/styles/contact_image/public/contact/2023/05/matthew-jamont.jpg?h=350ff607&itok=Bjoz0__H" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a man with glasses leaning against a brick wall in an urban alleyway.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, framed image, textured, blurred, pattern, grayscale, monotone, two tone, portrait, street, candid, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://news.viu.ca//sites/default/files/styles/viu_google_schema_square_style/public/images/IMG_0058.jpeg?h=b6cd823c&itok=ByemWYBE" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit presents in front of a screen displaying impact indicators in a professional setting.
+- Keywords: bright, soft, light on subject, rule of third, vertical composition, audience perspective, solid, light, blurred, monotone, analogous colors, bright colors, portrait, candid, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

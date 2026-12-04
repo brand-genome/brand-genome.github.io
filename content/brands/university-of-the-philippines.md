@@ -70,6 +70,66 @@ visual_term_image_urls: {}
 - [https://www.upm.edu.ph](https://www.upm.edu.ph)
 - [https://our.upou.edu.ph/oas](https://our.upou.edu.ph/oas)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.upm.edu.ph/wp-content/uploads/2023/02/IMG_20210130_003209-Archie-Lawrence-Palima-Geneta.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in traditional attire with embroidered details and a colorful sash, photographed in a well-lit, centered portrait style.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, light, transparent, analogous colors, pastel colors, two tone, portrait, selfie, staged, photorealism, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://camp.upm.edu.ph/wp-content/uploads/slider/cache/8fda25679a7d9ea09c12eb7475849c02/row-1-column-1-scaled.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of photos from the College of Allied Medical Professions showing students, staff, events, and campus life in various indoor and outdoor settings.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, blurred, solid, bright colors, analogous colors, two tone, group, candid, portrait, photorealism, text heavy, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://ttbdo.upm.edu.ph/wp-content/uploads/2020/05/base_banner.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a glass flask in a lab setting, overlaid with a deep red tint and a curved white cutout at the bottom.
+- Keywords: colored, dark, soft, corner shot, point of view shot, centered composition, blurred, solid, monotone, still-life, staged, abstract, graphic design, photorealism, incomplete art, shallow depth of field, partly focused subject, blurred background, high contrast, negative space
+
+#### Image 4
+
+<img src="https://camp.upm.edu.ph/wp-content/uploads/slider/cache/de60712c1db2729f16f45c23ce46b0e7/row-1-column-2-scaled.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of photos showing group activities, campus life, and events at a medical college, featuring students, faculty, and campus buildings.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, blurred, solid, bright colors, analogous colors, complementary colors, group, candid, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://ttbdo.upm.edu.ph/wp-content/uploads/2020/05/banner1_header.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white background with no visible subjects or text, appearing blank and uniform.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://ttbdo.upm.edu.ph/wp-content/uploads/2026/01/TTBDO-Service.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://ttbdo.upm.edu.ph/wp-content/uploads/2023/11/banner-1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of masked individuals in a lecture hall, working on laptops, viewed from a high angle with a geometric frame overlay.
+- Keywords: bright, natural, light on subject, high angle photo, framed image, altered perspective, textured, pattern, background as frame, two tone, analogous colors, bright colors, candid, group, interior, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, cut-out, asymmetry, high contrast
+
 ## Additional Properties
 
 | Property | Value |

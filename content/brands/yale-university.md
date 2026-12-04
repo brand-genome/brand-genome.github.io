@@ -199,6 +199,90 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.yale.edu/sites/default/files/styles/related_links_295x165/public/dsc_2046-cc.jpg?itok=SipcKsk6" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An outdoor concert at the International Festival of Arts & Ideas with a band performing on stage and a large audience seated in front.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, high angle photo, blurred, textured, bright colors, complementary colors, analogous colors, live stage, candid, group, text heavy, graphic design, typography, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, asymmetry
+
+#### Image 2
+
+<img src="https://www.yale.edu/sites/default/files/styles/related_links_compact_295x208/public/juneteenth2023_1.jpg?itok=pZx2_N0n" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized graphic featuring a red and blue split background with a white starburst and a faint cathedral silhouette.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, gradient, textured, two tone, complementary colors, high contrast, architectural, abstract, historical, graphic design, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space
+
+#### Image 3
+
+<img src="https://news.yale.edu/sites/default/files/styles/tease_image/public/2026-05/YN-asuka-koda-truman-sholar.jpg?h=03155992&itok=NwUxZyYj" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with dark hair and a white shirt poses in front of a stone wall with pink tulips and cherry blossoms in soft natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, background as frame, pastel colors, bright colors, analogous colors, portrait, beauty, botanical, photorealism, staged, vintage, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://news.yale.edu/sites/default/files/styles/tease_image/public/2026-06/YN-Naoki-Egami-External-Validity-Conference-2026.jpg?h=03155992&itok=-7hdXPqd" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses presents in front of a projection screen displaying mathematical formulas and text on weighted distance and external validity.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, transparent, bright colors, analogous colors, pastel colors, portrait, live stage, candid, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://news.yale.edu/sites/default/files/styles/horizontal_topper_image/public/2026-06/3x2-2019_12_29_15-23-16_HiRes_17_Landscape.jpg?h=fcf25457&itok=inb0_8kA" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white ink illustration of a city skyline with buildings, trees, and architectural details from a high vantage point.
+- Keywords: bright, natural, soft, bird eye view, panorama view, high angle photo, solid, transparent, light, grayscale, monotone, two tone, architectural, landscape, historical, illustration, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://news.yale.edu/sites/default/files/styles/tease_image/public/2025-04/YNews-Daut-Book.jpg?h=dc89b193&itok=iJhkXxUS" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white blazer holds a book titled 'The First & Last King of Haiti' against a blurred autumnal background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, blurred, bright, gradient, autumnal colors, bright colors, complementary colors, portrait, staged, historical, text heavy, graphic design, typography, shallow depth of field, bokeh effect, isolated focal point, cut-out, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://news.yale.edu/sites/default/files/styles/tease_image/public/2025-10/2025_10_03_18-19-09_DSC00515-YN.jpg?h=03155992&itok=j-LBSJWr" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person enters a rusted metal structure with warm interior light, surrounded by greenery and two onlookers in the background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, textured, blurred, dark, autumnal colors, analogous colors, two tone, architectural, candid, interior, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.yale.edu/sites/default/files/styles/card_295x295/public/yuag-italian-gallery.jpg?itok=MwoLc20I" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A museum gallery with dark walls, wooden floors, and illuminated artworks, including a central display case and a prominent arched painting.
+- Keywords: light on subject, soft, moderate, centered composition, audience perspective, vertical composition, dark, solid, textured, monotone, analogous colors, interior, architectural, still-life, vintage, illustration, historical, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.yale.edu/sites/default/files/styles/related_links_compact_295x208/public/yale_graduate_school_arts_and_sciences-2.jpg?itok=kXFJCblo" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of ornate metalwork on a railing inside a dimly lit historical building with blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, dark, monotone, analogous colors, architectural, interior, still-life, photorealism, vintage, historical, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.yale.edu/sites/default/files/styles/callout_pair_234x132/public/yn-callout-researchlab_1.jpg?itok=_mWjSFJ3" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat examines a tablet, surrounded by lab equipment and bottles, in a well-lit laboratory setting.
+- Keywords: bright, natural, light on subject, rule of third, framed image, audience perspective, blurred, transparent, light, monotone, bright colors, analogous colors, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

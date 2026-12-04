@@ -82,6 +82,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://bssc.uoregon.edu/files/2023/07/Christopher-Minson.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue shirt stands outdoors with a blurred brick background, captured in natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, textured, blurred, dark, monotone, analogous colors, portrait, staged, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/ZbeZsdbcPf8/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBILoOTK2dq7FO2hF9MvmRofuGDhw" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Athlete in green uniform celebrates victory at track event with arms raised, overlaid with bold text announcing collegiate record.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, blurred, gradient, bright colors, complementary colors, analogous colors, action, portrait, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.juicer.io/api/posts/508667013/poster_images.jpg?external_id=DZsm-rgCet4&s=7619012bb61306da6a30e865a069f57f4ded5627" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold white letter 'O' centered on a solid green background, creating a minimalist and graphic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, dark, textured, monotone, two tone, high contrast, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space
+
+#### Image 4
+
+<img src="https://bssc.uoregon.edu/files/2023/07/John-Halliwill-1024x1024.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man with a beard wearing a green polo shirt with 'OREGON' text, against a blurred neutral background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, textured, analogous colors, bright colors, two tone, portrait, staged, professional, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/nM0Mw8QElUU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBR8X3XJpyUJVReILxdsEIdHClcfQ" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Athlete in green uniform celebrates victory at track event with arms raised, overlaid with bold text announcing collegiate record.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, blurred, gradient, bright colors, complementary colors, analogous colors, action, portrait, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 6
+
+<img src="https://www.juicer.io/api/posts/508555700/poster_images.jpg?external_id=DZc9RTxjgSs&s=6a411cc23553deddda29648135c0f0f4d4c00df5" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold white letter 'O' centered on a solid green background, creating a minimalist and graphic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, dark, textured, monotone, two tone, high contrast, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space
+
+#### Image 7
+
+<img src="https://bssc.uoregon.edu/files/2024/08/Professional-Headshot-2020.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a woman with long brown hair, wearing a navy blazer and gold necklace, smiling against a textured white wall.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, solid, light, monotone, analogous colors, bright colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://i.ytimg.com/vi/rAsvooeJ6qk/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCq1O7NZNbhAxGBInWeeLmRUzjkSA" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Athlete in green uniform celebrates victory at track event with arms raised, overlaid with bold text announcing collegiate record.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, blurred, gradient, bright colors, complementary colors, analogous colors, action, portrait, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 9
+
+<img src="https://www.juicer.io/api/posts/508413757/poster_images.jpg?external_id=DZLM3gcn1PZ&s=f67dc6f68b6f682dada86e75abd4c1efd0739b16" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold white letter 'O' centered on a solid green background, creating a minimalist and graphic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, dark, textured, monotone, two tone, high contrast, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space
+
+#### Image 10
+
+<img src="https://i.ytimg.com/vi/XwTU0zP33FA/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAwAxwBH-YvU1Tb36atv_YWm2HEhw" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Athlete in green uniform celebrates victory at track event with arms raised, overlaid with bold text announcing collegiate record.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, blurred, gradient, bright colors, complementary colors, analogous colors, action, portrait, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
 ## Additional Properties
 
 | Property | Value |

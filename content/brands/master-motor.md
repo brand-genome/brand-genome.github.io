@@ -210,3 +210,87 @@ visual_term_image_urls: {}
 - Esta área debe estar libre de cualquier texto o elemento gráfico. Tomándo como referencia al ancho y altura del carácter "R" como valor asignados a "X" y "Y", respectivamente. El espacio de protección equivale a un valor 1X alrededor de toda la Marca MASTER MOTOR.
 - Esta regla se aplica a todas las versiones de la Marca MASTER MOTOR en todos los medios.
 - Manteniendo el criterio referencial del ancho y altura, respectivamente, del carácter "R" como valor asignados a "X" y "Y", el espacio de protección equivale a un valor 1 x alrededor de toda la Marca MASTER MOTOR.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://mmcl.com.pk/wp-content/uploads/slider/cache/58e0aec06e71c2e2eb4d780c5e760924/foton-highlander-slide-2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Miler Highlander Euro-III truck displayed on a blue platform against a gradient blue background with branding text.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, altered perspective, gradient, solid, bright colors, analogous colors, aquatic colors, product, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://mmcl.com.pk/wp-content/uploads/slider/cache/100908d3189136be57be8c17e9bb33a3/View-C2-01-ok.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white commercial van is showcased in a modern architectural space with orange and gray walls and a sky view.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, altered perspective, textured, gradient, background as frame, monotone, two tone, sunset colors, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, artificial shadow, negative space, symmetric
+
+#### Image 3
+
+<img src="https://mmcl.com.pk/wp-content/uploads/slider/cache/837a4e6ca3e2f639262781550bbf2756/AUMAN-430HP.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Foton Auman EST 430HP truck on a road with mountains in the background, captured in a staged, photorealistic product shot.
+- Keywords: natural, light on subject, vignette, low angle photo, centered composition, rule of third, blurred, textured, gradient, monotone, two tone, sunset colors, product, staged, landscape, photorealism, graphic design, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space
+
+#### Image 4
+
+<img src="https://mmcl.com.pk/wp-content/uploads/slider/cache/fdb5950072ac07afd0c086e1cd6bd793/Foton-M400-01-ok.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Foton truck chassis is displayed on a vast, flat asphalt surface under a cloudy sky.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, rule of third, textured, solid, light, monotone, two tone, grayscale, product, staged, landscape, photorealism, incomplete art, fully focused subject, wide angle shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://mmcl.com.pk/wp-content/uploads/slider/cache/d2382e40dc6eade5c45797cf2bda928a/shacman-slide01.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five SHACMAN trucks lined up on a road at sunset, with promotional text announcing their launch in Pakistan.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, panorama view, gradient, blurred, sunset colors, bright colors, analogous colors, product, staged, landscape, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://mmcl.com.pk/wp-content/uploads/slider/cache/788c8851310e928cba7d941d0db6b788/youtong-nova.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black and red Nova bus is parked on a winding mountain road at sunset, with scenic hills and sky in the background.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, rule of third, blurred, textured, gradient, bright colors, sunset colors, complementary colors, product, staged, landscape, photorealism, graphic design, wave pattern, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://mmcl.com.pk/wp-content/uploads/slider/cache/0e65f34251a8ce1a0e0dfe0de0d3cbdb/shacman-banner-rt-240hp1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white L3000 lorry truck is showcased against a blue sky background with text highlighting its features and warranty.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, rule of third, gradient, blurred, bright colors, two tone, complementary colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, cut-out
+
+#### Image 8
+
+<img src="https://mmcl.com.pk/wp-content/uploads/slider/cache/efeaa78a9fa3edf69a2236580c502fb1/page-banner-foton-m290-t.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image of a blue Foton M290-T truck with features and applications highlighted against a grayscale landscape background.
+- Keywords: bright, studio, light on subject, centered composition, low angle photo, altered perspective, blurred, textured, dark, two tone, bright colors, grayscale, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, cut-out, negative space
+
+#### Image 9
+
+<img src="https://mmcl.com.pk/wp-content/uploads/2026/02/foton-highlander-spec.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Pakistan's most fuel-efficient truck, highlighting engine specs, safety features, and contact info.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, high angle photo, gradient, solid, dark, bright colors, two tone, complementary colors, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 10
+
+<img src="https://mmcl.com.pk/wp-content/uploads/slider/cache/239a9f1870118817a95636c9a7214cf9/View-CS2-01-ok.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver commercial van is showcased in a studio-like setting with a minimalist background and clear lighting.
+- Keywords: studio, soft, light on subject, centered composition, corner shot, altered perspective, solid, textured, blurred, monotone, grayscale, two tone, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, negative space, symmetric, high contrast

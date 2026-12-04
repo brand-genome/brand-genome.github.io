@@ -78,6 +78,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://graduate-up-edu.cdn.technolutions.net/images/graduate/images/website-banner.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student walks past a sculpture group under blooming cherry trees in a campus garden, with soft pink blossoms framing the scene.
+- Keywords: natural, soft, moderate, panorama view, framed image, rule of third, blurred, textured, background as frame, pastel colors, analogous colors, bright colors, candid, landscape, botanical, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://admissions-up-edu.cdn.technolutions.net/images/banner-image1-franz-quad.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a university campus with green lawns, blooming cherry trees, brick buildings, and a bell tower under bright sunlight.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, high angle photo, textured, pattern, bright colors, analogous colors, complementary colors, landscape, architectural, botanical, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://admissions-up-edu.cdn.technolutions.net/www/images/visit/BK_Campus_Spring28MAr24-cropped.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of a university quad with blooming cherry trees, green lawns, and students relaxing under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, bright colors, analogous colors, complementary colors, landscape, architectural, candid, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 4
+
+<img src="https://up.edu/news/images/2026-news-images/2026-grad-adams-brian.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a blazer and blue shirt against a dark textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, textured, solid, dark, monotone, analogous colors, two tone, portrait, staged, professional, photorealism, vintage, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://up.edu/news/images/2026-news-images/evie-gomez.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a field with a colorful hot air balloon in the background under a partly cloudy sky.
+- Keywords: natural, light on subject, bright, centered composition, point of view shot, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://up.edu/news/images/2025-news/2025-12-graduate-gudingantala-thumb.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands in a classroom, addressing students with laptops, near a whiteboard.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, blurred, light, monotone, analogous colors, bright colors, portrait, staged, candid, photorealism, text heavy, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://admissions.up.edu/www/images/visit/visit16.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young women smiling and sitting on concrete steps at an outdoor event, surrounded by a crowd in a casual, candid moment.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, blurred, solid, pastel colors, bright colors, analogous colors, candid, group, street, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://admissions-up-edu.cdn.technolutions.net/www/images/Cropped_073A7259-2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in purple University of Portland gear celebrate outdoors under a brick arch, holding pom-poms, signs, and balloons.
+- Keywords: bright, natural, light on subject, centered composition, framed image, low angle photo, textured, background as frame, solid, bright colors, analogous colors, monotone, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://admissions.up.edu/www/images/visit/visit1.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a historic campus with red brick buildings, green lawns, and tree-lined pathways under bright natural light.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, solid, autumnal colors, bright colors, analogous colors, architectural, landscape, historical, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://up.edu/news/images/2026-news-images/alumna-shilpa-nanja-graduate-school.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up selfie of a smiling woman with dark hair, taken indoors with soft lighting and a blurred background.
+- Keywords: light on subject, soft, moderate, point of view shot, centered composition, vertical composition, blurred, wood, dark, bright colors, analogous colors, high saturation, selfie, portrait, candid, photorealism, incomplete art, amateur, close up shot, shallow depth of field, fully focused subject, asymmetry, low contrast
+
 ## Additional Properties
 
 | Property | Value |

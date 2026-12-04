@@ -262,6 +262,90 @@ visual_term_image_urls: {}
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://live-ua-giving.pantheonsite.io/wp-content/uploads/2024/11/seal_gray-bg.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, grayscale abstract image with pixelated text and a coin in the corner, featuring negative space and soft lighting.
+- Keywords: bright, light glare, soft, corner shot, altered perspective, high angle photo, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, pixelated image, negative space, low contrast
+
+#### Image 2
+
+<img src="https://live-ua-branding.pantheonsite.io/wp-content/uploads/2024/11/UA-Tuska-400X1400DIGITALASB-1024x293.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for the University of Alabama featuring a statue of an elephant against a red and white background with bold text.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, gradient, pattern, textured, two tone, bright colors, complementary colors, staged, landscape, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://ua.edu/wp-content/uploads/downtown-2-e1765482408555-1024x677.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five people crossing a street in a sunny urban area with green trees and storefronts in the background.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, blurred, bright colors, analogous colors, complementary colors, candid, street, group, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://live-ua-branding.pantheonsite.io/wp-content/uploads/2024/11/Page16_Presidential-Seal-1024x991.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four circular seals of The University of Alabama in black, red, gray, and gold, each featuring a classical figure and the year 1831.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, grayscale, analogous colors, still-life, graphic design, historical, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://live-ua-branding.pantheonsite.io/wp-content/uploads/2024/11/elephant-hr-right.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist design with a red elephant illustration on the right side of a horizontal red line against a white background.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, horizontal composition, solid, transparent, light, monotone, two tone, bright colors, graphic design, still-life, abstract, illustration, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://ua.edu/wp-content/uploads/admissions-apply.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab wearing safety goggles and gloves works with glassware and equipment, focused on her task.
+- Keywords: moderate, light on subject, soft, rule of third, vertical composition, point of view shot, blurred, dark, textured, monotone, analogous colors, candid, portrait, action, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space
+
+#### Image 7
+
+<img src="https://ua.edu/wp-content/uploads/2024/04/card-transfer.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students study together on a leaf-covered lawn under a tree on a sunny autumn day.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, textured, blurred, autumnal colors, bright colors, analogous colors, candid, group, amateur, photorealism, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://live-ua-branding.pantheonsite.io/wp-content/uploads/2024/11/brandbar-3-1024x35-1.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solid maroon banner with white text displaying 'THE UNIVERSITY OF ALABAMA' and 'myBama' on the right.
+- Keywords: moderate, colored, light on subject, centered composition, vertical composition, high angle photo, solid, dark, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://live-ua-branding.pantheonsite.io/wp-content/uploads/2024/11/1711095_MW_0005_campus_stock-800x450-1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall brick tower stands against a clear blue sky, framed by autumn-colored tree branches in the foreground.
+- Keywords: natural, bright, light on subject, framed image, rule of third, vertical composition, blurred, solid, autumnal colors, bright colors, analogous colors, architectural, landscape, botanical, photorealism, incomplete art, asymmetry, shallow depth of field, bokeh effect, partly focused subject, negative space, high contrast
+
+#### Image 10
+
+<img src="https://live-ua-branding.pantheonsite.io/wp-content/uploads/2024/11/Dartlet-ColorsYellow.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five yellow circles with white text arranged horizontally on a white background, displaying words like 'ADVANCED', 'LEADING-EDGE', 'FORWARD-THINKING', 'TRANSFORMATIVE', and 'INTELLIGENT'.
+- Keywords: bright, light on subject, colored, centered composition, horizontal composition, symmetric, solid, transparent, bright colors, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
 ## Additional Properties
 
 | Property | Value |

@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.stevens.edu/mviowpldu823/2hRJyAkQqMmPv2EVK1jfDD/1ff4f4e83de6f3c52de1e8ddc1ac3206/20230413_STEVENS-314__1_.jpg?w=2400&h=1350&f=bottom&q=75&fit=fill" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students walk along a tree-lined campus path in spring, surrounded by blooming pink magnolias and banners.
+- Keywords: natural, bright, light on subject, centered composition, framed image, audience perspective, blurred, textured, background as frame, bright colors, pastel colors, complementary colors, street, candid, botanical, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, vanishing point, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://images.stevens.edu/mviowpldu823/40xvAlW7HUUbJ5O4UcbpiR/e8ee65423ccbe65e4aeffe186b219903/03-GRAD_MAIN-20230413_STEVENS-263-SQUARE.jpg?w=2400&f=center&q=75&fit=fill" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in silhouette sits by a window, gazing at a city skyline with a tall skyscraper in the background.
+- Keywords: natural, dark, soft, rule of third, vertical composition, framed image, blurred, transparent, bright, monotone, grayscale, two tone, portrait, candid, interior, photorealism, silhouette, incomplete art, shallow depth of field, partly focused subject, isolated focal point, negative space, high contrast
+
+#### Image 3
+
+<img src="https://images.stevens.edu/mviowpldu823/321b2da4ddc290203827e68d29470933/8676986146a11ce78cc60a3a5a0d2d3a/powerllines2b.jpg?w=2400&h=1350&f=face&q=75&fit=fill" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of electricity pylons against a vibrant sunset sky with warm orange and blue gradients.
+- Keywords: natural, soft, colored, low angle photo, centered composition, vertical composition, gradient, textured, bright, sunset colors, analogous colors, bright colors, landscape, sky, architectural, photorealism, silhouette, symmetric, wide angle shot, multiple focal points, fully focused subject, vanishing point
+
+#### Image 4
+
+<img src="https://images.stevens.edu/mviowpldu823/VQ4lxloG2SbOZSGsjNORY/4bef6ec23caa60f6b62698aadbe1b2f1/Corp-research-302_1349.jpg?w=2400&h=1350&f=center&q=75&fit=fill" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab wearing a mask and gloves uses a pipette, with another researcher working in the background.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, blurred, textured, light, bright colors, analogous colors, monotone, candid, portrait, interior, photorealism, staged, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://images.stevens.edu/mviowpldu823/38X2BMXqqmcjzKp6oRdg9O/a8b75d7692d4a74b250374f021f65f64/tissue_engineering_lab.jpg?w=2400&h=1350&f=faces&q=75&fit=fill" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two scientists in lab coats work closely with equipment in a brightly lit laboratory setting.
+- Keywords: bright, light on subject, colored, rule of third, point of view shot, framed image, blurred, transparent, monotone, bright colors, analogous colors, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://images.stevens.edu/mviowpldu823/67VyzYb8zaEjqvn21BVBMn/aabf8f9033712cafcefcc7c471a8f67a/familysite1.jpeg?w=2400&f=center&q=75&fit=fill" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six people, including students and adults, pose on hay bales with pumpkins and fall decor outside a brick building.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, solid, bright colors, autumnal colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://img.youtube.com/vi/F5lmMiQDR0g/maxresdefault.jpg?w=2400&h=1350&f=center&q=75&fit=fill" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two framed vintage images — a bird's-eye view of Hoboken and a portrait — displayed on a red damask wallpaper background.
+- Keywords: moderate, soft, light on subject, framed image, centered composition, bird eye view, pattern, textured, dark, monotone, two tone, portrait, historical, architectural, vintage, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://images.stevens.edu/mviowpldu823/3achwRzaXsA2DFZ9d3PAws/b0d08c1e71d6d1f5e8bdbc9abdc0edb8/XbandRadar_copy.png?w=2400&h=1350&f=center&q=75&fit=fill" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rooftop view overlooking a city skyline across a river, featuring a white dome with 'FURUNO' text and boats on the water.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, blurred, textured, gradient, monotone, aquatic colors, grayscale, landscape, architectural, sky, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, negative space, low saturation
+
+#### Image 9
+
+<img src="https://images.stevens.edu/mviowpldu823/2qAqGwvbvTVKisvAU0J5JQ/0d40659eff8686582cdf35a09179d4a4/Forever_Ducks_Ambassadors.png?w=2400&h=1350&f=center&q=75&fit=fill" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively crowd celebrates with a mascot and red flags, waving inflatable sticks in a campus parade.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, complementary colors, two tone, candid, group, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://images.stevens.edu/mviowpldu823/1cx5An2oqzPPp7qnSRKJhG/a1f6ca4ef845ec78adeb752401f569b8/2022walk-for-seniors-4101.jpg?w=2400&h=1350&f=center&q=75&fit=fill" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white duck mascot in a red 'Stevens 00' jersey holds red noisemakers, cheering outdoors in front of a modern building.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, two tone, candid, action, amateur, cartoon, photorealism, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

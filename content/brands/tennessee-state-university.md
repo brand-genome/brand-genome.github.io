@@ -71,6 +71,90 @@ visual_term_image_urls: {}
 - [http://www.tsutigers.com](http://www.tsutigers.com)
 - [http://www.tnstate.edu](http://www.tnstate.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/tsutigers.com/images/2026/5/18/Aaron_Bradshaw_Website_.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic announcement of Aaron Bradshaw signing with Tennessee State Tigers, featuring his portrait in a white jersey against a blue textured background with bold text.
+- Keywords: bright, light on subject, hard, centered composition, vertical composition, altered perspective, textured, solid, dark, bright colors, complementary colors, two tone, portrait, action, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, cut-out, asymmetry
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/tsutigers.com/images/2026/5/7/Daniel_Vieira-Tuck.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic announcing Daniel Viera-Tuck's signing to Tennessee State Basketball, featuring him in uniform holding a basketball against a textured blue background with bold text.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, textured, solid, dark, bright colors, complementary colors, two tone, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, cut-out, asymmetry
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/tsutigers.com/images/2026/1/29/2AS06931.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female basketball players jump for a shot during a game in a gym with 'GO BIG BLUE' banners and wooden bleachers.
+- Keywords: bright, light on subject, hard, low angle photo, centered composition, audience perspective, wood, textured, blurred, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/tsutigers.com/images/2026/6/15/JMC.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white candid shot of a man smoking, wearing a jacket with text, in a crowded, dimly lit environment.
+- Keywords: dark, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, grayscale, candid, street, portrait, photorealism, vintage, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/tsutigers.com/images/2026/6/15/JMC.png?width=300&height=168&mode=crop&anchor=topcenter" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white candid shot of a man smoking, wearing a jacket with text, in a crowded, dimly lit environment.
+- Keywords: dark, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, grayscale, candid, street, portrait, photorealism, vintage, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/tsutigers.com/images/2026/5/18/Aaron_Bradshaw_Website_.png?width=300&height=168&mode=crop&anchor=topcenter" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic announcement of Aaron Bradshaw signing with Tennessee State Tigers, featuring his portrait in a white jersey against a blue textured background with bold text.
+- Keywords: bright, light on subject, hard, centered composition, vertical composition, altered perspective, textured, solid, dark, bright colors, complementary colors, two tone, portrait, action, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, cut-out, asymmetry
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi/JxsAkt5x_u4/hqdefault.jpg?sqp=-oaymwE2CPYBEIoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIGUoZTAP&rs=AOn4CLCfM0iMzNbco8a-XEQas2W9zSfMGw" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue background with white and yellow text announcing a Tennessee State University Board of Trustees meeting on May 15, 2026.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, dark, monotone, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://images.squarespace-cdn.com/content/v1/675cec031d1021029a7dc2ab/68e8ef5d-52d8-4401-9aac-05d22311744d/54872766643_e5363a525e_k.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cheerleaders in red and white uniforms perform on stage at the HBCU Pop Out event under bright natural light.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, solid, dark, textured, bright colors, complementary colors, two tone, live stage, group, action, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, asymmetry
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/tsutigers.com/images/2026/5/13/Website_copy.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic announcement of Garrett Shelton signing with Tennessee State Tigers, featuring his portrait in a white jersey against a blue textured background with bold text.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, rule of third, textured, solid, dark, complementary colors, bright colors, two tone, portrait, staged, action, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, cut-out, asymmetry
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/tsutigers.com/images/2025/12/17/game_preview.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Game preview graphic featuring a women's basketball player shooting, with team logos and bold text on a blue background.
+- Keywords: bright, light on subject, hard, audience perspective, centered composition, vertical composition, textured, blurred, wood, bright colors, complementary colors, two tone, action, candid, sports, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

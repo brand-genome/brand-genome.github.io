@@ -79,6 +79,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i0.wp.com/www.transy.edu/1780/wp-content/uploads/sites/14/2024/05/MeetEndowedChairs-Title-02.jpg?resize=350%2C200&ssl=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic featuring three individuals as 2024 Bingham Endowed Chairs with circular portraits on a red patterned background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, pattern, bright colors, two tone, analogous colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, cut-out
+
+#### Image 2
+
+<img src="https://i0.wp.com/www.transy.edu/1780/wp-content/uploads/sites/14/2026/06/commissioners-cup.jpg?resize=350%2C200&ssl=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design promoting the 2025-26 HCAC Commissioner's Cup featuring Transylvania University with split background and bold text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, gradient, textured, pattern, two tone, complementary colors, aquatic colors, graphic design, staged, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://i0.wp.com/www.transy.edu/1780/wp-content/uploads/sites/14/2024/06/transylvania_trustees_feature.jpeg?resize=350%2C200&ssl=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professional headshots of women, one outdoors with blurred greenery, the other against a brick wall, both smiling and well-lit.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, solid, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://apply-transy-edu.cdn.technolutions.net/www/images/visit-video-wallpaper.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman presents in a classroom setting with a laptop and projector screen, surrounded by attendees and furniture.
+- Keywords: moderate, soft, light on subject, audience perspective, point of view shot, centered composition, solid, textured, light, analogous colors, pastel colors, bright colors, candid, interior, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, asymmetry, neutral density filter, high contrast
+
+#### Image 5
+
+<img src="https://i0.wp.com/www.transy.edu/1780/wp-content/uploads/sites/14/2025/01/transylvania_Chaney.jpeg?resize=350%2C200&ssl=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man smiles in front of a red 'Hall of Fame' wall with text and a screen in the background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, textured, bright colors, complementary colors, two tone, portrait, staged, interior, text heavy, typography, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://i0.wp.com/www.transy.edu/1780/wp-content/uploads/sites/14/2019/11/image0.jpeg?resize=350%2C200&ssl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horse and rider mid-jump over a wooden obstacle in a forested equestrian course, with spectators in the background.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, wood, bright colors, analogous colors, action, candid, amateur, photorealism, incomplete art, live stage, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast
+
+#### Image 7
+
+<img src="https://i0.wp.com/www.transy.edu/1780/wp-content/uploads/sites/14/2025/04/2025-Bingham-Endowed-Chairs_Transylvania.png?resize=350%2C200&ssl=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring three portrait headshots of men against a red patterned background with white text announcing the 2025 Bingham Endowed Chairs.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, framed image, pattern, solid, bright, monotone, bright colors, analogous colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, cut-out
+
+#### Image 8
+
+<img src="https://i0.wp.com/www.transy.edu/1780/wp-content/uploads/sites/14/2020/08/PioneerPlus_Blog.jpg?resize=350%2C200&ssl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle architectural shot of a classical building with columns, overlaid with the text 'Pioneerplus+' in white and red.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, textured, solid, light, monotone, grayscale, two tone, architectural, historical, still-life, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://i0.wp.com/www.transy.edu/1780/wp-content/uploads/sites/14/2018/08/Graphic201.jpg?resize=350%2C200&ssl=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle shot of a white cupola with a 'Best Colleges' badge from U.S. News & World Report 2018 overlaid on a bright sky background.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, solid, light, blurred, monotone, two tone, bright colors, architectural, landscape, sky, typography, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://i0.wp.com/www.transy.edu/1780/wp-content/uploads/sites/14/2018/08/kurtandkremena.jpg?resize=350%2C200&ssl=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of two smiling people outdoors with blurred autumnal background, wearing scarves and glasses.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, blurred, textured, bright, autumnal colors, bright colors, complementary colors, portrait, candid, group, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, bokeh effect
+
 ## Additional Properties
 
 | Property | Value |

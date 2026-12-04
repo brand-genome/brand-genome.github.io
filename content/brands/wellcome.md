@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/gallery_thumbnail_square_mobile/public/wellcome-monitor-2020-coronavirus-restrictions.jpg?itok=IHLmRM1N" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing percentages of White Other, Asian, and Black groups finding restrictions hard to follow, with yellow bars on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, bright colors, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/gallery_thumbnail_square_mobile/public/2020-11/wellcome-monitor-2020-dri-1.1.jpg?itok=lt6wASIF" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red hot water bottle and colorful pills on green fabric with overlaid text about antibiotic resistance.
+- Keywords: soft, natural, light on subject, bird eye view, centered composition, vertical composition, textured, solid, dark, bright colors, complementary colors, two tone, still-life, product, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/image_full_mobile/public/2026-04/Noel-Maciel-cafe-owner-Joinville-2048x1365.jpg?itok=iCbVUOEv" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black polo shirt sits at a wooden table in a modern café with yellow walls and glass windows, surrounded by plants and interior decor.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, framed image, textured, transparent, solid, bright colors, complementary colors, analogous colors, portrait, interior, staged, photorealism, typography, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/image_full_mobile/public/2026-05/DSCF4071_resize_0.jpg?itok=rpMceu62" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pregnant woman in a white blouse sits in a classroom, smiling at the camera with desks and bookshelves in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, wood, solid, pastel colors, analogous colors, two tone, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/gallery_thumbnail_square_mobile/public/2021-11/wellcome-global-monitor-covid-trust-in-science-infographic-1-1200x800px.jpg?itok=xEmpVR6y" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two pie charts comparing global trust in science between 2018 and 2020, with a hand holding a flask in the foreground.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, complementary colors, analogous colors, still-life, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/image_full_mobile/public/2025-01/Modern-slavery-statement-2025-signatures.png?itok=VfOcTGtd" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two handwritten signatures on a plain white background, presented side by side with clear, sharp lines.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/image_full_mobile/public/2025-10/ADVANCE-ID-Mo-Yin-team-visit_0.jpg?itok=sn8zMYKs" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people, including medical staff and visitors, gather in a hospital corridor, wearing masks and engaging in conversation.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, light, transparent, pastel colors, analogous colors, bright colors, group, candid, interior, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/gallery_thumbnail_square_mobile/public/infographics-net_difference_education-v2.png?itok=pr1-y7TH" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertical data visualization chart showing countries ranked by trust in vaccine safety, with text labels and color-coded dots.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, point of view shot, solid, transparent, light, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/gallery_thumbnail_square_mobile/public/wellcome-monitor-2020-coronavirus-effects.jpg?itok=3duiUFVJ" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing concerns about coronavirus impact on health and finances across ethnic groups in Britain, with text and color-coded bars.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cms.wellcome.org/sites/default/files/styles/gallery_thumbnail_square_mobile/public/2020-11/wellcome-monitor-2020-dri-1.2.jpg?itok=EUo67OXv" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green textured background with white text stating fewer people view drug-resistant infections as a high public health risk compared to 2018.
+- Keywords: moderate, soft, light on subject, bird eye view, centered composition, vertical composition, textured, solid, dark, monotone, two tone, still-life, graphic design, abstract, typography, text heavy, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

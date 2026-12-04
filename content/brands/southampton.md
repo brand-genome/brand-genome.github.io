@@ -71,6 +71,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/fetch/c_fill,f_jpg,h_431,q_65,w_640/https://tsedmsmedia.newmindmedia.com/wsimgs/FEC9F14BF0A96F065A33BA00F6E6D4D9EA397C33.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, natural-lit street scene with pedestrians, trees, and buildings, featuring a red sign and urban architecture.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, street, candid, architectural, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, vanishing point, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/fetch/c_fill,f_jpg,h_431,q_65,w_640/https://tsedmsmedia.newmindmedia.com/wsimgs/62D60B4200BA49A85F19FFB1FE3B6BC07FA3E71B.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of people walking in a modern, minimalist interior space with dark tiled floors and bright natural light.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, altered perspective, textured, solid, dark, monotone, grayscale, two tone, candid, architectural, interior, photorealism, incomplete art, abstract, fully focused subject, multiple focal points, wide angle shot, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/fetch/c_fill,f_jpg,h_431,q_65,w_640/https://tsedmsmedia.newmindmedia.com/wsimgs/K_Bap_credit_Ryan_Stanikk_2035117703.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Street view of K.BAP Korean BBQ Restaurant and Pizza Cottage with visible signage and storefronts on a cloudy day.
+- Keywords: natural, moderate, light on subject, corner shot, audience perspective, rule of third, textured, solid, pattern, two tone, analogous colors, bright colors, street, architectural, amateur, text heavy, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/fetch/c_fill,f_jpg,h_431,q_65,w_640/https://tsedmsmedia.newmindmedia.com/wsimgs/C6CC901F6C71F301C56627D09ADC75DFCE468A54.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized live stage performance with musicians playing guitars, set against a teal-toned crowd backdrop in a graphic cut-out design.
+- Keywords: colored, light on subject, bright, centered composition, altered perspective, audience perspective, solid, textured, gradient, monotone, two tone, aquatic colors, live stage, action, group, graphic design, cut-out, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast
+
+#### Image 5
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_500,q_65,w_1024/v1/clients/southampton/Family_events_header_Refugee_Week_436b4f12-1875-46f9-b550-b69f512053f8.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of people dancing in a circle in a sunny park, surrounded by onlookers and lush green trees.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, blurred, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, live stage, action, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, motion capture
+
+#### Image 6
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_188,q_65,w_640/v1/clients/southampton/Copy_of_Bedford_place_8_1_485b5fd8-698b-4e60-ba91-b3013852bd23.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women walking on a sunny street, passing a shoe store with sale signs, bicycles parked nearby, and shops in the background.
+- Keywords: natural, bright, light on subject, panorama view, rule of third, audience perspective, transparent, textured, blurred, pastel colors, bright colors, analogous colors, street, candid, amateur, photorealism, text heavy, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/fetch/c_fill,f_jpg,h_431,q_65,w_640/https://tsedmsmedia.newmindmedia.com/wsimgs/C50951EAAA144E482B892219D6B2BE3C60322552.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouetted hands making rock gestures against a colorful, smoky concert background.
+- Keywords: dark, colored, light on subject, audience perspective, low angle photo, point of view shot, blurred, gradient, sunset colors, bright colors, live stage, action, candid, photorealism, silhouette, incomplete art, shallow depth of field, unfocused subject, bokeh effect, high contrast, motion blur
+
+#### Image 8
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/fetch/c_fill,f_jpg,h_431,q_65,w_640/https://tsedmsmedia.newmindmedia.com/wsimgs/AA2I5949_85806950.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly couple smiles amidst blooming pink flowers, framed by branches in a soft, natural light setting.
+- Keywords: natural, soft, light on subject, framed image, centered composition, point of view shot, blurred, background as frame, textured, pastel colors, bright colors, analogous colors, portrait, group, botanical, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/fetch/c_fill,f_jpg,h_250,q_60,w_400/https://tsedmsmedia.newmindmedia.com/wsimgs/Exteriors-201_1427572200.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunlit urban alleyway with a fenced foreground, leading to the Oasis Bar and adjacent buildings under a clear blue sky.
+- Keywords: natural, bright, light on subject, framed image, corner shot, audience perspective, textured, pattern, solid, bright colors, analogous colors, two tone, architectural, street, interior, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 10
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_188,q_65,w_640/v1/clients/southampton/Families_enjoying_a_relaxing_chi_93a3f18b-d1a2-4fc4-b93a-5861bb394016.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Families enjoy a colorful boat ride in a playful, toy-themed water park with bright boats and green grass surroundings.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, audience perspective, textured, solid, bright colors, aquatic colors, complementary colors, candid, group, amateur, photorealism, cartoon, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
 ## Additional Properties
 
 | Property | Value |

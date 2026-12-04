@@ -143,6 +143,66 @@ visual_term_image_urls: {}
 - The reverse version of the logo should be used when the background is too dark and the logo cannot be seen clearly.
 - When the logo can only be reproduced in black and white please use the greyscale version of the logo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d1f1uv2yjzdc4k.cloudfront.net/brand/images/stg_footer_priv_white_sm.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist image with centered gray text 'PRIVACY POLICY' on a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.surflifesaving.org.nz/media/992435/web-staff-images-11.png?width=170&height=169&mode=max" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a black polo shirt, framed in a circular crop, with a blurred beach and foliage background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, blurred, textured, background as frame, monotone, aquatic colors, portrait, candid, amateur, photorealism, incomplete art, shallow depth of field, fully focused subject, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.surflifesaving.org.nz/media/998535/untitled-2.jpg?width=271&height=1084&mode=max" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of beach and ocean scenes including surfers, a fisherman, a diver, a swimmer, and a child with an inflatable toy.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, gradient, bright colors, aquatic colors, sunset colors, landscape, action, underwater, photorealism, staged, candid, wide angle shot, fully focused subject, multiple focal points, silhouette, long exposure, negative space
+
+#### Image 4
+
+<img src="https://www.surflifesaving.org.nz/media/771885/halloffame_500x340.jpg?width=402&height=273&mode=max" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight people posing together in front of a branded backdrop at an indoor event.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, solid, gradient, bright, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 5
+
+<img src="https://www.surflifesaving.org.nz/media/992048/27.png?rmode=max&width=168&height=168" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular portrait of a smiling woman outdoors with a blurred natural background of trees and mountains.
+- Keywords: natural, light on subject, soft, centered composition, framed image, vertical composition, blurred, textured, background as frame, analogous colors, bright colors, portrait, candid, amateur, photorealism, shallow depth of field, fully focused subject, bokeh effect, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.surflifesaving.org.nz/media/998390/hp-32.png?width=170&height=170&mode=max" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular portrait of a smiling bald man with glasses, wearing a dark polo shirt, against a blurred green background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, blurred, textured, dark, monotone, two tone, portrait, candid, amateur, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.surflifesaving.org.nz/media/998378/hp-20.png?width=170&height=170&mode=max" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular portrait of a smiling woman in a dark polo shirt with a logo, set against a blurred green foliage background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, blurred, textured, background as frame, monotone, analogous colors, dark, portrait, staged, amateur, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, cut-out, high contrast, symmetric
+
 ## Additional Properties
 
 | Property | Value |

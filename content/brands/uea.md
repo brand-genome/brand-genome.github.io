@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://myuea.org/sites/uea/files/styles/150x100focalpoint/public/syndicated/images/2020-Linda-Farrell-Reading-SOS.png.webp?h=d1cb525d&itok=cULFK3Aq" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red shirt raises her arms joyfully in a room with bookshelves and a framed poster in the background.
+- Keywords: natural, light on subject, moderate, centered composition, vertical composition, point of view shot, blurred, textured, bright, bright colors, two tone, analogous colors, portrait, candid, amateur, photorealism, text heavy, typography, fully focused subject, mid shot, shallow depth of field, high saturation, asymmetry
+
+#### Image 2
+
+<img src="https://myuea.org/sites/uea/files/styles/1600x900/public/2025-10/ra-photo-fun.png.webp?itok=7W3v6wFb" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people in matching red shirts pose together on tiered steps, waving and smiling under bright lighting, with a banner reading 'Representative Assembly 2025' above.
+- Keywords: bright, light on subject, soft, bird eye view, centered composition, high angle photo, solid, textured, dark, bright colors, two tone, analogous colors, group, staged, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://myuea.org/sites/uea/files/styles/1500wide/public/syndicated/images/2024-sort-example.jpg.webp?itok=LU7EDuKX" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two grids comparing social studies and science concepts with images and text, including historical figures, states, nature elements, and labels.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, bright colors, autumnal colors, historical, still-life, botanical, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, cut-out
+
+#### Image 4
+
+<img src="https://myuea.org/sites/uea/files/styles/1530x1224/public/2024-03/i-am-uea-1.png.webp?itok=a20piub7" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of educators holding signs advocating for public education, smiling together in a well-lit indoor setting.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, solid, light, textured, bright colors, complementary colors, analogous colors, group, candid, amateur, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://research-portal.uea.ac.uk/files-asset/214751769/kris_bowles.jpg?w=640&f=webp&v=1781726645117" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man in a suit and glasses against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://research-portal.uea.ac.uk/files-asset/222693061/thumbnail_c7432c31_9406_4efa_808c_f63df668f98b.jpg?w=640&f=webp&v=1781726736229" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses and a striped shirt, captured in a close-up portrait with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, light, bright colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://myuea.org/sites/uea/files/styles/1600x900/public/2025-05/untitled-design-19.png.webp?itok=LNFzIkv4" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a conference setting holding up green cards, many wearing red shirts, engaged in a voting or polling activity.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://myuea.org/sites/uea/files/styles/150x100focalpoint/public/2026-03/jordancanyons.png.webp?h=d94c4b90&itok=yEQfScNU" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five people posing in front of a large classical building on a bright sunny day.
+- Keywords: natural, bright, light on subject, centered composition, eye level, audience perspective, textured, solid, bright colors, analogous colors, group, portrait, architectural, photorealism, staged, vintage, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://myuea.org/sites/uea/files/styles/1600x900/public/2023-12/two-microphones.jpeg.webp?itok=LxotIall" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two microphones on stands in focus with a blurred audience in the background, suggesting a live event or press conference.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, low angle photo, blurred, textured, bright, bright colors, complementary colors, two tone, still-life, candid, live stage, photorealism, incomplete art, symmetric, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space
+
+#### Image 10
+
+<img src="https://research-portal.uea.ac.uk/files-asset/200081612/photo_board_picture.jpg?w=640&f=webp&v=1781726661617" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with long brown hair, smiling softly against a plain light background.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, pastel colors, analogous colors, portrait, staged, amateur, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, negative space, high contrast, symmetric
+
 ## Additional Properties
 
 | Property | Value |

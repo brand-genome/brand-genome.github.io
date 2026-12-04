@@ -307,3 +307,87 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.airtrfx.com/media-em/tp/countries/croatia.jpg?width=1200&quality=80&fit=crop&format=auto&opt=true" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of heart-shaped islands surrounded by turquoise waters near a coastal landmass with green fields.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, gradient, textured, bright colors, aquatic colors, analogous colors, landscape, underwater, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://assets.airtrfx.com/media-em/tp/manaus.jpg?width=1200&quality=80&fit=crop&format=auto&opt=true" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A boat on a calm river at sunset, with vibrant sky reflections and distant tree-lined shores.
+- Keywords: natural, soft, colored, point of view shot, panorama view, low angle photo, gradient, textured, dark, sunset colors, analogous colors, bright colors, landscape, sky, amateur, photorealism, incomplete art, wave pattern, wide angle shot, fully focused subject, multiple focal points, long exposure, high saturation, high contrast
+
+#### Image 3
+
+<img src="https://assets.airtrfx.com/media-em/tp/destinations/germany/frankfurt.jpg?width=1200&quality=80&fit=crop&format=auto&opt=true" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of colorful historic European buildings with timber framing and dormer windows under a clear blue sky.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, vertical composition, solid, textured, bright colors, complementary colors, analogous colors, architectural, historical, street, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://pic.flytap.com/adobe/dynamicmedia/deliver/dm-aid--d4cadd09-10ac-4a89-a3ca-1e2f5c214cea/ClubBannerNV_1980x1080.jpg?preferwebp=true&quality=75&width=1980" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men with face masks and cucumber slices relax in wicker chairs, holding drinks and bumping fists outdoors.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, bright colors, analogous colors, staged, portrait, group, photorealism, vintage, shallow depth of field, bokeh effect, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://assets.airtrfx.com/media-em/tp/destinations/guinea-bissau/bissau.jpg?width=1200&quality=80&fit=crop&format=auto&opt=true" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of vibrantly patterned fabrics stacked in layers, with a shallow depth of field and soft, warm lighting.
+- Keywords: soft, moderate, vignette, low angle photo, centered composition, point of view shot, blurred, pattern, textured, bright colors, complementary colors, analogous colors, still-life, product, fashion, vintage, photorealism, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://assets.airtrfx.com/media-em/tp/destinations/cape-verde/sao-vicente.jpg?width=1200&quality=80&fit=crop&format=auto&opt=true" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful fishing boats lined up on a sandy beach with turquoise ocean and distant mountains in the background.
+- Keywords: bright, natural, light on subject, low angle photo, panorama view, rule of third, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, still-life, amateur, photorealism, incomplete art, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://assets.airtrfx.com/media-em/tp/destinations/spain/alicante.jpg?width=1200&quality=80&fit=crop&format=auto&opt=true" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a coastal city with a historic tower, marina, and harbor at sunset, showcasing urban and maritime elements.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, panorama view, gradient, textured, blurred, aquatic colors, sunset colors, analogous colors, landscape, architectural, historical, photorealism, vintage, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://assets.airtrfx.com/media-em/tp/pdl-tp.jpg?width=1200&quality=80&fit=crop&format=auto&opt=true" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a lush green volcanic caldera with a blue lake, surrounded by rolling hills and a wooden pathway in the foreground.
+- Keywords: natural, bright, soft, panorama view, bird eye view, high angle photo, textured, gradient, bright colors, analogous colors, aquatic colors, landscape, sky, botanical, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://assets.airtrfx.com/media-em/tp/destinations/poland/warsaw.jpg?width=1200&quality=80&fit=crop&format=auto&opt=true" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a historic European city square with red-roofed buildings, a prominent tower, and a distant skyline under soft, warm lighting.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, textured, gradient, blurred, autumnal colors, analogous colors, warm tones, architectural, landscape, historical, photorealism, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 10
+
+<img src="https://assets.airtrfx.com/media-em/tp/destinations/brazil/porto-alegre.jpg?width=1200&quality=80&fit=crop&format=auto&opt=true" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a coastal city at sunset, showcasing dense urban architecture and surrounding water under warm golden light.
+- Keywords: natural, soft, colored, bird eye view, panorama view, high angle photo, textured, gradient, blurred, sunset colors, analogous colors, warm tones, landscape, architectural, cityscape, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry

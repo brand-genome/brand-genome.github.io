@@ -79,6 +79,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.wpi.edu/images/2026/5/2/MROW-THUMB-050226.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A men's rowing team in red and white uniforms glides across a calm river, guided by a coxswain, with trees and fallen leaves in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, dark, bright colors, complementary colors, autumnal colors, action, group, candid, photorealism, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://wp.wpi.edu/beyondthesetowers/files/2021/10/Campaign_Landingpg_PrioritiesHeaderImage.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in glasses writes mathematical equations on a chalkboard, partially covered by a red graphic overlay.
+- Keywords: natural, soft, light on subject, rule of third, altered perspective, vertical composition, gradient, textured, dark, two tone, analogous colors, portrait, staged, interior, photorealism, graphic design, incomplete art, fully focused subject, mid shot, isolated focal point, cut-out, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.wpi.edu/images/2026/6/8/MOTF-Browning-AsstCOTY-2026.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A coach in a red beanie and gray jacket uses a phone while athletes run hurdles on a track in the background.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, point of view shot, blurred, textured, solid, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, motion capture, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.wpi.edu/images/2026/5/13/BSB-AllNEWMAC-Riley-THUMB-2026.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baseball pitcher in mid-throw on a sunny day, wearing a red and white uniform, with the ball in motion and a blurred background.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, rule of third, blurred, textured, solid, bright colors, complementary colors, two tone, action, sports, candid, photorealism, incomplete art, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, negative space
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.wpi.edu/images/2026/5/23/MTF-THUMB-052326.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pole vaulter in mid-air clearing the bar during a competition, wearing red and white, against a bright sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, solid, transparent, bright colors, complementary colors, two tone, action, sports, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, motion capture, negative space, high contrast
+
+#### Image 6
+
+<img src="https://wp.wpi.edu/beyondthesetowers/files/2021/10/Campaign_Landingpg_tomorrowsleasders-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl examines an object with a magnifying glass while an adult assists her in a classroom or workshop setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, amateur, portrait, photorealism, wave pattern, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://wp.wpi.edu/beyondthesetowers/files/2021/10/Campaign_Landingpg_research-3.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man wearing safety goggles works on a cardboard model in front of a whiteboard with handwritten notes and diagrams.
+- Keywords: soft, moderate, light on subject, rule of third, point of view shot, audience perspective, blurred, solid, dark, monotone, two tone, low saturation, staged, portrait, interior, text heavy, graphic design, illustration, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.wpi.edu/images/2026/6/9/Spring-NEWMAC-Sportsmanship-2026.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: WPI Athletics Spring Sportsmanship award graphic featuring five student-athletes in their respective sports uniforms against a dark blue background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, framed image, solid, dark, textured, two tone, complementary colors, bright colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 9
+
+<img src="https://wp.wpi.edu/beyondthesetowers/files/2021/08/Campaign_Landingpg_HeaderImage.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a historic campus surrounded by lush green trees and urban structures under bright daylight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, bright colors, analogous colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.wpi.edu/images/2026/5/10/WROW-THUMB-051026.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A women's rowing team in red uniforms competes on a calm river, synchronized in a sleek black shell.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, rule of third, textured, blurred, dark, bright colors, two tone, complementary colors, action, group, candid, photorealism, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, motion capture, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

@@ -209,6 +209,90 @@ visual_term_image_urls: {}
 
 - To ensure integrity and visibility, the area immediately surrounding the primary logo and wordmark should be kept clear of competing text, images and graphics. The logo should be surrounded on all sides by clear space at least equal in size to the logo itself.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://kingsteamstore.com/cdn/shop/files/Featured_LeftRail_700x1300.jpg?v=1778109683" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pink insulated tumbler with 'Kings' text and straw, displayed on a glass base with red flowers, against a dark textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, textured, dark, pastel colors, complementary colors, bright colors, product, still-life, botanical, photorealism, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://kingsteamstore.com/cdn/shop/files/Adult_-_Promo_1_900x600.jpg?v=1775242554" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals pose casually outdoors under a concrete structure, wearing branded apparel, with natural lighting and greenery in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, two tone, fashion, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://kingsteamstore.com/cdn/shop/files/YouthPromo2.2_900x600.jpg?v=1777994795" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling boy in a Kings basketball jersey stands in front of a brick wall with plants on either side.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, textured, pattern, solid, bright colors, analogous colors, two tone, portrait, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://kingsteamstore.com/cdn/shop/files/Headwear_LeftRail_700x1300.jpg?v=1775242554" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person with blonde hair wearing a 'Kings' cap, layered shirt, and accessories, sitting on steps in a casual, styled fashion portrait.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, point of view shot, textured, solid, dark, monotone, two tone, analogous colors, fashion, portrait, street, photorealism, typography, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://kingsteamstore.com/cdn/shop/files/Accessories_-_Promo_1_900x600.jpg?v=1775242554" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An orange Sacramento Kings basketball bag displayed on a shelf with potted plants against a brick wall.
+- Keywords: natural, moderate, light on subject, centered composition, framed image, high angle photo, textured, pattern, solid, bright colors, analogous colors, two tone, product, still-life, botanical, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://kingsteamstore.com/cdn/shop/files/Sale_Promo2_900x600.jpg?v=1775242553" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman wearing a colorful Sacramento Kings bucket hat and sunglasses holds a golf club on a sunny golf course.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://kingsteamstore.com/cdn/shop/files/Schuh-83_743a4ae5-b696-48a8-a8e5-1899879dfe21.jpg?v=1730764761&width=900" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple long-sleeve Sacramento shirt with white text and patches, laid flat on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, monotone, bright colors, two tone, product, fashion, still-life, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://kingsteamstore.com/cdn/shop/files/Player-PLP-Banner_Lavine.png?v=1741897768" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player dribbling on a wooden court from a high-angle view with bold white text 'LAVINE' overlaid.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, wood, textured, pattern, bright colors, two tone, analogous colors, action, sports, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://kingsteamstore.com/cdn/shop/files/Schuh-36_60a80733-2c2e-4eff-9586-e850e6dc0b82.jpg?v=1756931486&width=900" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman pose back-to-back in matching black basketball jerseys with 'Kings' and 'Webber 4' on them, wearing jeans against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, gradient, monotone, two tone, analogous colors, fashion, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://kingsteamstore.com/cdn/shop/files/Monk_1000x1400.png?v=1762980657" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a purple Sacramento jersey poses with a ball against a solid purple background.
+- Keywords: studio, colored, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, pastel colors, monotone, bright colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

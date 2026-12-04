@@ -75,6 +75,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/03/09/313fd052-d3bf-4c22-8ad7-ac16cb45514e/ck3_9553.jpg?width=996&height=560" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant NFL game at a packed stadium with green smoke, flags, and a clear view of the field and crowd from above.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, bright colors, complementary colors, analogous colors, action, architectural, live stage, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/03/07/180beb21-7e6c-4fb4-a979-fd4ecef61e67/ph4_0047_59ca65c5-f294-4418-a2d0-5abbb73c5b32_20220329100033.jpg?height=630&width=880" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man takes a photo of three smiling men on a football field inside a large stadium with empty seats.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, centered composition, textured, blurred, dark, monotone, analogous colors, candid, group, amateur, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/04/22/afcd03e8-d017-4736-9c7d-134cedab5052/Groupbooking.jpg?width=996&height=560" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people in black and red racing suits and helmets pose together indoors, with 'DRIVE LONDON' branding visible on their gear.
+- Keywords: light on subject, colored, moderate, centered composition, point of view shot, vertical composition, dark, blurred, textured, two tone, monotone, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, shallow depth of field, high contrast, symmetric, artificial shadow
+
+#### Image 4
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/03/07/6ab80de5-a773-4c1c-a29c-7da402951f49/ths-events-car.jpg?width=996&height=560" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue AC Cobra GT Roadster is showcased on a stage under dramatic studio lighting during its world premiere.
+- Keywords: studio, hard, light on subject, centered composition, low angle photo, audience perspective, dark, solid, blurred, monotone, analogous colors, aquatic colors, product, staged, live stage, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/03/19/f3f5f173-a21b-47ea-949e-31aa61691216/travis1.jpg?height=630&width=880" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A performer in black and red attire sings into a microphone on a smoky stage with dramatic lighting.
+- Keywords: colored, light on subject, moderate, low angle photo, rule of third, vertical composition, blurred, dark, textured, two tone, monotone, live stage, action, portrait, photorealism, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, motion capture
+
+#### Image 6
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/03/11/77e49859-a294-46f1-a051-606bc231c627/gallery_viptours_1920x1080.png?height=630&width=880" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people interact near a glass display case containing a Super Bowl trophy in a modern indoor setting.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, framed image, blurred, transparent, dark, monotone, analogous colors, bright colors, candid, group, interior, photorealism, staged, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/02/25/098745b7-ee8c-4462-be53-d8d3e3010066/ths-beyonce-2025-4x3.jpg?width=1160&height=653" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A performer in a sparkling white outfit sings on stage with a guitarist, illuminated by stage lights before a large, blurred audience.
+- Keywords: light on subject, bright, colored, centered composition, audience perspective, low angle photo, blurred, dark, textured, bright colors, complementary colors, galaxy colors, live stage, action, staged, photorealism, bokeh effect, shallow depth of field, fully focused subject, high contrast, high saturation, motion capture
+
+#### Image 8
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/03/12/270f33bc-dff3-447f-b2cd-17f3b1f2e33f/explore-our-spaces-main-landing-page-01-simple-banner-block.jpg?width=996&height=560" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern, well-lit restaurant interior with marble floors, bar seating, and large windows overlooking a stadium.
+- Keywords: bright, soft, light on subject, corner shot, rule of third, audience perspective, textured, wood, transparent, monotone, analogous colors, pastel colors, interior, architectural, staged, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/03/19/fa0b7ef1-c46e-45da-8566-e8b8b48a14ba/nfl2023lead.png?height=630&width=880" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Green Bay Packers football player in action, emerging from smoke with a dynamic, stylized background.
+- Keywords: bright, light on subject, colored, low angle photo, centered composition, altered perspective, pattern, textured, dark, bright colors, complementary colors, analogous colors, action, staged, portrait, graphic design, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, high saturation, motion capture
+
+#### Image 10
+
+<img src="https://resources.thstadium.pulselive.com/photo-resources/2026/02/26/d7a77fd5-6397-4426-9b14-63f760cf2864/TheDareSkywalk1.jpg?height=630&width=880" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people in safety gear stand on a rooftop edge, overlooking a cityscape under a bright sky.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, corner shot, blurred, textured, bright colors, analogous colors, two tone, group, candid, landscape, photorealism, staged, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
 ## Additional Properties
 
 | Property | Value |

@@ -88,6 +88,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Nubank-Featured.jpg?d=360x360&f=inside" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a pink shirt works on a laptop at a round table, with a large purple bead wall and white 'nu' letters in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, pattern, textured, bright colors, analogous colors, pastel colors, portrait, interior, candid, typography, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 2
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Akshita_Saxena_headshot.png?w=128&amp;h=96&amp;crop=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with dark wavy hair, wearing a blazer and patterned blouse, against a dark solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, two tone, analogous colors, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/slack_blog-image_customer-management_1200x1200.jpg?d=500x500&f=inside" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five colorful wooden game pieces in a row, four teal and one yellow, against a solid purple background.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, vertical composition, solid, dark, textured, bright colors, complementary colors, two tone, still-life, product, staged, graphic design, illustration, abstract, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Custom-templates-hero-image.jpg?d=500x500&f=inside" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface mockup showing an Executive Briefing template and request form with interactive elements on a green background.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, altered perspective, solid, gradient, bright colors, complementary colors, two tone, product, graphic design, still-life, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Vicki-R.jpg?d=60x60&f=inside" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling blonde woman against a solid dark purple background, with soft studio lighting and centered composition.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, portrait, staged, beauty, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/Screen-Shot-2021-12-17-at-4.18.39-PM.jpg?w=128&amp;h=96&amp;crop=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a dark-themed messaging app interface with a sidebar menu and a channel view, featuring text and icons.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, audience perspective, solid, blurred, monotone, two tone, product, abstract, staged, graphic design, text heavy, typography, fully focused subject, close up shot, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/blog-hero-crm-innovations.png?d=500x500&f=inside" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of overlapping app interfaces, including Slack and Tableau, with user avatars and data metrics on a light gradient background.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, point of view shot, gradient, solid, light, pastel colors, two tone, analogous colors, product, abstract, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, cut-out
+
+#### Image 8
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/2019-02_Haughey_SlackGuide1_Hero.jpg?d=500x500&f=inside" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract illustration with social media icons, shapes, and patterns on a light background.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, vertical composition, pattern, textured, light, pastel colors, bright colors, complementary colors, abstract, graphic design, still-life, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, high saturation, artificial shadow
+
+#### Image 9
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/blog-hero-ai-in-slack-narrative.png?d=500x500&f=inside" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface mockup with a search bar, AI note-taking button, and canvas editor, set against a soft purple gradient background.
+- Keywords: bright, soft, colored, centered composition, altered perspective, corner shot, gradient, solid, light, pastel colors, two tone, bright colors, product, abstract, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://d34u8crftukxnk.cloudfront.net/slackpress/prod/sites/6/blog-platform-tdx-hero-1080x1080-1.png?d=500x500&f=inside" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic interface showing app icons with a central plus button and a hand cursor, labeled 'Add agent to Slack'.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, light, transparent, pastel colors, bright colors, two tone, graphic design, abstract, product, illustration, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
 ## Additional Properties
 
 | Property | Value |

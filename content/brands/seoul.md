@@ -75,6 +75,74 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://english.seoul.go.kr/wp-content/uploads/2013/11/03LifeInformation_05Culture_07Natural-Attractions_tab02_img03.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene river scene with a heron standing in shallow water, surrounded by rocks and greenery under natural light.
+- Keywords: natural, moderate, soft, rule of third, high angle photo, centered composition, textured, blurred, dark, aquatic colors, analogous colors, monotone, landscape, botanical, amateur, photorealism, incomplete art, wave pattern, multiple focal points, partly focused subject, wide angle shot, asymmetry, low saturation, negative space
+
+#### Image 2
+
+<img src="https://english.seoul.go.kr/wp-content/uploads/2013/11/03LifeInformation_05Culture_07Natural-Attractions_tab01_img04.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle landscape shot of rocky mountains covered in green vegetation, framed by pine branches in the foreground.
+- Keywords: natural, moderate, soft, low angle photo, framed image, vertical composition, textured, blurred, dark, analogous colors, two tone, landscape, botanical, amateur, photorealism, incomplete art, wide angle shot, multiple focal points, partly focused subject, asymmetry, low saturation, negative space
+
+#### Image 3
+
+<img src="https://english.seoul.go.kr/wp-content/uploads/2013/11/03LifeInformation_05Culture_07Natural-Attractions_tab02_img05.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a rocky stream with wooden walkways surrounded by autumn foliage in a natural park setting.
+- Keywords: natural, moderate, soft, high angle photo, bird eye view, centered composition, textured, blurred, autumnal colors, analogous colors, landscape, botanical, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, asymmetry, low saturation
+
+#### Image 4
+
+<img src="https://english.seoul.go.kr/wp-content/uploads/2013/11/03LifeInformation_05Culture_07Natural-Attractions_tab01_img06.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rocky mountain landscape with large boulders and sparse trees, viewed from a high angle under natural daylight.
+- Keywords: natural, moderate, light on subject, centered composition, high angle photo, vertical composition, textured, solid, dark, monotone, analogous colors, grayscale, landscape, amateur, botanical, photorealism, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://english.seoul.go.kr/wp-content/uploads/2013/11/03LifeInformation_05Culture_07Natural-Attractions_tab02_img02.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern urban riverwalk with two people walking, flanked by greenery and buildings under overcast lighting.
+- Keywords: natural, moderate, soft, centered composition, high angle photo, vanishing point, textured, blurred, light, monotone, grayscale, two tone, architectural, street, landscape, photorealism, wave pattern, symmetric, wide angle shot, fully focused subject, multiple focal points, negative space
+
+#### Image 6
+
+<img src="https://english.seoul.go.kr/wp-content/uploads/2013/11/03LifeInformation_05Culture_07Natural-Attractions_tab01_img02.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children in traditional attire walk through a field of white wildflowers, surrounded by lush greenery.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, blurred, textured, bright, pastel colors, analogous colors, bright colors, candid, group, botanical, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://english.seoul.go.kr/wp-content/uploads/2013/11/03LifeInformation_05Culture_07Natural-Attractions_tab02_img051.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden boardwalk winds through a marshy wetland under a concrete overpass, with tall reeds and distant buildings in the background.
+- Keywords: natural, soft, moderate, low angle photo, rule of third, corner shot, textured, blurred, monotone, analogous colors, pastel colors, landscape, architectural, botanical, photorealism, incomplete art, wide angle shot, multiple focal points, partly focused subject, vanishing point, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://english.seoul.go.kr/wp-content/uploads/2013/11/03LifeInformation_05Culture_07Natural-Attractions_tab01_img05.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People hiking on a forest trail with lush greenery, wooden steps, and a metal railing on the side.
+- Keywords: natural, moderate, light on subject, centered composition, point of view shot, audience perspective, textured, blurred, wood, analogous colors, bright colors, candid, landscape, amateur, photorealism, incomplete art, vintage, fully focused subject, multiple focal points, wide angle shot, vanishing point, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

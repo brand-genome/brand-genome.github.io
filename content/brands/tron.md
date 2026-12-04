@@ -232,6 +232,90 @@ visual_term_image_urls: {}
 - CMYK 100 53 2 16 RGB 0 76 151 PANTONE 2945C
 - The accent colour should be used when it is necessary to highlight an important text fragment. The colour can also be used to fill in areas which we want to highlight. If the accent colour is used as the background of the highlighted area, the text in the area should be white.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://framerusercontent.com/images/edotTb8I5fZhyiUgxp2SJVMY9us.png?width=1423&height=1423" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D isometric illustration of a red block with three black rectangular bars, set against a dark background.
+- Keywords: dark, studio, colored, corner shot, centered composition, altered perspective, solid, gradient, two tone, complementary colors, high contrast, abstract, still-life, graphic design, illustration, typography, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space
+
+#### Image 2
+
+<img src="https://framerusercontent.com/images/iYWTJT025LMprmu4VJmNdzFhM.png?width=920&height=420" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Pixelated red squares with white letters T, B, L in bold, centered, and evenly spaced on a transparent background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, transparent, two tone, bright colors, monotone, abstract, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, pixelated image, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://framerusercontent.com/images/ozyhUbZSIu79X0BIIdCloCyG6s.png?width=1423&height=1423" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red cube centered within concentric white diamond outlines on a dark background, creating a geometric, abstract composition.
+- Keywords: dark, colored, light on subject, centered composition, framed image, altered perspective, solid, background as frame, two tone, monotone, complementary colors, abstract, still-life, product, graphic design, illustration, symmetric, fully focused subject, isolated focal point, multiple focal points, negative space, vanishing point
+
+#### Image 4
+
+<img src="https://framerusercontent.com/images/dT4iyWfWPODJvmwuS29xECtPY.png?width=1204&height=1202" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no discernible subjects, text, or features; uniform brightness and no visible content.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://framerusercontent.com/images/Wi2IzUN7gwX0X3U843WBlvBQTn4.jpg?width=1280&height=1280" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized 3D isometric illustration of financial and real estate symbols with a dark red gradient background and upward trend graph.
+- Keywords: dark, colored, light on subject, corner shot, altered perspective, centered composition, gradient, textured, monotone, analogous colors, abstract, still-life, staged, illustration, graphic design, typography, fully focused subject, multiple focal points, isolated focal point, artificial shadow, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://framerusercontent.com/images/gKPl6ZHFv07pEPCmVCg71z5zdXk.jpg?width=2560&height=1440" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red geometric design with TRON and BITNOMIAL logos centered, showcasing a collaboration in a stylized, abstract graphic format.
+- Keywords: colored, soft, light on subject, centered composition, corner shot, altered perspective, gradient, solid, dark, monotone, analogous colors, sunset colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, artificial shadow
+
+#### Image 7
+
+<img src="https://framerusercontent.com/images/lAoJzPQq2Kw2VVCeM4Ynvct4s2A.png?width=1200&height=628" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed graphic design cover for TRON Network's Q1 report, featuring CoinDesk branding and abstract yellow-green elements.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, gradient, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://framerusercontent.com/images/v6lfapdBSyvyeAmYnZvBHuE2RMo.png?lossless=1&width=1920&height=1080" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark red abstract digital illustration with glowing circuit-like lines and gradient background, evoking a futuristic or technological theme.
+- Keywords: dark, colored, vignette, centered composition, vertical composition, altered perspective, gradient, blurred, monotone, analogous colors, abstract, still-life, graphic design, illustration, wave pattern, shallow depth of field, partly focused subject, radial blur, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://framerusercontent.com/images/tgM4wDnfuKUz5fLJlDJvRrFj2Xs.png?width=1438&height=672" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark red digital abstract image with code snippets, circuit-like lines, and a gradient background, evoking a cyber or tech theme.
+- Keywords: dark, colored, vignette, corner shot, altered perspective, centered composition, gradient, textured, monotone, two tone, high contrast, abstract, still-life, graphic design, text heavy, illustration, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://framerusercontent.com/images/X8q3gFAG326MlEAfI8Bu0yFn6qY.png?width=2592&height=2016" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red-toned abstract illustration with geometric blocks and icons, featuring text 'State of the Ecosystem Q1 2026 | Transparency Report'.
+- Keywords: dark, colored, light on subject, corner shot, altered perspective, centered composition, gradient, solid, monotone, analogous colors, two tone, abstract, graphic design, still-life, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

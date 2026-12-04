@@ -89,6 +89,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.oracle.com:443/cmsng/90979846826421290878934019139939913365.jpg?_wsbfilename=4-maintainability.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man sits in an orange chair by a window, using a laptop in a bright, modern interior with wooden accents.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, textured, wood, bright colors, analogous colors, autumnal colors, interior, candid, portrait, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://www.oracle.com:443/cmsng/90979604004790329574217552822834036787.jpg?_wsbfilename=1-ai-assisted-development.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue shirt uses a laptop in a dimly lit industrial space with glowing overhead lights.
+- Keywords: dark, colored, light on subject, centered composition, framed image, high angle photo, blurred, textured, monotone, aquatic colors, analogous colors, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.oracle.com:443/cmsng/88343031947244321194259051258413335517.webp?_wsbfilename=cbgfull-cx-neutral.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract design with purple and white shapes, featuring textured and gradient elements in a minimalist composition.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, altered perspective, solid, gradient, textured, two tone, pastel colors, monotone, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, asymmetry, cut-out
+
+#### Image 4
+
+<img src="https://www.oracle.com:443/cmsng/88343463287931932602386303726041194573.webp?_wsbfilename=cbgfull-oci-neutral.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract design with green and yellow curved shapes on a white background, featuring a dotted pattern and soft gradients.
+- Keywords: bright, soft, light on subject, corner shot, asymmetry, rule of third, transparent, solid, pattern, two tone, pastel colors, analogous colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, cut-out
+
+#### Image 5
+
+<img src="https://www.oracle.com:443/cmsng/88343463287933141528205918355215900749.webp?_wsbfilename=cbgfull-oci-neutral.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract design with green and yellow curved shapes on a white background, featuring a dotted pattern and soft gradients.
+- Keywords: bright, soft, light on subject, corner shot, asymmetry, rule of third, solid, transparent, pattern, two tone, analogous colors, pastel colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, cut-out
+
+#### Image 6
+
+<img src="https://www.oracle.com:443/cmsng/91699798606876598210966680696178890628.webp?_wsbfilename=cbgfull-ai-neutral.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An abstract illustration with a hand holding a brush, releasing colorful leaf-like shapes into a bright, transparent background.
+- Keywords: bright, soft, light on subject, corner shot, asymmetry, rule of third, transparent, solid, pastel colors, autumnal colors, analogous colors, abstract, still-life, illustration, incomplete art, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out
+
+#### Image 7
+
+<img src="https://www.oracle.com:443/cmsng/88343368700347512362626479744306168481.webp?_wsbfilename=cbgfull-industries-neutral.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract composition with soft, colorful shapes on a white background, featuring yellow, red, and gray forms in a minimalist design.
+- Keywords: bright, soft, light on subject, corner shot, asymmetry, rule of third, solid, transparent, light, bright colors, complementary colors, analogous colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, high saturation
+
+#### Image 8
+
+<img src="https://www.oracle.com:443/cmsng/90979604004791538500037167452008742963.jpg?_wsbfilename=1-ai-assisted-development.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue shirt uses a laptop in a dimly lit industrial space with blue lighting and blurred background.
+- Keywords: dark, colored, light on subject, centered composition, framed image, high angle photo, blurred, textured, monotone, aquatic colors, two tone, portrait, staged, interior, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.oracle.com:443/cmsng/99652212031659718827337666622136567442.jpg?_wsbfilename=apex-getting_started-certification.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses works on a laptop at a desk in a bright, modern office with blurred background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.oracle.com:443/cmsng/90979807251792858381805178223702573518.jpg?_wsbfilename=3-enterprise-grade-security.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two IT professionals examine a tablet in a server room, surrounded by rows of server racks and cables.
+- Keywords: bright, light on subject, soft, rule of third, centered composition, audience perspective, textured, dark, blurred, analogous colors, pastel colors, bright colors, candid, staged, interior, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, vanishing point
+
 ## Additional Properties
 
 | Property | Value |

@@ -78,6 +78,74 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/J7k8z4h9Ud4/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBQ_Pn8Y8XdS812B-OahjrWaOimag" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player holding a ball in a gym, with text overlay promoting 'Hot Mic' with Gavin Doty.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, solid, bright colors, complementary colors, two tone, action, candid, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 2
+
+<img src="https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:ab59bdfa-8b62-47c1-bd1f-05e7f260d120/as/base.png?format=webp&quality=90" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red SUV with black accents is shown in a studio setting, highlighting its design and features.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, point of view shot, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high contrast
+
+#### Image 3
+
+<img src="https://i.ytimg.com/vi/-w4YWbTzNC4/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBqKNySXhixl9y9qU5HhikYFvgj-w" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player holding a ball in a gym, with text overlay promoting 'Hot Mic' with Gavin Doty.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, solid, bright colors, complementary colors, two tone, action, candid, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 4
+
+<img src="https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:8abfd804-08d1-4f7d-bb42-f35d90b98c13/as/base.png?format=webp&quality=90" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red SUV with black accents is shown in a studio setting, highlighting its design and features.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, point of view shot, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high contrast
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/ZauX5k-EBR4/hqdefault.jpg?sqp=-oaymwE9CPYBEIoBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYOiBGKH8wDw==&rs=AOn4CLAhrIe0ZuRZsve6wuveSlvmICmaBw" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player holding a ball in a gym, with text overlay promoting 'Hot Mic' with Gavin Doty.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, solid, bright colors, complementary colors, two tone, action, candid, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 6
+
+<img src="https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:bcd68326-9932-4751-ac84-f1f813c8d4eb/as/MY26_RAV4-PHEV_US_GR-Sport-AWD_4538_02TB_03_6K.png?format=webp&quality=90" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and black SUV with sporty design, shown in a studio setting with clean background and sharp details.
+- Keywords: studio, bright, light on subject, rule of third, centered composition, point of view shot, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high contrast
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi/t8HGEp62sJw/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBq5ipG-zUYNAwhlI1y1QCxVAX4ug" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player holding a ball in a gym, with text overlay promoting 'Hot Mic' with Gavin Doty.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, solid, bright colors, complementary colors, two tone, action, candid, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 8
+
+<img src="https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:d3d4b720-3a78-42e1-8d37-6280d578e301/as/base.png?format=webp&quality=90" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red SUV with black accents is shown in a studio setting, highlighting its design and features.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, point of view shot, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high contrast
+
 ## Additional Properties
 
 | Property | Value |

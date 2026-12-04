@@ -86,6 +86,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/3527348727.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover featuring a circular analytical device with white and blue elements, text overlay, and a clean, professional design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, gradient, light, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/0745626068.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover titled 'Greed' with vintage illustrations, coins, and bold yellow text on a dark background.
+- Keywords: dark, colored, light on subject, vertical composition, centered composition, framed image, solid, textured, monotone, two tone, autumnal colors, still-life, historical, graphic design, typography, vintage, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/1848217684.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover for 'Recommender Systems' with blue digital globe and laptops, text-heavy design, abstract tech theme.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, dark, gradient, monotone, aquatic colors, two tone, abstract, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/0470658347.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book cover featuring bold yellow text on a wooden background, with the title 'The Art of Understanding Art' by Irina D. Costache.
+- Keywords: moderate, natural, light on subject, centered composition, vertical composition, framed image, wood, textured, solid, two tone, bright colors, high contrast, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/0745628702.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A shirtless man jumps mid-air with arms outstretched against a city skyline, captured in sepia-toned vintage style.
+- Keywords: natural, light on subject, moderate, centered composition, low angle photo, vertical composition, textured, blurred, dark, grayscale, monotone, two tone, portrait, action, street, vintage, photorealism, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, motion capture
+
+#### Image 6
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/1119994179.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover for 'Keeping Chickens For Dummies' featuring a chicken photo and text on care, breeding, and housing.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, solid, dark, textured, bright colors, two tone, analogous colors, product, staged, still-life, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/1118512316.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover for 'Emotionally Focused Couple Therapy For Dummies' with water splash and heart shapes, featuring bold text and a bright yellow and black design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, gradient, bright colors, two tone, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/0470743301.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book cover with soft pastel gradient background, bokeh circles, and centered text on cleft palate speech assessment and intervention.
+- Keywords: bright, soft, colored, centered composition, vertical composition, gradient, blurred, light, pastel colors, aquatic colors, analogous colors, abstract, graphic design, typography, text heavy, bokeh effect, shallow depth of field, partly focused subject, soft focus, low contrast
+
+#### Image 9
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/0471251879.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down still-life photo of fresh vegetables with overlaid text for a professional food preparation book cover.
+- Keywords: soft, natural, light on subject, bird eye view, centered composition, vertical composition, solid, textured, light, analogous colors, pastel colors, bright colors, still-life, botanical, product, photorealism, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://application.wiley-vch.de/books/tis/cover_big/1394366825.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover featuring colorful cellulose fibers with title and author text, designed by Society of Dyers and Colourists and published by Wiley.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, blurred, bright colors, complementary colors, analogous colors, product, still-life, abstract, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

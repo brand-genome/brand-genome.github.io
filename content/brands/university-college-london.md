@@ -84,6 +84,66 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ucl.ac.uk/teaching-learning/sites/teaching_learning/files/styles/medium_image/public/800x500_260610_k_holst_15.jpg?itok=3cDxTQBB" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing for a photo at an event, holding certificates, in front of a UCL backdrop on a wooden stage.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, gradient, wood, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, neutral density filter
+
+#### Image 2
+
+<img src="https://www.ucl.ac.uk/global/sites/global/files/case-study/resized_images_for_website_1_0.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse individuals posing for a photo in a classroom setting with white walls and tables.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, high angle photo, solid, light, bright colors, analogous colors, monotone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, neutral density filter
+
+#### Image 3
+
+<img src="https://www.ucl.ac.uk/teaching-learning/sites/teaching_learning/files/styles/medium_image/public/brand_sam_robinson_2026_101_800x500.jpg?itok=YtRouZ3o" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals walking down a wooden staircase in a well-lit interior space, holding the railing.
+- Keywords: natural, soft, light on subject, high angle photo, rule of third, vertical composition, solid, light, textured, analogous colors, neutral colors, two tone, candid, interior, group, photorealism, vintage, graphic design, fully focused subject, multiple focal points, mid shot, vanishing point, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.ucl.ac.uk/global/sites/global/files/case-study/resized_images_for_website_14.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse individuals posing together outdoors on a sunny day in a grassy area with trees and a building in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, background as frame, bright colors, pastel colors, complementary colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.ucl.ac.uk/teaching-learning/sites/teaching_learning/files/styles/medium_image/public/800x500_ucl_brand_photography_sam_robinson_2026_053.jpg?itok=5gw-IfeL" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women engaged in conversation in a workshop setting with laptops and wooden workbenches in the background.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, wood, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, incomplete art, graphic design, mid shot, partly focused subject, multiple focal points, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://www.ucl.ac.uk/global/sites/global/files/case-study/resized_images_for_website_15.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a rural village nestled in lush green hills with scattered houses and winding paths.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, panorama view, textured, blurred, dark, analogous colors, monotone, landscape, architectural, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, asymmetry, low saturation, low contrast
+
+#### Image 7
+
+<img src="https://www.ucl.ac.uk/teaching-learning/sites/teaching_learning/files/gcp_students_800x5000.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of young adults poses together in a bright indoor setting, holding documents and smiling, with posters visible in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, low angle photo, textured, wood, blurred, bright colors, analogous colors, complementary colors, group, candid, amateur, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

@@ -261,3 +261,87 @@ visual_term_image_urls: {}
 - In this example we show a different approach to the artwork composition. Here the hero image is used to carry the Leinster logo, motif, tag line and Heineken Cup Champions line and stars.
 - The content text is then displayed within the image (in a neutral, clearly visible area).
 - To draw attention to the headline or key information a vertical blue line is used to span the height of the text. The line should be the width of the text stem and in line with the left edge of the hero area.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionLukeMarshall_IrelandU20vScotJWC11.jpg?h=dd3437bd&itok=mm6sZdid" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rugby player in green is tackled by an opponent in dark blue during a nighttime match on a grass field.
+- Keywords: light on subject, moderate, natural, low angle photo, rule of third, audience perspective, blurred, dark, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionchris-cochrane-dungannon.jpg?h=dd3437bd&itok=liLeU1my" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rugby player dives into snow during a game, with snow spraying around, wearing a blue jersey and gloves, against a blue banner background.
+- Keywords: natural, bright, light on subject, low angle photo, worm eye view, point of view shot, blurred, solid, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionMichaelKeating_run_Leinster.jpg?h=dd3437bd&itok=U6cPN0pU" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rugby player in a blue jersey runs with a green and white ball, captured mid-action with a blurred background.
+- Keywords: natural, light on subject, moderate, centered composition, point of view shot, audience perspective, blurred, dark, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, motion capture, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionJohnnyHolland_ConnachtMunster_kick.jpg?h=dd3437bd&itok=1u5sMeJe" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rugby player in a red and green jersey kicks a ball during a match, with a blurred crowd in the background.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, blurred, textured, dark, bright colors, complementary colors, two tone, action, candid, sports, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, motion capture, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionMikePrendergast_YoungMunster.jpg?h=dd3437bd&itok=HwEfySrT" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a man with light hair and blue eyes, looking off-camera, against a blurred dark background.
+- Keywords: natural, light on subject, soft, close up shot, vertical composition, centered composition, blurred, dark, solid, monotone, grayscale, portrait, candid, amateur, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionIrelandU18ClubsvEngland_teamrunout.jpg?h=dd3437bd&itok=jPmoAr2r" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rugby players in green and white uniforms running outdoors, with spectators in the background under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, solid, blurred, bright colors, analogous colors, two tone, action, candid, group, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, shallow depth of field, high contrast, motion capture, asymmetry
+
+#### Image 7
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionPeterNelson_try_DungannonvUCD.jpg?h=dd3437bd&itok=bwreutzI" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rugby player in blue and white uniform falls on the grass during a match, wearing a protective headgear, with a blurred yellow banner in the background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, bright colors, complementary colors, two tone, action, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, motion capture, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionBrianCahill_Bruff4.jpg?h=dd3437bd&itok=a3O7DYae" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rugby player in a yellow jersey is tackled while holding the ball, with teammates blurred in the background.
+- Keywords: bright, natural, light on subject, low angle photo, point of view shot, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionMarkSexton_try_StMarysCollege.jpg?h=dd3437bd&itok=AfIcXdEA" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rugby player in a blue jersey dives to score, holding the ball tightly, with blurred spectators in the background.
+- Keywords: natural, light on subject, bright, low angle photo, rule of third, point of view shot, blurred, textured, light, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://cdn.irishrugby.ie/sites/default/files/styles/cc_960x540/public/stadionDungannonvULBohs2.jpg?h=dd3437bd&itok=JmI23GOQ" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rugby players in action, with one holding the ball, surrounded by teammates and opponents on a grass field.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, green, bright colors, complementary colors, two tone, action, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, motion capture, high contrast, asymmetry

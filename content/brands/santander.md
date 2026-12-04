@@ -78,6 +78,90 @@ visual_term_image_urls: {}
 - [https://www.santander.com.mx](https://www.santander.com.mx)
 - [https://www.santanderrio.com.ar](https://www.santanderrio.com.ar)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:7958f7aa-1664-4034-a238-376d4e0ef00a/as/UUID.webp?smartcrop=16-9&width=1440" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red Santander logo with flame symbol on a white background, featuring bold typography and clean design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 2
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:c78df499-627d-4b19-91d6-dbf654ce0618/as/UUID.webp?smartcrop=16-9&width=1440" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red Santander logo with flame symbol on a white background, featuring bold typography and clean design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 3
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:0f0ca903-4d4f-4e40-8fd0-05f629ce2725/as/UUID.webp?width=853&height=50" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red Santander logo with flame symbol on a white background, featuring bold typography and clean design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 4
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:a1666e92-c836-4ba5-94b7-ca0817e39481/as/UUID.webp?width=1440" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red Santander logo with flame symbol on a white background, featuring bold typography and clean design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 5
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:c5fb75c8-5f88-45c0-b275-5058d740c77b/as/UUID.webp?width=1440" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, minimalist logo for 'Work Café Santander' with black and red text, a coffee cup icon, and a diagonal red line on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, monotone, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:383884d4-5cd4-418b-9874-06a4669ab97d/as/UUID.webp?width=1440" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red Santander logo with flame symbol on a white background, featuring bold typography and clean design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 7
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:646b8448-0db1-419a-b2f7-8498958652a7/as/UUID.webp?width=1440" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red Santander logo with flame symbol on a white background, featuring bold typography and clean design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 8
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:36276307-d8d5-4f8d-a7ac-e5bfaec9e0a4/as/UUID.webp?width=300" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red Santander logo with flame symbol on a white background, featuring bold typography and clean design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 9
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:1076f3fc-38a5-4e81-9d20-52e413dec7b8/as/UUID.webp?smartcrop=16-9&width=1440" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red Santander logo with flame symbol on a white background, featuring bold typography and clean design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 10
+
+<img src="https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:2e34ec06-c37e-4bfb-8adf-5cd89b34f6e1/as/UUID.webp?smartcrop=16-9&width=1440" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red Santander logo with flame symbol on a white background, featuring bold typography and clean design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

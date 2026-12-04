@@ -327,3 +327,87 @@ visual_term_image_urls: {}
 
 - The strapline ‘BRUSSELS MEETING CENTRE’ must appear whenever the logo is used. The positioning and relationship to the logo cannot be altered. The strapline can be used in isolation.
 - Do not remove the strapline
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/oKcGONKS5knXWTEqNa3Zj/3347679952286e24579271314139ef3a/squareresin_110523_webres3500_klow_003.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A customer pays with a smartphone at a bar counter while a bartender smiles, with beer bottles and a menu board in the background.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, pattern, textured, wood, bright colors, analogous colors, two tone, candid, staged, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/5cHi4Jjteclhq0q0AxgCCX/518d666ea9d25947ed845a0be926e853/PD06269_USEN_healthcare_hero_1.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A doctor and patient interact in a bright clinic, exchanging a small object, with a city view in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, two tone, analogous colors, bright colors, staged, portrait, interior, photorealism, graphic design, illustration, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/1OxJN86LiC1ctxUzm9FYNZ/f524ab9a7eadaca3a621408041f4098b/Screenshot_2024-03-21_at_2.20.14_PM.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A customer pays with a credit card at a café counter using a Square POS system, with food and staff visible in a bright, modern setting.
+- Keywords: bright, natural, soft, point of view shot, audience perspective, centered composition, blurred, textured, wood, bright colors, analogous colors, two tone, staged, product, interior, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/7EPYUucezPp6bsQKjaz6sh/c727aa1d1f4e39a6bffee2c9a2befc3b/PD07183_-_USEN_fsr_hero_triptych_t3.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A triptych of a restaurant scene showing diners, a mobile ordering app, and a man eating, with warm lighting and modern decor.
+- Keywords: soft, natural, light on subject, point of view shot, centered composition, rule of third, blurred, textured, wood, bright colors, analogous colors, sunset colors, candid, interior, group, photorealism, staged, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/4z3R2PH7JfX7oCOEyiWqIC/def2fe5c0db4064b390be494f02db8dd/PD06480_-_USEN_Corporate_Permissions.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a dark-themed UI interface with toggle buttons for 'Allow menu changes' and 'Allow price changes', one enabled with a blue checkmark.
+- Keywords: dark, moderate, soft, centered composition, vertical composition, point of view shot, solid, blurred, monotone, two tone, grayscale, product, still-life, abstract, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/365uL4n2KXw0uTVrzkbkMu/88c68ab1441a0f285b22294e87cd4786/PD07150_-_USEN_hero_img_-_register.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles behind a retail counter with a payment terminal, merchandise, and branded items in a bright, natural-lit shop.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, audience perspective, blurred, solid, light, pastel colors, analogous colors, bright colors, candid, product, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/2XZr6L7rcfMO77iVPPRhKk/b693f5440e4340845ddaf340a20a91c0/PD07222-beauty_salon-hero-1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling woman with a black headband, receiving a hair treatment, with soft natural lighting and a blurred background.
+- Keywords: soft, light on subject, natural, close up shot, vertical composition, centered composition, blurred, textured, dark, monotone, analogous colors, beauty, portrait, candid, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/7ktbeHc7cfmseZ9Xu4RHsS/a938b464e77b63f364a0b6978708ab03/PD07040_-_USEN_Nail_Salon_Hero.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A triptych showing a spa checkout, payment screen, and manicure, emphasizing a clean, modern, and luxurious aesthetic.
+- Keywords: bright, natural, soft, point of view shot, centered composition, high angle photo, textured, wood, blurred, pastel colors, analogous colors, bright colors, staged, interior, still-life, photorealism, product, text heavy, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/1c18FXWLzqV5gl4PH1Y8K2/bbe478c86e32e576c97b9b81b947c718/PD06955_-_beauty_counter.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tattoo artist in a white hat and gloves works on a client's hand under a bright lamp in a studio setting.
+- Keywords: light on subject, bright, hard, point of view shot, centered composition, vertical composition, blurred, dark, textured, autumnal colors, analogous colors, bright colors, candid, action, portrait, photorealism, incomplete art, live stage, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/2d5q1td6cyxq/4wcZO27u9pXHWBYZRxS31g/89962b10681712a18ae661e5a6b48bec/PD05906_-_Robust_Account_Protection.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A password input field with asterisks over a dark background with colorful, floating circular shapes.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, altered perspective, solid, pattern, bright colors, complementary colors, two tone, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space

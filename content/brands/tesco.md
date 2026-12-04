@@ -89,6 +89,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/ghs/39b60bd1-c5b2-4834-9893-648a132fc6b1/aef7fb70-f784-498b-a165-3c5772893859_738714998.jpeg?h=205&w=205" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a Tesco cat litter bag featuring a black and white cat, with text and branding on a white and pink background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/ghs/d70c6e72-1a2e-4d37-911b-498acebac150/caafc77f-c7e0-4047-909b-0daad8931b8e_258434332.jpeg?h=205&w=205" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Colgate White Teeth toothpaste tube and box, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/ghs-mktg/79370f49-a986-4319-bb9a-f3981dcfe7a1/Groceries_v4.jpeg?h=205&w=205?h=205&w=205" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular arrangement of various grocery products including chips, soft drinks, and snacks, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, bird eye view, framed image, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, text heavy, photorealism, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/ghs/3bf24034-a0a4-4bf4-8f3b-1fae74901c5a/f629935b-daf0-47b2-bad2-87bff504d536_1143632942.jpeg?h=205&w=205" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stack of colorful envelopes arranged diagonally on a light background, showcasing pastel and neutral tones.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, light, transparent, pastel colors, bright colors, analogous colors, product, still-life, staged, graphic design, photorealism, incomplete art, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high saturation
+
+#### Image 5
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/marketplace/5ffd0040-1b36-4b77-ab7d-70882c4f50e1/ac4dd4d482064c3f8d8a0772d705b42f_1532376775.jpeg?h=225&w=225" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue inflatable pool with white rim and 'SPLASH!' text, filled with water, photographed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, aquatic colors, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
+#### Image 6
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/ghs/357a2f19-de71-4a62-8137-eaf01dccfbc1/b2ef197e-6240-4714-a7c4-6e614eeb1ab2_464458070.jpeg?h=205&w=205" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white number 1 birthday candle in colorful striped packaging with 'party!' text, presented in a product-style shot.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, pattern, transparent, bright colors, pastel colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/ghs/1883e51f-8a81-4555-99c0-eec1b7eba544/76a68874-144d-4569-845d-e26f65bb85b4.jpeg?h=225&w=225" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a Tesco meal for two featuring chicken tikka masala and chicken jalfrezi with vibrant food presentation and text overlay.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, pattern, textured, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/ghs/49940366-6aa7-4042-b2ae-8056fe0148a4/f5e1d095-5bd3-4d01-983a-17e06ba9fb12_324691732.jpeg?h=225&w=225" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 450g tub of Flora Buttery spread with a sunflower design, labeled rich and creamy, presented against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, analogous colors, autumnal colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/ghs/09051535-0a74-49e8-a122-06521e22c826/2e6b9bbc-ea4e-460a-bf56-6cfdafe98216_1029121140.jpeg?h=205&w=205" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A packaged loaf of Warburtons Original Farmhouse bread, shown against a plain white background with clear branding.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://digitalcontent.api.tesco.com/v2/media/ghs-mktg/79370f49-a986-4319-bb9a-f3981dcfe7a1/Groceries_v4.jpeg?h=205&w=205" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular arrangement of various grocery products including chips, soft drinks, and snacks, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, bird eye view, framed image, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, text heavy, photorealism, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
 ## Additional Properties
 
 | Property | Value |

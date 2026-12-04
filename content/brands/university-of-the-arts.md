@@ -78,6 +78,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,q_auto,w_2000,g_auto,g_auto/https://www.arts.ac.uk/__data/assets/image/0025/554155/Prospectus-landing-page.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage featuring fashion textiles, a hand holding a beaded bracelet, a digital abstract, and a plant under a glass dome.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, vertical composition, solid, gradient, blurred, bright colors, complementary colors, autumnal colors, product, fashion, still-life, graphic design, illustration, wave pattern, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,q_auto,w_2000,g_auto,g_auto/https://www.arts.ac.uk/__data/assets/image/0023/232916/59416.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in colorful attire sits among fabrics and textures on a stone floor, creating a vibrant, artistic composition.
+- Keywords: natural, soft, light on subject, rule of third, high angle photo, audience perspective, textured, blurred, solid, bright colors, pastel colors, complementary colors, fashion, portrait, staged, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 3
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,q_auto,w_2000,g_auto,g_auto/https://www.arts.ac.uk/__data/assets/image/0019/441280/Glyph-in-Granules-Amara.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sculptural arrangement of beige, textured blocks and a crumbly top layer, displayed on a pedestal against a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, analogous colors, bright colors, still-life, product, staged, photorealism, incomplete art, abstract, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,g_auto,h_505,q_auto/https://www.arts.ac.uk/__data/assets/image/0028/463843/Book-Illustration-SS24-27.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of handmade cardboard stencils with blue ink prints, arranged on a white surface, showcasing a creative art project in progress.
+- Keywords: natural, moderate, light on subject, high angle photo, corner shot, rule of third, solid, textured, light, two tone, aquatic colors, monotone, still-life, amateur, abstract, incomplete art, graphic design, illustration, fully focused subject, close up shot, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,q_auto,w_2000,g_auto,g_auto/https://www.arts.ac.uk/__data/assets/image/0027/446724/R6AC3315.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful group of graduates in caps and gowns celebrate outdoors, tossing hats and cheering under a bright sky.
+- Keywords: natural, bright, light on subject, low angle photo, panorama view, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, group, candid, action, photorealism, staged, incomplete art, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, motion capture
+
+#### Image 6
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,q_auto,w_2000,g_auto,g_auto/https://www.arts.ac.uk/__data/assets/image/0019/305704/Imaginary-characters-costumes.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two mannequins dressed in patterned, artistic garments displayed in a gallery setting with neutral walls and tiled flooring.
+- Keywords: moderate, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, aquatic colors, complementary colors, bright colors, fashion, staged, product, wave pattern, incomplete art, graphic design, mid shot, fully focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,q_auto,w_2000,g_auto,g_auto/https://www.arts.ac.uk/__data/assets/image/0027/381384/66079.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling friends wearing colorful hats, captured in a candid, close-up street photo with a blurred background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, dark, bright colors, pastel colors, complementary colors, candid, group, street, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,q_auto,w_2000,g_auto,g_auto/https://www.arts.ac.uk/__data/assets/image/0025/329542/Make-Money-by-Giada-Maestra.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated scene with a person, a stretching cat, and art supplies on a textured blue background.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, point of view shot, textured, solid, dark, bright colors, analogous colors, pastel colors, abstract, still-life, interior, illustration, cartoon, incomplete art, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,q_auto,w_2000,g_auto,g_auto/https://www.arts.ac.uk/__data/assets/image/0024/328416/Digital-Portfolio-by-Gracie-Dahl-2000.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated scene of a woman walking past colorful buildings with a sign reading 'INTERVIEW' taped to a door.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, audience perspective, textured, solid, pattern, two tone, bright colors, complementary colors, illustration, abstract, staged, cartoon, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://ual-media-res.cloudinary.com/image/fetch/c_fill,f_auto,fl_lossy,q_auto,w_2000,g_auto,g_auto/https://www.arts.ac.uk/__data/assets/image/0022/340438/Mathushaa_Sagthidas_Intl_landing_page_hero.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding colorful printed cards and photographs, arranged in a flat lay with vibrant patterns and images.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, pattern, textured, bright colors, complementary colors, analogous colors, still-life, candid, abstract, graphic design, illustration, incomplete art, fully focused subject, multiple focal points, close up shot, high saturation, high contrast, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

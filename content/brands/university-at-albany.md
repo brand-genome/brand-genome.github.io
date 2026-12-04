@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ualbanysports.com/images/2026/5/16/IMG_4769.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of female rowers in synchronized action on a sunny day, gliding across a river with lush green trees in the background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, audience perspective, blurred, textured, bright colors, aquatic colors, complementary colors, action, group, candid, photorealism, motion capture, asymmetry, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ualbanysports.com/images/2026/6/1/AE-Metro_Challenege.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design promoting the America East-Metro Basketball Challenge with logos, text, and a mascot on a textured white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, textured, light, bright colors, complementary colors, two tone, graphic design, typography, staged, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ualbanysports.com/images/2023/6/5/General_1_Yale_Strobel.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a field hockey stick striking a white ball on green turf, with motion blur and splattered grass.
+- Keywords: bright, natural, light on subject, low angle photo, worm eye view, centered composition, textured, solid, bright colors, analogous colors, two tone, action, sports, still-life, photorealism, incomplete art, motion capture, close up shot, fully focused subject, isolated focal point, high contrast, pixelated image
+
+#### Image 4
+
+<img src="https://ualbanysports.com/images/2026/4/4/Welcome_Kelly_Morrone_copy.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic welcoming Kelly Morrone as head coach of UAlbany women's basketball, featuring her portrait and team branding.
+- Keywords: bright, soft, light on subject, rule of third, vertical composition, centered composition, blurred, textured, pattern, two tone, complementary colors, bright colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ualbanysports.com/images/2026/5/29/0R0A3495.JPG?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An athlete in a purple 'Albany' jersey mid-jump during a track and field event at UK Track & Field facility.
+- Keywords: natural, light on subject, moderate, centered composition, audience perspective, low angle photo, blurred, textured, dark, bright colors, analogous colors, complementary colors, action, candid, amateur, photorealism, text heavy, typography, shallow depth of field, isolated focal point, fully focused subject, motion capture, high contrast, negative space
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ualbanysports.com/images/2026/5/20/Baseball_vs_Maine_5-20-26-1.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Baseball players in purple uniforms lean on dugout railing, watching game intently under bright natural light.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, horizontal composition, blurred, solid, dark, bright colors, analogous colors, two tone, candid, group, action, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ualbanysports.com/images/2026/4/25/16x9_KatParisi_2_Siena_G1__Warzocha.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softball player in a purple and white uniform at bat, with a blurred crowd and 'UAlbany Softball' banner in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, low angle photo, blurred, solid, textured, bright colors, analogous colors, two tone, action, sports, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ualbanysports.com/images/2026/6/10/20260319_UAlbany_SB18137.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Female rowers in action on a sunny day, splashing water as they row in a racing shell.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, dark, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, motion capture, wave pattern, shallow depth of field, bokeh effect, partly focused subject, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ualbanysports.com/images/2026/4/9/BCD_2025_10_25-9937.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle shot of a women's rowing team in action on a choppy river, wearing matching uniforms and sunglasses.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, dark, aquatic colors, bright colors, analogous colors, action, group, candid, photorealism, wave pattern, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, motion capture, asymmetry
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ualbanysports.com/images/2026/5/18/Untitled-1.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two athletes in white and purple uniforms, one holding a volleyball, the other in lacrosse gear, during a staged sports photo.
+- Keywords: bright, light on subject, studio, rule of third, centered composition, audience perspective, blurred, solid, dark, bright colors, complementary colors, analogous colors, action, staged, sports, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

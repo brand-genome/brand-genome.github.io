@@ -81,6 +81,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2026/6/12/Ure_LcrDi.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black puffer jacket stands on a football field with a stadium in the blurred background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, dark, monotone, two tone, portrait, candid, staged, photorealism, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2025/5/28/branded_team_m4SNT.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue inflatable tunnel with 'BOLD' in yellow letters on a sports field, with people and equipment visible in the background.
+- Keywords: natural, bright, light on subject, low angle photo, worm eye view, altered perspective, blurred, textured, bright colors, two tone, complementary colors, candid, live stage, group, typography, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2025/11/28/Action_Shots_of_Noah_Bickford_and_Luc_Ihama.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two soccer players in action on a field, one kicking the ball, the other running, both in white and blue uniforms.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, blurred, textured, dark, bright colors, two tone, complementary colors, action, candid, sports, photorealism, motion capture, asymmetry, shallow depth of field, fully focused subject, isolated focal point, high contrast
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2026/5/15/mckee_cover.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hockey player in a white and navy uniform with yellow accents skates on the ice, holding a stick, during a game or practice.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, low angle photo, blurred, textured, transparent, bright colors, complementary colors, analogous colors, action, sports, candid, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2026/6/3/Elise_cover_photo.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a striped shirt holds a blue and yellow FIVB volleyball against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, blurred, complementary colors, bright colors, two tone, portrait, staged, fashion, photorealism, text heavy, illustration, fully focused subject, shallow depth of field, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2025/8/6/Theme_Games_Web_Header_Image_2025.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for 2025-2026 season theme games with dates and icons on a blue gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, symmetric, gradient, solid, dark, two tone, bright colors, complementary colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2025/10/30/Justin_Santos_controls_the_ball.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two soccer players compete for the ball on a green field during a night game with spectators in the background.
+- Keywords: bright, light on subject, hard, low angle photo, rule of third, centered composition, blurred, textured, dark, bright colors, complementary colors, two tone, action, candid, sports, photorealism, live stage, shallow depth of field, isolated focal point, fully focused subject, high contrast, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2026/4/24/isabella_lane_cover.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue and yellow hockey jersey holds a hockey stick in front of a vibrant TMU-themed backdrop.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, audience perspective, pattern, textured, bright colors, complementary colors, two tone, portrait, staged, sports, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2026/5/21/Champ_Awards_Web_Graphic.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for the 2025-26 OUA Champ Awards highlighting TMU Bold's Instagram as Best Social Media Account, featuring a collage of sports and team images.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, gradient, solid, bright colors, complementary colors, two tone, action, group, portrait, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ryersonrams.ca/images/2025/10/19/cover_photo_19_7MTzl.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Nighttime soccer match with players in red and blue kits chasing the ball on a well-lit field.
+- Keywords: bright, light on subject, hard, rule of third, low angle photo, audience perspective, blurred, dark, textured, bright colors, complementary colors, two tone, action, candid, amateur, photorealism, incomplete art, motion capture, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

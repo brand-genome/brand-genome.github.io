@@ -78,6 +78,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/D5CB-1CA2-4123-ABBF-6657.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grand historic mansion with symmetrical architecture, set against a bright blue sky, surrounded by manicured lawns and trees.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, textured, solid, bright colors, analogous colors, autumnal colors, architectural, historical, landscape, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/FB5E-4B2C-472C-B3B3-1B8C.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, five-petal diagram illustrating five courses on patient safety and system design with icons and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, illustration, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space
+
+#### Image 3
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/64E8-4111-39B3-4DBD-1252.JPG" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of two formal white cards with elegant text and a floral emblem, set against a dark background.
+- Keywords: dark, soft, light on subject, corner shot, centered composition, vertical composition, solid, textured, grayscale, monotone, two tone, still-life, product, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/E534-8B49-73DA-BDF9-1253.JPG" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of two formal white cards with elegant text and a floral emblem, set against a dark background.
+- Keywords: dark, soft, light on subject, corner shot, centered composition, vertical composition, solid, textured, grayscale, monotone, two tone, still-life, product, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/FCA0-22F1-4892-A6AE-8D27.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a metallic key with 'RONIS' engraved, attached to a keyring, lying on a light gray surface.
+- Keywords: moderate, soft, light on subject, bird eye view, centered composition, vertical composition, solid, light, textured, grayscale, monotone, two tone, still-life, product, amateur, photorealism, text heavy, vintage, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/6754-8CA7-4F68-AF3E-1BFC.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D wireframe globe with blue text '3DMC' overlaid, featuring a network of connected nodes and lines.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, transparent, pattern, textured, two tone, monotone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, high contrast
+
+#### Image 7
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/3137-FAA9-44C0-9374-3FD5.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue background with a white world map and bold white text reading 'BRITISH INTERNATIONAL HISTORY GROUP'.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, light, two tone, monotone, aquatic colors, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/default.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale placeholder image with centered text 'NO IMAGE AVAILABLE' on a plain light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, grayscale, monotone, two tone, abstract, staged, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/C4A0-58AF-4D88-A658-0EE0.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people engaged in a discussion around a table in a brightly lit indoor setting with orange walls.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, solid, blurred, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, incomplete art, text heavy, mid shot, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://cdn.wpmeducation.com/53544f/c8a9d691fa/0F0A-FC44-E4D6-E7D0-0923.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of two white documents with red text overlay, placed on a dark surface, suggesting historical computer science department materials.
+- Keywords: bright, light on subject, soft, corner shot, centered composition, high angle photo, solid, dark, textured, grayscale, monotone, two tone, still-life, product, historical, text heavy, graphic design, vintage, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

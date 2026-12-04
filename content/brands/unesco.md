@@ -84,6 +84,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.unesco.org/sites/default/files/styles/thumb_pub_cover_large/public/unesdoc_medias/0000397874.png.webp?itok=cskKkCNG&width=205&height=290" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated poster showing a woman's face split into nature scenes, promoting UNESCO-designated sites with global and local contributions.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, pattern, textured, bright colors, analogous colors, complementary colors, landscape, botanical, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, cut-out, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://www.unesco.org/sites/default/files/styles/thumb_pub_cover_large/article/unesdoc_medias/0000396638.png.webp?itok=2FCbT0Tl&width=223&height=290" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration of a media-themed structure on a blue background, representing UNESCO's report on freedom of expression and media development.
+- Keywords: bright, light on subject, soft, bird eye view, altered perspective, centered composition, solid, dark, gradient, bright colors, complementary colors, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://www.unesco.org/sites/default/files/styles/small_fixed/public/cover-journee-mondiale-patrimoine.jpg.webp?itok=pRLTl7NU&width=289&height=192" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up still-life of vintage audio cassettes and film strips arranged on a dark surface, evoking nostalgia for analog media.
+- Keywords: bright, studio, light on subject, high angle photo, centered composition, vertical composition, solid, dark, transparent, grayscale, monotone, two tone, still-life, product, staged, vintage, photorealism, graphic design, fully focused subject, close up shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.iiep.unesco.org/sites/default/files/styles/small_fixed/article/2026-06/shutterstock_1973542769.jpg.webp?itok=xtANWt_G&width=289&height=192" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in colorful dresses carry baskets on their heads in a dry, dusty rural landscape.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, solid, bright colors, complementary colors, analogous colors, candid, portrait, street, photorealism, vintage, historical, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-05/tvet.png.webp?itok=Gm8QVlBo&width=289&height=192" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in colorful attire sews fabric at a table with a sewing machine in the background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, vertical composition, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, portrait, interior, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.unesco.org/sites/default/files/styles/thumb_pub_cover_large/public/unesdoc_medias/0000375147.png.webp?itok=C53_LiL4&width=223&height=290" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cover of Global Ocean Science Report 2020 featuring a blue textured globe, ocean waves, and logos, emphasizing ocean sustainability.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, bird eye view, textured, gradient, pattern, aquatic colors, monotone, analogous colors, abstract, graphic design, landscape, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.ioc.unesco.org/sites/default/files/styles/small_fixed/public/2026-06/OceanImageBank_NicolasJob_3.jpg.webp?itok=XWLN1YNR&width=289&height=192" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a gloved hand scraping barnacles from a wooden surface near water, capturing a moment of manual labor.
+- Keywords: natural, bright, light on subject, point of view shot, close up shot, low angle photo, blurred, textured, dark, aquatic colors, two tone, monotone, candid, action, street, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, high contrast
+
+#### Image 8
+
+<img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-05/MAB_VIVO_Malaysia_Header.png.webp?itok=QnEEIExh&width=289&height=192" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in blue shirts taking a selfie outdoors, with a blurred background of others and greenery.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, selfie, group, candid, photorealism, amateur, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/IMG_6930Stinglessbees.jpg.webp?itok=IG7DYOlz&width=289&height=192" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of bees on a honeycomb with blurred background, showcasing natural textures and warm autumnal tones.
+- Keywords: natural, light on subject, bright, close up shot, centered composition, high angle photo, blurred, textured, dark, autumnal colors, analogous colors, bright colors, still-life, botanical, amateur, photorealism, incomplete art, macro shot, shallow depth of field, isolated focal point, high contrast, bokeh effect, asymmetry
+
+#### Image 10
+
+<img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-05/EducationWorldForum.jpg.webp?itok=T9UryI1i&width=289&height=192" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium labeled 'Education World Forum' against a blue gradient background.
+- Keywords: light on subject, bright, soft, centered composition, vertical composition, audience perspective, gradient, solid, monotone, two tone, bright colors, live stage, portrait, staged, text heavy, graphic design, typography, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

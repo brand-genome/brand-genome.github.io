@@ -209,3 +209,87 @@ visual_term_image_urls: {}
 - This collaboration is for use within the app only.
 - The colour palette changes to include the Messina green.
 - The logo colour does not change to Messina green. The white logo can instead be placed on top of Messina green.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/user_images/lx5C-U5of_large.jpg?crop=498:498;0,0&downsize=120:*&output-format=jpg&output-quality=auto" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with long brown hair smiles in a selfie, wearing a black jacket and yellow top, against a brick wall with framed art.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, textured, wood, blurred, bright colors, analogous colors, two tone, portrait, selfie, candid, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/2026-06/15/16/thumb/FZ3D82MM2.jpg?crop=3000%3A2000%3B0%2C0&downsize=720%3A*&fill=307%3A203%3Bcenter%2Ctop&output-format=auto&output-quality=auto" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of male and female human anatomy in profile, showing internal organs with labels against a light blue background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, two tone, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, silhouette, symmetric, negative space
+
+#### Image 3
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/user_images/R4F5UXuzo_large.jpg?crop=499:500;0,165&downsize=120:*&output-format=jpg&output-quality=auto" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white top and sneakers sits on a wooden deck, arms outstretched, with a wooden structure and greenery in the background.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, point of view shot, wood, textured, background as frame, bright colors, analogous colors, portrait, selfie, fashion, photorealism, staged, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/user_images/O94NB8cNK_large.jpg?crop=400%253A400%253B0%252C0&downsize=120:*&output-format=jpg&output-quality=auto" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses and long hair, wearing a light sweater, standing against a wooden background in soft, even lighting.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, textured, wood, solid, monotone, pastel colors, low saturation, portrait, staged, amateur, photorealism, vintage, graphic design, fully focused subject, close up shot, isolated focal point, vignette, low contrast
+
+#### Image 5
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/2026-06/09/01/thumb/DJPQBZu30.jpg?crop=2993%3A1054%3B4%2C0&resize=1250%3A440&output-format=auto&output-quality=100" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two modern living room interiors with contrasting color schemes, wooden accents, and large windows, connected by a yellow arrow.
+- Keywords: natural, bright, soft, corner shot, centered composition, high angle photo, textured, wood, solid, analogous colors, two tone, bright colors, interior, architectural, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/user_images/PX8PHPMrY_large.jpg?crop=454%25252525252525252525252525252525252525252525252525252525252525253A454%25252525252525252525252525252525252525252525252525252525252525253B23%2525252525252525252525252525252525252525252525252525252&downsize=120:*&output-format=jpg&output-quality=auto" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long dark hair and glasses stands in front of a bright blue wooden wall, wearing a brown top.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, high angle photo, solid, textured, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/2026-06/11/17/thumb/QrgZ7jLk5.jpg?crop=1245%3A830%3B3%2C0&resize=300%3A%2A&output-format=auto&output-quality=auto" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Split image showing a smiling woman with a headscarf and two insulated water bottles by a pool, with text overlay praising summer use.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, light, bright colors, aquatic colors, two tone, product, candid, selfie, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/user_images/UAXfh33TK_large.jpg?crop=500%3A500%3B0%2C27&downsize=120:*&output-format=jpg&output-quality=auto" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with long hair against a bright pink solid background, softly lit and centered in the frame.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, colored, bright colors, pastel colors, monotone, portrait, beauty, fashion, photorealism, staged, incomplete art, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/2026-06/13/15/thumb/Rzl2UWBar.jpg?crop=2500%3A880%3B0%2C303&resize=1250%3A440&output-format=auto&output-quality=100" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Split image: left shows animated characters Buzz Lightyear and Woody; right shows a house with a swimming pool and black fence.
+- Keywords: bright, natural, light on subject, low angle photo, point of view shot, altered perspective, solid, transparent, bright colors, complementary colors, aquatic colors, architectural, landscape, still-life, cartoon, illustration, photorealism, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://img.buzzfeed.com/buzzfeed-static/static/user_images/R6Tv0Xt31_large.jpg?crop=500%25253A500%25253B0%25252C0&downsize=120:*&output-format=jpg&output-quality=auto" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with vibrant teal-green hair in a close-up selfie, softly lit with a blurred light background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, light, bright colors, analogous colors, aquatic colors, portrait, selfie, candid, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space

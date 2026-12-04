@@ -432,6 +432,90 @@ visual_term_image_urls: {}
 - Apparel dark green Cotton 18-6024 TCX Plastics PQ-357C Polyester 18-6032 TSX
 - Apparel light green Cotton 15-0545 TCX Plastics PQ-2285C Polyester 14-0255 TSX Polyester (alt standalone) 16-0163 TSX
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/oaw3z7v3x0ep/e4Y0Y14bxMplEK5yN2m1S/46399eb713cbee6e1e88125adaa17ab4/Windows-Homepage-Hero-Gaming-Static__2_.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red sports car speeds on a dark highway at night, illuminated by headlights with motion blur and road markings visible.
+- Keywords: dark, light on subject, light glare, low angle photo, rule of third, point of view shot, textured, blurred, monotone, two tone, action, street, staged, photorealism, motion capture, incomplete art, motion blur, multiple focal points, partly focused subject, long exposure, high contrast
+
+#### Image 2
+
+<img src="https://cdn.techcommunity.microsoft.com/assets/Blade/Local_Event_Blade2.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals collaborate at a wooden table with laptops, surrounded by bright windows and modern office decor.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, blurred, transparent, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high saturation
+
+#### Image 3
+
+<img src="https://cms-assets.xboxservices.com/assets/c4/98/c4982f22-034b-49b5-b7d9-fc2805daf6d2.jpg?n=2408_1_DayOne.jpg&q=90&o=f&w=480&h=270" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of diverse images including racing cars, fantasy art, portraits, and a village scene, showcasing varied lighting, perspectives, and artistic styles.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, blurred, textured, gradient, bright colors, complementary colors, sunset colors, action, portrait, illustration, graphic design, text heavy, motion blur, multiple focal points, partly focused subject, high contrast, motion capture, asymmetry
+
+#### Image 4
+
+<img src="https://cms-assets.xboxservices.com/assets/1e/47/1e47db8b-5aba-4a97-b104-7daeb0a6f23f.jpg?n=PartnerSubsLockup-11.25.jpg&q=90&o=f&w=562&h=316" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional collage featuring Fortnite Crew, EA Play, and Ubisoft+ with game covers and characters in vibrant, stylized artwork.
+- Keywords: bright, natural, light on subject, centered composition, altered perspective, framed image, gradient, pattern, solid, bright colors, complementary colors, sunset colors, product, staged, graphic design, typography, illustration, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://news.microsoft.com/source/wp-content/uploads/2026/06/microsoft-imecemobil-pinar-unsal-farmer-1024x576.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman inspects flowering plants in a greenhouse, surrounded by rows of potted shrubs under a translucent roof.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, transparent, bright colors, analogous colors, botanical, candid, portrait, photorealism, staged, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://cms-assets.xboxservices.com/assets/56/9e/569e0dd8-9029-4e08-ad6d-45db65a200ed.jpg?n=XGP-PC_VideoThumbnail_1920x1080.jpg&q=90&o=f&w=562&h=316" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue twin-engine aircraft flies over a vast network of lakes and green islands under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, gradient, bright colors, aquatic colors, complementary colors, landscape, sky, action, photorealism, illustration, staged, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cms-assets.xboxservices.com/assets/71/c6/71c6eb84-bd08-4d83-a105-3444145efb24.png?n=54980885_Image-0_Ways-to-Play-ROG_1083x1222.png&nbsp;" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black handheld gaming device with a screen displaying game icons, set against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, dark, transparent, monotone, two tone, bright colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://cms-assets.xboxservices.com/assets/ed/f8/edf81edb-011f-4499-b73a-b6243e9340d3.jpg?n=Ultimate-DayOne_Tulip_V2.jpg&q=90&o=f&w=562&h=316" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of five distinct illustrated characters from various genres, featuring vibrant colors, dramatic lighting, and dynamic compositions.
+- Keywords: colored, dark, light on subject, vertical composition, centered composition, altered perspective, blurred, textured, bright colors, complementary colors, sunset colors, illustration, action, portrait, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://cms-assets.xboxservices.com/assets/bd/cb/bdcb0ca4-03a5-44f3-b192-21980027bbfd.jpg?n=Ultimate+Standard+Play+Any+Screen.jpg&q=90&o=f&w=562&h=316" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged product display featuring gaming consoles, PCs, and screens showcasing vibrant game scenes against a dark gradient background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, audience perspective, solid, dark, gradient, bright colors, complementary colors, analogous colors, product, staged, still-life, graphic design, photorealism, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://news.microsoft.com/source/wp-content/uploads/2026/06/Lab_1-002-1024x683.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lab technician in a white coat and blue gloves uses a multi-channel pipette to transfer liquid into an orange tray in a laboratory setting.
+- Keywords: bright, light on subject, soft, point of view shot, centered composition, audience perspective, blurred, solid, light, bright colors, complementary colors, analogous colors, staged, still-life, product, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

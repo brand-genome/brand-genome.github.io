@@ -371,6 +371,90 @@ visual_term_image_urls: {}
 - O sistema de construção não suporta nomes para sub-áreas cujo comprimento seja menor do que a menção do produto-pai, pelo que deve optar-se por um nome de sub-área comprido o suficiente para não destruir o equilíbrio gráfico da composição.
 - Caso surja necessidade de aplicar uma exceção a esta regra, o naming deve ser sempre decidido pela Unidade SAPO, com o acompanhamento da equipa de Gestão Estratégica de Marca.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://eco.imgix.net/uploads/2026/05/cropped-47069107-1-scaled-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smooth gradient from dark to light gray with no distinct subject or text, creating an abstract, minimalist visual.
+- Keywords: dark, soft, vignette, centered composition, vertical composition, altered perspective, gradient, solid, grayscale, monotone, two tone, abstract, still-life, product, graphic design, incomplete art, gaussian blur, unfocused subject, shallow depth of field, low contrast, asymmetry
+
+#### Image 2
+
+<img src="https://eco.imgix.net/uploads/2026/06/art-galp-mundialfutebol-energia-1920x1080px.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred, monochromatic abstract image with soft lighting and no distinct subject or text.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, blurred, monotone, pastel colors, analogous colors, abstract, still-life, product, graphic design, incomplete art, gaussian blur, unfocused subject, shallow depth of field, low contrast, low saturation, negative space
+
+#### Image 3
+
+<img src="https://eco.imgix.net/uploads/2025/12/cropped-45246267-scaled-1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smooth gradient background with soft, muted tones and no distinct subject or text.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, blurred, monotone, grayscale, two tone, abstract, still-life, product, graphic design, incomplete art, gaussian blur, unfocused subject, shallow depth of field, low contrast, low saturation, negative space
+
+#### Image 4
+
+<img src="https://eco.imgix.net/uploads/2026/06/cropped-fintech-house.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred, gradient gray image with no distinct subject, featuring soft lighting and abstract composition.
+- Keywords: dark, soft, moderate, centered composition, vertical composition, altered perspective, gradient, solid, grayscale, monotone, two tone, abstract, still-life, amateur, incomplete art, graphic design, gaussian blur, unfocused subject, shallow depth of field, low contrast, low saturation, negative space
+
+#### Image 5
+
+<img src="https://eco.imgix.net/uploads/2026/06/cropped-buj-greenvolt-power-scaled-1.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smooth gradient from blue to gray with no distinct subjects or text, creating an abstract, minimalist visual effect.
+- Keywords: soft, moderate, natural, centered composition, vertical composition, altered perspective, gradient, solid, blurred, monotone, two tone, pastel colors, abstract, sky, landscape, incomplete art, gaussian blur, unfocused subject, shallow depth of field, low contrast, negative space
+
+#### Image 6
+
+<img src="https://eco.imgix.net/uploads/2026/06/cropped-43814418-scaled-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred, gradient-toned abstract image with soft lighting and no discernible subject or text.
+- Keywords: dark, soft, moderate, centered composition, vertical composition, altered perspective, gradient, blurred, solid, monotone, grayscale, two tone, abstract, still-life, amateur, incomplete art, graphic design, gaussian blur, unfocused subject, shallow depth of field, low contrast, low saturation, negative space
+
+#### Image 7
+
+<img src="https://eco.imgix.net/uploads/2026/06/cropped-exercito-pandur-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale gradient image with no distinct subject or text, featuring soft lighting and abstract composition.
+- Keywords: soft, moderate, dark, centered composition, vertical composition, altered perspective, gradient, solid, blurred, grayscale, monotone, two tone, abstract, still-life, amateur, incomplete art, graphic design, gaussian blur, unfocused subject, shallow depth of field, low contrast, low saturation, negative space
+
+#### Image 8
+
+<img src="https://eco.imgix.net/uploads/2023/06/cropped-34237070-scaled-1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solid light blue gradient background with no visible subjects or text, appearing minimalist and abstract.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, high angle photo, solid, gradient, light, monotone, pastel colors, grayscale, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, low saturation, low contrast, negative space
+
+#### Image 9
+
+<img src="https://eco.imgix.net/uploads/2026/06/duarte-lebre-de-freitas.png?w=300&auto=compress,format" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man in a suit and tie, with a transparent background and studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, transparent, solid, light, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, negative space, high contrast
+
+#### Image 10
+
+<img src="https://eco.imgix.net/uploads/2026/06/cropped-m113-exercito-1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smooth gradient background with soft, muted tones and no distinct subject or text.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, blurred, monotone, grayscale, pastel colors, abstract, still-life, interior, incomplete art, graphic design, gaussian blur, unfocused subject, shallow depth of field, low contrast, low saturation, negative space
+
 ## Additional Properties
 
 | Property | Value |

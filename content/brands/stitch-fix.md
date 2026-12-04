@@ -75,6 +75,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/f_auto,q_auto/v1723143406/landing-pages/pages/US/women/activewear/fix-box.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flat lay of clothing and sneakers arranged around a box with 'STITCH' text, showcasing a curated fashion product display.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, light, pastel colors, analogous colors, bright colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high saturation
+
+#### Image 2
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/f_auto,q_auto/v1781288867/landing-pages/pages/US/gateway/FY26Q4-Gateway/SIOM/gateway_features_01.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A virtual try-on interface showing a woman in a blue dress with accessories, set against a light background with text and UI elements.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, bright colors, analogous colors, fashion, product, staged, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/f_auto,q_auto/v1747242043/landing-pages/pages/US/women/plus/Spring%202025/plus_price_01.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman models a green tee and cream pants with a denim jacket, promoting tees starting at $29.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, analogous colors, two tone, pastel colors, fashion, product, portrait, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/q_auto,c_fit,f_auto,w_377/v1747160724/landing-pages/pages/US/men/big-tall/SP%202025/bigtall_panel.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fashion styling collage featuring a couple and clothing items, with text overlay and product display.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, analogous colors, pastel colors, fashion, product, candid, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, cut-out, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/q_auto,c_fit,f_auto,w_377/v1744698049/landing-pages/pages/US/women/maternity/SP25/mat_panel.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white shirt and jeans poses outdoors with a handbag, smiling, against a backdrop of greenery and pink flowers.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, rule of third, textured, blurred, solid, analogous colors, bright colors, two tone, fashion, portrait, candid, photorealism, vintage, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/f_auto,q_auto/v1724284321/ELT/Matt_Baer2.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a black bomber jacket, photographed in a softly lit indoor setting with blurred wooden shelves in the background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, point of view shot, blurred, textured, wood, monotone, two tone, dark, portrait, fashion, staged, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/f_auto,q_auto/v1779202006/gateway-redesign-demo-assets/FY26-Gateway-Summer%20Refresh/Control/Hero/Men/M_1_Everyday_Wear.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in casual summer outfits with clothing items displayed around them in a bright outdoor setting.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, altered perspective, blurred, textured, transparent, pastel colors, analogous colors, bright colors, fashion, product, staged, graphic design, photorealism, cut-out, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/f_auto,q_auto/v1723835871/landing-pages/pages/US/body%20fit%20transformation/bodyfit_stats_2.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five light teal stars in a row, with the last star outlined and empty, on a white background.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, symmetric, solid, transparent, light, pastel colors, monotone, aquatic colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, high saturation
+
+#### Image 9
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/f_auto,q_auto/v1779201870/gateway-redesign-demo-assets/FY26-Gateway-Summer%20Refresh/Control/Hero/Women/W_3_Everyday.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fashion collage featuring two women in summer outfits with clothing items arranged around them on a porch background.
+- Keywords: bright, natural, light on subject, centered composition, altered perspective, vertical composition, textured, wood, transparent, pastel colors, analogous colors, bright colors, fashion, product, staged, graphic design, cut-out, illustration, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://d3n78nkjl8tizo.cloudfront.net/stitch-fix/image/upload/f_auto,q_auto/v1747077692/landing-pages/pages/US/evergreen/brandstats_02.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five light teal stars in a row, with the last star outlined and empty, on a white background.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, symmetric, solid, transparent, light, pastel colors, monotone, aquatic colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, high saturation
+
 ## Additional Properties
 
 | Property | Value |

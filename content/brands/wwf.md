@@ -83,6 +83,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/hero_s/public/2016-09/Medium_WW176674.jpg?h=60fd9292&itok=WiA3zfp2" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dense colony of king penguins and their brown chicks gathered closely together in a natural habitat.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, bird eye view, textured, pattern, solid, bright colors, complementary colors, analogous colors, group, candid, wildlife, photorealism, vintage, illustration, multiple focal points, fully focused subject, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/hero_s/public/2016-09/Large_WW180307.jpg?h=4997dc06&itok=xSvP-f3q" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of marked elephant tusks stacked together, showing identification codes in black ink on textured ivory surfaces.
+- Keywords: dark, natural, light on subject, worm eye view, low angle photo, close up shot, textured, wood, monotone, analogous colors, autumnal colors, still-life, historical, product, text heavy, typography, photorealism, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/ar_3x2_640px/public/2024-12/Medium_WW1339968.jpg?h=eb585c1e&itok=yvrgcBKP" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A water vole peeks from a moss-covered pipe by a reflective pond, surrounded by lush green foliage.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, framed image, textured, blurred, dark, analogous colors, bright colors, aquatic colors, botanical, landscape, candid, photorealism, staged, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/ar_3x2_640px/public/2024-08/Medium_WW1297324.jpg?h=10d202d3&itok=Wildqujy" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male orangutan rests on a tree branch in a lush green rainforest, looking directly at the camera.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, point of view shot, textured, blurred, wood, bright colors, analogous colors, autumnal colors, wildlife, landscape, candid, photorealism, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/hero_s/public/2016-09/Medium_WW216029.jpg?h=f5395998&itok=tJ2NDk41" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a vast wetland with winding water channels and green vegetation, set against distant hazy mountains.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, textured, gradient, blurred, aquatic colors, analogous colors, two tone, landscape, botanical, abstract, photorealism, asymmetry, negative space, wide angle shot, multiple focal points, fully focused subject, low contrast
+
+#### Image 6
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/square_l/public/2026-05/_WW1297629.jpg?h=ffaa961e&itok=Ep4BekQT" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bumblebee pollinates a purple flower amidst green grass, captured in sharp focus with a blurred natural background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, low angle photo, blurred, textured, green, bright colors, analogous colors, complementary colors, botanical, still-life, action, photorealism, macro, shallow depth of field, isolated focal point, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/hero_s/public/2016-09/Medium_WW185959_1.jpg?h=4233dd59&itok=kFem9ew4" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vast herd of wildebeests grazing in a golden savanna under a clear blue sky.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, solid, autumnal colors, analogous colors, bright colors, landscape, candid, group, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/links_block_call_to_action/public/2020-04/testread.jpg?h=af64fd07&itok=qYIunXiC" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two snow leopards nuzzle in snow-covered mountains under bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, rule of third, blurred, gradient, textured, complementary colors, bright colors, analogous colors, landscape, wildlife, action, photorealism, staged, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/hero_s/public/2016-09/Large_WW22530_0.jpg?h=4997dc06&itok=tnjESQPO" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white-throated dipper bird stands on a rock in a rushing stream, surrounded by flowing water.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, centered composition, blurred, textured, dark, aquatic colors, analogous colors, two tone, landscape, action, wildlife, photorealism, wave pattern, isolated focal point, shallow depth of field, fully focused subject, motion blur, long exposure, motion capture, negative space
+
+#### Image 10
+
+<img src="https://www.wwf.org.uk/sites/default/files/styles/ar_3x2_640px/public/2019-10/greenland.jpg?h=56d0ca2e&itok=TepSWeZd" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene arctic landscape at sunset with icebergs, a small boat, and snow-covered mountains under golden light.
+- Keywords: natural, soft, colored, rule of third, centered composition, panorama view, textured, blurred, gradient, sunset colors, analogous colors, two tone, landscape, sky, amateur, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, fully focused subject, negative space, asymmetry, high contrast
+
 ## Additional Properties
 
 | Property | Value |

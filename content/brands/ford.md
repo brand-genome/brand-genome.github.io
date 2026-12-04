@@ -516,51 +516,51 @@ visual_term_image_urls: {}
 
 #### Image 1
 
-<img src="https://fordpng.com/wp-content/uploads/slider/cache/28da82b2d63938da89ce1ff53887bb80/au-feature-design-billboard-carousel-3.jpg.renditions.original.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+<img src="https://fordpng.com/wp-content/uploads/slider/cache/65fcd3d71ef91be6cd596336020a2294/au-landing-billboard-carousel-1.jpg.renditions.original.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
 
 **Attributes:**
-- Caption: A blue Ford Everest SUV parked by a lake with two people camping nearby, featuring a tent and outdoor gear.
-- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, blurred, dark, bright colors, complementary colors, analogous colors, staged, landscape, product, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+- Caption: A gray Ford Everest SUV drives along a winding mountain road with a lake and mountains in the background.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, textured, dark, monotone, analogous colors, product, landscape, staged, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
 
 #### Image 2
 
-<img src="https://fordpng.com/wp-content/uploads/slider/cache/a97c6e597d38d7e820a530189ac068d8/ranger-wildtrak-bil-1.jpg.renditions.original.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
-
-**Attributes:**
-- Caption: A golden Ford Ranger pickup truck is parked on a hilltop with rolling mountains in the background under bright natural light.
-- Keywords: natural, bright, light on subject, rule of third, high angle photo, corner shot, textured, blurred, dark, bright colors, analogous colors, autumnal colors, product, landscape, staged, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
-
-#### Image 3
-
-<img src="https://assets.ford.dk/media/5phhvzqs/puma_2026-75_titanium_cactus-grey_textpicker.png?height=311&amp;mode=crop&amp;width=553" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
-
-**Attributes:**
-- Caption: A white Ford Puma SUV is shown in a studio setting with a clean, solid background, emphasizing its design and features.
-- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, cut-out, negative space, symmetric
-
-#### Image 4
-
-<img src="https://fordpng.com/wp-content/uploads/slider/cache/bbdf1b5826664e6cf5331bbf3991cd9f/au-feature-billboard2-carousel-2.jpg.renditions.original.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+<img src="https://fordpng.com/wp-content/uploads/slider/cache/bbdf1b5826664e6cf5331bbf3991cd9f/au-feature-billboard2-carousel-2.jpg.renditions.original.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
 
 **Attributes:**
 - Caption: Interior view of a vehicle showcasing black and red leather seats with 'RAPTOR' embroidery, natural lighting, and a blurred outdoor background.
 - Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, dark, two tone, complementary colors, bright colors, interior, product, staged, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry
 
-#### Image 5
+#### Image 3
 
-<img src="https://www.ford.com/content/dam/brand_ford/en_us/brand/performance/mustang-gt3/2024/jellybean/Mustang_GT3-sm.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+<img src="https://fordpng.com/wp-content/uploads/slider/cache/a4c7f13d0ac7dee151294c178ed94bbd/WEBRES-MARCH25TH2022-5CAR-updated.jpg.renditions.original.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
 
 **Attributes:**
-- Caption: Two Ford Mustangs, one red electric and one orange gas, parked in front of a modern house with a gravel driveway.
-- Keywords: natural, bright, light on subject, rule of third, centered composition, high angle photo, textured, solid, bright colors, complementary colors, two tone, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+- Caption: Five Ford Ranger trucks in various colors arranged in a circle on a dry, cracked earth surface, viewed from above.
+- Keywords: natural, bright, light on subject, bird eye view, centered composition, high angle photo, textured, solid, dark, bright colors, analogous colors, complementary colors, product, staged, group, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://fordpng.com/wp-content/uploads/slider/cache/d049b6624d50463de9f7ba138bfaa67e/au-feature-design-billboard-carousel-1.jpg.renditions.original.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three Ford Everest SUVs parked by a lakeside campsite with a tent, chairs, and kayak under natural daylight.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, high angle photo, textured, blurred, bright colors, analogous colors, complementary colors, product, staged, landscape, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 5
+
+<img src="https://fordpng.com/wp-content/uploads/slider/cache/a97c6e597d38d7e820a530189ac068d8/ranger-wildtrak-bil-1.jpg.renditions.original.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden Ford Ranger pickup truck is parked on a hilltop with rolling mountains in the background under bright natural light.
+- Keywords: natural, bright, light on subject, rule of third, high angle photo, corner shot, textured, blurred, dark, bright colors, analogous colors, autumnal colors, product, landscape, staged, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
 
 #### Image 6
 
-<img src="https://fordpng.com/wp-content/uploads/slider/cache/7f85774a9f0ea4af58d8a32844985b9b/au-feature-design-interior-billboard-carousel-2.jpg.renditions.original.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+<img src="https://fordpng.com/wp-content/uploads/slider/cache/4c56c2c10f7799967fa336b7f6b27255/au-feature-design-billboard-carousel_2.jpg.renditions.original.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
 
 **Attributes:**
-- Caption: Interior view of a Ford truck with black and yellow accents, showcasing dashboard, steering wheel, and scenic mountain background through windshield.
-- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, monotone, two tone, high contrast, interior, product, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space
+- Caption: A family loads luggage into a dark gray Ford Everest SUV parked outside a modern home with greenery.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, solid, blurred, monotone, analogous colors, bright colors, staged, product, group, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
 
 #### Image 7
 
@@ -572,19 +572,19 @@ visual_term_image_urls: {}
 
 #### Image 8
 
-<img src="https://fordpng.com/wp-content/uploads/slider/cache/a4c7f13d0ac7dee151294c178ed94bbd/WEBRES-MARCH25TH2022-5CAR-updated.jpg.renditions.original.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+<img src="https://fordpng.com/wp-content/uploads/slider/cache/28da82b2d63938da89ce1ff53887bb80/au-feature-design-billboard-carousel-3.jpg.renditions.original.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
 
 **Attributes:**
-- Caption: Five Ford Ranger trucks in various colors arranged in a circle on a dry, cracked earth surface, viewed from above.
-- Keywords: natural, bright, light on subject, bird eye view, centered composition, high angle photo, textured, solid, dark, bright colors, analogous colors, complementary colors, product, staged, group, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+- Caption: A blue Ford Everest SUV parked by a lake with two people camping nearby, featuring a tent and outdoor gear.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, blurred, dark, bright colors, complementary colors, analogous colors, staged, landscape, product, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
 
 #### Image 9
 
-<img src="https://fordpng.com/wp-content/uploads/slider/cache/d049b6624d50463de9f7ba138bfaa67e/au-feature-design-billboard-carousel-1.jpg.renditions.original.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+<img src="https://fordpng.com/wp-content/uploads/slider/cache/7f85774a9f0ea4af58d8a32844985b9b/au-feature-design-interior-billboard-carousel-2.jpg.renditions.original.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
 
 **Attributes:**
-- Caption: Three Ford Everest SUVs parked by a lakeside campsite with a tent, chairs, and kayak under natural daylight.
-- Keywords: natural, bright, light on subject, rule of third, centered composition, high angle photo, textured, blurred, bright colors, analogous colors, complementary colors, product, staged, landscape, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+- Caption: Interior view of a Ford truck with black and yellow accents, showcasing dashboard, steering wheel, and scenic mountain background through windshield.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, monotone, two tone, high contrast, interior, product, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space
 
 #### Image 10
 
