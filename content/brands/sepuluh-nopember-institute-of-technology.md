@@ -200,6 +200,51 @@ visual_term_image_urls: {}
 - Tugu Pahlawan Surabaya berwarna putih perak mengandung makna semangat kepahlawanan Sepuluh Nopember.
 - Bunga wijayakusuma berwarna kuning emas mengandung makna lambang kehidupan.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.its.ac.id/international/wp-content/uploads/sites/66/2025/01/requirement-exchange-internship.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured table listing requirements for undergraduate and master non-degree exchange and internship programs with checkmarks.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, grayscale, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.its.ac.id/mwa/wp-content/uploads/sites/111/2026/02/cropped_circle_image-3.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a man in a suit, tie, and black cap, with a blurred wooden background, framed in a circular crop.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, textured, wood, blurred, monotone, analogous colors, two tone, portrait, staged, professional, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://cdn.plu.mx/aa49358c1c9f6a8c537942b2f77a5c36/plumx-inverse-logo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist image with green leaves on the top left and a green 'X' on the bottom right against a white background.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, vertical composition, solid, transparent, monotone, two tone, bright colors, graphic design, still-life, abstract, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://scholar.its.ac.id/assets/elsevier-logo-1a122df904744697be3aa4bedd1b34a7.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange typographic logo of 'ELSEVIER' on a transparent background, centered and sharply focused.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, transparent, light, monotone, bright colors, analogous colors, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://scholar.its.ac.id/assets/no-portrait-473c6d005990baa1f418d9c668dcd4ec.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist gray silhouette of a person against a plain white background, resembling a placeholder profile image.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, portrait, abstract, staged, graphic design, cut-out, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

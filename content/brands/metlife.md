@@ -380,6 +380,27 @@ visual_term_image_urls: {}
 
 - The filmstrip is a graphic element that helps bring our design elements together and creates a unique identifier for our brand. The filmstrip is used to capture moments in time and to tell customer stories. A single picture represents a single moment, while an additional photograph can tell a broader story. The pairing of images creates a unique photographic approach that reinforces our core brand idea of being a trusted partner for our customers. The filmstrip images can feature color overlays to connect to our core brand palette.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s201.q4cdn.com/280976757/files/design/banner/home-page-banner.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of the MetLife Building in a cityscape during golden hour, with sunlight highlighting its facade and surrounding skyscrapers.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, dark, blurred, sunset colors, analogous colors, two tone, architectural, landscape, historical, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 2
+
+<img src="https://s201.q4cdn.com/280976757/files/design/Metlife_Investor-Relations_logo.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: MetLife Investor Relations logo with blue and green abstract shapes and bold black text on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, two tone, complementary colors, bright colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

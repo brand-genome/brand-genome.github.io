@@ -74,6 +74,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://miskartinstitute.org/_next/static/media/404.77e50236.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist purple browser window icon with an 'X' in the center, set against a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, pastel colors, two tone, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, wide angle shot, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

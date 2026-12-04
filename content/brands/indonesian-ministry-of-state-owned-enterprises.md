@@ -230,6 +230,19 @@ visual_term_image_urls: {}
 - Supergraphic bisa digunakan sebagai elemen grafis pada materi komunikasi visual.
 - Gunakan kombinasi warna sesuai palet yang disediakan untuk menjaga citra identitas yang konsisten.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bumn.go.id/storage/kontenlaporan/thumbnails/Thumbnail_Laporan_1694675296.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design cover for Kementerian BUMN's 2023 work and budget plan, featuring a blurred cityscape background and prominent text.
+- Keywords: bright, soft, natural, centered composition, vertical composition, high angle photo, blurred, textured, gradient, grayscale, two tone, aquatic colors, architectural, staged, graphic design, typography, text heavy, shallow depth of field, partly focused subject, blurred background, low saturation, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

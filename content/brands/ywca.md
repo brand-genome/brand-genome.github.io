@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://worldywca.org/wp-content/uploads/2024/09/2x.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized botanical illustration of pink flowers and leaves with a transparent background and soft, pastel tones.
+- Keywords: soft, light on subject, colored, vertical composition, centered composition, framed image, transparent, solid, light, pastel colors, monotone, analogous colors, botanical, still-life, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, asymmetry, low contrast, negative space
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/5ec321c2af33de48734cc929/1589847475653-RB7EBQ21R6A7RK494ZK6/20140301_Trade-151_0124-copy.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene landscape featuring a turquoise lake surrounded by rolling hills and rugged mountains under a cloudy sky.
+- Keywords: natural, soft, moderate, panorama view, centered composition, high angle photo, textured, blurred, gradient, aquatic colors, analogous colors, pastel colors, landscape, sky, botanical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, long exposure, low saturation, negative space
+
+#### Image 3
+
+<img src="https://www.worldywca.org/glossary/img/index/10.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid portrait of a person with dark hair and sunglasses, raising their arm, against a blurred light background.
+- Keywords: natural, bright, light on subject, point of view shot, vertical composition, centered composition, blurred, solid, light, monotone, autumnal colors, low saturation, candid, portrait, street, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.worldywca.org/wp-content/uploads/2025/11/donate_qr.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A donation prompt with a QR code, instructions, and TWINT branding on a clean white background.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.worldywca.org/wp-content/uploads/2024/09/2x.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized botanical illustration of pink flowers and leaves with a transparent background and soft, pastel tones.
+- Keywords: soft, light on subject, colored, vertical composition, centered composition, framed image, transparent, solid, light, pastel colors, monotone, analogous colors, botanical, still-life, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, asymmetry, low contrast, negative space
+
+#### Image 6
+
+<img src="https://www.worldywca.org/glossary/img/index/APPROACHES.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of three people in profile, embracing, with floral and leafy background elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, pattern, bright colors, pastel colors, complementary colors, abstract, portrait, group, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.worldywca.org/glossary/img/index/WORLD-YWCA.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of two people conversing with speech bubble and holding signs with peace, heart, and hand symbols.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, pastel colors, bright colors, complementary colors, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, cut-out
+
+#### Image 8
+
+<img src="https://www.worldywca.org/glossary/img/index/SOURCES.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract illustration of stylized trees, flowers, and shapes in a bright, cheerful composition.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, bright colors, pastel colors, complementary colors, abstract, still-life, botanical, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.worldywca.org/glossary/img/index/12.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid low-angle shot of a person in jeans holding a bottle, with a blurred natural background and warm, autumnal tones.
+- Keywords: natural, soft, light on subject, low angle photo, vertical composition, point of view shot, textured, wood, blurred, analogous colors, autumnal colors, two tone, candid, fashion, street, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.worldywca.org/glossary/img/index/acknowledgements.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of two people embracing amidst clouds and flowers, rendered in a soft, pastel style with abstract shapes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, pastel colors, bright colors, complementary colors, abstract, illustration, group, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

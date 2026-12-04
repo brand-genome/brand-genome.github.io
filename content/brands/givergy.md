@@ -278,3 +278,40 @@ visual_term_image_urls: {}
 - When displaying information it is important for it to be clear and functional.
 - The charts, graphs and tables within these guidelines can be built in PowerPoint or in desktop publishing packages such as Adobe lllustrator. When used on an A4 document/ PowerPoint presentation the line weight of tables should always be O.Spt and a minimum 7pt type size for captions, titles and axis/percentage values.
 - The colours used within the data bars, headers and highlight sections should be from the Givergy colour palette. For statistical information requiring further colours, then tints can be added. The boldest highlight colour is used to signify the greatest value and most positive outcome.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://e.givergy.com/l/852183/2021-10-14/68wxl/852183/1634198435kjYomayd/webinar_2.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated scene with a large trophy labeled 'SickKids', a notebook for 'Women for Women International', and three people interacting with the objects against a bright blue sky.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, altered perspective, solid, gradient, bright colors, complementary colors, analogous colors, illustration, graphic design, still-life, text heavy, fully focused subject, multiple focal points, wide angle shot, artificial shadow, high contrast, negative space
+
+#### Image 2
+
+<img src="https://e.givergy.com/l/852183/2023-06-21/3jcnpc/852183/168735090682yuVyeS/Blackbaud_Givergy_Connect_600x300.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated graphic showing two people jumping on puzzle pieces with Blackbaud and GivernyConnect branding and a download button.
+- Keywords: bright, colored, light on subject, bird eye view, centered composition, altered perspective, gradient, pattern, textured, bright colors, complementary colors, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, artificial shadow, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://e.givergy.com/l/852183/2021-10-14/68wxq/852183/1634198435NLLpZU3T/webinar_3.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated scene with people tending to lightbulb plants, wind turbine, mountains, and the ClimatePartner logo on a blue background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, solid, gradient, bright colors, analogous colors, two tone, illustration, botanical, abstract, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://e.givergy.com/l/852183/2021-10-19/6dq9g/852183/1634657209pKMZKEE3/Approved_unicef_webinar_banner.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant illustration promoting Giving Tuesday with a calendar, heart, and UNICEF USA logo on a blue background.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, audience perspective, solid, light, bright colors, complementary colors, analogous colors, illustration, graphic design, abstract, typography, fully focused subject, multiple focal points, isolated focal point, artificial shadow, negative space, high contrast
+

@@ -68,3 +68,40 @@ visual_term_image_urls: {}
 ### 2021
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://members.amaproracing.com/Images/Head-AMAP.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo for AMA Pro Racing featuring bold red, white, and blue typography with stars, set against a clean white background.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, solid, transparent, light, bright colors, complementary colors, two tone, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://members.amaproracing.com/Images/ProRegLogo.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold black 'PROREG' text with blue and red stripes on a white background, designed in a graphic, typographic style.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, altered perspective, solid, transparent, light, two tone, monotone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://registration.amaproracing.com/Images/ProRegLogo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold black 'PROREG' text with blue and red stripes on a white background, designed in a graphic, typographic style.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, altered perspective, solid, transparent, light, two tone, monotone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://registration.amaproracing.com/Images/Head-AMAP.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo for AMA Pro Racing featuring bold red, white, and blue typography with stars, set against a clean white background.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, altered perspective, solid, transparent, light, bright colors, complementary colors, two tone, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+

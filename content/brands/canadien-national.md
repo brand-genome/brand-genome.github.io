@@ -208,6 +208,51 @@ visual_term_image_urls: {}
 - Preferred: Space equal to the height of the signature, on all sides
 - Acceptable: In exceptional circumstances, space equal to half the height of the signature, on all sides
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://media-s3-us-east-1.ceros.com/canadian-national-railway/images/2023/02/24/e62f4a5f2b2af79f2d8578d7d54aae99/red-yellow-graphic.png?imageOpt=1&amp;fit=bounds&amp;width=1600&amp;crop=2667,1615,x0,y0" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometric abstract image with diagonal red, white, and yellow sections forming a corner composition.
+- Keywords: bright, light on subject, soft, corner shot, centered composition, vertical composition, solid, transparent, bright colors, complementary colors, two tone, abstract, graphic design, still-life, illustration, asymmetry, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric
+
+#### Image 2
+
+<img src="https://supplierportal.cn.ca/logon_ui_resources/layout/branding-image.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black sweater leans over blueprints in a modern office, with another person visible in the background through glass.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, framed image, blurred, transparent, bright, grayscale, monotone, two tone, portrait, architectural, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://media-s3-us-east-1.ceros.com/canadian-national-railway/images/2023/02/09/e30e431a96f5e83ac155721077bc01e9/port-of-vancouver-deltaport-map-01-31.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of Vancouver and surrounding areas with labeled regions, rivers, and highlighted zones in yellow and red.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, transparent, light, monotone, two tone, aquatic colors, abstract, graphic design, illustration, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://media-s3-us-east-1.ceros.com/canadian-national-railway/images/2023/02/09/ef5747b342f496c20f5ef0fd0e910fcc/port-of-montreal-map-01-27.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of Montreal's waterfront terminals along the St. Lawrence River, highlighting key locations with labels and color-coded zones.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, centered composition, solid, gradient, light, two tone, aquatic colors, analogous colors, architectural, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://media-s3-us-east-1.ceros.com/canadian-national-railway/images/2023/02/01/a2e386a8899136b0692571d326d90fcd/world-map.png?imageOpt=1&amp;fit=bounds&amp;width=1593&amp;crop=3982,1987,x541,y0" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A world map illustration showing global connections with red dotted lines, highlighting North America as a central hub.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, centered composition, solid, transparent, light, two tone, analogous colors, bright colors, abstract, graphic design, illustration, typography, fully focused subject, wide angle shot, multiple focal points, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

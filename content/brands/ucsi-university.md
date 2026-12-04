@@ -73,6 +73,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://odl.ucsiuniversity.edu.my/shop/Images/thumbnail_Banner_desktop.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A warmly lit library scene with a glowing lightbulb wearing a graduation cap, resting on a diploma, symbolizing academic achievement.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, audience perspective, blurred, wood, textured, autumnal colors, analogous colors, warm tones, still-life, interior, staged, graphic design, typography, text heavy, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="http://mobilityprogramme.ucsiuniversity.edu.my/img/why-m-2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunset cityscape featuring the Petronas Twin Towers with overlaid text about cost of living for students.
+- Keywords: natural, soft, light glare, panorama view, centered composition, low angle photo, gradient, blurred, dark, sunset colors, analogous colors, monotone, architectural, landscape, sky, photorealism, text heavy, graphic design, wide angle shot, partly focused subject, multiple focal points, silhouette, high contrast, negative space
+
+#### Image 3
+
+<img src="http://mobilityprogramme.ucsiuniversity.edu.my/img/MobilityProgramme.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for UCSI University's 2026 Mobility Programme featuring a cityscape and digital innovation theme.
+- Keywords: bright, natural, colored, panorama view, bird eye view, centered composition, blurred, gradient, bright colors, sunset colors, complementary colors, architectural, landscape, sky, graphic design, typography, text heavy, wide angle shot, partly focused subject, multiple focal points, high contrast, high saturation, asymmetry
+
+#### Image 4
+
+<img src="http://mobilityprogramme.ucsiuniversity.edu.my/img/why-malaysia.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Kuala Lumpur skyline at sunset with Petronas Towers, overlaid with welcoming text in Bahasa Malaysia.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, vertical composition, gradient, textured, blurred, sunset colors, bright colors, analogous colors, architectural, landscape, sky, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

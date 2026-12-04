@@ -257,6 +257,35 @@ visual_term_image_urls: {}
 - Occasionally, Mohawk College enters into partnerships with other academic institutions. In joint communications, care must be taken to ensure each institution is properly and fairly represented as partners. In most instances, this means ensuring that their respective logos have equal representation or visual weight in the communications. Use the following as a guide for size and alignment when placing logos side by side or in a stacked presentation.
 - The David Braley Athletic & Recreation Centre is a new facility located on the Fennell Campus. It is managed by the YMCA It is a Mohawk Sub-Brand and as such, requires its own logo. In communication and signage, this logo will often appear with the YMCA logo to signify their partnership. There is only one acceptable way to display both logos together when used in communications. For on-campus signage, it is acceptable to use a secondary version of the sub-brand logo. Refer to the diagram below for size and alignment guides.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://esosslfiles-a.akamaihd.net/ape/uploads/2021/11/874b0773162780d226c9cd982115d398.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A still-life scene with stone busts, mirrors, and artifacts arranged on a wooden table in a dimly lit, textured environment.
+- Keywords: soft, moderate, light on subject, centered composition, audience perspective, rule of third, textured, dark, wood, monotone, analogous colors, pastel colors, still-life, product, staged, illustration, incomplete art, cartoon, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, artificial shadow
+
+#### Image 2
+
+<img src="https://esosslfiles-a.akamaihd.net/ape/uploads/2021/11/b38b86dbe52b192b0d8d7774ab08170b.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three stone busts on a wooden table with tools and artifacts in a dimly lit, rustic interior setting.
+- Keywords: soft, moderate, light on subject, centered composition, audience perspective, rule of third, textured, wood, dark, monotone, analogous colors, still-life, interior, product, photorealism, incomplete art, vintage, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://static-cdn.jtvnw.net/jtv_user_pictures/lovethymonster-channel_offline_image-813c3f5cad007ef4-1920x1080.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist gray video camera icon centered on a dark gray background with subtle shadows and clean lines.
+- Keywords: dark, moderate, soft, centered composition, vertical composition, framed image, solid, grayscale, monotone, two tone, abstract, product, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

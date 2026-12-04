@@ -69,3 +69,16 @@ visual_term_image_urls: {}
 ### 2018
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.psdf.org.pk/wp-content/uploads/2026/02/Notice.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal bid invitation document for hiring a firm for HRIS & Support Services, featuring structured text, logos, and contact details.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, still-life, abstract, amateur, typography, text heavy, graphic design, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+

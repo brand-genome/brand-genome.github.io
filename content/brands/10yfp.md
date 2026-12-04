@@ -205,3 +205,40 @@ visual_term_image_urls: {}
 - The size of the 10YFP logo changes depending on the situation in which it is being used. The logo must be resized in such a way to maintain readability. If you use the logo you must adhere to the minimum print size and the minimum web which are indicated here.
 - The minimum width of this logo is 25.0 mm.
 - Whenever possible, the 10YFP logo should be placed in the upper left corner of the webpage/page in full color, on a white background. Logo placement helps build 10YFP brand awareness. On printed material like a letterhead, a business card or an envelope, the logo should be half the distance of the symbol "X" around the edge. At the same time, the 'Secretariat hosted by UNEP ' graphic, should be on the right side; same height"X", and .5X distance from the edge on the sides.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.unenvironment.org/youngchampions/2025-09/jinali_pranabh_mody.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a black cardigan and white blouse holds a clear award outdoors, with blurred flags and cityscape in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright, two tone, monotone, complementary colors, portrait, staged, candid, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, negative space
+
+#### Image 2
+
+<img src="https://assets.unenvironment.org/SDG_Wheel.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular color wheel with vibrant, evenly spaced segments arranged symmetrically around a white center.
+- Keywords: bright, colored, light on subject, centered composition, symmetric, bird eye view, solid, transparent, bright colors, complementary colors, analogous colors, abstract, still-life, graphic design, illustration, fully focused subject, isolated focal point, multiple focal points, high saturation, negative space
+
+#### Image 3
+
+<img src="https://assets.unenvironment.org/youngchampions/2025-09/joseph_nguthiru.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in traditional attire holds a glass award outdoors, with a blurred cityscape background.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, complementary colors, autumnal colors, portrait, staged, fashion, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://assets.unenvironment.org/youngchampions/2025-09/noemi_florea.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black blazer holds a transparent award outdoors, with a blurred cityscape background and a colorful pin on her lapel.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright, monotone, two tone, bright colors, portrait, staged, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+

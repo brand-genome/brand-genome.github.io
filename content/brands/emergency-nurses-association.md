@@ -74,6 +74,27 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://careers.ena.org/images/js_landing/js-account-features.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person using a laptop with floating digital profiles, suggesting online networking or data management in a modern, softly lit indoor setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, wood, textured, aquatic colors, monotone, two tone, staged, abstract, interior, graphic design, text heavy, illustration, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://careers.ena.org/images/resources/resources-trusted.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of five professionals in business attire smiling confidently in a modern office hallway.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, wood, transparent, monotone, analogous colors, dark, group, portrait, staged, photorealism, graphic design, symmetric, fully focused subject, shallow depth of field, bokeh effect, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

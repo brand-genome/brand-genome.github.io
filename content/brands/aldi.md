@@ -430,6 +430,19 @@ visual_term_image_urls: {}
 - Please note there are Category Specific Guidelines that should also be taken into consideration. These need to be discussed with the relevant Buying Director.
 - Deviation from the agreed will result in non conformance & rejection, unless the deviation is approved prior to the delivery by the relevant Buying Director.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s7g10.scene7.com/is/image/aldinord/220723_StoreLayout_mobile_V2.jpg?bfc=on&amp;wid=768&amp;fmt=webp-alpha" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Fresh vegetables and fruits arranged on a green and blue background with bold German text promoting fresher shopping.
+- Keywords: bright, studio, light on subject, corner shot, vertical composition, centered composition, gradient, solid, bright colors, two tone, complementary colors, still-life, product, botanical, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

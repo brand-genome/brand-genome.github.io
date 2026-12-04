@@ -75,6 +75,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://saladmaster.com/Resources/StyleSwitcher/_default/polo/artisanhome/img/CustomLogo.png?v=638896411136022150" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, centered logo of Saladmaster with a dark blue circular emblem and text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://saladmaster.com/images/Flags/en-US.gif" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated, bright, and symmetric representation of the American flag with red, white, and blue colors.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, solid, pattern, bright colors, complementary colors, two tone, still-life, abstract, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://saladmaster.com/portals/1/Images/FindDealership_Icon_white.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

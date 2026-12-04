@@ -69,3 +69,16 @@ visual_term_image_urls: {}
 ### 2018
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://aws-tiqets-cdn.imgix.net/images/content/b9eefef0116d426f9178843d93b18c20.jpg?auto=format%2Ccompress&amp;fit=crop&amp;h=250&amp;q=70&amp;w=250" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a historic European city with river, towers, and terracotta rooftops under warm golden hour light.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, blurred, gradient, sunset colors, analogous colors, warm tones, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+

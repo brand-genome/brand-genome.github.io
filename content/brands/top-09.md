@@ -69,3 +69,16 @@ visual_term_image_urls: {}
 ### 2021
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.top09.cz/images/topaz.png?height=47" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo with a blue and red geometric shape above the word 'TOPAZ' in bold black text on a white background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, two tone, product, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+

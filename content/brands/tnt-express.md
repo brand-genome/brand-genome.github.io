@@ -79,6 +79,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.tnt.com/content/dam/tnt_express_media/express-master/tracking/img/appvtwo.png/_jcr_content/renditions/cq5dam.web.1680.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone and smartwatch displaying a shipment tracking app with delivery status and location details.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.tnt.com/content/dam/tnt_express_media/global_media_library/dangerous-goods/icons/aquatic-pollut-red.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red diamond-shaped hazard symbol with a black silhouette of a dead tree and fish, indicating environmental toxicity.
+- Keywords: bright, light on subject, hard, centered composition, framed image, vertical composition, solid, transparent, light, monotone, two tone, high contrast, graphic design, still-life, abstract, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, silhouette, symmetric
+
+#### Image 3
+
+<img src="https://www.tnt.com/content/dam/tnt_express_media/global_media_library/dangerous-goods/icons/6-hoverboard-icon.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist line drawing of a skateboard with visible wheels and deck, presented in grayscale on a plain background.
+- Keywords: light on subject, soft, moderate, centered composition, high angle photo, vertical composition, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, low contrast
+
+#### Image 4
+
+<img src="https://www.tnt.it/assets/images/pin_filiale.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple speech bubble with the FedEx logo in white and orange text, centered and isolated on a transparent background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, point of view shot, solid, dark, transparent, two tone, bright colors, complementary colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.tnt.com/dam/tnt_express_media/global_media_library/Fedex/FedexGeneral/img/FedEx-bottom-logo.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: FedEx Express logo with purple and orange text on a white background, featuring a hidden arrow between 'E' and 'x'.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, symmetric, solid, transparent, two tone, bright colors, complementary colors, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -65,3 +65,24 @@ visual_term_image_urls: {}
 ### 2013
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_800_crop-v4/image_uploads/98dda032-3e6f-4a35-a4ca-6fe213ddcd65/original.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, minimalist image with centered text on a solid black background, featuring high contrast and symmetric composition.
+- Keywords: dark, centered composition, solid, grayscale, monotone, abstract, typography, text heavy, graphic design, fully focused subject, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_800-v9/image_uploads/f7e6713c-b436-4555-bd64-4191b1a3a697/original.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while working at a desk with a monitor and laptop, engaging with a colleague in a modern office setting.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, audience perspective, solid, blurred, light, bright colors, analogous colors, monotone, candid, portrait, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+

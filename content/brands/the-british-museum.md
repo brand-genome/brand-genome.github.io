@@ -267,6 +267,19 @@ visual_term_image_urls: {}
 - 9pt Akzidenz Grotesk Pro Regular
 - Circle diameter: 66mm
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://britishmuseum.org/sites/default/files/styles/16_9_media_tiny/public/2026-02/Bayeux_Tapestry_teaser_1920x1080.jpg?h=57ddbe17&amp;itok=o_Zn2Ri1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed embroidered tapestry depicting medieval knights on horseback in battle, with Latin text and decorative borders.
+- Keywords: moderate, natural, light on subject, centered composition, horizontal composition, audience perspective, textured, pattern, solid, autumnal colors, analogous colors, bright colors, historical, still-life, action, vintage, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

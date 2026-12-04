@@ -161,3 +161,24 @@ visual_term_image_urls: {}
 ##### Layout And Composition
 
 - Typographic hierarchy is another form of visual hierarchy, a sub­hierarchy creates contrast between elements. There are a variety of ways hierarchy per se in an overall design project. Typographic hierarchy you can create a sense of hierarchy. Here are some of the most common presents lettering so that the most important words are displayed with techniques for Hygiene of Sweden layouts. the most impact so users can scan text for key information. Typographic CONTEXT TEXT Caption Text Hygiene of Sweden Typo AND INNER HEADLINES Source Sans Pro Regular 6 ptType / 9 pt Leading Copy Text Hygiene of Sweden Typo Source Sans Pro Regular 8 pt Type/ 11 pt Leading Headlines HYGIENE OF SWEDEN Copytext Montserrat Bold -Capital Letters lOpt Type/ lOpt Leading HEADLINES AND Sublines HYGIENE OF SWEDEN TYPO BREAKS Sections Montserrat Bold -Capital Letters 16pt Type/ 16pt Leading Big Headlines and Title HYGIENE OF SWEDEN Montserrat Bold -Capital Letters 34pt Type/ 30 pt Leading
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sanify.se/wp-content/uploads/2024/11/Sanify_FamilyImage_Surface_V2-1-300x169.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product lineup of Sanify alcohol-free surface disinfectants in various sizes and packaging, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, pastel colors, two tone, analogous colors, product, still-life, staged, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.sanify.se/wp-content/uploads/2024/11/Sanify_FamilyImage_Hands_V2_EN-scaled.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A range of Sanify hand sanitizers and disinfectants in various sizes and packaging, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, pastel colors, two tone, aquatic colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, wide angle shot, symmetric, negative space, high contrast
+

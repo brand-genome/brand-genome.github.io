@@ -288,6 +288,51 @@ visual_term_image_urls: {}
 - Format: Bentuk dasar lingkaran oval melebar menjadi ciri khas pictogram BKPM. Bidang dasar berwarna merah, kuning atau biru, dikelilingi outline putih. Ukuran dan bahan disesuaikan kebutuhan.
 - Latar: Warna dasar Biru Logo BKPM untuk golongan Rambu Petunjuk, warna dasar kuning untuk golongan Rambu Peringatan, serta warna dasar merah untuk golongan Rambu Larangan.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://regionalinvestment.bkpm.go.id/no-data-image.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration of regional investment potential with upward growth charts, coins, and a blue gradient background.
+- Keywords: dark, colored, soft, centered composition, vertical composition, altered perspective, gradient, textured, analogous colors, aquatic colors, two tone, graphic design, still-life, abstract, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, artificial shadow
+
+#### Image 2
+
+<img src="https://regionalinvestment.bkpm.go.id/en-flag.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular representation of the Union Jack flag with red, white, and blue colors in a symmetrical design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, bright colors, complementary colors, two tone, abstract, still-life, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, high contrast, cut-out
+
+#### Image 3
+
+<img src="https://data.bkpm.go.id/storage/image/slider/2025/12/bf750b75-fb80-46db-810e-cb255bfacb74.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful digital illustration promoting investment data with icons, charts, and text on a gradient background.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, altered perspective, gradient, solid, bright colors, complementary colors, analogous colors, graphic design, illustration, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://regionalinvestment.bkpm.go.id/navbar_logo.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo of Potensi Investasi Regional (PIR) from Kementerian Investasi dan Hilirisasi/BKPM, featuring a stylized emblem and bold text in blue and green.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, two tone, complementary colors, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://regionalinvestment.bkpm.go.id/footer_logo.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, bird eye view, vertical composition, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

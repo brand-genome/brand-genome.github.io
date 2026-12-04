@@ -216,3 +216,40 @@ visual_term_image_urls: {}
 - Carta Fedrigoni Splndorgel EW da 300 gr/mq
 - Formato 210x297mm.
 - Stampa 1 colore Pantane 300 U
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sma.unifi.it/upload/sub/fasce/editoria/mineralogia.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book cover featuring a golden, cracked mineral structure against a dark background with overlaid text about the Florence University Natural History Museum.
+- Keywords: dark, hard, light on subject, centered composition, vertical composition, framed image, solid, textured, monotone, two tone, still-life, historical, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.siaf.unifi.it/upload/notizie/AttivazioneInsegnamenti2026-27.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean graphic design with blue text on a white background, featuring abstract geometric patterns and information about course activation for the 2026/2027 academic year.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, pastel colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, low contrast
+
+#### Image 3
+
+<img src="https://www.ateneosostenibile.unifi.it/upload/notizie/DSC05804.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Volunteers in bright yellow vests collect trash on a city street, viewed from behind with a blurred background.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, two tone, candid, street, group, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://sol.unifi.it/ols/mdpro/stiliPROTOSito/comuni/font-small.gif" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated grayscale image of a capital letter 'A' centered on a light background with a subtle border.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, framed image, solid, light, transparent, grayscale, monotone, two tone, abstract, product, still-life, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, pixelated image, symmetric
+

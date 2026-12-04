@@ -73,6 +73,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.airtrfx.com/cdn-cgi/image/width=1200,quality=80,fit=crop,format=auto/https://media.jtdwjcwq6f4wp4ce.com/library/cities/amsterdam-AMS.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant canal scene in Amsterdam with boats, blooming flowers, and historic buildings under bright sunlight.
+- Keywords: bright, natural, light on subject, panorama view, framed image, centered composition, textured, blurred, bright colors, complementary colors, analogous colors, landscape, architectural, botanical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

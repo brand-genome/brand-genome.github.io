@@ -161,3 +161,48 @@ visual_term_image_urls: {}
 - Secondary colours are defined for use cases on illustrations, flavour variants, and sub-brands.
 - Moranga font family by Sofia Mohr - LatinoType is the only brand typeface used across all brand communications. Different weights may be used appropriately depending on the case.
 - The mascot should be used in cases with maximum brand visibility like packaging and advertisement. No changes must be made to the mascot design. Each illustration is designed specifically for a certain flavour and must not be used interchangeably.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ilyteyou.com/cdn/shop/files/malcolm-lightbody-jW2CpfyQo7o-unsplash.jpg?v=1764697905&amp;width=2927" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a white jersey with number 14 shoots a jump shot on an outdoor court surrounded by trees and a chain-link fence.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, audience perspective, textured, dark, transparent, bright colors, complementary colors, analogous colors, street, action, candid, photorealism, incomplete art, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.ilyteyou.com/cdn/shop/files/Compressed1.jpg?v=1774182164&amp;width=1200" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in workout attire bites into a hydration stick under bright sunlight, with a clear blue sky in the background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, point of view shot, solid, blurred, bright colors, analogous colors, complementary colors, portrait, action, product, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.ilyteyou.com/cdn/shop/files/ryuta-f-yJK9DsF3WSE-unsplash_b43cf2a1-ca16-4fd7-8561-306176d42200.jpg?v=1764701564&amp;width=3983" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hikers walk along a mountain ridge with layered clouds and distant peaks under an overcast sky.
+- Keywords: natural, soft, moderate, panorama view, rule of third, high angle photo, blurred, textured, gradient, monotone, analogous colors, low saturation, landscape, candid, amateur, photorealism, illustration, wide angle shot, multiple focal points, partly focused subject, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.ilyteyou.com/cdn/shop/files/fb3d93aa6604ccfcdd98246e27bf6e90.jpg?v=1764171643&amp;width=736" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man running on a forest path, wearing a white tank top and black shorts, with sunlight filtering through trees.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, blurred, analogous colors, bright colors, action, candid, outdoor, photorealism, vintage, fully focused subject, isolated focal point, mid shot, motion capture, high contrast
+
+#### Image 5
+
+<img src="https://www.ilyteyou.com/cdn/shop/files/Final_designs_Box_-_Logo_default_1_1.png?v=1764773682&amp;width=500" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist yellow text design on a white background, spelling 'I LYTE U' with a star replacing the 'O', arranged in a centered, typographic layout.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, bright colors, pastel colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high saturation
+

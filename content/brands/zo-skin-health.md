@@ -62,3 +62,24 @@ visual_term_image_urls: {}
 ## Official Websites
 
 - [https://www.zoskinhealth.nl](https://www.zoskinhealth.nl)
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.zoskinhealthcolombia.com/images/about-us-timeline.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline infographic showcasing ZO Skin Health's milestones from 2007 to 2020 with product images and key achievements.
+- Keywords: bright, studio, light on subject, centered composition, horizontal composition, audience perspective, solid, transparent, monotone, two tone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.zoskinhealthcolombia.com/images/zo-products-anti-aging.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three ZO Skin Health skincare products arranged on a bright white surface with soft studio lighting and clean shadows.
+- Keywords: studio, bright, soft, bird eye view, corner shot, high angle photo, solid, light, two tone, analogous colors, bright colors, product, beauty, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+

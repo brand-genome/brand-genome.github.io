@@ -245,3 +245,24 @@ visual_term_image_urls: {}
 ##### Product Strategy And Consulting
 
 - Product strategy Performance Merch designs & Consulting optimisation &print materials VALUE: VALUE: • On-brand social 4♦ Native mobile apps presence Cross-platform Engaging content compatibility visuals User-friendly interfaces Consistent messaging VALUE: VALUE: VALUE: Goal-oriented planning Faster load times Creative brand • Market-focused • Improved user extensions solutions engagement Memorable product Scalable growth Optimized site designs strategies Mobile apps performance Social media design High-quality merch
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://bytes.bg/img/Valeria.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with blonde hair wearing a rust-colored turtleneck sweater and statement earrings, smiling softly against a light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, blurred, autumnal colors, analogous colors, bright colors, portrait, fashion, beauty, photorealism, staged, illustration, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://bytes.bg/img/Iliyan.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with short hair and stubble wearing a dark V-neck T-shirt, standing against a plain light background in a studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, two tone, grayscale, portrait, staged, fashion, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+

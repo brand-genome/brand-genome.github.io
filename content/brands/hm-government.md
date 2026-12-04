@@ -948,6 +948,19 @@ visual_term_image_urls: {}
 - A and C. This should reflect the design of the front cover in black and white, placing the Royal Coat of Arms in the top right corner while omitting the department identity. It must also include the document title, author's title, date of publication, command paper number and price.
 - For further guidance and support on producing and publishing command papers please contact the National Archives: E: official.publishing@nationalarchives.gsi. gov.uk T: 020 8392 5218
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gov.uk/assets/frontend/how_government_works/cabinet_01-342922b8edae7c682ae8a2751fc97d05d35dad19f8c9164203be433877fb0b04.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formally set dining table with glassware, menus, and cutlery arranged in a row, captured with shallow depth of field.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, dark, monotone, analogous colors, still-life, interior, staged, photorealism, vintage, text heavy, shallow depth of field, partly focused subject, bokeh effect, vanishing point, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

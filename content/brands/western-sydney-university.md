@@ -69,6 +69,19 @@ visual_term_image_urls: {}
 
 - [https://www.westernsydney.edu.au](https://www.westernsydney.edu.au)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://life.westernsydney.edu.au/upload/westernsydney/2026/r2_image_upload_254765_monthly_mindfulnessjpg_15152224.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design with bold green text on a light purple and orange background promoting free online mindfulness sessions on Tuesdays.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, light, background as frame, two tone, pastel colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -69,6 +69,51 @@ visual_term_image_urls: {}
 
 - [https://www.allegiantair.com](https://www.allegiantair.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s203.q4cdn.com/831215608/files/images/2025/DogsInc/G0DpMvCXkAAiiS9.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of guide dogs in harnesses stand on a patterned carpet with their handlers, captured in a candid indoor setting.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, low angle photo, pattern, textured, blurred, aquatic colors, analogous colors, bright colors, candid, group, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, partly focused subject, multiple focal points, negative space, high contrast
+
+#### Image 2
+
+<img src="https://s203.q4cdn.com/831215608/files/images/2025/DogsInc/G0DpMYGXwAAi-mU.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Several people in purple shirts stand with golden retrievers in harnesses on a patterned carpet, likely in a training or public setting.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, pattern, textured, solid, bright colors, aquatic colors, analogous colors, candid, group, street, photorealism, incomplete art, asymmetry, fully focused subject, multiple focal points, wide angle shot, high contrast
+
+#### Image 3
+
+<img src="https://s203.q4cdn.com/831215608/files/images/2025/DogsInc/G0DpLoWXkAEh9fP.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in purple shirts with service dogs stand in front of an Allegiant airplane on a sunny tarmac.
+- Keywords: bright, natural, light glare, panorama view, centered composition, audience perspective, textured, solid, bright colors, complementary colors, analogous colors, group, candid, staged, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://s203.q4cdn.com/831215608/files/images/2025/DogsInc/G0DpKvKWEAAfQOo.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person pets a yellow Labrador on an Allegiant Air plane, with a black dog nearby and airline seats in the background.
+- Keywords: natural, moderate, light on subject, point of view shot, high angle photo, corner shot, textured, dark, solid, bright colors, analogous colors, two tone, candid, amateur, portrait, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://s203.q4cdn.com/831215608/files/images/2024/Allegiant-BrandExtention-Logo-Newsroom-color_reverse.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized orange and yellow sunburst illustration centered on a white background, resembling a rising sun.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, analogous colors, sunset colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

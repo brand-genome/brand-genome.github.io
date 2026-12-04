@@ -70,3 +70,32 @@ visual_term_image_urls: {}
 ### 2021
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://connect-principia-edu.cdn.technolutions.net/images/CollegeShield2025.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist shield-shaped emblem with a stylized letter 'P' in soft pastel tones on a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, pastel colors, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, close up shot, symmetric, low contrast, negative space
+
+#### Image 2
+
+<img src="https://athletics.principiaschool.org/images/logos/site/site.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular navy blue and gold emblem with a large 'P' and surrounding text: 'HIGH-MINDED HARD-FIGHTING' and 'PRINCIPIA ATHLETICS'.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, background as frame, two tone, monotone, analogous colors, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://resources.finalsite.net/images/f_auto,q_auto/v1692719233/principiacollegeedu/whw8tsdnlwfvi1wlrdyi/Principia_125YearsLogo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+

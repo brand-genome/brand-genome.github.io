@@ -539,6 +539,51 @@ visual_term_image_urls: {}
 - Go to Workfront
 - To contact the brand team directly, send an email to brand@fortinet.com
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000310757/www.fortinet.com/content/dam/fortinet/images/news/featured-news/featured-news-184.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand reaching toward glowing blue geometric nodes in a dark, futuristic digital space with bokeh effects.
+- Keywords: dark, colored, light on subject, point of view shot, centered composition, audience perspective, blurred, gradient, monotone, galaxy colors, aquatic colors, abstract, staged, still-life, illustration, graphic design, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://wec-assets.terminus.services/94802ca2-2f39-4911-b998-0a00974b3d42/t.gif?d=6395ad37-ab2c-4342-9790-91d2a44e088f&amp;s=5701cf5e-0f10-47d5-a3ca-daca6848f2b2&amp;p=https%3A%2F%2Fwww.fortinet.com%2F&amp;cb=1780936227504&amp;t=Global%20Leader%20of%20Cybersecurity%20Solutions%20and%20Services%20%7C%20Fortinet&amp;r=&amp;e=page_viewed&amp;u=6c99a01e-d607-451a-ba1d-a324a9fd688d-1780936227504" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.fortinet.com/content/dam/fortinet/images/case-studies/ihg.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene sunset view from a rooftop restaurant terrace with set tables, overlooking the sea.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, framed image, gradient, blurred, light, sunset colors, analogous colors, bright colors, interior, landscape, still-life, photorealism, staged, vintage, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.fortinet.com/content/dam/fortinet/images/icons/green-dots.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid of evenly spaced green dots on a white background, forming a minimalist geometric pattern.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, pattern, solid, transparent, monotone, two tone, pastel colors, abstract, still-life, graphic design, typography, incomplete art, fully focused subject, isolated focal point, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.fortinet.com/content/dam/fortinet/images/icons/dots-bg.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid of black dots arranged in a symmetrical pattern on a white background, creating a minimalist abstract design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, pattern, solid, light, grayscale, monotone, two tone, abstract, still-life, graphic design, typography, incomplete art, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

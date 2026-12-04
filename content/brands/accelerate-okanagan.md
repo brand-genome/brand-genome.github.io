@@ -238,3 +238,48 @@ visual_term_image_urls: {}
 - News, People Stories, Resources, photo albums, events Ensure links preview and do not show up in the post copy Refrain from using emojis or hashtags.
 - People Stories, Office action,events, jobs, quotes, news Heavy hashtag use is encouraged. Keep hashtags in additional comment. Refrain from using emojis.
 - News, People Stories, Resources, events, quotes Ensure links preview and do not show up in the post copy Light hashtag use is encouraged. Refrain from using emojis.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://b3704447.smushcdn.com/3704447/wp-content/uploads/2021/03/881519774837_02_Justin_Veenema_Blog_Feature-1024x605.jpg?lossy=2&amp;strip=1&amp;webp=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of Justin Veenema with text overlay, set against a solid dark background, featuring professional studio lighting.
+- Keywords: soft, light on subject, studio, rule of third, vertical composition, framed image, solid, dark, background as frame, grayscale, monotone, two tone, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://b3704447.smushcdn.com/3704447/wp-content/uploads/2022/01/EiR_Josh_C_Header-1024x1024.jpg?lossy=2&amp;strip=1&amp;webp=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white portrait of a man in profile, hand on chin, against a bold red circular background.
+- Keywords: soft, light on subject, studio, rule of third, vertical composition, corner shot, solid, background as frame, bright, grayscale, two tone, complementary colors, portrait, staged, abstract, photorealism, graphic design, incomplete art, close up shot, fully focused subject, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://b3704447.smushcdn.com/3704447/wp-content/uploads/2021/08/We-are-OKGNtech-Blog-Header-UPDATED_-1-1024x1024.png?lossy=2&amp;strip=1&amp;webp=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white professional portrait of Chris Nielsen, partner at CapricMW Insurance, with text overlay on a clean white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, transparent, grayscale, monotone, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 4
+
+<img src="https://b3704447.smushcdn.com/3704447/wp-content/uploads/2022/06/31766c3a-caa3-412e-a4d2-8fc139879e47.jpeg?lossy=2&amp;strip=1&amp;webp=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people posing on stage with an award, wearing lanyards, against a warm wooden backdrop.
+- Keywords: light on subject, soft, colored, centered composition, audience perspective, vertical composition, wood, textured, solid, autumnal colors, analogous colors, bright colors, group, staged, portrait, photorealism, text heavy, wave pattern, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://b3704447.smushcdn.com/3704447/wp-content/uploads/2021/03/22519906_1642883055775457_4011027041347502746_o.jpg?lossy=2&amp;strip=1&amp;webp=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bearded man in a crowd reacts with surprise, giving a thumbs-up, while others watch an event in a dimly lit venue.
+- Keywords: light on subject, moderate, natural, audience perspective, rule of third, point of view shot, blurred, textured, dark, bright colors, analogous colors, two tone, candid, group, live stage, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+

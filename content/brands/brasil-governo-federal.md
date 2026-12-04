@@ -64,3 +64,16 @@ visual_term_image_urls: {}
 
 - [https://www.gov.br/pt-br](https://www.gov.br/pt-br)
 - [https://www.gov.br/secom/pt-br/acompanhe-a-secom/central-de-conteudo/guias-e-manuais/uso-da-marca-do-governo-federal/250911_secom_manual_marcagovbr.pdf/view](https://www.gov.br/secom/pt-br/acompanhe-a-secom/central-de-conteudo/guias-e-manuais/uso-da-marca-do-governo-federal/250911_secom_manual_marcagovbr.pdf/view)
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://falabr.cgu.gov.br/v2/assets/logo-falabr-azul-Dgdx5l3b.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue speech bubble logo with white text 'FaLaBR' on a clean background, featuring overlapping circular shapes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, gradient, transparent, two tone, aquatic colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+

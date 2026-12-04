@@ -261,3 +261,24 @@ visual_term_image_urls: {}
 - 06 Внедрение стиля в интерьер-экстерьер
 - # 6.1 Фасадная вывеска
 - # 6.2 Зона ресепшен
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.tildacdn.pro/tild3763-3439-4163-a239-346231303766/Ellipse_1.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://static.tildacdn.pro/tild3363-3836-4539-b965-633238393265/Group_172.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist, bright, text-heavy abstract image with a solid light background and centered composition.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, monotone, grayscale, light, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+

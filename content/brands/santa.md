@@ -63,3 +63,32 @@ visual_term_image_urls: {}
 ### 2010
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://my.posti.fi/hubfs/joulupukin_paaposti/posti-logo.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://my.posti.fi/hs-fs/hubfs/biosphere_committed-png.png?width=200&amp;height=200&amp;name=biosphere_committed-png.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful circular logo with rainbow petals and the text 'BIOSPHERE COMMITTED' below, on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, bright colors, complementary colors, rainbow colors, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high saturation, negative space
+
+#### Image 3
+
+<img src="https://my.posti.fi/hs-fs/hubfs/Sustainable_Finland_Label_RGB_tm_72dpi.png?width=500&amp;height=252&amp;name=Sustainable_Finland_Label_RGB_tm_72dpi.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo for Sustainable Travel Finland featuring a green circular design with text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, analogous colors, bright colors, two tone, graphic design, typography, abstract, wave pattern, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+

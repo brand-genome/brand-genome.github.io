@@ -72,6 +72,27 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://generationsforpeace.files.wordpress.com/2014/03/tumblr_inline_n2dsl5ezyf1rjct9o.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people, including a man in a wheelchair, pose with banners for Sochi Camp 2014 and Generations for Peace in a well-lit indoor setting.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, wood, textured, bright colors, analogous colors, two tone, group, staged, portrait, text heavy, graphic design, typography, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.generationsforpeace.org/wp-content/uploads/2025/02/Pb_GFPI_Riadati-National-Coalition-En_-212x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A policy brief document with green header and white text, featuring title, introduction, and structured layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, two tone, monotone, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -80,6 +80,27 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.intercity.pl/pl/obrazy/tabor-na-zamowienie/head_4.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle shot of a modern orange train at a station platform with passengers and another train in the background.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, solid, bright colors, analogous colors, complementary colors, street, candid, architectural, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 2
+
+<img src="https://www.intercity.pl/obrazy/lp/nowy-brand/NZP_3.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue background with a white train illustration and text promoting the PKP Intercity mobile application.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, high angle photo, solid, light, monotone, two tone, graphic design, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

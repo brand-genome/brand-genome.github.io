@@ -396,6 +396,51 @@ visual_term_image_urls: {}
 - The Primary Sub-Brands within Cardinal Stritch University that have specific formal composite logos, as shown on page 28 and 29, also have the option of formatting the return address with the alternative shown here.
 - The text is identical to the standard formatting, as shown on page 52.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://stritch.edu/wp-content/uploads/2023/09/Faith_01_1200X500-300x125.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stained glass window depicting a central religious figure with a halo, flanked by praying women, using bold colors and geometric patterns.
+- Keywords: colored, light on subject, bright, centered composition, vertical composition, framed image, pattern, transparent, complementary colors, bright colors, two tone, abstract, still-life, architectural, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, silhouette
+
+#### Image 2
+
+<img src="https://stritch.edu/wp-content/uploads/2023/08/Campus-Exterior_05_1200X500-1024x426.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone sign for Cardinal Stritch University surrounded by green shrubs and trees under bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, panorama view, framed image, textured, blurred, analogous colors, bright colors, two tone, architectural, landscape, botanical, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://stritch.edu/wp-content/uploads/2023/09/Sisters_01_1200X500-300x125.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white group portrait of nuns in traditional habits, arranged in rows under a covered structure, likely from the mid-20th century.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, grayscale, monotone, two tone, group, portrait, historical, vintage, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://stritch.edu/wp-content/uploads/2023/08/Faith_08_1200X500-300x125.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stained glass depiction of a saint with a halo, holding birds, set against a patterned background with ornate borders.
+- Keywords: colored, light on subject, soft, centered composition, vertical composition, framed image, textured, pattern, background as frame, analogous colors, autumnal colors, two tone, historical, still-life, portrait, illustration, vintage, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://stritch.edu/wp-content/uploads/2023/10/cropped-StritchLogo_OneLine_2Color-1-scaled-1-300x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and white circular mandala pattern with symmetrical floral and geometric designs on a solid background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, pattern, two tone, bright colors, monotone, abstract, still-life, graphic design, illustration, symmetric, fully focused subject, isolated focal point, multiple focal points, high contrast, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

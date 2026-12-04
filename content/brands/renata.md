@@ -70,3 +70,32 @@ visual_term_image_urls: {}
 ### 2018
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://scalac.redclara.net/images/2026/InPEX2026.png#joomlaImage://local-images/2026/InPEX2026.png?width=1800&amp;height=850" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of event photos from InPE 2026 in Niteroi, featuring group shots and presentations on AI, with a blue digital frame and SCALAC branding.
+- Keywords: bright, light on subject, soft, centered composition, framed image, audience perspective, wood, textured, solid, bright colors, aquatic colors, complementary colors, group, live stage, candid, graphic design, text heavy, typography, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://scalac.redclara.net/images/2026/HPC_ContunuumC.png#joomlaImage://local-images/2026/HPC_ContunuumC.png?width=1800&amp;height=850" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for HPC Continuum 2026 Conference at Université du Luxembourg, featuring a futuristic tunnel and event details.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, light, bright colors, complementary colors, galaxy colors, abstract, graphic design, typography, text heavy, fully focused subject, radial blur, isolated focal point, vanishing point, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://scalac.redclara.net/images/2026/ISC26.png#joomlaImage://local-images/2026/ISC26.png?width=1800&amp;height=850" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four panels from a conference stage showing speakers presenting on HPC and SCALAC, with large screens displaying slides and ISC branding.
+- Keywords: bright, light on subject, colored, audience perspective, centered composition, rule of third, gradient, blurred, solid, bright colors, two tone, complementary colors, live stage, staged, portrait, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, silhouette, high contrast, negative space
+

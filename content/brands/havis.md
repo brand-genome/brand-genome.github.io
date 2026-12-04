@@ -71,6 +71,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.havis.com/wp-content/uploads/2024/05/shutterstock_2171996503.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nurse in blue scrubs consults with an elderly man on a tablet while seated on a couch in a bright, home-like setting.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, candid, portrait, interior, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

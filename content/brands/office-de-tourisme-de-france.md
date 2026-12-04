@@ -191,3 +191,88 @@ visual_term_image_urls: {}
 - Chocolat Cyan : 44% Magenta : 74% Jaune : 80% Noir : 58% R : 81% V : 43% B : 27% HTML : #512B1B Pantone : 4625C
 - Jaune Soleil Cyan : 0% Magenta : 15% Jaune : 100% Noir : 0% R : 254% V : 209% B : 0% HTML : #FEB100 Pantone : 109C
 - Vert Printemps Cyan : 35% Magenta : 12% Jaune : 100% Noir : 0% R : 182% V : 191% B : 0% HTML : #B6BF00 Pantone : 390C
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://asset-prod.france.fr/large_Terrain_des_peintres_credit_Sophie_Spiteri_18_3ec1a4f564.JPG" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic landscape with cypress trees in the foreground and a rocky mountain in the background under a clear blue sky.
+- Keywords: natural, bright, soft, framed image, centered composition, rule of third, blurred, textured, gradient, analogous colors, bright colors, landscape, botanical, sky, photorealism, illustration, shallow depth of field, partly focused subject, multiple focal points, negative space, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://asset-prod.france.fr/Bestjobers_Elisa_Max_BFC_Tourisme_BFC_0014242_bd479a06c5.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits on a rock overlooking a vast mountain landscape under a bright blue sky with soft clouds.
+- Keywords: natural, bright, light on subject, rule of third, high angle photo, point of view shot, textured, blurred, gradient, sunset colors, analogous colors, bright colors, landscape, candid, sky, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://cdn.sanity.io/images/aq3inzte/production/cd123ae73d027469a3f900845152411f8306241d-1360x680.jpg?w=1440&amp;q=100&amp;fit=crop&amp;auto=format" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden pier leads to a colorful coastal village with a church, surrounded by turquoise water and lush green hills under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, panorama view, point of view shot, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 4
+
+<img src="https://asset-prod.france.fr/COTE_D_AZUR_EZE_PRINTEMPS_UNSPLASH_ANASTASIIA_CHEPINSKA_90736866f3.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of terracotta rooftops overlooking a calm blue sea with boats and green hills in the distance.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, rule of third, textured, gradient, blurred, aquatic colors, analogous colors, two tone, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, negative space, asymmetry, low saturation
+
+#### Image 5
+
+<img src="https://cdn.sanity.io/images/aq3inzte/production/7077e197a7e46bb50881e4fcbb1460b4c4127b54-1920x1080.jpg?w=1440&amp;q=100&amp;fit=crop&amp;auto=format" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic coastal landscape with cliffs, a lighthouse, and calm sea under bright natural light.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, panorama view, textured, gradient, solid, autumnal colors, bright colors, analogous colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, negative space
+
+#### Image 6
+
+<img src="https://asset-prod.france.fr/Adobe_Stock_170291516_ced85df45e.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a lush green island coastline with clear turquoise waters and scattered boats.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, underwater, botanical, photorealism, asymmetry, negative space, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast
+
+#### Image 7
+
+<img src="https://cdn.sanity.io/images/aq3inzte/production/229c7eb44e53d8d52d4612f05f1db1bd1b9a3893-1500x900.jpg?w=1440&amp;q=100&amp;fit=crop&amp;auto=format" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A symmetrical night view of a grand square with illuminated buildings reflected in a water mirror under a deep blue sky.
+- Keywords: colored, light on subject, soft, centered composition, panorama view, low angle photo, gradient, textured, dark, complementary colors, two tone, sunset colors, architectural, landscape, historical, photorealism, symmetric, vintage, fully focused subject, wide angle shot, multiple focal points, long exposure, high contrast
+
+#### Image 8
+
+<img src="https://asset-prod.france.fr/Adobe_Stock_228593152_f6b41a3916.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic coastal landscape with turquoise waters, rocky cliffs, lush greenery, and a small beach under a bright blue sky.
+- Keywords: natural, bright, soft, high angle photo, bird eye view, rule of third, textured, gradient, bright colors, aquatic colors, analogous colors, landscape, botanical, sky, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.sanity.io/images/aq3inzte/production/18c1021e561878101b022c2ec361e02b0c5198b7-1600x900.jpg?w=1440&amp;q=100&amp;fit=crop&amp;auto=format" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People cycling along a riverbank with a historic castle and bridge in the background under a clear blue sky.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, landscape, candid, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 10
+
+<img src="https://asset-prod.france.fr/small_deux_amies_paysage_village_3742149307.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in summer dresses sit on a stone wall overlooking a scenic hilltop village with clear skies and lush greenery.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, candid, portrait, landscape, photorealism, vintage, illustration, fully focused subject, shallow depth of field, bokeh effect, high saturation, high contrast, negative space
+

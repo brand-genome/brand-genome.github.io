@@ -233,6 +233,51 @@ visual_term_image_urls: {}
 - ## ARTFUL PHOTOJOURNALISM
 - ## IMMERSIVE & EXPERIENTIAL
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.norc.org/content/dam/norc-org/amerispeak/omnibites/2026-omnibite-graphics/2026-apr-wave-1-rally-attendance/OmniBite%20Apr%20Wave%201%20Rally%20Attendance%201.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing how question order affects reported attendance at the No Kings protest, with data from a NORC AmeriSpeak poll.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, monotone, grayscale, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.norc.org/content/dam/amerispeak/foresight-50-/images/Foresight_SS.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing Americans' beliefs about the importance of the Social Security program, with percentages and color-coded bars.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, framed image, solid, analogous colors, autumnal colors, two tone, graphic design, typography, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.norc.org/content/dam/norc-org/amerispeak/omnibites/2026-omnibite-graphics/2026-apr-wave-1-rally-attendance/OmniBite%20Apr%20Wave%201%20Rally%20Attendance%202.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing engagement levels of No Kings protest participants, with 72% attending in person, 20% in private gatherings, and 8% following news coverage.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, two tone, monotone, autumnal colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.norc.org/content/dam/amerispeak/foresight-50-/images/Foresight_Tech.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic showing increased tech spending by Americans 50+ in 2020 vs 2019, with top purchases listed.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, framed image, solid, two tone, analogous colors, graphic design, typography, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.norc.org/content/dam/norc-org/icons/Strategic_Partnering.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An abstract illustration of interlocking rectangular shapes in orange, gray, and beige, set against a light circular background with scattered dots.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, framed image, solid, transparent, light, pastel colors, analogous colors, two tone, abstract, still-life, product, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -408,3 +408,32 @@ visual_term_image_urls: {}
 - PMS 279 C
 - PMS 432 C
 - CMYK C:77 M:63 Y50 K:36
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://redeem.fandango.com/cdn/shop/files/BTSArirang_Bundle_Shopify_620x500_1.png?v=1779910632&amp;width=1946" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for BTS World Tour 'Arirang' live viewing bundle with ticket and holographic poster.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, textured, solid, light, two tone, bright colors, monotone, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://redeem.fandango.com/cdn/shop/files/TheOdysseyBundle_Shopify_620x500_0d9f1158-105e-4744-99ee-37cabe8393a2.png?v=1780324472&amp;width=1946" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for 'The Odyssey' featuring a warrior in armor, a collectible print, and a movie ticket, set against a dark, fiery background.
+- Keywords: dark, colored, light on subject, low angle photo, centered composition, vertical composition, blurred, textured, sunset colors, analogous colors, two tone, staged, portrait, product, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, artificial shadow, negative space
+
+#### Image 3
+
+<img src="https://store.fandango.com/cdn/shop/files/Untitled_design_3.jpg?v=1778085624&amp;width=1946" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four colorful themed drinking glasses with Masters of the Universe designs, arranged in pairs of purple and orange, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+

@@ -74,6 +74,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://sscspace.com/wp-content/uploads/JoakimWesth.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling older man in a suit and tie, wearing glasses, against a light gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, gradient, monotone, two tone, pastel colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://sscspace.com/wp-content/uploads/./SubOrbitalExpress3_MASER15_StillFromFilm.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a lab coat examines a large blue mechanical device, with another person's head visible in the foreground.
+- Keywords: moderate, soft, light on subject, point of view shot, rule of third, low angle photo, solid, blurred, light, monotone, two tone, grayscale, candid, portrait, still-life, photorealism, incomplete art, asymmetry, close up shot, partly focused subject, shallow depth of field, low saturation, negative space
+
+#### Image 3
+
+<img src="https://sscspace.com/wp-content/uploads/SubOrbitalExpress3_MASER15_StillFromFilm_2.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fish-eye view of a dark, textured celestial body from a spacecraft, with a curved foreground and atmospheric glow.
+- Keywords: dark, natural, vignette, fish eye view, worm eye view, point of view shot, textured, gradient, monotone, sunset colors, analogous colors, landscape, sky, abstract, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://sscspace.com/wp-content/uploads/./IsarAerospaceLogo.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black and white logo for 'isar aerospace' with a stylized lightning bolt, set against a clean white background.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, altered perspective, solid, transparent, light, grayscale, monotone, two tone, product, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

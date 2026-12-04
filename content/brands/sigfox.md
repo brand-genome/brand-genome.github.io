@@ -76,6 +76,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://support.sigfox.com/assets/sdr-dongle-sm.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white USB SDR Dongle with a gold antenna connector and blue text, photographed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, corner shot, solid, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://partners.sigfox.com/app-assets/image/use-cases-picture.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, panorama view, high angle photo, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, wide angle shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://support.sigfox.com/assets/micro.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white electronic device with a blue curved line, photographed against a clean white background in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://support.sigfox.com/assets/sensit.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Sens'it devices, one white and one black, displayed against a clean white background with visible icons and branding.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, photorealism, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, negative space, symmetric
+
+#### Image 5
+
+<img src="https://support.sigfox.com/assets/slack-logo.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract logo composed of rounded shapes in bright, complementary colors arranged symmetrically on a transparent background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, symmetric, solid, transparent, bright colors, complementary colors, analogous colors, abstract, graphic design, still-life, illustration, asymmetry, fully focused subject, isolated focal point, multiple focal points, high saturation, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

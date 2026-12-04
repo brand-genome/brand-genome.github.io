@@ -233,3 +233,24 @@ visual_term_image_urls: {}
 - The photo provides several examples of the T-shirt designs.
 - The photo provides several examples of the sweatshirt designs.
 - The photo provides several examples of the bag designs.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://jetruby.com/wp-content/uploads/2026/03/img-awards-2026.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of five digital badges from tech review sites, highlighting top software and AI development companies in the USA.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, framed image, solid, transparent, light, bright colors, two tone, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://jetruby.com/wp-content/uploads/2026/03/awardtsc.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and white badge with text 'Top Software Developers in the USA 2024' from techreviewer.co, featuring a clean, centered design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, pastel colors, monotone, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+

@@ -81,6 +81,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://v.fastcdn.co/u/9ec67b03/64393036-0-Verifone-logotype-wh.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://v.fastcdn.co/t/9ec67b03/7ef55446/1767915248-64393036-228x62-Verifone-logotype-wh.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and neutral visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://v.fastcdn.co/u/9ec67b03/65028284-0-partner-center-hero.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in business attire smiling and conversing by a window in a modern office setting.
+- Keywords: natural, soft, light on subject, rule of third, corner shot, framed image, transparent, textured, bright, analogous colors, neutral colors, two tone, candid, portrait, interior, photorealism, staged, illustration, mid shot, fully focused subject, shallow depth of field, natural lighting, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

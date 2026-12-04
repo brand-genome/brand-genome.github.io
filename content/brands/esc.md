@@ -244,3 +244,48 @@ visual_term_image_urls: {}
 - A PowerPoint template, in 16:9 format, has been created in InDesign. It has three master title screens with the ESC logo lock-up positioned top left, top right and bottom right. Choose the most suitable option for your design. Save as a JPEG and insert into the ESC master PowerPoint template.
 - A PowerPoint template, in 4:3 format, has been created in In Design. It has three master title screens with the ESC logo lock-up positioned top left, top right and bottom right. Choose the most suitable option for your design. Save as a JPEG and insert into the ESC master PowerPoint template.
 - A Banner template, 800mm x 2000mm portrait, has been created in In Design. It has two master pages with the ESC logo lock-up positioned top left and top right. Choose the most suitable option for your design.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://escelearning.escardio.org/_nuxt/img/expert.93d438f.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical professionals in scrubs and lab coats discuss patient data on a screen in a clinical setting.
+- Keywords: bright, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, solid, light, analogous colors, bright colors, two tone, candid, group, staged, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/eurheartj/44/45/10.1093_eurheartj_ehad583/1/m_ehad583_ga1.jpeg?Expires=2147483647&amp;Signature=SSd4aFTHL4BxJJmBpS62XZDALM7Yziyt4OMj7M0SY~KNmhJbuEnAZLvlUTIPFURNqgU53YHQuJJaYxtgo-Lsc1aOYk0XjnTM6vc~vnkOKMa4RknrEsxr-qOhAXg9nreOaQ~eIY4oLlQNXhS~SKiE8XlDpUR8PefDXJeJin6TNWGvNlboa3am7eduC9xSVu6yLqGxcUwiCF0fuJAnY90X9ErN8OVAQAp4v5vmQs6yrHwXgE~Csnd~-yCH~CMSlS2Rb40RhRyALe8DpGzVoFJine1xjXruiMVyaA24gh~X9TiN3qANGBncmFruFosN0l~QdtI3lXqS8pD9GF-NWO8SzA__&amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic showing economic burden of cardiovascular diseases across 27 EU countries with maps, charts, and cost data.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, light, transparent, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://escelearning.escardio.org/_nuxt/img/subspecialty.ad3073f.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female surgeon in blue scrubs and mask looks toward the camera during an operation, with medical staff blurred in the background.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, light, pastel colors, analogous colors, bright colors, candid, portrait, action, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, motion blur, asymmetry, high saturation
+
+#### Image 4
+
+<img src="https://escelearning.escardio.org/_nuxt/img/core-cardiology.f973554.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in white shirts work at a table, writing on papers with pink sticky notes, viewed from behind with blurred background.
+- Keywords: bright, soft, light on subject, point of view shot, high angle photo, rule of third, blurred, solid, light, monotone, two tone, pastel colors, candid, amateur, group, text heavy, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, low contrast
+
+#### Image 5
+
+<img src="https://www.escardio.org/ClientResources/Icons/ai-icon.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three colorful star shapes in purple, blue, and cyan on a white background, arranged in a scattered composition.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, solid, transparent, bright colors, complementary colors, analogous colors, abstract, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+

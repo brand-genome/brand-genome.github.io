@@ -70,3 +70,16 @@ visual_term_image_urls: {}
 ### 2019
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://docs.hashgraph.name/img/hns-square-logo-dark.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist design with white text 'HNS' and a dot on a light gray background, featuring clean typography and ample negative space.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, grayscale, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+

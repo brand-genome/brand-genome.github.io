@@ -198,6 +198,35 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://scholar.ui.ac.id/assets/elsevier-logo-1a122df904744697be3aa4bedd1b34a7.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange, bold, capitalized 'ELSEVIER' logo on a transparent background, centered and typographically styled.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, transparent, light, monotone, bright colors, analogous colors, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://cdn.plu.mx/aa49358c1c9f6a8c537942b2f77a5c36/plumx-inverse-logo.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic with green leaves on the top left and a green 'X' on the bottom right against a white background.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, vertical composition, solid, transparent, light, monotone, two tone, bright colors, graphic design, still-life, abstract, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://scholar.ui.ac.id/assets/no-portrait-473c6d005990baa1f418d9c668dcd4ec.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist gray silhouette of a person against a plain white background, resembling a placeholder profile image.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, portrait, abstract, staged, graphic design, cut-out, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

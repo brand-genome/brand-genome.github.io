@@ -191,6 +191,35 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pif.gov.sa/-/media/project/pif-corporate/pif-corporate-site/our-investments/portfolio/pc-logos/salic2--logo.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo of SALIC featuring Arabic and English text with a blue water drop and green shield design on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, aquatic colors, analogous colors, graphic design, product, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.pif.gov.sa/-/media/project/pif-corporate/pif-corporate-site/our-investments/portfolio/pc-logos/almabani-logo-500x200.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo featuring an abstract geometric design in orange and black with Arabic and Latin text, set against a clean white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, two tone, monotone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.pif.gov.sa/-/media/project/pif-corporate/pif-corporate-site/our-investments/portfolio/pc-logos/jasara-logo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean logo design featuring Arabic and Latin text 'Jasara' with a stylized geometric icon in blue and teal on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, analogous colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

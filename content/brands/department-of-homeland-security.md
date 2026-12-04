@@ -214,6 +214,51 @@ visual_term_image_urls: {}
 
 - The seal and signature of the U.S. Department of Homeland Security were created to embody our mission and values.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/lAadxc8xGzs/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYGCBZKH8wDw==&amp;rs=AOn4CLBlsOHCdjczYXqzGCNTCB_FEdOrEg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young girls hugging outdoors, one wearing bunny ears, in front of a white house with grassy background.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, wood, background as frame, bright colors, pastel colors, complementary colors, candid, portrait, group, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/AF4J5raSr-Y/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAwiTkIWWVBn2bDx4iqoJuuQPqUUQ" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a pink and blue sports jersey stands against a vibrant pink background with bold text promoting 'Pledge2Protect' with Mak Whitlam.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, rule of third, solid, gradient, bright colors, two tone, analogous colors, portrait, staged, fashion, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://i.ytimg.com/vi/TyFOwyW7biM/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4AbYIgAKAD4oCDAgAEAEYEyBcKH8wDw==&amp;rs=AOn4CLDqiYEX9VFC5pjqlhTkS9wkr5G0lQ" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue blazer stands against a solid blue background with overlaid white text, in a staged portrait-style image.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, audience perspective, solid, colored, two tone, bright colors, analogous colors, portrait, staged, professional, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, cut-out, symmetric
+
+#### Image 4
+
+<img src="https://i.ytimg.com/vi/NEfk8ExUlqo/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYZSBXKE4wDw==&amp;rs=AOn4CLDv4p3YxbosoaUkSTtytTMfE2QFeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue shirt shakes hands with a uniformed officer, surrounded by other officers in an outdoor setting.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, solid, monotone, analogous colors, candid, group, street, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/pHm467Ak9Zo/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYLCBBKH8wDw==&amp;rs=AOn4CLCrXFkb0Nyv-0W8Oy8XXeyWhDi5Jg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling officer in uniform stands at a podium with American and U.S. Department of Justice flags behind him.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, framed image, pattern, textured, solid, two tone, complementary colors, bright colors, portrait, staged, group, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

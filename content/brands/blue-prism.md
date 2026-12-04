@@ -505,6 +505,43 @@ visual_term_image_urls: {}
 - For partners logos that are primarily wordmarks, size them to fit the height of the Blue Prism wordmark's letters (the bright blue lines).
 - When companies have large ABBYY logomarks attached to their wordmarks are balanced visually by designers. No partner logo should exceed the height of the sep line: Deloitte blueprism
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://files.blueprism.com/uploads/navigation-ads/Gartner_MQ_2025440x303_2026-01-15-234840_aejl.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gradient blue background with white text 'Experience That Delivers' and a glowing orb, creating a modern, abstract graphic design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, light, analogous colors, aquatic colors, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://play.vidyard.com/gyRNV6GPrrWpDbqVnAWqVU.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bill Stone, CEO of S&C Technologies, speaks at a Nasdaq event, standing at a podium with a laptop and a presentation screen behind him.
+- Keywords: light on subject, soft, bright, centered composition, audience perspective, low angle photo, textured, dark, solid, analogous colors, bright colors, two tone, portrait, live stage, staged, text heavy, typography, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://files.blueprism.com/uploads/navigation-ads/AI-Agent-Agentic-Trends-2026-440x303.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing blue sphere rests atop a vibrant, iridescent wave against a deep blue gradient background.
+- Keywords: colored, light on subject, bright, centered composition, vertical composition, altered perspective, gradient, dark, solid, aquatic colors, complementary colors, bright colors, abstract, still-life, product, graphic design, wave pattern, illustration, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.blueprism.com/assets/logos/ssc-blueprism-logo-white.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

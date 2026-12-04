@@ -69,3 +69,16 @@ visual_term_image_urls: {}
 ### 2020
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://warranty.marvin.com/images/marvin-logo-black.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, bold logo featuring the word 'MARVIN' in black text with a yellow geometric symbol on a white background.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, solid, transparent, light, two tone, bright colors, monotone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+

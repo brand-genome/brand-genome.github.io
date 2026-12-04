@@ -313,6 +313,51 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://research.trademarkafrica.com/wp-content/uploads/2021/05/Landing-cover-Large.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman interacts with a futuristic digital globe and holographic data interfaces, symbolizing global technology and innovation.
+- Keywords: colored, light on subject, soft, rule of third, point of view shot, altered perspective, gradient, transparent, dark, aquatic colors, monotone, complementary colors, staged, portrait, abstract, graphic design, illustration, photorealism, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://trademarkafrica.com/wp-content/uploads/slider/cache/b0a7efd677e06f75e8bfc3ca9bbbdb86/OSBP.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Entrance to Busia One Stop Border Post in Kenya, featuring flags, signage, and a structured gateway with vehicles and buildings in the background.
+- Keywords: natural, bright, moderate, centered composition, framed image, audience perspective, textured, solid, gradient, bright colors, complementary colors, analogous colors, architectural, candid, historical, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://trademarkafrica.com/wp-content/uploads/slider/cache/f06008366bd598f15fb927c5c4f0a2ac/Web-Photos_01.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized 3D illustration of a cargo ship and trucks in a busy port with digital network overlays and a red location pin.
+- Keywords: colored, moderate, light on subject, bird eye view, high angle photo, altered perspective, blurred, textured, dark, sunset colors, bright colors, analogous colors, abstract, staged, product, illustration, graphic design, typography, shallow depth of field, bokeh effect, partly focused subject, motion blur, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://trademarkafrica.com/wp-content/uploads/slider/cache/0fb26901f323aeacbbdabdd125f0e5d2/port-1845350_1280.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacked shipping containers in a port yard under a clear blue sky with cranes in the background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, solid, textured, bright colors, complementary colors, analogous colors, architectural, landscape, still-life, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://trademarkafrica.com/wp-content/uploads/slider/cache/e5f120906af58ddd737bbbf59ca8d0d4/Physical-Infrastructure.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of an illuminated industrial port at dusk with overlaid energy-related icons connected by lines.
+- Keywords: natural, colored, light on subject, bird eye view, high angle photo, centered composition, blurred, gradient, textured, sunset colors, analogous colors, bright colors, landscape, architectural, abstract, graphic design, illustration, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

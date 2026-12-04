@@ -75,6 +75,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://api.maptiler.com/maps/basic/256/15/16363/10897.png?key=msdmZiArAFtR6gXDZ5lW" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bird's-eye view map showing streets and a park with text labels and light pastel colors.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, pattern, textured, light, monotone, two tone, pastel colors, abstract, architectural, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://api.maptiler.com/maps/basic/256/15/16363/10899.png?key=msdmZiArAFtR6gXDZ5lW" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bird's-eye view map of a residential area with labeled roads, featuring a light beige and gray color scheme and a grid-like street pattern.
+- Keywords: bright, natural, soft, bird eye view, centered composition, high angle photo, pattern, textured, light, monotone, grayscale, two tone, abstract, architectural, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, low contrast
+
+#### Image 3
+
+<img src="https://api.maptiler.com/maps/basic/256/15/16363/10898.png?key=msdmZiArAFtR6gXDZ5lW" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale map view showing streets like Talgarth Road and Colet Gardens with clear text labels and a grid-like urban layout.
+- Keywords: moderate, natural, soft, bird eye view, centered composition, high angle photo, pattern, textured, solid, grayscale, monotone, two tone, architectural, abstract, historical, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, low contrast
+
+#### Image 4
+
+<img src="https://www.sailing.org/_nuxt/img/sailor_default.134c301.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white user icon on a solid blue background, centered and symmetrical, with no text or additional elements.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, light, monotone, two tone, aquatic colors, abstract, graphic design, portrait, illustration, typography, fully focused subject, isolated focal point, close up shot, negative space, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

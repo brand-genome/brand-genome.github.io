@@ -74,6 +74,27 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://stories.hanwag.com/wp-content/uploads/2021/03/wanderschuhe-reinigen-buerste-1440x2160.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a beanie and plaid shirt cleans a boot in a clear container, with shelves in the blurred background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, dark, autumnal colors, analogous colors, two tone, candid, portrait, still-life, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/gallery_picture-v6/image_uploads/e090ddd0-82b0-4926-8797-afd6ec2a1581/original.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hikers with backpacks climbing rocky terrain at sunrise, silhouetted against the bright sky.
+- Keywords: natural, light glare, light on subject, low angle photo, rule of third, point of view shot, textured, gradient, dark, sunset colors, analogous colors, high contrast, action, landscape, candid, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, silhouette, vignette
+
+
 ## Additional Properties
 
 | Property | Value |

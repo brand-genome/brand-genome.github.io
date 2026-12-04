@@ -82,6 +82,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.samskip.is/wp-content/uploads/2025/10/samskip_2x_trans.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two stacked shipping containers with 'samskip' branding, one white and one blue, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, vertical composition, solid, transparent, two tone, complementary colors, bright colors, product, staged, architectural, graphic design, typography, text heavy, fully focused subject, wide angle shot, isolated focal point, cut-out, symmetric, negative space
+
+#### Image 2
+
+<img src="https://thjonusta.samskip.is/49ca6a97e7a12c8128a6cc27202d693c.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial top-down view of a container ship sailing on dark ocean, leaving a white wake behind.
+- Keywords: natural, dark, moderate, bird eye view, centered composition, high angle photo, solid, textured, monotone, aquatic colors, complementary colors, landscape, action, abstract, photorealism, wave pattern, symmetric, fully focused subject, wide angle shot, multiple focal points, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.samskip.is/wp-content/uploads/2026/01/samskip_2x_trans-600x336.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two stacked shipping containers, one white and one blue, both branded with 'Samskip' logo, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, vertical composition, solid, transparent, two tone, complementary colors, bright colors, product, staged, architectural, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

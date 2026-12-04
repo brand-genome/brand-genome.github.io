@@ -136,3 +136,24 @@ visual_term_image_urls: {}
 - A margin of clear space equivalent to “x” is drawn around the word mark with slogan to create a boundary of isolation. In this case, “x” is equal to the height of the word mark with slogan.
 - This master logo is our preferred logo and should be used whenever possible.
 - Akyanpay symbol is the shorthand signifier of the brand. It’s the small ‘a’ with nice eye catching graident color.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img.youtube.com/vi/S7jwlZX9bpQ/1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a bald man with a beard, wearing a black shirt, in a softly lit indoor setting with a blurred background.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, monotone, grayscale, two tone, portrait, candid, amateur, photorealism, incomplete art, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://img.youtube.com/vi/S7jwlZX9bpQ/maxresdefault.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a small photo frame with a portrait of a person in a yellow jacket, with a number written below and a York Archaeology logo in the corner.
+- Keywords: bright, natural, light on subject, centered composition, framed image, point of view shot, solid, blurred, light, monotone, bright colors, analogous colors, portrait, candid, amateur, photorealism, vintage, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+

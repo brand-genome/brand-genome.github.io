@@ -70,6 +70,19 @@ visual_term_image_urls: {}
 - [https://stillman.edu](https://stillman.edu)
 - [http://www.stillman.edu](http://www.stillman.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://futuretiger.stillman.edu/images/logo_header.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stillman College logo featuring navy blue and gold text with a bell icon, framed by horizontal lines.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

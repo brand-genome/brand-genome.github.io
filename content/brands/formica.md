@@ -296,3 +296,16 @@ visual_term_image_urls: {}
 - THERE ARE THREE COLOR COMBINATIONS that are acceptable for Anvil logo patterns. In addition to the three combinations shown here, the reverse of each is acceptable as well (i.e., PMS 485 red against a PMS 1655 orange background, etc.) Because fabrics, paints and other substrates used in the built environment are printed with different ink processes than the Pantone® Matching System, all efforts should be made to match spot colors as closely as possible. (1) PMS 1655 ORANGE AGAINST A PMS 485 RED BACKGROUND
 - (2) 30% BLACK ORANGE AGAINST A 50% BLACK BACKGROUND
 - (3) 50% BLACK ORANGE AGAINST A 100% BLACK BACKGROUND
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://business.formica.com/b2b/Images/formicaheader_1900x650.jpg?v=00068" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern Formica building with a red geometric facade, white logo, and glass windows under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, rule of third, pattern, textured, bright colors, analogous colors, two tone, architectural, product, interior, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+

@@ -443,6 +443,27 @@ visual_term_image_urls: {}
 - Brand Values The beliefs and attitudes that guide our behavior and company’s relationships with others. They are often unspoken can be difficult to universally define.
 - Corporate platform A platform unifies our company’s communications into a single thought. It is our north star that guides, inspires and invites audiences to participate with the brand in an earned environment.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.s-sfr.fr/AlticeFrance/assets/images/activites/tablette/activites-xpfibre-image-infrastructure-fibre-700x680-tablette.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blue cables lie in a dug trench on a construction site with workers and machinery blurred in the background.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, worm eye view, blurred, textured, bright colors, analogous colors, two tone, street, candid, action, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://static.s-sfr.fr/AlticeFrance/assets/images/activites/tablette/activites-services-particuliers-image-sfr-red-640x660.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young man in a yellow shirt walks outdoors, wearing headphones and holding a phone, with a backpack and modern buildings in the background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, vertical composition, blurred, textured, bright colors, analogous colors, complementary colors, candid, street, portrait, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

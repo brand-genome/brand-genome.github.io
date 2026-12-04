@@ -76,6 +76,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://survitecgroup.com/media/0kpmwiyi/survitec-marine-homepage.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a red life raft on the ocean, holding a flare, with smoke rising, under overcast skies.
+- Keywords: natural, moderate, light on subject, centered composition, high angle photo, panorama view, textured, dark, solid, two tone, bright colors, complementary colors, action, staged, landscape, photorealism, incomplete art, wave pattern, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="http://www.survitecgroup.com/media/0kpmwiyi/survitec-marine-homepage.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a red life raft on the ocean, holding a flare, with smoke rising, under overcast skies.
+- Keywords: natural, moderate, light on subject, centered composition, high angle photo, panorama view, textured, dark, solid, two tone, bright colors, complementary colors, action, staged, landscape, photorealism, incomplete art, wave pattern, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="http://www.survitecgroup.com/media/pn1hb4nl/survitec-fire-systems-planning.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals collaborate at a table with laptops and documents, with a screen displaying a 3D model in the background.
+- Keywords: soft, light on subject, moderate, rule of third, centered composition, audience perspective, solid, blurred, light, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, graphic design, text heavy, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://survitecgroup.com/media/pn1hb4nl/survitec-fire-systems-planning.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals collaborate at a table with laptops and documents, with a screen displaying a 3D model in the background.
+- Keywords: soft, light on subject, moderate, rule of third, centered composition, audience perspective, solid, blurred, light, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, graphic design, text heavy, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

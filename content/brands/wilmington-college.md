@@ -76,6 +76,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://wcportal.wilmington.edu/ICS/UI/Common/Images/PortletImages/Lightbox/closelabel.gif" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale close-up of the word 'CLOSE' with an 'X' symbol, centered on a plain background, resembling a UI button.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://wcportal.wilmington.edu/ICS/UI/Common/Images/PortletImages/Lightbox/loading.gif" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale circular loading icon with evenly spaced segments, centered on a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, symmetric, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, graphic design, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space
+
+#### Image 3
+
+<img src="https://wcportal.wilmington.edu/ICS/icsfs/JICS_WC_logo.PNG?target=7b5f125e-676c-4dfb-88db-ecf947321021" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Wilmington College logo featuring a stylized green emblem and text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

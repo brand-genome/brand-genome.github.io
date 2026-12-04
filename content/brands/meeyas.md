@@ -260,3 +260,16 @@ visual_term_image_urls: {}
 
 - Sometimes we nedd to show our logo alongside another company, for example in a co-branded campaign.
 - MEEYAS 40PX MEEYAS access 40PX
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://meeyasjewels.com/wp-content/uploads/2024/09/Mayomi-Ogedengbe-1024x682.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in black with diamond jewelry sits at a white table against a gradient gray background, illuminated by soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, dark, monotone, grayscale, two tone, portrait, fashion, beauty, photorealism, staged, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, artificial shadow
+

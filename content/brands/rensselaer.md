@@ -77,6 +77,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://apply-rpi-edu.cdn.technolutions.net/img/RPIlogo_2025.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.alumni.rpi.edu/s/1225/alumni/img/menu-icon-png/follow.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white graphic with faint outlines of a person and an arrow, suggesting motion or direction, on a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, vertical composition, transparent, solid, light, grayscale, monotone, two tone, abstract, graphic design, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, asymmetry
+
+#### Image 3
+
+<img src="https://www.alumni.rpi.edu/s/1225/alumni/img/menu-icon-png/share.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no discernible subjects, text, or features.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

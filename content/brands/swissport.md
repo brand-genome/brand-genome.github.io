@@ -193,6 +193,19 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.swissport.com/build/images/dot.fa5fc3a2.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright red circular shape centered on a light background, appearing as a simple abstract graphic element.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, light, monotone, bright colors, abstract, still-life, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

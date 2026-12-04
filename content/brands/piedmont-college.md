@@ -76,6 +76,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/1stChurchofChrist_FarmingtonCT.jpg/250px-1stChurchofChrist_FarmingtonCT.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white church with a tall steeple stands in a grassy field under a clear blue sky, surrounded by bare trees.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, low angle photo, gradient, textured, solid, monotone, two tone, bright colors, architectural, historical, landscape, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/United_Church_of_Christ_emblem.svg/330px-United_Church_of_Christ_emblem.svg.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white oval seal of the United Church of Christ with a cross, crown, and circle, surrounded by text.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, still-life, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/North_georgia_logo_2024.png/250px-North_georgia_logo_2024.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold blue 'NG' logo on a white background, featuring clean typography and high contrast.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, two tone, high contrast, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

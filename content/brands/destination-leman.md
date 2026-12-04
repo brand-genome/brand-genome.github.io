@@ -211,3 +211,16 @@ visual_term_image_urls: {}
 - Destination Léman communique avec un ou plusieurs partenaires Le logotype est placé en bas à gauche. Les logotypes sont placés à droite du logotype principal sans dépasser le haut de Léman.
 - Le partenariat est identique pour tous les partenaires Le logotype est aligné et a la méme taille que les autres logotypes.
 - Dans tous les cas, veuillez respecter la zone de réserve du logotype.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.apidae-tourisme.com/filestore/objets-touristiques/images/170/215/18208682-fiche.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a lively outdoor market on a grassy hill at sunset, with tents, people, and distant mountains under a golden sky.
+- Keywords: natural, soft, bright, bird eye view, high angle photo, rule of third, textured, blurred, gradient, sunset colors, bright colors, analogous colors, landscape, candid, amateur, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+

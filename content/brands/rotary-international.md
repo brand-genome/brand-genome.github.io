@@ -93,6 +93,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://spc.rotary.org/assets/image/projectsbyCause/polio.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Health workers administer polio vaccines to children in a rural setting, with a blue cooler labeled 'END POLIO NOW' nearby.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, textured, blurred, solid, bright colors, complementary colors, analogous colors, candid, street, group, photorealism, text heavy, illustration, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://blog.rotary.org/wp-content/uploads/2026/06/soccer-uniforms-hero.jpg?w=600" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children in green shirts pose with an adult in front of a simple building under natural daylight.
+- Keywords: natural, moderate, light on subject, centered composition, high angle photo, vertical composition, textured, solid, light, bright colors, analogous colors, two tone, group, amateur, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry
+
+#### Image 3
+
+<img src="http://join.rotary.org/webruntime/org-asset/ede6d006fa/resource/081Pq0000002kJh/images/thumbnail.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals engaging in conversation at a social event, with name tags and drinks, in a warmly lit indoor setting.
+- Keywords: soft, light on subject, moderate, rule of third, point of view shot, audience perspective, textured, wood, blurred, analogous colors, bright colors, two tone, candid, group, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://spc.rotary.org/assets/image/campaigns/prioritizingMentalHealth_temp.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of two pairs of hands clasped together, one older and one younger, symbolizing connection and support.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, pattern, textured, bright colors, analogous colors, complementary colors, candid, portrait, still-life, photorealism, incomplete art, vintage, close up shot, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://blog.rotary.org/wp-content/uploads/2026/06/steve-heiser-scott-whitlock-christian-tamte-chris-angellata-jason-southwell.jpg?w=600" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five men stand in a line indoors, two holding certificates, in a professional or award ceremony setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, textured, pastel colors, analogous colors, bright colors, group, candid, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://spc.rotary.org/assets/image/makingAnImpact/makingAnImpactHero.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two children washing hands with water from buckets in a lush green outdoor setting under a cloudy sky.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, corner shot, textured, blurred, bright colors, complementary colors, analogous colors, candid, landscape, amateur, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://blog.rotary.org/wp-content/uploads/2026/05/graduation-shot-for-hero.jpg?w=600" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people posing together outdoors, two women in sarees and a man in casual wear, holding a folder, with greenery in the background.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, pattern, solid, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://spc.rotary.org/assets/image/campaigns/ukrainCampaign.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white dove with an olive branch in a circle over a blue world map with grid pattern, symbolizing peace and global unity.
+- Keywords: moderate, colored, light on subject, centered composition, vertical composition, framed image, textured, pattern, gradient, monotone, aquatic colors, analogous colors, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://blog.rotary.org/wp-content/uploads/2026/06/ibim-family-health-days-hero.jpg?w=600" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in colorful attire holds a baby wrapped in a patterned blanket, interacting with another person in a warmly lit indoor setting.
+- Keywords: natural, light on subject, moderate, point of view shot, rule of third, centered composition, solid, bright, textured, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://spc.rotary.org/assets/image/banner/homeOverlay1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women sit on a log in a wooded area; one in an orange vest writes in a notebook while the other listens attentively.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

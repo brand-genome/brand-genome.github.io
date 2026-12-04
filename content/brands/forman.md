@@ -300,3 +300,24 @@ visual_term_image_urls: {}
 ##### Uniform Guidelines
 
 - Спецодежда Полный комплект одежды лучший носитель для логотипа и рабочего — слогана
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.formaninc.com/Images/forman2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A warehouse interior with forklift in motion, tall racks of boxes, and overlaid text promoting warehouse extension services.
+- Keywords: moderate, light on subject, soft, low angle photo, altered perspective, point of view shot, blurred, textured, dark, monotone, two tone, grayscale, architectural, action, interior, photorealism, text heavy, graphic design, motion blur, partly focused subject, multiple focal points, motion capture, vanishing point, high contrast
+
+#### Image 2
+
+<img src="https://www.formaninc.com/Images/forman1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speeding white semi-truck on a highway with blurred background and overlaid text 'What You Need, When You Need It.'
+- Keywords: natural, light on subject, soft, low angle photo, centered composition, altered perspective, blurred, gradient, textured, monotone, grayscale, sunset colors, action, product, staged, photorealism, text heavy, graphic design, motion blur, radial blur, partly focused subject, long exposure, motion capture, high contrast
+

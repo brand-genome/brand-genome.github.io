@@ -67,6 +67,27 @@ visual_term_image_urls: {}
 - [https://www.vcc.ca](https://www.vcc.ca)
 - [http://www.vcc.ca](http://www.vcc.ca)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://continuingstudies.vcc.ca/srs/upload/How-to-create-your-account-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a login page for Vancouver Community College's Continuing Studies with options to log in or create an account.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, monotone, bright colors, product, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://continuingstudies.vcc.ca/srs/upload/VCC-Camps-Cricut-Masters.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person soldering a small electronic component with a magnifying glass and smoke absorber nearby.
+- Keywords: bright, light on subject, soft, point of view shot, high angle photo, corner shot, textured, solid, wood, bright colors, analogous colors, complementary colors, candid, still-life, amateur, photorealism, incomplete art, text heavy, close up shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

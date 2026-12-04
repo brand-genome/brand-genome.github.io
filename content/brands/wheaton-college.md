@@ -72,6 +72,19 @@ visual_term_image_urls: {}
 - [https://www.wheaton.edu/about-wheaton/offices-and-services/marketing-communications/what-we-do/wheaton-college-brand](https://www.wheaton.edu/about-wheaton/offices-and-services/marketing-communications/what-we-do/wheaton-college-brand)
 - [http://www.wheaton.edu/GRADUATE-SCHOOL](http://www.wheaton.edu/GRADUATE-SCHOOL)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.wheaton.edu/__data/assets/image/0024/44736/David-Cho.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling bald man in a white shirt, photographed indoors with natural light and a dark background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, background as frame, monotone, two tone, grayscale, portrait, candid, amateur, photorealism, incomplete art, vintage, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

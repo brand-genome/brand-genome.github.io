@@ -75,6 +75,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://buy.hpe.com/medias/B2C-PRODUCT-FEATURE-12883.jpg?context=bWFzdGVyfGltYWdlc3w3ODA0OXxpbWFnZS9qcGVnfGltYWdlcy9oZWIvaGJhLzQ2MzM2MjkzMjQwODYyLmpwZ3xiZjlmODliYjFjNTk4ZmIyMDdhNDIwZGQxODIwMDAwOTlkMzllNzA3NDNmODA4MGExOWUwYTI5ODA5NzJkMjUy" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a teal blouse gestures while speaking in a modern office setting with natural light and blurred background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, bright colors, analogous colors, aquatic colors, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://education.hpe.com/assets/images/HPE202302231531.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue plaid shirt sits at a desk in an office, with a blurred background and another person visible behind him.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, wood, textured, bright colors, analogous colors, complementary colors, candid, portrait, interior, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high saturation, negative space
+
+#### Image 3
+
+<img src="https://certification-learning.hpe.com/tr/assets/c_l_homepage-3-C39HawDE.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in glasses gestures while speaking to someone off-camera in a softly lit, blurred indoor setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, solid, light, analogous colors, monotone, bright colors, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

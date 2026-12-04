@@ -69,3 +69,16 @@ visual_term_image_urls: {}
 ### 2022
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.topsyspopcorn.com/assets/images/stores/plaza1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day view of Topsy's storefront with a tiled roof, beige stucco walls, and a display window filled with beverages.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, solid, textured, light, monotone, analogous colors, pastel colors, architectural, street, amateur, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+

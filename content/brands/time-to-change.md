@@ -75,6 +75,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.time-to-change.org.uk/images/instagram.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful gradient circular logo with a white camera icon, representing Instagram, on a transparent background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, transparent, solid, bright colors, sunset colors, analogous colors, abstract, product, graphic design, typography, illustration, fully focused subject, isolated focal point, close up shot, symmetric, high saturation, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

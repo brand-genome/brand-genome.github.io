@@ -207,3 +207,32 @@ visual_term_image_urls: {}
 - For the sake of consistency, we have Association PowerPoint templates in the resources folder. The Calibri font family is used throughout.
 - Keep in mind that less information per slide means clearer communication. Because of our paradigm regarding printing, we naturally want to condense our information but a digital slide such as this, allows us to use as many slides as are required to communicate with clarity.
 - Rather use more slides containing less informa­tion for your presentation.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.e-car.co.za/wp-content/smush-webp/2023/02/catalytic-converter-e-car-repairs-exhaust-pd-1-300x200.jpg.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mechanic in gloves and safety glasses works under a car, illuminated by a bright light in a workshop setting.
+- Keywords: light on subject, bright, hard, worm eye view, low angle photo, point of view shot, blurred, textured, dark, monotone, analogous colors, action, candid, portrait, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.e-car.co.za/wp-content/smush-webp/2025/07/clutch-repairs-replacement-e-car-300x202.png.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two automotive clutch components displayed against a clean white background, showcasing metallic textures and mechanical design.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.e-car.co.za/wp-content/smush-webp/2024/04/wepik-export-20240415073150W5x8-768x512.png.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three plastic bottles with colored caps arranged in a row against a white background, showcasing product design.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, cut-out, negative space, high contrast
+

@@ -71,6 +71,51 @@ visual_term_image_urls: {}
 - [http://www.myace.com](http://www.myace.com)
 - [http://www.acehardware.com](http://www.acehardware.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn-tp6.mozu.com/24645-37138/resources/images/blue_circle.png?_mzcb=_1783602824113" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solid blue circle centered on a white background with no text or additional elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, bright colors, aquatic colors, abstract, still-life, product, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high saturation
+
+#### Image 2
+
+<img src="https://cdn-tp3.mozu.com/24645-37138/resources/images/icons/hammer-icon.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A faint, grayscale silhouette of a hammer on a plain white background with minimal detail and soft lighting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, graphic design, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, low saturation, low contrast, negative space
+
+#### Image 3
+
+<img src="https://cdn-tp6.mozu.com/24645-37138/resources/images/loading-ecilpse-red-large.gif" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist red curved line on a white background, resembling a smile or arc, with no additional elements.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, bright colors, abstract, still-life, product, graphic design, typography, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://cdn-tp6.mozu.com/24645-37138/resources/images/placeholder-white.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://cdn-tp6.mozu.com/24645-37138/resources/images/icons/hammer-icon.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A faint, grayscale silhouette of a hammer on a plain white background with no text or additional elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, graphic design, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, low saturation, low contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

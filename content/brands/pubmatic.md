@@ -71,6 +71,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pubmatic.co.jp/wp-content/uploads/2020/03/bg-light-mobile.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no discernible subjects, text, or features, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, panorama view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.pubmatic.co.jp/wp-content/uploads/2021/03/TEMPLATE-In-apps-Cover-360x464.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiling while using her smartphone, with overlaid Japanese text and a soft, blurred background in pastel tones.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, gradient, light, pastel colors, analogous colors, two tone, portrait, candid, staged, graphic design, text heavy, typography, shallow depth of field, fully focused subject, isolated focal point, pixelated image, negative space, asymmetry
+
+#### Image 3
+
+<img src="http://pubmatic.com/wp-content/uploads/2021/07/bg-light-4800x2700-1-scaled-1.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a white cable-stayed bridge structure against a bright, overexposed sky, emphasizing geometric lines and minimalism.
+- Keywords: bright, soft, natural, low angle photo, vertical composition, corner shot, solid, transparent, monotone, grayscale, two tone, architectural, abstract, still-life, photorealism, incomplete art, asymmetry, fully focused subject, wide angle shot, isolated focal point, negative space, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -246,3 +246,40 @@ visual_term_image_urls: {}
 - Sticker Kich co duong kinh = 50mm Be tron Nguoi uoc tang: Khach hang Vi tri: at tai quay le tan, ban cho.
 - Decal dan Kich co 120x170 mm Bo tron 4 goc Nguoi xem: oi tac Vi tri: Dan tai quay le tan Khi co khach hang, oi tac se quet ma QR vao Zalo OA de day thong tin cho HENO.
 - Brochure gap 3 Kich co 200 x 113,5 mm Bia in C200
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://heno.vn/Files/CSCS/3-web.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a white uniform with glasses, set against a bright pink and gray graphic background with circular and dotted elements.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, complementary colors, portrait, staged, professional, graphic design, photorealism, cut-out, fully focused subject, isolated focal point, mid shot, negative space, high contrast
+
+#### Image 2
+
+<img src="https://heno.vn/Files/CSCS/nen-uong-cafe-luc-nao_optimized.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sipping tea by a window, surrounded by books and plants, in a bright, serene indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, framed image, point of view shot, blurred, transparent, bright, analogous colors, pastel colors, monotone, portrait, interior, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://heno.vn/Files/CSCS/1_optimized.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of employees poses in front of a colorful mural for Fuji Fruit, holding signs with company branding.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, high angle photo, textured, background as frame, bright colors, pastel colors, complementary colors, group, staged, portrait, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://heno.vn/Files/CSCS/lich-nghi-le-29-nam-2023-(1)_optimized.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vietnamese flag waving against a blue sky with overlaid text announcing National Day holiday schedule for 2023.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, gradient, textured, bright colors, complementary colors, two tone, landscape, sky, staged, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+

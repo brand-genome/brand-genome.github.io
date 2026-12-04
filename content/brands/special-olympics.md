@@ -88,6 +88,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://nvlupin.blob.core.windows.net/images/van/SPOLY/SPOLY/1/85453/images/Donation%20Pages/DRTV_DP_RAFAEL.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young baseball player in a black and red uniform holds a bat over his shoulder, wearing gloves and a cap, outdoors on a field.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, audience perspective, blurred, textured, dark, bright colors, complementary colors, two tone, portrait, staged, amateur, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

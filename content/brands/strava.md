@@ -74,6 +74,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://strava-d0837c24a91c.intercom-attachments-1.com/i/o/bn0sro5o/2458652128/9da75ea4e5e7292475260f59418e/IMG_3355.jpg?expires=1781638200&amp;signature=fe61807f0d45761de0b65d250671bec688486826ce78b67fc26881e17d7dc059&amp;req=diQiHs97n4BdUfMW1HO4zUAFwbnix8Zm%2FjQOvqdt%2FsH43Z2orADhnqekfFo8%0Ao8ZTzZtwZnVKg34RMSQ%3D%0A" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a Strava app showing the 'Connections' page with follow options for two athletes.
+- Keywords: moderate, soft, light on subject, vertical composition, centered composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, product, abstract, amateur, text heavy, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://strava-d0837c24a91c.intercom-attachments-1.com/i/o/bn0sro5o/2458656725/d92123a5f61f70f7d5026fa64ddf/Screen_Shot_2017-01-10_at_2_43_01_PM.png?expires=1781638200&amp;signature=b1945b9ce759825cefe7db9b40d21c8168ac832148cb8913387a297c50b344f3&amp;req=diQiHs97m4ZdXPMW1HO4zdVyh3dYEiYgDtbcyhTvdsWiPwYHCo%2BxjCdFuhH3%0Ao4a3dJBrXsCvjAuq%2BtA%3D%0A" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy digital interface displaying cycling statistics with a minimalist design and light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://strava-d0837c24a91c.intercom-attachments-1.com/i/o/bn0sro5o/2458652095/b281462650da95600cee42aadc4e/English1_1.jpg?expires=1781638200&amp;signature=c14cef3f8f9f275597901160a581876388928dfa092c87a3de9b44e9d84edf41&amp;req=diQiHs97n4FWXPMW1HO4za6uxpcVlkzmxIdnLK3wEoDqtmQy%2BDp%2BgahUf7ih%0Ag58RKMdYlqwyHkCZ7Qo%3D%0A" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen showing a Strava profile with follow options, featuring a plant photo and user details.
+- Keywords: moderate, natural, soft, centered composition, vertical composition, point of view shot, solid, blurred, dark, grayscale, monotone, two tone, still-life, botanical, product, text heavy, graphic design, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

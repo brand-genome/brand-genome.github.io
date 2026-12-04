@@ -79,6 +79,67 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.moeveglobal.com/stfls/corporativo/IMG/Recursos/C-42_hadi.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in safety gear review a tablet together in an industrial setting.
+- Keywords: natural, light on subject, moderate, point of view shot, centered composition, audience perspective, pattern, textured, blurred, two tone, analogous colors, bright colors, group, candid, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.moeveglobal.com/stfls/corporativo/DESTACADOS/650.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white low-angle shot of the Statue of Liberty against a cloudy sky, emphasizing its grandeur and texture.
+- Keywords: natural, soft, light on subject, low angle photo, vertical composition, centered composition, solid, gradient, light, grayscale, monotone, two tone, historical, architectural, landscape, photorealism, vintage, incomplete art, fully focused subject, isolated focal point, mid shot, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.moeveglobal.com/stfls/corporativo/IMG/c42-cab-combustibles-cepsa.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white tanker truck promoting second-generation biofuels, with circular images of transport modes, set against an industrial backdrop at sunset.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, blurred, gradient, textured, pastel colors, aquatic colors, sunset colors, product, staged, architectural, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.moeveglobal.com/stfls/corporativo/IMG/c42-amoniaco-metanol_02.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solar-powered hydrogen energy storage facility in a forested area with solar panels and storage tanks labeled H2 and D2.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, textured, blurred, dark, analogous colors, two tone, bright colors, landscape, architectural, staged, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.moeveglobal.com/stfls/corporativo/IMG/reglamentos-consejo-comisiones-cabecera.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand draws a flowchart with a red marker on white paper, emphasizing planning and design.
+- Keywords: bright, studio, light on subject, point of view shot, corner shot, rule of third, solid, transparent, two tone, monotone, bright colors, still-life, product, staged, incomplete art, graphic design, illustration, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.moeveglobal.com/stfls/corporativo/IMG/c42_formas_trabajo_cepsa.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a modern office meeting, using laptops, with a cityscape visible through large windows.
+- Keywords: natural, bright, soft, point of view shot, audience perspective, centered composition, transparent, blurred, bright colors, analogous colors, two tone, group, candid, interior, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.moeveglobal.com/stfls/corporativo/IMG/im-prensa-nueva-plantilla-challengue-cab.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in branded vests pose in front of a modern Moeve gas station under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, altered perspective, solid, textured, bright colors, complementary colors, aquatic colors, group, staged, architectural, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

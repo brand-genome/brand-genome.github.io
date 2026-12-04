@@ -101,6 +101,27 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://play.vidyard.com/WRiMP1gr1vUBBAfLrvqcFn.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of hands holding a VR headset in an open box on a wooden surface with instruction sheet below.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, textured, wood, solid, monotone, two tone, pastel colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://static.xx.fbcdn.net/rsrc.php/yZ/r/ht4ftOiMJw1.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smooth gradient background with wavy, diagonal lines transitioning from light to dark blue, resembling abstract water or sky patterns.
+- Keywords: soft, moderate, vignette, vertical composition, centered composition, altered perspective, gradient, solid, textured, monotone, analogous colors, aquatic colors, abstract, still-life, sky, wave pattern, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, asymmetry, negative space, low contrast
+
+
 ## Additional Properties
 
 | Property | Value |

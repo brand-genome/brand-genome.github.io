@@ -264,6 +264,19 @@ visual_term_image_urls: {}
 - Our 5th element is comprised of Novo Search Regular, used over coloured surfaces or images as a super graphic. This element is used in this expression to generate a fragmented and futuristic look.
 - All colours are used to add more life and vibrance to this brand expression. Each colour comes with two complementary tints in 60% and 20%.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://novonordiskfonden.dk//app/uploads/efteruddannelsespulje-2026-1-300x144.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy infographic showing a 7-step process for course application and reimbursement, with blue text on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, monotone, two tone, pastel colors, graphic design, typography, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

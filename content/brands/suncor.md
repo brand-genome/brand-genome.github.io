@@ -85,6 +85,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.suncor.com/-/media/project/suncor/images/stories/suncor-kicks-off-exciting-new-partnership-with-cavalry-fc/cavalry_sponsorship_sdc_carousel.jpg?mw=1366&amp;modified=20260401173233&amp;hash=960BE1BA9834AED906B18AE609E3F272" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer player in a red uniform kicks a ball on a green field with a net pattern background and team logos.
+- Keywords: bright, light on subject, colored, altered perspective, centered composition, framed image, pattern, gradient, textured, bright colors, complementary colors, two tone, action, staged, sports, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, high contrast, motion capture
+
+
 ## Additional Properties
 
 | Property | Value |

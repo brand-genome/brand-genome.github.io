@@ -157,6 +157,51 @@ visual_term_image_urls: {}
 - The ISU Official Logo is comprised of the brand elements shown opposite. 1 OFFICIAL ICON 2 OFFICIAL WORDMARK This logo uses the Dark Blue color swatch.
 - Dark Blue CMYK 100/100/0/15 RGB 44/34/118 HEX #2c2276 PANTONE 2748c
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://isu-d8g8b4b7ece7aphs.a03.azurefd.net/isudamcontainer/CMS/contentpage/contentpagedetail/mobileimage/700x200--1--1777293551-5828.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A figure skater in motion on an ice rink, with event calendar text overlay for ISU Season 2026/27, set against a dark, blurred background.
+- Keywords: colored, light on subject, soft, rule of third, centered composition, audience perspective, blurred, dark, gradient, monotone, aquatic colors, complementary colors, action, live stage, staged, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://isu-d8g8b4b7ece7aphs.a03.azurefd.net/isudamcontainer/CMS/Fansite/Olympic-Winter-Games/2025-2026/Logos-&amp;-Branding/GettyImages-2260780695-1770808347-8737.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An overhead view of a speed skater in an orange 'TeamNL' suit on an ice rink with Olympic rings in the corner.
+- Keywords: soft, natural, light on subject, bird eye view, high angle photo, corner shot, textured, solid, light, pastel colors, analogous colors, bright colors, action, staged, abstract, illustration, graphic design, incomplete art, fully focused subject, wide angle shot, isolated focal point, negative space, asymmetry, low saturation
+
+#### Image 3
+
+<img src="https://isu-d8g8b4b7ece7aphs.a03.azurefd.net/isudamcontainer/CMS/Fansite/Olympic-Winter-Games/2025-2026/Logos-&amp;-Branding/GettyImages-2260233663-1770802954-2172.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A figure skater performs a backbend on ice with 'MILAN' written in the background, captured from a top-down perspective.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, textured, solid, light, pastel colors, analogous colors, two tone, action, sports, staged, typography, text heavy, photorealism, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://isu-d8g8b4b7ece7aphs.a03.azurefd.net/isudamcontainer/CMS/Fansite/Olympic-Winter-Games/2025-2026/Logos-&amp;-Branding/GettyImages-2260677249-1770808347-2363.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An Italian speed skater in a blue suit glides intensely on ice during a competitive event, wearing pink goggles and white skates.
+- Keywords: bright, light on subject, vignette, low angle photo, centered composition, vertical composition, blurred, gradient, dark, bright colors, analogous colors, aquatic colors, action, sport, portrait, photorealism, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, negative space
+
+#### Image 5
+
+<img src="https://isu-d8g8b4b7ece7aphs.a03.azurefd.net/isudamcontainer/CMS/Fansite/Olympic-Winter-Games/2025-2026/Logos-&amp;-Branding/GettyImages-2260862876-1770802955-7142.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Multiple speed skaters in action on an ice rink, captured from a high angle during a competitive race.
+- Keywords: bright, light on subject, soft, bird eye view, high angle photo, centered composition, solid, light, bright colors, complementary colors, analogous colors, action, group, candid, photorealism, motion capture, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

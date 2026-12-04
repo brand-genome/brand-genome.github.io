@@ -197,6 +197,19 @@ visual_term_image_urls: {}
 - Secondary: SAND (PMS 7530), GOLD (PMS 130), SAFETY GREEN (PMS 360), FOREST GREEN (PMS 364), LIGHT BLUE (PMS 290), SKY BLUE (PMS 542), CLASSIC BLUE (PMS PROC BLUE), MIDNIGHT BLUE (PMS 7692), DEEP RED (PMS 7622)
 - Color proportion: Although individual pieces may vary, notice that the cumulative effect keeps the overall brand color balance.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://sleevesup.redcrossblood.org/wp-content/themes/arc_sleevesup_wp/assets/img/matchup_example.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side-by-side comparison of two social good campaigns featuring a heart in hands and a woman with illustrated muscles, with donation counts and support buttons.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, dark, bright colors, two tone, complementary colors, portrait, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

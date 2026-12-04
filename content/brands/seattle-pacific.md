@@ -78,6 +78,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ce.spu.edu/srs/upload/hero__option-1--desktop.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in an orange sweater sits on a couch, writing on paper while using a laptop in a bright, cozy living room.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright, autumnal colors, analogous colors, bright colors, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://ce.spu.edu/srs/upload/SPU_Edu_Carousel_Image_1920x630.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teacher with a laptop engages a group of children in a classroom, some raising hands, in a bright, natural-lit setting.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, wood, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://give.spu.edu/images/FormEngine/Loading.gif" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated grayscale abstract design with cross-shaped elements arranged symmetrically around a central void.
+- Keywords: moderate, soft, light on subject, centered composition, symmetric, high angle photo, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, product, graphic design, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, pixelated image, low saturation
+
+#### Image 4
+
+<img src="https://ce.spu.edu/images/powered_modern_campus.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, rectangular badge with blue text on a light gray background reading 'POWERED BY Modern Campus'.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, monotone, two tone, bright colors, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://spu.edu/_ui/img/readmore.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale circular icon with a document symbol, featuring horizontal lines and a shadow, set against a dark background.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, framed image, solid, transparent, grayscale, monotone, two tone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

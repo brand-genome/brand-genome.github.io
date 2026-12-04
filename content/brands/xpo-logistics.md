@@ -76,6 +76,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://rmkcdn.successfactors.com/ed4a1193/fb6ce0e3-56ff-4850-9509-a.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold red 'XPO' text on a white background, centered and prominently displayed in a clean, minimalist design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, transparent, light, monotone, bright colors, two tone, product, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.xpo.com/cdn/static/cs/3ff679f/x_core/img/help_center_1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people in red XPO shirts waving and smiling, captured from a high angle in bright daylight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, solid, textured, bright colors, monotone, two tone, group, candid, staged, text heavy, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://click.appcast.io/successfactors-te8/a31.png?r=&amp;tn=1781857017676&amp;rn=90900912772.97298&amp;ent=147&amp;e=5773&amp;pu=https%3A%2F%2Fjobs.xpo.com%2Fgo%2FDrivers%2F2520400" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://jobs.xpo.com/platform/images/shared/downtri.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, blurred abstract image with a central vertical shape resembling a silhouette or text element against a solid background.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, high angle photo, solid, blurred, grayscale, monotone, two tone, abstract, still-life, staged, typography, graphic design, text heavy, gaussian blur, unfocused subject, shallow depth of field, silhouette, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

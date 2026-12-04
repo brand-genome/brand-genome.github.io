@@ -73,6 +73,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.murray.com/hs-fs/hubfs/Murray/EMEA/Images/20v-battery-tools.png?width=800&amp;height=460&amp;name=20v-battery-tools.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of Murray brand cordless garden tools including a lawnmower, chainsaw, and leaf blowers, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, corner shot, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.murray.com/hs-fs/hubfs/Murray/EMEA/Products/EQ2-500X/feat-EQ2-500X-04.jpg?width=1091&amp;height=618&amp;name=feat-EQ2-500X-04.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front view of a black and green Murray lawnmower with a visible engine and control panel, isolated on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.murray.com/hs-fs/hubfs/Murray/EMEA/Products/EQ2-700X/feat-EQ2-700X-02.jpg?width=1091&amp;height=614&amp;name=feat-EQ2-700X-02.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up studio shot of a black and green electric scooter with detailed wheels and frame against a white background.
+- Keywords: studio, bright, light on subject, low angle photo, altered perspective, corner shot, solid, transparent, two tone, bright colors, monotone, product, staged, still-life, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.murray.com/hs-fs/hubfs/Murray/EMEA/Images/CTA-block-homepage-corded-mowers-zoomed.png?width=800&amp;height=460&amp;name=CTA-block-homepage-corded-mowers-zoomed.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white electric lawn mower with green accents, shown against a clean white background with power cord attached.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

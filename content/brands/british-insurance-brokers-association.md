@@ -183,3 +183,48 @@ visual_term_image_urls: {}
 - We can also use The BIBA Lion as a large graphic. This use case tends to require subtle levels of contrast so we use transparency settings to adjust the tint of The BIBA Lion against the background colour. If the Lion needs to be darker than the background, we always use the Hero Blue version. If the Lion needs to be darker than the background we always use the white version.
 - We don't place The BIBA Lion alongside any text or image other than what is already within our logo files.
 - We only use our logo on background colours that are approved by industry standard accessibility tests. Please see pages 13 and 14 for further detail.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.biba.org.uk/wp-content/themes/biba/public/images/regional-map-normal.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of the United Kingdom with numbered regions, using blue and gray tones, and a white background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, two tone, monotone, grayscale, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.biba.org.uk/wp-content/uploads/2025/10/BIBA-MB-2025-26_RGB-724x1024.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue graphic design with a colorful wave pattern and text promoting BIBA membership.
+- Keywords: dark, colored, soft, centered composition, vertical composition, rule of third, solid, gradient, complementary colors, analogous colors, two tone, abstract, graphic design, typography, wave pattern, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.biba.org.uk/wp-content/uploads/2022/07/shutterstock_524379673-768x512.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of construction workers in hard hats and vests reviewing plans and tools on a work surface.
+- Keywords: moderate, natural, light on subject, bird eye view, high angle photo, centered composition, textured, dark, solid, grayscale, monotone, two tone, candid, still-life, group, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.biba.org.uk/wp-content/uploads/2023/05/stepping-stones-300x201.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular diagram with interconnected icons representing concepts like people, finance, health, and sustainability on a dark background.
+- Keywords: dark, colored, light on subject, centered composition, bird eye view, vertical composition, solid, gradient, bright colors, complementary colors, analogous colors, abstract, graphic design, still-life, illustration, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.biba.org.uk/wp-content/uploads/2022/07/MI-768x575.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular graphic design with four colored segments and central logo, featuring text about market experts, products, quotations, and underwriting solutions.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, complementary colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+

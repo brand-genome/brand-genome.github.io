@@ -71,3 +71,16 @@ visual_term_image_urls: {}
 ### 2018
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://sanctioning.triathlon.org.au/images/austriathlon-logo-500px.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful typographic logo for 'AUS TRIATHLON' with gradient letters on a white background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, complementary colors, sunset colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
