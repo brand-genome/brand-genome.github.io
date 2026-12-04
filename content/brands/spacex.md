@@ -90,6 +90,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://shop.spacex.com/cdn/shop/products/MENS-starman-black-FRONT_0414b62c-7de5-4a9d-916b-05a86976fa63_800x.png?v=1631726634" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black T-shirt with a graphic of a red car in space near Earth, displayed against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, light, monotone, bright colors, aquatic colors, product, fashion, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, high contrast
+
+#### Image 2
+
+<img src="https://shop.spacex.com/cdn/shop/files/Hat_Gray_GoForLaunch-FRONT_800x.png?v=1773103645" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light gray baseball cap with embroidered text 'G FOR LAUNCH' and a green four-leaf clover, photographed against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, pastel colors, product, still-life, fashion, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://shop.spacex.com/cdn/shop/files/STARLINK_UNISEX-T-SHIRT-BLACK-BACK_f39f9e1f-4763-46fa-84ff-3cb29f349b5a_800x.png?v=1749758837" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black T-shirt with white circular graphic on back, displayed flat against a light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, fashion, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://shop.spacex.com/cdn/shop/files/SpaceX_Starship_Flight4_Tshirt_800x.png?v=1717030767" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black t-shirt with a graphic print of a Starship rocket, labeled 'FLIGHT 4' and 'STARBASE, TX', displayed against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, textured, monotone, two tone, grayscale, product, still-life, staged, graphic design, illustration, typography, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, high contrast
+
+#### Image 5
+
+<img src="https://shop.spacex.com/cdn/shop/files/SPCX_Liftoff_T-shirt_Back_Unisex_Black_800x.png?v=1781270202" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black T-shirt with a monochromatic rocket graphic and text 'THE FUTURE IS PUBLIC' on the back, displayed against a neutral background.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, high angle photo, solid, textured, grayscale, monotone, two tone, product, fashion, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://shop.spacex.com/cdn/shop/files/SPCX_Liftoff_T-shirt_Front_Unisex_Black_600x.png?v=1781270202" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black t-shirt with white 'SPCX' text on chest, displayed flat against a light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, fashion, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://shop.spacex.com/cdn/shop/files/SpaceX_Unisex_Starship_Flight_9_Tshirt_800x.png?v=1748392269" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black t-shirt with a retro-style Starship graphic and text, featuring a colorful arch design and launch pad illustration.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, textured, pastel colors, sunset colors, complementary colors, product, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, symmetric
+
+#### Image 8
+
+<img src="https://shop.spacex.com/cdn/shop/files/SpaceX_Starship_Flight_6_Tshirt_Back_Black_800x.png?v=1731359541" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black t-shirt with a SpaceX Starship Flight 6 mission patch printed on the back, displayed against a neutral background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, light, two tone, complementary colors, monotone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, artificial shadow, symmetric, negative space
+
+#### Image 9
+
+<img src="https://shop.spacex.com/cdn/shop/files/Adult_Vintage_T-Shirt_Falcon_9_Front_800x.png?v=1756157560" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gray t-shirt with a Falcon 9 rocket graphic and text, displayed flat against a light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, light, grayscale, monotone, two tone, product, still-life, fashion, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, negative space, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://shop.spacex.com/cdn/shop/files/Mens_F9_TSHIRT_Maroon_Front_800x.png?v=1731542151" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A maroon T-shirt with a white eagle graphic, displayed flat against a light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, analogous colors, product, fashion, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
 ## Additional Properties
 
 | Property | Value |

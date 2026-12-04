@@ -198,6 +198,82 @@ visual_term_image_urls: {}
 - The custom-font version of the town name can appear in either a horizontal or vertical format. This presentation can be utilized in watermarks and other types of backgrounds.
 - Headlines and titles should be treated with Fetridge font, size 40, in the darker blue color (pantone 641 C). Body copy should be Museo Sans Rounded, size 14, in black. Subheaders should be treated with Fetridge font, size 28, in the lighter blue color (pantone 299 C). Hyperlinks should be red (pantone 7620 C).
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://bv.sitevision.com/wp-content/uploads/2026/01/Emilie-Staton-Registrar-225x300.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman wearing glasses and a floral top stands outdoors with a blurred urban background under natural daylight.
+- Keywords: natural, light on subject, moderate, centered composition, vertical composition, point of view shot, blurred, textured, bright, bright colors, analogous colors, pastel colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://bv.sitevision.com/wp-content/uploads/2026/01/Kristina-Ramsey-Economic-Development-1-225x300.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair in a brown top stands outdoors with a blurred urban background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, bright, monotone, analogous colors, bright colors, portrait, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://bv.sitevision.com/wp-content/uploads/2026/01/Amarilis-_Amy_-Hudson-Treasurer-225x300.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a black cardigan and patterned top stands outdoors with a blurred street and cars in the background under a partly cloudy sky.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, point of view shot, blurred, textured, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://bv.sitevision.com/wp-content/uploads/2026/03/Headshots-8-768x1024.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with a beard in a checkered suit stands between two flags in a formal portrait setting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, textured, background as frame, bright colors, complementary colors, two tone, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://bv.sitevision.com/wp-content/uploads/2026/03/Headshots-2-768x1024.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formally dressed man with glasses and a beard stands in front of American and state flags in a studio portrait setting.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, framed image, solid, textured, light, two tone, analogous colors, monotone, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, symmetric, high contrast, neutral density filter
+
+#### Image 6
+
+<img src="https://bv.sitevision.com/wp-content/uploads/2026/03/Headshots-3-768x1024.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with gray hair and glasses, standing in front of American and state flags, wearing a navy blazer and patterned blouse.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, textured, background as frame, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://bv.sitevision.com/wp-content/uploads/2026/03/Headshots-4-768x1024.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a beard and glasses stands in front of American and other flags, wearing a beige work shirt in a well-lit indoor setting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, textured, light, monotone, two tone, analogous colors, portrait, staged, amateur, photorealism, vintage, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://bv.sitevision.com/wp-content/uploads/2026/02/bv-fullcolor-horz-inspire.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo for Buena Vista featuring a stylized landscape with sun rays, green fields, and text reading 'Good Views Inspire Great Vision'.
+- Keywords: bright, natural, soft, centered composition, panorama view, horizontal composition, solid, transparent, light, pastel colors, analogous colors, two tone, landscape, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://bv.sitevision.com/wp-content/uploads/2026/03/Alan-McMahon-Building-Official-225x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a navy polo shirt with 'Buena Vista' logo, standing outdoors with a blurred street background.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, point of view shot, blurred, textured, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, cut-out, high contrast, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

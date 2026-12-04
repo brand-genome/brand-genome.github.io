@@ -196,6 +196,90 @@ visual_term_image_urls: {}
 - Print: PDF, AI, EPS (CMYK, PMS)
 - Digital: On-screen, broadcast, web, PowerPoint: PNG, JPG (RGB)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2026/4/27/Multi-Format_Week_Ahead__-_Landscape__4_.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple-themed graphic schedule for Bulldogs sports events from April 30 to May 3, featuring track, baseball, and softball games.
+- Keywords: colored, moderate, light on subject, centered composition, framed image, vertical composition, textured, blurred, dark, monotone, two tone, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2026/5/3/Promo__1_.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male athlete celebrates at the GLVC Championships, with final team results displayed on a graphic overlay.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, blurred, gradient, textured, bright colors, complementary colors, two tone, action, portrait, candid, graphic design, typography, text heavy, shallow depth of field, bokeh effect, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2026/5/14/Multi-Player_Spotlight_-_Landscape__15_.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two male athletes, Aidan Hayes and Hayden Long, are featured in a graphic celebrating their 2026 NCAA Division II All-Midwest Region honors in track and field.
+- Keywords: studio, bright, light on subject, centered composition, framed image, vertical composition, gradient, pattern, solid, two tone, complementary colors, bright colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2026/6/3/Chrome_Series_-_Line_Pairings_-_Landscape__1_.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring five baseball players on the CSC Academic All-District Team for 2026, with team mascot and text elements.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, solid, bright colors, complementary colors, two tone, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, cut-out
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2026/4/27/Multi-Player_Spotlight_-_Landscape__12_.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic announcement of Jacquie Cason as Truman State Volleyball Assistant Coach, featuring her portrait in a circular frame against a purple and blue background with bulldog logos.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, gradient, pattern, solid, two tone, complementary colors, bright colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2026/4/16/IMG_0075.jpeg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for Bulldogs Basketball summer 2026 camps with text-heavy layout, QR code, and color-blocked sections.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, textured, gradient, dark, complementary colors, bright colors, two tone, graphic design, typography, staged, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2026/5/4/Two_Score_-_Landscape__14_.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baseball pitcher in mid-throw during a game, with score graphics and team logos displayed alongside.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, rule of third, blurred, textured, solid, bright colors, complementary colors, two tone, action, sports, candid, graphic design, typography, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2025/10/10/WSoccerVSUpperIA28Sept2025__242_of_373_.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young girls in pink vests and braided hair, smiling and interacting during a sunny outdoor sports activity.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2025/11/26/14-Player_Lineup__2_.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: CSC Academic All-District Men's and Women's Soccer honorees displayed with headshots on a purple gradient background.
+- Keywords: studio, soft, light on subject, vertical composition, centered composition, framed image, gradient, textured, solid, monotone, analogous colors, bright colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/trumanbulldogs.com/images/2026/4/20/Multi-Format_Week_Ahead__-_Landscape__3_.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple and blue graphic schedule for Bulldogs sports events from April 7 to April 12, featuring team logos and sponsor branding.
+- Keywords: colored, moderate, light on subject, centered composition, framed image, vertical composition, textured, gradient, blurred, two tone, analogous colors, bright colors, graphic design, typography, staged, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

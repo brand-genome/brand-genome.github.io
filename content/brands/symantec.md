@@ -89,6 +89,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.broadcom.com/media/blt4ac44e0e6c6d8341/blt1e33b4e87ed04a8c/69e13ce8ea29fa8137a7767c/blog_hero.jpg?width=735" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A symmetrical blue architectural interior with converging lines creating a vanishing point effect.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, vanishing point, pattern, gradient, textured, monotone, aquatic colors, analogous colors, architectural, abstract, interior, graphic design, symmetric, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast
+
+#### Image 2
+
+<img src="https://www.broadcom.com/media/blt4ac44e0e6c6d8341/blt904d4195fdc1b754/69ceda3f3b53e13c51539f93/Blog_Hero_OFCrecap.jpg?width=735" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue circuit board with a central microchip, showcasing electronic design in a clean, abstract, and technical style.
+- Keywords: bright, light on subject, soft, centered composition, bird eye view, vertical composition, pattern, textured, solid, monotone, analogous colors, aquatic colors, abstract, still-life, product, graphic design, illustration, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.gendigital.com/blog/sites/default/files/styles/blogs_author_avatar_small/public/blog-author-pictures/67e4aaccf4029_download.jpg.webp?h=6a4a5c49&itok=Q0HUWdTh" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue shirt, captured in a close-up portrait with a soft, blurred background and bright, even lighting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, monotone, bright colors, analogous colors, portrait, staged, candid, photorealism, graphic design, text heavy, close up shot, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://mmx.prnewswire.com/media/MS1856240/summer-scams-02.jpg?id=OA2669847&p=thumbnail" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated infographic listing ten summer scams to avoid in 2026 with a beach scene and two silhouetted figures.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, bright colors, pastel colors, sunset colors, illustration, graphic design, staged, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, silhouette, negative space, high contrast
+
+#### Image 5
+
+<img src="https://jp.broadcom.com/media/blt4ac44e0e6c6d8341/blt1e33b4e87ed04a8c/69e13ce8ea29fa8137a7767c/blog_hero.jpg?width=735" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A symmetrical blue architectural interior with converging lines creating a vanishing point effect.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, vanishing point, pattern, gradient, textured, monotone, aquatic colors, analogous colors, architectural, abstract, interior, graphic design, symmetric, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast
+
+#### Image 6
+
+<img src="https://img.youtube.com/vi/VW8-giF6LZY/maxresdefault.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene sky above clouds with a glowing sun and the text 'safer world' overlaid, featuring a blue gradient and centered composition.
+- Keywords: natural, bright, light glare, centered composition, bird eye view, high angle photo, gradient, textured, blurred, monotone, analogous colors, aquatic colors, landscape, sky, abstract, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.broadcom.com/media/blt4ac44e0e6c6d8341/bltdc6a39c4b08f6337/69b09ed4030f1600081485dd/GettyImages-1421645070_NPO_blog.jpg?width=735" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, high-angle view of a central processor chip on a complex circuit board with dark, metallic textures and sharp lighting.
+- Keywords: dark, hard, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, monotone, two tone, high contrast, abstract, product, still-life, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, symmetric, vanishing point
+
+#### Image 8
+
+<img src="https://www.gendigital.com/blog/sites/default/files/styles/social_media_meta/public/2026-03/2026-03-04-blog-aarts-hero_0.jpg?h=3d39d162&itok=9sJ2IsXN" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blueprint-style infographic illustrating an open standard for AI agent runtime safety with a central robot figure and surrounding technical components.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, pattern, textured, solid, monotone, two tone, aquatic colors, graphic design, illustration, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.gendigital.com/blog/sites/default/files/styles/blogs_author_bio_small/public/blog-author-pictures/AdobeStock_618554154-2-2048x886.jpeg.webp?h=d91d38c4&itok=qctXxwnL" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, abstract portrait with glowing blue digital patterns and blurred lights, suggesting a futuristic or cybernetic theme.
+- Keywords: dark, colored, light on subject, point of view shot, vertical composition, altered perspective, blurred, textured, two tone, aquatic colors, complementary colors, abstract, staged, portrait, graphic design, typography, text heavy, shallow depth of field, bokeh effect, unfocused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://img.youtube.com/vi/I2BcKGRuNsY/maxresdefault.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple smiles while using a laptop in a cozy room, with text asking about Booking.com's legitimacy and safety.
+- Keywords: soft, natural, light on subject, centered composition, framed image, audience perspective, blurred, textured, wood, pastel colors, analogous colors, bright colors, staged, portrait, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

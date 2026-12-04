@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://embed-ssl.wistia.com/deliveries/b94edcad54f3dabcb6c029ccc158955c.webp?image_crop_resized=1280x720" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a checkered shirt smiles at the camera in an office with a blurred window view and a computer monitor in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, textured, two tone, analogous colors, bright colors, portrait, staged, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://news.sou.edu/wp-content/uploads/sites/61/2026/05/Rick-Atkinson_Fate-of-the-Day-201x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover featuring a historical painting of a Revolutionary War scene with soldiers and a house, overlaid with text.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, background as frame, pastel colors, analogous colors, monotone, historical, landscape, still-life, illustration, text heavy, vintage, multiple focal points, partly focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://embed-ssl.wistia.com/deliveries/0e0c0fb74b35b214d40d4315229c1018.webp?image_crop_resized=1280x720" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a white shirt stands with arms crossed, with a blurred urban background and 'SO U Online MBA' text overlay.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, two tone, complementary colors, bright colors, portrait, staged, professional, typography, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://embed-ssl.wistia.com/deliveries/2c5379c7a94118fc96c7783e6721b36e.webp?image_crop_resized=1280x720" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red-toned promotional image for Southern Oregon University's Online MBA in Corporate Sustainability, featuring a silhouette and bold text.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, blurred, monotone, two tone, high contrast, abstract, graphic design, typography, text heavy, shallow depth of field, unfocused subject, silhouette, negative space
+
+#### Image 5
+
+<img src="https://news.sou.edu/wp-content/uploads/sites/61/2026/05/Image-1-200x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover with green text and emblem on a textured beige background, featuring a castle-like crest with a sunburst design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, textured, solid, light, two tone, analogous colors, monotone, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://embed-ssl.wistia.com/deliveries/0ec209dcc86f7ffe46b38b89c33b9e18.jpg?image_crop_resized=1280x720" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue shirt stands outdoors with a snowy mountain and trees behind him, overlaid with 'SOU Online MBA' text.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, two tone, bright colors, complementary colors, portrait, staged, landscape, typography, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://news.sou.edu/wp-content/uploads/sites/61/2026/04/MDW07205-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large audience attends a presentation in a well-lit conference hall with two screens displaying content at the front.
+- Keywords: moderate, natural, light on subject, audience perspective, high angle photo, centered composition, textured, wood, blurred, bright colors, analogous colors, candid, group, live stage, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://news.sou.edu/wp-content/uploads/sites/61/2025/05/2025_Earnest_2_2179-vert-225x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a vibrant yellow and red traditional outfit holds a flower, standing against a blurred green background.
+- Keywords: natural, soft, light on subject, vertical composition, rule of third, centered composition, blurred, textured, dark, bright colors, analogous colors, complementary colors, portrait, fashion, staged, photorealism, vintage, illustration, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://news.sou.edu/wp-content/uploads/sites/61/2026/05/IMG_6308-300x300.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group portrait of people posing together in front of a dark backdrop, arranged in rows with varied expressions and casual attire.
+- Keywords: moderate, soft, light on subject, centered composition, high angle photo, vertical composition, solid, dark, textured, monotone, analogous colors, group, portrait, staged, photorealism, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, neutral density filter
+
+#### Image 10
+
+<img src="https://embed-ssl.wistia.com/deliveries/0ec209dcc86f7ffe46b38b89c33b9e18.jpg?image_crop_resized=960x540" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue shirt stands outdoors with a snowy mountain and trees behind him, overlaid with 'SOU Online MBA' text.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, two tone, bright colors, complementary colors, portrait, staged, landscape, typography, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

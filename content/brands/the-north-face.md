@@ -448,6 +448,90 @@ visual_term_image_urls: {}
 - Decal dan Kich co 120x170 mm Bo tron 4 goc Nguoi xem: oi tac Vi tri: Dan tai quay le tan Khi co khach hang, oi tac se quet ma QR vao Zalo OA de day thong tin cho HENO.
 - Brochure gap 3 Kich co 200 x 113,5 mm Bia in C200
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1760547388/NF0A8AZHK61-HERO/Girls-Yumiori-FullZip-Jacket-TNF-HERO.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman models a blue and black The North Face fleece jacket against a plain light background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, two tone, bright colors, product, fashion, portrait, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1762371245/NF0A8FYSMAO-HERO/Kids-247-Set-TNF-HERO.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two children in matching pink shirts and gray shorts pose with sunglasses against a bright white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, pastel colors, bright colors, two tone, fashion, product, group, photorealism, graphic design, staged, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1760550741/NF0A8FQPG74-HERO/Girls-Flex-Tights-Shorts5-TNF-HERO.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person models light blue athletic shorts with white sneakers against a plain white background in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, pastel colors, monotone, two tone, product, fashion, staged, photorealism, graphic design, incomplete art, fully focused subject, mid shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1723442898/NF0A52SE4HF-HERO/Borealis-Backpack-TNF-HERO.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black The North Face Borealis backpack is shown front-facing against a plain light background, highlighting its design and branding.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1760547243/NF0A7ZZSBP6-HERO/Baby-Antora-Rain-Jacket-TNF-HERO.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young child in a pink raincoat and jeans stands against a plain white background, facing the camera with pigtails and matching pink shoes.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, light, pastel colors, two tone, bright colors, product, fashion, portrait, photorealism, staged, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1762369755/NF0A8D41G74-HERO/Womens-THERMOBALL-Vest-TNF-HERO.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman models a light blue quilted vest over a white long-sleeve shirt and white pants against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, two tone, bright colors, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1760547047/NF0A3JQQDIW-HERO/Mens-1996-Retro-Nuptse-Vest-TNF-HERO.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing a green and black The North Face vest over a cream hoodie, standing against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, analogous colors, pastel colors, fashion, product, portrait, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1762366856/NF0A52RRN2V-HERO/Base-Camp-Voyager-Duffel32L-TNF-HERO.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige tactical duffel bag with straps and zippers, photographed against a plain light background in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, analogous colors, pastel colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1763053664/NF0A8GY0QNI-HERO/Womens-Jaida-Tank-TNF-HERO.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white tank top and olive green leggings with a cap, posing against a plain white background in a studio fashion shot.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, analogous colors, pastel colors, fashion, product, portrait, photorealism, staged, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://assets.thenorthface.com/images/t_img/f_auto,h_400,e_unsharp_mask:150,w_344/dpr_2.0/v1733431712/NF0A8B4VLK5-HERO/Womens-Basin-Pants-TNF-HERO.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person models beige outdoor pants with a black long-sleeve top and dark hiking boots against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, light, monotone, two tone, analogous colors, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
 ## Additional Properties
 
 | Property | Value |

@@ -314,6 +314,90 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.squarespace-cdn.com/content/v1/63d1766de6812969644e6920/51a0afed-f4a2-4a9a-b210-7e83a9255cf2/Leverage-2019.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight smiling women in matching orange shirts posing together indoors, likely at a conference or event.
+- Keywords: moderate, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, light, bright colors, analogous colors, monotone, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry, neutral density filter
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/63d1766de6812969644e6920/938dff2a-ab2a-4a74-8967-0f7bf6939204/SherrieRoweNET.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of two smiling women, one with white hair and glasses, wearing lanyards, in a well-lit indoor setting.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, solid, blurred, light, two tone, monotone, bright colors, portrait, candid, group, photorealism, text heavy, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/63d1766de6812969644e6920/d3fbb9ea-5bd0-488d-b571-509305a7e6f4/NLSC-2024-2286.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing a white VR headset and a SkillsUSA polo shirt, with braided hair and beads, in an outdoor setting.
+- Keywords: natural, moderate, light on subject, point of view shot, centered composition, vertical composition, blurred, textured, dark, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://images.squarespace-cdn.com/content/v1/63d1766de6812969644e6920/269d76f6-37a2-4618-9318-c721309497de/Meet-Employer3.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men shaking hands at an exhibition booth, one in a light blue shirt, the other in a red t-shirt with a lanyard, with promotional banners in the background.
+- Keywords: bright, light on subject, soft, audience perspective, rule of third, centered composition, blurred, textured, pattern, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://images.squarespace-cdn.com/content/v1/63d1766de6812969644e6920/886d7346-f3fe-4e7c-b38f-6635c5ec5cca/NLSC-2023_IE_Construction-87.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Construction workers in safety gear walk across a site with formwork and scaffolding, with city skyscrapers in the background.
+- Keywords: natural, soft, moderate, rule of third, audience perspective, centered composition, textured, blurred, wood, bright colors, analogous colors, two tone, architectural, candid, group, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, asymmetry, neutral density filter, negative space
+
+#### Image 6
+
+<img src="https://images.squarespace-cdn.com/content/v1/67a94089e1c798737098d393/351676e7-191b-40bf-9dbf-a54d4b20e4c4/1973-1974_NationalOfficers.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage group photo of a formal event with a speaker at a podium, flags, and attendees seated at a long table.
+- Keywords: moderate, light on subject, colored, audience perspective, centered composition, low angle photo, textured, solid, wood, autumnal colors, analogous colors, two tone, group, historical, live stage, vintage, photorealism, text heavy, wide angle shot, multiple focal points, fully focused subject, low saturation, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://images.squarespace-cdn.com/content/v1/63d1766de6812969644e6920/aff8d2a8-e741-4e0b-a4c2-4f565b3dfb8f/2E0A0310.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three young people in matching blue shirts stand together outdoors in front of a modern building with white structural beams.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, transparent, monotone, analogous colors, dark, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://images.squarespace-cdn.com/content/v1/63d1766de6812969644e6920/8c1ea805-6465-4745-9b29-057c0828f616/Code.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals in red SkillsUSA jackets pose in front of a golden sequined backdrop with illuminated text.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, pattern, textured, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.skillsusa.org/wp-content/uploads/2025/07/Resources.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five diverse teenagers sit on a bench against a brick wall, engaged in reading a paper together.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, high angle photo, textured, solid, pattern, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://images.squarespace-cdn.com/content/v1/63d1766de6812969644e6920/f2748d5b-c6a3-4ee5-8345-d9de6310199f/Impact.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in red jackets and medals on stage, waving and pointing, with a blurred audience in the background.
+- Keywords: light on subject, colored, bright, centered composition, audience perspective, rule of third, blurred, dark, solid, bright colors, analogous colors, two tone, group, live stage, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, bokeh effect, high contrast, high saturation, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

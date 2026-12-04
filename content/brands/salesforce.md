@@ -114,6 +114,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://salesforceventures.com/wp-content/uploads/2026/02/25_EA_SFC_BlogPosts_Sakana_v04.png?w=1024" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean graphic design featuring Salesforce Ventures and sakana.ai logos with minimalist background and rocket icons.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, gradient, light, two tone, monotone, bright colors, product, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://salesforceventures.com/wp-content/uploads/2022/04/Katie-Thiry.jpg?w=1200" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a cream-colored sweater stands with arms crossed against a plain light background, smiling softly at the camera.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, pastel colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://salesforceventures.com/wp-content/uploads/2026/04/SpirosMayank3.jpg?w=1024" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in black Resolve.ai hoodies smile at the camera in a modern office setting with blurred background and green plants.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, dark, monotone, two tone, portrait, group, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://salesforceventures.com/wp-content/uploads/2025/09/Matt-Corsetti-Headshots-Chloe-Jackman-Photography-2025-105_-1.jpg?w=1200" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue blazer and khaki pants sits on a wooden stool against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, light, analogous colors, bright colors, two tone, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://salesforceventures.com/wp-content/uploads/2024/07/SalesForceVentures_Elevate_Day2_byAllisonDavisPhotography-463.webp?w=1024" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four men seated on stage in armchairs during a panel discussion, with plants and a heart-shaped backdrop.
+- Keywords: soft, light on subject, moderate, audience perspective, rule of third, centered composition, solid, light, blurred, analogous colors, pastel colors, bright colors, live stage, group, candid, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, mid shot, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://salesforceventures.com/wp-content/uploads/2025/04/IMG_3705.png?w=1024" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of professional headshots with 'ELEVATE 2025' and Salesforce Ventures branding, arranged in a grid with a clean, modern design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, blurred, solid, transparent, bright colors, monotone, two tone, portrait, staged, group, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, cut-out, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://salesforceventures.com/wp-content/uploads/2022/04/Ken-Asada.jpg?w=1200" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a dark blazer and t-shirt sits against a plain light background, smiling slightly in a professional portrait shot.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright, monotone, two tone, dark, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://salesforceventures.com/wp-content/uploads/2022/04/Enki-Toda-1.jpg?w=1200" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black blazer and pink top sits smiling against a plain light background in a professional portrait.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, blurred, monotone, two tone, pastel colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://salesforceventures.com/wp-content/uploads/2024/01/SalesforceVentures-20221103-008-1.jpg?w=1200" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a black dress with arms crossed, standing against a plain white background in a professional studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, two tone, bright colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, mid shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://salesforceventures.com/wp-content/uploads/2024/10/DSC03868-e1728569910859.jpg?w=1024" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of women posing together indoors at a professional event, wearing lanyards and smiling for a group photo.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, panorama view, solid, textured, bright colors, analogous colors, complementary colors, group, portrait, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
 ## Additional Properties
 
 | Property | Value |

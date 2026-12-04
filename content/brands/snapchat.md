@@ -557,6 +557,90 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/o1znirz7lzo4/7gSO912IbMSgZohQeTACZW/0b3b6c73fc55e6dd8be2cacb4c9c9f3c/ScottWithycombe.png?q=40&h=400" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a black shirt against a bright yellow circular background, professionally lit and framed.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, background as frame, bright colors, two tone, monotone, portrait, staged, professional, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/o1znirz7lzo4/4ljyvVkr2BLI2B9P1GEapR/7e4a0bbc1955be24b37eb32623d3ac84/260327_SNAP_EVAN_APRILFOOL_1080p_16x9_-_FINAL_DELIVERY.00_00_16_14.Still001.jpg?q=40&h=650" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black shirt stands in front of a wooden bookshelf, gesturing with hands, with a text overlay promoting 'Reals' platform.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, wood, textured, background as frame, monotone, analogous colors, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/e6fbkkb3ka3b/66J9tpkAg16VLufzNa3iCG/c26086412f5c3a02ed42e9012cdd346f/What_is_Snapchat_Hero.png?q=40&h=800" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding a smartphone displaying Snapchat's login screen against a blurred green outdoor background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, textured, bright, bright colors, complementary colors, two tone, staged, product, candid, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/inb32lme5009/6ChkMhcWPZFIN1u3OwHlkU/27e01442fd1bd6da9a661a3643af6cb0/Webinar_Hub_Hero.png?q=85&h=1194" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of social media-style ads featuring beauty, food, fashion, and lifestyle products with overlaid text and icons.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, dark, blurred, solid, pastel colors, bright colors, complementary colors, product, portrait, still-life, graphic design, text heavy, photorealism, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/o1znirz7lzo4/1ssyJnvpDAJucZYJU7Ipqv/5f4208c1fbeac127cc4ad19b808f7563/Arrival_Notification_Frame.png?q=65&h=650" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a Snap Map interface showing location sharing, chat settings, and saved content options.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, point of view shot, solid, transparent, light, bright colors, two tone, monotone, product, abstract, amateur, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/jwenq9l5fmib/560iX1XagBkHJRUSfM17J4/56b6e2e90158f01e551a4a158cf8a7cf/SNAP_052022_BannerImage_RD2.png?q=40&h=400" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of diverse moments including voting, nature, community, and technology, emphasizing civic engagement and environmental care.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, rule of third, blurred, textured, solid, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/dwtpq5hdcqjg/7aVyIwW9crA1DTIqVrTCZr/223049b222dc28b88dd6dda2e787bc1c/political-ads-group.png?q=40&h=600" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight cartoon-style characters waving and posing cheerfully against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, transparent, solid, light, bright colors, pastel colors, complementary colors, group, portrait, staged, cartoon, illustration, graphic design, fully focused subject, mid shot, multiple focal points, cut-out, high saturation, symmetric
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/o1znirz7lzo4/2DJWuKpTAs2q5mlvUyStws/665e50bcff3c079b27a91f430b6bbdff/Snap_Inc_AWE.png?q=40&h=800" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black background with white text displaying 'JUNE 16' and 'Snap Inc.' in a minimalist, centered, typographic design.
+- Keywords: dark, light on subject, centered composition, vertical composition, solid, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/o1znirz7lzo4/1AncDLB4RKdPAklayqH32F/1e9c56942be126d30d88e64fe05772c9/Betsy_Kenny_Lack.png?q=40&h=501" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular portrait of a woman with long dark hair, wearing earrings and a lace-up top, against a solid yellow background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, framed image, solid, bright, background as frame, pastel colors, analogous colors, bright colors, portrait, staged, beauty, photorealism, graphic design, cut-out, close up shot, fully focused subject, isolated focal point, symmetric, high saturation
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/inb32lme5009/1PFlGYCzmdpL9V4Dqmjnfb/6d24fc851fb9bd4c67484359dca398b2/M3_Score01.png?q=40&h=400" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular progress indicator with green and gray segments and the word 'Good' in the center on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, bright colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
 ## Additional Properties
 
 | Property | Value |

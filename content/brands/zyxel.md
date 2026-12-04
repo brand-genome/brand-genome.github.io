@@ -97,75 +97,59 @@ visual_term_image_urls: {}
 
 #### Image 2
 
-<img src="https://biz.zyxel.com/hs-fs/hubfs/web-settings.gif?width=135&amp;height=135&amp;name=web-settings.gif" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
-
-**Attributes:**
-- Caption: A minimalist icon of a browser window with a gear and wrench symbol, representing settings or tools, in a two-tone color scheme.
-- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, transparent, solid, light, two tone, monotone, bright colors, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
-
-#### Image 3
-
-<img src="https://info.zyxel.com/hs-fs/hubfs/raw_assets/public/Zyxel_October2022/images/Header-logo.png?width=130&amp;height=108&amp;name=Header-logo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
-
-**Attributes:**
-- Caption: A clean, minimalist logo of ZYXEL NETWORKS with black and green text on a transparent background.
-- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, monotone, grayscale, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
-
-#### Image 4
-
-<img src="https://store.zyxel.com/media/catalog/product/u/s/usg_flex_200h_xmg1915-10ep_nwa130be_revise_.png?optimize=high&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=300&amp;width=300&amp;canvas=300:300&amp;format=jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
-
-**Attributes:**
-- Caption: Three network devices — a switch, a router, and a wireless access point — arranged on a clean white background for product display.
-- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
-
-#### Image 5
-
-<img src="https://biz.zyxel.com/hs-fs/hubfs/2026-03-04_MDU-Diagram_v01.png?width=500&amp;height=355&amp;name=2026-03-04_MDU-Diagram_v01.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+<img src="https://biz.zyxel.com/hs-fs/hubfs/2026-03-04_MDU-Diagram_v01.png?width=500&amp;height=355&amp;name=2026-03-04_MDU-Diagram_v01.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
 
 **Attributes:**
 - Caption: An illustrated XGS-PON/PON network solution diagram showing central office, aggregation switches, and various MDU buildings connected via fiber links.
 - Keywords: bright, studio, light on subject, bird eye view, centered composition, altered perspective, gradient, solid, dark, bright colors, analogous colors, aquatic colors, product, staged, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
 
+#### Image 3
+
+<img src="https://biz.zyxel.com/hs-fs/hubfs/FiberFox_Landing_Paragraph02_v01.png?width=500&amp;height=500&amp;name=FiberFox_Landing_Paragraph02_v01.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital network illustration with glowing blue servers and devices over a cityscape background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, textured, monotone, aquatic colors, two tone, abstract, graphic design, illustration, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://f.hubspotusercontent40.net/hubfs/4938149/raw_assets/public/Zyxel_December2020/images/product_promo_dx5501_340x500.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Minimalist kitchen interior with natural light, wooden chairs, and a gray pendant lamp, showcasing clean lines and neutral tones.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, corner shot, solid, light, gradient, monotone, grayscale, two tone, interior, architectural, still-life, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://f.hubspotusercontent40.net/hubfs/4938149/raw_assets/public/Zyxel_December2020/images/product_promo_home_01_340x500.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern gray living room with a sofa, patterned pillows, and a textured concrete wall.
+- Keywords: soft, natural, moderate, centered composition, vertical composition, audience perspective, textured, solid, dark, monotone, grayscale, two tone, interior, staged, architectural, photorealism, graphic design, symmetric, fully focused subject, multiple focal points, wide angle shot, negative space, high contrast
+
 #### Image 6
 
-<img src="https://blog.zyxel.com/hs-fs/hubfs/raw_assets/public/Zyxel_October2022/images/Header-logo.png?width=130&amp;height=108&amp;name=Header-logo.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
-
-**Attributes:**
-- Caption: A clean, minimalist logo of ZYXEL NETWORKS with black and green text on a transparent background.
-- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, monotone, grayscale, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
-
-#### Image 7
-
-<img src="https://store.zyxel.com/media/catalog/product/b/0/b07w3qj314.main.jpg?optimize=high&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=300&amp;width=300&amp;canvas=300:300" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
-
-**Attributes:**
-- Caption: A studio shot of a silver network switch with multiple ports, set against a clean white background.
-- Keywords: studio, soft, light on subject, corner shot, centered composition, high angle photo, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
-
-#### Image 8
-
-<img src="https://biz.zyxel.com/hs-fs/hubfs/database.gif?width=135&amp;height=135&amp;name=database.gif" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
-
-**Attributes:**
-- Caption: A minimalist line illustration of a cloud with servers and connected nodes, representing cloud computing infrastructure.
-- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, transparent, solid, light, monotone, two tone, grayscale, abstract, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
-
-#### Image 9
-
-<img src="https://biz.zyxel.com/hs-fs/hubfs/wifi-7-ee6510-triband.png?width=247&amp;height=300&amp;name=wifi-7-ee6510-triband.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+<img src="https://biz.zyxel.com/hs-fs/hubfs/wifi-7-ee6510-triband.png?width=247&amp;height=300&amp;name=wifi-7-ee6510-triband.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
 
 **Attributes:**
 - Caption: A white cylindrical device with vertical ridges, labeled 'Tri-Band' and 'OpenSync CERTIFIED', against a clean white background.
 - Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
 
-#### Image 10
+#### Image 7
 
-<img src="https://biz.zyxel.com/hs-fs/hubfs/outcome.gif?width=150&amp;height=150&amp;name=outcome.gif" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+<img src="https://biz.zyxel.com/hs-fs/hubfs/wifi-7-ee4410-opensync-triband.png?width=247&amp;height=300&amp;name=wifi-7-ee4410-opensync-triband.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
 
 **Attributes:**
-- Caption: A stylized icon of a checklist with a checkmark, using black and teal on a white background.
-- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, aquatic colors, graphic design, still-life, abstract, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, symmetric, negative space
+- Caption: A white tri-band router with OpenSync certification, shown against a clean background with text overlays.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://biz.zyxel.com/hs-fs/hubfs/wifi-7-ee3300-dualband.png?width=247&amp;height=300&amp;name=wifi-7-ee3300-dualband.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white dual-band router with vertical slats and green indicator lights, displayed against a clean white background with a text label.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
 
 ## Additional Properties
 

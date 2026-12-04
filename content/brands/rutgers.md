@@ -79,6 +79,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_874,c_limit/e3c1c6b7-e37d-4f6e-a207-b34ec54715e8/nike-just-do-it.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle shot of a man in a white jersey with three others on a ledge under a clear blue sky.
+- Keywords: natural, hard, light on subject, low angle photo, altered perspective, worm eye view, solid, dark, blurred, monotone, two tone, high contrast, fashion, portrait, street, photorealism, vintage, graphic design, shallow depth of field, partly focused subject, isolated focal point, negative space, silhouette
+
+#### Image 2
+
+<img src="https://foxsportsradionewjersey.com/uploads/2026/06/NJ-Half-Off-Deal-Sahara-Sams_1024x576.jpg?format=auto&optimize=high&width=1440" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Sahara Sam's water park featuring children enjoying rides, with a 'Buy One Get One Free' offer and vibrant, colorful scenes.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, textured, blurred, bright colors, aquatic colors, complementary colors, candid, action, group, graphic design, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/lkal9b5unnor/2fcMinj7nL07GXwuYUdPXJ/a4220d10ac05dbaeda86e8c57c72fa41/cold-subs.webp?w=440&q=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a layered sandwich with ham, cheese, lettuce, and tomatoes on a hoagie roll, isolated on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 4
+
+<img src="https://cdn.sanity.io/images/avirtca8/production/737ed0866cec6b55b639ccc2e77b9c7eee1a9523-1920x1080.jpg?rect=0,117,1920,857&auto=format" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large crowd of fans in red clothing cheering at a stadium with confetti falling, captured from a high angle.
+- Keywords: natural, bright, light on subject, audience perspective, panorama view, high angle photo, textured, dark, blurred, bright colors, analogous colors, two tone, candid, group, action, photorealism, live stage, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, motion capture, asymmetry
+
+#### Image 5
+
+<img src="https://www.paypalobjects.com/venmocmsnodeweb/us/college-card/split-1.jpg?quality=75&width=300" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful woman in a colorful sweater dances outdoors under bright lights, holding a green phone, with a 5% cash back graphic overlay.
+- Keywords: natural, bright, light on subject, low angle photo, altered perspective, vertical composition, solid, blurred, bright colors, complementary colors, galaxy colors, candid, fashion, portrait, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, negative space
+
+#### Image 6
+
+<img src="https://i.ytimg.com/vi/VXOX4H6qYV0/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCPXaB1Hu9g2PlDVoU_7QXQcwVk8w" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of softball players in white uniforms pose with trophies on a field, overlaid with bold red text promoting 'Greatest Hits of 2026'.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, gradient, blurred, solid, bright colors, two tone, complementary colors, group, staged, action, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_874,c_limit/f4d68cc9-8c64-42dd-b100-6b8ae89d4c43/nike-just-do-it.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle shot of a man in a white jersey with three others on a ledge under a clear blue sky.
+- Keywords: natural, hard, light on subject, low angle photo, altered perspective, worm eye view, solid, dark, blurred, monotone, two tone, high contrast, fashion, portrait, street, photorealism, vintage, graphic design, shallow depth of field, partly focused subject, isolated focal point, negative space, silhouette
+
+#### Image 8
+
+<img src="https://foxsportsradionewjersey.com/uploads/2026/06/GettyImages-1075653390.jpg?format=auto&optimize=high&width=1440" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cristiano Ronaldo in Juventus jersey, number 7, captured mid-game with blurred stadium background.
+- Keywords: natural, light on subject, moderate, rule of third, audience perspective, vertical composition, blurred, textured, dark, monotone, two tone, high contrast, action, candid, portrait, photorealism, text heavy, typography, shallow depth of field, bokeh effect, isolated focal point, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/lkal9b5unnor/7BqyhXgqm0apKcyWEU0pG4/a7390abc108e722a8eafcadc8677d370/hot-subs.webp?w=440&q=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a Philly cheesesteak sandwich on a white background, showcasing meat, cheese, and peppers.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, bright colors, analogous colors, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 10
+
+<img src="https://cdn.sanity.io/images/avirtca8/production/292831c0b365b7218a0fe90bfd5741c84cae31b6-1920x1080.jpg?rect=0,446,1920,634&auto=format" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowded outdoor event at The Rutgers Boardwalk with fans in red, food trucks, and autumn trees under bright natural light.
+- Keywords: natural, bright, light on subject, panorama view, audience perspective, centered composition, textured, blurred, bright colors, autumnal colors, complementary colors, candid, street, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

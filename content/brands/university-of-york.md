@@ -75,6 +75,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i2.wp.com/blogs.york.ac.uk/student-voices/wp-content/uploads/sites/3/2026/01/img_9560.jpg?fit=240%2C240&ssl=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a young woman with wavy brown hair, softly lit, against a blurred indoor background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, pattern, pastel colors, analogous colors, autumnal colors, portrait, selfie, beauty, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, low contrast, negative space
+
+#### Image 2
+
+<img src="https://i2.wp.com/blogs.york.ac.uk/student-voices/wp-content/uploads/sites/3/2022/12/file_000-e1670329783429.png?fit=240%2C240&ssl=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women with glasses and braided hair pose closely together in a selfie with colorful lighting and a dark blurred background.
+- Keywords: colored, light on subject, soft, point of view shot, centered composition, vertical composition, blurred, solid, dark, bright colors, complementary colors, selfie, portrait, candid, photorealism, amateur, incomplete art, close up shot, shallow depth of field, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://i0.wp.com/blogs.york.ac.uk/student-voices/wp-content/uploads/sites/3/2026/02/IM-Emily.jpg?resize=720%2C385&ssl=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits at a desk in a studio with a large snowy mountain backdrop, surrounded by monitors and production equipment.
+- Keywords: bright, studio, light on subject, audience perspective, centered composition, rule of third, solid, textured, bright colors, analogous colors, complementary colors, portrait, staged, interior, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://i2.wp.com/blogs.york.ac.uk/student-voices/wp-content/uploads/sites/3/2026/06/52125ad4-8b74-493a-98b1-da3d40e77c3076.JPG?fit=200%2C200&ssl=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side-profile portrait of a woman with long hair, wearing a dark textured top, standing against a textured wall in a dimly lit indoor setting.
+- Keywords: soft, light on subject, moderate, vertical composition, rule of third, point of view shot, textured, dark, blurred, monotone, analogous colors, portrait, fashion, beauty, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, asymmetry, low saturation, negative space
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/Aw5VCq25Bw8/sddefault.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits in a chair against a yellow patterned background with University of York branding and text overlay.
+- Keywords: bright, light on subject, soft, centered composition, framed image, audience perspective, pattern, solid, bright colors, two tone, complementary colors, portrait, staged, amateur, graphic design, text heavy, wave pattern, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 6
+
+<img src="https://i.ytimg.com/vi/FQPQA9tp00E/sddefault.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses is featured against a bright green patterned background with University of York branding and text about advice for parents and supporters.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, pattern, solid, bright colors, two tone, analogous colors, portrait, staged, amateur, graphic design, text heavy, cut-out, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://i0.wp.com/blogs.york.ac.uk/student-voices/wp-content/uploads/sites/3/2026/02/img_6450.jpg?resize=1170%2C869" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bustling street scene with historic buildings and a cathedral spire in the distance under a clear blue sky.
+- Keywords: natural, bright, light on subject, centered composition, worm eye view, framed image, textured, gradient, analogous colors, bright colors, autumnal colors, street, architectural, candid, photorealism, text heavy, vintage, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://i2.wp.com/blogs.york.ac.uk/student-voices/wp-content/uploads/sites/3/2025/07/FullSizeRender_4-e1752675762152.jpg?fit=200%2C200&ssl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman holding a bouquet of colorful tulips in a field, with a blurred background of flowers and sky.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright, bright colors, complementary colors, analogous colors, portrait, botanical, candid, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://i2.wp.com/blogs.york.ac.uk/student-voices/wp-content/uploads/sites/3/2024/03/profile-picture.jpeg?fit=240%2C240&ssl=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling bald man in a light blue polo shirt against a plain light-colored wall.
+- Keywords: natural, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, light, bright, pastel colors, monotone, bright colors, portrait, candid, amateur, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://i.ytimg.com/vi/bODEUuj1pY4/sddefault.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles in a classroom setting beside a bright yellow graphic with University of York branding and promotional text.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, corner shot, solid, blurred, bright colors, two tone, complementary colors, portrait, staged, interior, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, cut-out
+
 ## Additional Properties
 
 | Property | Value |

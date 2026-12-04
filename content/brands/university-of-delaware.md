@@ -75,6 +75,58 @@ visual_term_image_urls: {}
 - [http://www.udel.edu](http://www.udel.edu)
 - [https://sites.udel.edu/generalcounsel/policies/use-of-digital-and-multimedia](https://sites.udel.edu/generalcounsel/policies/use-of-digital-and-multimedia)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.udel.edu/mail/images/intro_div12.3.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white envelope with a blue '@' symbol on it, representing email or digital communication.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, bright colors, complementary colors, product, still-life, graphic design, illustration, typography, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://conferences.udel.edu/files/2022/07/virden-front-exterior_pano.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of a modern gray building surrounded by greenery, with a wind turbine in the background under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, framed image, textured, blurred, solid, analogous colors, bright colors, two tone, architectural, landscape, botanical, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://conferences.udel.edu/files/2022/07/virden-lodge-exterior_pano.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern gray house with large windows stands on a grassy field under a clear blue sky, with a wind turbine in the background.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, corner shot, textured, gradient, solid, monotone, two tone, analogous colors, architectural, landscape, still-life, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 4
+
+<img src="https://conferences.udel.edu/files/2017/06/Virden_guest_lodges-1pjxsmq-400x284.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, symmetrical view of a brick pathway flanked by ornamental grasses leading to two gray apartment buildings under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, solid, bright colors, analogous colors, two tone, architectural, landscape, botanical, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast
+
+#### Image 5
+
+<img src="https://conferences.udel.edu/files/2022/08/Virden_queen_guestroom-retouched-400x284.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit, cozy bedroom with a bed, desk, chair, and large windows showing a garden view.
+- Keywords: natural, bright, soft, corner shot, audience perspective, centered composition, textured, solid, light, pastel colors, analogous colors, two tone, interior, staged, architectural, photorealism, wave pattern, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://sites.udel.edu/oei/files/2016/06/UD_Diversity-14z55vi.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful logo of the University of Delaware featuring overlapping hands in a circle, with text embracing diversity.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, abstract, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, high contrast
+
 ## Additional Properties
 
 | Property | Value |

@@ -75,6 +75,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432__crop_main/public/media/images/forum-emploi-departement-de-seine-et-marne-2026.jpg?itok=jHqlU1xS" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An overhead view of a diverse group of people networking in a modern, bright indoor space with lanyards and casual attire.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, altered perspective, solid, transparent, light, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432/public/media/images/visuel-rejoignez-nous_1.jpg?itok=KiCKe3Xa" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional woman smiles during a meeting with a man, seated across from each other in a bright, modern office setting.
+- Keywords: natural, bright, soft, point of view shot, rule of third, centered composition, solid, blurred, pastel colors, analogous colors, bright colors, portrait, staged, interior, photorealism, illustration, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432/public/media/images/enfance-droit-acces-dossier-personnel.jpg?itok=bAN7gjdf" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young child with curly hair sits on an adult's shoulders, making binocular shapes with her hands, against a blurred natural background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, framed image, blurred, dark, textured, monotone, analogous colors, low saturation, candid, portrait, amateur, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, bokeh effect, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432/public/media/images/accueil-des-publics.jpg?itok=LvRYIM-n" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of people with disabilities using mobility aids, illustrated in a flat, colorful, and inclusive design style.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, light, transparent, bright colors, pastel colors, complementary colors, illustration, abstract, staged, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, artificial shadow, negative space, symmetric
+
+#### Image 5
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432/public/media/images/hotel-departement-seine-et-marne-2022.jpg?itok=wSdaJHcR" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front view of the Conseil Departemental de Seine-et-Marne building with glass facade, signage, and outdoor banners.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, horizontal composition, transparent, textured, blurred, bright colors, two tone, monotone, architectural, historical, still-life, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432/public/media/images/seance-departement-assemblee-conseil-29092022-17.jpg?itok=E6CBNSq7" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men in suits at a conference table, one reading from a green document, with microphones and nameplates in focus.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, monotone, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432/public/media/images/mobilites-routes-credit_pierre_lexcellent.jpg?itok=MQjXh_5e" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A winding rural road lined with trees at sunset, flanked by fields under a soft gradient sky.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, gradient, textured, solid, pastel colors, analogous colors, sunset colors, landscape, sky, botanical, photorealism, vintage, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 8
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432/public/media/images/mobilites-reseau-transport-routes.jpeg?itok=SKpjtWxQ" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A long-exposure shot of a winding road at sunset, with light trails from vehicles and a scenic rural landscape.
+- Keywords: natural, bright, light glare, bird eye view, high angle photo, centered composition, textured, blurred, gradient, sunset colors, complementary colors, bright colors, landscape, action, abstract, photorealism, motion capture, wide angle shot, motion blur, multiple focal points, long exposure, vanishing point
+
+#### Image 9
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432/public/media/images/gettyimages-178401848-politique-departemental-attractivite-medical.jpg?itok=maN3zbG7" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A doctor measures an elderly patient's blood pressure in a bright, clinical office setting.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, solid, blurred, light, pastel colors, analogous colors, bright colors, staged, portrait, interior, photorealism, illustration, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://seine-et-marne.fr/sites/default/files/styles/img__768x432/public/media/images/chateau-de-fontainebleau-departement-de-seine-et-marne-marie-digard-3.jpeg?itok=yR3TXb36" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day at a grand historic palace with boats on the water in the foreground.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, rule of third, solid, gradient, bright colors, analogous colors, pastel colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
 ## Additional Properties
 
 | Property | Value |

@@ -79,6 +79,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s201.q4cdn.com/313865612/files/design/nav-images/our-story.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and his dog sit together in a sunlit field, backlit by golden hour light, creating a warm, serene moment in nature.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, textured, bright, sunset colors, analogous colors, bright colors, candid, portrait, landscape, photorealism, vintage, illustration, shallow depth of field, bokeh effect, partly focused subject, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://s201.q4cdn.com/313865612/files/design/nav-images/global-impact.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in a medical office, including a female doctor in a lab coat, engaged in conversation.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, framed image, blurred, textured, transparent, bright colors, analogous colors, two tone, candid, portrait, group, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://s203.q4cdn.com/620628704/files/design/zoetis-footer.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://s201.q4cdn.com/313865612/files/design/nav-images/all-products.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in protective gear handles white bottles on a production line in a clean, industrial setting.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, solid, light, monotone, pastel colors, analogous colors, candid, product, still-life, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://s201.q4cdn.com/313865612/files/images/2026/02/atlantic-salmon-menu.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a fish with vibrant green and yellow scales, glowing blue eyes, set against a dark, blurred background.
+- Keywords: light on subject, soft, studio, centered composition, point of view shot, vertical composition, solid, dark, blurred, aquatic colors, analogous colors, bright colors, underwater, portrait, staged, photorealism, illustration, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://s201.q4cdn.com/313865612/files/design/nav-images/2024/17easset_upload_file50468_1139511_e.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A veterinarian examines a dog's ear with an otoscope; the dog looks calm with tongue out, in a clinical setting.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, solid, light, bright colors, analogous colors, complementary colors, portrait, candid, staged, photorealism, illustration, incomplete art, shallow depth of field, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://s201.q4cdn.com/313865612/files/design/nav-images/feature-stories.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flock of sheep grazing in a grassy field with pink thistles, one sheep looking directly at the camera.
+- Keywords: natural, soft, light on subject, centered composition, panorama view, audience perspective, blurred, textured, light, pastel colors, analogous colors, bright colors, landscape, candid, botanical, photorealism, illustration, shallow depth of field, isolated focal point, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://s201.q4cdn.com/313865612/files/images/2023/11/life-at-zoetis-nav-1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in an orange sweater stands in a modern office with a blurred background, illuminated by soft, bright lighting.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, audience perspective, blurred, transparent, bright colors, analogous colors, autumnal colors, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://s201.q4cdn.com/313865612/files/design/nav-images/awards-recognitions.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a field with sheep, holding a stick, under bright natural light, with green grass and blue markings on the sheep.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, horizontal composition, textured, solid, bright colors, analogous colors, natural colors, candid, landscape, amateur, photorealism, natural scene, realistic, fully focused subject, wide angle shot, multiple focal points, high saturation, natural lighting, asymmetry
+
+#### Image 10
+
+<img src="https://s201.q4cdn.com/313865612/files/design/nav-images/cmo-nav.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden retriever looks upward with an open mouth in a sunlit field, captured in a close-up portrait with a blurred background.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, bright, sunset colors, warm colors, analogous colors, portrait, candid, animal, photorealism, vintage, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

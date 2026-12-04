@@ -83,6 +83,74 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://click.zoom.com/l/84442/2026-05-11/c7dn6t/84442/17785152611CD6YlRE/IM70439_LP_Image.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Gartner Peer Insights quadrant chart for Contact Center as a Service, showing vendor positions by user experience and adoption.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, grayscale, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://click.zoom.us/l/84442/2024-03-06/c5bn9y/84442/1709732793pT92Wfqz/20230629_ZM17_Day_2_29.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a mustard shirt leans over a laptop during a video call, surrounded by bookshelves and natural light from a window.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, dark, autumnal colors, analogous colors, bright colors, candid, interior, portrait, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://blog.zoom.us/wp-content/uploads/2021/07/Zoom-Apps-1024x719.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles during a Zoom meeting, with a blurred home interior background and app interface visible on screen.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, point of view shot, blurred, wood, textured, autumnal colors, bright colors, analogous colors, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://uploads-us-west-2.insided.com/zoomcommunications-en/icon/292iD9E837687418510F.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a blue whale in mid-swim, set against a transparent background with soft, aquatic coloring.
+- Keywords: soft, light on subject, natural, centered composition, high angle photo, vertical composition, transparent, solid, light, aquatic colors, analogous colors, two tone, underwater, still-life, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, high saturation
+
+#### Image 5
+
+<img src="https://cdn5.dcbstatic.com/files/z/o/zoom_learning_docebosaas_com/themes/61d52a66dcbb6c96152b998616ecf1612f7fef18.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-based logo for Zoom Learning Center with blue and gray typography on a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, analogous colors, bright colors, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://cdn5.dcbstatic.com/files/z/o/zoom_learning_docebosaas_com/themes/a26a7513a666e0946f68fc5bbe206dcbeb168980.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue gradient background with the Zoom Learning Center logo and text, surrounded by floating icons and a call to sign in.
+- Keywords: dark, colored, light on subject, centered composition, panorama view, audience perspective, gradient, blurred, monotone, two tone, aquatic colors, graphic design, typography, abstract, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://uploads-us-west-2.insided.com/zoomcommunications-en/attachment/a3829f21-2a51-4feb-9554-7c29f9e68c5a_thumb.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular green gradient logo with centered lowercase 'zm' text, featuring a clean and modern design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, gradient, solid, light, monotone, aquatic colors, pastel colors, abstract, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high saturation, negative space
+
+#### Image 8
+
+<img src="https://uploads-us-west-2.insided.com/zoomcommunications-en/attachment/d1a053ec-bf9c-4479-85d3-ecc06796c819_thumb.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue circular icon with a white star in the center, featuring a glossy, cartoon-style design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, light, monotone, pastel colors, aquatic colors, abstract, product, graphic design, illustration, cartoon, fully focused subject, close up shot, isolated focal point, high saturation, high contrast
+
 ## Additional Properties
 
 | Property | Value |

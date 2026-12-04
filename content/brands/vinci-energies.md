@@ -262,6 +262,90 @@ visual_term_image_urls: {}
 - Le logotype VINCI Energies apparait au minimum deux fois sur le document, sur la première de couverture et sur la dernière de couverture.
 - Les marques revendiquant leur appartenance à VINCI Energies utilisent la caution comme indiqué ci-contre.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_1200-v8/image_uploads/5e630ea7-f7b0-436d-8970-fc08e7d577b1/original.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and neutral visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_1200-v8/image_uploads/4c019c06-a1d0-4b7d-9bf2-695bcdad60a0/original.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and neutral visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/gallery_picture-v6/image_uploads/06d04313-c96f-453d-bfa8-6dd526908639/original.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and neutral visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/square_226-v4/image_uploads/3e3d9479-e7a4-4f3d-955a-6bf6fe6ecc31/original.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a checkered shirt and tie, photographed against a plain light background in a professional portrait style.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, two tone, bright colors, analogous colors, portrait, selfie, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_1200-v8/image_uploads/29babe33-181c-4ec7-b784-ccabef9eb5ef/original.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and neutral visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_800-v9/image_uploads/761b9db8-73e2-4318-9c6f-7265d4c903cd/original.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of Jack, an Account Manager, in a server room with overlaid text emphasizing employee voice and impact.
+- Keywords: light on subject, soft, moderate, centered composition, vertical composition, audience perspective, blurred, dark, textured, monotone, two tone, portrait, staged, interior, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_1200-v8/image_uploads/b1f2e81a-f979-48e8-8a3e-d07af42138c1/original.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and neutral visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_800-v9/image_uploads/215083e2-1b22-4583-ad36-34175f753be7/original.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of a designer's desk with sketches, a smartphone, and colorful markers, capturing a creative brainstorming session.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, wood, textured, solid, bright colors, analogous colors, complementary colors, still-life, candid, interior, graphic design, text heavy, incomplete art, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/gallery_picture-v6/image_uploads/9aed37ba-c696-42a5-ba16-7ef35a90e661/original.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and neutral visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_800-v9/image_uploads/bd9ee70d-8108-4673-a12b-d54ec6d6304f/original.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in high-visibility gear and hard hats stand in front of an electrical substation with transmission towers in the background.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, gradient, bright colors, complementary colors, analogous colors, group, portrait, landscape, photorealism, staged, amateur, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

@@ -194,6 +194,90 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://prd-sc102-cdn.rtx.com/collinsaerospace/-/media/ca/megamenu/who-we-are-megamenu.jpg?h=530&iar=0&w=500&rev=45a0d8459e7f4f8c84b119e833c77402&rid=924de1f06ab2408eada49410a8e22767&hash=F3835604DAB10B7488BACED2858388B7" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A runway stretches into the horizon under a bright sunset sky, with bold text 'REDEFINING AEROSPACE' overlaid.
+- Keywords: natural, bright, light glare, centered composition, point of view shot, low angle photo, textured, gradient, sunset colors, two tone, analogous colors, landscape, architectural, sky, typography, text heavy, photorealism, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://prd-sc102-cdn.rtx.com/collinsaerospace/-/media/ca/product-assets/marketing/a/anti-collision-lighting/anti-collision-1920x1080.jpg?rev=a9bf48fb072f4c3f8046c4e1648da4f2&rid=e967f4c04ec241e18cd5f53c9954fc25" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An airport at dusk with a plane flying overhead, illuminated roads, and light trails from moving vehicles.
+- Keywords: bright, natural, light glare, high angle photo, panorama view, rule of third, gradient, blurred, textured, complementary colors, bright colors, two tone, architectural, street, landscape, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, motion blur, long exposure, high contrast, motion capture
+
+#### Image 3
+
+<img src="https://prd-sc102-cdn.rtx.com/collinsaerospace/-/media/ca/product-assets/marketing/c/crctn0-image-extended-top-bottom-1920x1080.jpg?rev=9c35e332d3fb48e0ac017e61eadb3aee&rid=e967f4c04ec241e18cd5f53c9954fc25" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior of an aircraft cargo hold with rows of empty seats and two workers walking in the distance.
+- Keywords: moderate, light on subject, soft, bird eye view, altered perspective, centered composition, textured, solid, light, monotone, grayscale, two tone, architectural, interior, candid, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 4
+
+<img src="https://prd-sc102-cdn.rtx.com/collinsaerospace/-/media/ca/product-assets/marketing/a/airbus/a350/airbus_a350_color_1920x1080.jpg?rev=1d66ec3481204bd5810f9e4e6ffd755e&rid=e967f4c04ec241e18cd5f53c9954fc25" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A commercial airplane in flight with landing gear down, approaching for landing against a clear sky and grassy field.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, rule of third, solid, gradient, light, two tone, pastel colors, aquatic colors, action, sky, product, photorealism, staged, incomplete art, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://prd-sc102-cdn.rtx.com/collinsaerospace/-/media/ca/product-assets/marketing/b/boeing/787/commercial-boeing-787-flightdeck-color-1920x1080.jpg?rev=ef8a287aac684df78929b9fc1ac6ed2e&rid=e967f4c04ec241e18cd5f53c9954fc25" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Pilot in cockpit during sunset, illuminated by instrument panels and natural light from the horizon.
+- Keywords: dark, natural, light on subject, point of view shot, audience perspective, rule of third, gradient, transparent, sunset colors, analogous colors, interior, candid, action, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, silhouette, negative space
+
+#### Image 6
+
+<img src="https://prd-sc102-cdn.rtx.com/collinsaerospace/-/media/ca/product-assets/marketing/w/welding.jpg?rev=d3898d186e814216b507c0785b7b52be&rid=e967f4c04ec241e18cd5f53c9954fc25" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white industrial robotic arm in a factory setting, surrounded by safety fencing and machinery, captured in bright, even lighting.
+- Keywords: bright, light on subject, studio, centered composition, high angle photo, framed image, solid, pattern, textured, monotone, two tone, grayscale, product, still-life, architectural, photorealism, staged, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://prd-sc102-cdn.rtx.com/collinsaerospace/-/media/ca/a/aircraft-maintenance.jpg?rev=a857326eee3345c8bff1d8954f1c12a1&rid=e967f4c04ec241e18cd5f53c9954fc25" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic aircraft in a hangar with holographic maintenance overlays, viewed from a high angle.
+- Keywords: bright, light on subject, studio, centered composition, high angle photo, altered perspective, solid, light, transparent, monotone, grayscale, two tone, architectural, product, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://prd-sc102-cdn.rtx.com/collinsaerospace/-/media/ca/sustainability/utas-plane-r6-001.jpg?rev=31a11aedf57641c29bc477c13d28363b&rid=e967f4c04ec241e18cd5f53c9954fc25" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic, wireframe airplane with glowing colors flies over a runway at dusk, blending digital art with a natural landscape.
+- Keywords: natural, colored, light on subject, low angle photo, altered perspective, centered composition, gradient, textured, blurred, bright colors, galaxy colors, aquatic colors, abstract, landscape, sky, illustration, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://prd-sc102-cdn.rtx.com/-/media/rtx/our-company/megamenu/images/rtx_nav_gentleman-clocks-in-background.jpg?h=528&iar=0&w=738&rev=f7eb8afe36124d709fdc9eae86be3ec7&rid=924de1f06ab2408eada49410a8e22767&hash=464E8A93235DBED4448A5782EB21FE14" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional man in a blue blazer sits at a desk with a computer, smiling at the camera in a bright office setting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, blurred, bright colors, analogous colors, two tone, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://prd-sc102-cdn.rtx.com/prattwhitney/-/media/pw/header/company-megamenu.jpg?h=530&iar=0&w=500&rev=fb3feeb5313b4130a301c09441d98033&rid=924de1f06ab2408eada49410a8e22767&hash=F4D73B3D23A2F90C56A8A1BC5AFCDA78" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a Pratt & Whitney engine emblem featuring a detailed eagle and text on a gradient background.
+- Keywords: studio, light on subject, soft, centered composition, high angle photo, vertical composition, gradient, solid, dark, two tone, complementary colors, aquatic colors, product, still-life, staged, graphic design, typography, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, artificial shadow
+
 ## Additional Properties
 
 | Property | Value |

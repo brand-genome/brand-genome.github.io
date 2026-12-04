@@ -75,6 +75,50 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://applynow-sunyempire-edu.cdn.technolutions.net/_resources/assets/img/paper-texture-sm.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue abstract textured background with geometric wave-like patterns and no visible text or subjects.
+- Keywords: dark, soft, colored, centered composition, vertical composition, altered perspective, textured, solid, monotone, aquatic colors, abstract, still-life, product, graphic design, wave pattern, fully focused subject, wide angle shot, multiple focal points, low saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://applynow-sunyempire-edu.cdn.technolutions.net/_resources/assets/img/paper-edge-footer.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horizontal grayscale textured wave pattern resembling torn paper or fabric edge against a solid light background.
+- Keywords: bright, soft, light on subject, panorama view, horizontal composition, centered composition, solid, textured, light, grayscale, monotone, two tone, abstract, still-life, graphic design, wave pattern, incomplete art, textured design, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://applynow-sunyempire-edu.cdn.technolutions.net/_resources/assets/img/paper-texture-md.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue abstract textured background with subtle wave-like patterns and soft lighting.
+- Keywords: dark, soft, colored, centered composition, vertical composition, altered perspective, textured, solid, monotone, aquatic colors, abstract, still-life, product, graphic design, wave pattern, fully focused subject, wide angle shot, multiple focal points, low saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://applynow-sunyempire-edu.cdn.technolutions.net/_resources/assets/img/paper-texture-lg.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue abstract textured background with subtle wave-like patterns and uniform lighting.
+- Keywords: dark, soft, colored, centered composition, vertical composition, altered perspective, textured, solid, monotone, aquatic colors, analogous colors, abstract, still-life, product, wave pattern, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, low saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://applynow-sunyempire-edu.cdn.technolutions.net/_resources/assets/img/paper-edge-hero.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horizontal grayscale textured wave pattern resembling torn paper or fabric edge against a solid light background.
+- Keywords: bright, soft, light on subject, panorama view, horizontal composition, centered composition, solid, textured, light, grayscale, monotone, two tone, abstract, still-life, graphic design, wave pattern, incomplete art, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

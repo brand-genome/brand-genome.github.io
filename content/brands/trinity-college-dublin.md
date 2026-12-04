@@ -320,6 +320,90 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.visittrinity.ie/wp-content/uploads/2026/06/260527_NCP2_102-2.jpg?w=1920" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people walking on a paved path in a sunny campus setting with a stone arch and green lawns in the background.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, blurred, textured, bright colors, analogous colors, pastel colors, candid, group, architectural, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://www.tcd.ie/tms/2/t/trinity-theme-2015/assets/php/tcd-header-footer/2013e/img/sponsors/leru.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://i-p.rmcdn.net/68554a8b04013584c530efb6/5638109/image-d7bad36f-2173-478b-b22f-cbaffc6b8721.png?w=137&e=webp&nll=true&cX=0&cY=1&cW=260&cH=258" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A simple black circle with a centered 'X' on a white background, resembling a close or cancel button.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, grayscale, two tone, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://pxl-tcdie.terminalfour.net/fit-in/480x9999/filters:no_upscale()/filters:format(webp)/filters:quality(100)/prod01/channel_3/media/tcd/news-images/Trinity-Carney.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of formally dressed individuals gather around a man signing a document in a well-lit, elegant interior setting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, bright colors, analogous colors, complementary colors, group, portrait, candid, photorealism, staged, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.tcd.ie/gaeloifig/gaeilge/assets/homepageslider1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in red shirts with text, posing energetically outdoors in front of a historic building on a sunny day.
+- Keywords: bright, natural, light on subject, panorama view, low angle photo, rule of third, textured, blurred, bright colors, two tone, complementary colors, group, candid, amateur, text heavy, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://images.theconversation.com/files/737114/original/file-20260520-57-leg0uq.jpg?ixlib=rb-4.1.0&rect=0%2C342%2C3648%2C2052&q=45&auto=format&w=754&fit=clip" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, natural landscape with autumnal trees, golden grass, and a blue sky with scattered clouds, framed by foliage on the left.
+- Keywords: natural, bright, light on subject, rule of third, framed image, corner shot, textured, gradient, autumnal colors, analogous colors, bright colors, landscape, sky, botanical, photorealism, amateur, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.tcd.ie/students/assets/img/Leap-Card-Shop-Entrance_edited.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An interior view of the TCD SU office with colorful signage, queue directions, and a staff member behind the counter.
+- Keywords: bright, light on subject, colored, framed image, audience perspective, corner shot, transparent, textured, wood, bright colors, complementary colors, analogous colors, interior, candid, amateur, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.tcd.ie/students/assets/img/TrinityRegatta_008.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of female rowers in a boat on a sunny day, laughing and preparing for a race on a calm river.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, aquatic colors, complementary colors, candid, group, action, photorealism, text heavy, illustration, shallow depth of field, partly focused subject, multiple focal points, high contrast, high saturation, motion capture
+
+#### Image 9
+
+<img src="https://www.tcd.ie/tms/2/t/trinity-theme-2015/assets/php/tcd-header-footer/2013e/img/sponsors/athenaswan.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.visittrinity.ie/wp-content/uploads/2026/06/Oscar-and-Robbie-at-the-desk.jpg?w=720" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in vintage suits on a dimly lit stage, one seated at a desk with books, the other standing behind, suggesting a dramatic or theatrical scene.
+- Keywords: studio, light on subject, hard, centered composition, audience perspective, vertical composition, dark, textured, solid, monotone, grayscale, two tone, live stage, staged, portrait, vintage, photorealism, historical, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

@@ -76,6 +76,90 @@ visual_term_image_urls: {}
 - [https://www.wmg.com](https://www.wmg.com)
 - [https://secure.wmg.com/login;jsessionid=1B7616F15555D11039CDC05F1F687547](https://secure.wmg.com/login;jsessionid=1B7616F15555D11039CDC05F1F687547)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://store.warnermusic.com/cdn/shop/files/CDPackshot-signed.webp?v=1754948622&width=1946" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A moody, dark-toned album art set featuring a silhouetted figure in a car, with atmospheric lighting and a signature on a cloudy sky background.
+- Keywords: dark, soft, light on subject, centered composition, rule of third, point of view shot, blurred, textured, monotone, two tone, sunset colors, staged, portrait, product, photorealism, graphic design, typography, shallow depth of field, partly focused subject, isolated focal point, silhouette, high contrast, negative space
+
+#### Image 2
+
+<img src="https://store.warnermusic.com/cdn/shop/files/051326_AsYouAre_Products_CD.png?v=1778765365&width=1946" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, blurred portrait of a man in profile on a CD case with the text 'AS YOU ARE' overlaid, partially revealing a CD.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, monotone, grayscale, portrait, product, abstract, photorealism, typography, graphic design, partly focused subject, motion blur, shallow depth of field, high contrast, negative space
+
+#### Image 3
+
+<img src="https://store.warnermusic.com/cdn/shop/files/presence.jpg?v=1735496478&width=1946" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a music album box set with vinyl, CDs, books, and photo frames arranged on a white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, transparent, pastel colors, two tone, bright colors, product, still-life, staged, graphic design, photorealism, vintage, fully focused subject, wide angle shot, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://store.warnermusic.com/cdn/shop/files/CP-Charlie_ProductImages-Cassette.png?v=1764696123&width=1946" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white cassette tape and case featuring a man in a white tank top and black pants, surrounded by hand-drawn doodles and text.
+- Keywords: studio, bright, light on subject, vertical composition, centered composition, framed image, solid, pattern, light, grayscale, monotone, two tone, portrait, fashion, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://store.warnermusic.com/cdn/shop/files/FMCVinylMockTransparent.png?v=1780936958&width=1946" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white vinyl record partially pulled from a sleeve with a surreal, mirrored cityscape and embracing couple on the cover.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, framed image, textured, dark, solid, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://store.warnermusic.com/cdn/shop/files/hoodieybn_1.png?v=1735490909&width=1946" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black hoodie with a colorful illustrated print on the front and text on the sleeve, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, dark, textured, pastel colors, analogous colors, autumnal colors, product, fashion, still-life, illustration, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://store.warnermusic.com/cdn/shop/files/SignedFlorescenceDaffodilEditionEcoRecord.png?v=1769547348&width=1946" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman lying down with soft natural lighting, accompanied by a CD and signed photo, featuring floral and text elements.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, bird eye view, blurred, textured, light, pastel colors, analogous colors, bright colors, portrait, beauty, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, negative space, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://store.warnermusic.com/cdn/shop/files/Vinyl_Viz_Nav.jpg?v=1773783859&width=1536" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a vintage turntable playing a white vinyl record with an Atlantic label, set against a wooden background.
+- Keywords: soft, moderate, light on subject, high angle photo, corner shot, centered composition, textured, wood, dark, monotone, two tone, grayscale, still-life, product, interior, vintage, photorealism, text heavy, close up shot, fully focused subject, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://store.warnermusic.com/cdn/shop/files/racerlongsleeve1.jpg?v=1769018788&width=1946" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with red hair poses in a vintage-style racing shirt against a textured concrete wall, surrounded by fallen leaves.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, vertical composition, textured, solid, dark, monotone, two tone, autumnal colors, portrait, candid, street, vintage, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, low saturation, asymmetry
+
+#### Image 10
+
+<img src="https://store.warnermusic.com/cdn/shop/files/051723_Gravel_Cassette_HotPink.png?v=1757105875&width=1946" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright pink cassette tape and its cover for 'Barbie The Album' displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
 ## Additional Properties
 
 | Property | Value |

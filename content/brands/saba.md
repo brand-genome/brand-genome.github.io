@@ -174,3 +174,87 @@ visual_term_image_urls: {}
 - El tamaño mínimo al que el logotipo puede ser reproducido es a 10 mm de ancho.
 - El logotipo tiene unas medidas y proporciones relativas determinadas por los criterios de composición, jerarquía y funcionalidad.
 - En ningún caso se harán modificaciones de estos tamaños y proporciones.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://libresse-images.essity.com/images-c5/574/403574/optimized-AzureJPG2K/overlay-image-securefit-video.jpg?w=992&h=496&imPolicy=dynamic" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a white sanitary pad with a pink heart-shaped absorbent core, set against a soft, blurred background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, blurred, solid, light, pastel colors, monotone, two tone, product, still-life, staged, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, fully focused subject, negative space, soft focus, asymmetry
+
+#### Image 2
+
+<img src="https://libresse-images.essity.com/images-c5/279/363279/optimized-AzureJPG2K/blogpost-period-mistakes.jpg?w=1500&h=600&imPolicy=dynamic" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with braided hair in a denim jacket stands against a pink background with question marks and text about period mistakes.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, gradient, pastel colors, bright colors, analogous colors, portrait, staged, fashion, graphic design, text heavy, typography, fully focused subject, mid shot, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://libresse-images.essity.com/images-c5/789/529789/optimized-AzureJPG2K/male-sexual-organs-1500x600.jpg?w=1500&h=600&imPolicy=dynamic" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four white, abstract, worm-like shapes arranged in a row on a textured red background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, textured, two tone, bright colors, monotone, still-life, product, abstract, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 4
+
+<img src="https://libresse-images.essity.com/images-c5/737/350737/optimized-AzureJPG2K/sexualitymyths.jpg?w=1500&h=600&imPolicy=dynamic" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a light blue top poses thoughtfully against a pink background with gender symbols and bold text 'SEXUALITY MYTHS'.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, pattern, solid, pastel colors, bright colors, two tone, portrait, staged, beauty, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://libresse-images.essity.com/images-c5/799/503799/optimized-AzureJPG2K/us-diarios-regular-40s-750x750.jpg?w=750&h=750&imPolicy=dynamic" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a Saba brand sanitary pad package with pink and blue design, featuring text and product illustration.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, gradient, light, pastel colors, two tone, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 6
+
+<img src="https://libresse-images.essity.com/images-c5/822/373822/optimized-AzureJPG2K/1500-x-600what-is-period-poop.jpg?w=1500&h=600&imPolicy=dynamic" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with bold pink text 'WHAT IS PERIOD POOP?' on a dark blue background with repeating question marks.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, pattern, dark, solid, two tone, pastel colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://libresse-images.essity.com/images-c5/810/503810/optimized-AzureJPG2K/us-buenas-noches-20s-750x750.jpg?w=750&h=750&imPolicy=dynamic" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a purple and pink Saba Maxi Overnight pad package with text and graphics highlighting features like soft topsheet and 3 MaxAbsorb zones.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, gradient, dark, bright colors, analogous colors, galaxy colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://libresse-images.essity.com/images-c5/280/180280/optimized-AzurePNG2K/3000x1200-article-2-hero-image-getting-to-grips-with-your-monthly-cycle-.png?w=1500&h=600&imPolicy=dynamic" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of a woman in red meditating on a purple mat against a soft pink background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, pastel colors, two tone, bright colors, abstract, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high saturation
+
+#### Image 9
+
+<img src="https://libresse-images.essity.com/images-c5/72/394072/optimized-AzureJPG2K/whats-the-deal-with-vaginal-discharge.jpg?w=1500&h=600&imPolicy=dynamic" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of purple lace underwear with visible wear, worn with white socks on a wooden floor, viewed from above.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, point of view shot, wood, textured, solid, monotone, pastel colors, analogous colors, fashion, product, candid, photorealism, incomplete art, text heavy, close up shot, fully focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://libresse-images.essity.com/images-c5/991/373991/optimized-AzureJPG2K/erogenous-zones.jpg?w=1500&h=600&imPolicy=dynamic" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a woman with blonde hair and red lips, overlaid with bold pink text 'EROGENOUS ZONES' on a soft pastel background.
+- Keywords: bright, soft, light on subject, centered composition, close up shot, point of view shot, solid, light, pastel colors, bright colors, analogous colors, portrait, beauty, fashion, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, high saturation, negative space, asymmetry

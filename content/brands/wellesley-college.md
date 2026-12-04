@@ -75,6 +75,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://wellesley-college.transforms.svdcdn.com/production/w100/the-libraries.png?w=1220&h=686&q=90&auto=format&fit=min&dm=1766095596&s=633de87d84ad8ef50e579eadde2b97b1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue sweater browses books in a library aisle, reaching for a book on a high shelf.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, framed image, blurred, textured, background as frame, bright colors, complementary colors, analogous colors, candid, interior, portrait, photorealism, text heavy, illustration, shallow depth of field, partly focused subject, isolated focal point, vanishing point, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://wellesley-college.transforms.svdcdn.com/production/w100/Diversity20and20Inclusion.jpg?w=1220&h=686&q=90&auto=format&fit=min&crop=focalpoint&fp-x=0.5111&fp-y=0.293&dm=1709141207&s=5f064874734d610381949c8314e9d7ba" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five women pose together in front of colorful kayaks with 'Wellesley College' text, in a well-lit indoor setting.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, framed image, wood, textured, solid, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, text heavy, typography, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://wellesley-college.transforms.svdcdn.com/production/administrative-departments/Class-Deans/190506wellesley3783.JPG?w=2048&h=1152&q=90&auto=format&fit=min&crop=focalpoint&fp-x=0.4994&fp-y=0.6744&dm=1745614750&s=f37999ca6a1d8957e34153be16a689ec" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five young women chatting outdoors on a sunny day near a brick building and greenery.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, vintage, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://wellesley-college.transforms.svdcdn.com/production/w100/clcv-biz-in-ancient-rome.png?w=1220&h=686&q=90&auto=format&fit=min&dm=1766093014&s=7ff66458fd9d3c0579277934ac72b1ea" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women laughing and working on laptops in a cozy, wood-paneled library with autumn leaves visible through the windows.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, wood, textured, blurred, autumnal colors, analogous colors, warm tones, candid, interior, group, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://wellesley-college.transforms.svdcdn.com/production/w100/Office-of-Intercultural-Education.png?w=1220&h=686&q=90&auto=format&fit=min&dm=1766095261&s=07d99e8b874cf4690c0395950997cd8e" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of young people seated outdoors, smiling and clapping, captured in a candid, natural-lit group photo.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, point of view shot, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, live stage, shallow depth of field, multiple focal points, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://wellesley-college.transforms.svdcdn.com/production/CPA_20230429_SEA_DSC_8023_2024-02-07-205844_jhkz.JPG?w=2048&h=1152&q=90&auto=format&fit=min&dm=1709138158&s=0af91cbc95112b6b03273fb185c29874" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in black robes holding hula hoops outdoors, smiling, with trees in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, horizontal composition, blurred, textured, wood, monotone, analogous colors, natural colors, group, candid, amateur, photorealism, wave pattern, text heavy, fully focused subject, multiple focal points, wide angle shot, asymmetry, low contrast, natural lighting
+
+#### Image 7
+
+<img src="https://wellesley-college.transforms.svdcdn.com/production/Admission/Apply/ADM_170504_STL_wellesleycollege0641.JPG?w=2048&h=1152&q=90&auto=format&fit=min&dm=1709138034&s=7bcd32114964821441cbe39f83cec6f5" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five young women walking together outdoors on a sunny day, engaged in conversation, with urban surroundings in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, dark, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, street, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://wellesley-college.transforms.svdcdn.com/production/w100/Traying.jpg?w=1220&h=686&q=90&auto=format&fit=min&dm=1709141234&s=7f02cece6388d61c7e0fa816cd9b5273" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People sledding and playing on a snowy hill in front of a large brick building on a winter day.
+- Keywords: natural, soft, moderate, high angle photo, framed image, rule of third, textured, solid, light, monotone, bright colors, two tone, candid, action, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/wellesleycollege.sidearmsports.com/images/2026/5/2/Golf_LibertyLeague.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five women in matching blue 'Wellesley Golf' hoodies and caps pose together on a golf course with green fairways and trees in the background.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, bright, bright colors, analogous colors, two tone, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://wellesley-college.transforms.svdcdn.com/production/w100/wellesley-map.png?w=1220&h=686&q=90&auto=format&fit=min&dm=1766095939&s=dbe427c0d71de78cb1e542c2951865b3" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse women collaborate and socialize in a modern study space with laptops and a whiteboard filled with notes and drawings.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, transparent, textured, solid, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

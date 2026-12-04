@@ -144,3 +144,87 @@ visual_term_image_urls: {}
 - Usage: Headers, Subheads, Captions
 - Space Grotesk serves as a complementary secondary font to Lexend Deca. Its modern, bold design adds visual diversity and hierarchy, guiding attention and emphasizing key points. This adaptable font ensures consistency across digital and print media, enhancing our contemporary and innovative brand identity within the skincare and haircare industry.
 - Usage: Body Copy, Chunks of Text
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://akerahealth.com/cdn/shop/files/main_equi.jpg?v=1756103503&width=1946" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a blue and white skincare product bottle close to her face against a solid light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, pastel colors, bright colors, analogous colors, beauty, product, portrait, photorealism, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://akerahealth.com/cdn/shop/files/mole-removal.jpg?v=1758695521&width=3840" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up side profile of a woman's face with freckles, soft natural lighting, blurred dark background.
+- Keywords: soft, natural, light on subject, close up shot, vertical composition, point of view shot, blurred, dark, solid, monotone, pastel colors, analogous colors, portrait, beauty, fashion, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, asymmetry, low contrast, negative space
+
+#### Image 3
+
+<img src="https://akerahealth.com/cdn/shop/files/tattoo-removal_da50c6b9-b399-4c45-b702-730099bca0f5.jpg?v=1758695522&width=3840" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tattoo artist applies ink to a person's arm using a tattoo machine, with a blue-gloved hand steadying the skin.
+- Keywords: bright, soft, light on subject, point of view shot, close up shot, centered composition, blurred, solid, light, monotone, two tone, bright colors, action, staged, product, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://akerahealth.com/cdn/shop/files/main_bask_oily.jpg?v=1756103500&width=533" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman applies a pink skincare product to her face, holding the tube close to her eye against a bright white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright colors, analogous colors, two tone, beauty, product, portrait, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://akerahealth.com/cdn/shop/files/main_soft.jpg?v=1756103506&width=1946" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman applies a skincare product to her face, holding the bottle close to her cheek in a soft-lit, studio-style beauty shot.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, light, pastel colors, analogous colors, two tone, beauty, product, portrait, photorealism, text heavy, graphic design, close up shot, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://akerahealth.com/cdn/shop/files/Screenshot_2025-08-28_145117.png?v=1756373019&width=3840" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing a fingerprint on a textured wall with text and a brown recliner chair in a bright room.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, audience perspective, textured, solid, light, monotone, two tone, pastel colors, interior, product, beauty, typography, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://akerahealth.com/cdn/shop/files/Derma_desktop.jpg?v=1757920688&width=3840" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a woman receiving dermal fillers with grid markings on her face, overlaid with text explaining the procedure.
+- Keywords: soft, light on subject, studio, high angle photo, centered composition, framed image, blurred, textured, dark, monotone, analogous colors, beauty, portrait, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://akerahealth.com/cdn/shop/files/wart-removal.jpg?v=1758695521&width=3840" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a hand with a small skin lesion on the finger against a plain white background.
+- Keywords: bright, soft, light on subject, close up shot, centered composition, high angle photo, solid, light, monotone, pastel colors, still-life, product, staged, photorealism, incomplete art, graphic design, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://akerahealth.com/cdn/shop/files/banner_01.png?v=1758519704&width=3840" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a laser hair removal device being used on an arm, with promotional text highlighting FDA-approved, safe, and long-lasting results.
+- Keywords: bright, studio, light on subject, point of view shot, centered composition, high angle photo, gradient, blurred, solid, pastel colors, bright colors, complementary colors, beauty, product, staged, graphic design, typography, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://akerahealth.com/cdn/shop/files/rf-cautery_d17dbbd8-94bf-4af9-b036-c1209229093e.jpg?v=1758695521&width=3840" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A medical professional performs a skin procedure on a patient's abdomen using tools and gloves in a clinical setting.
+- Keywords: bright, soft, light on subject, close up shot, centered composition, point of view shot, blurred, textured, solid, pastel colors, aquatic colors, two tone, staged, medical, still-life, photorealism, incomplete art, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space

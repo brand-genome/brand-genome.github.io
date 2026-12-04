@@ -345,6 +345,90 @@ visual_term_image_urls: {}
 - PowerPoint templates • Horizontal • Vertical For customized PowerPoint templates that feature unit signatures or assistance with name tags, please contact the Division of Communications and Marketing.
 - Print name tag templates Plastic and metal name tag templates also are available. College/Department Name Title Program College/Department Name Title Program
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dwcdb1c3da/product/h/i/HighStreetYWhiteOut_1.jpg?sw=300&sh=300&sm=fit" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white sneaker with perforated details and thick sole, photographed against a plain white background in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, bright colors, grayscale, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dwce0638ce/product/r/e/RelaxedSpringBlue_1.jpg?sw=300&sh=300&sm=fit" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light blue textured sandal with three silver buckles, gray insole, and white sole, photographed against a plain background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, pastel colors, two tone, product, fashion, still-life, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dw54330878/product/e/n/EndeavorBrown_1.jpg?sw=300&sh=300&sm=fit" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brown leather sandal with multiple straps and a black sole, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, analogous colors, monotone, product, fashion, still-life, photorealism, graphic design, staged, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dw5d662266/product/n/u/NuduShiningSea_1.jpg?sw=300&sh=300&sm=fit" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light blue and beige women's sandal with a white sole, shown in a studio product shot against a plain background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, pastel colors, two tone, analogous colors, product, fashion, still-life, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dwf52b3016/product/j/o/JourneyMeshCypress_1.jpg?sw=300&sh=300&sm=fit" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a green suede sneaker with white laces and a white sole, displayed against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, analogous colors, product, still-life, fashion, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dw2952d45f/product/v/o/VolleyYPrime_1.jpg?sw=300&sh=300&sm=fit" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white slide sandal with a textured strap and white sole, photographed against a plain background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, grayscale, product, still-life, fashion, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dw281b7a26/product/n/u/NuduSlideCandy_1.jpg?sw=300&sh=300&sm=fit" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light pink and beige women's sandal with two straps, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, pastel colors, monotone, two tone, product, fashion, still-life, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dw70fd0cc7/product/p/a/PampaVestureBlue_1.jpg?sw=300&sh=300&sm=fit" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a colorful patterned sandal with metallic buckles on a light background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, bright colors, two tone, complementary colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dwdf9f10f6/product/t/o/TourIIChampagneNight_1.jpg?sw=300&sh=300&sm=fit" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige and black athletic shoe with white sole, photographed in studio lighting against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, pastel colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.sasshoes.com/dw/image/v2/BCFQ_PRD/on/demandware.static/-/Sites-sas-catalog-master/default/dw3c56fb8a/product/e/d/EdenChampagne_1.jpg?sw=300&sh=300&sm=fit" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige perforated leather sandal with a strap and thick sole, photographed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, pastel colors, two tone, product, fashion, still-life, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

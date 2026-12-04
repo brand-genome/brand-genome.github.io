@@ -246,6 +246,90 @@ visual_term_image_urls: {}
 
 - When writing copy for Kukri, the brand is always referred to as Kukri Sports, in the first instance, and therea°er as Kukri.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/UnLQSbmaOU/ovg-serumprocessing11-thumbnail.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat and mask works with a pipette inside a biosafety cabinet, handling pink liquid in a well-lit laboratory.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, vertical composition, transparent, blurred, monotone, pastel colors, bright colors, candid, interior, still-life, photorealism, text heavy, incomplete art, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/uUg721DLw7/gettyimages-958942752-thumbnail.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat examines a sample under a microscope in a bright, modern laboratory setting.
+- Keywords: bright, soft, light on subject, framed image, rule of third, point of view shot, blurred, background as frame, monotone, bright colors, analogous colors, candid, portrait, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/0VSU7sCscF/gettyimages-1292384603-thumbnail.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract composition with textured patterns, featuring purple, red, blue, and green elements in a dynamic, non-representational design.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, vertical composition, textured, pattern, bright colors, complementary colors, aquatic colors, abstract, still-life, artistic, illustration, graphic design, fully focused subject, multiple focal points, close up shot, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/cg2k8Tqqjk/video-pete-thumbnail.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, blurred video thumbnail with overlaid text about Pete Iannetta from the James Hutton Institute discussing Horizon 2020 and connectivity.
+- Keywords: dark, vignette, soft, centered composition, audience perspective, point of view shot, blurred, solid, grayscale, monotone, two tone, group, candid, abstract, text heavy, graphic design, typography, gaussian blur, unfocused subject, shallow depth of field, low saturation, negative space
+
+#### Image 5
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/9Jahq6fbtr/case-study-numbers-thumbnail.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An industrial factory with smokestacks and trucks, overlaid with a blue diagonal corner and the number '1.'
+- Keywords: natural, moderate, soft, corner shot, rule of third, centered composition, textured, gradient, solid, monotone, two tone, grayscale, architectural, landscape, historical, graphic design, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/FmICPZSrhK/gettyimages-1174812841-thumbnail.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Microscopic view of green spherical algae cells under bright illumination, showing clustered and scattered formations.
+- Keywords: bright, light on subject, natural, bird eye view, centered composition, high angle photo, transparent, textured, light, bright colors, analogous colors, two tone, botanical, abstract, still-life, photorealism, incomplete art, macro shot, fully focused subject, shallow depth of field, high contrast, high saturation, asymmetry
+
+#### Image 7
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/cg2k8Tqqjk/video-susanne-thumbnail.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, blurred group photo with overlaid white text and a play button, suggesting a video thumbnail.
+- Keywords: dark, vignette, soft, centered composition, audience perspective, vertical composition, blurred, solid, grayscale, monotone, two tone, group, candid, abstract, text heavy, graphic design, typography, gaussian blur, unfocused subject, shallow depth of field, low saturation, negative space
+
+#### Image 8
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/4Mh0fvPLHW/xrf-analysis-of-an-illuminated-mss-at-the-fitz-3-thumbnail.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a vintage manuscript being scanned by a machine, with focused lighting on the text and illustration.
+- Keywords: light on subject, soft, moderate, close up shot, centered composition, point of view shot, blurred, textured, dark, monotone, grayscale, two tone, historical, still-life, product, vintage, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/6H5WdGWNI7/ph035-embl-ebi-case-study-image-2-resized-thumbnail.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern building with solar panels, surrounded by greenery and other structures in a campus-like setting.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, monotone, analogous colors, bright colors, architectural, landscape, interior, photorealism, graphic design, wave pattern, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://data.shorthand.com/AJPyr8uwMV/collections/uUg721DLw7/gettyimages-919942122-thumbnail.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a crowded crosswalk with blurred pedestrians, capturing urban movement and motion.
+- Keywords: natural, bright, light glare, bird eye view, high angle photo, centered composition, blurred, textured, pattern, monotone, grayscale, two tone, street, candid, action, photorealism, abstract, motion capture, motion blur, unfocused subject, multiple focal points, long exposure, high contrast
+
 ## Additional Properties
 
 | Property | Value |

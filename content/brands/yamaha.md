@@ -445,3 +445,87 @@ visual_term_image_urls: {}
 ##### Direct Mailer
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://news.yamaha-motor.co.jp/jp/news/topics_assets/136890_0001.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits hold a banner announcing a carbon-neutral partnership between Chubu Electric Power and Yamaha.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, two tone, bright colors, aquatic colors, staged, group, portrait, typography, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://news.yamaha-motor.co.jp/news/assets_c/2026/05/135914_0001-thumb-1400x175-269490.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-based table displaying credit ratings from JCR with columns for agency, rating type, rating, and outlook.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, grayscale, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://data.yamaha.com/cs/makewaves/template1.png?impolicy=resize&imwid=400&imhei=500" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smooth, abstract gradient background with flowing wave patterns in soft purple and pink tones.
+- Keywords: bright, soft, colored, centered composition, vertical composition, altered perspective, gradient, pattern, textured, pastel colors, analogous colors, monotone, abstract, still-life, graphic design, wave pattern, illustration, fully focused subject, radial blur, multiple focal points, symmetric, high saturation, gradient effect
+
+#### Image 4
+
+<img src="https://cdn2.yamaha-motor.eu/prod/accessories/Yamalube-Oil-&-Care/Yamalube-Oil-&-Care/ECM-73011-10-04-YAMALUBE-GL5-SAE90-MARINE-GEAR-OIL-EU-Studio-001_Mobile.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a black Yamaha Yamalube GL5 SAE90 gear oil bottle with a clean, text-heavy label against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, corner shot, solid, dark, transparent, monotone, two tone, high contrast, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, symmetric, negative space
+
+#### Image 5
+
+<img src="https://cdn2.yamaha-motor.eu/prod/accessories/Yamalube-Oil-&-Care/Yamalube-Oil-&-Care/ECM-RLUBE-00-01-YAMALUBE-ESSENTIALS-KIT-EU-Studio-001.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product display of Yamaha Yamalube cleaning and lubrication items, including spray cans, gel, and cloths, arranged neatly on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://news.yamaha-motor.co.jp/jp/news/topics_assets/136865_0001.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and silver Yamaha dirt bike is showcased in a clean studio setting with a white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, vertical composition, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, cut-out
+
+#### Image 7
+
+<img src="https://news.yamaha-motor.co.jp/jp/news/topics_assets/136622_0001.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and metallic gas strut or support rod lies diagonally on a textured light gray surface, showcasing its components and design.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, rule of third, textured, solid, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://news.yamaha-motor.co.jp/news/topics_assets/135845_0001.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document listing personnel changes in company positions effective June 1, 2026, with names, new and current roles, and abbreviations.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, abstract, amateur, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://cdn2.yamaha-motor.eu/prod/accessories/Yamalube-Oil-&-Care/Yamalube-Oil-&-Care/ECM-65049-00-86-YAMALUBE-COOLANT-35C-EU-Studio-001_Mobile.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 1L bottle of Yamaha Yamalube coolant, ready to use, with -35°C protection, shown against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, two tone, aquatic colors, bright colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cdn2.yamaha-motor.eu/prod/accessories/Yamalube-Oil-&-Care/Yamalube-Oil-&-Care/ECM-65041-01-04-YAMALUBE-RS4-15W-50-FULLY-SYNTHETIC-OIL-EU-Studio-001_Mobile.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a black Yamaha Yamalube R54 1L oil bottle with blue and white label, isolated on white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, corner shot, solid, dark, transparent, monotone, two tone, high contrast, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, symmetric, negative space

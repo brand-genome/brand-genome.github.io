@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 - [https://www.ollscoilnagaillimhe.ie](https://www.ollscoilnagaillimhe.ie)
 - [http://www.oegaillimh.ie](http://www.oegaillimh.ie)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.universityofgalway.ie/cdn/images/dropdown-thumb-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students walks through a stone archway covered in ivy, with a gothic window in the background.
+- Keywords: natural, moderate, light on subject, framed image, centered composition, audience perspective, textured, background as frame, dark, autumnal colors, analogous colors, bright colors, candid, group, street, photorealism, vintage, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.universityofgalway.ie/cdn/images/dropdown-thumb-5.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene twilight view of modern buildings reflected in calm water, with soft lighting and a symmetrical composition.
+- Keywords: natural, soft, colored, centered composition, low angle photo, rule of third, gradient, blurred, dark, aquatic colors, analogous colors, pastel colors, architectural, landscape, still-life, photorealism, symmetric, negative space, wide angle shot, fully focused subject, multiple focal points, long exposure
+
+#### Image 3
+
+<img src="https://www.universityofgalway.ie/cdn/images/footer_map.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital map of Galway, Ireland, showing roads, towns, and coastal areas with labeled routes and geographical features.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://data.shorthand.com/erKSumnd3Q/collections/Y8nJtwU0EF/shorthand-new-resizing-2026-06-11t105058.561-thumbnail.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in formal attire posing for a photo at an event with a dark, textured background and stage lighting.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, vertical composition, textured, dark, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, low saturation
+
+#### Image 5
+
+<img src="https://www.universityofgalway.ie/cdn/images/dropdown-thumb-7.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together outdoors in front of a stone building, wearing casual clothing with name tags.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, solid, monotone, analogous colors, bright colors, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, neutral density filter
+
+#### Image 6
+
+<img src="https://data.shorthand.com/erKSumnd3Q/collections/C1qNycfFkz/io-landing-cover-image-thumbnail.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of gloved hands holding a green medical device, likely a catheter or guidewire, against a blurred light background.
+- Keywords: soft, light on subject, studio, centered composition, point of view shot, vertical composition, blurred, solid, light, monotone, pastel colors, aquatic colors, staged, product, still-life, photorealism, incomplete art, graphic design, close up shot, shallow depth of field, isolated focal point, low saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.universityofgalway.ie/cdn/images/dropdown-thumb-2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person walks across a modern illuminated pedestrian bridge at dusk, with a tall central pylon and cables stretching into the dark blue sky.
+- Keywords: natural, moderate, light on subject, centered composition, point of view shot, audience perspective, gradient, blurred, dark, monotone, analogous colors, architectural, street, candid, photorealism, incomplete art, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, long exposure, high contrast
+
+#### Image 8
+
+<img src="https://www.universityofgalway.ie/cdn/images/dropdown-thumb-6.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A symmetrical view of a historic stone building with ivy-covered walls, flanked by green lawns under a bright blue sky.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, solid, autumnal colors, bright colors, analogous colors, architectural, historical, landscape, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, symmetric, vanishing point, high contrast
+
+#### Image 9
+
+<img src="https://www.universityofgalway.ie/cdn/images/sanctuary-small.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two stylized graduates in blue and pink, arms raised, forming an arch, on a transparent background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, complementary colors, bright colors, abstract, graphic design, illustration, fully focused subject, isolated focal point, close up shot, cut-out, high contrast
+
+#### Image 10
+
+<img src="https://www.universityofgalway.ie/cdn/images/galway-chamber-award.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden circular award badge with a blue ribbon, labeled 'Category Winner' for the Galaxy Chamber Business Awards 2020.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, gradient, light, two tone, bright colors, analogous colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

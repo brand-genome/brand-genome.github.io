@@ -572,6 +572,90 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/w_1920,c_limit/5faa5219-fb12-4617-9a51-a69daed7518f/nike-just-do-it.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle shot of a man in a white jersey with three others on a ledge under a clear blue sky.
+- Keywords: natural, hard, light on subject, low angle photo, altered perspective, worm eye view, solid, dark, gradient, two tone, complementary colors, high contrast, fashion, portrait, group, photorealism, vintage, staged, shallow depth of field, partly focused subject, multiple focal points, silhouette, negative space
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/ReAGGGAVRzY/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYZSBYKFEwDw==&rs=AOn4CLDLzYk5KuXvsG-1xS2cHIumWEbhog" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a Pitt football shirt stands with a child, both smiling, in front of a wall with memorabilia and text overlays.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, textured, wood, pattern, bright colors, analogous colors, two tone, portrait, candid, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.datocms-assets.com/101859/1780596563-hp_desktop.png?auto=format&fit=max&w=3840" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Multiple packets of Clear Protein beverage mix in various flavors displayed against a solid blue background.
+- Keywords: bright, studio, light on subject, bird eye view, corner shot, centered composition, solid, blue, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://ik.imagekit.io/ulatgyajw/wp-content/uploads/2026/05/home-hero-bg.png?tr=w-1200" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bronze panther statue roars in the foreground with a tall stone tower and green trees in the background under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, framed image, blurred, textured, bright colors, analogous colors, complementary colors, architectural, landscape, still-life, photorealism, historical, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://dam.upmc.com/-/media/upmc/homepage/committedlci_homepage.jpg?rev=ce790dbf5f9a4242a7df2071fab42d13&la=en&h=666&w=1200&hash=C4EE8F1FD9C67FA1F3CFFA334A6373C7" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of UPMC Presbyterian hospital complex with green lawns, trees, and surrounding city buildings under a blue sky.
+- Keywords: bright, natural, light on subject, panorama view, high angle photo, centered composition, textured, solid, bright colors, analogous colors, complementary colors, architectural, landscape, street, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://dam.upmc.com/-/media/upmc/services/orthopaedics/heroes-and-banners/desktop/services/sports-medicine/ortho-sports-medicine-desktop-banner.jpg?rev=e36de395dc024f8587f401930890e802" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman jogging in an autumn park with vibrant yellow trees in the background.
+- Keywords: natural, bright, light on subject, panorama view, rule of third, centered composition, blurred, textured, wood, autumnal colors, bright colors, complementary colors, action, candid, landscape, photorealism, staged, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, motion capture
+
+#### Image 7
+
+<img src="https://assets.huntingtonbank.com:443/api/public/content/f3585ec3-young-family-laughing.jpg?v=a3562cef&t=InPageMedia1440x810" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A happy family of four relaxes on a couch, with parents smiling at their two babies in a warm, natural-lit home setting.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, centered composition, blurred, textured, solid, pastel colors, analogous colors, monotone, candid, portrait, group, photorealism, vintage, illustration, shallow depth of field, isolated focal point, partly focused subject, asymmetry, low contrast, negative space
+
+#### Image 8
+
+<img src="https://www.education.pitt.edu/wp-content/uploads/2023/06/bg-aerial.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a cityscape with buildings and streets, rendered in a monochromatic blue tone.
+- Keywords: dark, colored, natural, bird eye view, high angle photo, panorama view, solid, textured, monotone, grayscale, architectural, landscape, historical, photorealism, graphic design, vintage, wide angle shot, fully focused subject, multiple focal points, low saturation, symmetric
+
+#### Image 9
+
+<img src="https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_500,c_limit/e4801281-2dc0-4f91-aba4-8e95f4021b43/nike-just-do-it.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle shot of a man in a white jersey with three others on a ledge under a clear blue sky.
+- Keywords: natural, hard, light on subject, low angle photo, altered perspective, worm eye view, solid, dark, gradient, two tone, complementary colors, high contrast, fashion, portrait, group, photorealism, vintage, staged, shallow depth of field, partly focused subject, multiple focal points, silhouette, negative space
+
+#### Image 10
+
+<img src="https://i.ytimg.com/vi/twH2Bo4Dsgc/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCsFMl7f79eJGVDcTtcgkSJ4apD9w" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a Pitt football shirt stands with a child, both smiling, in front of a wall with memorabilia and text overlays.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, textured, wood, pattern, bright colors, analogous colors, two tone, portrait, candid, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

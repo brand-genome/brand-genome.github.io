@@ -183,3 +183,87 @@ visual_term_image_urls: {}
 - Don't change our brand colours
 - Don't place on dark backgrounds unless you use a reversed variant
 - Don't place in a white box
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/hero-images/a/hero-advance-tickets-high-speed.jpg?extension=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-speed Javelin train in motion, featuring blue and yellow livery, captured in a low-angle outdoor shot with a blurred natural background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, corner shot, blurred, textured, two tone, bright colors, complementary colors, action, product, landscape, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/hero-images/b/better-journeys-landing-page-banner.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two colorful speech bubbles with playful text: 'Oh, that's Better' in pink and 'Heeey, that's Handy' in yellow, on a white background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, solid, transparent, bright colors, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/hero-images/m/hero-meet-the-manager.jpg?extension=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a pinstripe suit stands on a train platform beside a digital display showing Southern Highspeed train information.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, dark, complementary colors, bright colors, two tone, portrait, staged, fashion, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/hero-images/podcast/hero-carousel-podcasts-may.jpg?extension=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A happy brown and white dog with an open mouth on a sandy beach under a clear blue sky.
+- Keywords: natural, bright, light on subject, corner shot, rule of third, point of view shot, blurred, textured, solid, bright colors, two tone, analogous colors, candid, portrait, action, photorealism, incomplete art, asymmetry, shallow depth of field, fully focused subject, isolated focal point, negative space, high saturation
+
+#### Image 5
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/hero-images/local-escapes/hero-landing-beaches.jpg?extension=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic coastal scene with white cliffs, sandy beach, and calm blue ocean under a partly cloudy sky.
+- Keywords: natural, bright, soft, panorama view, high angle photo, rule of third, gradient, textured, aquatic colors, bright colors, analogous colors, landscape, sky, amateur, photorealism, wave pattern, incomplete art, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/hero-images/s/se_stickets_web_homepage_carousel_banner-2880x1152x2.png?extension=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solid dark blue background with no visible subjects or text, creating a minimalist and abstract visual.
+- Keywords: dark, centered composition, vertical composition, solid, monotone, abstract, graphic design, fully focused subject, isolated focal point, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/hero-images/e/hero-environment-forest.jpg?extension=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunlit forest with vibrant green trees and purple flowers on the ground, captured in a wide panoramic view.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, landscape, botanical, photorealism, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/hero-images/railcards/disabled-railcard.png?extension=webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a wheelchair in a well-lit arched corridor, with blurred pedestrians in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, autumnal colors, portrait, candid, street, photorealism, staged, illustration, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/hero-images/p/hero-popular-kent-landing.jpg?extension=webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a historic stone castle at sunrise, reflected in misty water under a soft blue sky.
+- Keywords: natural, soft, light on subject, panorama view, centered composition, low angle photo, gradient, textured, blurred, sunset colors, analogous colors, bright colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.southeasternrailway.co.uk/-/media/goahead/southeastern/images-in-rich-text/individual-web-pages/destinations/image-in-text-margate-map.jpg?h=2053&w=2880&la=en&hash=F433B3A2748123C4CA8067919ACE232F" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated map of Margate 2023 featuring landmarks, eateries, and playful icons with a dog mascot and beach scenery.
+- Keywords: bright, natural, soft, bird eye view, centered composition, high angle photo, gradient, textured, light, pastel colors, bright colors, aquatic colors, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space

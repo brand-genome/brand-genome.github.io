@@ -147,6 +147,90 @@ visual_term_image_urls: {}
 - White CMYK conversion: c0/m0/y0/k0 RGB conversion: r255/g255/b255 HTML: #FFFFFF Thread: Madeira Rayon 1001 Madeira Poly-neon 1801
 - Process Black CMYK conversion: c0/m0/y0/k100 RGB conversion: r0/g0/b0 HTML: #000000 Thread: Madeira Rayon 1000 Madeira Poly-neon 1800
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2026/5/22/KC2_0835.JPG?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female golfer in a white shirt and black shorts prepares to hit a golf ball on a sunny green course.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, action, sport, candid, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2026/5/20/KC2_4828.JPG?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female golfer in white attire mid-swing on a sunny golf course with a blurred green background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, vertical composition, blurred, textured, green, bright colors, analogous colors, monotone, action, sports, portrait, photorealism, staged, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2025/9/26/BATTLE_OF_THE_BLUFFS__Presentation___1_.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design promoting 'Battle of the Bluffs' with team logos, a trophy, and a blurred sports background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, complementary colors, two tone, action, staged, graphic design, typography, text heavy, shallow depth of field, gaussian blur, isolated focal point, high contrast, cut-out, symmetric
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2026/6/8/Keenan_DIII_Coach_of_the_Year.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling golfer in a purple shirt holds a flagstick on a green, with text announcing him as NCAA DIII Coach of the Year.
+- Keywords: natural, light on subject, soft, rule of third, centered composition, audience perspective, blurred, textured, green, bright colors, complementary colors, analogous colors, portrait, candid, staged, typography, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2026/5/13/HM2A7346.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tennis coach talks to a player on a bench during a practice session on a purple court with championship banners in the background.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, solid, dark, bright colors, complementary colors, analogous colors, candid, action, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2026/5/13/nek-19.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golfer in mid-swing on a sunny day, wearing a white cap and striped shirt, with a blurred green background.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, bright colors, analogous colors, sunset colors, action, candid, sports, photorealism, staged, illustration, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2026/5/15/IWLCA_ALL-region.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female lacrosse players in action on a field, wearing purple uniforms, with text overlay announcing All-Region honors.
+- Keywords: natural, light on subject, moderate, rule of third, centered composition, audience perspective, blurred, textured, green, bright colors, complementary colors, two tone, action, sports, candid, typography, graphic design, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, motion capture, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2026/5/13/nek-69.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golfer in mid-swing on a sunny day, with a golf cart in the background and trees blurred behind.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, blurred, textured, green, bright colors, analogous colors, pastel colors, action, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, motion capture
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2026/6/4/2026_baseball_all-region.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring two baseball players in pinstripe uniforms, highlighted as All-Region honorees with text overlays and team logos.
+- Keywords: bright, natural, light on subject, centered composition, altered perspective, vertical composition, textured, solid, light, two tone, monotone, bright colors, staged, portrait, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sewaneetigers.com/images/2026/6/10/Hall_of_Fame_Class_of_2026.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring the Sewanee Athletics Hall of Fame Class of 2026 on a textured purple background with white and black text.
+- Keywords: moderate, soft, colored, centered composition, vertical composition, framed image, textured, solid, dark, monotone, two tone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

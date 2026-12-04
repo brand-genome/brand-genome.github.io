@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://extension.campusvirtual.uva.es/pluginfile.php/1/theme_moove/logo/1783584345/UVA_cuadro_rojo.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White text 'uVa' centered on a solid magenta background, minimalist and typographic design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, monotone, two tone, bright colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.uva.es/_imagenes/fondoofertaeducativa2025.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young people chatting on a stone balcony with ornate railings, under bright natural light.
+- Keywords: natural, bright, light on subject, framed image, rule of third, high angle photo, solid, textured, dark, bright colors, analogous colors, two tone, candid, group, architectural, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, mid shot, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://extension.campusvirtual.uva.es/pluginfile.php/1/theme_moove/logo/1776841792/UVA_cuadro_rojo.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White text 'uVa' centered on a solid magenta background, minimalist and typographic design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, monotone, two tone, bright colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://campusvirtual.uva.es/pluginfile.php/1/theme_moove/logo/1776841916/UVA_cuadro_rojo.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold white 'uVa' text centered on a solid magenta background, creating a minimalist and graphic design aesthetic.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, monotone, two tone, bright colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://campusvirtual.uva.es/pluginfile.php/1/theme_moove/marketing1icon/1776841916/thumbnail_extension.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with text overlay, featuring a magenta and navy color block with partial text reading 'UVa Extensión Campus Virtual propios.'
+- Keywords: moderate, soft, light on subject, corner shot, centered composition, vertical composition, solid, dark, gradient, two tone, monotone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://consejosocial.uva.es/wp-content/uploads/2021/04/imagen-1-laboratorio.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab examines a sample under a microscope, with a map of Castilla y León overlaid on the image.
+- Keywords: light on subject, moderate, soft, point of view shot, rule of third, audience perspective, blurred, textured, transparent, two tone, aquatic colors, analogous colors, candid, portrait, amateur, graphic design, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, cut-out, asymmetry, low saturation
+
+#### Image 7
+
+<img src="https://consejosocial.uva.es/wp-content/uploads/2021/04/imagen-2-laboratorio.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab examines a sample under a microscope, overlaid with a green map of Castilla y León.
+- Keywords: moderate, light on subject, soft, point of view shot, rule of third, audience perspective, blurred, textured, light, pastel colors, analogous colors, two tone, candid, portrait, amateur, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, cut-out, low saturation, asymmetry
+
+#### Image 8
+
+<img src="https://consejosocial.uva.es/wp-content/uploads/2021/04/imagen-3-laboratorio.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab using a microscope, overlaid with a green map of Castile and León showing cities.
+- Keywords: moderate, light on subject, soft, point of view shot, centered composition, audience perspective, blurred, transparent, textured, aquatic colors, analogous colors, two tone, portrait, candid, staged, graphic design, text heavy, illustration, shallow depth of field, partly focused subject, bokeh effect, cut-out, asymmetry, low saturation
+
+#### Image 9
+
+<img src="https://consejosocial.uva.es/wp-content/uploads/2021/03/FACHADA-UNIVERSIDAD.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of a historic stone building with statues and flags, under a clear blue sky, with a cyclist passing by.
+- Keywords: bright, natural, light on subject, fish eye view, corner shot, altered perspective, solid, textured, monotone, bright colors, analogous colors, architectural, street, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 10
+
+<img src="https://extension.campusvirtual.uva.es/pluginfile.php/1/theme_moove/marketing1icon/1783584345/thumbnail_colegiados.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people collaborating at a table with art supplies, viewed from a high angle with a prominent UVa logo overlay.
+- Keywords: natural, soft, light on subject, high angle photo, rule of third, point of view shot, blurred, textured, light, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

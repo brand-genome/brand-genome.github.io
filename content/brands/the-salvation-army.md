@@ -80,6 +80,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://8hxvw8tw.media.zestyio.com/Buckinghams.jpg?width=424&height=319&crop=4:3,smart&quality=100" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of two individuals in uniform, smiling, against a solid light blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, two tone, analogous colors, portrait, group, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://8hxvw8tw.media.zestyio.com/Web-Banner-Image.jpg?width=1046&crop=16:9,smart" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a laughing child in a bathroom with tiled walls and a polka-dot shower curtain.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, pattern, solid, pastel colors, bright colors, analogous colors, candid, portrait, interior, photorealism, staged, illustration, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://8hxvw8tw.media.zestyio.com/Large-103.IMG_6487.jpg?width=1046&crop=16:9,smart" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red apron serves food in a commercial kitchen, viewed from a customer's perspective.
+- Keywords: bright, light on subject, soft, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, portrait, interior, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://8hxvw8tw.media.zestyio.com/usc-wst-major-daniel-hull.png?width=424&height=319&crop=4:3,smart&quality=100" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in uniform with glasses, set against a light gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://8hxvw8tw.media.zestyio.com/In-Colorado-High-Peak-Camp-helps-campers-of-all-abilities-thrive.jpeg?width=338&height=190&crop=16:9,smart&quality=100" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in helmets and harnesses take a selfie during a zipline adventure, with trees and a wooden platform in the background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, rule of third, blurred, textured, wood, bright colors, analogous colors, complementary colors, selfie, action, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.multivu.com/the-salvation-army/image/9393351-TSA-Buddy_Valastro-2026-Donut-Day-Q-A-1-cropped.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red graphic design promoting National Donut Day with The Salvation Army, featuring vintage black-and-white photos and bold text.
+- Keywords: bright, light on subject, natural, centered composition, corner shot, framed image, solid, transparent, bright colors, two tone, grayscale, portrait, historical, staged, graphic design, typography, vintage, fully focused subject, isolated focal point, multiple focal points, high contrast, cut-out, asymmetry
+
+#### Image 7
+
+<img src="https://8hxvw8tw.media.zestyio.com/Large-DonutDay.jpg?width=338&height=190&crop=16:9,smart&quality=100" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman wearing donut-shaped headbands eats a donut under a red banner with reversed text, captured in bright natural light.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, bright colors, analogous colors, complementary colors, candid, portrait, street, photorealism, text heavy, typography, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://i0.wp.com/salarmyeds.org/wp-content/uploads/2026/06/VOAD-2.png?fit=2048%2C1536&ssl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Salvation Army volunteer assists a visitor at a disaster relief event with informational materials and supplies.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, solid, blurred, light, bright colors, complementary colors, analogous colors, candid, amateur, still-life, text heavy, graphic design, photorealism, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://8hxvw8tw.media.zestyio.com/FAMILY-MEALS-FOLLOW-UP-NAT-PKG.00_01_17_02.Still008-copy.rygNGWP-Mx.jpg?width=338&height=190&crop=16:9,smart&quality=100" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People exchanging items near a Salvation Army truck, with a woman in red, two men, and a child in the foreground.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, textured, blurred, solid, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://8hxvw8tw.media.zestyio.com/FMOH-Hero-Slider.png?width=1046&crop=16:9,smart" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Salvation Army food truck serves meals to a group of people and children in a park setting with trees and playground in the background.
+- Keywords: natural, soft, moderate, audience perspective, rule of third, centered composition, textured, blurred, light, pastel colors, monotone, low saturation, candid, group, street, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

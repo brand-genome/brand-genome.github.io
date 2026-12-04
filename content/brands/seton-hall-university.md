@@ -318,6 +318,90 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/lkal9b5unnor/2fcMinj7nL07GXwuYUdPXJ/a4220d10ac05dbaeda86e8c57c72fa41/cold-subs.webp?w=440&q=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a layered sandwich with ham, cheese, lettuce, and tomatoes on a hoagie roll, isolated on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 2
+
+<img src="https://app-shu-edu.cdn.technolutions.net/www/images/Portal_Promos/visiting.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students walking and sitting on a college campus in autumn, with colorful foliage and flowers in the foreground.
+- Keywords: natural, bright, light on subject, panorama view, rule of third, audience perspective, textured, blurred, autumnal colors, bright colors, complementary colors, candid, group, landscape, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://beef.widen.net/content/azzn1gxoga/png/22_biwfd_home-biwfd.png?w=337&position=c&color=ffffff00&quality=80&retina=true&u=wysyqo&use=v1vv1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red rectangular banner with white text reading 'BEEFITSWHATSFORDINNER.COM' in bold, capitalized letters.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, monotone, two tone, bright colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/shupirates.com/images/logos/Husky_.png?width=120&height=120" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a husky dog's head in navy blue and white, with a red tongue, set against a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, frontal view, solid, transparent, light, two tone, monotone, high contrast, graphic design, illustration, abstract, cartoon, fully focused subject, close up shot, isolated focal point, symmetric, cut-out
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/f8m3KXliVFk/hqdefault.jpg?sqp=-oaymwFFCPYBEIoBSFryq4qpAzcIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGBMgRyh_MA-4AvMY&rs=AOn4CLCnojdo7lQHNcIAKTJrGUCD8FCAFg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style grayscale portrait of a man in a neutral expression, framed with soft lighting and a textured background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, textured, solid, dark, grayscale, monotone, two tone, portrait, historical, amateur, vintage, photorealism, incomplete art, fully focused subject, close up shot, isolated focal point, low saturation, low contrast, vignette
+
+#### Image 6
+
+<img src="https://i.ytimg.com/vi/f8m3KXliVFk/hqdefault.jpg?sqp=-oaymwFBCPYBEIoBSFryq4qpAzMIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGBMgRyh_MA8=&rs=AOn4CLADkb0l6yMDtRtwKPRMIPDAO3Y6Qg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black-and-white portrait of a smiling woman with text overlay identifying her as a Jersey City native and Saint Aloysius grad who came to Simon 1981.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, light, blurred, grayscale, monotone, portrait, historical, staged, vintage, text heavy, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, low saturation, symmetric
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/lkal9b5unnor/7BqyhXgqm0apKcyWEU0pG4/a7390abc108e722a8eafcadc8677d370/hot-subs.webp?w=440&q=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a Philly cheesesteak sandwich on a white background, showcasing meat, cheese, and peppers.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, analogous colors, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 8
+
+<img src="https://i.ytimg.com/vi/T2J69bgr_Ko/hqdefault.jpg?sqp=-oaymwFFCPYBEIoBSFryq4qpAzcIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGD4gUChyMA-4AvMY&rs=AOn4CLA3DYJQfJ5Crc31tWGLKvbAgrLVaw" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style grayscale portrait of a man in a neutral expression, framed with soft lighting and a textured background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, textured, solid, dark, grayscale, monotone, two tone, portrait, historical, amateur, vintage, photorealism, incomplete art, fully focused subject, close up shot, isolated focal point, low saturation, low contrast, vignette
+
+#### Image 9
+
+<img src="https://i.ytimg.com/vi/T2J69bgr_Ko/hqdefault.jpg?sqp=-oaymwFBCPYBEIoBSFryq4qpAzMIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGD4gUChyMA8=&rs=AOn4CLANc0Mp_8sOm8IY-dYfraeYvZ3ykg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black-and-white portrait of a smiling woman with text overlay identifying her as a Jersey City native and Saint Aloysius grad who came to Simon 1981.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, light, blurred, grayscale, monotone, portrait, historical, staged, vintage, text heavy, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, low saturation, symmetric
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/lkal9b5unnor/70az4LvJEcuFFPT6TqY75D/30c20e03159a14d4a71460ca8b86c3ea/catering.webp?w=440&q=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of Jersey Mike's Subs with sandwiches and a branded box of drinks on a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, corner shot, solid, transparent, light, bright colors, two tone, analogous colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
 ## Additional Properties
 
 | Property | Value |

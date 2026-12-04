@@ -245,3 +245,87 @@ visual_term_image_urls: {}
 - Offset Print Use EPS JPG PNG Adobe InDesign • • Adobe Illustrator • QuarkXPress • •
 - Desktop/Printer Use EPS JPG PNG Microsoft Publisher • • • Microsoft Word • • Microsoft PowerPoint • • Microsoft Excel • •
 - Web/On-line Use EPS JPG PNG Adobe Dreamweaver • • Other Program • •
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d329ms1y997xa5.cloudfront.net/accounts/175012/profiles/171189/Afida_1_.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long dark hair, wearing a white jacket and blue top, against a dark solid background in a studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, two tone, bright colors, complementary colors, portrait, staged, beauty, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://alumni.singaporetech.edu.sg/wp-content/uploads/2025/09/017022ndMay-MeetYourMatch_DSD1566.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses and a beard listens intently during a conversation at a casual meeting or event.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, pastel colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high saturation, bokeh effect
+
+#### Image 3
+
+<img src="https://d329ms1y997xa5.cloudfront.net/accounts/175011/profiles/171188/Kitty_150_1_.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling woman with short black hair, wearing a dark top, against a plain light background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, low saturation, portrait, staged, amateur, photorealism, incomplete art, graphic design, fully focused subject, close up shot, shallow depth of field, neutral density filter, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://alumni.singaporetech.edu.sg/wp-content/uploads/2025/11/design-futures-mob.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals collaborate on a brainstorming session using colorful sticky notes on a glass board in a bright office.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, point of view shot, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://d329ms1y997xa5.cloudfront.net/accounts/70492/profiles/59875/kimmy_s.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a woman with dark hair, wearing a black top, against a neutral gray background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, grayscale, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://alumni.singaporetech.edu.sg/wp-content/uploads/2025/11/design-futures-1500x650-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals collaborate in an office, using colorful sticky notes on a glass wall for brainstorming.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, framed image, blurred, transparent, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://d329ms1y997xa5.cloudfront.net/accounts/212149/profiles/210297/A102582_Wong_Shu_Min_blue.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with black hair and teal highlights, wearing a black blazer over a white top against a light gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, analogous colors, aquatic colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://d329ms1y997xa5.cloudfront.net/accounts/211609/profiles/209735/sarah_150_192px.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with shoulder-length hair, wearing a black top and a pendant, against a dark solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, portrait, staged, beauty, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://d329ms1y997xa5.cloudfront.net/accounts/111002/profiles/102594/SIT_Library_Round.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular logo for SIT Library with red border, text, and website URL on a light background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, light, transparent, two tone, bright colors, analogous colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://d329ms1y997xa5.cloudfront.net/sites/3925/banner_bs5/SITLibraryLong.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo of Singapore Institute of Technology with black and red design on a white background.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, grayscale, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric

@@ -73,6 +73,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/hbPUxMz1lmg/oar2.jpg?sqp=-oaymwEsCJUDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC9xg=&rs=AOn4CLDy7IWWppFuDFHGaQDGMI21M4XzBA&usqp=CCk" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes in black uniforms embrace on a grass field at night during a sports event.
+- Keywords: light on subject, moderate, dark, vertical composition, centered composition, low angle photo, blurred, textured, monotone, two tone, action, candid, sports, photorealism, live stage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 2
+
+<img src="https://www.modelousa.com/cdn/shop/files/img-wrap.png?v=1756633545&width=300" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a Modelo Especial beer bottle with a clear, bright background and visible condensation.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, analogous colors, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 3
+
+<img src="https://i.ytimg.com/vi/hbPUxMz1lmg/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBGwhyrD3fqI6VJk5wKjY9Z0hTTYg&usqp=CCk" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes in black uniforms embrace on a grass field at night during a sports event.
+- Keywords: light on subject, moderate, dark, vertical composition, centered composition, audience perspective, blurred, solid, monotone, two tone, action, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, negative space
+
+#### Image 4
+
+<img src="https://i.ytimg.com/vi/8tOrF56qLNs/oar2.jpg?sqp=-oaymwEsCJUDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC9xg=&rs=AOn4CLB5hocdtKKohJGGDeisbd2jBh51mw&usqp=CCk" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes in black uniforms embrace on a grass field at night during a sports event.
+- Keywords: light on subject, moderate, dark, vertical composition, centered composition, low angle photo, blurred, textured, monotone, two tone, action, candid, sports, photorealism, live stage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 5
+
+<img src="https://www.modelousa.com/cdn/shop/files/beer.png?v=1757020891&width=300" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Modelo Negra beer bottle with a dark background, showcasing its label and condensation.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, high angle photo, solid, transparent, dark, two tone, analogous colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 6
+
+<img src="https://i.ytimg.com/vi/8tOrF56qLNs/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCq1dFl2jbYaVrBx0Fbr_FvJxWy-g&usqp=CCk" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes in black uniforms embrace on a grass field at night during a sports event.
+- Keywords: light on subject, moderate, dark, vertical composition, centered composition, audience perspective, blurred, solid, monotone, two tone, action, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, negative space
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi/bF3mR3eWho4/oar2.jpg?sqp=-oaymwEsCJUDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC9xg=&rs=AOn4CLBEfAn4DbFwAp7ALbM3iuiHd97kuQ&usqp=CCk" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes in black uniforms embrace on a grass field at night during a sports event.
+- Keywords: light on subject, moderate, dark, vertical composition, centered composition, low angle photo, blurred, textured, monotone, two tone, action, candid, sports, photorealism, live stage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://www.modelousa.com/cdn/shop/files/especial_3.png?v=1764839435&width=300" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chilled bottle of Modelo Oro light beer with condensation, shown against a clean white background in a studio product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, bright colors, analogous colors, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://i.ytimg.com/vi/bF3mR3eWho4/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCnXFlfEkq205urKw0N2nbaR00waw&usqp=CCk" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes in black uniforms embrace on a grass field at night during a sports event.
+- Keywords: light on subject, moderate, dark, vertical composition, centered composition, audience perspective, blurred, solid, monotone, two tone, action, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, negative space
+
+#### Image 10
+
+<img src="https://i.ytimg.com/vi/7dREy0BBxk0/oar2.jpg?sqp=-oaymwEsCMAEENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC9xg=&rs=AOn4CLBLJNKOevF_VOcHNzM0F1Sh9F3uSw&usqp=CCk" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes in black uniforms embrace on a grass field at night during a sports event.
+- Keywords: light on subject, moderate, dark, vertical composition, centered composition, low angle photo, blurred, textured, monotone, two tone, action, candid, sports, photorealism, live stage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

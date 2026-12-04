@@ -80,6 +80,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://samsic.com/sites/default/files/banner-image/news/rep-tcheque.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The national flag of the Czech Republic featuring a blue triangle on the hoist side and horizontal white and red stripes.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, corner shot, solid, light, bright colors, complementary colors, two tone, abstract, still-life, graphic design, typography, illustration, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://samsic.com/sites/default/files/banner-image/editoral-page/Canada.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The Canadian flag featuring a red maple leaf centered on a white square, flanked by two red vertical bars.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, symmetric, solid, transparent, two tone, bright colors, complementary colors, still-life, graphic design, abstract, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 3
+
+<img src="https://samsic.com/sites/default/files/banner-image/news/slovenie.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The national flag of Slovenia featuring three horizontal stripes of white, blue, and red with the national coat of arms in the upper left corner.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, two tone, graphic design, still-life, abstract, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://samsic.com/sites/default/files/banner-image/news/irlande.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertically striped flag with green, white, and orange panels in equal proportions, displayed flat and centered.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, symmetric, solid, light, bright colors, analogous colors, two tone, abstract, still-life, graphic design, typography, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space
+
+#### Image 5
+
+<img src="https://samsic.com/sites/default/files/banner-image/news/rep-dominicaine.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The national flag of the Dominican Republic with a central coat of arms on a cross of white over blue and red quadrants.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, symmetric, solid, light, bright colors, complementary colors, two tone, still-life, graphic design, historical, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 6
+
+<img src="https://samsic.com/sites/default/files/banner-image/news/hongrie.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertically striped flag with red, white, and green bands in equal proportions, displayed flat and centered.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, light, bright colors, analogous colors, two tone, abstract, still-life, graphic design, typography, illustration, fully focused subject, wide angle shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://samsic.com/sites/default/files/banner-image/news/slovaquie.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The national flag of Slovakia featuring horizontal blue and red stripes with a red shield bearing a white cross over blue mountains.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, two tone, still-life, graphic design, abstract, typography, illustration, fully focused subject, isolated focal point, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://samsic.com/sites/default/files/banner-image/editoral-page/Maroc.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red flag with a centered green five-pointed star, symbolizing Morocco.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, solid, dark, light, two tone, monotone, high contrast, abstract, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space
+
+#### Image 9
+
+<img src="https://samsic.com/sites/default/files/banner-image/news/croatie.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The national flag of Croatia featuring red, white, and blue horizontal stripes with a central coat of arms.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, solid, pattern, bright colors, complementary colors, two tone, still-life, graphic design, historical, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, high saturation
+
+#### Image 10
+
+<img src="https://samsic.com/sites/default/files/banner-image/news/suisse.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red square flag with a white cross centered in the middle, representing the national flag of Switzerland.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, symmetric, solid, light, two tone, bright colors, high contrast, still-life, graphic design, abstract, typography, fully focused subject, isolated focal point, wide angle shot, negative space
+
 ## Additional Properties
 
 | Property | Value |

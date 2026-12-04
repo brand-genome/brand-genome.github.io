@@ -75,6 +75,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2026/4/27/Forte_of_Boston_Sr_FP_2026_Nations__Cup_929.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A synchronized skating team performs on ice in matching gray and black costumes, captured mid-movement in a well-lit arena.
+- Keywords: bright, light on subject, soft, low angle photo, centered composition, rule of third, blurred, dark, solid, monotone, two tone, grayscale, action, group, live stage, photorealism, symmetric, motion capture, wide angle shot, fully focused subject, multiple focal points, high contrast
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2026/4/11/GettyImages-2270329816.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Synchronized skaters perform lifts on ice during a world championship event, with audience and banners in the background.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, rule of third, pattern, solid, textured, pastel colors, two tone, bright colors, action, group, live stage, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2025/12/2/08_06_2019_LEARN_TO_SKATE0366.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person tying the laces of white ice skates with bright pink blades, captured in a close-up, candid moment.
+- Keywords: moderate, soft, light on subject, low angle photo, point of view shot, centered composition, blurred, textured, dark, bright colors, pastel colors, complementary colors, candid, action, amateur, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2026/6/3/National_Showcase.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of costumed skaters poses with medals at the National Showcase in Rochester, Michigan, 2025.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, textured, dark, bright colors, autumnal colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2025/4/7/Adult-Champs-2025-138458-Z91_2437crop.JPG?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male and female figure skater perform a synchronized pose on an ice rink, dressed in elegant costumes, with the man in white and the woman in green.
+- Keywords: bright, light on subject, soft, rule of third, centered composition, audience perspective, textured, solid, light, bright colors, analogous colors, complementary colors, action, staged, sports, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2025/12/2/NSDS-Final-2024-737543-Z92_2874crop.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female figure skater in a black lace dress with a pink flower performs on ice, captured mid-motion during a competition.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, textured, solid, light, monotone, two tone, pastel colors, action, sports, staged, photorealism, live stage, fully focused subject, isolated focal point, mid shot, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2026/5/4/alexa_and_Braxton.jpg?width=300&height=168&mode=crop&anchor=topcenter" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a smiling baby in a colorful hat on an indoor ice rink, both looking at the camera.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, transparent, textured, pastel colors, bright colors, complementary colors, portrait, candid, amateur, photorealism, staged, illustration, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2026/4/13/Boston_trophy_fYJhZ.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of figure skaters in colorful costumes pose with a trophy on ice, with a Boston University banner in front.
+- Keywords: bright, light on subject, soft, centered composition, low angle photo, audience perspective, blurred, textured, dark, bright colors, pastel colors, complementary colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2026/4/10/GettyImages-2270151363_AxfoJ.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A synchronized skating team performs in blue costumes on ice during the World Championships in Salzburg.
+- Keywords: bright, light on subject, studio, bird eye view, centered composition, high angle photo, textured, solid, bright colors, analogous colors, aquatic colors, action, group, live stage, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usafs.sidearmsports.com/images/2026/6/12/IMG_2675_TnUGH.jpeg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a striped suit stands smiling in front of a blue backdrop with large white text reading 'ISU CONGRESS TENERIFE 2016'.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, two tone, complementary colors, monotone, portrait, staged, professional, typography, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

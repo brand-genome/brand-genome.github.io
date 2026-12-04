@@ -104,6 +104,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img.youtube.com/vi/JqPcyTQNj-o/0.jpg?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two stylized characters in a dramatic pose with bold text overlay, set against a dark, textured background with vibrant colors.
+- Keywords: colored, moderate, light on subject, centered composition, rule of third, framed image, textured, blurred, dark, bright colors, complementary colors, analogous colors, staged, portrait, graphic design, typography, text heavy, mid shot, fully focused subject, multiple focal points, high saturation, high contrast, pixelated image
+
+#### Image 2
+
+<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1778778231" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant illustrated scene of five people walking in a colorful coastal town with the word 'Paralives' in the sky.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, centered composition, gradient, textured, bright colors, complementary colors, analogous colors, group, landscape, staged, illustration, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1767883716" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fantasy warrior with wings stands before a fiery backdrop, with the game title 'Path of Exile: Return of the Ancients' prominently displayed.
+- Keywords: light on subject, hard, colored, low angle photo, centered composition, framed image, textured, dark, blurred, sunset colors, autumnal colors, high saturation, illustration, staged, action, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, artificial shadow, symmetric
+
+#### Image 4
+
+<img src="https://img.youtube.com/vi/VyW-QCEEph8/0.jpg?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, photorealistic architectural rendering of a multi-story house with balconies, stairs, and potted plants under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, eye level, audience perspective, transparent, textured, bright colors, complementary colors, analogous colors, architectural, interior, still-life, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header_2x.jpg?t=1781045588" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red sports car and blue SUV race on a winding road with Mount Fuji and cherry blossoms in the background, promoting Forza Horizon 6.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, altered perspective, textured, blurred, gradient, bright colors, two tone, complementary colors, action, product, staged, illustration, graphic design, typography, fully focused subject, motion blur, multiple focal points, high contrast, motion capture, asymmetry
+
+#### Image 6
+
+<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1540210/header.jpg?t=1780946081" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, atmospheric first-person view of a post-apocalyptic underground setting with a weapon in hand and bold text overlay.
+- Keywords: dark, colored, light on subject, point of view shot, low angle photo, centered composition, textured, blurred, monotone, two tone, action, staged, product, typography, graphic design, text heavy, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39210/header_2x.jpg?t=1777372469" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Soldiers in snow battle near a steam train under a dark blue sky with bold 'FROSTRAIL' text overlay.
+- Keywords: dark, natural, light on subject, low angle photo, rule of third, centered composition, textured, gradient, monotone, two tone, aquatic colors, action, historical, staged, illustration, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, silhouette
+
+#### Image 8
+
+<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552430/header.jpg?t=1779418330" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fantasy landscape with a floating structure, characters on a cliff, and the title 'Echoes of Aincrad' in golden text against a bright sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, altered perspective, gradient, blurred, bright colors, sunset colors, analogous colors, landscape, sky, illustration, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1781583348" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, mystical landscape with a glowing golden ring and the title 'ELDEN RING' above, set against stormy skies and mountains.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, high angle photo, textured, blurred, monotone, two tone, landscape, abstract, staged, illustration, typography, graphic design, fully focused subject, isolated focal point, bright focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1775753930" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A warrior in red armor wields heavy weapons in a dark, gothic setting with glowing red lighting and the title 'Arms of God' in ornate text.
+- Keywords: colored, light on subject, hard, centered composition, low angle photo, vertical composition, textured, dark, gradient, monotone, sunset colors, analogous colors, staged, action, illustration, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, artificial shadow
+
 ## Additional Properties
 
 | Property | Value |

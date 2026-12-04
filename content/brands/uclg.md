@@ -76,6 +76,66 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://uclg-learning.org/wp-content/uploads/2021/02/LocalizingSDGs4.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a sign for Sustainable Cities and Communities in front of a large banner promoting local action for global development.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, gradient, textured, bright colors, complementary colors, analogous colors, staged, portrait, product, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://uclg-learning.org/wp-content/uploads/2020/12/retreat-2019-b.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional retreat session with a speaker presenting to an audience in a conference room with banners and digital displays.
+- Keywords: bright, light on subject, soft, audience perspective, rule of third, centered composition, wood, textured, solid, bright colors, analogous colors, complementary colors, candid, group, live stage, text heavy, graphic design, typography, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://uclg-learning.org/wp-content/uploads/2021/01/about-us-2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful circular diagram illustrating strategic partnerships with labeled segments in red, green, yellow, and orange.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, light, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://uclg-learning.org/wp-content/uploads/2021/02/48301810757_055e473d19_o.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals pose with documents at a LOCAL 2030 event, showcasing SDG-related materials in a well-lit indoor setting.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, textured, bright colors, complementary colors, analogous colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://uclg-learning.org/wp-content/uploads/2021/04/LearningForum.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated infographic showing collaboration, technology, and learning with icons, people, and digital elements.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, transparent, solid, light, bright colors, two tone, complementary colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://uclg-learning.org/wp-content/uploads/2021/02/LocalizingSDGs3.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people holding SDG goal signs in front of a colorful backdrop promoting sustainable development and urban agenda.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, gradient, textured, bright colors, complementary colors, analogous colors, group, staged, portrait, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://uclg-learning.org/wp-content/uploads/2021/04/PeerLearning.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated cityscape with buildings, people, and connectivity icons, depicting urban life and technology.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, rule of third, transparent, solid, bright colors, two tone, complementary colors, architectural, illustration, abstract, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

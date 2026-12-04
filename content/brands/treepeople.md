@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://shop.treepeople.org/cdn/shop/files/width_1200_10835900-11b0-4552-b2b8-074eccedaebf.png?v=1763107330&width=1500" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four smiling people in nature-themed apparel laugh together outdoors at a picnic area with wooden tables and trees.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, wood, blurred, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://shop.treepeople.org/cdn/shop/files/49580703583_6503d6a117_k.jpg?v=1768245141&width=2048" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Volunteers in orange vests work together to plant a tree in a suburban neighborhood, digging soil with tools and smiling.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, audience perspective, blurred, textured, light, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, multiple focal points, partly focused subject, asymmetry, high saturation, negative space
+
+#### Image 3
+
+<img src="https://shop.treepeople.org/cdn/shop/files/Father_s_Day_Tree_Ded.png?v=1767830166&width=1000" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a large tree and a small sapling with 'Happy Father's Day' text against a blue sky background.
+- Keywords: bright, natural, light on subject, vertical composition, centered composition, low angle photo, gradient, solid, bright colors, complementary colors, analogous colors, botanical, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://shop.treepeople.org/cdn/shop/files/columbia-booney-hat-collegiate-navy-back-69d3f84605015.png?v=1775672139&width=1946" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A navy blue wide-brimmed hat with a black band, photographed against a plain white background in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, analogous colors, product, fashion, still-life, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 5
+
+<img src="https://shop.treepeople.org/cdn/shop/files/Vintage_Corduroy_Hat.png?v=1769108166&width=1080" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing a brown 'Free People' cap and a leaf-patterned shirt, outdoors in natural light, hand on head, with a blurred background.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, point of view shot, blurred, textured, light, autumnal colors, analogous colors, portrait, candid, fashion, photorealism, vintage, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://shop.treepeople.org/cdn/shop/files/8.5x11_OUT_Calendar.png?v=1766443326&width=1080" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 2026 SoCal Seasonal Plants calendar by TreePeople, featuring colorful botanical illustrations on a dark blue background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, background as frame, bright colors, complementary colors, analogous colors, botanical, product, still-life, illustration, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://shop.treepeople.org/cdn/shop/files/kiss-cut-sticker-sheet-white-front-65e24bd2f0923.png?v=1709329370&width=2000" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six circular eco-themed stickers featuring trees and Earth on a teal background, promoting environmental awareness.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, light, bright colors, analogous colors, pastel colors, product, still-life, graphic design, illustration, typography, fully focused subject, close up shot, isolated focal point, symmetric, high saturation, negative space
+
+#### Image 8
+
+<img src="https://shop.treepeople.org/cdn/shop/files/enhanced-matte-paper-poster-_in_-24x36-front-65b82d877bace.png?v=1706569101&width=1000" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated poster of Southern California native plants with colorful botanical drawings and labeled text below.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, framed image, solid, light, transparent, bright colors, pastel colors, complementary colors, botanical, still-life, product, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://shop.treepeople.org/cdn/shop/files/PINK_Radiant_TreePeople_Baby_One_Piece.png?v=1766184896&width=1080" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pink baby onesie with a colorful 'TreePeople' graphic, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, bird eye view, solid, light, transparent, pastel colors, bright colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, high saturation
+
+#### Image 10
+
+<img src="https://shop.treepeople.org/cdn/shop/files/trees_hoodie_7f8aa792-39fb-4162-a764-8882bf00e98f.png?v=1765230608&width=1000" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two black hoodies with botanical and text designs displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, two tone, product, fashion, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

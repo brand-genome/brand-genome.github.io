@@ -348,6 +348,90 @@ visual_term_image_urls: {}
 - The Cartographic Section provides custom maps and illustrations, primarily to support departmental research using a variety of cartographic, GIS and illustration software. Graduate students also benefit from this resource through annual seminars and personal consultations with the staff on such subjects as cartographic methodologies, design issues, computer file formats, and mapping software.
 - Cartographic Specialist: Karen Van Kerkoerle Social Science Centre, Rm. 2217 519.661.2111, ext. 82878
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/6/1/2026_Season_of_Celebration_M_AOTY.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two athletes in purple uniforms, one holding a pole vault pole, the other running with a football on a field.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, textured, solid, bright colors, analogous colors, two tone, action, portrait, sports, photorealism, staged, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/4/17/2026_Season_of_Celebration_Ringette_MVP.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black dress holds an award in front of a branded Mustangs backdrop with logos and Under Armour symbols.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, dark, solid, monotone, two tone, complementary colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/6/15/2026_Season_of_Celebration__PB_Profile_-_Kieran_Stone.jpg?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man holds a purple blanket with a white 'W' in front of a branded backdrop, alongside a graphic profile for Kieran Stone, 2026.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, framed image, pattern, dark, solid, two tone, analogous colors, bright colors, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, cut-out
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/6/10/2026_Season_of_Celebration_Lukas_Geske.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit holds a trophy in front of a branded backdrop with Mustangs and Under Armour logos.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, framed image, pattern, dark, solid, two tone, monotone, analogous colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/4/8/Coutts_Jones.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue dress holds a large trophy in front of a branded backdrop with Mustangs and Under Armour logos.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, audience perspective, pattern, dark, solid, complementary colors, bright colors, two tone, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/4/8/Clarke_AOY.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a maroon dress holds a trophy at a Mustangs awards event, standing before a branded backdrop with logos.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, audience perspective, pattern, dark, solid, analogous colors, bright colors, two tone, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/3/14/MVB_at_2026_U_SPORTS_vs_Trinity_Western.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A men's volleyball team huddles with coaches on the court during a game, wearing white and blue uniforms.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, high angle photo, blurred, textured, wood, bright colors, complementary colors, two tone, group, candid, action, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/5/14/2026_Season_of_Celebration_XC_MVPs.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in formal attire hold awards in front of a branded backdrop featuring logos and text.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, framed image, pattern, dark, solid, monotone, two tone, complementary colors, portrait, staged, group, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/5/15/2026_Season_of_Celebration_Football_MVP.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands behind a trophy with a football, in front of a branded backdrop featuring Mustangs and Under Armour logos.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, framed image, pattern, dark, solid, monotone, two tone, complementary colors, portrait, staged, still-life, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/westernmustangs.ca/images/2026/5/20/2026_Season_of_Celebration_Badminton_MVPs.png?width=300&height=168&mode=crop&anchor=topcenter&quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in formal attire hold awards in front of a branded backdrop featuring Mustangs and Under Armour logos.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, pattern, dark, solid, two tone, complementary colors, monotone, portrait, staged, group, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, symmetric, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

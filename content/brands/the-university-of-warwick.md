@@ -69,6 +69,90 @@ visual_term_image_urls: {}
 - [https://warwick.ac.uk](https://warwick.ac.uk)
 - [http://www.warwick.ac.uk](http://www.warwick.ac.uk)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://warwick.ac.uk/accommodation/accommodation_homepage_prospective_students_image.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people walking along a path lined with blooming pink trees and yellow flowers beside a white building.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, textured, solid, bright, bright colors, complementary colors, analogous colors, candid, group, architectural, photorealism, vintage, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, vanishing point
+
+#### Image 2
+
+<img src="https://warwick.ac.uk/study/undergraduate/visits/schools/events/students_sitting_on_grass_slideshow.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young adults sit on grass in a park, using laptops, smiling and interacting in a natural, sunny outdoor setting.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, staged, illustration, shallow depth of field, multiple focal points, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://warwick.ac.uk/events/kathryn_thompson-june-qr-code-on-day.png?maxWidth=194&maxHeight=196" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white QR code with a grid pattern, featuring three large squares in corners and a centered design.
+- Keywords: bright, light on subject, high contrast, centered composition, vertical composition, symmetric, solid, pattern, dark, grayscale, monotone, two tone, abstract, product, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, pixelated image
+
+#### Image 4
+
+<img src="https://warwick.ac.uk/study/outreach/whatweoffer/hp-contents/programmes_page.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of formally dressed young adults posing together on outdoor steps in front of a modern building.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, panorama view, textured, solid, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://warwick.ac.uk/study/postgraduate/website_640x360.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young couple shares a moment outdoors, smiling while looking at a phone, with one holding a coffee cup against a textured wall.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, solid, textured, blurred, autumnal colors, analogous colors, bright colors, candid, portrait, street, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://data.shorthand.com/286lVxTPUn/collections/PQz76GuBQi/wu_spotlight_sustainability-thumbnail.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A surreal collage blending nature, sustainable architecture, and people, symbolizing harmony between humanity and the environment.
+- Keywords: bright, natural, light on subject, centered composition, altered perspective, framed image, textured, blurred, bright colors, complementary colors, analogous colors, abstract, landscape, group, graphic design, illustration, vintage, multiple focal points, partly focused subject, wide angle shot, high saturation, asymmetry, cut-out
+
+#### Image 7
+
+<img src="https://warwick.ac.uk/about/strategy/connect/stem/stem-science-engineering1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, photorealistic rendering of a modern campus plaza with people walking, greenery, and red and white buildings under a clear blue sky.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, architectural, candid, street, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 8
+
+<img src="https://warwick.ac.uk/study/international/meetus/hp-contents/hp-slide1-min.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person walks through a stairwell with a colorful star map mural and directional text on the walls.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, horizontal composition, pattern, textured, light, bright colors, pastel colors, aquatic colors, architectural, interior, candid, typography, graphic design, text heavy, motion blur, partly focused subject, multiple focal points, long exposure, motion capture, negative space
+
+#### Image 9
+
+<img src="https://warwick.ac.uk/static_site/fac/sci/med/location-wms.png?maxWidth=&maxHeight=" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist map of the UK with a blue location pin centered on England, set against a light gray background.
+- Keywords: moderate, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, low contrast
+
+#### Image 10
+
+<img src="https://warwick.ac.uk/services/ris/hp-contents/capture.jpg?maxWidth=&maxHeight=" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple graphic with white text announcing 92% of research is world-leading or internationally excellent in REF 2021.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, framed image, solid, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

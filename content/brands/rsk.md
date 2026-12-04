@@ -167,3 +167,55 @@ visual_term_image_urls: {}
 - Do Not Use as an "E"
 - When using the one-color logo on dark EC color backgrounds, please use the white version of the logo.
 - only use Fleet logo sized for email signatures
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://b3998174.smushcdn.com/3998174/wp-content/uploads/2024/07/steve-abbott-e1741599140600-500x500.jpg?lossy=2&strip=1&webp=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a suit and red tie against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, gradient, light, two tone, complementary colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://b3998174.smushcdn.com/3998174/wp-content/uploads/2025/02/view-of-earth-from-space-scaled-1920x700.jpg?lossy=2&strip=1&webp=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stunning view of Earth from space, showcasing the planet's curvature, clouds, and city lights against a starry background.
+- Keywords: natural, bright, light on subject, bird eye view, panorama view, high angle photo, dark, gradient, textured, aquatic colors, complementary colors, bright colors, landscape, sky, abstract, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://b3998174.smushcdn.com/3998174/wp-content/uploads/2024/07/ben-marshall-500x500.jpg?lossy=2&strip=1&webp=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a blue blazer and white shirt against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, gradient, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://b3998174.smushcdn.com/3998174/wp-content/uploads/2024/07/dr-david-crofts-1-scaled-500x500.jpg?lossy=2&strip=1&webp=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses and a beard, wearing a blue shirt and dark jacket, against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://b3998174.smushcdn.com/3998174/wp-content/uploads/2024/07/warren-percival-500x500.jpg?lossy=2&strip=1&webp=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a bald man with a beard, wearing a blue suit and purple tie, smiling against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://b2508391.smushcdn.com/2508391/wp-content/uploads/2025/02/n-able-group-primary.png?lossy=2&strip=1&webp=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, professional logo for N-Able Group featuring a stylized 'N' icon and blue text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, aquatic colors, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast

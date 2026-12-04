@@ -158,6 +158,90 @@ visual_term_image_urls: {}
 - The image features a clean, minimalist design with a white background. At the top, centered and spaced evenly, the words 'Brand Guidelines' are displayed in a light green, sans-serif font with a moderate size, possibly around 20-25 pixels. Below this, prominently centered and occupying a significant portion of the image, is the word 'About' in a large, bold, dark blue, sans-serif font, likely around 50-60 pixels in size. The layout emphasizes clarity and professionalism, with the contrasting colors drawing attention to the main focus—the 'About' section—while the 'Brand Guidelines' text provides context at the top. The entire composition is symmetrical, balanced, and designed to be easily readable and visually appealing.
 - This brand identity was design to be: • Simple, and impactful • Fun, and clean
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://kidsupfrontvancouver.com/wp-content/uploads/revslider/main/slider_1_1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two elderly men embracing warmly against a soft green background, conveying affection and connection.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, blurred, light, pastel colors, analogous colors, bright colors, portrait, candid, staged, photorealism, graphic design, illustration, close up shot, fully focused subject, shallow depth of field, negative space, high saturation, asymmetry
+
+#### Image 2
+
+<img src="https://kidsupfrontatlantic.com/wp-content/uploads/2019/04/Header_1.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of cheering fans at a stadium with confetti, overlaid with bold text promoting 'Kids up front' and 'More than a ticket!'
+- Keywords: dark, colored, light on subject, audience perspective, point of view shot, low angle photo, blurred, textured, monotone, two tone, aquatic colors, live stage, action, candid, typography, graphic design, text heavy, shallow depth of field, bokeh effect, unfocused subject, silhouette, high contrast, negative space
+
+#### Image 3
+
+<img src="https://kidsupfrontvancouver.com/wp-content/uploads/slider/cache/09fa176b07375dc056f741bc89ed3343/Screenshot-2023-10-03-152930.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a stadium with children on the field and a large screen displaying 'Kids up front' above.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, pattern, bright colors, analogous colors, two tone, candid, architectural, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://kidsupfrontvancouver.com/wp-content/uploads/2020/11/Revolution-Slider-Banner.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gradient background with white and orange text promoting a text-to-donate campaign for Kids Up Front Vancouver.
+- Keywords: dark, vignette, soft, centered composition, vertical composition, audience perspective, gradient, solid, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 5
+
+<img src="https://kidsupfrontvancouver.com/wp-content/uploads/revslider/main/slider_1_2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a man with intense gaze against a dark background, lit softly in studio style.
+- Keywords: studio, soft, light on subject, centered composition, point of view shot, vertical composition, solid, dark, blurred, monotone, two tone, portrait, staged, beauty, photorealism, incomplete art, asymmetry, close up shot, fully focused subject, isolated focal point, negative space, high contrast
+
+#### Image 6
+
+<img src="https://kidsupfrontvancouver.com/wp-content/uploads/2023/10/Screenshot-2023-10-03-153811.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman paints a child's face with rainbow designs at an outdoor event, surrounded by art supplies and a grassy background.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://kidsupfrontvancouver.com/wp-content/uploads/2019/04/Header_1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of children raising hands at a concert with text overlay promoting 'Kids up front' and 'More than a ticket!'
+- Keywords: dark, colored, light on subject, audience perspective, point of view shot, centered composition, blurred, textured, monotone, two tone, aquatic colors, live stage, action, candid, typography, graphic design, text heavy, shallow depth of field, bokeh effect, unfocused subject, silhouette, high contrast, negative space
+
+#### Image 8
+
+<img src="https://kidsupfrontvancouver.com/wp-content/uploads/revslider/main/slider_1_3.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant green sprout emerges from a crack in weathered wooden planks, illuminated by warm, natural sunlight.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, corner shot, textured, blurred, wood, two tone, complementary colors, sunset colors, botanical, still-life, landscape, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space
+
+#### Image 9
+
+<img src="https://kidsupfrontvancouver.com/wp-content/uploads/slider/cache/8bbc4f5676a2d316ec0f7093d122e3a5/MTM-h-1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five children with face paint pose in front of a table at a stadium event promoting Kids Up Front, with a large screen and field in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, textured, blurred, bright colors, pastel colors, complementary colors, group, portrait, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://kidsupfrontvancouver.com/wp-content/uploads/2020/10/1.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue background with a camera outline and 'Behind the Lens' text, featuring the 'Kids up front' logo in the corner.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, monotone, two tone, aquatic colors, abstract, graphic design, amateur, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

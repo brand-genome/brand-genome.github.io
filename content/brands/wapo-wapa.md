@@ -309,3 +309,71 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://framerusercontent.com/images/I2rPAXxIzCzU4eNAMxT71dBG8k.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women with fairy lights in their hair, noses touching, in a softly lit, purple-hued intimate moment.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, gradient, dark, complementary colors, pastel colors, two tone, portrait, staged, candid, photorealism, vintage, incomplete art, close up shot, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://framerusercontent.com/images/5W51ht36dTxGZvGMX6nDiF4DAI.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smartphones displaying a map and detailed view of a bar app interface with location, ratings, and description.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, blurred, bright colors, complementary colors, analogous colors, product, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://framerusercontent.com/images/FCQRqLNGRANImXaUbaVUABMGA.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People waving rainbow flags in the sun, viewed from behind, celebrating pride with a clear blue sky and brick building in the background.
+- Keywords: bright, natural, light on subject, low angle photo, point of view shot, audience perspective, solid, textured, bright colors, complementary colors, pastel colors, candid, street, group, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 4
+
+<img src="https://framerusercontent.com/images/QFO99SqydncfCxFJEk2tkgw2Q.png?scale-down-to=4096" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://framerusercontent.com/images/X347W68ExfZ4xBt6gMluKM8Zx0.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying a dating app interface with multiple user profile photos arranged in a grid, showing distances and usernames.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, dark, solid, monotone, low saturation, portrait, selfie, candid, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://framerusercontent.com/images/A4DQxFjbotLtG7oYQ22EdRuLtMs.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of a woman in a ribbed sweater with a patterned background, overlaid with social media profile text and icons.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, point of view shot, pattern, textured, blurred, pastel colors, monotone, soft colors, portrait, selfie, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, low saturation, negative space
+
+#### Image 7
+
+<img src="https://framerusercontent.com/images/QNVlOTwbBsFthAfiM0gufEK6II.png?scale-down-to=1024" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and purple logo with a stylized 'W' and the text 'Wapo' on a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://framerusercontent.com/images/3v3MoYDFiSggQB0h4j1GJ9LEs.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple and magenta logo with a stylized 'W' and the text 'Wapa' on a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space

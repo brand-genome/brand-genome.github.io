@@ -179,3 +179,71 @@ visual_term_image_urls: {}
 - Vínculo de marcas secundarias con una tercera marca.
 - Distancia de separación y escala en el vínculo con terceras marcas.
 - Estas son las distancias de separación y escalas que deben mantener las marcas puestas en vínculo.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://aes.org/wp-content/uploads/2021/08/Audit.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying a data dashboard on a reflective surface, with a blurred wooden door and shelf in the background.
+- Keywords: natural, soft, light on subject, corner shot, rule of third, high angle photo, blurred, wood, textured, pastel colors, analogous colors, bright colors, product, still-life, interior, text heavy, graphic design, photorealism, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://aes.org/wp-content/uploads/2026/03/AESLAC2026_1080x675.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for AES LAC 2026 in Lima, Peru, featuring a stylized bull and audio-themed background.
+- Keywords: dark, colored, vignette, centered composition, vertical composition, framed image, blurred, gradient, monotone, two tone, aquatic colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://aes.org/wp-content/uploads/2021/08/Diversity-Inclusion.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six individuals, three seated and three standing, pose together on a stage with microphones and lanyards, against a dark curtain backdrop with colored lighting.
+- Keywords: colored, light on subject, soft, centered composition, audience perspective, vertical composition, solid, dark, blurred, bright colors, complementary colors, analogous colors, group, portrait, live stage, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://aes.org/wp-content/uploads/slider/cache/b50384251247f42e5096e2f18753ab5b/AESLAC2026_1080x675.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for AES LAC 2026 in Lima, Peru, featuring a stylized bull and audio-themed background.
+- Keywords: dark, colored, vignette, centered composition, vertical composition, framed image, blurred, gradient, monotone, two tone, aquatic colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://aes.org/wp-content/uploads/2021/08/Conventions.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowded indoor event space with large windows, banners, and attendees gathered around poster displays.
+- Keywords: natural, bright, soft, high angle photo, centered composition, bird eye view, blurred, transparent, pattern, grayscale, monotone, two tone, candid, architectural, interior, text heavy, graphic design, typography, wide angle shot, multiple focal points, partly focused subject, low saturation, low contrast, asymmetry
+
+#### Image 6
+
+<img src="https://aes.org/wp-content/uploads/slider/cache/a45549b91650dc12e0262288e1de1ad3/AES-Show-2026-Nashville-v2-1080x675-1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant street view of Nashville at dusk with neon lights, the AT&T building, and promotional text for the AES Show 2026.
+- Keywords: colored, natural, moderate, centered composition, panorama view, audience perspective, gradient, textured, dark, sunset colors, bright colors, complementary colors, street, architectural, landscape, graphic design, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, cut-out
+
+#### Image 7
+
+<img src="https://aes.org/wp-content/uploads/slider/cache/a6b6d34bee33728a55972de1952fdd75/scholarship.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic poster advertising audio student scholarships with text, geometric shapes, and a gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, solid, light, pastel colors, analogous colors, bright colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://aes.org/wp-content/uploads/2021/03/Education-Comitee.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with a gradient purple background, white logo, and text for the AES Education Committee.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, gradient, solid, two tone, analogous colors, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space

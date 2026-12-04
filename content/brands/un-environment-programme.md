@@ -79,6 +79,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/IRXK3Ne88AI/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvMY&rs=AOn4CLDmNxXi7FAK0Zt60HCyLeArH7CiGg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of people in colorful outfits dancing energetically in a bright, minimalist outdoor setting.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, rule of third, solid, light, bright colors, complementary colors, analogous colors, group, staged, action, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/1Imp9FvmJSc/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDiZ7mUoX_-k4B-oIw3hcGDbNdagg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon boy with spiky hair stands in a doorway, smiling, with text and a red object nearby.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, gradient, dark, bright colors, complementary colors, analogous colors, portrait, illustration, cartoon, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 3
+
+<img src="https://i.ytimg.com/vi/Jwp94krizJg/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAG-tKUyztvkHMAIRFtx-Vbw7-mvQ" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live panel discussion at a UN event on Global Environment Outlook-7, with participants seated in front of a blue backdrop.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, high angle photo, solid, textured, bright colors, analogous colors, two tone, live stage, group, candid, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://assets.unenvironment.org/SDG_Wheel.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular color wheel with vibrant, evenly spaced segments arranged symmetrically around a white center.
+- Keywords: bright, colored, light on subject, centered composition, symmetric, bird eye view, solid, transparent, bright colors, complementary colors, analogous colors, abstract, still-life, graphic design, illustration, fully focused subject, isolated focal point, multiple focal points, high saturation, negative space
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/H9r8CTsSf4U/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuW66_hdr33wr7m-SJ-uBol5SdRg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A skydiver in mid-air during a morning jump, captured with a wide-angle lens against a bright sky and distant landscape.
+- Keywords: natural, bright, light on subject, fish eye view, point of view shot, centered composition, gradient, blurred, bright colors, complementary colors, analogous colors, action, sky, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, motion capture
+
+#### Image 6
+
+<img src="https://i.ytimg.com/vi/oDVpfSTt5wE/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDWoOfUKUc5rCP-J_IPjHWlZFjFug&usqp=CCk" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red top holds a lemon slice near her eye while holding a phone, making a playful face in a well-lit indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, textured, solid, blurred, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi/C0L-bPeCuXM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCUypWgTmOBGXZQkNIsDxLHgnEtJw" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in bright orange clothing poses against a blue sky, with YouTube Shopping Affiliate Program text and product icons.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, vertical composition, solid, blurred, bright colors, complementary colors, analogous colors, fashion, portrait, product, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://i.ytimg.com/vi/wNJ4r2WsUMI/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACyjP2gl8VV1xuvtSbQVcegtoIgA" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with a surprised expression next to a YouTube 'Watch History' graphic with text overlay on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, high contrast, portrait, staged, beauty, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, cut-out
+
+#### Image 9
+
+<img src="https://i.ytimg.com/vi/ik4_ffkU25o/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA4JS1ea_b8s4Spy17V2wOba4z9tA" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of enthusiastic fans holding flags and signs at a sports event, with a central figure in a red jersey shouting.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, group, candid, action, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://i.ytimg.com/vi/vs8QizMupS0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvMY&rs=AOn4CLCU1FxMZTpCrfMYubWDGsiFdCrYpw" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of people in colorful outfits dancing energetically in a bright, minimalist outdoor setting.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, rule of third, solid, light, bright colors, complementary colors, analogous colors, group, staged, action, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

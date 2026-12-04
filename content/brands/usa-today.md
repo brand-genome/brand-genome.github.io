@@ -82,6 +82,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gannett-cdn.com/authoring/authoring-images/2025/09/08/USAT/86046886007-car-dealership-03.jpg?crop=4499%2C2531%2Cx0%2Cy234&auto=webp&width=3840&quality=75" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of neatly arranged rows of colorful cars in a large parking lot under bright natural light.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, centered composition, solid, textured, light, bright colors, analogous colors, autumnal colors, architectural, product, abstract, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.gannett-cdn.com/authoring/authoring-images/2026/06/18/USAT/90600820007-usatsi-29220746.jpg?crop=3000%2C3999%2Cx1800%2Cy0&auto=webp&width=3840&quality=75" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a packed stadium during a FIFA World Cup event, with vibrant field graphics and a sea of fans in yellow.
+- Keywords: bright, light on subject, colored, bird eye view, high angle photo, audience perspective, textured, dark, pattern, bright colors, complementary colors, analogous colors, live stage, group, candid, typography, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, silhouette, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://img1.10bestmedia.com/Images/Photos/415188/GettyImages-178074545_54_990x660.jpg?auto=webp&width=3840&quality=75" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant coastal view of Waikiki Beach with Diamond Head, palm fronds in the foreground, and turquoise waves under a bright blue sky.
+- Keywords: bright, natural, light on subject, high angle photo, framed image, rule of third, textured, blurred, bright colors, aquatic colors, complementary colors, landscape, architectural, sky, photorealism, wave pattern, background as frame, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.gannett-cdn.com/authoring/authoring-images/2026/05/28/USAT/90300696007-address-usa-interactive-getty-right-time-to-buy.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-maintained two-story suburban home with beige siding, white trim, and a lush front yard under a clear sky.
+- Keywords: natural, bright, soft, centered composition, rule of third, audience perspective, textured, gradient, light, pastel colors, analogous colors, bright colors, architectural, staged, landscape, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.gannett-cdn.com/authoring/authoring-images/2026/05/05/USAT/89948723007-20260504-133709.jpg?crop=3000%2C1688%2Cx0%2Cy1156&auto=webp&width=3840&quality=75" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red electric car is charging at a station, with a visible cable connected to its side, under bright daylight.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, vertical composition, textured, blurred, bright colors, two tone, analogous colors, product, candid, street, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.gannett-cdn.com/authoring/authoring-images/2026/06/18/USAT/90600820007-usatsi-29220746.jpg?crop=5999%2C3375%2Cx0%2Cy312&auto=webp&width=3840&quality=75" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a packed stadium during a FIFA World Cup event, with vibrant field graphics and a sea of fans in yellow.
+- Keywords: bright, light on subject, colored, bird eye view, high angle photo, audience perspective, textured, dark, pattern, bright colors, complementary colors, analogous colors, live stage, group, candid, typography, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, silhouette, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://img1.10bestmedia.com/Images/Photos/424104/GettyImages-502290850--1-_54_990x660.jpg?auto=webp&width=3840&quality=75" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women in yellow traditional costumes perform a dance outdoors with palm trees in the blurred background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, gradient, bright colors, complementary colors, analogous colors, candid, group, action, photorealism, asymmetry, isolated focal point, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.gannett-cdn.com/authoring/authoring-images/2025/09/08/USAT/86046886007-car-dealership-03.jpg?crop=3000%2C2999%2Cx1125%2Cy0&auto=webp&width=3840&quality=75" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of neatly arranged rows of colorful cars in a large parking lot under bright natural light.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, centered composition, solid, textured, light, bright colors, analogous colors, autumnal colors, architectural, product, abstract, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://img1.10bestmedia.com/Images/Photos/415191/GettyImages-481212538_54_990x660.jpg?auto=webp&width=3840&quality=75" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant plated dish with a tropical drink and flower by a pool, captured in bright natural light.
+- Keywords: bright, natural, light on subject, corner shot, centered composition, high angle photo, blurred, gradient, bright colors, complementary colors, aquatic colors, still-life, product, staged, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://img1.10bestmedia.com/Images/Photos/415184/GettyImages-801830212_54_990x660.jpg?auto=webp&width=3840&quality=75" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant coastal landscape with lush green mountains under a sunset sky, viewed from the ocean.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, rule of third, gradient, textured, bright colors, sunset colors, analogous colors, landscape, sky, botanical, photorealism, wave pattern, natural scene, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

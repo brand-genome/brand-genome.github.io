@@ -76,6 +76,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.wipo.int/documents/d/wipo/images-photos-content-creators-making-a-video-960.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A camera on a tripod films two people at a cluttered table in a colorful, softly lit workshop with neon accents.
+- Keywords: colored, light on subject, soft, point of view shot, centered composition, audience perspective, blurred, textured, dark, complementary colors, bright colors, two tone, candid, amateur, interior, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.wipo.int/documents/d/ip-advantage/images-default-feature-845.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a lightbulb surrounded by icons representing innovation, technology, and business concepts in a minimalist blue line art style.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, vertical composition, solid, transparent, light, monotone, pastel colors, abstract, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, low contrast
+
+#### Image 3
+
+<img src="https://www.wipo.int/policy/images/e_mit-jinhalee_600.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand reaches upward as a metallic sphere hovers above, illuminated against a blurred dark background.
+- Keywords: soft, light on subject, bright, point of view shot, centered composition, low angle photo, blurred, dark, solid, monotone, grayscale, two tone, still-life, abstract, staged, photorealism, incomplete art, shallow depth of field, bokeh effect, isolated focal point, motion capture, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.wipo.int/idpub/24_2026/257199/s001_001.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Line drawing of a mechanical device, possibly a tool or machine part, shown in a centered, detailed technical illustration style.
+- Keywords: light on subject, soft, moderate, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.wipo.int/idpub/24_2026/257257/s001_001.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D rendered product image of a modern, gray electronic device with a screen and open compartment, set against a plain white background.
+- Keywords: studio, soft, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, illustration, graphic design, photorealism, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 6
+
+<img src="https://wipo.int/shared/pics/posters/e-springmuhl-i-960.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling girl in stylish glasses and a decorated jacket stands in front of a colorful clothing rack with 'Inclusive Fashion' text and a purple star.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, pattern, textured, bright colors, complementary colors, analogous colors, fashion, portrait, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.wipo.int/sme/images/getty_165733489_500.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four colorful suitcases with tags, arranged in a row against a light background, showcasing vibrant designs and gradients.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, illustration, graphic design, symmetric, fully focused subject, isolated focal point, multiple focal points, high saturation, artificial shadow
+
+#### Image 8
+
+<img src="https://www.wipo.int/amc/es/images/dinapi-2024_01.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people pose for a photo in front of a banner for the Paraguayan National Intellectual Property Directorate, shaking hands and holding documents.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, wood, textured, monotone, analogous colors, bright colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.wipo.int/about-wipo/en/offices/japan/images/wipo_manga_600.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style black-and-white illustration of a motorcyclist riding through a narrow street with onlookers and buildings in the background.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, point of view shot, textured, solid, dark, grayscale, monotone, two tone, street, action, candid, illustration, cartoon, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, motion capture, asymmetry
+
+#### Image 10
+
+<img src="https://www.wipo.int/sme/images/getty_628916786_500.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four lightbulbs hang from a dark textured background; three are drawn in white chalk, one is illuminated and real, symbolizing innovation.
+- Keywords: light on subject, bright, soft, centered composition, vertical composition, rule of third, textured, dark, solid, grayscale, monotone, two tone, still-life, abstract, staged, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, bright focal point, asymmetry, high contrast, negative space
+
 ## Additional Properties
 
 | Property | Value |

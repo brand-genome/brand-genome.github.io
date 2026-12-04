@@ -86,6 +86,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/qlaceG9sImo/hqdefault.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man and girl in a kitchen, the man wearing colorful flower leis, captured in a close-up selfie.
+- Keywords: natural, light on subject, soft, point of view shot, centered composition, vertical composition, wood, textured, blurred, bright colors, complementary colors, analogous colors, selfie, candid, portrait, photorealism, amateur, incomplete art, close up shot, fully focused subject, shallow depth of field, high saturation, asymmetry
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/trI6kuaxNN8/hqdefault.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl in a pink hoodie smiles at the camera outdoors, with a blurred schoolyard background.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, bright, pastel colors, bright colors, analogous colors, portrait, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.teachforamerica.org/sites/default/files/styles/featured_profile/public/2021-01/CharlaAgnoletti.headshot.jpg?h=ed97bb3b&itok=NSRTTSnb" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red top with long dark hair, wearing orange earrings and a cross necklace, standing in front of a textured tree trunk.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, textured, wood, solid, bright colors, analogous colors, complementary colors, portrait, staged, beauty, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://d3ovk0g3go3fof.cloudfront.net/media/img/smapply/apply-monkeyhead.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue cartoon monkey head silhouette with rounded ears and a tuft of hair, set against a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, aquatic colors, abstract, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, cut-out, high contrast
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/uU4H2OO9e5o/hqdefault.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image promoting mentoring with Ignite by Teach For America, featuring a portrait of a woman in a purple frame against a dark and textured background.
+- Keywords: light on subject, soft, moderate, corner shot, framed image, centered composition, textured, solid, dark, two tone, bright colors, complementary colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.teachforamerica.org/sites/default/files/styles/featured_profile/public/2024-12/77.jpeg?h=2667debf&itok=z7kRewaJ" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a suit and glasses stands outdoors in a park with a blurred green background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, bright, monotone, analogous colors, bright colors, portrait, staged, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.teachforamerica.org/sites/default/files/styles/landing_hero_large/public/2025-03/ignite-page-header.png?h=7f19de4c&itok=1uv6I0dt" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teacher holds an educational card in a classroom, with a laptop and a badge for a tutoring program visible.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, pattern, bright colors, analogous colors, complementary colors, portrait, candid, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.teachforamerica.org/sites/default/files/styles/staggered_card_image/public/2020-11/img_headshot_tamara.png?h=99fa1a10&itok=cWxhniiI" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling woman with curly hair, wearing bright lipstick and earrings, against a light solid background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, bright colors, analogous colors, complementary colors, portrait, beauty, candid, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://i.ytimg.com/vi/oIP3sjZuanc/hqdefault.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling woman with long dark hair, wearing a black top, against a blurred office background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, blurred, dark, solid, monotone, grayscale, two tone, portrait, candid, staged, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.teachforamerica.org/sites/default/files/styles/landing_hero_large/public/2018-08/DSC_0301.JPG?h=8159e376&itok=2z2Y0yLb" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teacher assists young children with writing activities at a classroom table, surrounded by educational materials and furniture.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, textured, wood, blurred, bright colors, pastel colors, analogous colors, candid, group, interior, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

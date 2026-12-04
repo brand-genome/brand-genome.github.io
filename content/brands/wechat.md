@@ -77,6 +77,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://wxa.wxs.qq.com/wxad-design/yijie/wxad-phone-vector-top.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist abstract image with a soft, light gray triangular shape on a white background, creating negative space and asymmetry.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, grayscale, two tone, abstract, still-life, product, incomplete art, graphic design, typography, fully focused subject, shallow depth of field, isolated focal point, negative space, asymmetry, low contrast
+
+#### Image 2
+
+<img src="https://res.wx.qq.com/wechatgame/product/game-creative/img/share.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An abstract orange graphic with a large circle containing a white oval and a smaller orange circle nearby on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, monotone, bright colors, two tone, abstract, still-life, graphic design, illustration, asymmetry, fully focused subject, isolated focal point, close up shot, negative space, high saturation
+
+#### Image 3
+
+<img src="https://7765-web-9gikcbug35bad3a8-1304825656.tcb.qcloud.la/img_expressjs.png?sign=b1d35143f3fcad16ac2615841df6bc77&t=1640170629" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow square with bold black 'JS' text centered, representing JavaScript in a minimalist graphic design style.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, light, bright colors, monotone, two tone, product, abstract, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://res.wxqcloud.qq.com.cn/t/wx_fed/base/cover/red-envelope-cover-platform/res/img/bg-index.7e3c09e7.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red gradient background with subtle wave patterns and faint text, creating a minimalist and modern graphic design.
+- Keywords: bright, soft, colored, centered composition, panorama view, vertical composition, solid, gradient, monotone, bright colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 5
+
+<img src="https://cms.wxqcloud.qq.com/cms-image-storage/4e227001f64626f3f1c0adbd66059713/4.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy image with pixelated personal details, overlaid with Chinese text and emojis, resembling a screenshot of a message.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, vertical composition, solid, transparent, light, monotone, grayscale, two tone, amateur, still-life, abstract, text heavy, typography, graphic design, fully focused subject, close up shot, isolated focal point, pixelated image, high contrast, negative space
+
+#### Image 6
+
+<img src="https://gtimg.wechatpay.cn/pay/img/product/product_index/recommend/1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a hand holding a pen over financial figures with a calculator in the background, emphasizing precision and accounting.
+- Keywords: moderate, soft, light on subject, high angle photo, corner shot, point of view shot, blurred, textured, dark, grayscale, monotone, two tone, still-life, product, staged, text heavy, photorealism, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://cmsres.wechat.com/cms-image-storage/9cd613bdb85456f62c80b25d4191bd68/blobid0.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot collage of social media posts promoting online earning, featuring text, images, and chat messages with financial incentives.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, transparent, solid, light, bright colors, two tone, monotone, amateur, still-life, abstract, text heavy, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://vm.gtimg.cn/tencentvideo/txp/style/img/slogan.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white background with no visible subjects or text, appearing blank and uniform.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://cmsres.wechat.com/cms-image-storage/b096822d2db5d9b60ba76672bc3497bc/b096822d2db5d9b60ba76672bc3497bc.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a social media moments page showing two posts by Chloe with images of a laptop keyboard and a water bottle, and a privacy settings menu open.
+- Keywords: moderate, natural, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, grayscale, monotone, two tone, candid, still-life, amateur, text heavy, graphic design, photorealism, fully focused subject, close up shot, shallow depth of field, low saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://cmsres.wechat.com/cms-image-storage/ade1697af7492a95b5a18281ea48cbf5/ade1697af7492a95b5a18281ea48cbf5.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic on digital safety showing scam methods via phone, text, email, social media, websites, and in-person with example scam messages.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, light, bright colors, two tone, complementary colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

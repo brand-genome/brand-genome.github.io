@@ -78,6 +78,90 @@ visual_term_image_urls: {}
 - [https://my.tupperware.com](https://my.tupperware.com)
 - [https://stores.tupperwareindia.com](https://stores.tupperwareindia.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.tupperware.com.mx/cdn/shop/files/Botella_de_agua_1L_Tupperware_Eco_twist_morado.png?v=1749060869" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple Tupperware water bottle with a flip lid, shown against a plain white background in a studio product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, pastel colors, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://www.tupperware.com/cdn/shop/files/10181464000-thatsa-colander-2301-3025.jpg?v=1740677854&width=1946" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange plastic colander with two handles, photographed against a clean white background in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, monotone, analogous colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, high saturation, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.tupperware.com/cdn/shop/files/modular-mate-rectangle-3-full-jetblack.jpg?v=1767195236&width=1946" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A transparent food storage container with a black lid, filled with popcorn, against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, monotone, two tone, bright colors, product, still-life, photorealism, graphic design, fully focused subject, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.tupperware.com.mx/cdn/shop/products/rallador_para_queso_con_contenedor_Tupperware.jpg?v=1769464499" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stack of blue and teal plastic food containers with a perforated lid, arranged on a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, corner shot, solid, transparent, bright colors, analogous colors, aquatic colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.tupperware.com/cdn/shop/files/dry-storage-containers-2401-3018_ca028a24-0ba6-4ae6-aba9-5cc5b6dd34f6.jpg?v=1711371126&width=1946" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two transparent Tupperware containers with black lids, one holding tea leaves and the other brown sugar, displayed on a white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, high angle photo, solid, transparent, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.tupperware.com.mx/cdn/shop/products/Recipiente_hermetico_con_tapa_2.1_L_Tupperware_-_U1103.png?v=1782252910" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Disney-themed food container with Mickey and Minnie Mouse, filled with heart-shaped vegetables, on a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, cartoon, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.tupperware.com.mx/cdn/shop/products/Recipiente_para_microondas_850_ml_Tupperware_con_divisiones._-_K51X.png?v=1760131765" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple divided lunch container with salmon and vegetables, lid beside, on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, bright colors, analogous colors, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.tupperware.com.mx/cdn/shop/files/Recipiente_para_microondas_2_L_Tupperware_herm_tico._-_K09AT.png?v=1770740166" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright pink food storage container with a white valve on a white background, showcasing its design and functionality.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, cut-out, symmetric
+
+#### Image 9
+
+<img src="https://www.tupperware.com/cdn/shop/files/10049010095_modular-mate-super-oval-5-full-jetblack.jpg?v=1767185010&width=1946" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A transparent container with a black lid filled with rice, photographed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, pastel colors, product, still-life, staged, photorealism, graphic design, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.tupperware.com.mx/cdn/shop/files/Recipiente_para_lunch_con_divisiones_530ml_210ml_Tupperware._-_H192D.png?v=1770653965" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pink Tupperware lunchbox with a mint green latch, photographed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, corner shot, solid, transparent, light, pastel colors, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
 ## Additional Properties
 
 | Property | Value |

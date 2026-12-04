@@ -76,6 +76,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2022/10/AEO_2.png?resize=324%2C162&ssl=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized 3D illustration of a building with checkmark icons, set against a blue background with geometric patterns.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, corner shot, solid, light, two tone, bright colors, monotone, abstract, product, graphic design, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2021/07/single-window.jpg?fit=250%2C95&ssl=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of various transportation modes — airplane, ship, train, and boat — arranged against a solid blue background.
+- Keywords: bright, light on subject, soft, centered composition, bird eye view, altered perspective, solid, light, bright colors, analogous colors, two tone, product, staged, still-life, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, cut-out, high saturation, negative space
+
+#### Image 3
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2023/01/HSA_CERT_3.png?fit=416%2C129&ssl=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, top-down view of colorful educational toys and WCO Academy branding, arranged in a vibrant still-life composition.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, solid, transparent, bright colors, complementary colors, analogous colors, still-life, product, staged, graphic design, text heavy, typography, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2021/07/Transit800x450.png?fit=416%2C235&ssl=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright daytime view of a port with a cargo ship, cranes, and a truck under a blue sky with clouds.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, high angle photo, textured, solid, bright colors, complementary colors, analogous colors, landscape, architectural, still-life, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 5
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2025/03/231206_Module1_V3_NOPROCESS_.jpg?resize=324%2C162&ssl=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated scene of a team meeting with a presenter, charts, and icons, using pastel colors and a clean, modern design.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, solid, light, transparent, pastel colors, bright colors, analogous colors, illustration, group, abstract, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, cut-out
+
+#### Image 6
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2022/10/P1-Mod-3.jpg?resize=324%2C162&ssl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of server racks with network equipment in a data center, featuring dark tones and structured layout.
+- Keywords: dark, moderate, light on subject, vertical composition, centered composition, framed image, textured, solid, monotone, grayscale, two tone, architectural, still-life, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2021/11/Part-3-1.png?fit=416%2C214&ssl=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with text overlay on a digital circuitry background, depicting a human silhouette and data analytics theme.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, framed image, gradient, textured, dark, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2022/02/29.png?resize=324%2C162&ssl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red train on tracks with a blue text box overlay reading 'Harmonized System Section XVII' against a blurred background.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, audience perspective, blurred, gradient, textured, two tone, pastel colors, analogous colors, landscape, staged, product, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, negative space, vanishing point, asymmetry
+
+#### Image 9
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2021/11/Part-1-1.png?fit=416%2C214&ssl=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with text overlay on a digital circuitry background, depicting a human silhouette and data analytics theme.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, framed image, gradient, textured, pattern, monotone, two tone, aquatic colors, abstract, graphic design, staged, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://i0.wp.com/academy.wcoomd.org/wp-content/uploads/2023/01/Jorge-Franganillo-1.jpg?fit=416%2C277&ssl=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a scientific calculator keypad with illuminated function keys, showcasing text and symbols in red and white against a dark background.
+- Keywords: dark, colored, light on subject, worm eye view, close up shot, point of view shot, blurred, textured, monotone, two tone, still-life, product, abstract, text heavy, typography, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

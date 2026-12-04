@@ -342,3 +342,87 @@ visual_term_image_urls: {}
 - A fin de mejorar la unidad de criterios de promoción institucional y atendiendo a aspectos de economía, los tamaños y formatos que se relacionan a continuación son de uso estándar, siempre que los materiales estén disponibles o sean fáciles de adquirir, publicar, etiquetar...
 - Los tamaños especiales, diferentes a los estándares definidos aquí se emplearán únicamente para casos especiales.
 - Tamaños del papel más comunes -105 x 229 mm Volantes Ancho del logotipo 40mm -215 x 139 mm Media carta Ancho del logotipo 80mm -152 x 228 mm Programas, brochures pequeños Ancho del logotipo 60mm -200 x 200 mm Brochures cuadrados Ancho del logotipo 80mm -279 x 348 mm Afiche pequeño Ancho del logotipo 112mm -228 x 30 mm Carpetas Ancho del logotipo 92mm -279 x 431 mm Tabloide Ancho del logotipo 110mm
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ulasalle.edu.pe/wp-content/uploads/2025/01/whatsapp.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dense black-and-white doodle pattern featuring various icons, symbols, and cartoon elements in a playful, illustrative style.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, pattern, textured, solid, grayscale, monotone, two tone, abstract, still-life, amateur, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, low saturation
+
+#### Image 2
+
+<img src="https://apply-lasalle-edu.cdn.technolutions.net/www/images/app_adm_WB/hero2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family poses with a mascot at a La Salle event, smiling in front of a campus building with banners and trees.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, panorama view, blurred, textured, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, cartoon, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://apply-lasalle-edu.cdn.technolutions.net/www/images/app_adm_WB/hero3.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four students laughing and walking outdoors on a sunny day near a brick building with green trees.
+- Keywords: natural, bright, light on subject, rule of third, panorama view, audience perspective, textured, blurred, solid, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://cmspreprod.lasalle.edu.co/sites/default/files/2025-10/electrodiagnostico_diopsys.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A medical professional stands behind a dual-monitor setup with a geometric pattern, in a clean, studio-lit environment.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, pastel colors, product, staged, still-life, graphic design, photorealism, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://apply-lasalle-edu.cdn.technolutions.net/www/images/emails/Joel-Fonseca-photo-300x281.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally lit portrait of a bald man with a beard, wearing a dark blazer and white shirt, against a blurred wooden background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, framed image, textured, wood, blurred, monotone, grayscale, two tone, portrait, staged, professional, photorealism, isolated focal point, shallow depth of field, fully focused subject, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://apply-lasalle-edu.cdn.technolutions.net/www/images/app_adm_WB/quoteImage.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue floral dress stands in a bright, blurred indoor setting, captured in a professional portrait style.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, bright, textured, bright colors, analogous colors, complementary colors, portrait, staged, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://apply-lasalle-edu.cdn.technolutions.net/www/images/app_adm_WB/GR_1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man with curly hair and glasses, wearing a green hoodie and backpack, holds a blue folder while standing next to a woman in a dimly lit indoor setting.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, audience perspective, blurred, dark, textured, two tone, analogous colors, bright colors, candid, portrait, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://apply-lasalle-edu.cdn.technolutions.net/www/images/app_adm_WB/aroundCampus1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women laughing together outdoors, seated in a garden with blurred greenery in the background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, green, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://apply-lasalle-edu.cdn.technolutions.net/www/images/app_adm_WB/aroundCampus2.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of a red brick academic building under a clear blue sky with trees and people in the foreground.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, vertical composition, solid, textured, bright colors, analogous colors, two tone, architectural, landscape, sky, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 10
+
+<img src="https://apply-lasalle-edu.cdn.technolutions.net/images/La_Salle_Legacy_L.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold, stylized logo featuring a large 'L' in navy blue and yellow with 'LASALLE' arched across in white and navy, set against a transparent background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, transparent, bright colors, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, cut-out

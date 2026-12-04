@@ -310,3 +310,87 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.solparagliders.com.br/userfiles/images/Tecnologias/light/ldt.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist grayscale graphic of a helmet with 'LDT LOAD DISTRIBUTION' text and an arrow indicating a band, set against a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.solparagliders.com.br/userfiles/images/Tecnologias/lct.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale graphic illustration of a laser cutting tool with text 'LCT LASER CUT TECHNOLOGY' inside a rounded frame.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.solparagliders.com.br/userfiles/images/Tecnologias/light/miniribs.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic illustration of a mini ribs cut with text overlay, featuring clean lines and a monochromatic color scheme.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, grayscale, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.solparagliders.com.br/userfiles/images/Tecnologias/selos%20novos%202023/1.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black-and-white circular illustration featuring an abstract, flame-like shape with a central dot, enclosed within a clean frame.
+- Keywords: moderate, light on subject, soft, centered composition, framed image, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.solparagliders.com.br/userfiles/images/Tecnologias/light/3rs.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale graphic design featuring a helmet-like shape with '3RS 3 RISER SYSTEM' text and a central object resembling a riser or connector.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.solparagliders.com.br/userfiles/images/Seletes/assento_trike/piloto_detalhes.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A labeled diagram of a black harness or backpack with numbered parts, shown against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.solparagliders.com.br/midias/blocos/248/1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black-and-white circular illustration featuring an abstract, flame-like shape with a central dot, enclosed within a clean frame.
+- Keywords: moderate, light on subject, soft, centered composition, framed image, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.solparagliders.com.br/userfiles/images/Seletes/Spring_2_Airbag/1rs.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale illustration of a rescue container with a parachute, labeled '1 RESCUE CONTAINER' inside a circular frame.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, product, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.solparagliders.com.br/userfiles/images/Seletes/AMX%202/selo-2rescue.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale illustration of a rescue container with a parachute, labeled '2 RESCUE CONTAINER' inside a circular frame.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, graphic design, still-life, product, illustration, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.solparagliders.com.br/userfiles/images/Tecnologias/smsr.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale graphic design featuring a stylized fish shape with text 'SMSR REFLEX PERFIL' inside a rounded frame.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, transparent, light, grayscale, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space

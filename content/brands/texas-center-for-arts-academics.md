@@ -75,6 +75,74 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.artsacademics.org/wp-content/uploads/2024/07/WEBtesa-1-scaled.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue gradient background with repeated '#TeSASTARS' text, featuring a large white central hashtag for emphasis.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, symmetric, gradient, pattern, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.artsacademics.org/wp-content/uploads/2025/09/Texas-Boys-Choir-80-Years.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and gold circular emblem celebrating 80 years of the Texas Boys Choir from 1946 to 2026.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, transparent, two tone, bright colors, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, high saturation
+
+#### Image 3
+
+<img src="https://www.artsacademics.org/wp-content/uploads/2020/03/tcaa_wht.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.artsacademics.org/wp-content/uploads/2025/09/1-FineArts.Cons.white.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, panorama view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.artsacademics.org/wp-content/uploads/2024/07/Web.fwafa_-scaled.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue gradient background with repeated #FWAFAMAGIC text, featuring a large white centered hashtag in the foreground.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, panorama view, gradient, pattern, solid, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.artsacademics.org/wp-content/uploads/2024/07/Studentplayingpiano-scaled.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy in a blue shirt plays a black grand piano in a warmly lit music room with wooden walls and motivational posters.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, point of view shot, wood, textured, blurred, analogous colors, bright colors, two tone, candid, portrait, interior, photorealism, text heavy, incomplete art, mid shot, fully focused subject, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.artsacademics.org/wp-content/uploads/2021/11/Fort-Worth-Academy-of-Fine-Arts-Performance.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of a theater cast in vintage costumes on a stage set with storefront signs like 'Old Scratch Liquor Store' and 'Save a Soul Mission'.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, vertical composition, textured, wood, background as frame, bright colors, analogous colors, pastel colors, group, live stage, staged, vintage, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://www.artsacademics.org/wp-content/uploads/2024/06/DSC05983-scaled.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four children in school uniforms pose cheerfully in front of a wall of blue exercise balls with 'DRUMFIT' branding.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, framed image, pattern, textured, background as frame, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
 ## Additional Properties
 
 | Property | Value |

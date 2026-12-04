@@ -82,6 +82,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://framerusercontent.com/images/mnI9ETU45XUOACwnBcrZdBExM.png?width=1357&height=1800" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue silhouette of a family of three in front of a waving American flag on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, bright colors, aquatic colors, group, illustration, graphic design, wave pattern, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.ymca.org/sites/default/files/styles/small_landscape_7x4/public/2026-04/gettyimages-1326024900.jpg?h=51a72048&itok=n9ehIijH" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children with colorful hands raised towards the camera, smiling under bright sunlight in an outdoor setting.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, point of view shot, blurred, gradient, bright colors, complementary colors, analogous colors, group, candid, portrait, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.ymca.org/sites/default/files/styles/small_landscape_7x4/public/2026-03/2022-10-21_aquatics_lifeguards_02919_01cmyk.jpg?h=34bbd072&itok=fhTXC-b0" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in red shirts interact at a table outdoors, with one wearing a lifeguard shirt and another smiling, in a bright, natural setting.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, centered composition, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://framerusercontent.com/images/CS1JZclmjaHcMLsn8hzhSaxG270.png?width=1887&height=439" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of blooming and dried orange flowers with green foliage against a white background.
+- Keywords: natural, bright, light on subject, panorama view, horizontal composition, centered composition, solid, transparent, bright colors, autumnal colors, analogous colors, botanical, landscape, still-life, photorealism, incomplete art, cut-out, fully focused subject, wide angle shot, multiple focal points, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.ymca.org/sites/default/files/styles/small_landscape_7x4/public/2025-12/20221201_ymca_membership_3259_0304_01.jpg?h=bd5a5cf2&itok=yi2wRqIz" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women exercising on treadmills in a gym, smiling and interacting, with blurred background equipment.
+- Keywords: natural, soft, light on subject, framed image, rule of third, point of view shot, blurred, textured, bright, bright colors, complementary colors, analogous colors, candid, portrait, action, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.ymca.org/sites/default/files/styles/small_landscape_7x4/public/2025-09/2018-09-18-hl_02b_mealprep_1085_01_cmyk.jpg?h=72e0457b&itok=3AlAHeKt" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while interacting with others in a bright kitchen, with a blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, bright, textured, bright colors, pastel colors, analogous colors, candid, group, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.ymca.org/sites/default/files/styles/small_landscape_7x4/public/2024-08/mq2.jpg?h=f7893537&itok=lPt6hFz4" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in a swimming pool, engaged in conversation, with poolside equipment visible in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, solid, aquatic colors, bright colors, analogous colors, candid, amateur, group, photorealism, incomplete art, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.ymca.org/sites/default/files/styles/small_landscape_7x4/public/2024-06/20221201_ymca_youth_sports_0636_01.jpg?h=0e554c30&itok=BF9dYGvr" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of female volleyball players in blue uniforms celebrating together on a wooden court during a game.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, wood, textured, bright colors, analogous colors, monotone, action, group, candid, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://www.ymca.org/sites/default/files/styles/small_landscape_7x4/public/2026-06/2026ygc_2180.jpg?h=f275606f&itok=JGhUCySo" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young women in matching blue shirts and lanyards stand on stage, one holding a paper, with a 'Thank You' banner and whiteboard behind them.
+- Keywords: colored, light on subject, bright, centered composition, vertical composition, audience perspective, wood, solid, bright colors, complementary colors, analogous colors, group, live stage, staged, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.ymca.org/sites/default/files/styles/small_landscape_7x4/public/2026-03/2019_10-17_teenfamily_1266_03_cmyk.jpg?h=cae2ec77&itok=SumZDpZq" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young professionals presenting in a bright, modern setting with audience in foreground, natural lighting, and name tags visible.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, transparent, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
 ## Additional Properties
 
 | Property | Value |

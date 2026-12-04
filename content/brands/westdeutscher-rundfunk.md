@@ -71,6 +71,90 @@ visual_term_image_urls: {}
 - [https://www1.wdr.de/index.html](https://www1.wdr.de/index.html)
 - [https://www.wdr.de](https://www.wdr.de)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://exporte.wdr.de/rbWDRWetterWebsite/maps/nrw/nrw.night.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue map with white borders showing administrative divisions, set against a plain white background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, monotone, two tone, aquatic colors, abstract, graphic design, illustration, typography, fully focused subject, wide angle shot, multiple focal points, cut-out, negative space, symmetric
+
+#### Image 2
+
+<img src="https://cdni-pageflow.wdr.de/main/image_files/processed_attachments/000/031/011/v3/medium/Rectangle_23793.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated blue gradient background with bold 'I ♥ WORLD' text and small icons, creating a digital, abstract graphic design.
+- Keywords: dark, colored, vignette, corner shot, altered perspective, vertical composition, gradient, textured, monotone, analogous colors, aquatic colors, abstract, graphic design, typography, text heavy, partly focused subject, shallow depth of field, isolated focal point, pixelated image, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://images.sportschau.de/image/48fd09f7-30f3-42c3-8b6a-5ee174593e0f/AAABnt0m2s4/AAABnSSvsdE/16x9-small/deutschland-elfenbeinkueste-spiel-2009-100.jpg?width=512" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two soccer players in action, one in white and one in orange, competing for the ball on a green field with blurred spectators in the background.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, solid, textured, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 4
+
+<img src="https://cdni-pageflow.wdr.de/main/image_files/processed_attachments/000/031/046/v3/medium/Frame_2049.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue shirt wearing headphones holds a camera rig against a light background with blue polka dots.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, pattern, light, bright colors, analogous colors, two tone, portrait, staged, product, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 5
+
+<img src="https://images.tagesschau.de/image/41414fd2-1a61-48e8-b465-e1c6580cd815/AAABnty0Blg/AAABnSSvsdE/16x9-small/eu-gipfel-656.jpg?width=512" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of formally dressed individuals conversing in a modern, well-lit conference hall with wooden furnishings and a large screen in the background.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, rule of third, wood, textured, blurred, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://images.tagesschau.de/image/b8a0584c-8585-4b02-bcd8-083be8306755/AAABnr7x6IU/AAABnSSvsdE/16x9-small/hormus-174.jpg?width=512" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of numerous small boats scattered across calm blue sea under clear sky with distant land on horizon.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, gradient, solid, light, aquatic colors, monotone, analogous colors, landscape, sky, amateur, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://images.sportschau.de/image/2e614abc-5455-431d-b0cc-6a463ceda917/AAABnt0gur8/AAABnSSvsdE/16x9-small/kone-100.jpg?width=256" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Soccer players and medical staff attend to an injured player on the field during a match with fans in the background.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, group, photorealism, text heavy, graphic design, shallow depth of field, multiple focal points, partly focused subject, high contrast, asymmetry, motion capture
+
+#### Image 8
+
+<img src="https://images.sportschau.de/image/cbc778ab-2fab-4899-bb4a-a646aa2f3acd/AAABnty40sk/AAABnSSvsdE/16x9-small/manzambi-jubel-102.jpg?width=256" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of soccer players in red jerseys celebrate on field, raising arms and water bottles, with a blurred crowd and stadium in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, group, action, candid, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://cdni-pageflow.wdr.de/main/image_files/processed_attachments/000/031/580/v3/large/x6rcj8dd.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with curly hair in a white t-shirt gestures warmly against a transparent background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, transparent, solid, light, monotone, bright colors, two tone, portrait, staged, candid, photorealism, incomplete art, cut-out, fully focused subject, mid shot, isolated focal point, negative space, high contrast
+
+#### Image 10
+
+<img src="https://cdni-pageflow.wdr.de/main/image_files/processed_attachments/000/031/050/v3/medium/Frame_2050.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long curly hair in an office setting, wearing a white top and jeans, with a blue dotted overlay effect.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, pattern, bright colors, aquatic colors, analogous colors, portrait, candid, amateur, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, cut-out, high saturation, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

@@ -316,6 +316,82 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/qNmufVG09TU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCvPEb_godyT24M-Bi0tnoN8-jvXg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy group scene with bold text overlay 'THE PROCESS EPISODE 3', featuring athletes in winter gear, captured from a high angle with a monochromatic, high-contrast effect.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, textured, blurred, dark, monotone, grayscale, two tone, action, group, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, low saturation, symmetric
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/qNmufVG09TU/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCnoEHAjlVj89vjq7xbH4hF1C65iQ" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in blue baseball jerseys interact at a stadium during an evening game, with one adjusting his cap.
+- Keywords: light on subject, moderate, colored, point of view shot, centered composition, audience perspective, blurred, dark, textured, bright colors, analogous colors, two tone, candid, action, amateur, photorealism, text heavy, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://i.ytimg.com/vi/MiOYgNeB62I/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBs87nyTH11WwTa8JAVoEciiyK7yg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy group scene with bold text overlay 'THE PROCESS EPISODE 3', featuring athletes in winter gear, captured from a high angle with a monochromatic, high-contrast effect.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, textured, blurred, dark, monotone, grayscale, two tone, action, group, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, low saturation, symmetric
+
+#### Image 4
+
+<img src="https://i.ytimg.com/vi/Tn76AMoAWTM/hqdefault.jpg?sqp=-oaymwFBCPYBEIoBSFryq4qpAzMIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGDUgTihyMA8=&rs=AOn4CLBWxTq4o4HPSS92gTDvev4eGuXezg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy group scene with bold text overlay 'THE PROCESS EPISODE 3', featuring athletes in winter gear, captured from a high angle with a monochromatic, high-contrast effect.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, textured, blurred, dark, monotone, grayscale, two tone, action, group, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, low saturation, symmetric
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/mlMI_HuHyfE/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBuP4lhoc1eekduByRRb8Sfz7WIUA" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in blue baseball jerseys interact at a stadium during an evening game, with one adjusting his cap.
+- Keywords: light on subject, moderate, colored, point of view shot, centered composition, audience perspective, blurred, dark, textured, bright colors, analogous colors, two tone, candid, action, amateur, photorealism, text heavy, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://i.ytimg.com/vi/nFufhhOFS7s/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCrXjRjotBTzbuE4VCXyvPm1kT6Rg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy group scene with bold text overlay 'THE PROCESS EPISODE 3', featuring athletes in winter gear, captured from a high angle with a monochromatic, high-contrast effect.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, textured, blurred, dark, monotone, grayscale, two tone, action, group, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, low saturation, symmetric
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi/kWAlZX2-udI/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBPo_An-cdB2NFH-jSMUiik6uWgsA" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in blue baseball jerseys interact at a stadium during an evening game, with one adjusting his cap.
+- Keywords: light on subject, moderate, colored, point of view shot, centered composition, audience perspective, blurred, dark, textured, bright colors, analogous colors, two tone, candid, action, amateur, photorealism, text heavy, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/unc.sidearmsports.com/images/logos/site/site.png?width=120&height=120" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue interlocking 'NC' logo on a white background, representing a stylized monogram with clean lines and a registered trademark symbol.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, pastel colors, aquatic colors, graphic design, abstract, still-life, typography, illustration, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/unc.sidearmsports.com/images/logos/West-Virginia-University.png?width=120&height=120" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A navy blue stylized 'WV' logo on a white background, representing West Virginia University.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, two tone, dark, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
 ## Additional Properties
 
 | Property | Value |

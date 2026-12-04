@@ -72,6 +72,90 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://pytorch.org/assets/images/accelerating-generative-ai-4/fg16.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing speedup for text decoder with and without CUDA Graph using torch.compile, showing performance gains.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, complementary colors, bright colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://pytorch.org/assets/images/transformer_block.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating a neural network block with multi-headed attention and GLU components, using blue and green blocks with labeled text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, two tone, analogous colors, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://pytorch.org/assets/images/amazon-sagemaker-w-torchserve/fg1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fluffy white dog sits on a wooden bench in a dry field, with a blurred natural background and soft natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, eye level, audience perspective, textured, blurred, dark, monotone, pastel colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, vintage, fully focused subject, shallow depth of field, isolated focal point, negative space, asymmetry, low contrast
+
+#### Image 4
+
+<img src="https://pytorch.org/assets/images/fx-image1.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue jay holding a nut in its beak, perched on a wooden surface with a blurred natural background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, wood, bright colors, complementary colors, analogous colors, wildlife, nature, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, high saturation, negative space
+
+#### Image 5
+
+<img src="https://pytorch.org/assets/images/out-of-the-box/Fig1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A table comparing model performance metrics including latency, memory usage, and speedup for various AI models.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://pytorch.org/assets/images/augmented_computational_graph.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating forward and backward computation in a computational graph with blue and green nodes and arrows.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, solid, transparent, light, two tone, bright colors, complementary colors, abstract, graphic design, still-life, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://pytorch.org/assets/images/pytorch_better_transformer_chart1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horizontal bar chart comparing SDPA implementations by training time per batch, with smaller values being better.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://pytorch.org/assets/images/profiler_1.9_image7.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a GPU performance dashboard showing configuration, execution summary, step time breakdown, and performance recommendations.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, grayscale, two tone, abstract, still-life, product, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://pytorch.org/assets/images/inside-the-matrix/matmul3.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid-based abstract composition with pastel-colored squares, overlaid text (L, R, @), and labeled axes (I, J, K, L).
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, pattern, solid, transparent, pastel colors, two tone, monotone, abstract, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://pytorch.org/assets/images/pytorch20post.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horizontal bar chart comparing SDPA implementations by training time per batch, with smaller values being better.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, analogous colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
 ## Additional Properties
 
 | Property | Value |

@@ -304,3 +304,87 @@ visual_term_image_urls: {}
 - We're one OSU, with one mission, and now one identity.
 - The OSU Brand was updated again in 2019, but the most significant development is that the brand will now represent all of Oklahoma State University, not just its athletic department.
 - This logo is widely recognized and associated regionally, nationally and internationally with Oklahoma State University. It provides the opportunity to educate, motivate and inspire wherever our Brand appears.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.harney.com/cdn/shop/files/Pantry_e32fb432-841b-442b-944e-499b8288169d.webp?v=1717016832&width=424" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neatly arranged kitchen cabinet with tea boxes, jars, and teapots, showcasing a vintage and organized aesthetic.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, pattern, textured, solid, pastel colors, analogous colors, monotone, interior, still-life, product, vintage, photorealism, text heavy, fully focused subject, multiple focal points, close up shot, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.harney.com/cdn/shop/files/Apparel.webp?v=1717017018&width=700" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gray t-shirt with white text 'me, myself & CHAI' and a small crown graphic, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, dark, textured, monotone, two tone, grayscale, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.harney.com/cdn/shop/products/50_Count_Premium_Teabag_Organic_Peppermint_Feb_2020.jpg?v=1758312464&width=1110" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mint green box with a dark top, featuring text on its side, photographed against a plain background.
+- Keywords: moderate, soft, light on subject, corner shot, centered composition, vertical composition, solid, light, transparent, pastel colors, monotone, two tone, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.harney.com/cdn/shop/files/2025_Loose_30_Gram_Matcha_Senjunomukashi_40-1219-30g_44428_STACK_Center.jpg?v=1762811941&width=1110" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of Harney & Sons Senjunomukashi Matcha powder with a pile of green powder in front, on a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, pastel colors, two tone, analogous colors, product, still-life, botanical, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.harney.com/cdn/shop/files/2023_Cup_Shots_African_Autumn.jpg?v=1762198684&width=1110" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of red chili flakes with a bowl of red liquid above, shot from a top-down perspective.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, textured, dark, monotone, autumnal colors, analogous colors, still-life, product, staged, photorealism, graphic design, incomplete art, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.harney.com/cdn/shop/products/2022_Cup_Shots_Decaf_Paris.jpg?v=1762199437&width=1110" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of dark tea leaves with a cup of amber tea above, viewed from above on a solid dark background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, dark, textured, monotone, autumnal colors, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.harney.com/cdn/shop/products/2022_50CT_Sachet_Bag_Scottish_Afternoon_20-0153_50613.jpg?v=1653402092&width=1110" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver pouch with a label, photographed against a plain background, showcasing product packaging with text and design elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, studio, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://cdn.shopify.com/s/files/1/1234/1342/files/Pantry_e32fb432-841b-442b-944e-499b8288169d.webp?v=1717016832&width=424" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neatly arranged kitchen cabinet with tea boxes, jars, and teapots, showcasing a vintage and organized interior aesthetic.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, pattern, textured, solid, pastel colors, analogous colors, monotone, interior, still-life, product, vintage, photorealism, text heavy, fully focused subject, multiple focal points, close up shot, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://cdn.shopify.com/s/files/1/1234/1342/files/2024_20_Count_Sachet_Hallowe_en_Party_C0034.jpg?v=1762278293" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a brown and gold Halloween-themed tin box with text and illustrations, showcasing product design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, textured, dark, monotone, two tone, autumnal colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.harney.com/cdn/shop/products/Loose_Pound_Bags_Spiced_Plum_Herbal.jpg?v=1725396771&width=1110" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, vertically oriented product package with a gold label, featuring text and a centered, symmetrical design.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, framed image, solid, textured, monotone, two tone, product, still-life, staged, text heavy, graphic design, vintage, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space

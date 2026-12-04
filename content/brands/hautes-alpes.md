@@ -244,6 +244,90 @@ visual_term_image_urls: {}
 - CARTE TOURISTIQUE
 - Caver, Backcover et carte touristique -Pliage en 9 colonnes verticales et 3 lignes horizontales.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/ab179e2a75d7e0e8c27be5fad84d7e50-41567403-514x364.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene beach scene with a wooden signpost, woven bag, notebook, and lavender, overlaid with French text promoting a personal development event.
+- Keywords: natural, bright, soft, centered composition, rule of third, audience perspective, blurred, textured, pastel colors, analogous colors, bright colors, still-life, landscape, botanical, graphic design, typography, text heavy, shallow depth of field, bokeh effect, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/9386e1e308e23f7fd3ff0660590fe30f-41177932-864x670.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two musicians perform with guitar and flute in a historic setting, seated before ornate wooden paneling and music stands.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, pattern, textured, wood, monotone, analogous colors, dark, staged, portrait, live stage, photorealism, vintage, illustration, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/fbea96472ff77c11bf59d4f77de38183-24021661-1265x835.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated map of a bird-themed forest trail in Réallon, featuring mountain views, forest paths, and interactive bird stations.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, pattern, bright colors, analogous colors, complementary colors, landscape, illustration, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/43aa43bebca0c211b482b73738018120-41938258-3508x4961.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful poster for a children's finger puppet workshop at the Médiathèque de Chorges, featuring cartoon animals and event details.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, pattern, bright colors, pastel colors, complementary colors, illustration, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 5
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/0b561e1167dd0578097f7ee8a8ad10f1-41818544-725x1024.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for Terr'des Alpes 2026 mountain biking event, featuring trail details, photos, and registration info.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, point of view shot, solid, textured, bright colors, complementary colors, analogous colors, landscape, action, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/af78ac73536e8cbc6b8f09ad33f98f62-41167965-4256x2832.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands shaping wet clay on a spinning pottery wheel in a sepia-toned, softly lit setting.
+- Keywords: soft, light on subject, moderate, point of view shot, centered composition, low angle photo, blurred, textured, dark, grayscale, monotone, two tone, still-life, candid, action, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, motion blur, low saturation, asymmetry
+
+#### Image 7
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/8b8c2954db9fdcbc30c6dce149a61fc8-41288160-2048x1365.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An interior view of a historic mill with intricate gears and wooden beams, illuminated by warm, natural light.
+- Keywords: moderate, light on subject, natural, centered composition, low angle photo, altered perspective, textured, wood, solid, monotone, analogous colors, autumnal colors, interior, historical, architectural, vintage, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 8
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/fcbfb7cb3016f87a588851f9f52a1dc7-41105785-1782x2520.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a woman in a cap against a blue sky background with bold text 'NO SPAM' and 'MISZELLANY'.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, textured, gradient, bright colors, analogous colors, aquatic colors, portrait, fashion, illustration, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 9
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/bba1d1b80b4775d8e9833d1584a92612-41167958-1414x2000.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for events at Abbaye de Boscodon in 2026, featuring concerts, workshops, and conferences with images of music, books, and architecture.
+- Keywords: natural, bright, soft, centered composition, vertical composition, rule of third, solid, textured, light, pastel colors, analogous colors, bright colors, still-life, architectural, landscape, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://static.serreponcon.com/wp-content/uploads/sit/1c31f2d2f16766ab0e445ca01aeee707-41738554-6000x3376.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gather around a wooden table in a forest, examining plants and reading informational sheets during an outdoor botanical workshop.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, wood, blurred, bright colors, analogous colors, candid, group, botanical, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
 ## Additional Properties
 
 | Property | Value |

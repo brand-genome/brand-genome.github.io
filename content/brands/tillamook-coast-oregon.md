@@ -182,3 +182,87 @@ visual_term_image_urls: {}
 - Informative
 - Fun
 - Celebratory
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://b997159.smushcdn.com/997159/wp-content/uploads/2016/03/image-2.jpg?lossy=1&strip=1&webp=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, high-angle view of smooth stones and pebbles scattered on a sandy surface under bright natural light.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, centered composition, textured, pattern, dark, monotone, grayscale, analogous colors, still-life, landscape, amateur, photorealism, incomplete art, abstract, fully focused subject, multiple focal points, close up shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://b2022661.smushcdn.com/2022661/wp-content/uploads/2026/04/2026May_winchester_dunes.jpg?lossy=0&strip=1&webp=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four off-road vehicles traverse a vast sandy dune landscape with tire tracks, under an overcast sky, near a forested ridge.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, rule of third, textured, solid, light, monotone, analogous colors, bright colors, landscape, action, candid, photorealism, illustration, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://b2022661.smushcdn.com/2022661/wp-content/uploads/2022/10/Astoria-Film-Museum-Photo-by-Jane-Ridley.jpg?lossy=0&strip=1&webp=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white sign for 'The Goonies' film location in front of a barred window, with text detailing the movie's connection to the historic jail.
+- Keywords: natural, moderate, light on subject, vertical composition, centered composition, point of view shot, textured, solid, dark, monotone, two tone, grayscale, historical, street, architectural, text heavy, graphic design, typography, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://b2022661.smushcdn.com/2022661/wp-content/uploads/2023/04/Salmon_dish_rice-500x356.jpg?lossy=0&strip=1&webp=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully plated salmon dish with wild rice, greens, and edible flowers, presented on a wooden board with warm, natural lighting.
+- Keywords: soft, light on subject, natural, centered composition, high angle photo, framed image, solid, blurred, dark, autumnal colors, bright colors, complementary colors, still-life, product, staged, photorealism, illustration, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://b997159.smushcdn.com/997159/wp-content/uploads/2014/10/Tillamook-County-Cape-Lookout.jpg?lossy=1&strip=1&webp=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A paraglider prepares to launch from a grassy cliff overlooking a coastal beach under a bright blue sky.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, vertical composition, textured, blurred, bright colors, complementary colors, analogous colors, landscape, action, sky, photorealism, incomplete art, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://shop.visittheoregoncoast.com/cdn/shop/files/9798886470468_jpg.webp?v=1711381139&width=533" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene coastal sunset in Oregon with rock formations, tidal pools, and vibrant sky, overlaid with travel guide text.
+- Keywords: natural, soft, colored, low angle photo, centered composition, vertical composition, gradient, textured, blurred, sunset colors, analogous colors, bright colors, landscape, sky, still-life, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, negative space
+
+#### Image 7
+
+<img src="https://b997159.smushcdn.com/997159/wp-content/uploads/2014/08/Tillamook-Coast-Neahkahnie-Mountain-Trails.jpg?lossy=1&strip=1&webp=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group hikes along a forest trail surrounded by tall trees and lush green undergrowth under soft natural light.
+- Keywords: natural, soft, moderate, low angle photo, vertical composition, point of view shot, textured, wood, analogous colors, bright colors, landscape, candid, botanical, photorealism, amateur, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry
+
+#### Image 8
+
+<img src="https://b2022661.smushcdn.com/2022661/wp-content/uploads/2023/04/tuna-sandwitch-wild-2000x1100.jpg?lossy=0&strip=1&webp=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a halved sandwich with arugula and yellow fruit on a blue cutting board, with more sandwiches blurred in the background.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, corner shot, blurred, textured, wood, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://b997159.smushcdn.com/997159/wp-content/uploads/2014/09/Garibaldi-Museum-Oregon.jpg?lossy=1&strip=1&webp=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bronze statue of a historical figure in colonial attire stands on a pedestal in a museum with wooden walls and exhibits in the background.
+- Keywords: moderate, light on subject, soft, centered composition, framed image, audience perspective, textured, wood, blurred, monotone, analogous colors, dark, historical, still-life, interior, vintage, photorealism, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://b997159.smushcdn.com/997159/wp-content/uploads/2016/05/top5-kidhikes.png?lossy=1&strip=1&webp=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl points at an informational trail sign in a lush green forest on the Tillamook Coast, Oregon.
+- Keywords: natural, bright, light on subject, high angle photo, bird eye view, point of view shot, textured, wood, blurred, bright colors, analogous colors, candid, landscape, botanical, text heavy, graphic design, typography, fully focused subject, multiple focal points, shallow depth of field, high saturation, asymmetry, negative space

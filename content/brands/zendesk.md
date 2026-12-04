@@ -72,6 +72,90 @@ visual_term_image_urls: {}
 - [https://www.zendesk.com](https://www.zendesk.com)
 - [https://www.zendesk.co.jp](https://www.zendesk.co.jp)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://embed-ssl.wistia.com/deliveries/a3acf0fca1022efe455d6f92938e842b.webp?image_crop_resized=1280x720" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displays a video call with a smiling man, set on a desk with pencils and a green mug, against a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, framed image, blurred, solid, light, bright colors, analogous colors, complementary colors, portrait, still-life, interior, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://web-assets.zendesk.com/images/AMER/client-portal-software-hero.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a light green top sits at a wooden table, using a tablet and smartphone in a bright, modern office setting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, light, pastel colors, analogous colors, bright colors, staged, portrait, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://web-assets.zendesk.com/images/AMER/help-desk-software-hero-optimized.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in an orange vest and headphones sits on a wooden bench by a lake, holding a paddle, with a green mug beside him.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, blurred, gradient, bright colors, complementary colors, aquatic colors, portrait, staged, fashion, photorealism, graphic design, cut-out, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast
+
+#### Image 4
+
+<img src="https://web-assets.zendesk.com/cdn-cgi/image/width=1200,q=45,f=auto/zendesk/pages/pricing/featured/Blockframe_Integrations.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A centered graphic showing Zendesk at the core, connected to various software logos like Slack, Asana, Zoom, and Shopify in a radial layout.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, bright colors, complementary colors, two tone, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://web-assets.zendesk.com/cdn-cgi/image/width=3840,q=45,f=auto/content/customers/Tesco/Tesco_apps.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five gourmet appetizers arranged in a row on a metallic tray, showcasing varied textures and fillings.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, textured, light, autumnal colors, analogous colors, bright colors, still-life, product, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://zendeskforteams.com/images/marketplace-listing/Green_header_1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean graphic announcement of Zendesk to Microsoft Teams integration with logos and celebratory text on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, light, pastel colors, two tone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://web-assets.zendesk.com/images/AMER/live-chat-software-hero.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman wearing headphones works on a laptop at a wooden desk with a serene lake and mountains in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, gradient, bright, aquatic colors, pastel colors, complementary colors, portrait, staged, landscape, photorealism, graphic design, cut-out, shallow depth of field, fully focused subject, isolated focal point, negative space, high saturation
+
+#### Image 8
+
+<img src="https://web-assets.zendesk.com/images/p-capabilities/ticketing-system/hero-2x.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in business attire with headsets pass a baton, smiling, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, audience perspective, solid, light, bright colors, complementary colors, analogous colors, staged, action, group, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, negative space, high saturation, symmetric
+
+#### Image 9
+
+<img src="https://web-assets.zendesk.com/images/AMER/top-ai-agents-hero-optimized.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling older woman with short white hair and glasses, wearing a green and red striped sweater, uses a smartphone while sitting on a couch.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, portrait, staged, fashion, photorealism, graphic design, illustration, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://embed-ssl.wistia.com/deliveries/54f3215a9170d2d605b56c416fe669b8.webp?image_crop_resized=1280x720" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist image with the word 'Collaboration' in dark teal text centered on a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, grayscale, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
 ## Additional Properties
 
 | Property | Value |
