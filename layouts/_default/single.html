@@ -36,8 +36,13 @@
         </div>
     </header>
 
+    <!-- Page section jump-nav: built dynamically in page-toc.js by scanning
+         the actual headings below, so every section a brand page happens to
+         have is always listed — nothing hardcoded, nothing missed. -->
+    <nav class="toc-nav" aria-label="Jump to section" data-toc-root></nav>
+
     <!-- One-Degree Connections Section (ConceptNet Style) -->
-    <section class="connections-section">
+    <section class="connections-section" id="connections">
         <h2>🔗 Connections</h2>
         
         <!-- Sectors -->
@@ -277,7 +282,7 @@
 
     <!-- Color Analysis Section -->
     {{ if or .Params.dominant_colors .Params.color_tones }}
-    <section class="connections-section color-section">
+    <section class="connections-section color-section" id="color-profile">
         <h2>🎨 Color Analysis</h2>
         
         {{ with .Params.dominant_colors }}
@@ -306,7 +311,7 @@
 
     <!-- Brand Guidelines Entities (spaCy extracted) -->
     {{ if or .Params.logo_elements .Params.brand_colors .Params.typographies .Params.imagery_styles }}
-    <section class="connections-section guidelines-section">
+    <section class="connections-section guidelines-section" id="brand-identity">
         <h2>📐 Brand Identity Elements</h2>
         <p class="section-note">Find brands with similar styling</p>
         
@@ -358,7 +363,7 @@
 
     <!-- Visual Attributes Section -->
     {{ if or .Params.lightings .Params.perspectives .Params.photography_genres .Params.concepts }}
-    <section class="connections-section visual-section">
+    <section class="connections-section visual-section" id="visual-attributes">
         <h2>👁️ Visual Attributes</h2>
         
         {{ with .Params.lightings }}
@@ -453,7 +458,7 @@
 
     <!-- Human Visual Attributes -->
     {{ if or .Params.hair_styles .Params.facial_expressions .Params.clothing_styles .Params.posings }}
-    <section class="connections-section human-section">
+    <section class="connections-section human-section" id="human-attributes">
         <h2>👤 Human Attributes</h2>
         
         {{ with .Params.hair_styles }}
@@ -536,7 +541,7 @@
     {{ end }}
 
     <!-- Content (Brand Guidelines, then Promotion Insights, then Properties) -->
-    <section class="content-section">
+    <section class="content-section" id="full-profile">
         {{ .Content }}
     </section>
 
