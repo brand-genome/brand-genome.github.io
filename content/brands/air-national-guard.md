@@ -154,6 +154,43 @@ visual_term_image_urls: {}
 - Do not place the wordmark within a graphic shape of any kind.
 - Do not use the wordmark on any image or textured background with less than 50% contrast.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.airforce.com:443/content/dam/airforce/en/images/fy25-ang-updates/ANGWaysToServe_header.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Soldiers in camouflage walk toward a military aircraft on a tarmac during golden hour.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, gradient, monotone, sunset colors, autumnal colors, candid, group, action, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, natural lighting, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.airforce.com:443/content/dam/airforce/en/videos/total-force-videos/ways-to-serve-ang-/long-form-videos/ServeYourWay_Powell_1600x900.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman works on a laptop in a dimly lit room illuminated by green desk lamps, with a person standing nearby in shadow.
+- Keywords: dark, colored, light on subject, rule of third, audience perspective, centered composition, blurred, wood, monotone, two tone, candid, portrait, interior, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, isolated focal point, silhouette, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.airforce.com:443/content/dam/airforce/en/images/fy25-image-updates/ang-wts/ANG_BonusBanner_Desktop.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stealth fighter jet on a snowy airfield at sunset, with warm golden light and visible cockpit and tail markings.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, centered composition, gradient, textured, dark, sunset colors, monotone, analogous colors, action, staged, product, photorealism, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, silhouette
+
+#### Image 4
+
+<img src="https://www.airforce.com:443/content/dam/airforce/en/images/total-force-2023/tf-mega-menu/female-airman.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling female pilot in a flight suit stands in front of an aircraft, arms crossed, with visible name and rank patches.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, blurred, textured, background as frame, two tone, analogous colors, monotone, portrait, staged, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

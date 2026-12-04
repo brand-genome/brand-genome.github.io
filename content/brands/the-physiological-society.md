@@ -78,6 +78,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://physoc.onlinelibrary.wiley.com/pb-assets/hub-assets/physoc/images/Portrait-photo-Oscar-Horwath.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a man in a dark polo shirt against a plain white background, centered and well-lit.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, transparent, monotone, analogous colors, dark, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://physoc.onlinelibrary.wiley.com/pb-assets/hub-assets/physoc/images/A-Ida-picture.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black t-shirt stands against a plain light background, facing the camera with a neutral expression.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, blurred, monotone, grayscale, two tone, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://portal.physoc.org/Portals/_default/Skins/PhySoc/images/legacy/logo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo of The Physiological Society with blue wave design and dark blue text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, aquatic colors, analogous colors, graphic design, typography, abstract, wave pattern, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 4
+
+<img src="https://portal.physoc.org/DesktopModules/WebShopMiniCart/Images/basket-icon.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized icon of a shopping basket with blue handles, rendered in a flat, two-tone design with a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, two tone, grayscale, monotone, product, still-life, graphic design, illustration, typography, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

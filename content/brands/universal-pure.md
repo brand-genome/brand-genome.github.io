@@ -69,3 +69,16 @@ visual_term_image_urls: {}
 ### 2017
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img.foodlogistics.com/files/base/acbm/scn/image/2025/04/Top_3PL___Cold_Storage_Providers_resized_2025.67fd6b9ddb320.png?auto=format%2Ccompress&amp;q=70&amp;w=400" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo featuring a gear with text 'FOOD LOGISTICS TOP 2025 3PL & COLD STORAGE PROVIDERS' in bold, orange and gray colors.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, bright colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+

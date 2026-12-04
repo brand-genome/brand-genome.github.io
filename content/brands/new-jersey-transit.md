@@ -316,6 +316,27 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.njtransit.com/assets/MyTransit-Web-Header.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman using her phone with text overlay promoting transit alerts, set against a light patterned background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, pattern, gradient, light, bright colors, complementary colors, two tone, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.njtransit.com/assets/station-park-ride-to-banner.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a modern transit station with a train, glass staircases, and a parking structure at sunset.
+- Keywords: natural, bright, light glare, panorama view, centered composition, audience perspective, solid, textured, sunset colors, bright colors, analogous colors, architectural, landscape, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

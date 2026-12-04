@@ -163,3 +163,16 @@ visual_term_image_urls: {}
 ##### Marketing Applications
 
 - There will be many opportunities for marketing the ASD brand / identity. A few examples of identity extension are shown here to illustrate how important it is to maintain continuity across all products and mediums. As the district considers various new ways to market their logos, vendors should always make sure to proof new layouts / applications with their district contact for authoriza­tion.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cmsv2-assets.apptegy.net/uploads/5569/file/5193312/6a92db05-de26-42e3-9ada-1d9242b3e255.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five people in red and white golf attire pose with a championship plaque on a grassy field under a bright sky.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, bright colors, two tone, complementary colors, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+

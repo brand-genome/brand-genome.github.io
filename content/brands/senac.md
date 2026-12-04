@@ -74,6 +74,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sp.senac.br/documents/20125/41488/AdobeStock_182045199.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Diverse group of students walking outside a modern school building, smiling and carrying backpacks.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, corner shot, blurred, textured, pattern, bright colors, analogous colors, pastel colors, candid, group, street, photorealism, staged, illustration, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

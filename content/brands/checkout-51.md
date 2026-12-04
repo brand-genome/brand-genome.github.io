@@ -69,3 +69,16 @@ visual_term_image_urls: {}
 ### 2017
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://support.checkout51.com/hc/article_attachments/360046299574/qty-mc-english.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a mobile app showing a cash-back offer for Spaghettios with explanatory text and arrows.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

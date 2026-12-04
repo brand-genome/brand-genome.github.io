@@ -437,6 +437,19 @@ visual_term_image_urls: {}
 - Required Elements: Rounded corner box with gradient Garmin logo @
 - Download: box.com account >International Offices >GARMIN CORPORATE Garmin Logo & Guidelines> Templates and References
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.garmincdn.com/gdc/Landing-Pages/Aviation/44290-Aviation%20Government%20and%20Defense%20Landing%20Page/44290-video-full-width-mobile.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A military jet marked '04' and 'Tactical Air' sits on a tarmac under an overcast sky, with ground crew and equipment in the background.
+- Keywords: natural, soft, moderate, low angle photo, rule of third, centered composition, blurred, textured, dark, monotone, two tone, grayscale, action, staged, historical, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, low saturation, low contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

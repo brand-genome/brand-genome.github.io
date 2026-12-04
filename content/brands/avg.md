@@ -264,6 +264,27 @@ visual_term_image_urls: {}
 - Please don't place our logo on colors or backgrounds that obscure it and make it hard to read such as red.
 - Never break it up and never use either the symbol or the AVG word mark in isolation.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://4650993.fs1.hubspotusercontent-na1.net/hub/4650993/Blog_Content/Avg/Signal/AVG%20Signal%20Images/how_to_avoid_sugar_daddy_scams_signal/Signal-Sugar-Daddy-&amp;-Sugar-Baby-Scams-Thumb.jpg?width=312" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green top looks at her red phone on a city street, with a blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, textured, bright, bright colors, analogous colors, complementary colors, candid, portrait, street, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://support.avg.com/resource/1769084817000/support_resources/img/avg_redirect_img.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated woman in a headset stands on a platform, interacting with floating avatars and a phone icon, symbolizing customer support or communication.
+- Keywords: bright, soft, light on subject, bird eye view, altered perspective, centered composition, solid, transparent, bright colors, complementary colors, analogous colors, illustration, abstract, staged, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, artificial shadow, cut-out, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

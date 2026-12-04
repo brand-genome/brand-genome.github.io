@@ -80,6 +80,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.theaacorporate.com/sites/theaa/files/styles/mobile/public/2026-01/lee-morley-patrol-2026.jpg.webp?itok=lN27R367" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a tuxedo holds a yellow license plate reading '999 AA' at the AA Awards 2025, standing before a branded backdrop.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, pattern, dark, textured, two tone, bright colors, monotone, portrait, staged, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.theaacorporate.com/sites/theaa/files/styles/mobile/public/theaa/esg/jakob-pfaudler.jpg.webp?itok=C0uObMlR" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a man in a dark suit and light blue shirt against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, two tone, pastel colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.theaacorporate.com/sites/theaa/files/styles/mobile/public/2026-01/megan-tench-recovery-patrol-of-the-year.jpg.webp?itok=RU0rvjev" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black suit holds a yellow 'AA 3' sign at the AA Awards 2025 event backdrop.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, pattern, dark, textured, monotone, two tone, high contrast, portrait, staged, fashion, typography, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

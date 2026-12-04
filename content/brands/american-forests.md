@@ -380,6 +380,19 @@ visual_term_image_urls: {}
 - Truncate numbers where space is limited (e.g., years on x axis)
 - Legends take up space and can be complicated to read -where possible use labels instead (e.g., label each line on a line chart, label or annotate your bars, etc.)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://support.americanforests.org/wrpr/../images/content/pagebuilder/ecert3_resizedv2_.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing American Forests letterhead on the left and a lush forest waterfall on the right.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, vertical composition, textured, blurred, dark, analogous colors, two tone, landscape, botanical, still-life, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

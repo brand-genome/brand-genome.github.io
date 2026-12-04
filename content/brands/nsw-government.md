@@ -228,6 +228,19 @@ visual_term_image_urls: {}
 - Where Public Sans is not available, our alternative typeface is Arial.
 - When translating content, if Public Sans does not support a language, choose the most accessible and appropriate typeface available for that language.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nsw.gov.au/sites/default/files/styles/_medium/public/2022-06/29-women-in-small-business--6-iii810x540.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling barista in an apron stands behind a coffee shop counter with shelves and pastries in the background.
+- Keywords: soft, light on subject, natural, centered composition, audience perspective, rule of third, blurred, wood, textured, analogous colors, bright colors, pastel colors, portrait, candid, interior, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

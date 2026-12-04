@@ -72,6 +72,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pfes.nt.gov.au/sites/default/files/styles/900_wide/public/uploads/rich-text-with-images/2019-03/Questions%20-%20PFES.png?itok=SL6Jx52t" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic of two overlapping speech bubbles, one with a white question mark, on a plain background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, grayscale, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://ehq-production-australia.imgix.net/8646c7d2d90fe66658005ac949f36a99c8322691/original/1667539481/e72b655ddb4939fb1ec3a7dc19b067b6_ntg_primary_long_reverse_rgb.png?1667539481?auto=format&amp;auto=compress&amp;h=1500&amp;w=1500&amp;max-w=2500&amp;min-w=1500" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.pfes.nt.gov.au/sites/default/files/styles/900_wide/public/uploads/rich-text-with-images/2019-03/000%20-%20White.png?itok=CfcBZ8ol" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no discernible subjects, text, or features, appearing as a solid white canvas.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.pfes.nt.gov.au/sites/default/files/styles/900_wide/public/uploads/rich-text-with-images/2019-03/24%20Sun%20Moon.png?itok=-LrXDRjT" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

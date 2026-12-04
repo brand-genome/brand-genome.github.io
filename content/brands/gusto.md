@@ -80,6 +80,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://res.cloudinary.com/dja3z8nt6/image/upload/v1761093065/wp-migration/launch-application.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate in an office, reviewing documents, with a checklist overlay indicating completed tasks.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, light, analogous colors, bright colors, two tone, candid, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://res.cloudinary.com/dja3z8nt6/image/upload/v1773944876/wp-migration/optimize-app-performance%25402x-1024x676.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three overlapping data visualization charts: pie, line, and bar, in teal and light blue tones on a clean white background.
+- Keywords: bright, soft, light on subject, corner shot, altered perspective, centered composition, solid, transparent, light, analogous colors, aquatic colors, pastel colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, artificial shadow
+
+#### Image 3
+
+<img src="https://res.cloudinary.com/dja3z8nt6/image/upload/v1773944801/wp-migration/hero-gusto-developer%25402x-scaled.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women collaborate on a laptop in a bright, modern office with natural light and blurred background activity.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, light, pastel colors, analogous colors, monotone, candid, interior, portrait, photorealism, text heavy, illustration, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://res.cloudinary.com/dja3z8nt6/image/upload/v1773944848/wp-migration/gusto-documentation%25402x-300x274.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, minimalist screenshot of the Gusto API documentation page showing authentication details and authorization code flow.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, pastel colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

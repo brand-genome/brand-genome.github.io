@@ -73,6 +73,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.topdesk.com/wp-content/media/sites/30/book-topdesk-demo-talk-expert.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red ribbed top and black pants poses against a bright blue and green geometric background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, complementary colors, two tone, portrait, fashion, staged, graphic design, photorealism, cut-out, fully focused subject, isolated focal point, mid shot, high saturation, negative space
+
+#### Image 2
+
+<img src="https://www.topdesk.com/wp-content/media/sites/30/book-demo-topdesk-trial-expert-03.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling blonde woman in a beige sweater and dark jeans against a bright blue and orange geometric background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, complementary colors, two tone, portrait, fashion, staged, graphic design, photorealism, cut-out, fully focused subject, isolated focal point, mid shot, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.topdesk.com/wp-content/themes/macgyver/img/what-is-in-this-topdesk-ebook.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a tablet showing a hand placing a letter into a mailbox, set against a sunny sky and wavy horizon.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, solid, gradient, bright colors, pastel colors, complementary colors, still-life, abstract, product, illustration, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, high saturation
+
+#### Image 4
+
+<img src="https://uploads-eu-west-1.insided.com/topdesk-en/icon/200x200/e4af9b61-164e-4db7-9781-c531b9fbf3e3.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant blue butterfly rests on a green leaf, with a blurred natural background emphasizing its vivid wings.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, high angle photo, blurred, textured, green, bright colors, complementary colors, aquatic colors, botanical, still-life, nature, photorealism, macro shot, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://developers.topdesk.com/img/topdesk_api_logo_white.53e624fdd4c879140b52.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white background with no visible subjects or text, appearing blank and uniform.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, vertical composition, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

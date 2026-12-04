@@ -63,3 +63,16 @@ visual_term_image_urls: {}
 ## Official Websites
 
 - [https://www.keyclub.org/start-strong-zambia](https://www.keyclub.org/start-strong-zambia)
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.squarespace-cdn.com/content/v1/518b1a48e4b0826a8ac7fdd2/1608499632485-DUL5YE5ORBNOISKPMZ47/image-asset.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pastel green cover of 'The Carolinas Blueprint' with floral borders, bees, butterflies, and centered text for Spring 2023.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, pattern, pastel colors, bright colors, analogous colors, graphic design, illustration, typography, fully focused subject, multiple focal points, isolated focal point, high saturation, symmetric, negative space
+

@@ -75,6 +75,43 @@ visual_term_image_urls: {}
 - [https://ir.emerson.com](https://ir.emerson.com)
 - [http://www.emerson.com](http://www.emerson.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ir.emerson.com/sec-filings/all-sec-filings/content/0000032604-24-000041/emr-20240930_g2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line graph comparing 5-year cumulative total returns of Emerson Electric, S&P 500, and S&P 500 Capital Goods Index from 9/19 to 9/24.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://ir.emerson.com/sec-filings/all-sec-filings/content/0000032604-25-000087/emr-20250930_g2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line graph comparing 5-year cumulative total returns of Emerson Electric Co., S&P 500, and S&P 500 Capital Goods Index from 9/20 to 9/25.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://d1io3yog0oux5.cloudfront.net/_17d8b169acb0d6d1f541d58a835d7128/emerson/files/pages/emerson/db/1034/description/ESG_2024_Figure_27.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular graphic design highlighting five key elements that make a company culture unique, with colorful arcs and centered text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 4
+
+<img src="https://ir.emerson.com/sec-filings/all-sec-filings/content/0000032604-19-000048/logo_emersona10.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Emerson logo with a blue and silver spiral symbol above bold blue text on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, two tone, monotone, analogous colors, product, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

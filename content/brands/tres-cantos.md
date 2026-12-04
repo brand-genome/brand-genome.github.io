@@ -269,6 +269,43 @@ visual_term_image_urls: {}
 - Sus márgenes de respeto cumplirán la pauta expresada en el punto 02.3.6. de este manual.
 - La relación formal entre las marcas "AYUNTAMIENTO DE TRES CANTOS" y "TRES CANTOS respira vida" o las futuras submarcas que se realicen deben cumplir estas proporciones para que la identidad del AYUNTAMIENTO DE TRES CANTOS se mantenga y refuerce en cada aplicación.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://transparencia.trescantos.es/imagenes/transparencia_head_es.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale text-based image displaying 'Portal de Transparencia' on a solid light background with no additional visual elements.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, typography, graphic design, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="http://web.trescantos.es/contenido/cultura/Cursos2025_2026-300x160.jpg.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage showing yoga practice, a hand reaching toward headphones, computer use, and a map, suggesting wellness, technology, and navigation.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, light, bright colors, monotone, pastel colors, candid, interior, action, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://transparencia.trescantos.es/imagenes/logo_head.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo of Ayuntamiento Tres Cantos featuring a blue shield with crown and text in bold blue on white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, corner shot, solid, transparent, light, two tone, monotone, aquatic colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="http://web.trescantos.es/contenido/imagenes/identidad_102-scaled.jpg.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, modern logo for DOS.DOS RADIO with a smiley face icon, blue and gray text, and frequency details on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, two tone, monotone, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

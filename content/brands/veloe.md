@@ -68,3 +68,16 @@ visual_term_image_urls: {}
 ### 2021
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://veloe.eu/wp-content/themes/betheme-child/resources/assets/images/veloe-logo.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, grayscale, bright colors, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+

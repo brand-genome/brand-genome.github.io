@@ -179,6 +179,27 @@ visual_term_image_urls: {}
 - DON'T ADD COLORS TO INDIVIDUAL ELEMENTS.
 - DON'T PLACE THE LOGO ON A COLORED BACKGROUND.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cbb.gov.bh/wp-content/uploads/2019/01/DSC_9930-e1547130484227-300x218.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden coin with Arabic inscriptions lies on a dark textured surface, photographed from above in a studio setting.
+- Keywords: studio, light on subject, moderate, centered composition, bird eye view, high angle photo, textured, dark, pattern, two tone, monotone, still-life, product, historical, text heavy, typography, vintage, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.cbb.gov.bh/wp-content/uploads/2019/01/DSC_9140-1919x392-1-1-300x61.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing a Bahraini coin on a wooden door and a warmly lit interior with framed portraits and floral arrangements.
+- Keywords: colored, light on subject, soft, centered composition, panorama view, framed image, wood, textured, solid, analogous colors, monotone, two tone, interior, architectural, still-life, typography, graphic design, text heavy, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

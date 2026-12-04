@@ -159,6 +159,19 @@ visual_term_image_urls: {}
 - Illustration style for merchandise, advertisement and web assets. Rounded brush styles and halftone shading.
 - This is the current line-up of Beyond Hello merch available at shop.iushico.com
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://theme.zdassets.com/theme_assets/11709088/9040a163f7b79cce8290ca134f0d7e962409d562.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist yellow line illustration of a person with a heart on their chest, set against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, bright colors, pastel colors, portrait, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

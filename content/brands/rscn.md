@@ -74,6 +74,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://rscn.org.jo/uploaded_files/media-center/press/image/416/small.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern desert structure with a stone pathway leading to a covered entrance, set against rocky hills under natural light.
+- Keywords: natural, bright, soft, centered composition, rule of third, low angle photo, textured, solid, dark, monotone, analogous colors, earth tones, architectural, landscape, interior, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://rscn.org.jo/uploaded_files/media-center/press/image/413/medium.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hikers sit on a rocky outcrop overlooking a rugged mountain landscape during soft daylight.
+- Keywords: natural, soft, light on subject, high angle photo, rule of third, point of view shot, textured, blurred, gradient, monotone, analogous colors, pastel colors, landscape, candid, amateur, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://rscn.org.jo/uploaded_files/homeSlider/image/1/larg.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of eight vertical landscape and architectural photos showcasing natural scenery, ruins, wildlife, and modern structures under bright natural light.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, high angle photo, textured, pattern, solid, autumnal colors, analogous colors, bright colors, landscape, architectural, historical, photorealism, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

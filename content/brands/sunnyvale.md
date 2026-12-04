@@ -71,6 +71,59 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://townofsunnyvale.org/Assets/Images/IconShareFacebook.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale image of a lowercase 'f' centered on a light background, resembling a typographic graphic.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, light, grayscale, monotone, two tone, abstract, typography, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, low contrast
+
+#### Image 2
+
+<img src="https://api.recollect.net/api/widget.gif?area=Sunnyvale&amp;service=waste&amp;action=impression&amp;type=tabbed_widget&amp;_=1781643372405" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="http://img.youtube.com/vi/xZfCzJvFxPE/0.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue shirt stands in front of a wine shelf, with text overlay identifying him as a restaurant owner.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, textured, wood, dark, analogous colors, monotone, portrait, interior, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://townofsunnyvale.org/Common/images/jobs/jobsExplain.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated digital interface with red-framed text blocks, light background, and obscured content, resembling a form or document.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, monotone, grayscale, two tone, abstract, graphic design, text heavy, incomplete art, fully focused subject, close up shot, isolated focal point, pixelated image, low contrast, asymmetry
+
+#### Image 5
+
+<img src="http://img.youtube.com/vi/WpZy-u8qjjM/0.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a light blue shirt stands in a grocery store, speaking, with blurred shelves and customers in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://townofsunnyvale.org/Assets/Images/IconShareEmail.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated grayscale image featuring a centered, symmetrical 'X' shape on a dark textured background.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, altered perspective, solid, textured, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, pixelated image, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -75,6 +75,83 @@ visual_term_image_urls: {}
 - [http://www.microfocus.com/resources](http://www.microfocus.com/resources)
 - [http://www.microfocus.com](http://www.microfocus.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://play.vidyard.com/gGZGKUuHEAr9T3mjSLEWxr.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses and a sweater checks his phone on a city street, with modern buildings blurred in the background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, centered composition, blurred, textured, dark, monotone, analogous colors, neutral colors, portrait, candid, street, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://play.vidyard.com/AnWMg4rVZDL43nk6r7SiYz.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a dashboard interface with charts, graphs, and text elements in a business analytics software application.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, pastel colors, bright colors, complementary colors, product, abstract, still-life, graphic design, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://play.vidyard.com/mkAcStcSmdL3vK8StaBc2D.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a performance engineering dashboard with AI-assisted troubleshooting analysis and metrics visualization.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, two tone, bright colors, product, staged, abstract, graphic design, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://play.vidyard.com/a8qiu1SqwfNw39qpzkGQM3.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a software application interface with a start page, solution explorer, and AI assistant panel.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, bright colors, two tone, monotone, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://play.vidyard.com/XeX7xXENq17CbviNtCaX4m.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a software interface for managing document types, showing fields for name, description, retention policy, and attributes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://play.vidyard.com/6PrQR5d6FohE8fNVY8Ersf.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a software vulnerability dashboard displaying a list of CVEs, dependencies, and review statuses in a clean, text-heavy interface.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, two tone, grayscale, product, abstract, still-life, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://play.vidyard.com/gJVFd1YPTbAynTaYfmJRB9.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern OpenText office building with glass facade, surrounded by greenery and a nearby water body.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, monotone, two tone, analogous colors, architectural, landscape, interior, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://play.vidyard.com/ApepLkzJ9VahdgiJ1TkGaq.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four diverse professionals walking and talking in a bright office hallway, captured from a low angle.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, solid, blurred, bright colors, pastel colors, complementary colors, group, candid, portrait, photorealism, wave pattern, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://play.vidyard.com/2R6eWJLoXavpWB8VRm2nk5.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit desk with stacks of books and papers, a person's hands reading, highlighted by a magnified circular inset showing a close-up of an open book.
+- Keywords: dark, colored, light on subject, high angle photo, centered composition, point of view shot, textured, blurred, monotone, two tone, still-life, staged, interior, photorealism, text heavy, vintage, shallow depth of field, isolated focal point, partly focused subject, high contrast, low saturation, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

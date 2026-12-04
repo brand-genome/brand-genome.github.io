@@ -177,6 +177,91 @@ visual_term_image_urls: {}
 - Don’t use the logo white on black
 - Don’t separate logo components
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/blt03597be58d747366/6a15906bb03c65949e60a1bc/Hero_Section_B_Desktop.png?branch=prod_alias&amp;format=jpg&amp;quality=70&amp;width=3456&amp;crop=3360" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of fashion photos featuring diverse models in Calvin Klein underwear and apparel, showcasing bold colors and confident poses in studio and urban settings.
+- Keywords: bright, studio, soft, centered composition, rule of third, vertical composition, solid, blurred, light, bright colors, pastel colors, complementary colors, fashion, portrait, product, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/blt0d5d5da44f68ddcf/69bbe44dfe5787d7f9916583/1_B.png?branch=prod_alias&amp;format=webply&amp;quality=70&amp;width=864&amp;crop=1200" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman models black Calvin Klein lingerie with white waistbands against a bright, solid background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, two tone, grayscale, fashion, product, beauty, photorealism, text heavy, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/bltbbc4d765628efb50/69284c0b46bc0e13079aca08/1_D.png?branch=prod_alias&amp;format=webply&amp;quality=70&amp;width=384&amp;crop=1200,1600,x0,y0" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman in a blue patterned denim jacket and white tee poses against a plain white background, looking directly at the camera.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, two tone, analogous colors, monotone, portrait, fashion, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/blte6b73942117c885b/6968ab3d5b5b2f7c1e8fe507/1_E.png?branch=prod_alias&amp;format=webply&amp;quality=70&amp;width=384&amp;crop=1200,1600,x0,y0" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Calvin Klein CK One perfume bottles, one white and one transparent, displayed on a dark surface against a light gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, gradient, monotone, grayscale, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/blt1c570f2c68efd134/69ca7d33871fcdc3919b56ef/PLP_Espot_Desktop_01.jpg?branch=prod_alias&amp;format=webply&amp;quality=70&amp;width=1728&amp;crop=1500" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white dress sits on a bench with a man lying beside her, both in white, against a blurred natural backdrop during golden hour.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright, monotone, two tone, pastel colors, portrait, fashion, staged, photorealism, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/blt4c1934bf4a9767a2/6a181fdf028d96f013bbd34c/Hero_Section_B_Desktop.png?branch=prod_alias&amp;format=jpg&amp;quality=70&amp;width=3456&amp;crop=3360" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of fashion photos featuring diverse models in Calvin Klein underwear and apparel, showcasing bold colors and confident poses in studio and urban settings.
+- Keywords: bright, studio, soft, centered composition, rule of third, high angle photo, solid, blurred, light, bright colors, pastel colors, complementary colors, fashion, portrait, product, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/bltebead84a4d219d70/69d514b72ba75859cc4e092e/PLP_Espot_Desktop_02.jpg?branch=prod_alias&amp;format=webply&amp;quality=70&amp;width=1728&amp;crop=1500" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in red Calvin Klein lingerie poses against a wooden backdrop, with a close-up of her torso beside her.
+- Keywords: natural, hard, light on subject, centered composition, vertical composition, high angle photo, textured, wood, dark, bright colors, two tone, analogous colors, fashion, beauty, product, photorealism, staged, incomplete art, fully focused subject, close up shot, mid shot, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/bltb28f2eb0c41ea7f2/689b2b8e8df39062d24f1d55/PLP_Espot_Mobile_02.png?branch=prod_alias&amp;format=webply&amp;quality=70&amp;width=864&amp;crop=2400" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A shirtless male model poses in Calvin Klein underwear against a gradient background, showcasing a fit physique in a studio fashion shot.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, light, monotone, grayscale, two tone, fashion, portrait, product, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/blt75d843f89f8ccf5f/67643bf4a827848475a260e8/_Gift_Card._001.jpeg?branch=prod_alias&amp;format=webply&amp;quality=70" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Calvin Klein gift card with black text, angled on a light gray background, casting a soft shadow.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, corner shot, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 10
+
+<img src="https://eu-images.contentstack.com/v3/assets/bltba21507b68af827e/blt576406518bac4000/69ca7e324226da9e676d4940/PLP_Espot_Desktop_01.jpg?branch=prod_alias&amp;format=webply&amp;quality=70&amp;width=1728&amp;crop=1500" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white shirt stands outdoors on a modern terrace, gazing thoughtfully into the distance with soft natural lighting.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, vertical composition, blurred, transparent, solid, monotone, two tone, bright colors, fashion, portrait, staged, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

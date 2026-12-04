@@ -382,6 +382,19 @@ visual_term_image_urls: {}
 - ► Audi Red is reserved for branding, the rhombi, lesenes and specific objects that are thematically connected to the installation. Vehicles must not be presented on red floors.
 - Surfaces quoting the Audi Sport performance materials become the exhibited vehicles' environment
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://uploads.audi.com/system/production/media_contacts/515/photos/793ef33ae953b3e14c5d3edabea4a1c43cc6ca65/public_Sabrina_Kolb.jpg?1655196076" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with neutral expression, wearing a light blouse, against a solid gray background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, dark, light, monotone, grayscale, two tone, portrait, staged, beauty, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

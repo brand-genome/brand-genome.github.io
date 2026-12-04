@@ -82,6 +82,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cropscience.bayer.us/background/effective_against.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green tractor sprays a field of crops under a bright sky with large white text in the background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, worm eye view, blurred, gradient, solid, bright colors, analogous colors, two tone, landscape, action, botanical, typography, graphic design, text heavy, shallow depth of field, bokeh effect, partly focused subject, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.cropscience.bayer.us/background/use-and-mixing.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in a field of green crops conversing, with large teal graphic elements overlaid in the background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, eye level, blurred, gradient, textured, analogous colors, aquatic colors, bright colors, candid, landscape, botanical, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, high saturation
+
+#### Image 3
+
+<img src="https://www.cropscience.bayer.us/background/Registered-Crops_US.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up low-angle shot of a tractor spraying a field, with a blurred background and vibrant autumnal colors.
+- Keywords: natural, bright, light on subject, low angle photo, worm eye view, rule of third, blurred, gradient, textured, autumnal colors, analogous colors, bright colors, landscape, action, botanical, photorealism, graphic design, wave pattern, shallow depth of field, isolated focal point, partly focused subject, motion capture, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.cropscience.bayer.us/benefits-icons/wide-window-of-application-icon.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue calendar icon centered within a teal circle on a white background, representing a simple graphic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, aquatic colors, graphic design, abstract, product, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.cropscience.bayer.us/benefits-icons/low-use-rates-icon.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular icon with three blue water drops transforming into one via a green arrow, symbolizing water conservation or efficiency.
+- Keywords: bright, light on subject, soft, centered composition, framed image, vertical composition, solid, transparent, light, two tone, bright colors, aquatic colors, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

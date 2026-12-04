@@ -320,3 +320,16 @@ visual_term_image_urls: {}
 - People photography refers to images of individual members of staff. Images should be converted to grayscale (black and white) before use to keep consistency across materials.
 - These images should be used for: > Engineering Insights pages and featured images > Industry Insights pages > Biogs > Event pages and social graphics > On some printed and digital materials.
 - For CSR Testimonial website banners please use the pink gradient overlay on top of an image. The overlay opacity should be set to 65%.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://recruitment.ssb.gov.in/login_file/assets/img/new-star.gif" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, minimalist image with centered text on a solid background, featuring high contrast and typographic emphasis.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+

@@ -79,6 +79,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.prodeca.cat/sites/default/files/2026-06/cft-india-2026.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing blue digital network map of India against a dark background, with interconnected nodes and lines forming a futuristic design.
+- Keywords: dark, colored, light on subject, centered composition, bird eye view, altered perspective, solid, gradient, monotone, aquatic colors, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, bright focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

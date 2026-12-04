@@ -81,6 +81,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nybgshop.org/cdn/shop/files/MockupFP26TshirtsTieA2_f37227bf-c392-4638-a19c-ea3546a4cdc3.webp?v=1779391050&amp;width=750" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tie-dye t-shirt with a colorful 'Flower Power' graphic design, featuring flowers, a birdcage, and NYBG text, displayed against a pink background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, light, bright colors, complementary colors, pastel colors, product, fashion, still-life, illustration, graphic design, typography, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

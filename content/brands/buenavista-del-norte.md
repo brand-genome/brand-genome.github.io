@@ -267,6 +267,91 @@ visual_term_image_urls: {}
 - Se utilizará la referencia correspondiente según el soporte, en otros casos se utilizará la referencia más aproximada
 - La familia tipográfica escogida es la SeraVek Es una familia muy completa que aporta variedad al conjunto tipográfico de la marca además de mantener la línea contemporánea de la marca.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.buenavistadelnorte.es/wp-content/uploads/2022/06/65c1b93c-e6f4-45f3-878f-73643b2b5b65-1280x960.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a stone wall and concrete structure overlooking a coastal landscape with green fields and the ocean under an overcast sky.
+- Keywords: natural, soft, moderate, high angle photo, corner shot, point of view shot, textured, solid, dark, monotone, analogous colors, grayscale, architectural, landscape, amateur, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, negative space, low saturation
+
+#### Image 2
+
+<img src="https://buenavistadelnorte.travel/wp-content/uploads/2025/09/Fiestas-de-Masca-980x1386.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A festive poster for 2025 Immaculate Conception celebrations in Masca, featuring religious imagery, floral designs, and event details.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, pastel colors, bright colors, analogous colors, still-life, botanical, graphic design, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, cut-out
+
+#### Image 3
+
+<img src="https://buenavistadelnorte.travel/wp-content/uploads/2022/04/MG_5867-1280x853.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic high-angle view of a rural village nestled in green hills with terraced fields and scattered houses under a bright sky.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, solid, analogous colors, bright colors, autumnal colors, landscape, architectural, botanical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://buenavistadelnorte.travel/wp-content/uploads/2022/04/naturaleza_primeratarjeta-980x654.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, natural landscape photo of green hills, rocky slopes, and a small stone hut under a clear sky.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, panorama view, textured, gradient, solid, analogous colors, bright colors, landscape, botanical, amateur, photorealism, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://buenavistadelnorte.travel/wp-content/uploads/2022/04/DSCN0557-480x360.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A church altar with a statue of San Bartolome, surrounded by red roses and ornate candle holders, under natural lighting.
+- Keywords: natural, moderate, light on subject, centered composition, low angle photo, audience perspective, textured, wood, solid, bright colors, analogous colors, complementary colors, interior, still-life, historical, photorealism, vintage, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.buenavistadelnorte.es/wp-content/uploads/2017/06/FACTURA-ELECTRONICA-768x576.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a computer monitor displaying 'Factura Electrónica' with a 3D invoice emerging from the screen and keyboard.
+- Keywords: bright, studio, light on subject, altered perspective, corner shot, centered composition, solid, transparent, two tone, bright colors, aquatic colors, product, still-life, staged, illustration, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.buenavistadelnorte.es/wp-content/uploads/2026/01/DEPORTES-BUENAVISTA-1280x720.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men playing soccer on a green field with spectators and a building in the background under bright sunlight.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, solid, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, incomplete art, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://buenavistadelnorte.travel/wp-content/uploads/2025/08/SAN-BARTOLOME-RRSS-980x1225.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for the 2025 San Bartolomé Craft Fair in Buenavista del Norte, featuring artisan crafts and event details.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, gradient, solid, light, pastel colors, analogous colors, aquatic colors, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.buenavistadelnorte.es/wp-content/uploads/2023/07/Eva-Maria-Garcia-Herrera-300x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses and curly hair wearing a bright pink top, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, two tone, analogous colors, portrait, staged, amateur, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, negative space, cut-out
+
+#### Image 10
+
+<img src="https://www.buenavistadelnorte.es/wp-content/uploads/2023/08/Imagen-San-Bartolome-1280x1907.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed statue of a bearded figure in ornate robes holding a knife and chain, standing over a dragon-like creature on a pedestal.
+- Keywords: studio, light on subject, moderate, centered composition, vertical composition, low angle photo, solid, light, bright, bright colors, complementary colors, analogous colors, still-life, product, historical, photorealism, vintage, incomplete art, fully focused subject, isolated focal point, mid shot, artificial shadow, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

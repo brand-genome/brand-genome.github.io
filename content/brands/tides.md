@@ -75,6 +75,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://join.tides.org/l/914011/2024-03-08/9ggfj/914011/1709891944aYqTWb1z/Ellipse_340.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solid orange circle centered on a transparent background, with no text or additional elements.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, transparent, monotone, bright colors, abstract, still-life, product, graphic design, typography, illustration, fully focused subject, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 2
+
+<img src="https://join.tides.org/l/914011/2024-03-08/9gg9x/914011/1709890919Kvy9zasG/Union.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue circular shape with a tail, resembling a speech bubble, on a transparent background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, solid, transparent, monotone, bright colors, aquatic colors, abstract, graphic design, still-life, typography, incomplete art, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
+#### Image 3
+
+<img src="https://join.tides.org/l/914011/2024-03-08/9gg8x/914011/1709890681l6YuDbZk/Image_Example__Pill.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a cowboy hat with colorful braids writes on a clipboard outdoors, surrounded by others in a sunny park setting.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, street, group, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://join.tides.org/l/914011/2024-03-08/9ggdt/914011/17098918645BurqBA6/Ellipse_342.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue curved shape occupies the top-left corner against a white background, creating a minimalist abstract composition.
+- Keywords: bright, colored, light on subject, corner shot, centered composition, vertical composition, solid, transparent, monotone, two tone, bright colors, abstract, graphic design, still-life, incomplete art, typography, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

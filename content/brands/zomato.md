@@ -83,6 +83,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://media.insider.in/image/upload/c_crop,g_custom/v1776305302/i6psqonbemsqmjpszdcy.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful family rides a blue inflatable raft at a vibrant water park under a bright blue sky with colorful slides in the background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, bright colors, aquatic colors, complementary colors, action, group, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, motion capture
+
+#### Image 2
+
+<img src="https://media.insider.in/image/upload/c_crop,g_custom/v1772980579/uolvvobyfuklglyo7alu.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant collage showcasing various attractions at SkyJumper Amusement Park, including kids in a ball pit, arcade games, VR experiences, and laser tag.
+- Keywords: bright, colored, light on subject, centered composition, corner shot, point of view shot, pattern, textured, blurred, bright colors, complementary colors, galaxy colors, candid, action, group, graphic design, typography, photorealism, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://media.insider.in/image/upload/c_crop,g_custom/v1770040320/fzcpvytfsqxkcvxcsdwh.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children in role-play costumes at KidZania, engaging in various professions with toy vehicles and city buildings in the background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, altered perspective, textured, gradient, bright colors, complementary colors, analogous colors, staged, group, action, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -64,3 +64,16 @@ visual_term_image_urls: {}
 ### 2012
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://marketplace.oracle.com/latest/assets/cbgmd-sh02-dark1.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract composition with textured shapes in red, gray, and yellow on a white background, arranged in a corner shot.
+- Keywords: bright, soft, light on subject, corner shot, vertical composition, altered perspective, solid, transparent, textured, analogous colors, two tone, bright colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+

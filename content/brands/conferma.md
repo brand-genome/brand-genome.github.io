@@ -69,3 +69,24 @@ visual_term_image_urls: {}
 ### 2024
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.conferma.com/wp-content/uploads/2024/09/Great-Place-To-Work--300x148.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people relaxing on grass in a park, with text overlay promoting job vacancies and a 'Great Place To Work' certification.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, landscape, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.conferma.com/wp-content/uploads/2024/09/Podcast-CTA-banner-300x148.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying a podcast app with text promoting a payments technology podcast on a dark background.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, point of view shot, solid, gradient, monotone, two tone, grayscale, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+

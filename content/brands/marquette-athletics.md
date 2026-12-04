@@ -163,3 +163,32 @@ visual_term_image_urls: {}
 - Do Not stretch or compress the logos in any way, always scale proportionately.
 - Do Not crop, angle or skew the logos, always use logos in their entirety.
 - Do Not change color of the logos or add screens, always use approved colors.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/cYoTRVgGKYk/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLCFsgT4UpMMiXH0rRBXG4qXF2HE3g" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player dribbling in action on a court with teammates and large 'WEEK ONE' text overlay.
+- Keywords: bright, light on subject, hard, low angle photo, centered composition, rule of third, textured, solid, dark, bright colors, complementary colors, high saturation, action, staged, sports, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, motion capture, asymmetry
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/Y_47w8d0GRg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAT_DncwLcz3ZTPMApstTIxwZ7RTw" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player dribbling during a Marquette vs Providence game, with highlights text overlay and blurred crowd in background.
+- Keywords: bright, light on subject, hard, low angle photo, rule of third, audience perspective, blurred, dark, textured, bright colors, complementary colors, two tone, action, candid, sports, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 3
+
+<img src="https://pbs.twimg.com/profile_images/1925662804503117824/UNEVFsBh_mini.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular logo with 'MU' in white and gold on a dark blue background, with 'ATHLETICS' below in white text.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, gradient, two tone, monotone, complementary colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, artificial shadow
+

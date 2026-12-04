@@ -73,3 +73,24 @@ visual_term_image_urls: {}
 ### 2014
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://stingray.com/wp-content/uploads/2025/08/programmatic-advertising-300x157.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue shirt sits outdoors, wearing earphones and looking at his phone in a park setting.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, vertical composition, blurred, textured, bright colors, analogous colors, two tone, candid, portrait, street, photorealism, incomplete art, live stage, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://stingray.com/wp-content/uploads/2025/08/radio-advertising-sm-banner-300x157.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man wearing glasses drives a car, smiling, with a bright, blurred urban background visible through the windows.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, framed image, blurred, transparent, bright, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, staged, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+

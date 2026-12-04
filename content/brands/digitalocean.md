@@ -192,6 +192,51 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://embed-ssl.wistia.com/deliveries/6d8eb498ca5fa81a458ab570b661aaf6.webp?image_crop_resized=640x360" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized digital illustration of an astronaut in a futuristic underwater environment with pink pipes, fish, and text elements.
+- Keywords: dark, colored, light on subject, altered perspective, centered composition, vertical composition, pattern, textured, bright colors, complementary colors, aquatic colors, abstract, illustration, graphic design, text heavy, multiple focal points, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://embed-ssl.wistia.com/deliveries/b08d43ebc99950e05c3c42e537fadb9e.webp?image_crop_resized=960x540" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with purple gradient background and white text on a dark rectangle, featuring DigitalOcean uptime alerts.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, solid, two tone, bright colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://embed-ssl.wistia.com/deliveries/21b0537e595c3a5a81ab9a5c6f2ce35fa41ce27f.jpg?image_crop_resized=640x360" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a suit is photographed in a studio setting with a colorful, blurred background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, pattern, bright, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://embed-ssl.wistia.com/deliveries/5b8ec34fafd3628fbab45b259eeb3680.webp?image_crop_resized=640x360" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man holds a MongoDB logo against a green patterned background with text promoting creating a MongoDB database on DigitalOcean.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, pattern, textured, dark, analogous colors, two tone, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://embed-ssl.wistia.com/deliveries/a5f4b9ea5afa0bac2477e5ff569c7e8c.webp?image_crop_resized=960x540" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in glasses stands against a blue background with text introducing DigitalOcean Functions and decorative icons.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, analogous colors, aquatic colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

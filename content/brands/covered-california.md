@@ -206,6 +206,43 @@ visual_term_image_urls: {}
 - Do not distort the logo or logotype.
 - Do not add effects to the logo or logotype.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://hbex.coveredca.com/images/jobs/RANCHO-CC-SPIRIT.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling people in teal and blue outfits posing together indoors, one holding a circular 'i'MiN' sign.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, light, blurred, bright colors, analogous colors, aquatic colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://hbex.coveredca.com/images/jobs/CalHEERS-TESTING-UNITS.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of eight people smiling and posing together at a bus stop on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, transparent, textured, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://hbex.coveredca.com/images/jobs/FRESNO-GROUP-1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people holding signs promoting Covered California health insurance, gathered in front of a branded bus.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, audience perspective, solid, textured, bright colors, complementary colors, sunset colors, group, candid, staged, text heavy, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://hbex.coveredca.com/images/jobs/SACRAMENTO-JUMP-222.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people joyfully jumping outdoors with arms raised, under a clear blue sky, in front of a white bus with text.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, group, candid, action, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, motion capture, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -208,3 +208,24 @@ visual_term_image_urls: {}
 - The Investment Agency of the Republic of Moldova may modify or amend this guide at any time to the extent permitted by law . The Investment Agency of the Republic of Moldova is not responsible for the way of use of this guide . In order to ensure the integrity of all images, applications must be submitted for approval to the Investment Agency of the Republic of Moldova, following the rules set out in this guide or under any contract with the Investment Agency of the Republic of Moldova, prior to any use of the Intellectual Property right .
 - For any ambiguity regarding these issues, please contact the Investment Agency Team of the Republic of Moldova .
 - Note: The use of our logo during the year 2019 is free and does not imply any payment for the use of copyright; no contract need not be signed with the Investment Agency of the Republic of Moldova . The intention to use this logo only requires registration to the Investment Agency of the Republic of Moldova and full compliance with the rules indicated in this guide .
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://maps.gstatic.com/intl/en_us/mapfiles/drag_cross_67_16.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale, pixelated image of a centered 'X' symbol on a light, solid background with high contrast and symmetric composition.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, pixelated image
+
+#### Image 2
+
+<img src="https://www.moldpres.md/images/monitorul_oficial_logo.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Official emblem and text of the Republic of Moldova on a solid blue background, featuring a centered coat of arms and white lettering.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, light, monotone, two tone, graphic design, still-life, historical, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

@@ -346,6 +346,19 @@ visual_term_image_urls: {}
 - 2 9 point size 230 point tracking 12 point leading
 - 3 9 point size 230 point leading 12 point tracking
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.sanity.io/images/uecy4ntd/production/43f98a1d118eb12404567ba9b1033b813cd0d3f3-436x573.jpg?w=240&amp;auto=format" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for the Barnes & Noble Children's & YA Book Awards Overall Winner, featuring the book 'School for Thieves' against a textured teal background with gold stars.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, textured, pattern, dark, two tone, monotone, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

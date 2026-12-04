@@ -72,6 +72,91 @@ visual_term_image_urls: {}
 - [https://www.multiconsultgroup.com](https://www.multiconsultgroup.com)
 - [https://www.multiconsult.no](https://www.multiconsult.no)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.multiconsultgroup.com/globalassets/group/governance---bard-gudim---3x4.jpg?width=804&amp;height=804&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green sweater points while speaking, with a man in the blurred background, in a bright, natural-lit indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, vertical composition, blurred, solid, light, bright colors, analogous colors, two tone, candid, portrait, group, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high saturation, negative space
+
+#### Image 2
+
+<img src="https://www.multiconsultengineering.com/globalassets/multiconsult.no-hjemmeside/media/employees/social/kontormiljo-skoyen_foto-bard-gudim.jpg?width=930&amp;height=620&amp;quality=80&amp;rxy=0.46,0.48" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four professionals engaged in a collaborative discussion in a modern office lounge with large windows and greenery.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright colors, analogous colors, aquatic colors, group, candid, interior, photorealism, staged, graphic design, fully focused subject, multiple focal points, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.multiconsultengineering.com/globalassets/multiconsult.no-hjemmeside/media/employees/multiconsult_direktorer_foto-bard-gudim.jpg?width=930&amp;height=620&amp;quality=80&amp;rxy=0.46,0.44" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in business attire stand in a conference room, with one pointing toward a presentation screen.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, solid, blurred, dark, bright colors, complementary colors, analogous colors, group, candid, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.multiconsultengineering.com/globalassets/multiconsult.no-hjemmeside/media/energy/offshore-wind---4x3---photo_adobestock.jpg?width=930&amp;height=620&amp;quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of offshore wind turbines in calm blue waters under a clear sky, with a low-angle perspective emphasizing scale and depth.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, centered composition, gradient, blurred, solid, monotone, aquatic colors, grayscale, landscape, staged, architectural, photorealism, illustration, graphic design, fully focused subject, multiple focal points, wide angle shot, vanishing point, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.multiconsultgroup.com/globalassets/group/fornebubanen--design-by-zaha-hadid-architects-and-a_lab---16_.jpg?width=784&amp;height=784&amp;quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic metro station with blue circular ceiling lights, people waiting on the platform, and digital signage displaying time and route information.
+- Keywords: colored, bright, light on subject, audience perspective, centered composition, altered perspective, pattern, textured, dark, monotone, analogous colors, aquatic colors, architectural, interior, staged, illustration, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.multiconsultengineering.com/globalassets/multiconsult.no-hjemmeside/contact-us/key-roles/hanne-tangen_portrett.jpg?width=700&amp;height=700&amp;quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with blonde hair, wearing a white lace blouse against a dark gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, two tone, pastel colors, portrait, staged, beauty, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.multiconsultengineering.com/globalassets/multiconsult.no-hjemmeside/media/employees/ulvenutbygging_foto-bard-gudim.jpg?width=930&amp;height=620&amp;quality=80&amp;rxy=0.34,0.37" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in high-visibility jackets and hard hats examine a tablet in an industrial setting.
+- Keywords: bright, light on subject, soft, rule of third, centered composition, vertical composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.multiconsultgroup.com/globalassets/group/multiconsult2-_r0a7835-4x3.jpg?width=804&amp;height=804&amp;quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men sit on a rooftop terrace in front of modern gray buildings, framed by yellow autumn leaves.
+- Keywords: natural, bright, light on subject, rule of third, high angle photo, centered composition, textured, pattern, solid, autumnal colors, analogous colors, two tone, architectural, candid, interior, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.multiconsultengineering.com/globalassets/multiconsult.no-hjemmeside/media/employees/multiconsult__r0a6884.jpg?width=1268&amp;height=845&amp;quality=80&amp;rxy=0.46,0.52" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while working on a computer displaying a map, with a man in the background in a modern office setting.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, solid, light, analogous colors, bright colors, monotone, candid, interior, portrait, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.multiconsultengineering.com/globalassets/multiconsult.no-hjemmeside/media/industry/industri---landbasert-oppdrett---4x3---ill_multiconsult--1.jpg?width=930&amp;height=620&amp;quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern industrial complex with solar panels, situated by a waterfront with surrounding green hills.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, bright colors, aquatic colors, complementary colors, architectural, landscape, staged, illustration, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

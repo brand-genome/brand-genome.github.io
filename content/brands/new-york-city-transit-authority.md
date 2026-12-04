@@ -265,6 +265,27 @@ visual_term_image_urls: {}
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://files.mta.info/s3fs-public/styles/width_728/public/2023-11/mta_about_us_banner.jpg?itok=Vwnb-_iB" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Passengers disembark from a silver train at a modern, brightly lit subway station with clean white walls and yellow platform edges.
+- Keywords: bright, natural, light on subject, panorama view, audience perspective, rule of third, solid, textured, monotone, grayscale, two tone, candid, street, architectural, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 2
+
+<img src="https://files.mta.info/s3fs-public/styles/width_728/public/2021-09/Banner_V1.png?itok=dg9HzKym" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling transit workers pose in front of a bus with route number X01 visible on the windshield.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, transparent, textured, pastel colors, analogous colors, bright colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -78,6 +78,35 @@ visual_term_image_urls: {}
 - [http://www.linkedin.com/company/gojek](http://www.linkedin.com/company/gojek)
 - [http://www.youtube.com/user/gojekindonesia](http://www.youtube.com/user/gojekindonesia)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://gopay-website.al-gp-id-p.cdn.gtflabs.io/assets/img/homepage/Perlindungan-Akun-small.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying a financial app report with a green background, showing monthly expenses and a weekly spending graph.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, gradient, bright colors, two tone, analogous colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://gopay-website.al-gp-id-p.cdn.gtflabs.io/assets/img/homepage/GoPay-Website_Desktop_Mobile_Homepage_Metode_Pembayaran-1-small.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying a bank and e-wallet app interface with payment methods, set against a solid blue background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, gradient, bright colors, two tone, complementary colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://gopay-website.al-gp-id-p.cdn.gtflabs.io/assets/img/homepage/home-desktop-large.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand interacts with a smartphone displaying a GoPay app interface against a vibrant blue and green background.
+- Keywords: bright, studio, light on subject, altered perspective, corner shot, high angle photo, solid, gradient, bright colors, complementary colors, two tone, product, staged, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

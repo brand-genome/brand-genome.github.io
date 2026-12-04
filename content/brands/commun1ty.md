@@ -170,3 +170,24 @@ visual_term_image_urls: {}
 - The logotype sits next to it in a clean unit with the letters in lower case to make it look friendly and approachable
 - Sharp edge to distinctively show 1
 - Connected letters
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://images.squarespace-cdn.com/content/v1/5b2c63c096e76f8cc1edabcc/a4b99848-d779-4608-863f-8231d4116259/C1+%283%29.png?format=1500w" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo featuring a green triangular symbol in a gray circle and the text 'Community.one' with a stylized 'i' and green dot.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, grayscale, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/5b2c63c096e76f8cc1edabcc/1602791280704-SIA2U0OCGR0Q2XDXF515/C1%2B-%2BSplash%2BPage%2B%25282%2529.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a suburban cityscape with a logo and text overlay promoting community development.
+- Keywords: natural, bright, moderate, bird eye view, centered composition, high angle photo, textured, pattern, transparent, grayscale, monotone, two tone, landscape, architectural, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+

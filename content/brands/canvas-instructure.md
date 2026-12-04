@@ -264,3 +264,48 @@ visual_term_image_urls: {}
 ##### About The Panda
 
 - Over the years the panda has become an unofficial lnstructure mascot. Everyone loves the panda. But the key to keeping it lovable is not overusing it. In this spirit, we're tightening up control on when/where/by whom panda collateral is made. From now on the panda will be used only for internal marketing, CanvasCon, and lnstructureCon. If you'd like a panda piece made, please see the creative team, and keep in mind that your request may not be accepted for production. All unapproved panda materials will be seized and tossed in an incinerator.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d9hhrg4mnvzow.cloudfront.net/canvaslms.instructure.com/cc09ad98-canvas-segment-corporate-comp-1.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a gray blazer and red top, set against a blue patterned background with a cut-out effect.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, background as frame, complementary colors, bright colors, two tone, portrait, staged, fashion, graphic design, wave pattern, photorealism, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.instructure.com/sites/default/files/styles/small_hq/public/image/2025-07/university_of_liverpool_and_canvas_vle_-_thumbnail.png?itok=GRfZmyCo" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: University of Liverpool logo centered in a circular frame with red and dark brown gradient background.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, gradient, background as frame, two tone, complementary colors, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.instructure.com/sites/default/files/styles/small_hq/public/image/2025-05/nihon-university-logo.png.webp?itok=pf60qExN" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo of Nihon University featuring red emblem with floral design and black Japanese and English text on white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, two tone, monotone, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.instructure.com/sites/default/files/styles/small_hq/public/oembed_thumbnails/LZwqRZjdONUgwiCfg0KcFHftfED6-aR8e6WTI5rv9dQ.jpg.webp?itok=XeYAa3OI" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated classroom scene with teacher at front, students seated, and 'CANVAS by Instructure' logo projected on screen.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, point of view shot, solid, gradient, bright colors, complementary colors, analogous colors, illustration, interior, staged, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.instructure.com/sites/default/files/styles/small_hq/public/image/2024-07/Duke_University-Logo.wine_.png.webp?itok=lYZ15LsD" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Duke University logo in navy blue text on a white background, featuring elegant typography and centered composition.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, solid, transparent, light, monotone, two tone, dark, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+

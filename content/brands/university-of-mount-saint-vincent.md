@@ -79,6 +79,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://framerusercontent.com/images/dl2BaH8hlFXmLWl7yU8YfLzGsfk.jpg?scale-down-to=512&amp;width=1785&amp;height=931" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of President Susan R. Burns from the University of Mount Saint Vincent, seated against a dark blue background with overlaid text.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, grayscale, two tone, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, low saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://online.mountsaintvincent.edu/wp-content/uploads/2025/01/UMSV_Featured_Program_Home_MBA.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals in a modern office collaborate on a tablet, smiling and engaged in a business discussion.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, bright, transparent, analogous colors, monotone, bright colors, portrait, staged, group, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://online.mountsaintvincent.edu/wp-content/uploads/2025/01/UMSV_Featured_Program_Home_MS_Childhood_Edu.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Teacher and students gathered around a globe in a classroom, engaging in a geography lesson.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, bright colors, aquatic colors, analogous colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://framerusercontent.com/images/2LvywfXHDmRvg9nQrUHfC4GMI70.png?width=300&amp;height=78" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo of University of Mount Saint Vincent with gold emblem and blue text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://framerusercontent.com/images/tolyJBU6DO5ZkEzvZ8OGeFDat6Q.png?scale-down-to=512&amp;width=800&amp;height=800" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular monochrome logo with an open book forming an 'S', surrounded by the name 'SARA SCHENIRER' in English and Hebrew.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, graphic design, still-life, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -73,6 +73,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.commerce7.com/three-sticks-wines/images/medium/web25_23pnmo-1744304920341.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a dark wine bottle with a minimalist label featuring 'Three Sticks Monarch Pinot Noir 2023' against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://images.commerce7.com/three-sticks-wines/images/medium/web25_22pnsk-1744304526789.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a dark wine bottle with a minimalist label featuring 'Three Sticks' and 'One Sky Vineyard Pinot Noir 2022' text.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://images.commerce7.com/three-sticks-wines/images/medium/web24_22pngc-1744304842878.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a dark wine bottle with a minimalist label featuring 'Three Sticks' and 'Gap's Crown Vineyard Pinot Noir 2022' text.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

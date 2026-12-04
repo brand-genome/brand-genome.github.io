@@ -244,3 +244,16 @@ visual_term_image_urls: {}
 - For example, the Spring of Culture logo would be followed by that of the Bahrain Culture and Antiquities Authority and finally, by “Our. Yours. Bahrain”.
 - When the Bahrain Tourism Country Brand Logo is used in communications about Foreign Direct Investment, the EDB logo should always appear last (See Bahrain EDB Brand Guidelines). Otherwise, rule 2 applies.
 - When logos exist together in a one-off manner, effectively as a list, for example, when there are multiple partners or sponsors of an event, with no particular entity requiring any sort of prominence, a purely aesthetic judgement should be made as to how the logos appear and in what order.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://visitbahrain.bh//app/themes/visitbahrain/assets/img/edb/Tourism-real-estate-education-&amp;-healthcare.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist icon of an open book with a compass and heart with a cross, set against a solid dark circular background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, grayscale, two tone, abstract, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+

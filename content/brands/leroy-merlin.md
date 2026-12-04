@@ -64,6 +64,35 @@ guideline_count: 0
 sample_image_urls: []
 visual_term_image_urls: {}
 ---
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.leroymerlin.com.br/uploads/img/banners/__4_home_tv___organizacao___08_06_a_15_06_359c_1180x320.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing various shelving units for home organization with up to 50% discount.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, textured, solid, light, two tone, bright colors, analogous colors, product, interior, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://cdn.leroymerlin.com.br/uploads/img/banners/__1_home_destaque___oferta_da_vez_cervejeira___10_06_b1cc_1180x320.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing a black Midea 82L beer fridge in a living room setting with text overlay advertising a limited-time offer.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, two tone, complementary colors, product, interior, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://cdn.leroymerlin.com.br/uploads/img/banners/__5_home_tv___retail_wap___10_06_a_11_06_44e8_1180x320.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing Wap power tools with bold text and a clean, bright background featuring product shots and outdoor usage.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, framed image, solid, gradient, bright colors, two tone, analogous colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

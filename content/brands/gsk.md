@@ -80,6 +80,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://privacy.gsk.com/content/dam/common-framework/digital-delivery/privacyhub/Hero-image.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a scientist in lab gear, wearing safety goggles, with lab equipment reflected in the lenses.
+- Keywords: bright, natural, light on subject, point of view shot, close up shot, rule of third, blurred, solid, light, bright colors, analogous colors, aquatic colors, portrait, staged, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

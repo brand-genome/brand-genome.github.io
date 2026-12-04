@@ -206,3 +206,16 @@ visual_term_image_urls: {}
 - DO NOT change the logo into unspecified colors.
 - DO NOT outline any elements within the logo.
 - DO NOT resize any elements within the logo.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.buddhabowl.com/wp-content/uploads/2021/08/Veggiebowl.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, healthy bowl of quinoa, vegetables, nuts, and tofu on a wooden table with lemon water in the background.
+- Keywords: natural, bright, soft, high angle photo, centered composition, rule of third, wood, textured, blurred, bright colors, autumnal colors, complementary colors, still-life, product, staged, photorealism, illustration, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+

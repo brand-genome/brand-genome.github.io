@@ -78,6 +78,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.proleaguenetwork.com/wp-content/themes/hello-elementor-child/modules/pro-carrom-tour-module/images/pro-fire-2.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing, fiery circular emblem with embossed text, radiating bright yellow and orange hues against a white background.
+- Keywords: bright, colored, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, bright colors, analogous colors, sunset colors, abstract, still-life, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://statics-maker.llt-services.com/prl/images/2026/05/31/small-wp/78bfceb3-974e-41d0-847d-7e0fec04e384-545.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer player in red celebrates on the field with arms raised, as fans cheer in the stands behind a 'Hamann International Logistics' banner.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, audience perspective, textured, blurred, pattern, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.proleaguenetwork.com/wp-content/themes/hello-elementor-child/modules/world-footgolf-tour-module/images/Soccer-ball.gif" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, grayscale, bright colors, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://statics-maker.llt-services.com/prl/images/2026/04/01/small-wp/51ef8d00-c400-418d-9a25-555fce02cb12-151.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a meeting room, seated around a table, with a screen in the background displaying data.
+- Keywords: moderate, soft, light on subject, audience perspective, rule of third, framed image, blurred, dark, textured, monotone, two tone, low saturation, candid, group, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, low contrast, negative space
+
+#### Image 5
+
+<img src="https://www.proleaguenetwork.com/wp-content/themes/hello-elementor-child/modules/slap-poker-module/images/plus2-backwards-flip.gif" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring a yellow hand with a black '+2' symbol, surrounded by PLN logos and text on a white background.
+- Keywords: bright, light on subject, studio, centered composition, altered perspective, vertical composition, solid, transparent, two tone, bright colors, complementary colors, graphic design, abstract, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

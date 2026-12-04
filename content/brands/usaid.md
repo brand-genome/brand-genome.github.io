@@ -888,6 +888,43 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://oig.usaid.gov/sites/default/files/inline-images/global_health_slide.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical personnel in protective gear prepare inside a tent, with supplies and equipment visible on tables.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, rule of third, textured, transparent, light, pastel colors, analogous colors, bright colors, candid, group, interior, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://oig.usaid.gov/sites/default/files/default-bio-image.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale silhouette of a person standing beside an American flag, with soft lighting and minimal background detail.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, solid, gradient, light, grayscale, monotone, two tone, portrait, staged, abstract, silhouette, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out
+
+#### Image 3
+
+<img src="https://oig.usaid.gov/sites/default/files/styles/hero_image/public/2025-04/image_2396869103a.jpg?itok=W8wzMVlE" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a magnifying glass over the text 'UNRWA' against a solid blue background, emphasizing scrutiny or investigation.
+- Keywords: bright, studio, light on subject, point of view shot, centered composition, rule of third, solid, light, monotone, bright colors, aquatic colors, still-life, staged, product, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://oig.usaid.gov/sites/default/files/OIG_Logo_0.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Seal of the U.S. Agency for International Development's Office of Inspector General, featuring an eagle, shield, and text in a circular design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, bright colors, complementary colors, analogous colors, still-life, graphic design, historical, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

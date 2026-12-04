@@ -318,6 +318,35 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.paris.fr/assets/illustrations/img-week-9e5b2d4bbfe2a033b7995ec77050a778cc7cbcdd0c1b30eade38e6a56ca386d4.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people in purple hats sit on a bench facing a colorful abstract mural in a gallery setting.
+- Keywords: bright, natural, light on subject, audience perspective, corner shot, vertical composition, pattern, solid, bright colors, complementary colors, analogous colors, candid, interior, abstract, graphic design, incomplete art, illustration, fully focused subject, mid shot, multiple focal points, negative space, asymmetry, high saturation
+
+#### Image 2
+
+<img src="https://opendata.paris.fr/assets/theme_image/verbalisations.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two police officers interact with a civilian on a city street, one writing notes while the other observes.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, solid, monotone, analogous colors, dark, street, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.paris.fr/assets/illustrations/img-weekend-6bb634d9938805e062c4de8e2d11b8524e59a10135f3ec5d3295747a3504460f.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person skateboarding with a cat in a carrier, viewed from a high angle with a curved, cut-out background.
+- Keywords: natural, moderate, light on subject, high angle photo, altered perspective, corner shot, textured, transparent, background as frame, bright colors, complementary colors, analogous colors, action, street, candid, photorealism, incomplete art, cut-out, fully focused subject, mid shot, isolated focal point, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

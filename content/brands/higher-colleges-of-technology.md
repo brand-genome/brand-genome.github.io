@@ -178,6 +178,51 @@ visual_term_image_urls: {}
 - If the background colour is greater than 30% of tonal value, the reverse white logo can be used. Otherwise use Positive B/W logo.
 - It is best to use HCT single colour logo on background of HCT primary colours.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://hct.ac.ae/wp-content/uploads/2026/04/HE_Ahmad_Belhoul_Al_Falasi2-240x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a man in traditional Middle Eastern attire, wearing a white ghutra and black bisht with gold trim, against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, dark, monotone, two tone, grayscale, portrait, staged, professional, photorealism, symmetric, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://hct.ac.ae/wp-content/uploads/2025/10/sharjah_graduation_8-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduation ceremony stage with graduates in white and blue gowns, seated in rows under a large blue screen displaying 'Class of 2025' and Arabic text.
+- Keywords: light on subject, bright, studio, centered composition, audience perspective, high angle photo, dark, solid, blurred, monotone, two tone, bright colors, group, live stage, staged, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://hct.ac.ae/wp-content/uploads/2026/02/hct_audit-300x200.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men on stage at a conference, one receiving an award, with a digital backdrop displaying text and graphics.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, vertical composition, blurred, gradient, dark, bright colors, complementary colors, aquatic colors, group, live stage, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://hct.ac.ae/wp-content/uploads/2026/04/shaikha_fatima_2-300x210.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A monochromatic logo featuring Arabic calligraphy in a lotus-like design with English text below, set against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, two tone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 5
+
+<img src="https://hct.ac.ae/wp-content/uploads/2026/01/hct_dubailand-300x200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals poses for a photo at a conference, standing in front of a green screen with Arabic text and logos.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, gradient, solid, bright colors, analogous colors, monotone, group, portrait, staged, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

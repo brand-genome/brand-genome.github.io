@@ -81,6 +81,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.cloud.realogyprod.com/agent/P00200000FDdtgPjIddRSLzdn3jfsBABzaU3AfO0/c8560e1d445b422ab6e7aff30ca50158.jpg?format=webp&amp;quality=75&amp;width=350" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman in a tan blazer over a blue shirt, against a dark blue gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, dark, complementary colors, bright colors, two tone, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

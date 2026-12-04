@@ -81,6 +81,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.zdf.de/_next/static/media/kika.0_lgvi.ekltzp.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold yellow text 'KiKA' with a green outline on a transparent background, designed in a stylized, blocky font.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, cut-out
+
+#### Image 2
+
+<img src="https://www.zdf.de/_next/static/media/zdfneo.0u41gmg.dcrcq.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white logo featuring the text 'zdf neo' in bold, stylized typography on a plain white background.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, altered perspective, solid, transparent, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.zdf.de/_next/static/media/arte.0nfx32gw79zoo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold orange lowercase 'arte' logo on a transparent background, centered and typographically stylized.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, bright colors, analogous colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high saturation, negative space
+
+#### Image 4
+
+<img src="https://www.zdf.de/_next/static/media/zdf.0aftl_3lmuekd.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange circular logo with white and orange '2DF' text, centered on a transparent background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, symmetric, solid, transparent, monotone, bright colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.zdf.de/_next/static/media/3sat.16k9rhzhtjazv.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold red square with a white stylized number '3' centered, creating a minimalist graphic design logo.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, two tone, monotone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

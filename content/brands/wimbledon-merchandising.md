@@ -69,3 +69,16 @@ visual_term_image_urls: {}
 ### 2011
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://gepi.global-e.com/content/images/flags/us.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clear, centered image of the American flag with red, white, and blue colors, displayed flat against a transparent background.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, two tone, still-life, product, historical, graphic design, typography, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+

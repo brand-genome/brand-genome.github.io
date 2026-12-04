@@ -284,6 +284,51 @@ visual_term_image_urls: {}
 - See pages 11 and 20 for Blue Box Logo Alternate usage, scales, file types and color rules.
 - See pages 12 and 20 for Logotype usage, scales, file types and color rules.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://business.x.com/content/dam/business-twitter/success-stories/newreveal.png.twimg.1920.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displays a GIGABYTE event announcement with a dark, futuristic product reveal video and text overlay.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, audience perspective, gradient, blurred, galaxy colors, complementary colors, product, staged, live stage, graphic design, text heavy, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://business.x.com/content/dam/business-twitter/vertical-video-ads/campaign-details-vva.png.twimg.2560.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy interface displaying campaign details with fields for objective, name, funding, and settings.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, grayscale, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://business.x.com/content/dam/business-twitter/help/header/adhc-footer-desktop.png.twimg.1920.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, monochromatic scene showing a wooden table with a laptop, notebook, and hands, set against a textured, abstract background.
+- Keywords: dark, low contrast, light on subject, panorama view, corner shot, point of view shot, textured, wood, monotone, grayscale, two tone, still-life, abstract, staged, graphic design, illustration, incomplete art, wide angle shot, fully focused subject, multiple focal points, silhouette, pixelated image, negative space
+
+#### Image 4
+
+<img src="https://business.x.com/content/dam/business-twitter/blog/vertical-video-ads-blog/vva-mockups.png.twimg.1920.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smartphones displaying ads—one for Galaxy S24 Ultra, the other for coffee—against a black background with overlaid text and UI elements.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, dark, grayscale, monotone, two tone, product, still-life, staged, graphic design, text heavy, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://business.x.com/content/dam/business-twitter/success-stories/eu-success-stories-2025/iz_banking_9.png.twimg.1920.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A motorcyclist in racing gear stands beside an off-road vehicle under a bright sky, with Arabic and English branding text overlay.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, horizontal composition, blurred, gradient, bright colors, sunset colors, complementary colors, action, staged, portrait, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -248,3 +248,48 @@ visual_term_image_urls: {}
 
 - Each icon within our library system has the ability to represent several different meanings.
 - While they can often be useful, our icons are meant to be used sparingly as a secondary supporting element to the content
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.one.org/us/wp-content/uploads/sites/2/2026/06/soccer_field_grass_1200x628-300x157.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a classic black and white soccer ball resting on vibrant green grass with a blurred background.
+- Keywords: natural, soft, light on subject, worm eye view, low angle photo, corner shot, blurred, textured, green, two tone, analogous colors, bright colors, still-life, product, staged, photorealism, graphic design, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.one.org/us/wp-content/uploads/sites/2/2026/05/mark_green_website-300x169.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands in front of a blurred architectural background featuring a large dome, likely St. Peter's Basilica in Rome.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, background as frame, monotone, analogous colors, pastel colors, portrait, architectural, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, negative space, symmetric, low contrast
+
+#### Image 3
+
+<img src="https://www.one.org/us/wp-content/uploads/sites/2/2026/05/RS12493_TAN-CAN-2018-127-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person pours dark coffee beans from a green container into a burlap sack with a brass bowl on top.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, point of view shot, blurred, textured, dark, monotone, analogous colors, still-life, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.one.org/us/wp-content/uploads/sites/2/2023/10/MoreMoney_Icon_300x300-1024x1024.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of two overlapping teal banknotes with bold outlines, set against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, corner shot, altered perspective, solid, transparent, light, two tone, bright colors, aquatic colors, abstract, still-life, product, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.one.org/us/wp-content/uploads/sites/2/2023/10/BetterLaws_Icon_300x300-1024x1024.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist illustration of a rectangular object with two teal bars and top/bottom extensions, centered on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, bright colors, monotone, abstract, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+

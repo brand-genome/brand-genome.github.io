@@ -81,6 +81,27 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.legalandgeneral.com/landg-assets/headless-applications/scram/prod/photoasset.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful grandfather hugs his two grandchildren on a couch, all smiling warmly in a bright, cozy indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, vintage, illustration, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://careers.legalandgeneral.com/Blob/images/user_no_image.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black silhouette of a person on a gray background, centered and minimalist in design.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, high angle photo, solid, light, grayscale, monotone, two tone, portrait, abstract, staged, graphic design, illustration, silhouette, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

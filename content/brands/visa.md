@@ -205,6 +205,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://corporate.visa.com/dam/VCOM/corporate/solutions/images/gas-station-640x640.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A semi-truck refuels at a gas station under a red canopy with clear skies and bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, low angle photo, gradient, textured, bright colors, complementary colors, analogous colors, architectural, landscape, still-life, photorealism, staged, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://www.visa.co.in/dam/VCOM/regional/ap/india/global-elements/images/powertravel-img1-800x450.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in an apron holds a payment terminal with a Visa card being tapped, set against a blurred background.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, light, two tone, bright colors, complementary colors, product, staged, still-life, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://corporate.visa.com/content/dam/VCOM/corporate/solutions/images/man-talking-to-his-colleague-1600x900.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men collaborating at a desk in a bright office, focused on a laptop, with blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, framed image, rule of third, blurred, bright, transparent, monotone, pastel colors, analogous colors, candid, interior, portrait, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.visa.co.in/dam/VCOM/regional/ap/images/secure-online-shopping-otp-800x450.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a smartphone displaying a bank app with a 6-digit code, against a blurred background of a webpage.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, gradient, solid, two tone, complementary colors, bright colors, product, staged, still-life, illustration, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://usa.visa.com/dam/VCOM/regional/na/us/partner-with-us/images/woman-at-big-data-display-800x450.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman interacts with a glowing digital interface at night, with blurred city lights in the background.
+- Keywords: dark, colored, light on subject, rule of third, vertical composition, point of view shot, blurred, transparent, monotone, complementary colors, portrait, staged, abstract, graphic design, text heavy, photorealism, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://usa.visa.com/dam/VCOM/global/products/images/merchant-checking-inventory-in-a-store-400x225.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in an apron stands behind a wooden counter in a cozy, rustic shop filled with handmade goods and warm lighting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, wood, solid, pastel colors, analogous colors, autumnal colors, interior, still-life, candid, vintage, photorealism, fully focused subject, multiple focal points, wide angle shot, asymmetry, high saturation, natural lighting
+
+#### Image 7
+
+<img src="https://www.visa.co.in/content/dam/VCOM/regional/ap/india/Newsroom/Images/nr-in-240830.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Officials sign documents at a table in front of a Ministry of Skill Development and Entrepreneurship sign, flanked by Indian flags.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, framed image, wood, transparent, textured, bright colors, complementary colors, analogous colors, staged, group, portrait, text heavy, photorealism, typography, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://corporate.visa.com/dam/VCOM/corporate/customer-stories/images/business-woman-money-trasaction-800x450.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling while making a contactless payment in a bright, modern retail store with brick walls and wooden shelves.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, bright colors, analogous colors, complementary colors, candid, portrait, interior, photorealism, staged, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.visa.co.in/dam/VCOM/global/our-purpose/images/greg-billington-running-800x450.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A runner in a black tank top with green flags celebrates at a race finish line, cheered by a blurred crowd in a sunny outdoor setting.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, bright colors, analogous colors, two tone, action, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, bokeh effect, motion capture, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://corporate.visa.com/content/dam/VCOM/corporate/solutions/images/man-using-digital-tablet-1600x900.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an apron uses a tablet in a flower shop surrounded by plants and flowers, with soft natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, wood, textured, pastel colors, analogous colors, bright colors, portrait, botanical, interior, photorealism, staged, illustration, shallow depth of field, fully focused subject, bokeh effect, asymmetry, high saturation, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

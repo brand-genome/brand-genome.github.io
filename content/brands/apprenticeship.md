@@ -297,3 +297,32 @@ visual_term_image_urls: {}
 - I’m proud of what I’ve achieved as an #apprentice and excited to be supporting the government’s ‘FireItUp’ campaign, Check it out: www.apprenticeships.gov.uk. Let’s #FireItUp
 - We are proud of all our #apprentices and are delighted to support the government’s campaign – you can find the website, with more information on how you can benefit from hiring #apprentices here: www.apprenticeships.gov.uk #FireItUp
 - Please feel free to share these links for the following case study videos: Ella // Robert Welch Apprentice Gail // Robert Welch Employer Sarah // NHS Apprentice Annie // NHS Employer Hosanna // Royal Opera House Apprentice Bendy // Royal Opera House Employer Alim // Channel 4 Apprentice Laura // Channel 4 Employer
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gov.uk/assets/frontend/how_government_works/cabinet_01-342922b8edae7c682ae8a2751fc97d05d35dad19f8c9164203be433877fb0b04.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formally set dining table with glassware, menus, and wooden coasters, captured with shallow depth of field and soft natural lighting.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, dark, monotone, analogous colors, still-life, interior, staged, photorealism, vintage, text heavy, shallow depth of field, partly focused subject, bokeh effect, vanishing point, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.apprenticeships.gov.uk/images/Apprenticeships-Logo-White.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.apprenticeships.gov.uk/images/Apprenticeships-Logo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white graphic logo with the word 'Apprenticeships' and a stylized wing-like design on the left.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, grayscale, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+

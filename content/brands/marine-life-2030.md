@@ -150,3 +150,64 @@ visual_term_image_urls: {}
 - The one color logo variant should be used when placement calls for high contrast. This is the only version of the logo where it is acceptable to change the colors to meet the needs of the design. Whenever possible, continue to use the colors outlined in this document.
 - It is important to provide whitespace around the logo to maintain its visual presence and not accidently obscure any elements. The width of letter "M" will serve as the scaling standard of measure for this whitespace. When displaying next to another logo, please default to the guidelines that call for the largest whitespace (ex. the UN Decade of Ocean Science for Sustainable Development logo).
 - Reproducing the logo using outlines, off-brand colors, special effects (shadows, bevels, etc.), and other arrangements is not recommended. If you encounter someone using the logo in a manner inconsistent with the guideline, please let them know and provide this document for proper guidance.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://marinelife2030.org/wp-content/uploads/2021/11/ML2030_WebLogoWhite_500PXH-300x250.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale line art illustration of a whale with 'Marine Life' text overlaid, set against a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, transparent, solid, light, grayscale, monotone, two tone, abstract, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://marinelife2030.org/wp-content/uploads/2024/06/Credits_Ocean-Image-Bank_Grant-Thomas-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Underwater coral reef with vibrant green corals and blue starfish, split view showing sunset above water.
+- Keywords: natural, bright, light on subject, fish eye view, worm eye view, altered perspective, textured, transparent, gradient, bright colors, aquatic colors, complementary colors, underwater, landscape, botanical, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://marinelife2030.org/wp-content/uploads/2025/01/image002-200x260.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A framed black-and-white coastal landscape with text overlay, showing five years of coastal science research from 2018 to 2023.
+- Keywords: natural, soft, moderate, centered composition, framed image, vertical composition, gradient, background as frame, textured, grayscale, two tone, monotone, landscape, sky, staged, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://marinelife2030.org/wp-content/uploads/2024/08/3.-socmed-letters-to-the-sea-invitation-v3-300x300.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated poster promoting 'Letters to the Sea' with ocean-themed doodles and text on a grid background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, light, bright colors, pastel colors, aquatic colors, illustration, graphic design, amateur, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://marinelife2030.org/wp-content/uploads/2022/12/final_MarineLife_2030_v2-1-e1671565154817-200x153.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular graphic design for 'Marine Life 2030' with four thematic sections and marine life illustrations in aquatic colors.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, aquatic colors, analogous colors, bright colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://oceanscape.org/wp-content/uploads/2025/06/ONC_Primary_PantoneCP_screen_2024-1024x1024.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solid teal background with white text reading 'OCEAN NETWORKS CANADA' in bold, centered, uppercase letters.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, solid, light, monotone, aquatic colors, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://marinelife2030.org/wp-content/uploads/2022/05/TriColorWave-400x50.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized abstract image with three wavy horizontal bands in gold, dark blue, and teal, resembling a landscape or ocean waves.
+- Keywords: bright, soft, colored, panorama view, centered composition, horizontal composition, solid, gradient, analogous colors, bright colors, autumnal colors, abstract, graphic design, still-life, wave pattern, illustration, fully focused subject, wide angle shot, multiple focal points, symmetric, high saturation, negative space
+

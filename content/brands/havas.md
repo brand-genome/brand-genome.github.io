@@ -71,6 +71,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://havas-health-you-uploads.lxlabs.co.uk/uploads/2020/12/Screenshot-2020-12-07-at-17.09.50-2-300x174.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of two hands clasped together, illuminated with red and cyan lighting against a solid red background.
+- Keywords: colored, light on subject, hard, centered composition, vertical composition, close up shot, solid, bright, dark, two tone, complementary colors, high saturation, abstract, portrait, staged, photorealism, graphic design, fully focused subject, isolated focal point, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

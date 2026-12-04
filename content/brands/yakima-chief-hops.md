@@ -75,6 +75,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.juicer.io/api/posts/507562182/poster_images.jpg?external_id=DXuRa_RmAse&amp;s=45e09e8deb1875fc6a943599fa84c402978b1230" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red background with a centered, symmetrical logo featuring two interlocking rings and a hop cone in navy blue and white.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, two tone, bright colors, complementary colors, graphic design, abstract, still-life, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

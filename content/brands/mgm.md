@@ -114,6 +114,19 @@ visual_term_image_urls: {}
 - Gold gradient on dark background
 - Gold gradient on light background
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://clips.mgm.com/assets/images/logo/mgm-licensing-new-header.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Gold text on white background displaying 'MEDIA & ADVERTISING LICENSING | AMAZON MGM STUDIOS' in a clean, typographic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

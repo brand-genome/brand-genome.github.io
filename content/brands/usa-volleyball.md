@@ -72,6 +72,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://embed-ssl.wistia.com/deliveries/e089636552f91602b643aeae2b63a886.jpg?image_crop_resized=320x213" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beach volleyball rests in the sand with players in action in the blurred background under overcast skies.
+- Keywords: natural, soft, moderate, worm eye view, low angle photo, centered composition, blurred, textured, gradient, two tone, analogous colors, pastel colors, action, candid, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, low contrast
+
+#### Image 2
+
+<img src="https://usav.sportngin.com/logo_images/white_logo.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="http://assets.ngin.com/site_files/2730/marketing/email/_2019/community-highlights/footer-redesign/se-logo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, modern logo for 'sportsengine' with a shield emblem and colorful hand icon, set against a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, bright colors, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

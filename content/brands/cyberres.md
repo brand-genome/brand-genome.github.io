@@ -67,6 +67,27 @@ visual_term_image_urls: {}
 - [https://cybersecurity.opentext.com](https://cybersecurity.opentext.com)
 - [https://www.opentext.com/microfocus](https://www.opentext.com/microfocus)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://play.vidyard.com/SnEEWEbweCG6VyLT9wHexB.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark diamond shape with smaller diamonds on sides, set against a blue gradient background with wave patterns.
+- Keywords: dark, colored, soft, centered composition, vertical composition, altered perspective, gradient, pattern, textured, monotone, analogous colors, aquatic colors, abstract, graphic design, still-life, wave pattern, incomplete art, fully focused subject, isolated focal point, dark focal point, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://lp.cybersecurity.opentext.com/rs/406-QBF-138/images/OT-OpenText-Cybersecurity-logo-black-horizontal%403x%20%281%29%20%281%29.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo for OpenText Cybersecurity featuring a blue square icon with 'ot' and black text on a white background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -76,6 +76,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d2i63gac8idpto.cloudfront.net/assets/Generic-2623a85a9192d4518340e98726b7395321db655b722caffd7fa9f3635835816d.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist grayscale icon of a blank document with a folded corner, set against a plain background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

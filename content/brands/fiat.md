@@ -452,6 +452,91 @@ visual_term_image_urls: {}
 - The Multi Brand examples below illustrate specific size requirements to ensure the optimal reproduction of the brand marks. Adhering to these rules is mandatory
 - CJDRFM 3D Horz I0-14mm Use this version for the reproduction including the FIAT brand mark with a diameter of I Omm -14mm CHRYSLER Jeep Ra■ M□PAR. 10mm-14mm (without background lines) CJDRFM 3D Herz 15-19mm Use this version for the reproduction including the FIAT brand mark with a diameter of 15mm -19mm CHRYSLER Jeep RA M□PAR. 15mm-19mm CJDRFM 3D Horz 20-1000mm Use this version for the reproduction including the FIAT brand mark with a diameter of 20mm -l 000mm CHRYSLER Jeep RA■ M□PAR. 20mm-1000mm
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://production.autoforce.com/uploads/version/profile_image/13211/model_middle_webp_comprar-turbo-270-flex-at_45e7f8d063.png.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Abarth Fastback SUV with black accents, shown in a studio setting with a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, corner shot, high angle photo, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, artificial shadow, high contrast, cut-out
+
+#### Image 2
+
+<img src="https://production.autoforce.com/uploads/version/profile_image/13278/model_middle_webp_comprar-like-1-0-firefly_9041999ecd.png.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Fiat Mobi compact car shown in a studio setting with a clean white background and sharp focus.
+- Keywords: studio, bright, light on subject, centered composition, corner shot, rule of third, solid, transparent, monotone, two tone, grayscale, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high contrast
+
+#### Image 3
+
+<img src="https://production.autoforce.com/uploads/version/profile_image/12535/model_middle_webp_comprar-1-0-mt-flex_3d22a86194.png.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver Fiat Argo hatchback photographed in a studio setting with a clean white background and sharp focus.
+- Keywords: studio, bright, light on subject, centered composition, corner shot, rule of third, solid, transparent, light, monotone, grayscale, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high contrast
+
+#### Image 4
+
+<img src="https://production.autoforce.com/uploads/version/profile_image/13255/model_middle_webp_comprar-volcano-multijet-turbodiesel-at-4x4_f71e2ab28c.png.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Fiat Titano pickup truck shown in a studio setting with a clean, isolated background and prominent branding.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, rule of third, solid, transparent, light, monotone, two tone, bright colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, cut-out, negative space
+
+#### Image 5
+
+<img src="https://production.autoforce.com/uploads/version/profile_image/14451/model_middle_webp_comprar-drive-1-0-mt_05eb137ca4.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Fiat Cronos sedan showcased in a studio setting with a clean white background and visible branding.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, corner shot, solid, transparent, light, monotone, grayscale, two tone, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, artificial shadow, negative space
+
+#### Image 6
+
+<img src="https://production.autoforce.com/uploads/version/profile_image/14478/model_middle_webp_comprar-endurance-turbo-270-flex-at6_0e54deb5f4.png.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray Fiat Toro pickup truck shown in a studio setting with a clean white background and visible branding.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, rule of third, solid, transparent, light, monotone, grayscale, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, cut-out, artificial shadow, negative space
+
+#### Image 7
+
+<img src="https://store.fiat.co.uk/compare/images/hero/banner.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright red SUV is parked on a stone-paved courtyard surrounded by green ivy and dark wooden doors.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, dark, background as frame, bright colors, two tone, complementary colors, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://production.autoforce.com/uploads/version/profile_image/14456/model_middle_webp_comprar-freedom-cabine-plus-1-3_7deb1670b4.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Fiat Strada pickup truck is shown in a studio setting with a clean white background and visible branding.
+- Keywords: studio, bright, light on subject, centered composition, corner shot, rule of third, solid, transparent, monotone, two tone, grayscale, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, artificial shadow, high contrast
+
+#### Image 9
+
+<img src="https://i.ytimg.com/vi/OWcqGi1TohE/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&amp;rs=AOn4CLAeB3domJFE_ut4gyNZIG7fb2Eujg&amp;usqp=CCk" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red electric car is parked on a stone courtyard surrounded by greenery and purple flowers, with the word 'NAY' overlaid in orange.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, high angle photo, textured, background as frame, bright colors, complementary colors, analogous colors, product, staged, botanical, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://store.fiat.co.uk/part-exchange/images/hero/banner.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Fiat 500 electric cars, one pink and one orange, parked in a colorful Mediterranean town square with palm trees and buildings.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, pattern, bright, bright colors, complementary colors, sunset colors, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

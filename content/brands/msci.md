@@ -360,6 +360,27 @@ visual_term_image_urls: {}
 - * The Web Content Accessibility Guidelines (WCAG), are a series of guidelines for improving web accessibility. The WCAG are the best means of making websites useful to all your users.
 - WCAG 2.0 guidelines are categorized into three levels of conformance in order to meet the needs of different groups and different situations: A (lowest), AA (midrange), and AAA (highest). Conformance at higher levels indicates conformance at lower levels.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.msci.com/assets/web/msci-com/discover-msci/about-us/MSCI-About-us-Hero-Nexus-1.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An abstract illustration of intersecting teal ellipses with three dots, set against a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, transparent, solid, light, monotone, aquatic colors, pastel colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.msci.com/assets/webmasters-aem/samples/msci-logo_with_title.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: MSCI logo with bold dark blue text and a geometric globe icon on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, two tone, dark, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

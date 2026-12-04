@@ -232,6 +232,51 @@ visual_term_image_urls: {}
 - Here are some combinations we know pass the test:
 - Use simple, linear icons on their own or combined with a blob (don't forget to check for ADA compliance) to emphasize points in white papers, presentation decks, and web pages.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://get.degreed.com/hs-fs/hubfs/casey%20adams.png?width=450&amp;height=450&amp;name=casey%20adams.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a checkered shirt against a dark solid background, captured in a professional studio portrait style.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://get.degreed.com/hs-fs/hubfs/2022/Headshots/Meghan%20Turjanica.jpeg?width=375&amp;height=374&amp;name=Meghan%20Turjanica.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a woman with glasses, short brown hair, and a collared shirt against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, neutral density filter, high contrast
+
+#### Image 3
+
+<img src="https://get.degreed.com/hs-fs/hubfs/Landing%20Page%20Thumbnails/2024%20Elements/2024-quote.png?width=200&amp;height=206&amp;name=2024-quote.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract graphic design with dark and yellow striped shapes, blue curved elements, and transparent background.
+- Keywords: dark, moderate, light on subject, centered composition, altered perspective, vertical composition, transparent, solid, two tone, complementary colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, asymmetry, cut-out, high contrast
+
+#### Image 4
+
+<img src="https://get.degreed.com/hs-fs/hubfs/Jen_Collins_Headshot.webp?width=450&amp;height=450&amp;name=Jen_Collins_Headshot.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with wavy brown hair wearing a floral blouse, photographed against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, analogous colors, complementary colors, portrait, staged, beauty, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 5
+
+<img src="https://events.degreed.com/images/home/empty_placeholder.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plain, solid light gray image with no discernible subject, text, or texture.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, neutral density filter, low saturation, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

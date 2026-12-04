@@ -217,3 +217,16 @@ visual_term_image_urls: {}
 - This is an example of a 32 field grid on an A4 page. it is broken into four columns each comprising of eight fields. Using the 32 field grid with a baseline grid will help ensure a consistent look and feel.
 - A square box may be used as a holding device for the Brand Mark and copy.
 - The square box device can be used when the Brand Mark needs to sit on an image or on a solid colour. This approach may also be used as a graphic element in layouts, screen presentations, posters, advertisements etc.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.waterservicesthatlast.org/IRC-deflector-image.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of diverse people outdoors with overlaid text announcing a new website, IRCwash.org.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, high angle photo, blurred, textured, grayscale, monotone, low saturation, group, candid, portrait, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, low contrast, negative space
+

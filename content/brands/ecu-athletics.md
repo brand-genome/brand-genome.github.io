@@ -269,3 +269,16 @@ visual_term_image_urls: {}
 
 - In order to protect the university’s license agreements, marketing agreements and graphic identity standards, promotional items must be designed and reviewed to ensure compliance with these agreements and standards. In addition, these items can only be purchased from vendors who are licensed by the university to produce ECU-trademarked items. A list of these vendors/licensees is available at www.ecu.edu/licensing and/or through the Department of Materials Management.
 - Refer to the Athletics Branding - Trademark Licensing Guidelines and/or http://www.ecu.edu/cs-admin/mktg/Review-Process.cfm for detail information.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.ecupirateclub.com/images/responsive_2024/stories_mainstory_default.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale logo of a pirate skull with crossed bones, wearing a hat with 'ECU' and text 'PIRATE CLUB' below.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, solid, light, transparent, grayscale, monotone, graphic design, still-life, product, typography, illustration, fully focused subject, isolated focal point, low saturation, low contrast, symmetric
+

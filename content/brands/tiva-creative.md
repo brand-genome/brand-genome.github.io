@@ -70,3 +70,16 @@ visual_term_image_urls: {}
 ### 2022
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://tivacreative.com/assets/white-D49Jc1fL.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist red graphic design with a rectangular and curved shape on a white background, resembling a stylized letter or symbol.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, corner shot, solid, transparent, monotone, two tone, bright colors, abstract, graphic design, still-life, incomplete art, typography, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, cut-out
+

@@ -227,3 +227,16 @@ visual_term_image_urls: {}
 - For print applications, the logo should be displayed at a size of 22 mm (Large) and 16mm (Small) wide or larger. For screen applications, the logo should not be displayed at a size smaller than 152 px (Large) and 97 px (Small) wide.
 - For print applications, the avatar should be displayed at a size of 8 mm wide or larger. For screen applications, the avatar should not be displayed at a size smaller than 38 px wide.
 - Do not distort or alter the logo in anyway or place a colour or distracting object behind the logo that would interfere with the legibility of the logo type.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.integrity360.com/hs-fs/hubfs/A_LIGN_badge_SOC_2.png?width=1600&amp;height=1600&amp;name=A_LIGN_badge_SOC_2.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A shield-shaped graphic design with dark blue background, white text 'A-LIGN SO2', a yellow stripe, and a stylized lower section with gradient beige tones.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+

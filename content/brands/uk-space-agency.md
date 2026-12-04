@@ -72,6 +72,51 @@ visual_term_image_urls: {}
 - [https://gov.uk/uksa](https://gov.uk/uksa)
 - [http://www.bis.gov.uk/ukspaceagency](http://www.bis.gov.uk/ukspaceagency)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nationalarchives.gov.uk/images/infoman/ogl-symbol-41px-retina-black.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold black typography of 'OGL' on a transparent background with high contrast and centered composition.
+- Keywords: bright, light on subject, hard, centered composition, vertical composition, altered perspective, solid, transparent, dark, grayscale, monotone, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.gov.uk/assets/frontend/homepage/find-a-job-4d38717b0451da3bb223ddea7f681d79e48c1c022da5a08f16aba3f681503150.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A simple illustration of a maroon briefcase on a light pink background, centered and clearly focused.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, light, pastel colors, two tone, monotone, product, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.gov.uk/assets/frontend/how_government_works/cabinet_01-342922b8edae7c682ae8a2751fc97d05d35dad19f8c9164203be433877fb0b04.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formally set dining table with glassware, menus, and wooden coasters, captured with shallow depth of field and soft natural lighting.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, dark, monotone, analogous colors, still-life, interior, staged, photorealism, vintage, text heavy, shallow depth of field, partly focused subject, bokeh effect, vanishing point, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.nationalarchives.gov.uk/images/infoman/delivered-by-tna.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white text-based graphic with 'delivered by THE NATIONAL ARCHIVES' in bold, centered, and framed layout.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.nationalarchives.gov.uk/images/infoman/licence-exempt.gif" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red circular icon with a white exclamation mark, pixelated and centered, resembling a warning symbol.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, solid, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, pixelated image, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

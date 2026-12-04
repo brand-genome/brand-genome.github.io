@@ -193,3 +193,16 @@ visual_term_image_urls: {}
 ##### Photography Style
 
 - PHOTOGRAPHY • Perfect, tropical-colored swirls can be shown in cones or dishes, either with or without toppings. • Fresh fruit may be used as a garnish or a topping, provided it is clear the soft serve itself doesn't contain real fruit. • Backgrounds and environments should be light, airy, and neutral to showcase the colors of DOLE SOFT SERVE®. Access the complete DOLE SOFT SERVE® photo library: 1) Visit DoleSoftServe.com 2) Select "Operator POS" from the left navigation 3) Enter your login credentials as prompted
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.dolesoftserve.com/wp-content/uploads/2025/11/product-information-case-pack-300x194.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product specification table for DOLE SOFT SERVE with nutritional claims, featuring text-heavy layout and structured data.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, light, transparent, monotone, two tone, grayscale, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

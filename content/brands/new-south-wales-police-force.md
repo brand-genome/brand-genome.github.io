@@ -427,3 +427,48 @@ visual_term_image_urls: {}
 - Should the application be approved, then the applicant is required to enter into a licence agreement which will outline the conditions and the approved period. Such agreements will have a duration of generally one or two years. Longer licences may be granted in exceptional circumstances.
 - Applications to extend an existing license must be assessed using the same criteria and processes as an application to grant a licence for the first time.
 - The Executive Director, Public Affairs Branch, may modify, terminate or not renew a licence if, for example: ■ the applicant or organisation fails to meet the terms of the licence agreement ■ the applicant or organisation fails to comply with the Police Act 1990 ■ a significant change in the applicant's or organisation's mission or objectives, products or services that makes them conflict with the mission of the NSW Police Force ■ actions of the applicant or organisation results in public criticism that reflects poorly on the NSW Police Force, or brings the integrity of the NSW Police Force into question.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://portal.police.nsw.gov.au/resource/1611529145000/CP_MediaResources/MediaPageResources/informationPack.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: NSW Police Force Community Portal information pack with officers, family, and smartphone interface on a blue and white design.
+- Keywords: natural, bright, light on subject, corner shot, centered composition, point of view shot, gradient, blurred, transparent, two tone, bright colors, complementary colors, staged, group, portrait, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://portal.police.nsw.gov.au/resource/1611529145000/CP_MediaResources/MediaPageResources/trifold.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: NSW Police Force community portal advertisement featuring officers, a QR code, and a smartphone displaying the portal interface.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, point of view shot, blurred, gradient, transparent, two tone, bright colors, complementary colors, staged, portrait, group, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://portal.police.nsw.gov.au/resource/1611529145000/CP_MediaResources/MediaPageResources/banner-min.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: NSW Police Force Community Portal poster featuring officers, a smartphone interface, and contact information.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, corner shot, blurred, gradient, solid, two tone, analogous colors, bright colors, portrait, group, staged, graphic design, text heavy, typography, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://portal.police.nsw.gov.au/resource/1716252461000/CP_NSWPF_LOGO/Portal_images/homePageImages/Stolen_Vehicle.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hooded figure attempts to open a white car door, captured in natural light with a blurred background.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, point of view shot, blurred, solid, light, monotone, two tone, analogous colors, street, candid, action, photorealism, silhouette, incomplete art, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast
+
+#### Image 5
+
+<img src="https://portal.police.nsw.gov.au/resource/1716252461000/CP_NSWPF_LOGO/Portal_images/homePageImages/fraud-card.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman on a landline phone holding a credit card, in a softly lit indoor setting with a lamp in the background.
+- Keywords: soft, natural, light on subject, centered composition, point of view shot, audience perspective, blurred, solid, light, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high contrast, negative space
+

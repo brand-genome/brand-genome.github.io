@@ -80,6 +80,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi_webp/i7j0jdECUR8/hqdefault.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Split-screen NBA G League Finals highlights featuring two players in team jerseys with vibrant graphics and text overlays.
+- Keywords: bright, light on subject, studio, centered composition, altered perspective, vertical composition, blurred, dark, gradient, bright colors, complementary colors, two tone, action, staged, portrait, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

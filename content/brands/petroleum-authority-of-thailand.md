@@ -80,6 +80,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ptt-trading.com/ProjectOne/static/media/Strategy02.de473187.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a glowing globe surrounded by virus particles and falling stock charts, symbolizing global pandemic impact on economy.
+- Keywords: colored, light on subject, light glare, centered composition, point of view shot, altered perspective, blurred, dark, transparent, bright colors, complementary colors, sunset colors, abstract, staged, still-life, graphic design, illustration, typography, bokeh effect, shallow depth of field, isolated focal point, high contrast, asymmetry, high saturation
+
+#### Image 2
+
+<img src="https://www.ptt-trading.com/ProjectOne/static/media/Strategy03_2.1ee3ab30.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a team assembling a green puzzle piece next to a clock-shaped puzzle on a dark wooden table.
+- Keywords: moderate, soft, light on subject, bird eye view, high angle photo, centered composition, textured, wood, dark, monotone, two tone, low saturation, staged, group, still-life, incomplete art, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.ptt-trading.com/ProjectOne/static/media/Strategy01_2.f31ff5f9.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring a stylized number 1 with five company logos connected above it, set against a gradient blue background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, gradient, solid, light, bright colors, complementary colors, aquatic colors, product, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

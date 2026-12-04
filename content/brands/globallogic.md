@@ -237,6 +237,27 @@ visual_term_image_urls: {}
 - Our pattern is a subtle and abstract visual element that should be used minimally and selectively.
 - Inspired by GlobalLogic’s symbol, this pattern is intended to be versatile and morph based on a composition—so long as it visually maintains an aligned, grid-like appearance as a whole.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.globallogic.com/wp-content/uploads/2025/02/Transforming-Transportation-Services-Web-Desktop-Image-1920x1080-2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and blue truck on a road beside green fields, with a graphic text overlay on the left side.
+- Keywords: natural, bright, light on subject, rule of third, horizontal composition, audience perspective, textured, solid, bright colors, complementary colors, two tone, landscape, product, staged, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, asymmetry, negative space, cut-out
+
+#### Image 2
+
+<img src="https://www.globallogic.com/wp-content/uploads/2026/05/Accelerating-Digital-Bill-Payments.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in an office holds a smartphone and credit card, with blurred background showing documents and plants.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, bokeh effect, asymmetry, high saturation, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -70,3 +70,16 @@ visual_term_image_urls: {}
 ### 2020
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://mojaloop.io/wp-content/uploads/2026/03/Kosta-Peric-Durable-IIPS-website-image.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with gray hair and glasses wearing a dark shirt with 'mojaloop' logo, seated indoors with a blurred bright background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, bright, transparent, monotone, analogous colors, two tone, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+

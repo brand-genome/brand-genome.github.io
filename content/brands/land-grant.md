@@ -170,3 +170,24 @@ visual_term_image_urls: {}
 ##### Visual Style
 
 - As the primary visual identifier of Land-Grant, it is important that the mark and logotype not be altered in any way. In all Land-Grant communications, from print to broadcast to web applications, and in all partnership and sponsorship programs that call for additional graphics, the mark and logotype should be highly visible and unmistakable.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://landgrantbrewing.com/wp-content/uploads/2021/04/IMG_7852-980x735.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An outdoor urban space with colorful picnic tables, gravel ground, green turf, wooden planters, and city buildings under a bright blue sky.
+- Keywords: bright, natural, hard, high angle photo, rule of third, panorama view, textured, wood, bright colors, complementary colors, analogous colors, architectural, landscape, amateur, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 2
+
+<img src="http://landgrantbrewing.com/wp-content/uploads/2021/03/bonnieskylantern-07-768x1024.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with tattoos holds a can of beer against a bright blue sky, smiling at the camera in a sunny outdoor selfie.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, point of view shot, solid, blurred, bright colors, complementary colors, analogous colors, portrait, selfie, candid, illustration, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+

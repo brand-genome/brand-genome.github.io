@@ -79,6 +79,35 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://contactless.tfl.gov.uk/Content/casc/images/blank.gif" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://contactless.tfl.gov.uk/Content/casc/images/bannerAd/organdonar.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright pink graphic with white text and a heart promoting organ donation and joining the NHS Organ Donor Register.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, bright colors, monotone, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://contactless.tfl.gov.uk/Content/casc/images/GLA_Logo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white background with no visible subjects or text, appearing blank and uniform.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

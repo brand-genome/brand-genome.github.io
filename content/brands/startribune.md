@@ -80,6 +80,27 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdnfd.startribunecompany.com/wp-content/uploads/2025/10/1000063015-1024x768.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men posing outdoors under a tree in a garden, with a wooden fence and greenery in the background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, rule of third, textured, wood, blurred, autumnal colors, analogous colors, two tone, portrait, group, candid, photorealism, vintage, staged, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low saturation, high contrast
+
+#### Image 2
+
+<img src="https://cdnfd.startribunecompany.com/wp-content/uploads/2025/10/Nate-P-Photo-1024x581.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man ice fishing on a snowy lake with mountains in the background, wearing winter gear and holding a bent fishing rod.
+- Keywords: bright, natural, light on subject, rule of third, low angle photo, audience perspective, textured, blurred, solid, monotone, analogous colors, bright colors, action, landscape, candid, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

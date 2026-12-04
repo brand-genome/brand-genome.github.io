@@ -76,6 +76,43 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.twilio.com/content/dam/twilio-com/global/en/hubs/ahoy/video/2.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman wearing headphones is shown in a red-framed corner shot against a dark background with text about muting voice participants.
+- Keywords: studio, light on subject, soft, framed image, corner shot, centered composition, solid, dark, background as frame, two tone, complementary colors, bright colors, portrait, staged, product, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 2
+
+<img src="https://sendgrid.com/content/dam/twilio-com/global/en/products/cpaas/gartner-magic-cuadrant/2026/gartner-chart-nav.png/_jcr_content/renditions/compressed-original.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman looking down with text overlay 'The State of Customer Engagement' in bold, colorful typography on a blurred background.
+- Keywords: natural, soft, light on subject, rule of third, corner shot, point of view shot, blurred, transparent, light, two tone, bright colors, complementary colors, portrait, candid, staged, typography, text heavy, graphic design, shallow depth of field, isolated focal point, bokeh effect, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://www.twilio.com/content/dam/twilio-com/global/en/products/cpaas/gartner-magic-cuadrant/2026/gartner-chart-nav.png/_jcr_content/renditions/compressed-original.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling people, one holding a laptop, framed in a red outline against a white background.
+- Keywords: bright, studio, light on subject, centered composition, framed image, audience perspective, transparent, solid, background as frame, bright colors, complementary colors, two tone, portrait, group, staged, photorealism, graphic design, cut-out, fully focused subject, mid shot, isolated focal point, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.twilio.com/content/dam/twilio-com/global/en/hubs/ahoy/video/1.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image featuring a smiling woman in a red frame with text 'Build A Video API with Node.js' on a dark background.
+- Keywords: studio, light on subject, soft, centered composition, framed image, corner shot, solid, dark, background as frame, two tone, complementary colors, bright colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

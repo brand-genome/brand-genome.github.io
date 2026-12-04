@@ -64,3 +64,16 @@ visual_term_image_urls: {}
 ## Official Websites
 
 - [https://www.budweiser.com](https://www.budweiser.com)
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://us.budweiser.com/img/Bud-Crown-White.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+

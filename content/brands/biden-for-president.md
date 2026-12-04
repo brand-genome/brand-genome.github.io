@@ -130,3 +130,32 @@ visual_term_image_urls: {}
 - Rehoboth Beach Peach PMS 475 C CMYK 0/14/21/0 RGB 255/223/197 HEX#FFDFC5
 - Our official campaign font is Brother 1816 and can be found at Adobe Fonts. *Asides should only be used in in­stances of decorative/ handwritten notes and never as headers or body copy.
 - FONTS HEADERS Brother 1816 Black Brother 1816 ExtraBold SUBHEADERS Brother 1816 Bold *ASIDES Mar1dale Black. BODY COPY Brother 1816 Book FreightText Pro Medium
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://joebiden.com/_astro/home-hero.B-FGdqJg.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a man and woman standing together against a dark blue background, both smiling and dressed professionally.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, gradient, two tone, complementary colors, bright colors, portrait, staged, group, photorealism, graphic design, symmetric, fully focused subject, mid shot, isolated focal point, negative space, high contrast
+
+#### Image 2
+
+<img src="https://joebiden.com/biden-logo-dark.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Line drawing of a heraldic eagle with shield, olive branch, arrows, and a banner reading 'E PLURIBUS UNUM' above a cloud of stars.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, grayscale, two tone, still-life, historical, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://joebiden.com/biden-logo-light.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+

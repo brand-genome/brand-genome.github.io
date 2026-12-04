@@ -194,3 +194,24 @@ visual_term_image_urls: {}
 - A sign or plaque identifying the project as one financed by EEP Africa can be installed at the project site. The design of the sign must be coordinated with the EEP Africa team.
 - The EEP Africa logo must be displayed in equal size and prominence to other funders of the project.
 - The logo is available to download from the EEP Africa website. Additional formats of the logo may be available upon request.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://eepafrica.org/img/_newsMainSmall/EEP_REL_2025_SM_FcbkLkdn_Francisca.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Francисca Mweu, EEP Africa 2025 Rising Energy Leader, against a blue gradient background with text and logo.
+- Keywords: bright, natural, light on subject, rule of third, vertical composition, centered composition, solid, dark, gradient, bright colors, complementary colors, analogous colors, portrait, staged, professional, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://eepafrica.org/img/News/_newsMainSmall/eep-blu-postplaceholder.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned graphic with EEP Africa logo and a faint outline of the African continent map.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, rule of third, solid, transparent, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, low saturation
+

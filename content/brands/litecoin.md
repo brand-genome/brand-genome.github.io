@@ -262,6 +262,35 @@ visual_term_image_urls: {}
 - Do not use coloured logo on dark images
 - Do not use mono white logo on complex or light backgrounds
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://litecoin.com/cdn-cgi/image/format=avif,quality=80/https://cdn.prod.website-files.com/621ec1b30feeb6cd8bb9ec25/672adc935d756f3fc3065e3f_Artboard%203.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D-rendered gray circular coin with a cut-out letter 'L' in the center, set against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, typography, graphic design, illustration, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, negative space
+
+#### Image 2
+
+<img src="https://litecoin.org/assets/coin-B5GjOX6i.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D-rendered gray circular coin with a cut-out letter 'L' in the center, set against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, typography, graphic design, illustration, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, negative space
+
+#### Image 3
+
+<img src="https://litecoin.com/cdn-cgi/image/format=avif,quality=80/https://cdn.prod.website-files.com/621ec1b30feeb6cd8bb9ec25/672adc93f43598bc65b27462_Artboard%203%20copy.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D-rendered silver coin with a stylized 'L' cutout, set against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

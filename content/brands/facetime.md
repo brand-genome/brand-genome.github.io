@@ -196,3 +196,16 @@ visual_term_image_urls: {}
 - Copy is ranged left and is set in upper and lower case at 9pt with 12.755pt leading, this can be increased using +4 leading (eg 10pt on 14pt). There is no maximum size for type though it should never be smaller than 8pt.
 - Consumer Guides: These are generally 1 or 4 pages long, landscape with fixed introduction page with large icon. Smaller icon position style is used for secondary pages.
 - Business Guides: These are generally 1 or 4 pages long, portrait with fixed large icon and logo at the top.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.asp.events/CLIENT_AEO_6F6DAB1E_5056_B739_5434FCD30E5F9143/sites/aeo-2023/media/AEOForums&amp;AwardsJanuary2024-395-(1).jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women posing for a photo on a branded backdrop at an event, with a man taking the picture from behind.
+- Keywords: light on subject, soft, studio, point of view shot, centered composition, audience perspective, solid, pattern, textured, monotone, two tone, dark, portrait, group, staged, text heavy, photorealism, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+

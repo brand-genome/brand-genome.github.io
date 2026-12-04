@@ -75,6 +75,27 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://umbra.space/wp-content/uploads/2023/07/featured-image-1024x626.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gradient background with a white wireframe mountain and bold white text promoting Umbra's 16-cm resolution.
+- Keywords: dark, vignette, soft, centered composition, vertical composition, high angle photo, gradient, textured, monotone, two tone, abstract, graphic design, typography, wave pattern, fully focused subject, multiple focal points, isolated focal point, negative space, high contrast
+
+#### Image 2
+
+<img src="https://umbra.space/wp-content/uploads/2023/08/featured-image-768x469.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, gradient background with a wireframe mountain and white text promoting $1 million free SAR data from Umbra.
+- Keywords: dark, vignette, soft, centered composition, vertical composition, high angle photo, gradient, textured, monotone, two tone, abstract, graphic design, typography, wave pattern, fully focused subject, multiple focal points, wide angle shot, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -314,6 +314,27 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.reservistes.defense.gouv.fr/build/images/tableau_mentions_legales.png?v=8.3.8" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured table with text in French detailing data retention policies for candidates and RO1/RO2 users.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, two tone, monotone, grayscale, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.reservistes.defense.gouv.fr/build/images/ico-reservisteRO1.png?v=8.3.8" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale emblem featuring a central sword flanked by two anchors with wings, arranged symmetrically on a plain background.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, grayscale, monotone, two tone, still-life, graphic design, abstract, illustration, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

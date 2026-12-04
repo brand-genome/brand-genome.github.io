@@ -1084,6 +1084,19 @@ visual_term_image_urls: {}
 - When co-branding with wide logo use the landscape Partner logo to the right
 - When co-branding with wide logo use the portrait Partner logo to the right
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://support.moodle.com/assets/cdn/portal/images/no-results.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style illustration of a sad folder with a magnifying glass and speech bubble, symbolizing confusion or search.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, pastel colors, two tone, still-life, abstract, product, illustration, graphic design, cartoon, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

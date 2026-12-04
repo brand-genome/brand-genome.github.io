@@ -75,6 +75,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://live-pbh.pantheonsite.io/wp-content/uploads/2020/12/MicrosoftTeams-image-4.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful illustration promoting the International Year of Fruits and Vegetables 2021 with fruit and vegetable shapes forming a face.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, still-life, botanical, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high saturation, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -229,3 +229,16 @@ visual_term_image_urls: {}
 - CMYK 40 27 27 3 RGB 160 163 166 PANTONE 429 C
 - CMYK 100 53 2 16 RGB 0 76 151 PANTONE 2945C
 - The accent colour should be used when it is necessary to highlight an important text fragment. The colour can also be used to fill in areas which we want to highlight. If the accent colour is used as the background of the highlighted area, the text in the area should be white.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://filtron.eu/en/_jcr_content/root/container/catalog_search_copy.coreimg.jpeg/1762453345729/26-filtron-all-image-b.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of various FILTRON automotive filters arranged on a textured gray surface, showcasing product packaging and components.
+- Keywords: bright, studio, light on subject, bird eye view, high angle photo, centered composition, pattern, textured, solid, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+

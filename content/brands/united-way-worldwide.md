@@ -78,6 +78,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.unitedway.org/sites/default/files/styles/wide/public/2025-08/6.png?itok=mBcdqKC8" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman in matching 'Geaux United' shirts pose together outdoors at a sunny community event with people and vehicles in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -375,3 +375,48 @@ visual_term_image_urls: {}
 - Use Nobel Regular when refering to Lexus models. There should be a half-space between the model initials and the numeric figures. The figures and editions may be highlighted in Lexus Gray where appropriate (not in body copy).
 - When referring to Lexus editions, (e.g., SportCross) leave a half-space and add the edition name in Nobel as shown above.
 - In single-color applications, 70% black may be substituted for a spot color.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://groups.usb.org/images/btn-admin-transparent-white.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://compliance.usb.org/images/usb_sub.gif" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale text image displaying 'UNIVERSAL SERIAL BUS' in bold, centered typography on a light background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, typography, graphic design, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, artificial shadow, negative space
+
+#### Image 3
+
+<img src="https://www.usb.org/sites/default/files/usb-if_certified_logo_summary_for_website_02282023_v2_0_0.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of USB certification logos and symbols arranged in rows, showcasing various speeds, power levels, and standards.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, solid, transparent, light, bright colors, two tone, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://usb.org/sites/default/files/quick-link-icons/cart.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://groups.usb.org/images/causeway_logo.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logo featuring stylized human figures in orange and blue connected by lines, with the word 'CAUSEWAY' in bold blue text beside it.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, bright colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+

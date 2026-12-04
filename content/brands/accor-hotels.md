@@ -90,6 +90,19 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://all.accor.com/fact-sheet/assets/images/premium/room-1024x768.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white bedroom with large windows overlooking the ocean, featuring a bed, lamp, and sheer curtains.
+- Keywords: bright, natural, soft, centered composition, corner shot, audience perspective, transparent, solid, monotone, grayscale, pastel colors, interior, architectural, staged, photorealism, wave pattern, illustration, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

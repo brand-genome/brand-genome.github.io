@@ -254,6 +254,35 @@ visual_term_image_urls: {}
 - Навигация второго уровня располагается только на внутренних страницах сайта непосредственно между заголовком и блоком контента.
 - Дублирующая навигация используется на внутренних страницах сайта. Она выполнена в виде «градусника» с выпадающим меню. Благодаря дублирующей навигации пользователь лучше ориентируется на сайте и может быстро перейти в другой раздел.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://alfabank.servicecdn.ru/site-upload/38/28/9319/27.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange rectangular card with bold black letter 'A' and the word 'credit' in the top corners.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, point of view shot, solid, light, monotone, bright colors, analogous colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
+#### Image 2
+
+<img src="https://alfabank.servicecdn.ru/site-upload/78/7d/187/D_DebitCard_CatalogCard_11225-1.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red gradient rectangular card with white and black text, featuring the letter 'A' and Russian words, designed in a bold, graphic style.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, gradient, solid, two tone, bright colors, monotone, product, graphic design, still-life, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://static.beeline.ru/upload/tiles/3g/current/12/2475/1280.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solid, uniformly colored peach background with no visible subjects or text, presenting a minimalist and abstract visual.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, light, monotone, pastel colors, sunset colors, abstract, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, high saturation, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

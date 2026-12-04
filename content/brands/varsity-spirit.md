@@ -76,6 +76,27 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://files.varsity.com/catalog/img/cat-banner-2026.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cheerleader in a Varsity uniform holds orange pom-poms against a bright sky with stadium lights and bold text overlay.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, blurred, bright colors, complementary colors, analogous colors, fashion, portrait, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, cut-out
+
+#### Image 2
+
+<img src="https://files.varsity.com/dancecatalog/img/dance-banner-2026.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cheerleader in a blue and yellow Varsity uniform poses dynamically against a bright, blurred gradient background with prominent text overlay.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, gradient, blurred, bright colors, complementary colors, two tone, fashion, portrait, staged, graphic design, typography, text heavy, shallow depth of field, bokeh effect, fully focused subject, high saturation, high contrast, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -255,6 +255,51 @@ visual_term_image_urls: {}
 
 - Over the years the panda has become an unofficial lnstructure mascot. Everyone loves the panda. But the key to keeping it lovable is not overusing it. In this spirit, we're tightening up control on when/where/by whom panda collateral is made. From now on the panda will be used only for internal marketing, lnstructureCon, and CanvasCon. If you'd like a panda piece made, please see the creative team, and keep in mind that your request may not be accepted for production. All unapproved panda materials will be seized and tossed in an incinerator.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.instructure.com/sites/default/files/styles/small_hq/public/image/2025-07/university_of_liverpool_and_canvas_vle_-_thumbnail.png?itok=GRfZmyCo" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: University of Liverpool logo centered in a circular frame with red and dark brown gradient background.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, gradient, background as frame, two tone, complementary colors, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.instructure.com/sites/default/files/styles/small_hq/public/image/2024-01/harvard-logo.png.webp?itok=jVUcPh5y" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Harvard University logo featuring a red shield with Latin text and bold black typography on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, grayscale, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.instructure.com/sites/default/files/styles/small_hq/public/image/2022-09/Penn-State-University-Logo.png.webp?itok=n5ZWUKbr" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Penn State logo featuring a blue shield with a white lion head and bold blue text on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, aquatic colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.instructure.com/sites/default/files/styles/small_hq/public/image/2024-07/oxford_0.png.webp?itok=m_Yhhg25" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The University of Oxford logo on a dark blue background with white text and emblem, centered and clearly displayed.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.instructure.com/sites/default/files/styles/small_hq/public/oembed_thumbnails/LZwqRZjdONUgwiCfg0KcFHftfED6-aR8e6WTI5rv9dQ.jpg.webp?itok=XeYAa3OI" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated classroom scene with teacher at front, students seated, and 'CANVAS by Instructure' logo projected on screen.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, point of view shot, solid, gradient, bright colors, complementary colors, analogous colors, illustration, interior, staged, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

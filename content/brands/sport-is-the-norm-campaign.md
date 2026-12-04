@@ -241,3 +241,16 @@ visual_term_image_urls: {}
 - Sticker Kich co duong kinh = 50mm Be tron Nguoi uoc tang: Khach hang Vi tri: at tai quay le tan, ban cho.
 - Decal dan Kich co 120x170 mm Bo tron 4 goc Nguoi xem: oi tac Vi tri: Dan tai quay le tan Khi co khach hang, oi tac se quet ma QR vao Zalo OA de day thong tin cho HENO.
 - Brochure gap 3 Kich co 200 x 113,5 mm Bia in C200
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://lifebeinit.org/wp-content/plugins/revslider/public/assets/assets/dummy.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+

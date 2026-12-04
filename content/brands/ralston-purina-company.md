@@ -61,3 +61,16 @@ guideline_count: 0
 sample_image_urls: []
 visual_term_image_urls: {}
 ---
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.purina.com/static/7258a7c5faf12958bf445d034f4d6138/a94cf/icon-privacy.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue oval button with a white checkmark on the left and a white 'X' on the right, representing a yes/no or accept/reject interface element.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, blue, two tone, bright colors, complementary colors, graphic design, abstract, product, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, cut-out
+

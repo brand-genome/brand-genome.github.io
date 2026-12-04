@@ -157,3 +157,48 @@ visual_term_image_urls: {}
 - A minimum height of 10 mm is recommended to ensure that the Green Dot symbol is identifiable and visible. However, 8 mm can be accepted for small items and 6mm only for exceptional cases.
 - A minimum height of 40 px is recommended for digital use.
 - The Green Dot trademark must be instantly visible and identifiable to consumers. Consequently, to ensure it can be easily seen and read, the following proportions should be adhered to.*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pro-e.org/files/environmental_education_kle.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a person's eye peeking through a green leaf, with text overlay promoting environmental education.
+- Keywords: natural, soft, light on subject, point of view shot, framed image, centered composition, textured, blurred, green, analogous colors, bright colors, two tone, portrait, botanical, staged, text heavy, graphic design, typography, close up shot, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.pro-e.org/files/europe_9.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A color-coded map of Europe and North America showing countries' participation in the Green Dot program and PRO EUROPE membership.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, panorama view, solid, transparent, light, bright colors, analogous colors, pastel colors, graphic design, illustration, abstract, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://green-dot.com/fileadmin/Dateien/images/Sites/GreenDot/2025_GreenDot_Header1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene sunrise over a lush green field with trees, bathed in golden light and soft mist.
+- Keywords: natural, bright, light glare, panorama view, centered composition, rule of third, blurred, textured, bright colors, analogous colors, sunset colors, landscape, botanical, photorealism, vintage, illustration, wide angle shot, multiple focal points, partly focused subject, high saturation, low contrast, negative space
+
+#### Image 4
+
+<img src="https://www.pro-e.org/files/arrow.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green gradient arrow pointing right with 'full story' text below, on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, pastel colors, analogous colors, bright colors, graphic design, abstract, product, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, high saturation, symmetric
+
+#### Image 5
+
+<img src="https://www.pro-e.org/site/images/logo.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo of PRO Europe, Packaging Recovery Organisation Europe, featuring a green circular arrow symbol and text on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, analogous colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+

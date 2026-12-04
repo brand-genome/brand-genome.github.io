@@ -399,6 +399,35 @@ visual_term_image_urls: {}
 - Don't Show • Standing on fish, poor treatment of fish, blood, rust, grime, oil, fishermen smoking, perceived alcohol misuse • Limit use of posed fishermen on boats or docks with no fish in hand. Instead focus on fishermen in natural work environments, posed or working, with fish in hands
 - Whether raw or cooked, whole fish or fillets, seafood should always look delicious and convey premium quality. Food should always be the hero; use simple, clean backgrounds, surfaces, and do not over prop.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.alaskaseafood.org/wp-content/uploads/202508_Sockeye-Salmon-Sandwich_-AD-3-Web-Medium-440x250@2x.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a salmon and fried fish sandwich with chips and lemon on a patterned plate.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, high angle photo, pattern, solid, textured, bright colors, complementary colors, analogous colors, still-life, candid, product, photorealism, graphic design, wave pattern, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.alaskaseafood.org/wp-content/uploads/202508_Pink-Salmon-Onigiri_AD-1-Web-Medium-440x250@2x.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bento box with rice balls, edamame, and seaweed, accompanied by a can and sauce, arranged on a wooden surface.
+- Keywords: natural, soft, light on subject, high angle photo, rule of third, corner shot, wood, textured, solid, bright colors, analogous colors, two tone, still-life, product, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.alaskaseafood.org/wp-content/uploads/A7R09791-440x250@2x.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neatly arranged bento box with sandwiches, fruits, and chips, accompanied by a glass of lemonade on a wooden surface.
+- Keywords: bright, natural, light on subject, high angle photo, corner shot, rule of third, wood, solid, light, bright colors, analogous colors, pastel colors, still-life, product, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

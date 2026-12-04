@@ -197,3 +197,16 @@ visual_term_image_urls: {}
 - All ATL logo orientations are available with and without the full acronym, Atlanta-Region Transit Link Authority.
 - In order to give the ATL logo maximum legibility and exposure, please allow for an area of clearance from other graphic elements around the logo. The distance of clearance should be the width of the A on all sides. This will give the logo prominence and ensure that it will not be obscured or diminished.
 - The ATL logo should not be used in any circumstance where the vertical version of the logo is shorter than .5" or 35 pixels high or any of the horizontal versions of the logo shorter than .25" or 17 pixels high. Producing the logo at a size smaller than this will jeopardize the integrity of the ATL brand.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://atltransit.wpengine.com/wp-content/uploads/2021/06/ATL_logo_pl.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo of Atlanta-Region Transit Link Authority with blue and red geometric symbol and bold text on white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, complementary colors, bright colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+

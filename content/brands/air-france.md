@@ -173,6 +173,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://corporate.airfrance.com/sites/default/files/styles/thumbnail_700x700/public/media-image/2026/05/image1.png?itok=dlTY4YdD" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flight attendant in a light blue uniform stands between red seats in an airplane cabin with a painted mural in the background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, textured, pattern, solid, pastel colors, two tone, complementary colors, portrait, staged, interior, vintage, photorealism, wave pattern, fully focused subject, mid shot, isolated focal point, high saturation, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://corporate.airfrance.com/sites/default/files/styles/wide/public/media-image/2024/11/18052023_hero_page_emploi_business_team_discussing_in_office_meeting.jpeg?itok=tXIcNPI0" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals smiling and collaborating in a bright, modern office setting.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, transparent, bright colors, analogous colors, pastel colors, group, candid, staged, photorealism, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://corporate.airfrance.com/sites/default/files/styles/thumbnail_700x700/public/media-image/2026/05/-1-la-plage-air-france_cannes-2026-c-air-france.jpg?itok=tSky6VsB" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern rooftop terrace with white furniture, wooden decking, and ocean views under clear skies.
+- Keywords: bright, natural, soft, high angle photo, bird eye view, centered composition, gradient, textured, wood, two tone, bright colors, analogous colors, architectural, interior, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://corporate.airfrance.com/sites/default/files/styles/thumbnail_700x700/public/media-image/2026/05/-3-la-plage-air-france_cannes-2026-c-air-france_0.jpg?itok=33YIlRwm" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern, bright interior with ocean views, featuring a red chair, circular design elements, and a large window overlooking the sea.
+- Keywords: bright, natural, soft, centered composition, audience perspective, altered perspective, transparent, textured, bright colors, complementary colors, two tone, interior, architectural, staged, photorealism, graphic design, wave pattern, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://corporate.airfrance.com/sites/default/files/styles/wide/public/media-image/2024/11/5034005423e_afpodcast_1200x675px.jpg?itok=Rv6mMX3U" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with 'Passagers' and Air France logo over a blue gradient background, featuring a microphone and soundwave icon.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, gradient, solid, light, monotone, two tone, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

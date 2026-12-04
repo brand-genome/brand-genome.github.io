@@ -69,3 +69,32 @@ visual_term_image_urls: {}
 ### 2021
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ourrutland.ca/wp-content/uploads/2023/02/URBA-outline.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red outlined lowercase text 'urba' on a transparent background, styled as a minimalist graphic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, transparent, solid, light, monotone, two tone, bright colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 2
+
+<img src="https://ourrutland.ca/wp-content/uploads/2023/02/All.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red line illustration of an open book with a magnifying glass beside it on a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, transparent, solid, light, monotone, bright colors, two tone, still-life, product, abstract, illustration, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://ourrutland.ca/wp-content/uploads/2023/02/URBA-logo.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold red typographic logo with the letters 'urba' on a white background, featuring clean lines and high contrast.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, transparent, monotone, bright colors, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+

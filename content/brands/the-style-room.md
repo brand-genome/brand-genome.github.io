@@ -71,3 +71,16 @@ visual_term_image_urls: {}
 ### 2019
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://tvspix.com/t.png?&amp;t=1781686736594&amp;l=tvscientific-pix-o-fb8aab8d-9a98-4a00-bb2f-3e906d8d314a&amp;u3=https%3A%2F%2Fwww.zappos.com%2Fc%2Fe-gift-cards" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+

@@ -71,3 +71,16 @@ visual_term_image_urls: {}
 ### 2019
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://miro.medium.com/v2/resize:fit:720/0*-bo9vxvl4V3AFgIj.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated isometric cityscape with buildings, water, and roads, resembling a classic city-building simulation game interface.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, bright colors, analogous colors, complementary colors, architectural, landscape, abstract, illustration, cartoon, graphic design, fully focused subject, multiple focal points, wide angle shot, pixelated image, high saturation, symmetric
+

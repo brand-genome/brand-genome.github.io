@@ -68,3 +68,32 @@ visual_term_image_urls: {}
 ### 2020
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://img.youtube.com/vi/UAcmh8hjzFc/maxresdefault.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern cafe interior with patrons dining, overlaid with a smartphone app interface and bold Japanese text.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, pattern, blurred, bright colors, analogous colors, two tone, interior, candid, product, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://ubiregi.jp/wp-content/themes/ubiregi-service-22/assets/images/top/feature05.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six illustrated avatars arranged in two rows, depicting diverse individuals in colorful clothing against a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, pastel colors, analogous colors, portrait, group, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, cut-out, symmetric, negative space
+
+#### Image 3
+
+<img src="https://ubiregi.jp/wp-content/themes/ubiregi-service-22/assets/images/top/feature06.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in a call center, wearing headsets and working on laptops in a bright, modern office setting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, transparent, pastel colors, monotone, bright colors, group, staged, portrait, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, multiple focal points, high saturation, negative space, symmetric
+

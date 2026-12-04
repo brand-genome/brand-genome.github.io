@@ -443,6 +443,51 @@ visual_term_image_urls: {}
 
 - The ESPN standard letterhead and business cards are to be used for all business communications. New styles or variations of this style are only created where there is a clear business or legal justification. (Examples: for a specific event or show such as X Games, or for a business area such as ESPN The Magazine.) All requests for new styles and updates to existing styles must be reviewed by Marketing (see Contacts). These requests will be routed through Administration and Legal as needed.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s.espncdn.com/stitcher/artwork/collections/airings/8cdfa220-3d0a-4fa1-97bb-6effcbfb851d/16x9.png?templateId=espn.watch.header.16x9.1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer player in a yellow and blue uniform is highlighted in a framed inset against a grayscale stadium background.
+- Keywords: light on subject, bright, natural, framed image, audience perspective, centered composition, blurred, dark, background as frame, grayscale, bright colors, two tone, action, candid, sports, graphic design, photorealism, cut-out, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://s.secure.espncdn.com/stitcher/artwork/collections/media/c677303f-8465-48ff-9570-0cd80c1fcdd8/16x9.jpg?timestamp=202606071908&amp;showBadge=true&amp;cb=12&amp;package=ESPN_PLUS&amp;width=464&amp;height=261" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Split image of two male golfers in action, one in green, one in white, on a sunny golf course with blurred background.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, altered perspective, blurred, textured, two tone, bright colors, complementary colors, candid, portrait, action, graphic design, photorealism, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, cut-out, high contrast
+
+#### Image 3
+
+<img src="https://chui-assets-cdn.espn.com/5eb19739-da90-42ee-8d73-358c355efca8.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A symmetrical abstract composition of metallic, ribbed spheres with blue highlights against a dark background, creating a futuristic, framed effect.
+- Keywords: dark, colored, light on subject, centered composition, altered perspective, framed image, solid, background as frame, monotone, two tone, abstract, product, still-life, graphic design, wave pattern, illustration, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://s.secure.espncdn.com/stitcher/artwork/collections/media/29a2ebf3-4755-4e2f-b505-ac7d84009979/16x9.jpg?timestamp=202606071908&amp;showBadge=true&amp;cb=12&amp;package=ESPN_PLUS&amp;width=464&amp;height=261" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design promoting PGA Tour's Live Betcast on ESPN+ for the Memorial Tournament, presented by DraftKings and Workday.
+- Keywords: dark, moderate, colored, centered composition, framed image, corner shot, pattern, textured, monotone, two tone, complementary colors, graphic design, typography, staged, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/laa.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized red and blue letter 'A' with a halo, set against a plain white background, representing a sports team logo.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, bright colors, two tone, complementary colors, graphic design, abstract, product, typography, illustration, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

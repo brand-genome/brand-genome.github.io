@@ -212,3 +212,40 @@ visual_term_image_urls: {}
 ##### Lodging
 
 - LODGING .....,,.,., ...... era me.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.squarespace-cdn.com/content/v1/55830fd9e4b0ec758c892f81/6ebf6300-6e30-4ab3-9a76-562d60fd7a65/44D2F7BF-FA83-4777-8234-CC079E873077.JPG" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people wearing headsets and sunglasses inside a helicopter, smiling during a sunny day flight.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, transparent, bright colors, analogous colors, selfie, candid, amateur, photorealism, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/55830fd9e4b0ec758c892f81/922daa51-ef21-43c3-869c-fbedad6a5d70/2E2F0818-15B9-4D7C-86E7-3A2CB7E35050.JPG" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A climber in gear smiles from a rocky mountain ledge with snow-capped peaks and clear blue sky in the background.
+- Keywords: natural, bright, light on subject, corner shot, rule of third, high angle photo, textured, gradient, solid, bright colors, analogous colors, complementary colors, action, portrait, landscape, photorealism, staged, candid, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/55830fd9e4b0ec758c892f81/1605035677833-A18UMEHYDFFHJUX19AAK/AAC_Logo_2020_Wht.png?format=1500w" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white background with no visible subjects or text, appearing blank and uniform.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://assets.squarespace.com/universal/images-v6/default-avatar.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale, centered, abstract portrait icon with a solid light background and no text.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, portrait, abstract, staged, graphic design, incomplete art, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+

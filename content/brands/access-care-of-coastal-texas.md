@@ -184,3 +184,16 @@ visual_term_image_urls: {}
 
 - When sending this brand manual, the document should be accompanied by icons in a range of formats including .eps, .ai and .png.
 - ACCT/docs/icons.eps
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.squarespace-cdn.com/content/v1/6194028e6f5f622de0bfdc0a/a78aa8ca-5bbc-4e0e-9f47-ac7f3ef1f9c5/22_ACCT_logo-wtag-stack-grad-dkblu.png?format=1500w" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logo for Access Care of Coastal Texas, Inc. featuring a teal and blue circular emblem with wave design and bold text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, two tone, aquatic colors, analogous colors, graphic design, typography, abstract, wave pattern, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+

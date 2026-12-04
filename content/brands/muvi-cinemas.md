@@ -69,6 +69,19 @@ visual_term_image_urls: {}
 - [https://www.muvicinemas.com/en](https://www.muvicinemas.com/en)
 - [https://www.muvicinemas.com](https://www.muvicinemas.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.muvicinemas.com/images/private-booking/private-booking.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple enjoys drinks and snacks in a dimly lit cinema with plush red recliner seats, smiling and engaging in conversation.
+- Keywords: dark, soft, light on subject, audience perspective, rule of third, centered composition, blurred, textured, analogous colors, autumnal colors, two tone, candid, portrait, interior, photorealism, staged, vintage, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

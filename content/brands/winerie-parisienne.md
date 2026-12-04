@@ -306,3 +306,32 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.winerieparisienne.fr/web/image/12136-913bc793/_DSC4029.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person pours dark grapes from a crate into a metal container during harvest, with others working in the background.
+- Keywords: natural, moderate, soft, point of view shot, low angle photo, rule of third, blurred, textured, dark, monotone, grayscale, two tone, candid, action, botanical, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, low saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.winerieparisienne.fr/web/image/6921-bdfa5037/IMG_9683.JPG" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men tasting red wine in a winery surrounded by wooden barrels and stainless steel tanks.
+- Keywords: moderate, light on subject, soft, rule of third, centered composition, audience perspective, textured, wood, solid, monotone, analogous colors, dark, candid, interior, amateur, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.winerieparisienne.fr/web/image/7386-ad8c2b51/IMG_6734.JPG" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of clear glass bottles with cork stoppers, labeled 'Winerie Parisienne', arranged closely under warm, golden lighting.
+- Keywords: colored, light on subject, soft, centered composition, vertical composition, high angle photo, blurred, textured, dark, monotone, autumnal colors, analogous colors, still-life, product, staged, vintage, photorealism, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, symmetric, high saturation
+
