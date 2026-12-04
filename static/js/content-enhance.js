@@ -204,16 +204,36 @@
             var card = document.createElement('div');
             card.className = 'photo-card';
 
+            var imgWrap = document.createElement('div');
+            imgWrap.className = 'photo-img-wrap';
             var img = c.img.cloneNode(true);
             img.removeAttribute('style');
-            if (keywords) img.title = keywords;
-            card.appendChild(img);
+            imgWrap.appendChild(img);
+            card.appendChild(imgWrap);
 
-            if (caption) {
-                var cap = document.createElement('div');
-                cap.className = 'cap';
-                cap.textContent = caption;
-                card.appendChild(cap);
+            if (caption || keywords) {
+                var info = document.createElement('div');
+                info.className = 'photo-info';
+                if (caption) {
+                    var cap = document.createElement('p');
+                    cap.className = 'photo-caption';
+                    cap.textContent = caption;
+                    info.appendChild(cap);
+                }
+                if (keywords) {
+                    var kwWrap = document.createElement('div');
+                    kwWrap.className = 'photo-keywords';
+                    keywords.split(',').forEach(function (kw) {
+                        kw = kw.trim();
+                        if (!kw) return;
+                        var tag = document.createElement('span');
+                        tag.className = 'photo-keyword';
+                        tag.textContent = kw;
+                        kwWrap.appendChild(tag);
+                    });
+                    info.appendChild(kwWrap);
+                }
+                card.appendChild(info);
             }
             grid.appendChild(card);
         });
