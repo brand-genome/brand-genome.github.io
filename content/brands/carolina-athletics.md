@@ -173,3 +173,88 @@ visual_term_image_urls: {}
 
 - The protected area around the logo ensures that no other graphic elements interfere with its clarity and integrity. The depth of the protected area is equivalent to the height of the "X": X = 1/4 HEIGHT OF INTERLOCKING NC LOGO
 - NOTE: Use good judgment to ensure legibility. A mark that is too small doesn't serve any communicative function. There may be cases where it is difficult to allow the full-recommended clear space (e.g., a very small display ad), and your best judgment should prevail. It is very important that designers or desktop publishers do not attempt to construct the logo themselves. Do not reproduce the logo by scanning a previously printed version. Such "second-generation" art will degrade the quality of the image and may alter the scale of the various elements.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.unc.edu/wp-content/uploads/2026/04/OlTtreesGetNewLegacies_Hero-300x169.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A memorial bench and plaque for Dr. Zijie Yan, surrounded by greenery and brick pavement, with text in English and Chinese.
+- Keywords: natural, moderate, soft, corner shot, rule of third, vertical composition, textured, wood, solid, monotone, analogous colors, two tone, historical, architectural, botanical, text heavy, typography, graphic design, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.unc.edu/wp-content/uploads/2026/05/DYP_4710-681x1024-1-e1778590874828.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women gather around a laptop in a casual indoor setting, with one typing while others observe, in a candid group moment.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, rule of third, blurred, wood, textured, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.unc.edu/wp-content/uploads/2020/10/unc-makeathon-sani-bottle-makerspace-2-1536x1024-1-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young men collaborate on a project at a wooden table in a modern workspace with 'LEAD' signage in the background.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, audience perspective, transparent, textured, wood, bright colors, analogous colors, complementary colors, candid, interior, amateur, photorealism, typography, text heavy, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.unc.edu/wp-content/uploads/2026/05/ChancellorSecondTourHERO-1200x675.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits walking and smiling on a sidewalk, accompanied by a woman, in a bright outdoor setting with greenery and buildings.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, candid, portrait, group, photorealism, staged, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.unc.edu/wp-content/uploads/2024/12/KyleLobenhofer_Thumbnail-350x196.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man stands on a football field in a stadium with blue seats and green turf, hands in pockets, under overcast skies.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, low angle photo, textured, pattern, light, pastel colors, analogous colors, bright colors, portrait, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.unc.edu/wp-content/uploads/2017/04/School-Content-People-1-SILS-Cropped-800x450.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate at a computer, analyzing data on a screen with handwritten annotations, in a studio-like setting.
+- Keywords: soft, light on subject, studio, point of view shot, rule of third, corner shot, solid, dark, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.unc.edu/wp-content/uploads/2026/05/carolina-north-stakeholder-committee-300x169.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a blue banner with white diamond patterns framed by columns against a clear sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, framed image, solid, transparent, two tone, pastel colors, analogous colors, architectural, abstract, still-life, graphic design, typography, incomplete art, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.unc.edu/wp-content/uploads/2017/04/bufferclinical-photo-e1575384078786-800x450.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nurse in scrubs and mask administers medical care to a patient lying down in a clinical setting with medical equipment visible.
+- Keywords: bright, light on subject, soft, point of view shot, rule of third, vertical composition, solid, textured, light, pastel colors, analogous colors, bright colors, candid, action, amateur, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.unc.edu/wp-content/uploads/2026/05/JillianDempsey_Hero-1024x576.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with glasses, framed in a diamond shape against a blue patterned background.
+- Keywords: studio, soft, light on subject, centered composition, framed image, vertical composition, pattern, solid, textured, two tone, analogous colors, aquatic colors, portrait, staged, professional, graphic design, photorealism, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.unc.edu/wp-content/uploads/2026/05/07032023_penny_gordon_larsen_001-scaled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue dress smiles at the camera in front of a classical brick building with columns and green lawns.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright, bright colors, complementary colors, aquatic colors, portrait, staged, architectural, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, symmetric
+

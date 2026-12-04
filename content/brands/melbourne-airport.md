@@ -343,6 +343,91 @@ visual_term_image_urls: {}
 - Minimum height: 100mm
 - NB: As at 27.07.18, compliance and access requirements are still to be confirmed. The above details design layout only.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/880a7d70-b47d-45fb-a56a-952d041b0d71/Rolling%20Luggage_Samsonite.JPG?w=1100&amp;fm=jpg&amp;auto=format&amp;fit=clip" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in beige and white sits on silver suitcases against a textured concrete wall, exuding a stylish, travel-ready vibe.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, high angle photo, textured, solid, light, monotone, pastel colors, analogous colors, fashion, portrait, product, photorealism, staged, vintage, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/44b7878c-ee6a-4e98-a998-d1b05c381829/Aircraft-Noise.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three airplanes in flight against a clear blue sky, viewed from below with airport lights in the foreground.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, gradient, solid, blurred, monotone, analogous colors, aquatic colors, sky, action, landscape, photorealism, incomplete art, asymmetry, multiple focal points, partly focused subject, shallow depth of field, negative space, vignette, high contrast
+
+#### Image 3
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/8b7ead24-27e6-4aae-bbf3-03339d7bf663/240531_MelbourneAirport_AF_235%20%281%29.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a Melbourne Airport blazer stands in front of a glowing 'MELBOURNE' sign in a modern interior setting.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, audience perspective, blurred, textured, wood, analogous colors, bright colors, two tone, portrait, staged, interior, photorealism, typography, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/230a5460-3fb1-4395-9d24-87e28217eb6b/Batik-Air.jpg?w=1200&amp;fm=jpg&amp;auto=format&amp;fit=clip" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Batik Air airplane in flight against a clear blue sky, landing gear deployed, showcasing its colorful livery.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, solid, gradient, bright colors, complementary colors, analogous colors, sky, action, still-life, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/7201c36d-1527-43dd-b0a6-92ae347b05cd/AdobeStock_315080464.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling business couple in formal wear checks a smartphone near a car, with a modern building in the blurred background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright, bright colors, analogous colors, sunset colors, candid, portrait, fashion, photorealism, staged, wave pattern, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/af9c40f2-e76d-4ca8-aa9c-98d3c0b7d7e7/EA2026-launch-web-tile.png?w=700&amp;fm=jpg&amp;auto=format&amp;fit=clip" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden statue of a figure in motion on a glittering base, set against a dark blue gradient background with sparkling particles and event text.
+- Keywords: light on subject, soft, colored, centered composition, vertical composition, low angle photo, gradient, textured, dark, two tone, complementary colors, galaxy colors, staged, still-life, abstract, graphic design, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, high saturation, negative space
+
+#### Image 7
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/44ee9f65-8ebe-45c2-947c-18abc313f258/Delta-Plane-Website.jpg?w=1200&amp;fm=jpg&amp;auto=format&amp;fit=clip" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Delta airplane flies above misty mountains during a colorful sunset, showcasing a scenic aerial view.
+- Keywords: natural, soft, colored, bird eye view, rule of third, high angle photo, blurred, gradient, textured, sunset colors, pastel colors, complementary colors, landscape, sky, staged, photorealism, illustration, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/75d68e0b-4cf7-47ea-947a-b1e11304b5b2/220121-%20FIJI%20-%20Trevor%20Still_.jpg?w=1200&amp;fm=jpg&amp;auto=format&amp;fit=clip" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Boeing 737-800 aircraft with distinctive tail livery parked on the tarmac under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, corner shot, textured, solid, two tone, bright colors, monotone, architectural, candid, amateur, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/450b2676-a9a4-4af5-8f48-89a793a5dc69/240229_Melbourne_Airport-1569.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A driver scans a QR code at a Melbourne Airport parking kiosk from inside a car, with contactless payment options visible.
+- Keywords: natural, moderate, soft, point of view shot, framed image, audience perspective, blurred, dark, transparent, two tone, monotone, grayscale, candid, street, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://assets-au-01.kc-usercontent.com:443/be08d7b0-97a1-02f9-2be6-a0c139c3c337/3529745f-f832-45b6-be20-e9268dbdf7e6/Rex_Aircraft_image.jpg?w=1200&amp;fm=jpg&amp;auto=format&amp;fit=clip" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Rex Airlines turboprop aircraft parked on the tarmac under a clear blue sky, showcasing its livery and registration VH-ZRI.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, rule of third, solid, textured, bright colors, complementary colors, two tone, architectural, product, still-life, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

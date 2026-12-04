@@ -273,6 +273,91 @@ visual_term_image_urls: {}
 - Headline size can vary depending on the size of the advertisement and the imagery used. However it should be larger than the rest of the copy on the page and always in caps.
 - For portrait ads the headline copy can move up and down the left hand margin but for all ads or posters that incorporate the large positive 4s, the headline should follow the angle of this design element.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ic.c4assets.com/vps/tip-toe/05F785C8-F201-4D51-B0F123A8958A26C3.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men conversing on a brick house porch, one pointing, in natural daylight.
+- Keywords: natural, moderate, light on subject, rule of third, framed image, audience perspective, textured, solid, wood, monotone, analogous colors, two tone, candid, street, amateur, photorealism, vintage, incomplete art, mid shot, fully focused subject, multiple focal points, asymmetry, low saturation
+
+#### Image 2
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/2025-07/Altogether%20Different.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright green background with bold black text promoting Channel 4's 'Altogether Different' campaign.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, light, bright colors, monotone, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://ic.c4assets.com/vps/falling/E306E6A9-0C22-4524-9D5BAAE660A479EE.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two nuns in conversation outdoors in a garden, one seated and one standing, with greenery in the background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, monotone, two tone, portrait, candid, group, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://ic.c4assets.com/vps/dexter-yr-1---return-to-sender/99C78254-05EB-41D4-BAB7BC03145A0637.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man peers through broken blinds in a weathered window, his face partially obscured by shattered glass and metal slats.
+- Keywords: natural, soft, light on subject, framed image, point of view shot, centered composition, transparent, textured, wood, grayscale, monotone, two tone, portrait, candid, staged, photorealism, vintage, incomplete art, partly focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://ic.c4assets.com/vps/a-woman-of-substance/DADB20AE-DB73-40B9-856D432AC9ABD5A5.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in period attire stands in a lush garden, gazing thoughtfully, with soft natural lighting and a blurred green background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, centered composition, blurred, textured, green, analogous colors, natural colors, two tone, portrait, historical, staged, photorealism, vintage, illustration, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://ic.c4assets.com/vps/devil-s-throat-the/3F1EE4B1-AA5C-4677-8EE844399083E5BB.jpg?imformat=chrome&amp;resize=700px:*" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man with blood on his face, wearing a dark jacket, in a dimly lit, textured blue background.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, point of view shot, solid, textured, monotone, analogous colors, portrait, staged, action, photorealism, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/styles/square/s3/2024-08/77182_TheFADisabilityCup_Brand_3000x3000.jpg?itok=JXc-Vz7A" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four athletes in blue jerseys and red socks, using crutches, celebrate together on a green field.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, solid, blurred, light, bright colors, complementary colors, analogous colors, candid, group, action, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://ic.c4assets.com/vps/revenge-yr-1---trust/29E4A416-2CF6-49B3-A19076A890085EC6.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid street photo of a man and woman walking and talking, with a blurred background and natural daylight.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, pastel colors, analogous colors, two tone, candid, street, portrait, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://ic.c4assets.com/mpp/733_fd757bc4-1bc9-4377-bc49-060e4144529e.jpeg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of diverse portraits and group photos featuring people in various settings, including weddings, casual scenes, and studio shots, with bright lighting and vibrant colors.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, solid, textured, bright colors, complementary colors, pastel colors, portrait, group, bridal, photorealism, staged, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://ic.c4assets.com/vps/patience-yr-2/3D8A892E-1538-4B09-9EB931C44F5D5D6A.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young people sit together outdoors, one holding a book, engaged in a quiet, thoughtful moment against a stone wall backdrop.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, blurred, solid, analogous colors, two tone, moderate, candid, portrait, group, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, isolated focal point, asymmetry, low contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

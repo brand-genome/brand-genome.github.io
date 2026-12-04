@@ -219,3 +219,88 @@ visual_term_image_urls: {}
 - Carta Fedrigoni Splndorgel EW da 300 gr/mq
 - Formato 210x297mm.
 - Stampa 1 colore Pantane 300 U
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://firstlaunch.in/wp-content/uploads/2024/01/7xm.xyz845472-300x192.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Top-down view of hands typing on a laptop with vintage camera, phone, and coffee cup on a wooden desk.
+- Keywords: moderate, soft, light on subject, bird eye view, centered composition, high angle photo, wood, textured, solid, monotone, two tone, grayscale, still-life, staged, product, vintage, graphic design, incomplete art, fully focused subject, multiple focal points, close up shot, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://firstlaunch.in/wp-content/uploads/2024/02/Marketing-Automation-Top-10-Marketing-Automation-Tools-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A businessman in a suit interacts with a glowing digital graph displaying financial data in a dark, futuristic setting.
+- Keywords: dark, colored, light on subject, centered composition, point of view shot, vertical composition, blurred, transparent, monotone, aquatic colors, analogous colors, staged, abstract, portrait, graphic design, text heavy, illustration, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://firstlaunch.in/wp-content/uploads/2026/02/image-2-300x167.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic comparing AI and human capabilities in content marketing, emphasizing collaboration for optimal results.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, gradient, solid, light, two tone, bright colors, complementary colors, graphic design, illustration, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://firstlaunch.in/wp-content/uploads/2023/08/top-free-seo-tools-online-768x416.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic showcasing free SEO tools with logos arranged around a central red banner containing bold white text.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, complementary colors, graphic design, still-life, product, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://firstlaunch.in/wp-content/uploads/2024/05/active-campaign-768x768.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface screenshot of a sales deal page with text fields, tasks, and contact details on a yellow background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, light, pastel colors, monotone, two tone, product, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://firstlaunch.in/wp-content/uploads/2024/03/free-tools-for-website-audit.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design showcasing top 10 free website audit tools for SEO with logos and text on a dark and white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, bright colors, complementary colors, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://firstlaunch.in/wp-content/uploads/2024/04/home-cx-01-scaled.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cropped screenshot of a customer survey dashboard with a pop-up prompt to boost a Google review.
+- Keywords: bright, soft, light on subject, corner shot, framed image, centered composition, solid, dark, transparent, monotone, two tone, aquatic colors, product, graphic design, abstract, text heavy, illustration, fully focused subject, isolated focal point, close up shot, cut-out, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://firstlaunch.in/wp-content/uploads/2025/09/gtm-server-side-tagging-300x225.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design infographic showcasing the benefits of server-side tagging in GTM with a centered, symmetrical layout on a dark blue background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, symmetric, solid, dark, two tone, complementary colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 9
+
+<img src="https://firstlaunch.in/wp-content/uploads/2025/11/4-fundamental-shifts-under-meta-andromeda.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured infographic showing four fundamental shifts under Meta Andromeda with before and after comparisons.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://firstlaunch.in/wp-content/uploads/2026/02/image-768x432.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital infographic showing content distribution across Instagram, Facebook, and LinkedIn with a pie chart and smartphone mockups.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, point of view shot, pattern, textured, galaxy colors, complementary colors, analogous colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+

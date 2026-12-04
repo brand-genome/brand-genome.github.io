@@ -423,3 +423,88 @@ visual_term_image_urls: {}
 - The Web sites for the denomination, agencies and agency divisions should employ the signature and wave graphic on their home pages.
 - Colleges and universities should identify their affiliation with MC USA by placing a tag line on the home page of their Web site as shown.
 - The MC USA signature and the wave graphic must appear on the title slide and each subsequent slide of all PowerPoint® presentations.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mennoniteusa.org/wp-content/uploads/2025/07/54645662496_48f0eb20be_k.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of attendees at an event clapping and smiling, wearing lanyards with 'FOLLOW JESUS 25' text, under purple stage lighting.
+- Keywords: colored, dark, light on subject, audience perspective, rule of third, vertical composition, solid, blurred, complementary colors, bright colors, analogous colors, candid, group, live stage, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.mennoniteusa.org/wp-content/uploads/2015/07/Jon-Carlson.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a smiling man with glasses, wearing a blazer, set against a blurred brick background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, textured, blurred, solid, grayscale, monotone, two tone, portrait, candid, staged, photorealism, vintage, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.mennoniteusa.org/wp-content/uploads/2020/08/Anti-racism-Churches-300x300.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red square with white text reading 'Resources for Mennonite Churches' enclosed in a white border.
+- Keywords: bright, light on subject, soft, centered composition, framed image, vertical composition, solid, dark, background as frame, monotone, two tone, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.mennoniteusa.org/wp-content/uploads/2024/02/Kevin-and-child-300x196.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baby looks at the camera during a church service, seated with an adult in a wooden pew, with hymnals in the foreground.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, rule of third, blurred, wood, textured, analogous colors, bright colors, candid, portrait, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://convention.mennoniteusa.org/wp-content/uploads/2025/04/Convention-Speaker-4-Frank-1024x1024.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of Frank, a worship speaker, with green foliage background and text overlay promoting a July 11 event.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, point of view shot, textured, blurred, bright colors, analogous colors, two tone, portrait, selfie, amateur, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 6
+
+<img src="https://www.mennoniteusa.org/wp-content/uploads/2026/05/hispanic-ministries-first-cohort-graduates-300x225.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together in front of a brick wall with a wooden podium, flowers, and a carved text sign.
+- Keywords: moderate, natural, light on subject, centered composition, corner shot, audience perspective, textured, pattern, solid, bright colors, autumnal colors, complementary colors, group, staged, portrait, typography, text heavy, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, asymmetry
+
+#### Image 7
+
+<img src="https://www.mennoniteusa.org/wp-content/uploads/2024/09/Delegate-25-1024x256.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-based graphic for Delegate Assembly 2025 of Mennonite Church USA, featuring green and black typography on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.mennoniteusa.org/wp-content/uploads/2026/04/cards_option2-2-768x345.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy infographic with four green-labeled columns detailing health and wellness benefits for a church-based plan.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, analogous colors, bright colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.mennoniteusa.org/wp-content/uploads/2026/06/reimagination-for-serving-mc-usa-300x158.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of community and family moments including gardening, construction, music, cooking, volunteering, and caregiving, showcasing connection and service.
+- Keywords: natural, bright, soft, framed image, centered composition, rule of third, textured, wood, background as frame, bright colors, grayscale, two tone, candid, group, portrait, photorealism, vintage, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.mennoniteusa.org/wp-content/uploads/2024/07/IMG_2217-scaled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair in a well-lit indoor setting, with a bookshelf in the background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, point of view shot, textured, wood, blurred, bright colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+

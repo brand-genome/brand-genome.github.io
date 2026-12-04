@@ -256,6 +256,91 @@ visual_term_image_urls: {}
 - Never alter the graphic style
 - Never add effects
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://play.vidyard.com/HtcxP7TL5mnexpANJwWcok.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A video call portrait of Paul Landi discussing ESG, with overlaid text and a smaller inset of another participant.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, point of view shot, blurred, solid, light, monotone, two tone, pastel colors, portrait, candid, live stage, text heavy, graphic design, typography, fully focused subject, mid shot, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://play.vidyard.com/FS4rFYL7oREQo71v1ejmNB.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black background with white and gradient green-to-blue text stating 'DIGITAL PAYMENTS IS NOT A DESTINATION. IT'S A JOURNEY.'
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, complementary colors, monotone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://play.vidyard.com/GBDp5BwAzHtDeBY489uXSG.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial night view of a city intersection with illuminated streets and buildings, overlaid with bold white text 'FIS GRADE SECURITY'.
+- Keywords: bright, colored, light on subject, bird eye view, fish eye view, high angle photo, textured, dark, blurred, two tone, complementary colors, sunset colors, architectural, street, abstract, typography, text heavy, graphic design, wide angle shot, multiple focal points, motion blur, long exposure, vanishing point, high contrast
+
+#### Image 4
+
+<img src="https://dve-images.imggaming.com/584x328/p/2025/02/08/nc3s0iN4IPEvSWYtcKOpvnLh99r3lDNx-1739016353893.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of FIS President Johan Eliasch giving a welcome speech at Saalbach 2025, with a graphic overlay and microphone in view.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, point of view shot, pattern, solid, textured, two tone, complementary colors, bright colors, portrait, candid, live stage, typography, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://play.vidyard.com/6qM2ZX4dXSU7WGTBSU3TSD.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark background with the word 'HORIZON' in gradient green-blue text, surrounded by radiating dotted and solid lines.
+- Keywords: dark, colored, light on subject, centered composition, symmetric, vertical composition, solid, transparent, two tone, analogous colors, bright colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space
+
+#### Image 6
+
+<img src="https://play.vidyard.com/yRCgrUQMD1zPH2fbRD5UCU.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle architectural shot of glass skyscrapers with overlaid logos and text announcing a partnership between Security Benefit and FIS.
+- Keywords: dark, natural, soft, low angle photo, corner shot, centered composition, textured, transparent, monotone, two tone, architectural, staged, abstract, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vignette, negative space, high contrast
+
+#### Image 7
+
+<img src="https://play.vidyard.com/raUNPiuWyPFJWVkPgyE153.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of Travis Jones, Documentation Manager, in a light blue shirt against a neutral background with overlaid text.
+- Keywords: moderate, soft, light on subject, rule of third, vertical composition, centered composition, solid, light, blurred, monotone, pastel colors, analogous colors, portrait, staged, candid, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, negative space, asymmetry, low contrast
+
+#### Image 8
+
+<img src="https://play.vidyard.com/74g2q7FfN1yfURG3AUqB6i.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark background with green text 'FIS CARDPRO' and radiating lines, creating a modern, graphic design effect.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, solid, two tone, monotone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://play.vidyard.com/9Z4hsfLPpCUj7XvoMQGRRu.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gradient background with bold white text introducing FIS CARD SUITE PRO in a modern, abstract design.
+- Keywords: colored, soft, moderate, centered composition, vertical composition, altered perspective, gradient, blurred, dark, analogous colors, galaxy colors, aquatic colors, abstract, graphic design, typography, text heavy, gaussian blur, unfocused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://play.vidyard.com/AH2CHRn8gF3iQD9Di3ekai.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold, green and teal text 'THE INTEGRATED BANKING SOLUTION' on a black background with geometric lines and dots.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, solid, two tone, analogous colors, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

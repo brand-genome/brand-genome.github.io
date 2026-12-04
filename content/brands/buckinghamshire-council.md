@@ -307,6 +307,67 @@ visual_term_image_urls: {}
 - Easy to read and legible email signatures are critical for effective communication between employees, service areas and members of the public. The fonts used are Calibri Regular and Bold. 12pt for name, 10pt for additional information, in black (colour type and non-standard font usage should be avoided due to accessibility issues).
 - A manifestation (e.g. frosted glass or graphic devices) must be applied to glazed screens and glass doors to comply with Building Regulations. There must be a manifestation on the glass at two levels, 850 to 1000mm and 1400 to 1600mm, and must contrast visually with the background in all lighting conditions. Please note that the manifestation design on glass doors must be different from the screen manifestations to ensure it is recognisable as an entrance/exit.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://media.buckinghamshire.gov.uk/images/Joy_screenshot_on_laptop.width-400.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person uses a laptop to browse local services on a website, with hands visible on the keyboard and a clear screen display.
+- Keywords: bright, soft, natural, point of view shot, centered composition, audience perspective, solid, blurred, light, bright colors, pastel colors, complementary colors, product, still-life, candid, text heavy, graphic design, photorealism, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://media.buckinghamshire.gov.uk/images/HappyorNot.width-400.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four circular emoticons in green and red shades showing happy to sad expressions, arranged horizontally on a white background.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, audience perspective, solid, transparent, light, bright colors, analogous colors, two tone, still-life, product, abstract, graphic design, illustration, cartoon, fully focused subject, close up shot, isolated focal point, symmetric, high saturation, negative space
+
+#### Image 3
+
+<img src="https://media.buckinghamshire.gov.uk/images/CllrJulieWard-regen-june.width-400.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people posing together in a grand interior with marble staircases and warm lighting.
+- Keywords: light on subject, moderate, soft, centered composition, framed image, audience perspective, textured, pattern, solid, pastel colors, bright colors, complementary colors, group, portrait, interior, photorealism, staged, graphic design, fully focused subject, mid shot, multiple focal points, symmetric, high contrast, neutral density filter
+
+#### Image 4
+
+<img src="https://media.buckinghamshire.gov.uk/images/Forest_school_7_vs1.width-400.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young children play in a sandbox outdoors, surrounded by autumn foliage, wearing colorful jackets.
+- Keywords: natural, soft, light on subject, high angle photo, rule of third, centered composition, blurred, textured, autumnal colors, bright colors, complementary colors, candid, amateur, group, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://media.buckinghamshire.gov.uk/images/IMG_8242_GOOD_vol_fencing.width-400.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people in outdoor clothing stand by a wooden fence in an autumn forest, holding tools, likely volunteering for conservation work.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, wood, blurred, autumnal colors, analogous colors, group, candid, amateur, photorealism, incomplete art, fully focused subject, multiple focal points, wide angle shot, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://media.buckinghamshire.gov.uk/images/Black_Park_Filming_In_Native_Woodland.width-400.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a forest setting around a camera and lighting equipment, suggesting a film or photography shoot in progress.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, wood, blurred, autumnal colors, analogous colors, candid, group, amateur, photorealism, incomplete art, live stage, wide angle shot, multiple focal points, partly focused subject, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://media.buckinghamshire.gov.uk/images/Waste.width-400.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two side-by-side images show proper and improper waste disposal with green check and red cross symbols.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, audience perspective, textured, wood, solid, two tone, bright colors, analogous colors, still-life, candid, street, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

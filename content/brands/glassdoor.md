@@ -75,6 +75,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.glassdoor.com/assets/images/global-nav/locked-jobs.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style illustration of a person with binoculars and a bird on their hat, sitting in grass near a bucket.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, vertical composition, solid, textured, light, monotone, two tone, grayscale, illustration, botanical, still-life, cartoon, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.glassdoor.com/assets/images/global-nav/locked-community.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people gathered around a computer, one holding a drink, in a simple line-drawn cartoon style.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, transparent, light, grayscale, monotone, two tone, group, candid, illustration, cartoon, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.glassdoor.com/assets/images/global-nav/locked-salaries.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of two people interacting with a large calculator displaying '932'.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, grayscale, monotone, two tone, illustration, staged, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.glassdoor.com/assets/images/global-nav/locked-companies.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two illustrated figures, one human and one moon-like, sit at a table working on laptops with a pie chart in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, transparent, light, grayscale, monotone, two tone, illustration, staged, abstract, cartoon, graphic design, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.glassdoor.com/assets/images/global-nav/for-employers.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated scene of a person working at a desk with a computer, while another figure leans over, pointing at the screen.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, textured, light, grayscale, two tone, monotone, illustration, staged, interior, graphic design, cartoon, fully focused subject, isolated focal point, mid shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

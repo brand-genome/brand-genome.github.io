@@ -186,6 +186,91 @@ visual_term_image_urls: {}
 
 - These are the guidelines for our print communications. Print communications could include (but are not limited to): press releases, advertisements, posters, coupons, ice cream tags, mailers, signage, and internal communications.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.sanity.io/images/dosvdxk5/production/26510099441a5658a348d002528fb231a3494647-2350x2350.png?rect=0,91,2350,2168&amp;w=800&amp;h=738&amp;auto=format" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful ice cream container with a vibrant, illustrated design, showcasing layered ice cream flavors against a clean white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, transparent, bright colors, complementary colors, pastel colors, product, still-life, staged, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, artificial shadow, high contrast, negative space
+
+#### Image 2
+
+<img src="https://cdn.sanity.io/images/dosvdxk5/production/4969f2abf9f20e8beb3d684ba43066639d76f0f5-8192x5464.jpg?rect=1364,0,5464,5464&amp;w=800&amp;h=800&amp;auto=format" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of creamy white ice cream with dark chocolate chunks, showcasing texture and composition.
+- Keywords: soft, moderate, light on subject, bird eye view, centered composition, vertical composition, textured, solid, light, monotone, two tone, grayscale, still-life, product, abstract, photorealism, incomplete art, close up shot, fully focused subject, shallow depth of field, low contrast, asymmetry, neutral density filter
+
+#### Image 3
+
+<img src="https://cdn.sanity.io/images/dosvdxk5/production/3ae8f3d6477d3b96bc52482a6a0842cdc3f0b5ff-1920x1920.png?rect=0,75,1920,1771&amp;w=800&amp;h=738&amp;auto=format" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A round chocolate cake with white frosting, chocolate stars, and 'Dad' written on top, decorated with chocolate drips and piped shells.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, light, monotone, two tone, dark, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://cdn.sanity.io/images/dosvdxk5/production/479b16a20e34a5bf55fbbfe4264e8ba7179faeb7-2350x2350.png?rect=0,91,2350,2168&amp;w=800&amp;h=738&amp;auto=format" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful rectangular ice cream container with a vibrant pattern, showcasing layered ice cream flavors against a white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, transparent, bright colors, complementary colors, pastel colors, product, still-life, staged, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+
+#### Image 5
+
+<img src="https://baskinrobbinsindia.com/cdn/shop/files/BR_Store_375x.png?v=1681287098" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern Baskin Robbins storefront with vibrant blue and pink lighting, glass facade, and visible interior seating and display cases.
+- Keywords: colored, light on subject, moderate, corner shot, low angle photo, centered composition, gradient, textured, transparent, bright colors, complementary colors, two tone, architectural, staged, product, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://cdn.sanity.io/images/dosvdxk5/production/db7e63180e3a92b78d6ef3aba637d06572ebeefb-840x840.png?w=300&amp;h=300&amp;auto=format" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two peeled, irregularly shaped pieces of pale root vegetable on a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, pastel colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://baskinrobbinsindia.com/cdn/shop/articles/Winter-SM-Launch_R2-02_165x.jpg?v=1669199310" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully arranged display of Baskin Robbins ice cream products on a soft pink background with decorative elements.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, rule of third, solid, textured, light, pastel colors, bright colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://baskinrobbins.co.uk/wp-content/uploads/2025/01/monkey-business-296x300.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Baskin-Robbins cup with two scoops of ice cream, one vanilla with cookie pieces and caramel, the other chocolate, against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, pastel colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, cut-out
+
+#### Image 9
+
+<img src="https://cdn.sanity.io/images/dosvdxk5/production/29539634a509224d5f222fe6d660a42587263e80-1080x1080.jpg?rect=0,120,1080,840&amp;w=800&amp;h=622&amp;auto=format" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women sitting on a pink background, smiling and sharing a heart-shaped cake, in a bright, staged portrait.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, rule of third, solid, colored, bright colors, complementary colors, two tone, staged, group, portrait, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, artificial shadow
+
+#### Image 10
+
+<img src="https://cdn.sanity.io/images/dosvdxk5/production/739407cebf27349c99eac5eafc9564b6be1287fc-960x800.png?rect=47,0,867,800&amp;w=800&amp;h=738&amp;auto=format" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Baskin Robbins milkshakes with whipped cream, cookies, and chocolate shavings, served in branded cups with pink straws.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, pastel colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

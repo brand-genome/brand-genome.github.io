@@ -273,3 +273,88 @@ visual_term_image_urls: {}
 - Do not place the logo on a busy background
 - Do not use the logo in one language
 - Do not separate or reposition components of the logo.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.wixstatic.com/media/21da12_6019dbf7ce7549bcbf311c4119f2286f~mv2.jpg/v1/fill/w_537,h_402,fp_0.50_0.50,q_90,enc_avif,quality_auto/21da12_6019dbf7ce7549bcbf311c4119f2286f~mv2.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large format printer displays a vibrant floral artwork with a monitor showing the digital design, set in a trade show environment.
+- Keywords: bright, light on subject, soft, high angle photo, centered composition, audience perspective, textured, blurred, dark, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, illustration, incomplete art, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://static.wixstatic.com/media/21da12_9892c2c200cf4b868659a81b0e391a92~mv2.jpg/v1/fill/w_396,h_297,fp_0.50_0.50,q_90,enc_avif,quality_auto/21da12_9892c2c200cf4b868659a81b0e391a92~mv2.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A storefront with the word 'Dom' in white letters on a dark facade, viewed from below with dark interior and glass panels.
+- Keywords: dark, natural, light on subject, worm eye view, centered composition, framed image, solid, transparent, monotone, grayscale, two tone, architectural, interior, street, typography, text heavy, graphic design, shallow depth of field, partly focused subject, dark focal point, silhouette, negative space, high contrast
+
+#### Image 3
+
+<img src="https://static.wixstatic.com/media/21da12_919ff7c4f92c4f36843afc4aff847df9~mv2.png/v1/fill/w_374,h_281,fp_0.50_0.50,q_95,enc_avif,quality_auto/21da12_919ff7c4f92c4f36843afc4aff847df9~mv2.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring a stylized hand with colorful textures and bold text 'AWARD.ART 2026' in the center.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, transparent, textured, pattern, bright colors, two tone, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://static.wixstatic.com/media/21da12_6019dbf7ce7549bcbf311c4119f2286f~mv2.jpg/v1/fill/w_403,h_302,fp_0.50_0.50,q_90,enc_avif,quality_auto/21da12_6019dbf7ce7549bcbf311c4119f2286f~mv2.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large-format printer displays a vibrant artwork on paper, with a monitor showing the same image, set on a blue carpet at an exhibition.
+- Keywords: bright, light on subject, soft, high angle photo, centered composition, audience perspective, textured, blurred, solid, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, illustration, incomplete art, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://static.wixstatic.com/media/21da12_9892c2c200cf4b868659a81b0e391a92~mv2.jpg/v1/fill/w_536,h_402,fp_0.50_0.50,q_90,enc_avif,quality_auto/21da12_9892c2c200cf4b868659a81b0e391a92~mv2.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A storefront with the word 'Dom' in white letters on a dark facade, viewed from below with dark interior and glass panels.
+- Keywords: dark, natural, light on subject, worm eye view, centered composition, framed image, solid, transparent, monotone, grayscale, two tone, architectural, interior, street, typography, text heavy, graphic design, shallow depth of field, partly focused subject, dark focal point, silhouette, negative space, high contrast
+
+#### Image 6
+
+<img src="https://static.wixstatic.com/media/21da12_6019dbf7ce7549bcbf311c4119f2286f~mv2.jpg/v1/fill/w_396,h_297,fp_0.50_0.50,q_90,enc_avif,quality_auto/21da12_6019dbf7ce7549bcbf311c4119f2286f~mv2.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital printing setup with a colorful artwork on a printer and monitor, displayed at an exhibition with a blurred background.
+- Keywords: bright, light on subject, soft, high angle photo, centered composition, audience perspective, blurred, textured, light, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, illustration, incomplete art, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://static.wixstatic.com/media/21da12_7b51d6e6ff554eb1909f1fc2344e5e36~mv2.jpg/v1/fill/w_402,h_302,fp_0.50_0.50,q_90,enc_avif,quality_auto/21da12_7b51d6e6ff554eb1909f1fc2344e5e36~mv2.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract portrait with geometric facial features and vibrant, contrasting hues against a warm orange background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, bright colors, complementary colors, analogous colors, abstract, portrait, illustration, graphic design, cartoon, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://static.wixstatic.com/media/21da12_7b51d6e6ff554eb1909f1fc2344e5e36~mv2.jpg/v1/fill/w_536,h_402,fp_0.50_0.50,q_90,enc_avif,quality_auto/21da12_7b51d6e6ff554eb1909f1fc2344e5e36~mv2.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract portrait with geometric shapes and vibrant hues against a warm orange background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, bright colors, complementary colors, analogous colors, abstract, portrait, illustration, graphic design, cartoon, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://static.wixstatic.com/media/21da12_7b51d6e6ff554eb1909f1fc2344e5e36~mv2.jpg/v1/fill/w_395,h_297,fp_0.50_0.50,q_90,enc_avif,quality_auto/21da12_7b51d6e6ff554eb1909f1fc2344e5e36~mv2.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract portrait with geometric shapes and vibrant hues against a warm orange background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, bright colors, complementary colors, analogous colors, abstract, portrait, illustration, graphic design, cartoon, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://static.wixstatic.com/media/21da12_9892c2c200cf4b868659a81b0e391a92~mv2.jpg/v1/fill/w_402,h_302,fp_0.50_0.50,q_90,enc_avif,quality_auto/21da12_9892c2c200cf4b868659a81b0e391a92~mv2.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle shot of a storefront with 'Dom' in white text on a dark facade, framed by glass windows and a dark interior.
+- Keywords: dark, natural, light on subject, worm eye view, centered composition, framed image, solid, transparent, monotone, grayscale, two tone, architectural, interior, street, typography, text heavy, graphic design, shallow depth of field, partly focused subject, dark focal point, silhouette, negative space, high contrast
+

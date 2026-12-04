@@ -370,3 +370,88 @@ visual_term_image_urls: {}
 - Plan for adequate paper size and stock, high-quality images, alternate formats and the extra time and funding needed for creating additional formats.
 - Extended Schedule.
 - Allow sufficient time for the creation of alternate formats — including proofing and review by an accessibility expert.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://corporate.iga.com/hs-fs/hubfs/digital%20buying%20desk%20graphic.jpg?width=533&amp;height=324&amp;name=digital%20buying%20desk%20graphic.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized 3D render of an online store on a smartphone surrounded by shopping bags, a cart, and a credit card in pastel purple tones.
+- Keywords: soft, studio, light on subject, centered composition, high angle photo, vertical composition, solid, light, bright, pastel colors, monotone, analogous colors, still-life, product, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space, high saturation
+
+#### Image 2
+
+<img src="https://corporate.iga.com/hubfs/Newsletters/_archive/IGA%20Minute/2024/051624/Kebab%20and%20Coca-Cola%20%20533.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Grilled skewers with vegetables and meat on a barbecue grill, with Coca-Cola bottles and a red cooler in the background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, corner shot, blurred, dark, textured, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, high saturation, asymmetry
+
+#### Image 3
+
+<img src="https://www.iga.com/hs-fs/hubfs/Picture2-png.png?width=662&amp;name=Picture2-png.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people in aprons preparing baking ingredients on a wooden table with eggs, flour, butter, and vanilla.
+- Keywords: bright, natural, soft, high angle photo, centered composition, rule of third, wood, solid, light, pastel colors, bright colors, analogous colors, still-life, staged, interior, photorealism, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://corporate.iga.com/hubfs/KC-533w.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of household and personal care products arranged neatly against a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, light, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.iga.com/hubfs/Smashed%20Burger%20HERO.png?width=760" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a juicy double cheeseburger with bacon, pickles, onions, tomatoes, and melted cheese on a golden bun.
+- Keywords: light on subject, studio, soft, close up shot, vertical composition, centered composition, solid, dark, blurred, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, fully focused subject, shallow depth of field, high contrast, high saturation, negative space
+
+#### Image 6
+
+<img src="https://www.iga.com/hubfs/Walnut%20pear.jpg?width=760" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fresh salad with pear slices, blue cheese, and walnuts on a white plate, set on a rustic wooden table with cutlery and napkin.
+- Keywords: bright, natural, soft, bird eye view, centered composition, high angle photo, textured, wood, pattern, bright colors, analogous colors, complementary colors, still-life, product, staged, photorealism, vintage, fully focused subject, isolated focal point, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.iga.com/hubfs/BC_PC_533-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A healthy lunchbox with fruits, vegetables, sandwich, and water bottle arranged on a dark textured surface.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, textured, dark, solid, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, graphic design, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.iga.com/hs-fs/hubfs/Newsletters/_archive/IGA%20Minute/2026/060426/produce%20department%201200.png?width=400&amp;upscale=true&amp;name=produce%20department%201200.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit grocery store produce section with colorful fruits displayed in baskets and labeled price tags.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, still-life, product, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://www.iga.com/hs-fs/hubfs/New%20Product%20Newsletter.png?width=400&amp;upscale=true&amp;name=New%20Product%20Newsletter.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A shopping cart with red accents and text 'New Product Newsletter' on a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, high angle photo, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.iga.com/hs-fs/hubfs/Slam%20Dunk%20Snacking%20-%20Coke%20Float.png?width=725&amp;height=608&amp;name=Slam%20Dunk%20Snacking%20-%20Coke%20Float.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two glasses of Coca-Cola float with ice cream and straws, placed on a wooden table with a dark brick background and a bottle nearby.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, high angle photo, textured, wood, dark, analogous colors, autumnal colors, two tone, product, still-life, staged, photorealism, graphic design, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+

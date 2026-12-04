@@ -71,6 +71,91 @@ visual_term_image_urls: {}
 
 - [https://www.ecu.edu.au](https://www.ecu.edu.au)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/iU-11DoLetA/sddefault.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a man in a suit against a dark textured background with bold green and white text overlay.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, grayscale, two tone, monotone, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, cut-out
+
+#### Image 2
+
+<img src="https://raisely-images.imgix.net/edith-cowan-university/uploads/gifts-in-wills-power-transformation-webp-fa10c2.webp?fit=max&amp;w=1024&amp;auto=format&amp;q=62" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate in a gold and black gown hugs a person in a cap, surrounded by a blurred crowd at a graduation ceremony.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, point of view shot, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://i.ytimg.com/vi/kSDVTSWzqho/sddefault.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black scarf speaks against a blurred city skyline background, captured in natural light with shallow depth of field.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright, monotone, analogous colors, bright colors, portrait, candid, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, negative space
+
+#### Image 4
+
+<img src="https://raisely-images.imgix.net/edith-cowan-university/uploads/narelda-jacobs-webp-3c544a.webp?fit=max&amp;w=1200&amp;auto=format&amp;q=62" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with short hair and colorful earrings, wearing a vibrant floral shirt, outdoors with a blurred background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, wood, bright colors, complementary colors, analogous colors, portrait, candid, fashion, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/3gblikmYcDQ/sddefault.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with blonde hair in a striped shirt speaks, captured in a close-up portrait with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, two tone, bright colors, monotone, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, bokeh effect, high contrast, negative space
+
+#### Image 6
+
+<img src="https://raisely-images.imgix.net/edith-cowan-university-donation-platform/uploads/1920-w-webp-c88883.webp?fit=max&amp;w=1200&amp;auto=format&amp;q=62" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a pink vintage dress and white gloves poses dynamically in front of a brick wall adorned with retro music posters and neon lights.
+- Keywords: light on subject, soft, colored, centered composition, low angle photo, vertical composition, textured, dark, pattern, pastel colors, bright colors, complementary colors, fashion, portrait, staged, vintage, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, high saturation
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi/SJoDiunbQ-Y/sddefault.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three nurses in maroon scrubs attend to a patient lying in a hospital bed with medical equipment visible.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, centered composition, solid, light, blurred, monotone, analogous colors, bright colors, candid, group, interior, photorealism, staged, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://i.ytimg.com/vi/N0g3n10C6HU/sddefault.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a beige t-shirt gestures while standing in front of a vanity mirror with lights, in a softly lit indoor setting.
+- Keywords: soft, light on subject, bright, centered composition, audience perspective, vertical composition, blurred, wood, pastel colors, monotone, soft colors, portrait, candid, beauty, photorealism, vintage, text heavy, shallow depth of field, fully focused subject, isolated focal point, low saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://i.ytimg.com/vi/TNWnICOc9QM/sddefault.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in glasses and a green cardigan stands in front of a wooden shelf filled with colorful educational brochures.
+- Keywords: soft, light on subject, natural, centered composition, audience perspective, vertical composition, wood, pattern, textured, bright colors, analogous colors, complementary colors, portrait, staged, interior, text heavy, photorealism, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://i.ytimg.com/vi/IqVtdPmawnw/sddefault.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a workshop holds a metal 'SHOWCASE' sign, smiling at the camera with industrial equipment in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, solid, light, monotone, bright colors, analogous colors, portrait, candid, staged, typography, text heavy, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

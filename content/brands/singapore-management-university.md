@@ -317,6 +317,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://geo.smu.edu.sg/sites/geo.smu.edu.sg/files/GSP2025/Ng_Xu_Wen.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with dark hair, wearing a black top and light blazer, against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, pastel colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, neutral density filter, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.smu.edu.sg/sites/default/files/styles/optimize/public/2025-09/thumb-smua-ipm.jpg.webp?itok=JSKDsCDQ?fid=83366" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in business attire sit outdoors on a bench, smiling and engaging with a laptop, with a modern building and greenery in the background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright, bright colors, analogous colors, complementary colors, group, portrait, candid, photorealism, staged, graphic design, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.smu.edu.sg/sites/default/files/styles/max_650x650/public/2024-04/goh-xin-yi.jpg?itok=t42tjo3f" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman with long dark hair in a pink top, standing in front of a stone architectural background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, transparent, bright colors, analogous colors, pastel colors, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.smu.edu.sg/sites/default/files/styles/optimize/public/2025-09/admissions--prog-ug.jpg.webp?itok=UHWRoChe?fid=82961" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling professionals, a woman holding books and a man with a tablet, standing in a modern office environment.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, portrait, staged, group, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://socsc.smu.edu.sg/sites/socsc.smu.edu.sg/files/dxpr_builder_images/Postgraduate.jpg?fid=31136" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women outdoors, smiling and looking at a laptop and notebook, with a blurred green and urban background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, gradient, transparent, bright colors, analogous colors, two tone, candid, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://ccx.smu.edu.sg/sites/cmp.smu.edu.sg/files/banner/casestudy-banner_0.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flat lay composition with magnifying glass, documents, gears, and 'CASE STUDY' text on a bright blue background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, textured, bright colors, complementary colors, two tone, still-life, staged, product, graphic design, typography, illustration, fully focused subject, isolated focal point, multiple focal points, cut-out, negative space, high contrast
+
+#### Image 7
+
+<img src="https://cdl.smu.edu.sg/sites/cdl.smu.edu.sg/files/2024-11/Jason-Grant-Allen_1.jpg?fid=10291" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man with a beard, wearing a dark blazer over a light shirt, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.smu.edu.sg/sites/default/files/aso/Contacts/Slide4_0.JPG" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four students pose with study abroad fair props in a brightly lit mall, holding signs and a model airplane.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, group, candid, amateur, text heavy, graphic design, typography, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://cis.smu.edu.sg/sites/cis.smu.edu.sg/files/2026-02/boucher_0.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse students takes a selfie in front of SMU, promoting the Bachelor of Integrative Studies program with overlaid text.
+- Keywords: natural, bright, light on subject, point of view shot, worm eye view, low angle photo, blurred, textured, bright colors, analogous colors, complementary colors, selfie, group, candid, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.smu.edu.sg/sites/default/files/styles/800x440/public/2022-03/virtual-campus-tour.jpg?itok=g3d-Uhop" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of Singapore Management University campus with green lawns, modern buildings, and overlaid informational text.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, textured, transparent, bright colors, aquatic colors, complementary colors, architectural, landscape, botanical, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

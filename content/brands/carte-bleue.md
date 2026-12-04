@@ -246,6 +246,91 @@ visual_term_image_urls: {}
 - L'extraordinaire réussite du système CB s'est construite sur des constantes d'écoute et de coopération entre toutes ses parties prenantes et notre volonté de continuer sur cette voie.
 - Le respect des règles qui régissent l'utilisation du logo CB vise à conforter les valeurs de qualité et de confiance dont la marque CB est empreinte.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2020/06/05115218/part2-compte-sur-livret-960x580-1.jpg?func=crop&amp;w=960&amp;h=580&amp;gravity=auto&amp;optipress=2" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman and child on a boat, holding a paddle, with a blurred lake and mountain background under soft natural light.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, gradient, pastel colors, aquatic colors, analogous colors, portrait, candid, group, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2026/01/27165702/visuel-article-6-nl122.jpg?func=crop&amp;w=1440&amp;h=900&amp;gravity=auto&amp;optipress=2" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of a European cityscape with a church, buildings, trees, and a Dutch flag waving in the foreground.
+- Keywords: bright, natural, light on subject, high angle photo, panorama view, rule of third, solid, textured, bright colors, complementary colors, analogous colors, architectural, landscape, historical, photorealism, vintage, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2020/06/22144518/gettyimages-1194842257.jpg?func=crop&amp;w=600&amp;h=690&amp;gravity=auto&amp;optipress=2" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a hand using a calculator on documents with charts, suggesting financial or accounting work.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, light, solid, pastel colors, analogous colors, bright colors, still-life, candid, product, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2024/12/17165807/bp-part-hero-mobile.jpg?func=crop&amp;w=960&amp;h=579&amp;gravity=auto&amp;optipress=2" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying the Banque Populaire app with a sailboat on the screen, set against a solid blue background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, dark, blurred, monotone, aquatic colors, analogous colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2023/12/08151832/herodesktop-particuliers-bp-epargner-vous-constituer-epargne.jpg?func=crop&amp;w=1920&amp;h=720&amp;gravity=auto&amp;optipress=2" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman in a yellow jacket smiles while using her phone outdoors, with a blurred cityscape in the background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, gradient, dark, bright colors, analogous colors, complementary colors, portrait, candid, fashion, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2020/09/01095216/cc-960x580-pro-conseil-offre-de-bienvenue-fonction-publique.jpg?func=crop&amp;w=960&amp;h=580&amp;gravity=auto&amp;optipress=2" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in glasses and a blazer uses a tablet at a desk in a bright, modern office setting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, analogous colors, bright colors, two tone, portrait, staged, interior, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2020/09/15094356/cc-960x580-part-s-des-solutions-de-virement-pour-chaque-situation.jpg?func=crop&amp;w=960&amp;h=580&amp;gravity=auto&amp;optipress=2" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly red hair sits in a vintage truck, holding a tablet, with a soft natural light and blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, framed image, rule of third, blurred, textured, background as frame, autumnal colors, analogous colors, bright colors, portrait, candid, staged, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2024/12/18174330/sante-article-travailleurs-independants-2100x1400px.jpg?func=crop&amp;w=345&amp;h=230&amp;gravity=auto&amp;optipress=2" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands typing on a laptop on a wooden desk with a smartphone nearby, in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, corner shot, blurred, wood, light, monotone, analogous colors, pastel colors, candid, still-life, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2020/03/17224059/GettyImages-126259892-1.jpg?func=crop&amp;w=720&amp;h=483&amp;gravity=auto&amp;optipress=2" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A winding road snakes through golden hills under a clear blue sky, with wind turbines dotting the ridgeline.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, solid, autumnal colors, analogous colors, two tone, landscape, sky, architectural, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://bp-prod.cloudimg.io/_images_/app/uploads/sites/5/2020/07/03125148/gp-apport-de-titres-visuel2.jpg?func=crop&amp;w=345&amp;h=230&amp;gravity=auto&amp;optipress=2" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman on her phone at night in a cityscape with illuminated skyscrapers in the background.
+- Keywords: light on subject, soft, colored, low angle photo, rule of third, vertical composition, blurred, dark, pattern, analogous colors, monotone, portrait, street, candid, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

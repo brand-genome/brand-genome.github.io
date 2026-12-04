@@ -308,3 +308,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.polytec-group.com/fileadmin/CORPORATE_WEBSITE/04_INVESTOR_RELATIONS/09_Kontakt_IR___Finanzmarktmedien/Paul-Rettenbacher_Portrait_komprimiert.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a black suit and white shirt, wearing glasses, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.polytec-group.com/fileadmin/_processed_/4/b/csm_leichtigkeit_8100cd5375.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white feather floats above an outstretched hand against a solid blue background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, point of view shot, solid, light, two tone, complementary colors, bright colors, still-life, staged, abstract, photorealism, incomplete art, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.polytec-group.com/fileadmin/_processed_/f/0/csm_headerpicture_f1a0f9769b.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three graduates in caps and gowns joyfully celebrate, tossing hats and diplomas in the air against a plain background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, analogous colors, two tone, action, staged, group, illustration, cartoon, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high saturation, asymmetry
+
+#### Image 4
+
+<img src="https://www.polytec-group.com/fileadmin/_processed_/2/4/csm_innerhalbOrganisation_eaf0446c07.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse professionals collaboratively assembling large puzzle pieces, symbolizing teamwork and growth in a bright, stylized illustration.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, solid, light, bright colors, pastel colors, complementary colors, illustration, group, abstract, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high saturation
+
+#### Image 5
+
+<img src="https://www.polytec-group.com/fileadmin/_processed_/1/7/csm_polytec-stiftung-mehrweg-initiative_2316854293.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of two people with a large green recycling bag and leaves, promoting eco-friendly and sustainable living.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, light, transparent, pastel colors, analogous colors, bright colors, illustration, still-life, botanical, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.polytec-group.com/fileadmin/_processed_/c/4/csm_Lehrlinge_Azubis_7cf0fcabc1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man and woman posing together in casual clothing against a green circular background with a white cut-out effect.
+- Keywords: bright, studio, light on subject, centered composition, framed image, vertical composition, solid, background as frame, transparent, two tone, complementary colors, bright colors, portrait, fashion, staged, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, negative space, symmetric
+
+#### Image 7
+
+<img src="https://polytech.cc/images/wwta/small-scale-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Schematic diagram of a dual bioprocess domestic wastewater treatment plant with labeled components and flow paths.
+- Keywords: bright, light on subject, moderate, centered composition, bird eye view, vertical composition, solid, transparent, light, two tone, monotone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.polytec-group.com/fileadmin/_processed_/b/6/csm_e-mail-Header_Battery-Show_2026_INV_EN_2e3acb59e4.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated promotional image for The Battery Show Europe 2026, featuring an electric car, charging station, and people walking in a green urban setting.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, gradient, blurred, bright colors, analogous colors, pastel colors, product, staged, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.polytec-group.com/fileadmin/CORPORATE_WEBSITE/02_SOLUTION_FORCE/02_Startseite/Polytec_Grafik_Solution-Force-CLIENT_Vers2026_600x500px.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular infographic showcasing Polytec Solution Force with customer vision and solution customer at top and bottom, surrounded by key services and values.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, two tone, complementary colors, bright colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://polytech.cc/images/algae-treatment/algae-treatment-4.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rooftop water tank covered in green algae, with a walkway and surrounding urban buildings under a bright sky.
+- Keywords: natural, bright, light on subject, high angle photo, bird eye view, centered composition, textured, blurred, aquatic colors, bright colors, analogous colors, architectural, landscape, amateur, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, partly focused subject, high saturation, asymmetry, negative space
+

@@ -197,6 +197,91 @@ visual_term_image_urls: {}
 - 30mm KUALA LUMPUR exciting • surprising • enticing A Citg of Contrasts & iversitg
 - MINIMUM SIZE
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://visitkualalumpur.com/wp-content/uploads/2024/07/top_vkl-1024x208.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of Kuala Lumpur skyline at dusk, featuring iconic towers and traditional roof details, with overlaid website text.
+- Keywords: natural, bright, moderate, panorama view, bird eye view, high angle photo, blurred, gradient, textured, bright colors, complementary colors, analogous colors, architectural, landscape, sky, graphic design, typography, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 2
+
+<img src="https://i0.wp.com/kualalumpurcity.my/wp-content/uploads/2026/06/aerial-view-of-Kuala-Lumpur-city.webp?w=900&amp;ssl=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Kuala Lumpur skyline featuring modern skyscrapers, including the iconic Menara KL and Petronas Towers, under a partly cloudy sky.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, blurred, textured, gradient, bright colors, aquatic colors, analogous colors, architectural, landscape, sky, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://i0.wp.com/kualalumpurcity.my/wp-content/uploads/2023/10/Chele-Gonzalez-x-Sergio-Meza.jpg?resize=601%2C601&amp;ssl=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful menu design for MANO featuring snacks, dishes, desserts, and live stations with decorative illustrations and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, still-life, product, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://i0.wp.com/kualalumpurcity.my/wp-content/uploads/2022/08/Buttermood-snow-skin-mooncake.jpg?resize=640%2C800&amp;ssl=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully arranged mooncake gift set with pastel packaging, tea set, and assorted mooncakes on a white surface against a textured brick wall.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, textured, solid, light, pastel colors, bright colors, analogous colors, product, still-life, staged, illustration, graphic design, typography, fully focused subject, multiple focal points, isolated focal point, symmetric, high saturation, negative space
+
+#### Image 5
+
+<img src="https://www.dbkl.gov.my/images/jabatan/carta_organiasai_jpkkb_08.06.2026.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Organizational chart of the Community Development and Urban Welfare Department with hierarchical structure and names of officials.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, pattern, textured, light, two tone, analogous colors, bright colors, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://i0.wp.com/kualalumpurcity.my/wp-content/uploads/2022/09/KLCC-Park-ellisxtung.jpg?resize=640%2C800&amp;ssl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in hats enjoy a picnic on grass near a fountain, with Petronas Towers in the background under a bright sky.
+- Keywords: bright, natural, light on subject, framed image, rule of third, audience perspective, blurred, textured, bright colors, pastel colors, complementary colors, landscape, candid, staged, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.dbkl.gov.my/images/6.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A twilight cityscape of Kuala Lumpur featuring the Petronas Twin Towers, illuminated skyscrapers, and a vibrant urban park below.
+- Keywords: natural, moderate, colored, bird eye view, high angle photo, centered composition, gradient, textured, blurred, sunset colors, analogous colors, bright colors, architectural, landscape, sky, photorealism, graphic design, illustration, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://i0.wp.com/kualalumpurcity.my/wp-content/uploads/2023/06/Rice-Dumpling-muarycs.jpg?resize=1024%2C1024&amp;ssl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged still-life image featuring a dragon boat gift bag, zongzi, tea set, and bonsai, with Chinese text promoting sincerity and tradition.
+- Keywords: dark, soft, light on subject, centered composition, high angle photo, vertical composition, textured, solid, analogous colors, two tone, still-life, product, staged, graphic design, typography, wave pattern, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://i0.wp.com/kualalumpurcity.my/wp-content/uploads/2023/09/Loke-Yun-Chicken-Rice-lijhuin.jpg?resize=1024%2C1024&amp;ssl=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plate of Hainanese chicken rice with sliced chicken, cucumber, rice, and sauces, arranged neatly on a light surface.
+- Keywords: natural, bright, soft, high angle photo, centered composition, bird eye view, solid, light, textured, analogous colors, bright colors, monotone, still-life, product, staged, photorealism, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://i0.wp.com/kualalumpurcity.my/wp-content/uploads/2022/10/Dataran-Merdeka-eeyernlee.jpg?resize=1024%2C1024&amp;ssl=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a bustling cityscape with modern skyscrapers, historic buildings, and busy highways under overcast lighting.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, rule of third, textured, blurred, gradient, grayscale, monotone, two tone, architectural, street, landscape, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

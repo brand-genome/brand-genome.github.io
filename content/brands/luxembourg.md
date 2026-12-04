@@ -203,3 +203,88 @@ visual_term_image_urls: {}
 - Le logo avec l’invitation ne peut avoir une largeur inférieure à 3 cm. Il n’y a pas de limitation de taille vers le haut. Le logo sans l’invitation ne peut avoir une largeur inférieure à 2 cm.
 - Le logo sans l’invitation ne peut avoir une largeur inférieure à 2 cm.
 - Le symbole X ne peut avoir une largeur inférieure de 0,3 cm. Il n’y a pas de limitation de taille vers le haut. Le symbole X peut être utilisé seul, à condition que la Signature du Luxembourg ou un autre logotype de la famille de la marque LuXembourg se retrouvent ailleurs sur le même support.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://luxembourg.public.lu/en/_jcr_content/image.damimg.82.960.jpeg/1726125352471/content/dam/luxembourg2024/pictures/societe-et-culture/ouverture-internationale/cooperation/prix-europeen-microfinance-2023/european-microfinance-award-2023-5.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people on stage during an event, with a large screen displaying a bicycle and text in the background.
+- Keywords: light on subject, moderate, soft, audience perspective, centered composition, vertical composition, blurred, solid, bright, bright colors, analogous colors, two tone, live stage, group, staged, text heavy, graphic design, photorealism, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://assets.app.luxembourg-city.com/data/thumbs/540873d0-29bd-11eb-901d-3b26d3cc57f5.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People walking along a stone path near a rocky cliff, viewing an informational sign in a natural outdoor setting.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, vertical composition, textured, blurred, dark, bright colors, analogous colors, candid, landscape, amateur, photorealism, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, vanishing point, asymmetry
+
+#### Image 3
+
+<img src="https://lmih.lu/wp-content/uploads/LMIH_infographies-1000x1400px_R01D5-1097x1536.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic in blue and white displaying perception data about Luxembourg in India, including statistics and associations.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, monotone, two tone, bright colors, graphic design, typography, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://luxembourg.public.lu/en/society-and-culture/festivals-and-traditions/traditions-fete-medievale-moyen-age/_jcr_content/root/root-responsivegrid/content-responsivegrid/sections-responsivegrid/section_top/col2/image.coreimg.jpeg/1741183639621/fete-m%C3%A9di%C3%A9vale-hero.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medieval reenactment fighters duel in front of a crowd at an outdoor festival on a sunny day.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, point of view shot, textured, blurred, bright colors, complementary colors, analogous colors, action, live stage, historical, photorealism, staged, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://luxembourg.public.lu/en/society-and-culture/festivals-and-traditions/carillon-cathedral-notre-dame-luxembourg/_jcr_content/root/root-responsivegrid/content-responsivegrid/sections-responsivegrid/section_top/col2/image.coreimg.jpeg/1727191505473/societe-culture-cloches-alaune2.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of large bells inside a wooden bell tower, with inscriptions visible on their surfaces.
+- Keywords: natural, moderate, light on subject, low angle photo, corner shot, altered perspective, textured, wood, dark, grayscale, monotone, two tone, architectural, historical, interior, photorealism, vintage, text heavy, close up shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://luxembourg.public.lu/en/_jcr_content/image.damimg.82.960.jpeg/1762350675129/content/dam/luxembourg2024/pictures/societe-et-culture/creation-artistique/arts-et-metiers/Lea-Schroeder-L-oiseau-du-paradis-alaune.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, intricately decorated peacock sculpture with vibrant feathers and detailed patterns, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, illustration, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://luxembourg.public.lu/en/society-and-culture/history/ouverture-monde/_jcr_content/root/root-responsivegrid/content-responsivegrid/sections-responsivegrid/section_top/col2/image.coreimg.jpeg/1748874264487/ouverture-cover-230507.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: European Union and Luxembourg flags waving in front of a classical stone building under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, textured, solid, bright colors, complementary colors, analogous colors, architectural, still-life, historical, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, motion capture
+
+#### Image 8
+
+<img src="https://gouvernement.lu/lb/actualites/toutes_actualites/communiques/2026/06-juin/10-deprez-soins-ambulatoires/_jcr_content/image.coreimg.82.1280.png/1781091260667/134255597181074590-960x480.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks at a podium in front of a blue backdrop with Luxembourg government text and emblem.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, blurred, pastel colors, aquatic colors, two tone, portrait, staged, live stage, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://luxembourg.public.lu/en/society-and-culture/political-system/electoral-system/_jcr_content/root/root-responsivegrid/content-responsivegrid/sections-responsivegrid/section_top/col2/image.coreimg.jpeg/1726125649820/systeme-electoral-cover.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern hallway with EU and Luxembourg flags flanking a draped podium, viewed from a centered perspective.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, transparent, pattern, bright colors, complementary colors, analogous colors, architectural, interior, staged, photorealism, incomplete art, symmetric, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://luxembourg.public.lu/en/society-and-culture/culinary-delights/cremant-de-luxembourg/_jcr_content/root/root-responsivegrid/content-responsivegrid/sections-responsivegrid/section_top/col2/image.coreimg.jpeg/1726125595562/cremant-luxembourg-224578-cover.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of multiple champagne flutes filled with bubbly golden liquid, arranged in a row with a soft, blurred background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, light, bright colors, analogous colors, monotone, still-life, product, staged, photorealism, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, symmetric
+

@@ -204,3 +204,88 @@ visual_term_image_urls: {}
 - Le gabarit PowerPoint avec feuilles de style est accessible a l'emplacement suivant: >GABARITS > POWERPOINT > POWERPOINT.pptx
 - Le gabarit lnDesign avec feuilles de style (paragraphe et caractère) est accessible à l'emplacement suivant: >GABARITS >CARTE >CORRESPONDANCE >CARTE_CORRESPONDANCE.indd
 - Le gabarit lnDesign avec feuilles de style (paragraphe et caractère) est accessible à l'emplacement suivant: >GABARITS TOTEBAG > TOTEBAG.indd
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/fr_card_horizontal/0/2/5/1/5991520-1-fre-FR/c92d2835f306-VisuelHomeMC.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, symmetrical architectural shot of a classical building facade under a blue sky with scattered clouds.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, high angle photo, solid, textured, monotone, two tone, bright colors, architectural, historical, interior, photorealism, vintage, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/illustration-16-9_webp_retina/5/8/1/9/123909185-1-fre-FR/6852f98d0fb6-Photographie-decorative-velo.webp.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cyclist rides past a large tree on a sunny day near a waterfront, under a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, solid, bright colors, analogous colors, aquatic colors, landscape, candid, action, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/fr_card_carousel/9/9/2/2/123772299-1-fre-FR/cb5a9ada3f0f-couv_guide_liebrte_creation.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dancer in motion captured with long exposure, creating vibrant light trails against a dark background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, altered perspective, solid, blurred, bright colors, complementary colors, sunset colors, action, abstract, staged, wave pattern, motion capture, motion blur, partly focused subject, multiple focal points, long exposure, high contrast
+
+#### Image 4
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/Moyenne_360x440_webp_retina/4/0/1/1/123711104-1-fre-FR/2d15ea9411d4-Fouilles-a-Laurons-11-C-Lionel-Roux-CNRS-LA3M-ADU-Drassm-.webp.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two scuba divers underwater near a rocky shore, with a split view showing the surface and sky above.
+- Keywords: natural, bright, light on subject, point of view shot, worm eye view, altered perspective, textured, transparent, blurred, aquatic colors, bright colors, underwater, action, candid, photorealism, wave pattern, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, motion capture
+
+#### Image 5
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/bg_img_w_card_webp_retina/8/1/6/6/4806618-1-fre-FR/6473ec204b3f-guadeloupe2.webp.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract pink watercolor shapes on white background with a blue ring marking a spot on the left shape.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, pastel colors, monotone, two tone, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, cut-out
+
+#### Image 6
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/fr_card_horizontal_50_webp_retina/5/2/9/3/123893925-1-fre-FR/0c0d17cbe72a-p4xuoy.webp.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black-and-white photo of workers in a factory sorting books on long tables, with stacks of books in the background.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, textured, dark, wood, grayscale, monotone, two tone, historical, candid, interior, vintage, photorealism, text heavy, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/banner_huge_webp_retina/8/9/7/0/123640798-1-fre-FR/7beac0121d58-SommetAi_web-2880x1472-sans.webp.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract pastel background with flowing purple and white shapes on a light lavender canvas.
+- Keywords: soft, bright, colored, centered composition, vertical composition, corner shot, gradient, solid, light, pastel colors, two tone, analogous colors, abstract, still-life, graphic design, wave pattern, illustration, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high saturation
+
+#### Image 8
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/Grande/2/2/5/4/108044522-4-fre-FR/09b84f4623de-GRAF-PLF-2025.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bar chart showing evolution of French Ministry of Culture budget from 2017 to 2025 in current euros, excluding public audiovisual and civil pension contributions.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, two tone, monotone, graphic design, still-life, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/Moyenne_360x440/media/nous-connaitre/decouvrir-le-ministere/histoire-du-ministere/images/photos-des-ministres/andre-malraux-ministres-des-affaires-culturelles-1959-1969/2282403-1-fre-FR/Andre-Malraux-ministres-des-Affaires-culturelles-1959-1969.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white portrait of a man in formal attire, seated at a desk with hands clasped, in a softly lit, vintage-style interior.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, blurred, textured, dark, grayscale, monotone, portrait, historical, staged, vintage, photorealism, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.culture.gouv.fr/var/culture/storage/images/_aliases/fr_card_horizontal_50_retina/7/8/6/7/123917687-1-fre-FR/b264e04d8a24-IMMOBILE-ET-REBONDI-C-Sylvere-Lamotte-site.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two performers in patterned suits interact with a colorful wavy-patterned panel on a minimalist stage.
+- Keywords: studio, bright, light on subject, centered composition, audience perspective, altered perspective, solid, gradient, bright colors, complementary colors, two tone, staged, live stage, abstract, wave pattern, graphic design, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+

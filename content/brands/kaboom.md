@@ -400,6 +400,91 @@ visual_term_image_urls: {}
 - Where possible, showcase children of different races and ethnicities interacting as playmates. Don't use imagery that depicts play groups as segregated by race, gender, or other qualities.
 - Adhere to the other principles outlined in the Lifestyle & Studio Imagery and Build Day: In-Action sections of the brand guide (p. 27 -28) wherever relevant.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://kaboom.org/wp-content/uploads/2024/04/image-23.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white t-shirt and cap performs a pull-up on playground equipment under bright sunlight.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, centered composition, textured, blurred, bright colors, complementary colors, analogous colors, action, candid, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://kaboom.org/wp-content/uploads/fly-images/1399/EmyJaJames-1080x1080-c.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling baby in a white dress with a bow, posed in front of a Minnie Mouse backdrop.
+- Keywords: soft, light on subject, moderate, centered composition, high angle photo, vertical composition, solid, bright, textured, pastel colors, bright colors, two tone, portrait, candid, amateur, vintage, cartoon, illustration, fully focused subject, close up shot, isolated focal point, low saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://kaboom.org/wp-content/uploads/fly-images/7579/Homepage-How-You-Can-Get-Involved-30TH-649-X-848_2@3x-360x360.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a purple 'KABOOM! 30 years of play' t-shirt laughs joyfully in a brightly lit indoor space with playful doodles around her.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, bright colors, complementary colors, analogous colors, candid, portrait, action, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://kaboom.org/wp-content/uploads/2024/05/D500255-1024x683.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful outdoor basketball court with vibrant murals, picnic tables, and a school building in the background.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, textured, pattern, solid, bright colors, complementary colors, analogous colors, architectural, street, botanical, illustration, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://kaboom.org/wp-content/uploads/2024/04/Playground-3000x2250-1-1024x768.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children and adults posing together at a playground on a sunny day with colorful equipment in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, blurred, bright colors, complementary colors, analogous colors, group, amateur, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://kaboom.org/wp-content/uploads/fly-images/926/iStock-1340274742-scaled-1-360x360-c.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful young girl gardens in a raised bed, using a red shovel, with a green watering can nearby and lush plants around.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, botanical, portrait, photorealism, amateur, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://kaboom.org/wp-content/uploads/2025/03/KABOOM-x-M-NCPPC-NRPA-presentation-FINAL-for-presentation-1024x576.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful comic book hero playground in Prince George's County, MD, shown with a map and photo under bright daylight.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, architectural, product, amateur, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://kaboom.org/wp-content/uploads/fly-images/750/black-woman-speaks-to-volunteers-og-e1714157619110-360x360-c.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in an orange 'PLAYce FOR KIDS' t-shirt speaks into a microphone against a clear blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, solid, light, bright colors, complementary colors, analogous colors, portrait, live stage, candid, text heavy, graphic design, typography, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://kaboom.org/wp-content/uploads/fly-images/1348/leovy-carrie-1080x1080-c.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young child with blonde hair wearing striped overalls and a white shirt, sitting outdoors with blurred greenery and rocks in the background.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, blurred, textured, pastel colors, two tone, analogous colors, portrait, candid, amateur, vintage, photorealism, incomplete art, shallow depth of field, fully focused subject, isolated focal point, pixelated image, low saturation, low contrast
+
+#### Image 10
+
+<img src="https://kaboom.org/wp-content/uploads/2025/11/Baltimore-Case-Study-FINAL-Cover-Image-791x1024.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling schoolgirls in uniform stand together in front of a playground sculpture in Baltimore, promoting playspace equity.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, background as frame, two tone, analogous colors, monotone, portrait, group, candid, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

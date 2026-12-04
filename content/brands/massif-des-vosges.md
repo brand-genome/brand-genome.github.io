@@ -542,3 +542,88 @@ visual_term_image_urls: {}
 - # 009aaf
 - # 217b2f
 - # 2091cb
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.visit.alsace/wp-content/uploads/2019/02/randonnee-donon-infra-adt-massif-vosges-366x244.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hikers walk along a path toward a stone ruin on a sunny day, surrounded by greenery and autumnal ferns.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, centered composition, textured, gradient, bright colors, autumnal colors, analogous colors, landscape, group, candid, photorealism, incomplete art, historical, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 2
+
+<img src="https://www.visit.alsace/wp-content/uploads/2018/12/lalique-zvardon-editions-du-signe-366x244.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand shaping molten glass with tools in a workshop, highlighting craftsmanship and transparency.
+- Keywords: light on subject, moderate, soft, point of view shot, rule of third, centered composition, blurred, textured, dark, monotone, grayscale, two tone, still-life, product, candid, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.visit.alsace/wp-content/uploads/2019/05/carte-colmar-de-754x1134.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist map illustration of a region with cities marked and connected by dotted lines, featuring a highlighted central point.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.visit.alsace/wp-content/uploads/2019/05/carte-colmar-en-754x1134.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist map illustration of a region with cities and dotted routes, featuring a highlighted central point.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.visit.alsace/wp-content/uploads/2024/06/510083272-liesel-summer-744x744.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cheerful cartoon-style portrait of a woman with long black hair, yellow earrings, and a white bow with colorful stars and zigzags.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, transparent, pattern, solid, bright colors, pastel colors, complementary colors, portrait, beauty, illustration, cartoon, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://www.visit.alsace/wp-content/uploads/2022/04/thio-liesel-744x744-10.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a woman with black hair, wearing a red and pink headscarf with grape patterns, smiling against a white background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, pattern, bright colors, complementary colors, analogous colors, portrait, beauty, illustration, graphic design, cartoon, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://www.visit.alsace/wp-content/uploads/2019/05/carte-alsace-nord-en-754x1134.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist map illustration of a region with cities marked and connected by dotted lines, set against a light background with soft shadows.
+- Keywords: bright, soft, light on subject, bird eye view, vertical composition, centered composition, solid, transparent, light, monotone, grayscale, two tone, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, symmetric
+
+#### Image 8
+
+<img src="https://pro.visit.alsace/wp-content/themes/yootheme/cache/05/SOUFFLENHEIM-moule-a-Kougelhopf-%C2%A9-OTPR-ADT-05deaaa1.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a green polka-dotted ceramic mold on a wooden surface with a softly blurred, colorful background.
+- Keywords: soft, light on subject, colored, close up shot, centered composition, low angle photo, blurred, wood, textured, pastel colors, analogous colors, bright colors, still-life, product, staged, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.visit.alsace/wp-content/uploads/2019/05/carte-mulhouse-de-754x1134.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist map illustration of a region with cities marked and a red dotted route, highlighted by a red circle at Mulhouse.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.visit.alsace/wp-content/uploads/2019/05/carte-sundgau-en-754x1134.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist map illustration of a region with cities marked and connected by dotted lines, set against a light background with soft shadows.
+- Keywords: bright, soft, light on subject, bird eye view, vertical composition, centered composition, solid, transparent, light, monotone, grayscale, two tone, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, symmetric
+

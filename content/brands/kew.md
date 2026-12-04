@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://shop.kew.org/media/catalog/product/cache/bc51415d146ccf2b0de773c331f4d467/g/i/giant-waterlily-leaf-mounted-print_-40-x-40cm.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A framed botanical illustration of a lotus leaf with pastel purple and pink hues, surrounded by real lotus flowers on a soft lavender background.
+- Keywords: soft, natural, light on subject, centered composition, framed image, vertical composition, solid, light, background as frame, pastel colors, analogous colors, two tone, still-life, product, botanical, illustration, graphic design, photorealism, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://shop.kew.org/media/wysiwyg/Kew_gardeners_guide_to_growing_alpines_widget_900px_1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book titled 'The Kew Gardener's Guide to Growing Alpines' lies on a wooden surface surrounded by fresh wildflowers.
+- Keywords: natural, soft, light on subject, bird eye view, corner shot, high angle photo, wood, textured, solid, pastel colors, bright colors, analogous colors, still-life, product, botanical, illustration, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://shop.kew.org/media/catalog/product/cache/bc51415d146ccf2b0de773c331f4d467/f/r/frame-pop-up-small-pumpkin-orange-3.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A framed vintage-style poster of Kew Gardens with floral illustration and text, displayed against a light background.
+- Keywords: bright, natural, light on subject, centered composition, framed image, vertical composition, solid, light, background as frame, bright colors, analogous colors, autumnal colors, product, botanical, still-life, illustration, vintage, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://shop.kew.org/media/catalog/product/cache/66cdbb37da85698da9646159f4ca9d17/k/e/kew-gardens-cover_1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertical photograph of Kew Gardens' glasshouse interior, showcasing lush greenery and a central pathway under natural light, with a maroon text panel on the right.
+- Keywords: natural, bright, soft, centered composition, vertical composition, high angle photo, textured, blurred, background as frame, analogous colors, bright colors, two tone, botanical, architectural, landscape, photorealism, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, vanishing point, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://shop.kew.org/media/catalog/product/cache/bc51415d146ccf2b0de773c331f4d467/t/f/tfl_bamboo_keyring_foxgloves_2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style keychain with a rectangular tag featuring a botanical illustration of pink flowers and the text 'KEW GARDENS'.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, analogous colors, pastel colors, product, still-life, botanical, vintage, illustration, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://shop.kew.org/media/catalog/product/cache/643374bd33ddabcc77928ad230904f5f/k/e/kew_answers_for_everyday_gardeners.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green book titled 'Kew Answers for Everyday Gardeners' is displayed on a light surface with soft studio lighting.
+- Keywords: soft, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, bright, monotone, pastel colors, analogous colors, product, still-life, botanical, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 7
+
+<img src="https://shop.kew.org/media/catalog/product/cache/643374bd33ddabcc77928ad230904f5f/b/r/broad_walk_borders-cover_1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover featuring colorful embroidered garden borders flanking centered text about Kew Gardens' Great Broad Walk Borders.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, botanical, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, artificial shadow, negative space
+
+#### Image 8
+
+<img src="https://shop.kew.org/media/catalog/product/cache/bc51415d146ccf2b0de773c331f4d467/k/e/kew_x_laithwaites_albillo_white_wine.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a wine bottle with a colorful label, centered against a plain white background.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, bright colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://shop.kew.org/media/catalog/product/cache/bc51415d146ccf2b0de773c331f4d467/k/e/kew_wellies_keyring_web.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A keychain with a green boot charm, gardening tools, and a 'Kew' tag, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, bright colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://shop.kew.org/media/catalog/product/cache/bc51415d146ccf2b0de773c331f4d467/p/o/pom-pom-sunflowers.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful seed packet for children featuring a sunflower, cartoon gardeners, and playful text on a light blue background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, pastel colors, complementary colors, product, botanical, still-life, illustration, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

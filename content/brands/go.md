@@ -162,3 +162,88 @@ visual_term_image_urls: {}
 ##### Av Presentation Guidelines
 
 - When preparing slides for a multi­media presentation, always place the Apple logo in one of the positions illustrated here. All the stan­dard rules regarding logo colors apply. Whenever you superimpose the logo over a color photo or background, however, you should show the logo in white.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://shopgobrand.com/cdn/shop/files/womens-cropped-hoodie-black-back-67610b664604f.jpg?v=1734413166&amp;width=1946" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black cropped hoodie displayed from the back against a plain white background, showcasing its design and fit.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, grayscale, dark, product, fashion, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, mid shot, cut-out, negative space, symmetric
+
+#### Image 2
+
+<img src="https://go.dev/blog/image/image-package-04.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid-based abstract composition with overlapping red, pink, and blue rectangles and dots, forming geometric shapes on a light background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, corner shot, solid, transparent, light, two tone, bright colors, complementary colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://shopgobrand.com/cdn/shop/files/champion-quarter-zip-pullover-black-back-673847cb4f9b6.jpg?v=1731741649&amp;width=1946" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Back view of a black high-neck jacket with clean lines, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, monotone, grayscale, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://shopgobrand.com/cdn/shop/files/unisex-eco-raglan-hoodie-burgundy-back-67380c6dbe1e5.png?v=1731726455&amp;width=493" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A maroon hoodie with vertical orange 'JUMP' text on the back, displayed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, analogous colors, autumnal colors, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://go.dev/blog/image-draw/2a.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four labeled rectangular regions (dst, src, mask, result) with solid colors and magenta borders, arranged in a 2x2 grid.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, bright colors, abstract, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://shopgobrand.com/cdn/shop/files/vintage-corduroy-cap-black-left-front-67384585bbcc1.png?v=1731741073&amp;width=1946" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black corduroy cap with a red rectangular patch featuring white embroidered text 'Gokies' on a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, dark, product, fashion, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 7
+
+<img src="https://shopgobrand.com/cdn/shop/files/unisex-staple-t-shirt-black-front-6737f5f23cdb6.png?v=1731720704&amp;width=823" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black T-shirt with a small pink box containing the white text 'Gokies' on the chest, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, monotone, two tone, product, staged, fashion, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://shopgobrand.com/cdn/shop/files/unisex-staple-t-shirt-black-front-673803e6efe9d.png?v=1731724276&amp;width=823" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black T-shirt with orange 'SANDMAN' text centered on the chest, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, two tone, monotone, bright colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://shopgobrand.com/cdn/shop/products/tech_3.jpg?v=1521835690" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A maroon bandana with an orange cartoon bird head and black patterns, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, cartoon, illustration, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://shopgobrand.com/cdn/shop/files/unisex-staple-t-shirt-autumn-front-67381fc5a4a08.png?v=1736220950&amp;width=360" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An orange t-shirt with 'BIRDGANG' printed in purple, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, monotone, autumnal colors, bright colors, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, symmetric, negative space
+

@@ -356,6 +356,91 @@ visual_term_image_urls: {}
 - There is no voiceover script for the end frame animation. The audio from each video should extend over the end frame animation until the video concludes.
 - In some cases you can place the emblem at the bottom right corner throughout the video (emblem opacity should always be at 60%).
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://europe1.discourse-cdn.com/flex013/uploads/make/optimized/3X/9/e/9ed4cc37707bca13e63ed8f892a39e49c8d1f966_2_1035x636.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed digital interface showing a flowchart of connected nodes with logs indicating failed scenario initialization due to a 401 error.
+- Keywords: dark, soft, colored, bird eye view, centered composition, vertical composition, solid, gradient, monotone, bright colors, complementary colors, abstract, graphic design, still-life, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://images.archbee.com/4CkrlJIBl1di_p1x71ery-TmDNf-QX_zgyiaGYgpxbt-20250211-143045.png?format=webp&amp;width=800" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a workflow interface showing Google Sheets connected to an email tool with configuration options for sending emails.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, complementary colors, product, graphic design, still-life, illustration, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://images.archbee.com/oAyFj2GHlBeBVWF5OAir2/KEVrwIoFBgXsv7_B8P5aL-20251009-101804.png?format=webp&amp;width=800" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A user interface screenshot showing Dropbox connection setup with dynamic variable input fields and branding elements.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, bright colors, two tone, monotone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://images.archbee.com/oAyFj2GHlBeBVWF5OAir2/gx3znp3EhD_KUkir1uEyE-20260210-133205.png?format=webp&amp;width=800" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a PGP key generator interface showing key settings and generated public/private keys with download and copy options.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, transparent, pattern, solid, monotone, grayscale, two tone, product, still-life, abstract, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://images.archbee.com/oAyFj2GHlBeBVWF5OAir2/EOwSQAgZi9oLg0BPHPotj-20260210-090622.png?format=webp&amp;width=800" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a user interface showing a thread message ID with timestamp fields and instructional text below.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, grayscale, abstract, product, still-life, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://europe1.discourse-cdn.com/flex013/uploads/make/original/3X/4/2/4259ae409031171970381652392348967a1cabba.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a software interface showing an API request with headers, body content, and credit usage details.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://images.archbee.com/oAyFj2GHlBeBVWF5OAir2/rbbsCYxtGeniL7mD3bRXE-20251104-082814.png?format=webp&amp;width=800" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a software interface showing a Google Sheets integration with a filter condition for 'Country' set to 'England'.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, bright colors, two tone, complementary colors, product, abstract, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://images.archbee.com/Q31995ot4OZzZRNwsMBrJ-eEgAfsQC3w9e3ruh_vaJM-20250724-130544.png?format=webp&amp;width=800" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a Google Sheets interface showing operation results with a green header and structured output data.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, product, abstract, still-life, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://images.archbee.com/Q31995ot4OZzZRNwsMBrJ-HvnGTUzKzYLk24J1PHdF8-20250827-093443.png?format=webp&amp;width=800" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A user interface screen for Make AI Agents with purple accents, showing actions and context options in a clean, modern design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, two tone, monotone, product, abstract, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://europe1.discourse-cdn.com/flex013/uploads/make/original/3X/1/2/12963434ef0414cf27694a09e37924b44914680b.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A user interface pop-up for canvas navigation settings with options for input devices and panning controls.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, transparent, light, monotone, two tone, pastel colors, product, abstract, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

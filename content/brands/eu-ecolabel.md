@@ -268,3 +268,88 @@ visual_term_image_urls: {}
 - Correct: Example 1: License number directly above or below logo (most common)
 - Correct: Example 2: License number and logo on the same side of packaging, set apart
 - Correct: Example 3: License number on the opposite side of packaging
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/oe_theme_ratio_3_2_medium/public/2026-05/WhatsApp%20Image%202026-05-16%20at%2010.42.17.jpeg?h=7c4b4881&amp;itok=6Qs2_zHv" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man wearing a beige cap and black shirt, with a neutral expression against a dark olive background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, dark, textured, monotone, analogous colors, portrait, staged, fashion, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/oe_theme_ratio_3_2_medium/public/2024-12/GettyImages-1195504200.jpg?h=179d94f5&amp;itok=_QomD4uP" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a hazardous chemical bottle label with warning symbols and text, blurred background.
+- Keywords: moderate, light on subject, soft, close up shot, centered composition, vertical composition, blurred, solid, light, monotone, two tone, grayscale, product, still-life, staged, text heavy, graphic design, typography, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/oe_theme_ratio_3_2_medium/public/2023-11/53308959153_8562bbbf39_c.jpg?h=01b11b5d&amp;itok=bQaWvepx" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a purple and orange butterfly resting on a green leaf with a blurred natural background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, high angle photo, blurred, textured, green, bright colors, complementary colors, analogous colors, botanical, still-life, amateur, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/embed_medium_2x/public/2026-04/March%202026%20PRODUCTS%20visual.png?itok=jXruvjDi" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic showing top EU ECOLABEL product groups by growth in awarded products since September 2025, with furniture, tissue paper, and textiles leading.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, pastel colors, bright colors, analogous colors, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high saturation
+
+#### Image 5
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/oe_theme_ratio_3_2_medium/public/2023-10/AdobeStock_22796858-algal-bloom-800x600.jpg?itok=FXbWyyGc" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow tractor clears green seaweed on a tidal flat under a clear blue sky, with the ocean in the distance.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, solid, bright colors, aquatic colors, analogous colors, landscape, action, amateur, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2025-03/GettyImages-1258859876.jpg?itok=qaOh1idj" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light bulb with green grass growing inside, placed on a yellow surface against a light blue background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, pastel colors, two tone, complementary colors, still-life, product, abstract, illustration, graphic design, photorealism, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 7
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2026-04/5I3A1143.jpg?itok=2TRSq47S" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals posing together indoors, wearing lanyards, in a well-lit, modern office environment.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, blurred, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, neutral density filter
+
+#### Image 8
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/oe_theme_full_width_banner_4_1/public/2024-11/ecolabel-banner-tourist-accommodation.jpg.webp?h=0f648881&amp;itok=bgWsVy_I" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing EU Ecolabel products on a blue patterned background and a scenic mountain view with a wooden deck and table.
+- Keywords: natural, bright, soft, corner shot, panorama view, framed image, pattern, solid, textured, two tone, monotone, bright colors, landscape, product, staged, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/oe_theme_ratio_3_2_medium/public/2025-07/GettyImages-1295440218.jpg?h=5c00a5a9&amp;itok=br-q1gIZ" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A small tree grows from soil on an open book in a library, symbolizing knowledge and growth, with blurred background and soft lighting.
+- Keywords: soft, light on subject, bright, centered composition, audience perspective, low angle photo, blurred, textured, analogous colors, bright colors, pastel colors, still-life, botanical, staged, photorealism, vintage, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://environment.ec.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2025-07/GettyImages-1129383088.jpg?itok=c0Y0S_9M" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of numerous used batteries arranged tightly, showing corroded tops and varied colors, with shallow depth of field.
+- Keywords: moderate, soft, light on subject, worm eye view, centered composition, low angle photo, blurred, dark, textured, bright colors, analogous colors, two tone, still-life, product, abstract, photorealism, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+

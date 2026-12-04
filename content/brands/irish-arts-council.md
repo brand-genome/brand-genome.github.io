@@ -177,3 +177,88 @@ visual_term_image_urls: {}
 - For legibility reasons, the logo should not be printed or displayed on screen below the recommended height. Print 15mm Screen 60px The following is a guide to proportional sizing according to various print formats: DL 15mm A5 15mm A4 21mm A3 30mm A2 42mm A1 60mm A0 80mm
 - The Arts Council Logo should be positioned in the top left, bottom left or bottom right corners of a printed design layout. The logo should be positioned at least the distance of the clearspace from the edge of the page.
 - The Arts Council Logo should be positioned in the top left, bottom left or bottom right corners or the middle centre or middle bottom of a video layout. The logo should be positioned at least the distance of the clearspace from the edge of the frame.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/10/Baltimore-Fiddle-Fair-1.jpg-Medium-300x180.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of musicians performs outdoors on a sunny day, playing guitars, violins, and a banjo with microphones in front of green trees.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, analogous colors, autumnal colors, live stage, group, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/12/f-2-10-12098805_UWz56fHA_5Z8A5428-Large-768x512.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An art installation featuring a large black textured mound and scattered debris in a bright gallery space with a blurred figure in the background.
+- Keywords: natural, bright, soft, audience perspective, centered composition, low angle photo, solid, blurred, light, monotone, grayscale, two tone, interior, still-life, abstract, incomplete art, graphic design, wave pattern, motion blur, multiple focal points, partly focused subject, long exposure, motion capture, negative space
+
+#### Image 3
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/11/f-2-10-10776138_MfJKWtRi_2_H_Gray_Marino_wip2-Large-768x576.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children create a colorful collaborative art project spelling 'CREATIVE' on a large paper spread on a wooden floor.
+- Keywords: natural, bright, light glare, bird eye view, high angle photo, centered composition, wood, textured, solid, bright colors, pastel colors, complementary colors, candid, amateur, still-life, typography, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, asymmetry, high saturation
+
+#### Image 4
+
+<img src="https://artscouncil.ie/wp-content/uploads/2025/04/10-Minute-Dance-Parties-2-Photo-Jed-Niezgoda-Large-1536x1025-1-300x200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man singing into a microphone on stage under vibrant red and purple lights, with laser beams and a dynamic, colorful atmosphere.
+- Keywords: colored, light on subject, light glare, low angle photo, centered composition, vertical composition, gradient, textured, blurred, bright colors, complementary colors, sunset colors, live stage, action, candid, photorealism, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, motion capture
+
+#### Image 5
+
+<img src="https://artscouncil.ie/wp-content/uploads/2025/03/Pavee-point-arts-council202501280068-300x200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks into a microphone at an event, surrounded by attendees in a dimly lit indoor setting with blurred background.
+- Keywords: moderate, light on subject, soft, point of view shot, audience perspective, rule of third, blurred, textured, dark, monotone, two tone, candid, group, live stage, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/11/Community-Art-Day-Edenderry-300x225.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people, including children and adults, paint colorful flowers and birds on a blue shipping container outdoors on a sunny day.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, vertical composition, textured, solid, bright colors, complementary colors, analogous colors, candid, group, amateur, incomplete art, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, asymmetry
+
+#### Image 7
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/07/The-Swimming-Diaries-Medium-e1739871932634-300x180.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in flowing red fabric floats underwater between sea grass beds on a sandy ocean floor.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, vertical composition, textured, dark, blurred, aquatic colors, two tone, complementary colors, underwater, fashion, staged, photorealism, incomplete art, asymmetry, fully focused subject, shallow depth of field, isolated focal point, negative space, high contrast
+
+#### Image 8
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/12/Dublin-Port-Minister-Visit-Large-4-300x200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group in high-vis vests and hard hats gathers around an easel in a construction site, listening to a presenter.
+- Keywords: natural, moderate, light on subject, framed image, audience perspective, centered composition, textured, blurred, solid, bright colors, two tone, analogous colors, group, candid, architectural, photorealism, incomplete art, text heavy, multiple focal points, partly focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/05/artshero-200x300.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A performer on stage holds an umbrella amidst falling confetti, surrounded by props and a textured backdrop.
+- Keywords: light on subject, studio, moderate, centered composition, audience perspective, vertical composition, textured, wood, pattern, monotone, two tone, dark, live stage, staged, portrait, vintage, photorealism, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, artificial shadow, asymmetry
+
+#### Image 10
+
+<img src="https://artscouncil.ie/wp-content/uploads/2025/10/2.-Dandelion-Clock-Main-entrance-at-night-By-Remco-de-Fouw-225x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illuminated dandelion-like sculptures in a plaza at dusk, with patterned pavement and residential buildings in the background.
+- Keywords: light on subject, colored, moderate, low angle photo, centered composition, vertical composition, gradient, textured, dark, two tone, analogous colors, sunset colors, architectural, street, still-life, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+

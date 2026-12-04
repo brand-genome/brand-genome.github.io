@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ualg.pt/sites/default/files/inline-images/job_teaser.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young man in a blue shirt stands against a geometric black, white, and blue background with text promoting the University of Algarve's job portal by Jobteaser.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, corner shot, solid, gradient, bright colors, complementary colors, two tone, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.ualg.pt/sites/default/files/inline-images/media.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men in a lab setting, one being interviewed with a microphone, another filming with a camera, shelves and jars in the background.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, two tone, candid, live stage, amateur, photorealism, text heavy, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.ualg.pt/sites/default/files/inline-images/laboratorio_0.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, well-lit laboratory interior featuring a fume hood, cabinets, and ventilation pipes, with natural light from a window.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, light, monotone, grayscale, two tone, interior, architectural, still-life, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.ualg.pt/sites/default/files/inline-images/2_2_1.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-based graphic with bold blue typography on a white background promoting a campaign about food choices and future impact.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.ualg.pt/sites/default/files/inline-images/ue_0_1.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no discernible text or objects.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.ualg.pt/sites/default/files/styles/imagem_base_list/public/gallery/2026-04/dmav9.jpg?itok=EyER9Col" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of older adults participates in a fitness class, holding blue sticks and performing synchronized exercises in a bright gymnasium.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, solid, textured, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.ualg.pt/sites/default/files/inline-images/prr2023.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale graphic design featuring logos and text for Portugal's Recovery and Resilience Plan and EU funding.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.ualg.pt/sites/default/files/styles/imagem_base_list/public/nodes/images/2026-04/6i4a2844-copy.jpg?itok=6W3nwBNz" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spacious, modern library interior with white walls, wooden furniture, and natural light from skylights.
+- Keywords: natural, soft, moderate, high angle photo, centered composition, altered perspective, solid, light, textured, monotone, pastel colors, analogous colors, architectural, interior, still-life, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.ualg.pt/sites/default/files/styles/imagem_full_width_2/public/nodes/images/2023-02/european-journal-tourism-hospitality-and-recreation.png?itok=ChMUkQDx" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cover of the European Journal of Tourism, Hospitality and Recreation, Volume 6, Issue 2, July 2015, featuring a minimalist design with red, gray, and white elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, two tone, monotone, grayscale, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.ualg.pt/sites/default/files/inline-images/68.JPG" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laboratory setup featuring scientific instruments, a computer, and shelves, captured in bright, natural lighting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, light, textured, monotone, two tone, grayscale, still-life, interior, product, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, wide angle shot, asymmetry, neutral density filter, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

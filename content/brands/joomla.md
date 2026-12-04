@@ -498,6 +498,91 @@ visual_term_image_urls: {}
 - Do not hide, crop or remove any part of the signature.
 - Do not replace the registration mark with other marks. Be sure to always use the most updated version of the signature.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://domains.joomla.org/static/how-it--works.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An isometric illustration of a laptop displaying colorful graphics with transparent overlays showing domain extensions and branding elements.
+- Keywords: bright, soft, light on subject, corner shot, altered perspective, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, abstract, illustration, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.opensourcematters.org/images/RFP-Conflict-Mediation.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant red and dark blue graphic with text promoting an open source conflict handling services RFP by Joomla.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, textured, bright colors, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://community.joomla.org/images/candidates/Mike_Hamanaka.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally lit portrait of a smiling man in a suit, with a blurred bright background, suggesting an office or studio setting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, transparent, bright, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://community.joomla.org/images/jugs/code-along-jug/joomla-day-2024-7615-1000-660-80-c.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together at JoomlaDay USA event, holding a banner and a signed t-shirt, in a well-lit office space.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, high angle photo, transparent, textured, solid, bright colors, analogous colors, complementary colors, group, staged, portrait, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://community.joomla.org/images/blogs/leadership-blog/call-for-manifesto.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Joomla's Election Call for Manifestos featuring a clipboard with a pen and text on a gradient background.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, high angle photo, gradient, solid, dark, two tone, complementary colors, bright colors, product, still-life, graphic design, illustration, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.joomla.org/images/release-images/BlogJ6.1-RC2.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gradient background with Joomla! 6.1 RC2 text, promoting testing of the final package with developer.joomla.org and #Joomla6.
+- Keywords: dark, soft, colored, centered composition, vertical composition, audience perspective, gradient, blurred, two tone, analogous colors, galaxy colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://framework.joomla.org/media/images/FrameworkDiagram-712x350.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating the versatility of Joomla! Framework with feature-centric packages and PHP applications.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, monotone, grayscale, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.opensourcematters.org/images/osm-j61.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gradient background with Joomla! 6.1 announcement text, highlighting new features like captcha, workflow editor, and module versioning.
+- Keywords: dark, soft, colored, centered composition, vertical composition, audience perspective, gradient, blurred, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://developer.joomla.org/images/joomla-6/6_2/BlogJ6.2-Alpha1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Joomla! 6.2 Alpha 1 with a starry number 6 on a moon-like surface against a dark gradient background.
+- Keywords: dark, colored, light on subject, centered composition, low angle photo, horizontal composition, gradient, textured, galaxy colors, two tone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.opensourcematters.org/images/RFP/joomla-shop-rfp.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Joomla's shop featuring merchandise and a call for supplier proposals.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, audience perspective, gradient, solid, dark, two tone, monotone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -83,6 +83,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.technipfmc.com/media/1rkbe31j/fleet_banner.jpg?width=480&amp;height=206&amp;v=1da5b938c585410" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red cargo ship sails on calm waters with snow-covered mountains in the background under a bright blue sky.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, panorama view, textured, blurred, gradient, two tone, analogous colors, bright colors, landscape, architectural, still-life, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.technipfmc.com/media/mjtj1aau/surface-overview-banner-grad.png?width=480&amp;height=206&amp;v=1da9af92b2b1970" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of industrial workers in safety gear, showcasing diverse roles in a manufacturing environment with bright, professional lighting.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, blurred, textured, solid, bright colors, complementary colors, sunset colors, portrait, candid, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.ten.com/sites/energies/files/styles/widescreen_sm/public/2026-04/ethylene-longsong-lowres.webp?itok=9lmperMk" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial night view of a brightly lit industrial complex by the sea, showcasing intricate infrastructure and coastal urban lights.
+- Keywords: bright, artificial, light on subject, bird eye view, high angle photo, centered composition, dark, gradient, textured, aquatic colors, two tone, high contrast, architectural, landscape, abstract, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, long exposure, vanishing point
+
+#### Image 4
+
+<img src="https://www.technipfmc.com/media/20xniwvz/field-services-onshore-surface.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in safety gear inspects red industrial valves in a field, using a tablet, with a blurred natural background.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, altered perspective, blurred, gradient, textured, bright colors, two tone, complementary colors, staged, product, landscape, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.technipfmc.com/media/x0yl5jwv/iac_floaters_technipfmc.jpg?width=480&amp;height=206&amp;v=1da5b9ef7573960" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Underwater view of submerged industrial structures with cables extending into the deep blue ocean.
+- Keywords: natural, soft, light on subject, worm eye view, low angle photo, panorama view, gradient, textured, dark, aquatic colors, analogous colors, monotone, underwater, architectural, staged, illustration, photorealism, incomplete art, wide angle shot, multiple focal points, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="http://media.corporate-ir.net/media_files/IROL/11/110877/images/PR_euronext_2015.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two stock exchange logos displayed side by side on a white background with text details.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, two tone, grayscale, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.technipfmc.com/media/cu4jrih1/iepci-banner.jpg?width=480&amp;height=206&amp;v=1da5dd721be6a90" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated view of offshore oil and gas operations, showing surface vessels, seabed infrastructure, and coastal facilities.
+- Keywords: natural, bright, soft, bird eye view, panorama view, high angle photo, textured, gradient, transparent, aquatic colors, analogous colors, bright colors, underwater, landscape, architectural, illustration, photorealism, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.ten.com/sites/energies/files/styles/square_xxs/public/2023-11/510x287_carbon_free_solutions.webp?h=6e770cbb&amp;itok=7yfasQBB" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Offshore wind turbines in calm sea under a pastel sunset sky, arranged symmetrically in a wide landscape view.
+- Keywords: natural, soft, colored, centered composition, panorama view, horizontal composition, gradient, textured, blurred, pastel colors, sunset colors, aquatic colors, landscape, sky, architectural, photorealism, symmetric, negative space, wide angle shot, multiple focal points, fully focused subject, high contrast
+
+#### Image 9
+
+<img src="https://www.ten.com/sites/energies/files/styles/widescreen_xs/public/images/Space.webp?itok=Y3oA1Y2K" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of an industrial facility with white buildings and surrounding greenery in a rural landscape.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, rule of third, textured, solid, monotone, two tone, architectural, landscape, amateur, photorealism, asymmetry, negative space, wide angle shot, fully focused subject, multiple focal points, vanishing point
+
+#### Image 10
+
+<img src="https://www.technipfmc.com/media/2vpal4vo/home-hero-fallback.png?format=webp&amp;width=1540&amp;height=670" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up view through a transparent visor showing a blurred industrial scene with soft, cool lighting and shallow focus.
+- Keywords: soft, natural, light on subject, point of view shot, close up shot, framed image, blurred, transparent, solid, monotone, pastel colors, aquatic colors, abstract, still-life, portrait, photorealism, incomplete art, shallow depth of field, unfocused subject, partly focused subject, low saturation, low contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

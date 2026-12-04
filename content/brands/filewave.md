@@ -205,3 +205,88 @@ visual_term_image_urls: {}
 - If employees publish content after hours that involves work, or subjects associated with FileWave, a disclaimer should be used, such as this, “The postings on this site are my own and may not represent FileWave positions, strategies, or opinions.”
 - Your Internet postings should not disclose any information that is confidential or proprietary to the company or to any third party that has disclosed information to FileWave.
 - FileWave reserves the right to remove any posted comment on social media channels.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://foundry.filewave.com/pluginfile.php/1/theme_lambda2/slideshow_image_2/1780661497/1_technology.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern control room with white desks, black chairs, multiple monitors, and a large screen displaying a mountain landscape.
+- Keywords: moderate, soft, natural, panorama view, audience perspective, centered composition, solid, textured, light, monotone, two tone, sunset colors, interior, architectural, staged, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/688bc052ae332688d7b36edd/68905fa4a01002754d131943_Hero%20Image-p-500.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three children collaborate on a computer in a bright classroom setting, focused on learning together.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, solid, bright colors, analogous colors, two tone, candid, group, interior, photorealism, staged, illustration, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/688bc052ae332688d7b36edd/69aaed2ff08d5faca843863e_midnightOS.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the MidnightBSD website with a cosmic background, navigation menu, and download information, including a legal notice for California residents.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, textured, gradient, dark, galaxy colors, high contrast, graphic design, still-life, abstract, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/688bc052ae332688d7b36edd/68907cee98323d7b7c1c7993_Hero%20Image-p-500.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern office space with employees working at desks under bright overhead lighting, featuring a clean, industrial design.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, audience perspective, textured, dark, solid, monotone, grayscale, two tone, interior, candid, architectural, photorealism, graphic design, typography, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 5
+
+<img src="https://kb.filewave.com/uploads/images/gallery/2023-06/a5wwF3L0qIIpw2r9-group-with-clones.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the FileWave Admin interface showing clients, groups, and inventory queries with a dark theme and structured layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, light, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/68872208e6aefae7f7c8b37b/691c7c79985bba8c5bf0e81a_US-Show_about-us2-_1_-p-500.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six people and a golden retriever pose in front of a FileWave booth at a trade show.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, blurred, solid, bright colors, analogous colors, complementary colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/68872208e6aefae7f7c8b37b/68aef4d2fde5e663d466b2cd_30%25-p-800.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, staged composition of Apple and Windows devices with overlaid tech logos, emphasizing cross-platform compatibility.
+- Keywords: dark, soft, light on subject, corner shot, high angle photo, altered perspective, solid, blurred, monotone, grayscale, product, staged, still-life, graphic design, illustration, typography, fully focused subject, multiple focal points, shallow depth of field, negative space, asymmetry, low saturation
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/688bc052ae332688d7b36edd/6920460d7c213edb16ad55f8_Group-731-768x431-p-500.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated graphic showing a woman holding a phone with text asking about the difference between MDM and UEM.
+- Keywords: bright, soft, light on subject, rule of third, vertical composition, centered composition, pattern, light, solid, pastel colors, two tone, complementary colors, illustration, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/688bc052ae332688d7b36edd/69b89a9a6485bede5062ea25_On%20Prem%20v%20Cloud-p-500.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image comparing cloud computing and on-premises servers with glowing devices and a starry sky background.
+- Keywords: colored, light on subject, bright, centered composition, high angle photo, vertical composition, gradient, textured, dark, galaxy colors, complementary colors, bright colors, abstract, staged, graphic design, illustration, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/688bc052ae332688d7b36edd/68907e9b157a5640b55aa2bd_Hero%20Image-p-500.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person views financial charts on a laptop at a table near a window, with natural light and a blurred background.
+- Keywords: natural, bright, soft, point of view shot, rule of third, framed image, blurred, transparent, monotone, analogous colors, pastel colors, candid, interior, still-life, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, high contrast
+

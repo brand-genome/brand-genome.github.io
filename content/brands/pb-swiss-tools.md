@@ -287,6 +287,91 @@ visual_term_image_urls: {}
 - DOWNLOAD OF DESIGN ELEMENTS
 - http://www.pbswisstools.com/service/extranet
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.pbswisstools.com/fileadmin/images/Support/Sicherheit/Unlimitierte_Garantie/Keyvisual-Lebenslange-Garantie-1660x830.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands holding red and black precision screwdrivers against a blue surface.
+- Keywords: bright, natural, light on subject, point of view shot, close up shot, centered composition, solid, blurred, dark, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, text heavy, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://static.pbswisstools.com/fileadmin/images/Ueber_uns/jobs-chance-looking-into-the-future.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a red hard hat and jacket gazes at a snowy mountain range under a cloudy sky.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, panorama view, blurred, textured, light, bright colors, complementary colors, two tone, landscape, portrait, staged, photorealism, incomplete art, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://pbswisstools.us/cdn/shop/products/seven-long-key-l-wrenches-in-gray-plastic-holder.jpg?v=1708793853&amp;width=285" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A set of PB Swiss Tools hex keys arranged vertically in a black holder against a plain white background.
+- Keywords: studio, bright, light on subject, vertical composition, centered composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://static.pbswisstools.com/fileadmin/_processed_/5/1/csm_FOT_PRO_VAR_PB212-LH-10RB-7696-002__SALL__AING__V1_5f577e035a.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A set of colorful hex key wrenches arranged diagonally with a red holder, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, transparent, bright colors, analogous colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://pbswisstools.us/cdn/shop/files/FOT_PRO_STA_PB971-C6and6CN-29416__SALL__AING__V1.jpg?v=1724142538&amp;width=285" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red PB Swiss Tools product in packaging, displayed vertically with text and patterned background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, pattern, textured, two tone, bright colors, monotone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://pbswisstools.us/cdn/shop/files/FOT_PRO_STA_PB8684-CN-29414__SALL__AING__V1.jpg?v=1723557059&amp;width=285" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of five red Swiss Tools screwdrivers in a blister pack with text and branding.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, textured, transparent, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://static.pbswisstools.com/fileadmin/images/Support/international-sponsoring-solidarity-nature-2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people in red jackets drive a red snowcat through a snowy mountain landscape under bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, framed image, textured, blurred, bright colors, complementary colors, two tone, landscape, action, staged, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://static.pbswisstools.com/fileadmin/images/Ueber_uns/Kontakt/Ansprechpersonen/Monika-Liechti_900x600.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with blonde hair and glasses, wearing a black shirt, against a blurred background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, audience perspective, blurred, dark, textured, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, negative space
+
+#### Image 9
+
+<img src="https://pbswisstools.us/cdn/shop/files/FOT_PRO_STA_PBE6-715CN-29380__SALL__AING__V1.jpg?v=1724159332&amp;width=285" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of PB Swiss Tools hex bits in a red holder, displayed on a patterned card with branding and specifications.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, pattern, textured, solid, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://static.pbswisstools.com/fileadmin/_processed_/a/d/csm_Schraubenzieher-Teaser_900x600_cf820c8711.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of colorful screwdrivers with 'SWISS TOOLS' branding arranged diagonally on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, altered perspective, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

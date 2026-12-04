@@ -182,3 +182,88 @@ visual_term_image_urls: {}
 
 - The protected area around the primary and secondary logos ensures that no other graphic elements interfere with its clarity and integrity. The protected area will always be scaled symmetrically with the logotype. The depth of the protected area is equivalent to the height and width of the space of where the gray dot is placed.
 - .25 AREA MARGIN AROUND LOGOTYPE
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.famu.edu/students/living-on-campus/housing/img/Message25.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands in front of a colorful gradient background with a university building and text 'WE ARE HOUSING'.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, vertical composition, gradient, blurred, bright colors, sunset colors, analogous colors, portrait, staged, architectural, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, cut-out, high saturation, high contrast
+
+#### Image 2
+
+<img src="https://www.famu.edu/_img/Academic-Photo2-sm.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduation ceremony viewed from above, with graduates in green gowns seated in rows, a speaker at a podium, and potted plants on stage.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, textured, solid, dark, analogous colors, monotone, two tone, group, live stage, staged, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 3
+
+<img src="https://graduateschool.famu.edu/img/1024x768_student-library.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a yellow sweater studies at a library desk with a laptop, books, and blurred background figures.
+- Keywords: soft, light on subject, natural, rule of third, point of view shot, audience perspective, blurred, textured, dark, bright colors, analogous colors, autumnal colors, portrait, candid, interior, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.famu.edu/academics/continuing-education-and-professional-development/img/african%20american%20doing%20sign%20language%201080x1080.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair in a mustard sweater makes a peace sign against a warm solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, autumnal colors, analogous colors, bright colors, portrait, fashion, beauty, photorealism, staged, illustration, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.famu.edu/students/international-education-and-development/img/Mentorship_640x480.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling women posing together against a bright yellow textured wall, one with headphones and the other with a camera.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, vertical composition, solid, textured, bright colors, complementary colors, analogous colors, portrait, group, candid, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.famu.edu/academics/cypi/img/640x480-ff.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals seated on a stage with a speaker at a microphone, in a professional setting with a fourth person standing behind.
+- Keywords: soft, light on subject, moderate, audience perspective, centered composition, rule of third, solid, light, blurred, monotone, analogous colors, grayscale, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://nursing.famu.edu/img/experiential-learning/1920x1080_hero_experiential-learning.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical professionals interact with an elderly patient in a hospital room, conveying care and compassion.
+- Keywords: colored, light on subject, soft, rule of third, audience perspective, centered composition, solid, light, textured, sunset colors, analogous colors, two tone, candid, group, interior, photorealism, staged, illustration, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, artificial shadow
+
+#### Image 8
+
+<img src="https://www.famu.edu/students/office-of-financial-aid/img/1024x768_financial-aid.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman with dreadlocks and glasses holds notebooks in a bright indoor hallway with orange shelving.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, bright colors, complementary colors, analogous colors, portrait, staged, interior, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://cssah.famu.edu/img/students%20on%20phone_wide.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of young adults smiling and looking at smartphones together in a bright, modern outdoor setting.
+- Keywords: bright, natural, light on subject, worm eye view, point of view shot, altered perspective, blurred, textured, bright colors, complementary colors, analogous colors, group, candid, portrait, photorealism, staged, graphic design, multiple focal points, fully focused subject, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.famu.edu/academics/libraries/img/Carnegie_Library_640x480.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of a classical white library building with columns and inscribed text, framed by trees under a clear blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, textured, solid, monotone, bright colors, analogous colors, architectural, historical, landscape, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+

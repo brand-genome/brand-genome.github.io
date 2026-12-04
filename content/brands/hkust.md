@@ -1534,6 +1534,91 @@ visual_term_image_urls: {}
 - Follow the scale, spacing & clear space guideline as shown on the example.
 - The abbreviation logotype is allowed to use as a co-branded logo. It is only recommended for situations where using the shorter name is advantageous and better fit for different design purposes.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://35a.hkust.edu.hk/sites/default/files/2026-04/4th%20%E2%80%9CFour%20Seas%20Cup%E2%80%9D%20at%20HKUST.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two players engage in a game of Go, hands placing stones on a wooden board with a red decorative piece in the center.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, wood, textured, two tone, analogous colors, bright colors, candid, still-life, amateur, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://studyathkustgz.hkust-gz.edu.cn/uploadfile/2025/05/07/15-01-40/image.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial illustration of a university campus with labeled buildings, green spaces, and facilities.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, bright colors, analogous colors, pastel colors, architectural, landscape, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high saturation, high contrast
+
+#### Image 3
+
+<img src="https://career.hkust-gz.edu.cn/assets/img/career.a35f60f0.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of people seated in orange chairs at an event, attentively watching a presentation or performance.
+- Keywords: moderate, soft, light on subject, audience perspective, rule of third, centered composition, textured, blurred, solid, analogous colors, bright colors, monotone, candid, group, amateur, photorealism, incomplete art, graphic design, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://material.hkust-gz.edu.cn/wp-content/uploads/2023/07/campus-img22-300x254.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright indoor climbing gym with people climbing, sitting, and walking, featuring a large rock wall and modern architecture.
+- Keywords: bright, natural, soft, high angle photo, centered composition, audience perspective, textured, solid, bright colors, analogous colors, complementary colors, architectural, interior, candid, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://osa.hkust-gz.edu.cn/uploadfile/2024/06/21/13-46-22/4.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of musicians in traditional attire poses with instruments in a warmly lit wooden room.
+- Keywords: bright, soft, light on subject, centered composition, low angle photo, audience perspective, solid, wood, light, bright colors, analogous colors, pastel colors, group, staged, portrait, photorealism, vintage, illustration, fully focused subject, multiple focal points, wide angle shot, high saturation, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://hkust.edu.hk/sites/default/files/news/30664/%E5%90%88%E7%85%A7_0.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals pose in front of a lab plaque, one holding a small electronic component, in a well-lit indoor setting.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, solid, light, textured, pastel colors, analogous colors, bright colors, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://material.hkust-gz.edu.cn/wp-content/uploads/2023/07/tli-dtd-img02-2x.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating the Teaching Development structure, showing interactions between DTD Office, faculty, TAs, and students.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, two tone, complementary colors, monotone, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.hkust-gz.edu.cn/wp-content/themes/hkust-gz-official-0527/images/academics/more-soci-cncc-2x.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding a globe with a tree on top labeled CO2, surrounded by greenery, symbolizing environmental conservation.
+- Keywords: soft, natural, light on subject, centered composition, point of view shot, audience perspective, blurred, gradient, dark, monotone, aquatic colors, analogous colors, still-life, botanical, staged, illustration, graphic design, typography, shallow depth of field, isolated focal point, partly focused subject, low saturation, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://global-material.hkust-gz.edu.cn/api/images/uploads/small_Guorun_WANG_HKUST_7f4d55e773.jpg?w=640" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man takes a selfie by the waterfront, pointing toward a city skyline with a ferry and misty mountains in the background.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, centered composition, blurred, textured, gradient, grayscale, monotone, two tone, selfie, portrait, amateur, photorealism, text heavy, incomplete art, fully focused subject, shallow depth of field, multiple focal points, low saturation, low contrast, asymmetry
+
+#### Image 10
+
+<img src="https://35a.hkust.edu.hk/sites/default/files/2025-12/HKUST%20Hosted%20Premier%20International%20Conference%20ACM%20MobiCom%202025.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A conference hall during MobiCom 2025 in Hong Kong, with a speaker at podium and large screens displaying event details and a portrait of Yike Guo, Provost of HKUST.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, high angle photo, blurred, textured, dark, bright colors, analogous colors, two tone, live stage, candid, group, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

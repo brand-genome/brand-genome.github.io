@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mtroyal.ca/EmploymentCareers/CareerServices/_images/CS-main-page-banner-header.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic campus view with a lake, autumn trees, and buildings, framed by blue geometric shapes with 'CAREER SERVICES' text overlaid.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, background as frame, textured, autumnal colors, bright colors, complementary colors, landscape, architectural, still-life, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.mtroyal.ca/EmploymentCareers/HumanResources/_images/content_HR_careeropportunities2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two scientists in lab coats and safety glasses work together in a laboratory, examining a glowing sample with focused attention.
+- Keywords: bright, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, light, bright colors, analogous colors, two tone, candid, portrait, group, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/_images/SCI-01-24-25-Faculty-Strategic-Plan-Cover-3.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three scientists in lab coats work together at a computer in a science lab, with microscopes and anatomical models in the background.
+- Keywords: bright, natural, light on subject, corner shot, centered composition, audience perspective, blurred, textured, background as frame, two tone, analogous colors, bright colors, candid, group, interior, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, negative space, asymmetry, cut-out
+
+#### Image 4
+
+<img src="https://www.mtroyal.ca/InternationalStudents/_images/FutureInternationalStudents-Recreation.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman climbing an indoor rock wall, secured by a harness and rope, surrounded by colorful handholds.
+- Keywords: bright, natural, light on subject, high angle photo, bird eye view, vertical composition, textured, solid, dark, bright colors, analogous colors, complementary colors, action, candid, portrait, photorealism, staged, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.mtroyal.ca/AboutMountRoyal/OfficeCommunityBelonging/_image/EDI-web-header2-850x260.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful curved lines overlap on a soft pink background, creating an abstract, dynamic composition with pastel and bright tones.
+- Keywords: bright, soft, colored, corner shot, rule of third, altered perspective, solid, light, pastel colors, bright colors, complementary colors, abstract, graphic design, still-life, illustration, wave pattern, fully focused subject, multiple focal points, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 6
+
+<img src="https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/Business/_images/programpage_header_Marketing.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people collaborating around a wooden table with laptops, notebooks, and pens, viewed from above.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, wood, textured, solid, bright colors, analogous colors, pastel colors, group, candid, interior, photorealism, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.mtroyal.ca/Admission/_images/header_boyinclass.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of students collaborates in a bright classroom, using laptops and notebooks, captured from an audience perspective.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, transparent, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, graphic design, text heavy, multiple focal points, partly focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/Arts/_images/programpage_header_Psychology.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing an EEG cap views a close-up of lips applying a product on a computer screen in a lab setting.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, centered composition, solid, light, blurred, bright colors, analogous colors, two tone, staged, product, interior, photorealism, graphic design, incomplete art, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.mtroyal.ca/CampusServices/_image/ROC-web-banner_850x250-1.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with blue geometric patterns and white text reading 'Recovery on Campus' and 'MRU Recovery Community'.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, pattern, gradient, textured, analogous colors, aquatic colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/_images/programpage_header_Biology.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A medical professional holds a brain model while teaching a group in a bright, blurred classroom setting.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, vertical composition, blurred, solid, bright colors, analogous colors, pastel colors, staged, portrait, group, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

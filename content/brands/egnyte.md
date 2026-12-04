@@ -473,6 +473,91 @@ visual_term_image_urls: {}
 
 - Open Sans provides a solution for both print and web. Should Open Sans be unavailable to you, either download it from the Egnyte Brand folder, or use Verdana as a similar replacement.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.egnyte.com/sites/default/files/2021-06/PrivacyPolicyHeaderNew.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark abstract design with hexagonal patterns in teal and navy, arranged symmetrically in corners, creating a modern geometric background.
+- Keywords: dark, soft, colored, centered composition, corner shot, altered perspective, solid, pattern, monotone, two tone, analogous colors, abstract, graphic design, still-life, illustration, typography, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, low saturation
+
+#### Image 2
+
+<img src="https://www.egnyte.com/sites/default/files/2022-07/MikeRensing.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man with a beard, wearing a checkered shirt and tie, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, transparent, two tone, bright colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.egnyte.com/sites/default/files/2022-08/NimbusTherapeutics01.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract molecular structures in vibrant colors against a soft, blurred background with depth and focus on foreground elements.
+- Keywords: soft, light on subject, moderate, bird eye view, centered composition, vertical composition, blurred, textured, light, bright colors, complementary colors, pastel colors, abstract, still-life, product, illustration, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high saturation, negative space
+
+#### Image 4
+
+<img src="https://pages.egnyte.com/rs/038-PTQ-391/images/Marketo_Hero-FG_550x319__Platform-Buyers-Guide.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital brochure cover for Egnyte Platform Buyers Guide with a teal-tinted office photo and text overlay on a gradient blue background.
+- Keywords: moderate, colored, light on subject, corner shot, centered composition, vertical composition, gradient, solid, dark, two tone, aquatic colors, monotone, product, interior, staged, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.egnyte.com/sites/default/files/inline-images/content_photo_1x.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant architectural rendering of a modern, green-covered building with people in a lively urban plaza at dusk.
+- Keywords: natural, soft, bright, low angle photo, rule of third, centered composition, textured, blurred, bright colors, analogous colors, autumnal colors, architectural, street, interior, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://www.egnyte.com/sites/default/files/2026-05/Preconstruction%20Workflow%20Guide.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed infographic on preconstruction workflow with text, diagrams, and a corner-shot perspective.
+- Keywords: moderate, soft, light on subject, corner shot, altered perspective, vertical composition, solid, dark, pattern, monotone, two tone, product, graphic design, abstract, text heavy, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://pages.egnyte.com/rs/038-PTQ-391/images/22300-Marketo_Hero-FG_550x319.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital tablet displays a futuristic AI content management brochure against a blue gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, solid, dark, two tone, aquatic colors, monotone, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.egnyte.com/blog/sites/default/files/styles/desktop_1x/public/2025-06/FSI%20Summit%202025_832x500.png?itok=X3fYNbdH" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man holds a tablet in front of a digital financial dashboard with vibrant purple and blue lighting and text overlay.
+- Keywords: colored, light on subject, studio, centered composition, vertical composition, rule of third, gradient, blurred, dark, complementary colors, bright colors, two tone, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, high saturation, negative space
+
+#### Image 9
+
+<img src="https://www.egnyte.com/blog/sites/default/files/2025-11/can_the_desktop_and_cloud_coexist_2560x600_1x.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized digital illustration of a desktop setup with video editing software, surrounded by clouds and checkmarks on a purple gradient background.
+- Keywords: bright, soft, colored, centered composition, altered perspective, point of view shot, gradient, blurred, dark, pastel colors, complementary colors, galaxy colors, product, staged, abstract, graphic design, illustration, wave pattern, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.egnyte.com/blog/sites/default/files/styles/desktop_1x/public/2026-05/CSR%20India%20Blog%20Review_832x500.png?itok=b75UNVaC" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A doctor and child high-five, surrounded by medical imagery including a blood vial and tissue sample, set against a digital, futuristic background.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, audience perspective, gradient, pattern, textured, bright colors, complementary colors, aquatic colors, staged, abstract, product, graphic design, illustration, photorealism, fully focused subject, multiple focal points, isolated focal point, cut-out, high saturation, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

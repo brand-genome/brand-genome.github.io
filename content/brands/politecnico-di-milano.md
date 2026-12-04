@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.polimi.it/fileadmin/user_upload/Eventi/2026/locandine/coltivando.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people tending to raised garden beds in a lush community garden under a bright blue sky.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, centered composition, textured, blurred, bright colors, analogous colors, candid, botanical, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.polimi.it/fileadmin/_processed_/f/e/csm_Masterplan-campus-leonardo-citta-studi_766284fd65.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial architectural site plan showing buildings, green spaces, and a sports field within an urban context.
+- Keywords: bright, natural, soft, bird eye view, centered composition, high angle photo, transparent, textured, pattern, grayscale, two tone, pastel colors, architectural, illustration, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.polimi.it/fileadmin/_processed_/2/2/csm__H0A7518_ritoc_bassaDef_35f8482975.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed woman stands confidently with arms crossed in a grand, classical interior with arched windows and ornate railings.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, background as frame, textured, light, monotone, two tone, analogous colors, portrait, architectural, interior, photorealism, vintage, graphic design, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.polimi.it/fileadmin/_processed_/7/d/csm_Card_Career_proposta_ricca_differenziata_f9f3828747.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals collaborates around a table in a bright, modern office with visible text on the wall.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, solid, blurred, bright colors, complementary colors, analogous colors, group, candid, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.polimi.it/fileadmin/user_upload/campus-e-servizi/mangiare-e-bere/Campus-Leonardo---Polidistrict---Bonardi_500x320.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern interior space with wooden tables, benches, and people working, featuring natural lighting and minimalistic design.
+- Keywords: natural, bright, soft, rule of third, corner shot, audience perspective, textured, wood, light, monotone, analogous colors, bright colors, interior, candid, architectural, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://www.polimi.it/fileadmin/user_upload/Ricerca/polimi_innovators/Innovation_studio.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy mountain range under a starry night sky with vibrant green aurora borealis illuminating the horizon.
+- Keywords: natural, dark, colored, low angle photo, centered composition, vertical composition, gradient, textured, galaxy colors, analogous colors, two tone, landscape, sky, amateur, photorealism, incomplete art, wave pattern, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.polimi.it/fileadmin/user_upload/Ricerca/frontiere/newsletter_frontiere.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy graphic design with blurred scientific equipment in the background, featuring a blue and white color scheme and prominent typography.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, gradient, light, two tone, monotone, bright colors, abstract, still-life, graphic design, typography, text heavy, shallow depth of field, partly focused subject, blurred background, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.polimi.it/fileadmin/user_upload/Sviluppo-sostenibile/Images/news/2026/sustainability_booth_sito.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blue and green notecards with handwritten sustainability habits pinned on a dark surface, featuring Politecnico Milano branding.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, corner shot, solid, dark, textured, bright colors, analogous colors, two tone, still-life, candid, amateur, text heavy, graphic design, typography, close up shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.polimi.it/fileadmin/_processed_/8/b/csm_034-Hero-dottorato_vs3_1920_0f09c62b74.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat operates a large electron microscope in front of a blue curtain, with control panels and a computer monitor nearby.
+- Keywords: moderate, light on subject, soft, point of view shot, rule of third, vertical composition, solid, dark, textured, monotone, analogous colors, candid, still-life, interior, photorealism, staged, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.polimi.it/fileadmin/asset/video/covers/0_technology.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in a lecture hall, one writing notes while others listen, captured in natural light with a shallow depth of field.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, blurred, wood, textured, monotone, pastel colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, illustration, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, low contrast
+
+
 ## Additional Properties
 
 | Property | Value |

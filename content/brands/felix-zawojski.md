@@ -206,3 +206,88 @@ visual_term_image_urls: {}
 - Логотип нельзя ставить прямо на паттерн. Для него нужно расчистить место в узоре.
 - Без необходимости не стоит экспериментировать с масштабом узора. На обычные форматы паттерн накладывается без изменений, чтобы элементы не казались слишком мелкими или слишком крупными. Если оформляется объект большого размера — билборд, строительная сетка, городской наружный баннер — паттерн растягивается и элементы узора увеличиваются до приятного глазу и пропорционального носителю размера.
 - Вокруг логотипа на макете, покрытом узором, должно оставаться свободное пространство. Строгих правил здесь нет. Достаточно следить, чтобы логотип не казался слишком зажатым или, наоборот, не находился в вакууме.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img.artlebedev.ru/everything/dia-holding/dia-style.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A branded promotional image featuring a brochure, smartphone, and hard hat for DIA Holding, set against a green and white checkered background.
+- Keywords: bright, studio, soft, corner shot, high angle photo, altered perspective, pattern, solid, transparent, two tone, analogous colors, monotone, product, staged, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://metricus.artlebedev.ru/dot.gif" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold purple 'Fokus' text centered on a clean white background, emphasizing typography and graphic design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, transparent, monotone, bright colors, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://store.artlebedev.ru/products/images/aaigmlrc.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An open book displaying two pages with Russian text and a vintage German poster, emphasizing typography and graphic design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, grayscale, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://bibliotekus.artlebedev.ru/images/psikhologiya-bytovogo-shrifta/1-400.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book cover with bold black Cyrillic text on a beige paper patch against a dark brown background.
+- Keywords: moderate, natural, light on subject, centered composition, vertical composition, framed image, solid, dark, textured, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://sozvonus.artlebedev.ru/i/poster/4.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic illustration with bold text and a yellow lamp casting light on a sleeping figure, emphasizing lighting and atmosphere.
+- Keywords: bright, soft, light on subject, vertical composition, corner shot, framed image, solid, transparent, two tone, monotone, bright colors, illustration, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://store.artlebedev.ru/products/images/ci93s7wv.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy mountain landscape with sheep in the foreground and Cyrillic text 'Январь' overlaid in dotted font.
+- Keywords: natural, soft, moderate, high angle photo, centered composition, vertical composition, textured, blurred, dark, grayscale, monotone, low saturation, landscape, sky, staged, typography, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, low contrast, negative space
+
+#### Image 7
+
+<img src="https://img.artlebedev.ru/everything/efko/site/media/images/shoot2m.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertical infographic with abstract illustrations and text highlighting ambitious business directions like biotech, energy, logistics, robots, and products.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, altered perspective, solid, transparent, light, bright colors, analogous colors, two tone, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://img.artlebedev.ru/everything/protsess/protsess-04.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage featuring a smartphone, models in white t-shirts, and black cubes, all with minimalist design and bright studio lighting.
+- Keywords: bright, studio, soft, centered composition, vertical composition, point of view shot, solid, light, monotone, two tone, grayscale, product, fashion, still-life, graphic design, photorealism, incomplete art, fully focused subject, isolated focal point, mid shot, negative space, symmetric, cut-out
+
+#### Image 9
+
+<img src="https://img.artlebedev.ru/everything/dens-hot-dogs/package3/dhd-package3-packs.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of Den's Hot Dog product packaging arranged in two rows on a dark surface with a black background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, dark, textured, monotone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://store.artlebedev.ru/products/images/r71yh24w.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A steampunk-style mechanical cat model with intricate details, displayed against a clean white background.
+- Keywords: studio, light on subject, soft, centered composition, low angle photo, vertical composition, solid, transparent, light, monotone, two tone, dark, product, still-life, staged, graphic design, illustration, vintage, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+

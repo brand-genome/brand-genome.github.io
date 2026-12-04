@@ -316,6 +316,91 @@ visual_term_image_urls: {}
 - Profile Images Header Images Use the NWTF Use one of the primary or seconday Turkey Emblem on a national or state-level logos on a back­colored background ground of your choice.
 - Nomenclature Identify the national, state or local chapter.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nwtf.org/uploads/2021/08/full-hero-montana-prescribed-burn-scaled.jpg?w=640&amp;q=75" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A firefighter walks through a smoky forest, igniting controlled burns with a drip torch, surrounded by flames and charred trees.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, framed image, textured, blurred, dark, autumnal colors, bright colors, complementary colors, action, landscape, candid, photorealism, live stage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.nwtf.org/uploads/2026/06/gemstate4.jpg?w=640&amp;q=75" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people hiking uphill in a grassy, hilly landscape with scattered burnt trees under an overcast sky.
+- Keywords: natural, soft, moderate, rule of third, high angle photo, point of view shot, textured, blurred, gradient, analogous colors, autumnal colors, landscape, candid, group, photorealism, amateur, incomplete art, wide angle shot, multiple focal points, fully focused subject, negative space, asymmetry, low contrast
+
+#### Image 3
+
+<img src="https://www.nwtf.org/uploads/2021/11/Wisconsin-GettyImages-1221688781.jpg?w=640&amp;q=75" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant green cornfield stretches toward a red barn and silo under a bright blue sky with scattered clouds.
+- Keywords: natural, bright, light on subject, panorama view, low angle photo, rule of third, textured, gradient, bright colors, analogous colors, complementary colors, landscape, botanical, architectural, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.nwtf.org/uploads/2021/10/Turkey-Call-TV-1-1024x250-1.jpg?w=640&amp;q=75" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man films a group of men outdoors with a camera, capturing a candid moment in warm, autumnal lighting.
+- Keywords: natural, colored, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, dark, autumnal colors, analogous colors, candid, amateur, group, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, partly focused subject, high contrast, asymmetry, low saturation
+
+#### Image 5
+
+<img src="https://www.nwtf.org/uploads/2021/08/full-hero-Florida_CC-45-1-scaled.jpg?w=640&amp;q=75" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men in camouflage stand in a forest clearing beside a green utility vehicle, surrounded by pine trees and underbrush.
+- Keywords: natural, moderate, soft, panorama view, rule of third, framed image, textured, wood, blurred, analogous colors, autumnal colors, candid, group, landscape, photorealism, staged, wide angle shot, multiple focal points, fully focused subject, asymmetry, low saturation
+
+#### Image 6
+
+<img src="https://www.nwtf.org/uploads/2026/06/1F4A9544-1-scaled.jpg?w=640&amp;q=75" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene forest scene with pine trees, saw palmetto, and Spanish moss under soft natural light.
+- Keywords: natural, soft, moderate, rule of third, framed image, corner shot, textured, blurred, wood, analogous colors, monotone, landscape, botanical, amateur, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, low saturation, low contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.nwtf.org/uploads/2026/02/20260213-1515-scaled.jpg?w=640&amp;q=75" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men pose with a wooden award plaque; one holds it, both smile against a dark studio background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, analogous colors, monotone, two tone, portrait, staged, group, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.nwtf.org/uploads/2021/10/TurkeyCallHeader_Opt5_2000x1330.png?w=640&amp;q=75" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three 'Turkey Call' magazines with camouflage gear, feathers, and a wooden call arranged on a wooden surface.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, centered composition, wood, textured, pattern, autumnal colors, analogous colors, dark, still-life, product, staged, typography, text heavy, photorealism, fully focused subject, multiple focal points, close up shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.nwtf.org/uploads/2021/10/Hunting-PHP49Day7_NWTF_MossyOak_StandingAtMajesticMeadow-copy.jpg?w=640&amp;q=75" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hunters in camouflage stand in a grassy clearing surrounded by pine trees under a pinkish twilight sky.
+- Keywords: natural, soft, colored, rule of third, point of view shot, centered composition, textured, gradient, dark, sunset colors, analogous colors, pastel colors, landscape, candid, outdoor, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, low saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.nwtf.org/uploads/2021/07/Colorado-GettyImages-858733340.jpg?w=640&amp;q=75" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic landscape of a green meadow with pine trees and snow-capped mountains under a partly cloudy sky.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, centered composition, blurred, textured, gradient, bright colors, analogous colors, complementary colors, landscape, sky, botanical, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -202,3 +202,88 @@ visual_term_image_urls: {}
 - PURE WHITE #ffffff R| 255 G| 255 B| 255 C| 0 M| 0 Y| 0 K| 0
 - LEGACY BLUE #d9ebf1 R| 217 G| 235 B| 241
 - We have a simple diamond pattern to utilize throughout our brand. The acceptable color combos is Light Red on Royal Red, Light Blue on Navy Blue, and Legacy Blue on Pure White. This pattern should be used as a secondary element, never a focal point.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/Photos%20of%20students/01-Kindergarten/41293/image-thumb__41293__w1200/C.LRS202502-1.0a5c9d74.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl in a red school uniform plays with wooden blocks at a red table in a classroom setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, vertical composition, blurred, solid, light, bright colors, analogous colors, two tone, candid, portrait, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/News/41981/image-thumb__41981__w3840/LRS_post_terry-fox-2023.71b64eb7.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children in white shirts walk along a sidewalk near a playground, waving and smiling in a sunny outdoor school setting.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, blurred, bright colors, analogous colors, autumnal colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/Photos%20of%20students/02-Elementary%20School/41339/image-thumb__41339__w3840_auto_19f0eb74b6398ca83b0ff41ca1a1e367/FEDORA.ISP2026.01.19.C-220.b571f826.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five children in 'Lynn-Rose Knights' shirts pose together in a brightly lit gym with colorful wall decorations.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, horizontal composition, solid, textured, light, bright colors, pastel colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/Photos%20of%20students/02-Elementary%20School/41318/image-thumb__41318__w3840_auto_177a831da2d0eec14bcdc5c60aa77adc/C.LRS202502-179.3ff2fe74.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two girls in red shirts interact with a blue robot on a table in a classroom setting.
+- Keywords: soft, light on subject, bright, centered composition, audience perspective, rule of third, solid, blurred, light, bright colors, complementary colors, analogous colors, candid, group, product, photorealism, staged, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/Sports%20%26%20activities/Music-and-Arts/41490/image-thumb__41490__w1920/FEDORA.ISP2026.01.19.C-547.5ed010a2.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in a music class playing brass and woodwind instruments, seated with music stands in a classroom setting.
+- Keywords: moderate, soft, light on subject, audience perspective, rule of third, centered composition, solid, textured, blurred, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/Facilities/College%20Campus/41267/image-thumb__41267__w1920/FEDORA.ISP2026.01.19.C-553.d7ffba24.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students playing brass and woodwind instruments in a classroom music ensemble, seated with music stands and focused on their performance.
+- Keywords: bright, soft, light on subject, audience perspective, rule of third, centered composition, solid, textured, light, bright colors, analogous colors, complementary colors, group, candid, interior, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/Photos%20of%20students/04-Secondary%20School/41397/image-thumb__41397__w1920/FEDORA.ISP2026.01.19.C-685.14de4649.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A classroom scene with a teacher presenting to students using a projector, laptops on desks, and a Canadian flag on the wall.
+- Keywords: bright, natural, light on subject, audience perspective, point of view shot, rule of third, solid, textured, light, bright colors, analogous colors, two tone, candid, interior, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/Photos%20of%20students/04-Secondary%20School/41405/image-thumb__41405__w768/LRS2410.C-48.e01fdc96.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students in matching hoodies collaborate in a school hallway, pointing at a tablet under bright lighting.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, solid, light, textured, monotone, bright colors, analogous colors, candid, group, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/Photos%20of%20students/04-Secondary%20School/41396/image-thumb__41396__w1920_auto_901c829e17aedf5df8991cfdd728b5d2/FEDORA.ISP2026.01.19.C-682.d1bd25e5.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teacher assists three students at desks with tablets in a classroom setting, surrounded by educational posters and whiteboard notes.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, rule of third, textured, solid, wood, analogous colors, bright colors, monotone, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.lynn-rose.ca/USCAE%20-%20Lynn-Rose%20School/Photos%20of%20students/03-Middle%20School/41368/image-thumb__41368__w3840_auto_707cc31907b46cce9eb225f5bbe7461a/FEDORA.ISP2026.01.19.C-637.dce65bfa.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students in a classroom, engaged in conversation, wearing school uniforms and glasses, with educational posters in the background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, solid, light, bright colors, analogous colors, two tone, candid, group, portrait, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+

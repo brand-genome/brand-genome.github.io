@@ -77,6 +77,67 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pluralsight.com/content/dam/pluralsight/images/target/new-home-marquee/close.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.pluralsight.com/content/dam/rebrand2025/hp_images/3Card-SkillValidation.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed Skill IQ graphic with a teal bar and white line indicating a score of 172 in the 'Above Avg' range.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, monotone, two tone, aquatic colors, product, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.pluralsight.com/content/dam/rebrand2025/hp_images/Solution-AIAcademy-Spot.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized cartoon robot with a smiling face, set against a bright pink circular background, rendered in a clean graphic design style.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, two tone, complementary colors, abstract, product, staged, illustration, graphic design, cartoon, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.pluralsight.com/content/dam/rebrand2025/hp_images/Solution-CloudReady-Spot.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, cartoon-style illustration of a blue moon with clouds and stars, set against a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, two tone, aquatic colors, abstract, still-life, sky, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, artificial shadow, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.pluralsight.com/content/dam/rebrand2025/hp_images/3Card-Authors.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling individuals in a bright pink background, professionally lit and composed for a group portrait.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, colored, bright colors, complementary colors, high saturation, portrait, group, staged, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, high contrast
+
+#### Image 6
+
+<img src="https://www.pluralsight.com/content/dam/rebrand2025/hp_images/Solution-Enterprise-Spot.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a black briefcase against a bright cyan circular background in a flat illustration style.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, transparent, two tone, bright colors, aquatic colors, product, still-life, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.pluralsight.com/content/dam/rebrand2025/hp_images/PS-Hero.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a suit holding a tablet, with overlaid data charts showing user assessment levels and individual performance metrics.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, vertical composition, blurred, dark, textured, bright colors, aquatic colors, complementary colors, portrait, staged, candid, graphic design, text heavy, photorealism, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

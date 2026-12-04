@@ -271,3 +271,88 @@ visual_term_image_urls: {}
 - Do not place the logo on a busy background
 - Do not use the logo in one language
 - Do not separate or reposition components of the logo.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://canofficial.com/wp-content/uploads/2023/11/CAN-Oversized-Original.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black T-shirt with a colorful cartoon bear wearing sunglasses and a hoodie, with 'CAV' in vibrant neon letters above it, displayed on a hanger.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, dark, bright colors, complementary colors, sunset colors, product, still-life, fashion, illustration, graphic design, cartoon, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, cut-out
+
+#### Image 2
+
+<img src="https://canofficial.com/wp-content/uploads/2025/11/d52669fd-c666-4ff9-b03e-261b4de36bd9-200x300.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light pink ribbed beanie with a pom-pom and white 'Can' text on the cuff, photographed against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright, pastel colors, monotone, two tone, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/678164ac654b1f0bac1be999/204f3bd3-73c5-4408-8657-b9eee26ee9a9/Untitled+design.png.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, textured grayscale portrait with a close-up of a face, overlaid with stylized text and graphic effects.
+- Keywords: dark, soft, light on subject, centered composition, low angle photo, vertical composition, textured, solid, grayscale, monotone, two tone, portrait, abstract, staged, graphic design, typography, illustration, close up shot, fully focused subject, isolated focal point, high contrast, pixelated image, asymmetry
+
+#### Image 4
+
+<img src="https://canofficial.com/wp-content/uploads/2023/03/img_3369.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black t-shirt with a vibrant graphic design featuring two characters and bold orange 'CAV' text in a circular frame.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, bright colors, complementary colors, sunset colors, product, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, high saturation, symmetric
+
+#### Image 5
+
+<img src="https://canofficial.com/wp-content/uploads/2026/04/73168ed2-3e0d-445c-87e2-03cd67c3f7b2.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black T-shirt with a vibrant rainbow-colored angel graphic and the word 'Can' in stylized font.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, dark, bright colors, sunset colors, galaxy colors, product, fashion, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://canofficial.com/wp-content/uploads/2025/11/5989b024-c83d-4460-b84b-88d653d5ba96.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black trucker cap with embossed 'Can' text, mesh back, and structured front, photographed against a clean white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, negative space, symmetric
+
+#### Image 7
+
+<img src="https://canofficial.com/wp-content/uploads/2025/11/378c5860-32d6-4955-b442-64a93ca8ad19.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black trucker cap with white 'Can' text, photographed in studio lighting against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 8
+
+<img src="https://canofficial.com/wp-content/uploads/2019/11/2019-09-23_B2vtc3JgTlc-1024x1024.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green long-sleeve shirt and cap poses in front of a branded backdrop with repeating 'boohooMAN x DENO' text.
+- Keywords: studio, light on subject, moderate, centered composition, vertical composition, audience perspective, pattern, dark, solid, analogous colors, monotone, two tone, fashion, portrait, staged, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://canofficial.com/wp-content/uploads/2026/04/d25dd793-7ecc-484a-a0e0-a98821100d2a.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black T-shirt with a glowing neon blue and purple angelic figure and the word 'Can' in cursive typography.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, dark, bright colors, complementary colors, galaxy colors, product, graphic design, abstract, illustration, typography, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://canofficial.com/wp-content/uploads/2026/02/d45a5c0e-c8a1-40b2-8ad9-686951a853f2.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cream and brown tracksuit with 'Can' branding, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, analogous colors, two tone, pastel colors, product, fashion, staged, graphic design, typography, vintage, fully focused subject, isolated focal point, mid shot, cut-out, symmetric, negative space
+

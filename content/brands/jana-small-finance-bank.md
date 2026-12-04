@@ -415,6 +415,91 @@ visual_term_image_urls: {}
 - The videos will end with a white screen with 60%-80 % opacity along with the JSFB logo unit breath-in between 100-110% inside the text-safe area as a conclusion.
 - Breath-in -from 100 to 110%
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.jana.bank.in/templates/innerlayout-sr/assets/img/personal/product-page/desk-img/Workplace-Savings-CA_1920-X-350.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a light blue shirt holding a tablet, standing in a modern office with a blurred background and soft lighting.
+- Keywords: bright, natural, light on subject, rule of third, panorama view, audience perspective, blurred, gradient, solid, pastel colors, monotone, bright colors, portrait, staged, interior, photorealism, graphic design, wave pattern, shallow depth of field, fully focused subject, isolated focal point, motion blur, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.jana.bank.in/templates/innerlayout-sr/assets/img/personal/product-page/desk-img/TASC-Current-Account-CA_1920-X-350.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of hands using a calculator and reviewing documents on a wooden desk with coins, laptop, and stationery.
+- Keywords: natural, soft, light on subject, bird eye view, corner shot, high angle photo, solid, wood, light, pastel colors, monotone, two tone, still-life, staged, product, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://www.jana.bank.in/templates/innerlayout-sr/assets/img/personal/product-page/desk-img/SMART-Money-Business-Account-1920-X-350.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a suit stands in an office, with a blurred background and a solid yellow overlay on the left.
+- Keywords: natural, soft, light on subject, rule of third, corner shot, audience perspective, blurred, solid, light, pastel colors, monotone, bright colors, portrait, staged, interior, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, bokeh effect, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.jana.bank.in/images/personal/accounts/CA_TASC_Current_Account.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a wooden desk with a calculator, receipt, coins, laptop, and hands, suggesting financial planning or budgeting.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, wood, textured, solid, autumnal colors, analogous colors, warm tones, still-life, staged, product, vintage, text heavy, photorealism, fully focused subject, multiple focal points, close up shot, high contrast, asymmetry, natural lighting
+
+#### Image 5
+
+<img src="https://www.jana.bank.in/templates/innerlayout-sr/assets/img/personal/RERA-Business-Account/RERA-Account-1920-X-350.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized blue cityscape illustration with gradient background, modern buildings, and clouds, featuring a panoramic view and negative space.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, corner shot, gradient, solid, monotone, analogous colors, aquatic colors, architectural, abstract, graphic design, illustration, incomplete art, fully focused subject, multiple focal points, wide angle shot, negative space, asymmetry, vanishing point
+
+#### Image 6
+
+<img src="https://www.jana.bank.in/templates/jana-bank-exclusive/assets/img/5x.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D golden number '5' and a flat yellow 'X' on a white background, with studio lighting and a clean, graphic design style.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, monotone, bright colors, two tone, product, still-life, abstract, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.jana.bank.in/images/videos/stories/cust11.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a colorful sari stands in the foreground with other women drying red chilies in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, solid, bright colors, complementary colors, analogous colors, portrait, candid, group, photorealism, incomplete art, vintage, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.jana.bank.in/images/our-vision-mobile.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a kitchen with utensils, overlaid with a purple geometric design and text about a bank's vision and mission.
+- Keywords: natural, soft, light on subject, vertical composition, corner shot, centered composition, wood, textured, background as frame, bright colors, complementary colors, two tone, portrait, candid, interior, graphic design, text heavy, typography, fully focused subject, isolated focal point, mid shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.jana.bank.in/templates/innerlayout-sr/assets/img/personal/rupay-debit-card/debit-card-features-web.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three Jana Small Finance Bank RuPay debit cards displayed against a pink background, showcasing different designs and tiers.
+- Keywords: bright, studio, light on subject, centered composition, altered perspective, corner shot, solid, gradient, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.jana.bank.in/templates/innerlayout-sr/assets/img/personal/DigiGen/Jana-Digi-smart-banking-desk.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple celebrates a two-wheeler loan with a decorated scooter, set against a bright yellow gradient background with promotional text.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, gradient, blurred, bright colors, analogous colors, two tone, staged, portrait, group, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

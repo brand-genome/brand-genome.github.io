@@ -337,3 +337,88 @@ visual_term_image_urls: {}
 - # ENVIRONMENTAL: BAR COUNTER
 - Examples of creative use of materials and design.
 - # ENVIRONMENTAL: INSPIRATION
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d1w7312wesee68.cloudfront.net/tKrPWGjo1DMzqxdCA8xqG00Alo_asFzs1s5zAE8k9bc/resize:fit:720:720/plain/s3://toasttab/restaurants/restaurant-306074000000000000/menu/items/5/item-1600000000994495985_1778631577.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall glass of orange-colored iced drink with a green leaf garnish, placed on a textured surface with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, high angle photo, blurred, textured, solid, bright colors, analogous colors, sunset colors, still-life, product, staged, photorealism, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high saturation, asymmetry
+
+#### Image 2
+
+<img src="https://d1w7312wesee68.cloudfront.net/MKMMt-2D6KxaPBndK75F1Y4kijpYysPcTG2xojvaVnQ/resize:fit:720:720/plain/s3://toasttab/menu_service/restaurants/02621694-8d1e-46b4-928e-d6809454388e/MenuItem/52ccca75-db94-4e53-99db-1019ee5c2dcb.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A freshly baked pizza with colorful toppings on a wooden table, viewed from above with cutlery and a drink nearby.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, textured, wood, solid, bright colors, complementary colors, autumnal colors, still-life, product, amateur, photorealism, staged, graphic design, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://d1w7312wesee68.cloudfront.net/pipnjpqTmUF3wqBLPxENXqBYjze1cL9bHx0xw2_JbtU/resize:fit:720:720/plain/s3://toasttab/restaurants/restaurant-306077000000000000/menu/items/1/item-1600000000378046231_1764712101.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant orange drink with a lime garnish and black straw sits on a wooden table at a cozy, softly lit outdoor patio at night.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, high angle photo, blurred, textured, wood, bright colors, analogous colors, pastel colors, still-life, product, candid, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://d1w7312wesee68.cloudfront.net/jhLnCiWvg2ZY4N8IADBct8fJX18qgOqIoXWAoU6zibo/resize:fit:720:720/plain/s3://toasttab/menu_service/restaurants/02621694-8d1e-46b4-928e-d6809454388e/MenuItem/ce8bdccf-589d-418e-9798-0dedf191f089.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A slice of purple cheesecake with mango compote and cream, artfully plated with purple sauce on a speckled plate.
+- Keywords: soft, natural, light on subject, high angle photo, centered composition, rule of third, textured, dark, blurred, complementary colors, bright colors, analogous colors, still-life, product, staged, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://d1w7312wesee68.cloudfront.net/YH2vVWu31RBQxuLbrs3EG9bYZAiBM-BmhyVR48DkEVs/resize:fit:720:720/plain/s3://toasttab/menu_service/restaurants/02621694-8d1e-46b4-928e-d6809454388e/MenuItem/e7d1b189-893e-4533-a199-12528ea38108.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a metal bowl with fries, fried snacks, and ketchup, set on a wooden table with cutlery and a napkin.
+- Keywords: natural, bright, light on subject, bird eye view, centered composition, high angle photo, wood, textured, solid, bright colors, analogous colors, autumnal colors, still-life, product, staged, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://d1w7312wesee68.cloudfront.net/4hCL3MdZS964frJ7BDJdoQDd04oldZ65C8uEoGFuEG4/resize:fit:180:180/plain/s3://toasttab/menu_service/restaurants/02621694-8d1e-46b4-928e-d6809454388e/MenuItem/a5ddd9ad-5c1f-471e-8bbf-c13bb89d902a.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a crispy breaded cutlet served over a colorful salad with bacon, eggs, cucumbers, and tomatoes on a wooden table.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, audience perspective, wood, textured, solid, autumnal colors, bright colors, analogous colors, still-life, product, staged, photorealism, fully focused subject, close up shot, shallow depth of field, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://d1w7312wesee68.cloudfront.net/urYtMlEX8FRa-mTXny-nyrki2iNKKA8IvWBl0ZEOeko/resize:fit:720:720/plain/s3://toasttab/restaurants/restaurant-306077000000000000/menu/items/9/item-1600000002249574079_1775605690.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plated salmon dish with rice, mushrooms, and green beans, served on a wooden table with a drink in the background.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, audience perspective, blurred, wood, textured, analogous colors, autumnal colors, bright colors, still-life, product, staged, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://d1w7312wesee68.cloudfront.net/IqyT5875vNV_PSrYxeiQ8UrbrGzNgqLqi41hvIw7vnY/resize:fit:720:720/plain/s3://toasttab/restaurants/restaurant-306075000000000000/menu/items/0/item-1600000000403985710_1765576558.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall glass of creamy yellow cocktail with a lime wedge garnish sits on a wooden table, with a blurred background featuring red chairs.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, blurred, textured, wood, bright colors, analogous colors, two tone, still-life, product, interior, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high saturation, negative space
+
+#### Image 9
+
+<img src="https://d1w7312wesee68.cloudfront.net/0uuNkSfw-_R9fzv6jwAZ3EvmnaLzC49H-kabAKj9kYw/resize:fit:720:720/plain/s3://toasttab/menu_service/restaurants/02621694-8d1e-46b4-928e-d6809454388e/MenuItem/8611b6e5-243b-4ef5-a791-0cb3ed8f6e61.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a crispy fried chicken sandwich with creamy sauce and onions, served on a wooden plate with beer in the background.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, audience perspective, blurred, wood, textured, bright colors, analogous colors, autumnal colors, still-life, product, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, bokeh effect
+
+#### Image 10
+
+<img src="https://d1w7312wesee68.cloudfront.net/LHYocltqeosWrBGfgSWaqDHAsS-btrot4zrxECefO3k/resize:fit:720:720/plain/s3://toasttab/restaurants/restaurant-306077000000000000/menu/items/7/item-1600000000378046227_1764712033.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a cocktail with a lime wedge and straw on a wooden table, with a softly blurred background of warm lights.
+- Keywords: soft, moderate, light on subject, centered composition, high angle photo, audience perspective, blurred, textured, wood, autumnal colors, analogous colors, bright colors, still-life, product, interior, photorealism, staged, vintage, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, asymmetry
+

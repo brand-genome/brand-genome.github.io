@@ -643,6 +643,91 @@ visual_term_image_urls: {}
 - The Event Merchandise Guidelines were developed by the Merchandising Department at the national office.
 - For questions or clarifications on the Event Merchandise Guidelines, please contact your provincial office.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.girlguides.ca/WEB/images/ggc-national/Volunteer/Nat-volunteer-opportunities-banner-1170x370-4.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five diverse women smiling closely together against a solid light blue background, wearing casual shirts with visible text.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, group, solid, light, gradient, bright colors, pastel colors, complementary colors, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.girlguides.ca/web/images/ggc-national/ThoughtLeadership/girls-playing.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three young girls sitting on grass in a park, laughing and interacting, with one wearing a shirt that says 'friends'.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, green, bright colors, pastel colors, analogous colors, candid, group, portrait, photorealism, text heavy, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.girlguides.ca/web/images/ggc-national/interface/Scholarship_girl.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling student with a backpack holding a green folder and pen, isolated on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, complementary colors, analogous colors, portrait, staged, amateur, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.girlguides.ca/web/images/ggc-national/brickworks-guider.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of girls and a woman in blue shirts lie on the floor, writing on a large paper together with markers, smiling and engaged in a collaborative activity.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, solid, bright colors, analogous colors, complementary colors, group, candid, portrait, text heavy, photorealism, incomplete art, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.girlguides.ca/WEB/images/ggc-national/programs/BranchThumbnails/GGC_Banner/Sparks.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling children wearing pink scarves outdoors, with a bright background and text overlay indicating 'Sparks (Ages 5 & 6)'.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, solid, bright colors, pastel colors, complementary colors, candid, portrait, group, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.girlguides.ca/WEB/images/ggc-national/youth_council/2026/Annalea_NYC.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits on a stool in front of a floral backdrop, wearing a sash with text, in a softly lit studio portrait.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, blurred, pastel colors, analogous colors, soft colors, portrait, staged, fashion, photorealism, text heavy, vintage, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.girlguides.ca/WEB/images/ggc-national/who-we-are/wagggs/WAGGGS4.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five people in matching shirts with clover designs stand arm-in-arm on a grassy hill, overlooking a mountainous valley with a village below.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, point of view shot, textured, blurred, bright colors, analogous colors, complementary colors, group, landscape, candid, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.girlguides.ca/WEB/images/ggc-national/programs/Pathfinders/Pathfiders-at-camp.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four smiling Girl Guides in colorful camp-themed shirts and hats pose together outdoors on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, text heavy, typography, shallow depth of field, bokeh effect, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.girlguides.ca/web/images/ggc-national/ThoughtLeadership/girl-driven-research-home.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing historical Girl Guides and modern girls speaking at a panel, highlighting advocacy in Guiding.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, textured, solid, grayscale, bright colors, two tone, group, portrait, historical, vintage, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.girlguides.ca/WEB/images/ggc-national/programs/BranchThumbnails/Rangers.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four teenage girls in matching navy t-shirts pose together against a light blue background with a red banner below reading 'Rangers (Ages 15 to 17)'.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright, monotone, two tone, bright colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -251,3 +251,88 @@ visual_term_image_urls: {}
 
 - IDENTITY iMPLEMENTATIONS • Advertising Campaign AZ Tech Solutions
 - IDENTITY IiM MPLEM ENTATIONS -Advertisi ing Campai ign
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://alrehal.com/images/management_mov.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange background with white text 'Management' centered, featuring a small white triangle above the text.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, point of view shot, solid, monotone, bright colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.alrehal.com/images/quality_top.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow construction loader on a worksite under clear skies, with blurred background machinery and open terrain.
+- Keywords: natural, bright, light on subject, low angle photo, panorama view, rule of third, blurred, textured, light, bright colors, monotone, analogous colors, action, product, landscape, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://alrehal.com/images/equip_pic03.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of yellow front-end loaders parked outdoors, with the nearest one in sharp focus and others receding into the background.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, rule of third, blurred, textured, dark, bright colors, two tone, analogous colors, product, staged, action, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://alrehal.com/images/equipments_top.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow excavator in action against a bright blue sky with scattered clouds, showcasing heavy machinery in an outdoor construction setting.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, panorama view, blurred, textured, bright colors, two tone, analogous colors, action, product, landscape, photorealism, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://alrehal.com/images/about_mov.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange background with white text 'About us' and a small white triangle above, centered and minimalist in design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, point of view shot, solid, monotone, bright colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://alrehal.com/images/service_mov.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange background with white text 'Services' centered, featuring a small white triangle above the text.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, point of view shot, solid, monotone, bright colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.alrehal.com/images/management_mov.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange background with white text 'Management' centered, featuring a small white triangle above the text.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, point of view shot, solid, monotone, bright colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.alrehal.com/images/about_pic02.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two businesspeople shaking hands against a blue globe background, symbolizing global partnership or agreement.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, blurred, bright colors, complementary colors, aquatic colors, staged, portrait, still-life, graphic design, photorealism, illustration, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.alrehal.com/images/management_nor.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark background with white text reading 'Management' in a centered, minimalist, typographic design.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, point of view shot, solid, textured, grayscale, monotone, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://alrehal.com/images/quality_top.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow construction loader on a worksite under clear skies, with blurred background machinery and open terrain.
+- Keywords: natural, bright, light on subject, low angle photo, panorama view, rule of third, blurred, textured, light, bright colors, monotone, analogous colors, action, product, landscape, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+

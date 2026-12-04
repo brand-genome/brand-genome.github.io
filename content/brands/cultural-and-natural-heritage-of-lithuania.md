@@ -187,3 +187,88 @@ visual_term_image_urls: {}
 - Photography that shows visitor experiences within the context of land are encouraged.
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://global.truelithuania.com/wp-content/uploads/2019/10/OntarioHamiltonLithuanianChurch_20190922_084545.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brick church with a tall tower and arched entrance, viewed from a low angle with people standing near the entrance under a partly cloudy sky.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, textured, solid, light, monotone, analogous colors, two tone, architectural, candid, historical, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://global.truelithuania.com/wp-content/uploads/BrusselsEuropeanParliament.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a modern urban plaza with a 'Democracy in Action' banner, bicycles, and buildings under overcast skies.
+- Keywords: natural, soft, moderate, centered composition, audience perspective, rule of third, textured, solid, dark, monotone, grayscale, two tone, architectural, street, candid, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, low saturation
+
+#### Image 3
+
+<img src="https://bendruomeniukrastotyra.lt/failai/2020/01/19044_hisa_Narodna_citalnicaKranj_ad4812dc194f9c4871cfd3227852359b-720x340.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage watercolor-style street scene with buildings, mountains in the background, and visible shop signs.
+- Keywords: natural, soft, moderate, centered composition, rule of third, corner shot, textured, gradient, solid, pastel colors, monotone, sunset colors, historical, architectural, street, vintage, illustration, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, low saturation, asymmetry
+
+#### Image 4
+
+<img src="https://global.truelithuania.com/wp-content/uploads/2012/09/MarylandBaltimoreLithuanianChurch.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle street view of a red brick church with a tall spire under a clear blue sky, surrounded by urban buildings.
+- Keywords: bright, natural, light on subject, low angle photo, fish eye view, corner shot, solid, textured, bright colors, analogous colors, autumnal colors, architectural, street, historical, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 5
+
+<img src="https://global.truelithuania.com/wp-content/uploads/2012/08/MichiganUnionPier04113.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny beach scene with people walking along the shore, trees in the background, and calm water under a clear blue sky.
+- Keywords: natural, bright, light on subject, rule of third, high angle photo, panorama view, textured, gradient, solid, aquatic colors, bright colors, analogous colors, landscape, candid, amateur, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://global.truelithuania.com/wp-content/uploads/2012/09/IllinoisChicagoMarquettePark01528.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, natural-lit architectural photo of a brick building framed by green trees and a grassy foreground.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, framed image, textured, blurred, analogous colors, bright colors, autumnal colors, architectural, landscape, historical, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 7
+
+<img src="https://global.truelithuania.com/wp-content/uploads/PolandPunskPrussianYotvingian.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone bridge over a calm pond in an autumnal park with wooden cabins and colorful trees in the background.
+- Keywords: natural, moderate, soft, centered composition, rule of third, audience perspective, textured, wood, blurred, autumnal colors, analogous colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, symmetric, low contrast
+
+#### Image 8
+
+<img src="https://global.truelithuania.com/wp-content/uploads/2021/11/OklahomaDSC08884.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a weathered gravestone in a grassy cemetery at golden hour, with text and a single white flower at its base.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, textured, gradient, monotone, analogous colors, sunset colors, historical, landscape, still-life, text heavy, vintage, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://global.truelithuania.com/wp-content/uploads/2012/08/OntarioTorontoLithuanianHouse5111.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front entrance of a historic building with arched glass doors, brick and stone facade, and vintage signage.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, textured, transparent, solid, monotone, analogous colors, two tone, architectural, street, historical, photorealism, vintage, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://global.truelithuania.com/wp-content/uploads/2012/08/RhodeIslandLithuanianMemorial.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone monument with a cross stands between two buildings at dusk, illuminated by artificial light, with a chain-link fence and brick architecture in the background.
+- Keywords: dark, natural, light on subject, centered composition, framed image, low angle photo, textured, gradient, monotone, two tone, architectural, historical, still-life, photorealism, vintage, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, symmetric
+

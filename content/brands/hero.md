@@ -264,3 +264,88 @@ visual_term_image_urls: {}
 - The page must be divided into 3 equal parts. The top corner of the Hero logo template must be placed at the top right corner of the 3 division. Keeping the original proportion it must be re-sized in 1/3 of the layout as shown.
 - The page must be divided into 4 equal parts. The top corner of the Hero logo template must be placed at the top right corner of the 4 quarter. Keeping the original proportion it must be re-sized in 1/4 of the layout as shown.
 - The page must be divided into 4 equal parts. The top right corner of the Hero logo template must be placed at the top right corner of the 1quarter. Keeping the original proportion it must be re-sized as shown.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.sanity.io/images/85daklna/production/60d0775e06fe821a31dae677d78185e891abc89a-1900x416.png?auto=format&amp;q=100&amp;url=https://cdn.sanity.io/images/85daklna/production/60d0775e06fe821a31dae677d78185e891abc89a-1900x416.png&amp;w=1000" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic with golden text 'What is Flaxseed?' and a flaxseed pattern on a light beige background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, pattern, monotone, pastel colors, analogous colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://theherocompany.co/cdn/shop/files/FireAgateGalleryImage5_1.jpg?v=1766431194" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product image of a beaded bracelet with green and black stones, framed by text about fire agate and rebirth, on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, analogous colors, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://cdn.sanity.io/images/85daklna/production/22ed6c761d0d01bf0807b9afbddde2c8046f702c-1200x1200.webp?auto=format&amp;q=100&amp;url=https://cdn.sanity.io/images/85daklna/production/22ed6c761d0d01bf0807b9afbddde2c8046f702c-1200x1200.webp&amp;w=800" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cheeseburger cut in half, showcasing layers of beef, cheese, lettuce, tomato, and onion on a wooden board.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, rule of third, blurred, solid, light, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://theherocompany.co/cdn/shop/files/GalleryImageRED5.jpg?v=1774969608" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Soldiers in military gear resting inside a vehicle, with text overlay 'REMEMBER EVERYONE DEPLOYED'.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, dark, monotone, analogous colors, candid, portrait, action, photorealism, text heavy, typography, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://cdn.sanity.io/images/85daklna/production/4744afb554f834cf22f58c9ab438e756fb98f27a-1900x416.png?auto=format&amp;q=100&amp;url=https://cdn.sanity.io/images/85daklna/production/4744afb554f834cf22f58c9ab438e756fb98f27a-1900x416.png&amp;w=1000" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based graphic with golden text on a light background, asking 'Can You Eat Too Much Fiber?' with a leaf illustration.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, monotone, two tone, pastel colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, low contrast
+
+#### Image 6
+
+<img src="https://theherocompany.co/cdn/shop/files/AboutHero-scaled_749c5400-9248-4323-90b3-efd1561f4912_1600x.webp?v=1677656233" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split portrait of a veteran and a service dog, promoting donations for PTSD support through shopping.
+- Keywords: studio, soft, light on subject, centered composition, altered perspective, vertical composition, solid, dark, two tone, monotone, analogous colors, portrait, staged, abstract, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cdn.sanity.io/images/85daklna/production/e340500042d8c61f00e31a3337fc48baf68c60b6-2000x1670.webp?auto=format&amp;q=100&amp;url=https://cdn.sanity.io/images/85daklna/production/e340500042d8c61f00e31a3337fc48baf68c60b6-2000x1670.webp&amp;w=800" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A charcuterie board with bagel, meats, cheese, and peppers on a wooden cutting board atop a marble surface.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, pattern, textured, light, bright colors, analogous colors, autumnal colors, still-life, product, staged, photorealism, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://theherocompany.co/cdn/shop/files/TIGERMAIN.jpg?v=1762290644" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tiger's eye battle bracelet with black cord and engraved clasp, displayed against a black background with bold text.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, high angle photo, solid, dark, black, two tone, analogous colors, autumnal colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://rmkcdn.successfactors.com/588fcfdc/c0378a8a-9c51-43e2-b2d2-d.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large green hedge spelling 'HELLO' in a grassy park in front of a modern building under bright daylight.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, audience perspective, textured, solid, bright colors, analogous colors, two tone, architectural, landscape, botanical, typography, text heavy, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://theherocompany.co/cdn/shop/files/HomeLifeBrands_r1_01B_0138_1_5000x.jpg?v=1779137022" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing a gray t-shirt with a black American flag and 'HERO COMPANY' text on the sleeve, shown in a close-up studio shot.
+- Keywords: soft, light on subject, studio, close up shot, centered composition, vertical composition, solid, blurred, light, monotone, grayscale, two tone, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+

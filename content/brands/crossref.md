@@ -176,6 +176,91 @@ visual_term_image_urls: {}
 - The logo should not be scaled below 20mm wide.
 - The logo should not be scaled below 150 pixels wide.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.crossref.org/images/blog/matching_comparison_overall.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing precision, recall, and F1 scores for four different approaches, with labeled bars and a legend.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.crossref.org/images/blog/2026/accessibility-issues-title-list.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a web page with a title list and accessibility scan results, featuring text-heavy content and a dark sidebar.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, still-life, product, abstract, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.crossref.org/images/blog/crossref-doi-display-march-2017.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic road at sunset with text overlay announcing new Crossref DOI display guidelines, emphasizing HTTPS and removing 'dx'.
+- Keywords: natural, bright, soft, centered composition, rule of third, point of view shot, blurred, textured, gradient, sunset colors, bright colors, analogous colors, landscape, sky, staged, graphic design, typography, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://www.crossref.org/images/documentation/prep-filters.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy interface displaying publication statistics with search and filter options.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://us1.discourse-cdn.com/flex020/uploads/crossref/optimized/2X/d/d38b85c9e76635c47770b7d7ba17f18f41f3d19e_2_474x750.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A data visualization chart showing research readiness metrics for top 20 countries by journal article DOI volume in April 2024.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, rule of third, solid, light, transparent, monotone, two tone, grayscale, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.crossref.org/images/community-images/gls/gls-elife-example.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram showing a link from an eLife article to a grant detail on Europe PMC, highlighting funding information and DOI connection.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, grayscale, still-life, abstract, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.crossref.org/images/documentation/Funder-Registry.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy interface with a search bar and heading, set against a light solid background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, grayscale, monotone, two tone, product, still-life, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.crossref.org/images/blog/2026/retrospective-cumulative-by-year.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line graph showing cumulative edges in millions from 2020 to 2026, categorized by retrospective, new paper citations, and other/unclassified.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.crossref.org/images/blog/2024/precision-recall-tradeoff.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Venn diagrams labeled (a) and (b) showing false negatives, false positives, and correctly matched relationships in pastel colors.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, pastel colors, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 10
+
+<img src="https://us1.discourse-cdn.com/flex020/uploads/crossref/optimized/2X/d/d9cf7e5560e1193763090dd1b74795191a94c1d6_2_1380x822.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a retracted academic article webpage with text-heavy layout and minimal visual elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

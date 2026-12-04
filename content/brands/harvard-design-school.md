@@ -246,3 +246,88 @@ visual_term_image_urls: {}
 - ![**Business Card Layout for Russell Sanna** - The image should be a professionally designed contact or business card layout divided into two sections. The left section, occupying approximately one-third of the width, features the name 'Russell Sanna' in bold orange font with the academic title 'PhD' in smaller orange text beside it. Below the name, the title 'Associate Dean for Administration and External Relations' appears in italicized orange font, slightly smaller in size. Adjacent to this, in the right section, the text presents the affiliation 'Harvard University Graduate School of Design' in a standard gray font, followed by the address '48 Quincy Street, Cambridge, MA 02138,' and the website 'www.gsd.harvard.edu,' all in gray. Beneath the address, the contact details are listed: the telephone number 'tel 617 495 0970', the fax 'fax 617 496 4503', and the email 'rsanna@gsd.harvard.edu,' each on separate lines, all in gray. In the bottom left corner of the card, there is a stylized geometric logo consisting of a series of connected angular lines forming diamond-like shapes in a light shade, adding a design element. The overall design maintains clarity, professionalism, and visual hierarchy with a clean, minimal aesthetic, ensuring all text is legible and well-organized.
 - The logo and the wordmark can be used as separate elements, as shown here. The business card layout has the wordmark on one side, while the logo appears on the other.
 - ![**Harvard Design School Branding** - The image features a solid black rectangular background with centered text in white font. The text reads 'Harvard Design School' and is located roughly in the middle of the rectangle, both horizontally and vertically, with ample space around it. The font appears to be a clean, modern sans-serif typeface, and the letter spacing and size are consistent, emphasizing clarity and simplicity. There are no additional graphics, images, patterns, or design elements present beyond the textual content and the black background. The overall aesthetic is minimalist, focusing on the contrast between the black background and the white text to create a professional and sleek visual statement.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2025/11/Noam-Attias-1-768x1152.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly brown hair in a black top with a white collar, captured in a softly lit, blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, light, textured, two tone, monotone, bright colors, portrait, staged, fashion, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2019/11/AlumniWeekend2014_Loebs07-copy-2-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals engaged in a meeting around a white table, with natural light and casual interaction.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, point of view shot, blurred, transparent, bright, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2026/05/Mumbai-student-project-4_crop-1024x490.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial architectural rendering of a modern cityscape by the waterfront with white buildings and green spaces.
+- Keywords: bright, natural, soft, bird eye view, high angle photo, centered composition, solid, textured, light, grayscale, monotone, two tone, architectural, abstract, staged, illustration, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2026/03/medellin-intro-city-Green-Prize-768x719.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a densely populated cityscape nestled in mountains under a partly cloudy sky.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, gradient, blurred, pastel colors, analogous colors, sunset colors, landscape, architectural, street, photorealism, vintage, asymmetry, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2025/06/academics-header-2400.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman examine a white architectural model in a well-lit workshop setting.
+- Keywords: bright, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, light, monotone, analogous colors, bright colors, architectural, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2025/06/travel-award-header-high.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Architectural model of modern buildings with grid patterns, shown in close-up with soft lighting and blurred background.
+- Keywords: bright, soft, light on subject, corner shot, altered perspective, centered composition, blurred, solid, light, monotone, two tone, grayscale, architectural, still-life, product, incomplete art, graphic design, illustration, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2025/07/2023_10_28_Ignite-72-1-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit conference room with blue ambient lighting, audience seated, speaker at podium, and a presentation screen displaying portraits and text.
+- Keywords: colored, dark, light on subject, audience perspective, centered composition, high angle photo, solid, textured, monotone, aquatic colors, two tone, live stage, candid, group, text heavy, graphic design, typography, wide angle shot, multiple focal points, partly focused subject, silhouette, low saturation, asymmetry
+
+#### Image 8
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2025/07/urban-header-2400.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gather in a courtyard between modern buildings, with one person observing from a balcony above.
+- Keywords: natural, bright, soft, audience perspective, centered composition, rule of third, textured, solid, blurred, bright colors, analogous colors, two tone, candid, group, architectural, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2025/07/PB_DIGITAL-DESIGN_IMG-6_1-260x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split landscape image showing a concrete structure over dry land above and a reflective water body with people below.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, vertical composition, textured, gradient, dark, autumnal colors, monotone, analogous colors, landscape, architectural, abstract, photorealism, incomplete art, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.gsd.harvard.edu/wp-content/uploads/2025/07/09212024_Comeback_Reception_Ceremony-25-1-scaled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men take a selfie at a GSD Comeback alumni event, with a colorful projection screen in the background.
+- Keywords: colored, light on subject, soft, audience perspective, rule of third, point of view shot, gradient, solid, bright, sunset colors, bright colors, analogous colors, candid, group, selfie, typography, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+

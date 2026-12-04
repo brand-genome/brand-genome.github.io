@@ -74,6 +74,75 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://mgshss.lums.edu.pk/sites/default/files/2023-10/03.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals seated at a table during a presentation, with a projected screen displaying text and a portrait in the background.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, rule of third, blurred, gradient, solid, pastel colors, bright colors, analogous colors, staged, group, live stage, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://sdsb.lums.edu.pk/sites/default/files/2022-10/54.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design banner featuring logos and text for AACSB, LUMS, and the Women's Scholarship Initiative, with bright colors and a clean layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.lums.edu.pk/sites/default/files/styles/thumbnail_most_popular_news/public/2026-02/Thumbnail-02.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of people posing in front of a decorated stage with a red banner displaying 'LUMS' at an indoor event.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, pattern, textured, solid, bright colors, analogous colors, complementary colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://sdsb.lums.edu.pk/sites/default/files/2024-07/AACSB-Slider.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals poses on steps outside a modern building, with AACSB and LUMS logos on the right.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, transparent, textured, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.lums.edu.pk/sites/default/files/styles/thumbnail_most_popular_news/public/2026-04/Thumbnail.jpg?h=02b7069a" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people gathered in a courtyard of a modern building, with a flag and greenery in the foreground.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, solid, monotone, two tone, bright colors, group, architectural, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://sdsb.lums.edu.pk/sites/default/files/2022-11/banner_emba.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for EMBA program featuring three professionals with text highlighting global business leadership and accreditation.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, blurred, pattern, bright colors, two tone, complementary colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, cut-out, high contrast, negative space
+
+#### Image 7
+
+<img src="https://sdsb.lums.edu.pk/sites/default/files/2026-04/banner_qs.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of LUMS campus with brick buildings, greenery, and a graphic overlay announcing its top ranking in QS 2026 subject rankings.
+- Keywords: natural, bright, light on subject, bird eye view, panorama view, high angle photo, textured, gradient, solid, analogous colors, bright colors, two tone, architectural, landscape, botanical, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://sdsb.lums.edu.pk/sites/default/files/2022-11/banner_mba_fall_2022.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional image for Suleman Dawood School of Business MBA program featuring three alumni portraits and text highlighting global leadership.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, two tone, analogous colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

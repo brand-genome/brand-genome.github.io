@@ -281,6 +281,91 @@ visual_term_image_urls: {}
 - To maintain full legibility, never reproduce the logo at heights smaller than 0.25 inches tall for print and 30 pixels tall for digital. There is no maximum size limit, but use discretion when sizing the logo. It should never be the most dominant element on the page.
 - Allow the logo room to breath and maintain an appropriate amount of clear space around the logo. 'X' represents one-half the size of the torch in the box and is used as a measuring tool to help maintain clearance.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://nyuad.nyu.edu/content/nyuad/ar/home/news/latest-news/press-releases/2025/September/nyuad-partnership-ai-mri-multiple-sclerosis-451/jcr:content/newsarticlecomp/articleparsys3/quoteteaser/image.adaptive.m1758056291615/290.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a bald man in a suit and tie, with a blurred light background, studio lighting, and centered composition.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, monotone, two tone, high contrast, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, negative space, symmetric
+
+#### Image 2
+
+<img src="https://nyuad.nyu.edu/content/nyuad/en/home/academics/divisions/arts-and-humanities/academic-programs/interactive-media/jcr:content/mainparsys/columncontol_1105744664/columnpar4_1/image/image.adaptive.m1523609270553/498.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man views a projected interior scene in a darkened room, creating an immersive, transparent display effect.
+- Keywords: moderate, soft, light on subject, point of view shot, audience perspective, altered perspective, transparent, wood, textured, monotone, grayscale, pastel colors, interior, staged, architectural, photorealism, incomplete art, graphic design, mid shot, partly focused subject, multiple focal points, negative space, asymmetry, artificial shadow
+
+#### Image 3
+
+<img src="https://nyulangone.org/images/doctors/a/ahn/1730321498/soojin-ahn-square.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a woman with dark hair, wearing a black top and necklace, against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, dark, monotone, analogous colors, portrait, staged, beauty, photorealism, illustration, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://nyuad.nyu.edu/content/dam/nyuad/academics/undergraduate/global-education/2023/jterm2023-006.jpg.transform/gallery-thumbnail/image.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of nine people posing together in front of a patterned architectural ceiling, under natural bright light.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, horizontal composition, pattern, textured, background as frame, monotone, analogous colors, neutral colors, group, portrait, staged, photorealism, symmetric, textured background, fully focused subject, wide angle shot, multiple focal points, neutral density filter, natural lighting
+
+#### Image 5
+
+<img src="https://nyuad.nyu.edu/content/dam/nyuad/academics/divisions/arts-and-humanities/academic--programs/music-program/nyuad-art-gallery-workshop-002.jpg.transform/gallery-thumbnail/image.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of musicians playing hand drums in a casual indoor setting with natural lighting and blurred background.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, blurred, solid, dark, monotone, two tone, low saturation, candid, live stage, group, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://nyuad.nyu.edu/content/nyuad/ar/home/news/latest-news/press-releases/2026/May/nyuad-tharawat-200-years-family-business/jcr:content/newsarticlecomp/image.adaptive.m1778487592655/290.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style collage of black-and-white family and group portraits, featuring traditional attire and a historical poster.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, solid, dark, textured, grayscale, monotone, two tone, portrait, group, historical, vintage, text heavy, photorealism, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://nyuad.nyu.edu/content/dam/nyuad/campus-life/hero/community-engagement.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people viewing contemporary art installations in a bright, minimalist gallery space.
+- Keywords: bright, soft, light on subject, panorama view, rule of third, audience perspective, solid, light, textured, monotone, two tone, grayscale, candid, group, interior, incomplete art, graphic design, wave pattern, wide angle shot, multiple focal points, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.law.nyu.edu/sites/default/files/styles/editor_full/public/Landing_Current_Students_001_0.jpg?itok=y2piLGRI" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students sitting outdoors, smiling and collaborating on a laptop and notebook in a campus setting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, solid, analogous colors, bright colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.law.nyu.edu/sites/default/files/styles/1440x580/public/2025-08/OHO_Hero_Students_Revue_01.jpg?h=e70e10e6&amp;itok=xiDqH-Zb" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Eight performers leap in unison on stage, dressed in colorful, eclectic outfits, with one holding a sign reading 'ASK ME FOR A POEM'.
+- Keywords: bright, light on subject, studio, audience perspective, centered composition, low angle photo, wood, textured, solid, bright colors, complementary colors, analogous colors, live stage, group, action, photorealism, text heavy, staged, fully focused subject, wide angle shot, multiple focal points, high contrast, motion capture, silhouette
+
+#### Image 10
+
+<img src="https://nyulangone.org/bundles/nyulangoneweb/images/pages/location/hospital-long-island.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A medical professional supports a patient in a hospital hallway, with an IV stand nearby and doors lining the corridor.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, solid, textured, light, pastel colors, analogous colors, two tone, candid, interior, staged, photorealism, text heavy, incomplete art, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

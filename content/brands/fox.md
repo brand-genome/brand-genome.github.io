@@ -358,6 +358,91 @@ visual_term_image_urls: {}
 - BILLBOARD Azul
 - BILLBOARD
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/israel-usa-iran-lebanon-missile-drone-strikes-fox-news-03-06-2026-007.jpg?ve=1&amp;tl=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cityscape with thick smoke rising from buildings, indicating destruction or conflict, under a clear sky.
+- Keywords: natural, bright, moderate, bird eye view, high angle photo, panorama view, textured, blurred, gradient, monotone, grayscale, two tone, landscape, architectural, historical, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, partly focused subject, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://images.api.fox.com/dtc/pmt/container/foxone_promo_lr_title_promo_event_1771457906290.jpg?width=1728&amp;height=*&amp;fit=bounds&amp;format=avif" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A triptych of coastal scenes at dusk: surfboards, a beach umbrella, and colorful beach houses by the water.
+- Keywords: dark, natural, vignette, panorama view, centered composition, audience perspective, blurred, gradient, sunset colors, analogous colors, pastel colors, landscape, architectural, still-life, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, partly focused subject, low saturation, negative space
+
+#### Image 3
+
+<img src="https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/920/518/toledo-ohio-shooting-police-fox-news-001.jpeg?ve=1&amp;tl=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Police officers at a crime scene on a residential street, with yellow tape and bystanders in the background.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, blurred, dark, monotone, two tone, street, candid, action, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/Florida-woman-arrested-after-dogs-kill-neighbor.jpeg?ve=1&amp;tl=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A triptych featuring two women's portraits and a nighttime outdoor scene with dogs, framed together in a collage format.
+- Keywords: natural, bright, light on subject, framed image, centered composition, vertical composition, background as frame, textured, dark, bright colors, two tone, analogous colors, candid, portrait, amateur, photorealism, graphic design, incomplete art, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, cut-out
+
+#### Image 5
+
+<img src="https://media.foxcorporation.com/wp-content/uploads/prod/2021/04/20183042/Chase_Carey_squared-1-1024x1024.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man with a mustache, wearing a white shirt and maroon tie, against a dark solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, vintage, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/mojtaba-khamenei-2019.jpeg?ve=1&amp;tl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in traditional attire with a turban and glasses stands in a crowd under a bright sky, surrounded by other men in formal and casual clothing.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, monotone, analogous colors, portrait, group, candid, photorealism, live stage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://media.foxcorporation.com/wp-content/uploads/prod/2019/02/08094239/Eric-Shanks_square-1024x1024.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a man in a dark suit and white shirt against a solid dark blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, monotone, analogous colors, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1440/810/israel-usa-iran-lebanon-missile-drone-strikes-fox-news-03-18-2026-005.jpg?ve=1&amp;tl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An explosion erupts behind buildings in an urban street at dusk, with onlookers and vehicles in the foreground.
+- Keywords: natural, colored, light on subject, point of view shot, corner shot, framed image, textured, blurred, dark, sunset colors, analogous colors, bright colors, street, action, candid, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://images.api.fox.com/dtc/pmt/container/foxone_promo_lr_Wake_Up_Barstool_promo_unit_1757007885181.jpg?width=1728&amp;height=*&amp;fit=bounds&amp;format=avif" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for 'Wake Up Barstool' with bold text, a yellow and blue color scheme, and a textured flag-like background.
+- Keywords: bright, colored, light on subject, centered composition, corner shot, framed image, textured, solid, dark, bright colors, two tone, complementary colors, graphic design, typography, staged, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 10
+
+<img src="https://static.foxnews.com/foxnews.com/content/uploads/2025/09/the-royals-bg-1024.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A composite image featuring British royal family members with a crown and Union Jack background, labeled 'THE ROYALS'.
+- Keywords: bright, studio, light on subject, centered composition, panorama view, audience perspective, pattern, textured, dark, bright colors, complementary colors, analogous colors, portrait, group, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

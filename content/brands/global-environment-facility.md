@@ -71,6 +71,91 @@ visual_term_image_urls: {}
 - [http://www.thegef.org](http://www.thegef.org)
 - [http://www.gefweb.org](http://www.gefweb.org)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.thegef.org/sites/default/files/styles/card/public/2025-11/hejing_xu_atrium.jpg?h=c74750f6&amp;itok=9WW7IrKQ" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a checkered dress stands in front of a wall with flags and a motivational text about a livable planet.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, solid, wood, two tone, monotone, bright colors, portrait, candid, amateur, typography, text heavy, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.thegef.org/sites/default/files/styles/person_detail_290x/public/2025-11/bakar_mohamed_profile.jpg?h=199a934e&amp;itok=O6Dt2-2A" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in glasses and a blazer, against a neutral textured background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, textured, neutral, monotone, two tone, grayscale, portrait, staged, professional, photorealism, illustration, fully focused subject, close up shot, isolated focal point, high contrast, neutral density filter, symmetric
+
+#### Image 3
+
+<img src="https://www.thegef.org/sites/default/files/styles/card/public/2026-05/samarkand%20indigenous%20collage.jpg?h=81982471&amp;itok=fjCQSE-L" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of five portraits featuring diverse individuals in various settings, including outdoor, studio, and event environments.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, vertical composition, blurred, solid, textured, bright colors, complementary colors, analogous colors, portrait, candid, group, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.thegef.org/sites/default/files/oembed_thumbnails/lfB6Ra86Ga3vGTKYMCOgoD44mRige3JxQYWjiES2Xw0.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman planting saplings in soil with others in the background, under natural daylight, with text overlay at the bottom.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, rule of third, textured, blurred, bright colors, analogous colors, candid, amateur, botanical, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.thegef.org/sites/default/files/styles/person_detail_290x/public/2025-08/mpoyi_regine_profile.jpg?h=fc16c682&amp;itok=WsRs7Zpb" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a black top with a gold chain, set against a dark textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, textured, dark, monotone, two tone, portrait, staged, beauty, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.thegef.org/sites/default/files/oembed_thumbnails/lncj-OvZR2qByI3l4stsDToR7ucvalG0pbS7EORFDss.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks in a well-lit room with framed artwork on the wall behind him.
+- Keywords: soft, light on subject, moderate, centered composition, framed image, audience perspective, solid, textured, light, monotone, two tone, grayscale, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.thegef.org/sites/default/files/styles/person_detail_290x/public/2025-08/biro_yasemin_profile.jpg?h=c65534f5&amp;itok=eCi9028Y" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with long brown hair, wearing a white top, against a dark textured background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, textured, dark, monotone, grayscale, two tone, portrait, staged, beauty, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.thegef.org/sites/default/files/styles/main_image_content_width/public/2026-06/ldcf.jpeg?h=c9f93661&amp;itok=Z82cmSQT" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in traditional attire works in a green field, bending over crops under bright natural light, with another person visible in the background.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, blurred, textured, gradient, bright colors, analogous colors, autumnal colors, candid, landscape, botanical, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.thegef.org/sites/default/files/styles/card/public/ENB_COP13_Chizuru_Aoki.jpg?h=9fc10d39&amp;itok=DjiRbG_X" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with dark hair and a patterned scarf smiles softly in a well-lit indoor setting with a blurred background.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, light, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.thegef.org/sites/default/files/styles/card/public/2025-11/AdobeStock_452037694_shahi_zinda_1600.jpg?h=24e7d7f7&amp;itok=F_W4ZXdi" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A view through a blue-tiled archway revealing a historic mosque with domes under a clear blue sky.
+- Keywords: bright, natural, light on subject, framed image, centered composition, point of view shot, pattern, textured, background as frame, bright colors, complementary colors, analogous colors, architectural, historical, landscape, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

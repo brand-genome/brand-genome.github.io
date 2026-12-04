@@ -187,6 +187,91 @@ visual_term_image_urls: {}
 - Do not apply over visually confusing backgrounds
 - Never invert colors
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2026/5/5/Dunkin_2_BLC_EA_SB26.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softball catcher in red and white gear prepares to throw a yellow ball on a sunny day at a baseball field.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, motion capture
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2025/12/17/Freeman_1_-_Nationals_-_Fernandez_DoKMo.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female triathlete in a black and red suit rides a road bike during a race, wearing a white helmet with number 200, on a sunny day.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, wood, bright colors, complementary colors, analogous colors, action, sport, candid, photorealism, staged, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2026/5/6/Anderson_1_wartburg_SB26_ED.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softball player in red and white uniform at bat, with catcher and spectators in the background on a sunny day.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, textured, blurred, background as frame, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, incomplete art, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2026/5/27/Coach_Brase_1_FB2026.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white cap and striped polo shirt holds a football, standing outdoors with a blurred background.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, blurred, solid, dark, monotone, two tone, analogous colors, portrait, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2026/6/2/Hobart_2_NCAA_MOTF26_KB.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Athlete Kale Hobart runs on a track during a competition, with officials and equipment visible in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, solid, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2026/2/18/Thomsen_1_Coe_KB_MBB25.26.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in white dribbles the ball during a game, with a referee and opponent nearby and a scoreboard in the background.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, motion capture
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2025/10/17/Brown_1_Dutch_Open_mxc25_bower.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two male runners in white and red uniforms with race bibs, supporting each other during a race in a sunny outdoor setting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, two tone, candid, action, group, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2026/4/11/Yurgae_4th_Hope_Invite_mgolfspring26_rrWEJ.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a golf outfit stands on a grassy field, wearing a medal and a cap, with a clear sky and trees in the background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, textured, solid, bright colors, analogous colors, two tone, portrait, amateur, candid, photorealism, text heavy, illustration, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2025/11/21/DeMeulenaere_1_NWU_fb25_katiebpics.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A football player in a red jersey with number 5 runs on the field during a game, with teammates and coaches in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, pattern, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/central.sidearmsports.com/images/2026/5/22/Multis_1_NCAA_Indoor_OTF26.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four athletes in red uniforms pose with medals and trophies on a track field, smiling at the camera.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, solid, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

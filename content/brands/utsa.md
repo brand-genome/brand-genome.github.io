@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://news.utsa.edu/wp-content/uploads/elementor/thumbs/Podcast-Cover-for-microTalk-rbm45q3tq5w5md4id401or0ir0wcb05omoqqd9y2cw.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for 'microTalk' featuring colorful speech bubbles with microbes, text, and logos on a dark blue background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, solid, dark, bright colors, complementary colors, two tone, graphic design, abstract, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://news.utsa.edu/wp-content/uploads/elementor/thumbs/lynne-cossman-rnnh80ecv81m972z485ejwkkbwwn6elzc32wu6not4.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with short brown hair, wearing a dark blazer over an orange shirt, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, light, two tone, complementary colors, bright colors, portrait, staged, professional, photorealism, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.utsa.edu/_files/images/col-blank.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://future.utsa.edu/wp-content/uploads/laptop_grad_help.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying the UTSA Graduate School Applicant Help Center webpage with clear text and structured content.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, solid, dark, transparent, two tone, monotone, bright colors, product, still-life, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="http://marvel-b1-cdn.bc0a.com/f00000000183808/news.utsa.edu/wp-content/uploads/elementor/thumbs/raelynn-m-ro13e5ynkkat3b23yvgf1yj0rt996amcsfw366j1aw.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman sits at a desk with a laptop, in a bright office with a city view through the window.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright, bright colors, analogous colors, aquatic colors, portrait, candid, interior, photorealism, text heavy, wave pattern, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://news.utsa.edu/wp-content/uploads/elementor/thumbs/ems-image-for-today-ri3hbq3f6lvaom5edpejponff4er48bk5kwr5pkpjs.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Paramedics attend to an injured person on a stretcher, with a red first aid bag in the foreground and an ambulance in the background.
+- Keywords: natural, bright, light on subject, point of view shot, low angle photo, rule of third, blurred, textured, dark, bright colors, complementary colors, autumnal colors, action, candid, street, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, bokeh effect, asymmetry
+
+#### Image 7
+
+<img src="https://news.utsa.edu/wp-content/uploads/elementor/thumbs/fiesta-dia-2-rlrdlggeafsyyw98hibvopdd7f07ahk38urwyjav6w.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in blue shirts celebrate outdoors, throwing confetti against a wooden-patterned building under bright sunlight.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, pattern, textured, wood, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://news.utsa.edu/wp-content/uploads/elementor/thumbs/veterans-study-room-rp1m9d2v4im8421jnrubx34koc3c4w2orx0yva5qhk.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students studying in a Veterans Study Room with flags, whiteboard, and a sign visible through the doorway.
+- Keywords: bright, light on subject, soft, framed image, corner shot, audience perspective, textured, blurred, solid, analogous colors, bright colors, two tone, interior, candid, architectural, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://news.utsa.edu/wp-content/uploads/elementor/thumbs/phone-store-customer-roh48fym91rojovqhpm7q5szzcx0soay7z1d2u5tnc.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a gray hoodie and glasses uses his phone in a store with blurred shelves of products in the background.
+- Keywords: soft, light on subject, moderate, point of view shot, rule of third, vertical composition, blurred, textured, pattern, monotone, analogous colors, grayscale, candid, portrait, product, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, asymmetry, high contrast
+
+#### Image 10
+
+<img src="http://marvel-b1-cdn.bc0a.com/f00000000183808/news.utsa.edu/wp-content/uploads/2026/05/1731729331403-500x500.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with brown hair and a striped shirt against a plain white background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, light, bright, two tone, monotone, bright colors, portrait, staged, amateur, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

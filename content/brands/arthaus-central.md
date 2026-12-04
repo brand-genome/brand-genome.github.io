@@ -171,3 +171,88 @@ visual_term_image_urls: {}
 - En negro al 20% el logotipo comienza a funcionar en positivo.
 - En negro al 30% el logotipo comienza a funcionar en positivo.
 - Reducción mínima: 1cm de altura.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://arthaus.ar/wp-content/uploads/2026/03/Slider-masllorens4.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A textured, dark blue abstract image resembling underwater ripples or cloud formations with soft lighting and wave-like patterns.
+- Keywords: dark, natural, soft, centered composition, vertical composition, altered perspective, textured, pattern, monotone, aquatic colors, analogous colors, abstract, underwater, sky, wave pattern, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://arthaus.ar/wp-content/uploads/2025/11/prensa-museo-noche-cine-300x169.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience in a dimly lit auditorium watching a presentation with bright yellow flowers displayed on a large screen.
+- Keywords: dark, colored, light on subject, audience perspective, centered composition, high angle photo, blurred, solid, bright colors, analogous colors, complementary colors, live stage, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, motion blur, high saturation, low contrast, pixelated image
+
+#### Image 3
+
+<img src="https://arthaus.ar/wp-content/uploads/2023/10/aretonlinechail-500x500.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men pose in front of a large sculpture outside a modern glass building with 'Arthaus' signage.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, transparent, textured, bright colors, analogous colors, two tone, architectural, group, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://arthaus.ar/wp-content/uploads/2025/12/prensa-Nijensohn-perfil-500x334.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, silhouetted wireframe structure stands on a rocky terrain at dusk, with distant city lights and mountains in the background.
+- Keywords: dark, natural, light on subject, centered composition, low angle photo, rule of third, textured, blurred, monotone, sunset colors, grayscale, landscape, architectural, abstract, photorealism, incomplete art, silhouette, wide angle shot, multiple focal points, partly focused subject, negative space, high contrast
+
+#### Image 5
+
+<img src="https://arthaus.ar/wp-content/uploads/2026/02/recorda-esto2-scaled.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rear view of two stone statues embracing, with a blurred palm tree and clear sky in the background.
+- Keywords: natural, bright, light on subject, low angle photo, point of view shot, centered composition, blurred, solid, light, monotone, grayscale, two tone, historical, still-life, architectural, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://arthaus.ar/wp-content/uploads/2024/03/muestra-infobae-marzo-500x292.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A painted scene of a figure lying on the floor in a dimly lit room with yellow and gray walls and a vertical white beam.
+- Keywords: dark, colored, light on subject, corner shot, high angle photo, centered composition, solid, textured, two tone, complementary colors, interior, abstract, still-life, illustration, incomplete art, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://arthaus.ar/wp-content/uploads/2024/07/el-discurso-de-los-suenos-500x292.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speaker stands in silhouette on stage before a blue projection screen displaying a quote by Theodor W. Adorno.
+- Keywords: dark, light on subject, colored, audience perspective, centered composition, vertical composition, solid, blurred, monotone, aquatic colors, two tone, live stage, portrait, candid, text heavy, typography, graphic design, shallow depth of field, partly focused subject, isolated focal point, silhouette, negative space, high contrast
+
+#### Image 8
+
+<img src="https://arthaus.ar/wp-content/uploads/2023/10/prensa-04-500x292.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of people stand before a glowing yellow LED text display in a dark, atmospheric setting.
+- Keywords: dark, colored, light on subject, centered composition, audience perspective, framed image, pattern, textured, monotone, two tone, sunset colors, live stage, staged, abstract, typography, text heavy, graphic design, shallow depth of field, dark focal point, partly focused subject, silhouette, high contrast, negative space
+
+#### Image 9
+
+<img src="https://arthaus.ar/wp-content/uploads/2025/07/saturacion-ensamble-1023x1536.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly man sits behind a cluttered counter in a densely packed electronics shop, surrounded by countless small components and tools.
+- Keywords: moderate, light on subject, soft, centered composition, high angle photo, vertical composition, textured, dark, pattern, monotone, low saturation, grayscale, street, interior, still-life, vintage, text heavy, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 10
+
+<img src="https://arthaus.ar/wp-content/uploads/2024/07/ArtHaus_2024_Redes-Convocatoria-768x768.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design poster for a 2024 national composition contest with bold black and red typography on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, light, two tone, monotone, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space
+

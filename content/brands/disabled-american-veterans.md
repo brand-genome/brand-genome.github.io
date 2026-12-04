@@ -257,6 +257,91 @@ visual_term_image_urls: {}
 - DAV Centennial_Logo_1C.eps
 - DAV Centennial_Logo_1C_vector.eps
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.dav.org/wp-content/uploads/DAV-Vehicle-Home_Page_Slider.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men shaking hands in front of a branded vehicle on a sunny day in a grassy outdoor setting.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, staged, portrait, group, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000285823/www.dav.org/wp-content/uploads/Luque_color.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with short dark hair sits cross-legged, wearing a light gray hoodie and blue jeans, against a transparent background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, transparent, solid, light, monotone, two tone, pastel colors, portrait, staged, fashion, photorealism, cut-out, illustration, fully focused subject, mid shot, isolated focal point, negative space, high contrast
+
+#### Image 3
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000285823/www.dav.org/wp-content/uploads/Barry-Press-Room-249x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a blue suit and yellow tie, standing against a dark gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, gradient, two tone, analogous colors, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000285823/www.dav.org/wp-content/uploads/Women-Veterans-Slider-300x200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Multiple hands stacked together in unity, symbolizing teamwork and collaboration, with soft natural lighting and blurred background.
+- Keywords: soft, natural, light on subject, centered composition, point of view shot, audience perspective, blurred, solid, light, monotone, pastel colors, analogous colors, group, candid, staged, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000285823/www.dav.org/wp-content/uploads/Reports-Documents_Manuals-Image-768x567.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of DAV publications including a strategic plan, catalog, and volunteer guide, arranged on a teal background with a woman's portrait.
+- Keywords: bright, soft, light on subject, corner shot, altered perspective, centered composition, solid, dark, gradient, bright colors, complementary colors, analogous colors, product, portrait, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000285823/www.dav.org/wp-content/uploads/Galloway_Abstract-300x161.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract neural network with glowing nodes and colorful bokeh, resembling a cosmic or biological structure.
+- Keywords: colored, soft, light on subject, centered composition, altered perspective, vertical composition, blurred, gradient, textured, galaxy colors, complementary colors, bright colors, abstract, still-life, artistic, illustration, graphic design, bokeh effect, shallow depth of field, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000285823/www.dav.org/wp-content/uploads/Gaming_Article-300x161.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands typing on a keyboard under vibrant purple and pink lighting, with a blurred screen in the background.
+- Keywords: colored, dark, light on subject, point of view shot, low angle photo, audience perspective, blurred, gradient, complementary colors, bright colors, analogous colors, candid, action, interior, photorealism, incomplete art, abstract, shallow depth of field, bokeh effect, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000285823/www.dav.org/wp-content/uploads/Espinosa_color.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red shirt with glasses, arms crossed, against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, analogous colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 9
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000285823/www.dav.org/wp-content/uploads/2018_Women-Veterans-Report-Sequel-Cover-NewsRelease.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic featuring four women veterans with text honoring their service, using bright colors and a clean layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, two tone, bright colors, analogous colors, portrait, group, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.dav.org/wp-content/uploads/TCARE-Image-2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly couple, one in a wheelchair, share a tender moment beside a car with open door in an outdoor setting.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, audience perspective, blurred, textured, dark, monotone, analogous colors, pastel colors, candid, portrait, amateur, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -307,3 +307,88 @@ visual_term_image_urls: {}
 - En esta página se entregan lineamientos para el uso de la imagen gráfica en redes sociales, campañas, banners, micro-sitios, etc. Las diferentes reparticiones de gobierno deberán utilizar estos criterios a la hora de configurar sus cuentas. Para evitar incurrir en errores, utilizar las plantillas para este tipo de documentos.
 - Avatar Twitter Favicon.ico 32x32 pixéles.
 - Avatar Facebook
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d2kkzshb6n9g86.cloudfront.net/wp-content/uploads/2026/01/2-Glaciar-San-Rafael-Alex-Strodthoff-300x220.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant landscape featuring a glacier, rugged mountains, and autumn foliage in the foreground under a clear blue sky.
+- Keywords: bright, natural, light on subject, framed image, centered composition, low angle photo, textured, blurred, dark, bright colors, aquatic colors, autumnal colors, landscape, botanical, sky, photorealism, natural scene, illustration, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://chile.travel/wp-content/uploads/2026/04/59effad7-gastronomia_zona_005-1-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman enjoy beers at an outdoor patio, smiling and toasting under a canopy with bunting and greenery.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, pastel colors, candid, portrait, amateur, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry
+
+#### Image 3
+
+<img src="https://d2kkzshb6n9g86.cloudfront.net/wp-content/uploads/2026/03/Encuentro-Made-by-Chileans-1--scaled.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six individuals on stage holding awards with 'Chile' text, standing before a red backdrop and podium.
+- Keywords: bright, light on subject, studio, centered composition, audience perspective, vertical composition, solid, textured, bright colors, complementary colors, analogous colors, group, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://chile.travel/wp-content/uploads/2026/02/63f8b0be-image-1-300x225.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy ski resort with skiers, a red chairlift, and snow-covered mountains under a bright sky.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, solid, bright colors, complementary colors, analogous colors, landscape, action, candid, photorealism, live stage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 5
+
+<img src="https://d2kkzshb6n9g86.cloudfront.net/wp-content/uploads/2026/04/WhatsApp-Image-2026-03-18-at-10.33.45-AM-1536x1024-1.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An outdoor event at sunset with guests, tables, and a mountain backdrop, framed by tall grass in the foreground.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, framed image, blurred, textured, gradient, sunset colors, autumnal colors, analogous colors, candid, landscape, architectural, photorealism, vintage, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://d2kkzshb6n9g86.cloudfront.net/wp-content/uploads/2025/11/Cruceros-en-el-puerto-de-Valparaiso-scaled.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a coastal city with a blue house, harbor, cruise ship, and container port under a bright blue sky.
+- Keywords: bright, natural, light on subject, high angle photo, panorama view, rule of third, textured, blurred, bright colors, complementary colors, aquatic colors, landscape, street, architectural, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 7
+
+<img src="https://d2kkzshb6n9g86.cloudfront.net/wp-content/uploads/2025/10/5f6ee2ec-dffa-4914-b4bd-14dc0ee0f92f-scaled.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person casting a vote into a ballot box, captured in a dimly lit, focused, candid moment.
+- Keywords: moderate, soft, light on subject, point of view shot, rule of third, centered composition, blurred, dark, solid, monotone, grayscale, two tone, candid, still-life, historical, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://chile.travel/wp-content/uploads/2026/06/ac9ccf31-vallenevado_11-1-300x200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowboarder in mid-action on a snowy slope, with other skiers and snowboarders in the background under bright sunlight.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, point of view shot, textured, blurred, monotone, bright colors, analogous colors, action, candid, landscape, photorealism, incomplete art, asymmetry, fully focused subject, wide angle shot, multiple focal points, motion capture, high contrast, negative space
+
+#### Image 9
+
+<img src="https://d2kkzshb6n9g86.cloudfront.net/wp-content/uploads/2026/04/Exportaciones-enero-febrero-2026-1.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A triptych featuring olive oil with olives, frozen raspberries, and red wine being poured into a glass.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, close up shot, solid, gradient, blurred, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://chile.travel/wp-content/uploads/2025/01/5db909dc-126038422_2664234610555796_8987979303677266259_n-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three woven conical vases of varying sizes arranged in a row against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, light, monotone, two tone, analogous colors, product, still-life, staged, photorealism, wave pattern, graphic design, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+

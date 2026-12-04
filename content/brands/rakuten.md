@@ -81,6 +81,51 @@ visual_term_image_urls: {}
 - [https://plaza.rakuten.co.jp](https://plaza.rakuten.co.jp)
 - [https://www.rakuten.com.tw](https://www.rakuten.com.tw)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://corp.rakuten.co.jp/sustainability/assets/img/message/message1.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man smiles in a bright, modern office with a blurred background of patterned ceiling lights.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, pattern, two tone, analogous colors, bright colors, portrait, staged, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://global.rakuten.com/corp/sustainability/assets/img/recognitions/recognitions11.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-based graphic for Morningstar GenDiJ Japan ex-REIT Gender Diversity Tilt Index, highlighting 'Top Constituent 2026' with red and orange tones.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, two tone, bright colors, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://corp.rakuten.co.jp/careers/assets/img/common/sp/img_corporateculture_bnr.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in business attire stand against a colorful geometric background with 'Life at Rakuten' text overlay.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, gradient, pattern, bright colors, complementary colors, analogous colors, group, staged, portrait, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://corp.rakuten.co.jp/sustainability/assets/img/sustainability/employees/img_4.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a beige top holds a pink phone case with a cartoon panda, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, vertical composition, solid, light, bright colors, analogous colors, two tone, portrait, product, staged, photorealism, cartoon, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, high saturation, asymmetry
+
+#### Image 5
+
+<img src="https://corp.rakuten.co.jp/careers/assets/img/common/sp/img_womenscareer_bnr.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in professional attire smiling, with colorful geometric background and 'Women's Career' text overlay.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, blurred, pattern, bright colors, pastel colors, complementary colors, portrait, staged, group, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

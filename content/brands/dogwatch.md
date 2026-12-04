@@ -238,3 +238,88 @@ visual_term_image_urls: {}
 - Not Right. Do not rotate the logo.
 - No Dress Up. Do not embellish the logo with drop shadows, embossing, etc.
 - Red Alert! Do not sit the logo on LOUD colors. *Avoid: Red, Orange, Yellow, Blue & Purple.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.dogwatch.com/wp-content/uploads/2018/07/SideWalker-2018-980x552.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden retriever walks on a leash with two people on a sunny path, surrounded by green grass and trees.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, action, amateur, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.dogwatch.com/wp-content/uploads/2026/03/dealers-of-the-year-2025-300x200.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two photos show a man with dogs, one in front of a DogWatch van, the other on a suburban path, both in bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.dogwatch.com/wp-content/uploads/2015/05/SouthFL.-Locator.3.4.25-r-1080.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of Florida with the southern counties highlighted in green, set against a plain white background.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, grayscale, abstract, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.dogwatch.com/wp-content/uploads/2025/10/support-product-ipf-mb1-2x.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray circular device and a green dog collar with a black tag, both featuring a dog silhouette, displayed against a clean white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, monotone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.dogwatch.com/wp-content/uploads/2021/08/BlogPost_3-300x300.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two cats, one ginger and one white, wearing black collars, sitting together on a patterned rug indoors.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, solid, textured, light, pastel colors, analogous colors, bright colors, portrait, group, amateur, photorealism, staged, illustration, fully focused subject, mid shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.dogwatch.com/wp-content/uploads/2023/07/DogWatch-Blog-Featured-Image-missing-dog-980x552.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A missing dog poster taped to a tree trunk in a leafless park under a bright sky.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, textured, wood, blurred, grayscale, monotone, two tone, street, amateur, still-life, text heavy, photorealism, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.dogwatch.com/wp-content/uploads/fly-images/122598/hero-PFX-dw-2x-3600x1600-cc.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two children play with a golden retriever on a sunny lawn, laughing as the dog rolls on its back with a ball.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, pastel colors, analogous colors, candid, action, amateur, photorealism, shallow depth of field, bokeh effect, partly focused subject, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://www.dogwatch.com/wp-content/uploads/2024/09/PerryFence-FranklinCo-450x402.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men, one in K9 gear and one in casual attire, pose with a dog in a police vehicle, holding a red first aid kit.
+- Keywords: natural, light on subject, moderate, centered composition, audience perspective, vertical composition, textured, solid, blurred, bright colors, analogous colors, pastel colors, portrait, group, candid, photorealism, staged, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.dogwatch.com/wp-content/uploads/2018/12/LitchfieldFairfieldCounty-ServiceAreaforSERP.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of Connecticut with the western portion highlighted in green, showing county boundaries and a clean, minimalist design.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, two tone, monotone, analogous colors, abstract, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, cut-out, asymmetry
+
+#### Image 10
+
+<img src="https://www.dogwatch.com/wp-content/uploads/2015/05/NEINLocatorImage.INMI_.2.22.21-r-square.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Maps of Indiana and Michigan showing service areas with highlighted counties in green.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, two tone, monotone, analogous colors, graphic design, illustration, abstract, text heavy, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+

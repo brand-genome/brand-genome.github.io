@@ -192,6 +192,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.wichita.edu/_resources/images/wichita-800x600.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students walk past a modern brick and glass building on a sunny day with clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, textured, solid, bright colors, complementary colors, analogous colors, architectural, candid, street, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 2
+
+<img src="https://www.wichita.edu/industry_and_defense/ttc/_images/dream-cave_300sq.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person viewed from behind stands in a vibrant, colorful, abstract architectural space with glowing lines and geometric forms.
+- Keywords: colored, bright, light on subject, point of view shot, altered perspective, centered composition, gradient, pattern, bright colors, complementary colors, pastel colors, abstract, architectural, staged, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://www.wichita.edu/academics/fine_arts/digital_arts/_images/recording_studio2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man wearing headphones and glasses records in a dimly lit studio with acoustic panels and a microphone.
+- Keywords: dark, soft, light on subject, rule of third, vertical composition, centered composition, textured, blurred, monotone, analogous colors, portrait, candid, interior, photorealism, staged, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.wichita.edu/admissions/_images/clash_colleges2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in yellow shirts cheer at an outdoor event, led by an event staff member with a megaphone on a sunny day.
+- Keywords: natural, bright, light glare, low angle photo, rule of third, audience perspective, textured, blurred, bright colors, analogous colors, two tone, group, candid, action, text heavy, photorealism, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.wichita.edu/student_life/_images/ftp-hammock-800.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People relaxing in colorful hammocks outdoors on a sunny day with food trucks in the background.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, centered composition, textured, solid, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.wichita.edu/academics/convergence_sciences/_images/NDT-IMG.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab wearing gloves and goggles examines a yellow liquid in a graduated cylinder.
+- Keywords: bright, light on subject, soft, point of view shot, high angle photo, vertical composition, blurred, solid, light, bright colors, analogous colors, two tone, candid, still-life, action, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.wichita.edu/about/_images/visit_2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling student in a yellow shirt and gray hoodie stands on steps outside a building, with two blurred figures in the background.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, portrait, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.wichita.edu/about/access/_images/ADA_Hero.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, photorealistic rendering of a modern building entrance with diverse people, greenery, and an American flag under a clear blue sky.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, framed image, textured, solid, bright colors, analogous colors, complementary colors, architectural, candid, staged, illustration, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.wichita.edu/about/commencement/images/graduation_1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in caps and gowns celebrate as golden confetti rains down in a large indoor arena during a commencement ceremony.
+- Keywords: bright, light on subject, light glare, fish eye view, high angle photo, audience perspective, dark, textured, blurred, bright colors, complementary colors, two tone, group, candid, live stage, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, motion capture, asymmetry
+
+#### Image 10
+
+<img src="https://www.wichita.edu/about/free_expression/_images/foundational_principles.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized graphic of a tilted document with lines and a starburst, set against a dark solid background.
+- Keywords: dark, moderate, light on subject, corner shot, altered perspective, vertical composition, solid, background as frame, grayscale, monotone, two tone, abstract, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

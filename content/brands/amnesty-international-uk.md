@@ -271,6 +271,91 @@ visual_term_image_urls: {}
 - NEVER overlay text or logos on a person's face.
 - If text wi11 not sit comfortably over an image without obscuring faces or other important deta i Is, use the text separately from the image.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://media.amnesty.org.uk/images/Amnesty_Members.width-500.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a 'Women's Rights Are Human Rights' sign at a protest, framed by gates with a crowd in the background.
+- Keywords: natural, moderate, light on subject, framed image, centered composition, audience perspective, background as frame, textured, blurred, bright colors, analogous colors, two tone, street, candid, group, text heavy, typography, graphic design, fully focused subject, shallow depth of field, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://media.amnesty.org.uk/images/Virtual_Jamnesty_150433.width-500.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people sitting outdoors in a garden, engaged in conversation with microphones, surrounded by greenery and a wooden fence.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, wood, blurred, bright colors, analogous colors, pastel colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://media.amnesty.org.uk/images/315390.2e16d0ba.fill-650x365.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nighttime cityscape with a massive explosion and dark smoke rising, illuminating the sky with orange flames.
+- Keywords: dark, natural, colored, high angle photo, panorama view, centered composition, textured, gradient, sunset colors, analogous colors, high contrast, landscape, action, historical, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, long exposure
+
+#### Image 4
+
+<img src="https://media.amnesty.org.uk/images/IMG_0524v2.c77d409b.fill-767x438.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of activists holding banners advocating for human rights and EU withdrawal, singing in front of a historic building.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, textured, blurred, dark, monotone, bright colors, complementary colors, street, group, candid, text heavy, typography, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://media.amnesty.org.uk/images/301940.2e16d0ba.fill-767x438.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An abandoned industrial site viewed through a broken concrete frame, with decaying buildings and overgrown vegetation under soft natural light.
+- Keywords: natural, soft, moderate, framed image, rule of third, centered composition, textured, background as frame, dark, monotone, two tone, sunset colors, architectural, historical, landscape, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, partly focused subject, silhouette, negative space, high contrast
+
+#### Image 6
+
+<img src="https://media.amnesty.org.uk/images/Amplify2026_2160x2160pxWEB.origina.0515c54a.fill-767x438.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold black and yellow graphic design featuring 'AMPLIFY SUMMIT' text for Amnesty International's AGM and National Conference.
+- Keywords: bright, colored, light on subject, centered composition, corner shot, altered perspective, solid, dark, two tone, bright colors, high contrast, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://media.amnesty.org.uk/images/palantir_resource_header.max-350x350.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold, high-contrast graphic with yellow and white text on a black background stating 'NO PALANTIR IN OUR NHS'.
+- Keywords: dark, light on subject, high contrast, centered composition, vertical composition, symmetric, solid, black, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space
+
+#### Image 8
+
+<img src="https://media.amnesty.org.uk/images/Peak.width-500.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female runners celebrate at a race finish line with arms raised, surrounded by event staff and colorful flags on a sunny day.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, textured, blurred, bright colors, complementary colors, analogous colors, action, candid, group, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://media.amnesty.org.uk/images/C_4OIOvXYAEXRko-wev.max-350x350.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people holding yellow signs with human rights messages, gathered outdoors with a blurred building in the background.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright, bright colors, analogous colors, complementary colors, group, candid, street, text heavy, typography, graphic design, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://media.amnesty.org.uk/images/Group_with_AIUK_banners_for_Stunt.2e16d0ba.fill-767x438.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A choir performs in front of a historic building, holding banners advocating for human rights and EU withdrawal bill, with a conductor leading.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, group, street, candid, text heavy, typography, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -228,3 +228,88 @@ visual_term_image_urls: {}
 - Нельзя произвольно менять рас-положение частей логотипов
 - Нельзя использовать логотип или его ча-сти в качестве фоновых изображений
 - Логотипы ни в коем случае нельзя искажать
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://visit-petersburg.ru/upload/iblock/a5e/6dzec93xqko4mm6rkwaopa5l7na230vv/vved1.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit hotel lobby with a marble reception desk, green seating, and wooden walls featuring clocks and decor.
+- Keywords: bright, soft, light on subject, audience perspective, corner shot, rule of third, textured, wood, pattern, analogous colors, bright colors, two tone, interior, architectural, staged, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 2
+
+<img src="http://www.saint-petersburg.com/images/addresses/nevsky-prospekt/decorations-of-nevsky-prospekt-in-st-petersburg.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of ornate Art Nouveau stained glass windows with green decorative framing, showcasing intricate floral and geometric patterns.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, textured, pattern, dark, bright colors, complementary colors, analogous colors, architectural, historical, still-life, vintage, graphic design, illustration, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 3
+
+<img src="http://www.saint-petersburg.com/images/gatchina/visiting-gatchina/visitors-walking-towards-of-the-palace-in-gatchina.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny day view of a historic stone building with a path, green lawn, and visitors walking along the side.
+- Keywords: bright, natural, light on subject, rule of third, framed image, point of view shot, textured, solid, bright colors, analogous colors, two tone, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://visit-petersburg.ru/upload/iblock/f5f/zqyo4x8eau4efw3aghl88ejybgmp94hi/DJI_0400.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of St. Petersburg's Peter and Paul Fortress with golden spire, red-roofed buildings, and surrounding waterways under bright sunlight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, bright colors, complementary colors, analogous colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://visit-petersburg.ru/upload/iblock/94d/2x367vrj9am5y3rrgmqxpn32a4z9tdma/5T0A0699_2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Equestrian statue of Peter the Great on a granite base, with classical buildings and trees in the background under a cloudy sky.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, rule of third, textured, blurred, gradient, analogous colors, monotone, two tone, historical, architectural, landscape, photorealism, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://visit-petersburg.ru/upload/iblock/f4a/8nsv1pkovyu8cv1n8mc8nzul9obchvge/8.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dinosaur skeleton model displayed on a black table against a dark gradient background, illuminated by soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, dark, gradient, monotone, two tone, grayscale, still-life, product, interior, photorealism, incomplete art, staged, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://visit-petersburg.ru/upload/iblock/eec/6u4364o1y9lg5r4342s0yw7jel6rj7st/MFBRZH_0012_0.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior of the Fabergé Museum with signage featuring ornate eggs, set against a stone building under bright daylight.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, centered composition, textured, solid, light, bright colors, complementary colors, analogous colors, architectural, street, historical, graphic design, illustration, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 8
+
+<img src="http://www.saint-petersburg.com/images/lomonosov/grand-menshikov-palace/grand-menshikov-palace-in-oranienbaum-dominates.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy winter sunset view of a grand palace with bare trees and a clear sky, showcasing architectural beauty and serene atmosphere.
+- Keywords: natural, soft, colored, centered composition, low angle photo, vertical composition, gradient, textured, bright, sunset colors, pastel colors, analogous colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://visit-petersburg.ru/upload/iblock/76e/hg74uxyxlc1j4bfrpt1gvwue8kkb27ir/photo_5285508465697090584_w.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits at a table in a vintage-style café, framed by an arched window overlooking a grand building under a bright sky.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, background as frame, textured, pattern, pastel colors, analogous colors, bright colors, portrait, interior, staged, photorealism, vintage, illustration, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="http://www.saint-petersburg.com/images/lomonosov/peter-3rd-palace/palace-of-peter-iii-in-oranienbaum.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, well-lit historical brick mansion surrounded by green trees and a red gravel path under a blue sky.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, vertical composition, textured, solid, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, vintage, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+

@@ -82,6 +82,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/31h9ykss8g0q/6rmq1SIGWZbHQaVUzJaPRz/0aa3db6477c84b73ebf50c32f28b2148/Cashback_en-US_copy.png?w=1600&amp;q=80&amp;fm=avif" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a smartphone displaying a Klarna cashback screen against a dark purple background.
+- Keywords: studio, soft, light on subject, point of view shot, centered composition, vertical composition, solid, dark, gradient, monotone, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://owp.klarna.com/product/504x504/3293410847/Nike-Air-Max-95-Little-Kids-Shoes---Black-White-Medium-Grey-Pink-Foam.jpg?ph=true&amp;fmt=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a gray and black Nike Air Max 95 sneaker with visible air cushioning, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, grayscale, two tone, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://owp.klarna.com/product/252x252/3242655833/adidas-Samba-Jane-W-Cloud-White-Carbon-Core-Black.jpg?ph=true" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white Adidas sneaker with a velcro strap, shown in a clean studio shot against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, monotone, complementary colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://owp.klarna.com/product/252x252/3268864748/Jordan-Air-11-Retro-Low-Sneakers-White-University-Blue-Black.jpg?ph=true&amp;fmt=avif" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and bright blue sneaker photographed in studio lighting against a solid white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, two tone, bright colors, aquatic colors, product, still-life, fashion, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://owp.klarna.com/product/504x504/3215595492/adidas-Samba-OG-W-Silver-Metallic-Cloud-White.jpg?ph=true&amp;fmt=avif" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver and white Adidas sneaker with three stripes, shown in a studio product shot against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, two tone, monotone, bright colors, product, fashion, still-life, photorealism, graphic design, vintage, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://owp.klarna.com/product/252x252/3238693922/Apple-AirPods-4-with-Active-Noise-Cancellation-White.jpg?ph=true&amp;fmt=avif" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of white wireless earbuds with a clean, solid background and minimalistic design.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, negative space, high contrast
+
+#### Image 7
+
+<img src="https://owp.klarna.com/product/252x252/3205883397/adidas-Samba-OG-Shoes-Gold-Metallic-Core-White.jpg?ph=true&amp;fmt=avif" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gold and white Adidas sneaker with three stripes, photographed in studio lighting against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, bright colors, analogous colors, product, fashion, still-life, photorealism, graphic design, vintage, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://owp.klarna.com/product/252x252/3212560751/Nike-Air-Foamposite-Pro-Red-October-.jpg?ph=true&amp;fmt=avif" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glossy red Nike basketball shoe displayed against a plain white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, low angle photo, solid, transparent, monotone, bright colors, analogous colors, product, fashion, still-life, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, high saturation, high contrast
+
+#### Image 9
+
+<img src="https://owp.klarna.com/product/252x252/3260736632/Nike-Vomero-Plus-Road-Running-Shoe-Pearl-Pink-Summit-White-Pink-Glow.jpg?ph=true&amp;fmt=avif" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright pink Nike running shoe with black laces and ZoomX branding, photographed in studio lighting against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, two tone, complementary colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/4pxjo1vaz7xk/7Mmjgdxl4b572Ej39RTzSX/fe5d6c67c673c54e559326af8470a2ef/_US__Wikipink_Service_Late_fees_updated_.png?w=1696&amp;h=1200&amp;q=90" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy graphic table comparing late payment penalties for various services, with highlighted rows for emphasis.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, two tone, bright colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

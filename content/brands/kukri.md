@@ -249,6 +249,91 @@ visual_term_image_urls: {}
 
 - When writing copy for Kukri, the brand is always referred to as Kukri Sports, in the first instance, and therea°er as Kukri.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.kukrisports.com/ca/wp-content/uploads/sites/9/2026/03/Untitled-design-73-3-768x725.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female rugby player in a UBC Thunderbirds jersey holds a ball on a grass field, captured in natural light with a blurred background.
+- Keywords: natural, light on subject, moderate, centered composition, vertical composition, audience perspective, blurred, dark, textured, bright colors, complementary colors, analogous colors, action, portrait, candid, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.kukrisports.com/hk/wp-content/uploads/sites/17/2026/04/Untitled-design-2026-04-23T103330.641.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two male athletes in sports jerseys stand on a grass field, smiling, with a blurred outdoor background and graphic pink lines overlaying the image.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, vertical composition, blurred, textured, light, bright colors, complementary colors, two tone, candid, portrait, group, photorealism, graphic design, text heavy, fully focused subject, mid shot, shallow depth of field, asymmetry, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.kukrisports.com/ie/wp-content/uploads/sites/13/2026/03/Untitled-design-44.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male athlete in a black and green uniform plays field hockey on a blue court, holding a stick in a ready stance.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, altered perspective, blurred, solid, bright, bright colors, complementary colors, two tone, action, portrait, staged, photorealism, graphic design, wave pattern, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, motion capture
+
+#### Image 4
+
+<img src="https://www.kukrisports.com/ca/wp-content/uploads/sites/9/2026/05/Loughborough-Shop-Image.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group photo of Loughborough University sports team in purple uniforms, displayed on an online merchandise store page.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, audience perspective, textured, blurred, solid, two tone, complementary colors, bright colors, group, product, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.kukrisports.com/ae/wp-content/uploads/sites/11/2025/08/Untitled-design-35-768x725.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female netball player in a white and black uniform holds a ball during a game, with blurred teammates in the background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, blurred, solid, dark, bright colors, complementary colors, two tone, action, portrait, candid, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.kukrisports.com/hk/wp-content/uploads/sites/17/2026/04/Untitled-design-2026-04-28T090700.772.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two badminton players in action during the 19th Asian Games in Hangzhou, captured mid-play with audience in the background.
+- Keywords: bright, light on subject, hard, rule of third, low angle photo, audience perspective, blurred, transparent, textured, bright colors, complementary colors, two tone, action, candid, sports, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, motion capture, asymmetry
+
+#### Image 7
+
+<img src="https://www.kukrisports.com/ae/wp-content/uploads/sites/11/2026/04/Untitled-design-67.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female sprinter in mid-stride during a track event, wearing a white top and red shorts, with a blurred crowd in the background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.kukrisports.com/hk/wp-content/uploads/sites/17/2026/04/Untitled-design-67.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of female field hockey players in red and gray uniforms celebrate together on a green field during a game.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, low angle photo, blurred, solid, dark, bright colors, analogous colors, two tone, action, group, candid, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 9
+
+<img src="https://www.kukrisports.com/ca/wp-content/uploads/sites/9/2025/06/Kukri_Product_Lifecycle_Infographic-1920x2715.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sustainability infographic for Kukri Sportswear overlaid on a dark, mossy forest background with circular flow diagram.
+- Keywords: dark, natural, soft, centered composition, vertical composition, high angle photo, textured, blurred, monotone, two tone, landscape, botanical, staged, graphic design, typography, text heavy, shallow depth of field, partly focused subject, blurred background, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.kukrisports.com/uk/wp-content/uploads/sites/3/2024/03/Kukri_Sustainable-Campaign_DURABLE-2-1080x1080-1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy graphic overlay on a blurred natural landscape background promoting sustainable, durable sportswear.
+- Keywords: natural, soft, moderate, centered composition, vertical composition, framed image, textured, blurred, transparent, monotone, grayscale, two tone, landscape, product, staged, text heavy, graphic design, typography, shallow depth of field, partly focused subject, blurred background, negative space, low saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

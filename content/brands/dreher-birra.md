@@ -197,3 +197,88 @@ visual_term_image_urls: {}
 - Il pantalone è di modello americano con pettorina. Sulla pettorina è applicata una tasca. Un'altra tasca con aletta di chiusura è applicata sulla gamba destra. Rinforzi in finta pelle sono applicati alle cosce. La parte posteriore della vita è elastica. I bottoni delle tasche e delle bretelle sono a pressione.
 - La divisa è completata da una camicia in flanella rasata di colore rosso, aperta davanti, con asole e bottoni. Il collo è del tipo con bottoni sulle punte.
 - La divisa estiva è costituita da pantaloni in gabardine di cotone, di fattura analoga a quelli invernali, ma senza pettorina, e da una camicia, di terital/cotone anch'essa di foggia uguale a quella invernale.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2019/11/Henry_mob-300x160.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands between two trophies in front of Wembley Stadium, with UEFA EURO 2020 displayed on the screen.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, rule of third, textured, solid, dark, monotone, two tone, low saturation, staged, architectural, portrait, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2022/06/visore_sala_stampa_mbl-300x160.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Top-down illustration of a press room with hands, office tools, and documents around central text 'SALA STAMPA'.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, gradient, solid, light, bright colors, analogous colors, two tone, still-life, staged, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, artificial shadow, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2018/08/HNK_00_24__1_-300x160.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People in black suits walk away on a racetrack, viewed from behind, with a blurred crowd and fencing in the background.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, background as frame, monotone, two tone, dark, candid, street, group, photorealism, staged, live stage, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2025/02/heineken-italia_1600x1020-300x191.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a modern building with a prominent green Heineken sign and red star against a cloudy sky.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, gradient, textured, blurred, bright colors, complementary colors, analogous colors, architectural, landscape, sky, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2025/10/CS_best_employers-1600x1020-1-300x191.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rooftop scene with a large Heineken sign and people socializing, set against a city backdrop under natural daylight.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, framed image, textured, wood, blurred, bright colors, complementary colors, analogous colors, candid, group, architectural, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2021/10/heineken-la-classifica-dell-inaspettato-visore-dsk-300x79.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a tuxedo sits at a bar, holding a green bottle, with blurred background figures and dim, atmospheric lighting.
+- Keywords: dark, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, pattern, monotone, two tone, candid, portrait, still-life, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2024/06/20240606_114409_hp-1-300x113.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panel discussion in a formal indoor setting with classical sculptures, flags, and a presentation screen, viewed from the audience.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, solid, background as frame, analogous colors, bright colors, two tone, group, candid, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2021/06/HNK_ITA_-_The_Spoon_-_Totti_e_Seedorf_header_desktop-300x80.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men smiling in front of a bar with green beer bottles and wooden shelves in the background.
+- Keywords: light on subject, soft, moderate, centered composition, rule of third, audience perspective, wood, textured, dark, monotone, two tone, portrait, candid, group, photorealism, staged, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2023/08/ComunNuovo_dsk-1024x301.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grassy hill with white text reading 'BIRRIFICIO DI COMUN NUONO BERGAMO' and a red star, set against a hedge background.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, green, bright colors, two tone, analogous colors, landscape, botanical, staged, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://heinekenitalia.it/wp-content/uploads/2026/03/CS-tutto-gusto-zero-alcol-1600x1600-1-1024x1024.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Heineken 0.0 advertisement with bold white text over a dark, blurred green-lit background, emphasizing zero alcohol with full taste.
+- Keywords: dark, colored, soft, centered composition, audience perspective, vertical composition, blurred, textured, two tone, analogous colors, product, still-life, staged, typography, text heavy, graphic design, bokeh effect, shallow depth of field, unfocused subject, high contrast, negative space, asymmetry
+

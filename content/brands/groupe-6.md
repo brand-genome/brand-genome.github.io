@@ -252,3 +252,88 @@ visual_term_image_urls: {}
 - 55 mm
 - logo 35 mm tampon format maxi = 55 x 25 mm
 - Helvetica Neue LT 45 Light 7,5 pt / interlignage 8 pt approche 3
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://groupe-6.com/wp-content/uploads/2017/02/20240622-maisonblanche-anne-claudebarbier-hd3-scaled.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern urban staircase leading underground, framed by a striking blue geometric canopy and flanked by escalators, under a twilight sky.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, textured, pattern, gradient, aquatic colors, two tone, complementary colors, architectural, street, interior, photorealism, wave pattern, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://groupe-6.com/wp-content/uploads/2025/06/u-marseille-depot-bus-mob-stp-2024-01-finale-2400x1325.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day at a modern architectural complex with people walking and a bus nearby, under a clear blue sky.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, gradient, bright colors, analogous colors, autumnal colors, architectural, street, candid, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://groupe-6.com/wp-content/uploads/2025/07/spu-montiviliers-ch-24-gqx-pietonne-1200x686.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, photorealistic rendering of a modern building with a central pathway, trees, and people under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, gradient, bright colors, analogous colors, two tone, architectural, candid, landscape, photorealism, illustration, staged, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://groupe-6.com/wp-content/uploads/2022/07/gqy-01-b-1200x800.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern architectural complex in a dense urban area under a bright, partly cloudy sky.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, pattern, bright colors, analogous colors, autumnal colors, architectural, landscape, interior, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 5
+
+<img src="https://groupe-6.com/wp-content/uploads/2017/02/05-caveirac-ssr-16-mraffard-021-circul-2-600x480.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern hospital corridor with medical staff in motion, glass partitions, and directional signage.
+- Keywords: bright, natural, soft, centered composition, audience perspective, framed image, transparent, blurred, solid, monotone, two tone, bright colors, architectural, interior, candid, typography, text heavy, photorealism, motion blur, partly focused subject, multiple focal points, long exposure, motion capture, vanishing point
+
+#### Image 6
+
+<img src="https://groupe-6.com/wp-content/uploads/2019/12/ter-strasbourg-bur-creditmutuel-gmp-pers-jour-600x480.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass and wood high-rise building with greenery, surrounded by trees and people in a bright, sunny urban park setting.
+- Keywords: natural, bright, soft, low angle photo, rule of third, centered composition, blurred, gradient, textured, bright colors, analogous colors, architectural, candid, landscape, illustration, photorealism, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, negative space
+
+#### Image 7
+
+<img src="https://groupe-6.com/wp-content/uploads/2021/09/ht-st-fons-ind-symbio-23-gqf-entree-300x225.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern glass and concrete building with 'SYMBIO' signage, people entering, clear blue sky, urban architectural design.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, centered composition, solid, transparent, monotone, two tone, bright colors, architectural, interior, candid, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://groupe-6.com/wp-content/uploads/2025/06/parking-nice-4-809x1200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern glass building with greenery, people walking near entrance under bright daylight.
+- Keywords: bright, natural, light on subject, vertical composition, centered composition, framed image, solid, transparent, monotone, bright colors, analogous colors, architectural, street, interior, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://groupe-6.com/wp-content/uploads/2017/02/ht-lab-marseille-cnrs-15-23-pignon-600x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern white architectural structure under a clear blue sky, featuring clean lines and minimalistic design.
+- Keywords: bright, natural, hard, centered composition, panorama view, horizontal composition, solid, gradient, monotone, two tone, grayscale, architectural, landscape, still-life, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, negative space, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://groupe-6.com/wp-content/uploads/2017/02/ed-grenoble-green-er-univ-15-lboegly-10-avenue-zoom-ok-1727x2400.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern building with colorful glass panels and a pedestrian walking by on a sunny day.
+- Keywords: natural, bright, light on subject, vertical composition, rule of third, low angle photo, transparent, textured, pattern, bright colors, analogous colors, complementary colors, architectural, street, candid, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, negative space
+

@@ -204,6 +204,91 @@ visual_term_image_urls: {}
 - The relative proportions of the compass rose and text (MSC Cruises) parts of the logo are fixed.Their relative proportions cannot be changed in any circumstances.
 - Whenever using the logo, it should be surrounded with clear space to ensure its visibility and impact. No graphic elements of any kind should invade this zone. To work out the clearspace take the height of the “C” in CRUISES from the logo text and measure twice from the main base of the text.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.datocms-assets.com/55385/1633462924-front-cover-684x454px3.png?auto=format&amp;w=380" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of a red-and-white lighthouse with a cruise ship docked nearby in turquoise waters under a clear blue sky.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, vertical composition, gradient, textured, bright colors, aquatic colors, complementary colors, landscape, architectural, staged, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast
+
+#### Image 2
+
+<img src="http://msccruisesuae.com/wp-content/uploads/2022/01/cruise-experience-aurea.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman receives a relaxing back massage in a serene spa setting, with soft lighting and a calm atmosphere.
+- Keywords: soft, natural, light on subject, centered composition, high angle photo, vertical composition, blurred, solid, dark, analogous colors, warm colors, soft colors, portrait, candid, beauty, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="http://msccruisesuae.com/wp-content/uploads/2021/06/special-occasions-wedding-3.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pregnant woman in a polka-dot dress holds a champagne glass, with white flowers in the foreground.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, high angle photo, pattern, textured, blurred, pastel colors, analogous colors, two tone, candid, portrait, bridal, photorealism, vintage, incomplete art, close up shot, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="http://msccruisesuae.com/wp-content/uploads/2023/01/romantic-escape_news.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit and a woman in a red dress share an intimate moment on a deck at sunset, overlooking the ocean.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, gradient, dark, sunset colors, complementary colors, bright colors, portrait, fashion, staged, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="http://msccruisesuae.com/wp-content/uploads/2021/06/restaurant-international-dining.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of stir-fried noodles with shrimp, peppers, and chopsticks in a wok, highlighting vibrant colors and textures.
+- Keywords: light on subject, soft, moderate, high angle photo, centered composition, point of view shot, solid, dark, textured, bright colors, analogous colors, complementary colors, still-life, product, staged, photorealism, close up shot, shallow depth of field, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 6
+
+<img src="https://www.datocms-assets.com/55385/1634307481-hero-contact-us.png?auto=format&amp;w=760" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with short blonde hair and glasses in professional attire, engaged in conversation with someone off-camera.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, vertical composition, blurred, gradient, light, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="http://msccruisesuae.com/wp-content/uploads/2022/04/howtobook.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling couple sits on a white sofa, using a tablet together, with a bright, blurred cityscape visible through the window behind them.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, transparent, bright colors, analogous colors, pastel colors, portrait, staged, interior, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="http://msccruisesuae.com/wp-content/uploads/2022/12/japan_big.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant landscape featuring a traditional Japanese castle, cherry blossoms, autumn trees, and Mount Fuji in the background under a clear blue sky.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, framed image, blurred, textured, bright colors, autumnal colors, complementary colors, landscape, architectural, botanical, photorealism, illustration, staged, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.datocms-assets.com/55385/1780584764-msc_world-asia_169_kv-dragon_0529-1.png?auto=format&amp;w=760" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing blue dragon swirls above a cruise ship at night, set against a starry sky and dark ocean.
+- Keywords: colored, dark, light on subject, centered composition, high angle photo, altered perspective, gradient, blurred, aquatic colors, monotone, complementary colors, abstract, staged, architectural, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="http://msccruisesuae.com/wp-content/uploads/2021/06/sport-tournaments-msc-cruises-kids.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in mid-air performs a dynamic basketball dunk in a modern indoor court with large glass windows overlooking the sea.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, transparent, background as frame, bright colors, complementary colors, analogous colors, action, staged, sports, photorealism, illustration, incomplete art, fully focused subject, wide angle shot, isolated focal point, motion capture, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -254,3 +254,88 @@ visual_term_image_urls: {}
 ##### Ads
 
 - The logo design allows for brand versatility in all forms of communication. The slogan can be separated from the logo to emphasize the message or the goal of the advertising material.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/116/600/585/original/1716875_02.jpg.jpeg?action=crop&amp;width=500" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up side view of a pink and white Nike sneaker with a red swoosh, set against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, close up shot, solid, light, transparent, pastel colors, bright colors, complementary colors, product, fashion, still-life, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 2
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/116/639/871/original/1716943_02.jpg.jpeg?action=crop&amp;width=500" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a glossy red Nike basketball shoe with a solid white background.
+- Keywords: bright, studio, light on subject, close up shot, vertical composition, centered composition, solid, transparent, monotone, bright colors, analogous colors, product, fashion, still-life, photorealism, graphic design, wave pattern, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/116/530/893/original/1758281_01.jpg.jpeg?action=crop&amp;width=500" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and red high-top sneaker with orange flame accents, photographed in studio lighting against a solid white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright colors, complementary colors, two tone, product, fashion, still-life, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/116/916/846/original/1749301_02.jpg.jpeg?action=crop&amp;width=500" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a black Nike sneaker with yellow and red Swoosh logos, featuring a velcro strap and glossy finish.
+- Keywords: studio, bright, light on subject, close up shot, centered composition, vertical composition, solid, dark, transparent, monotone, two tone, sunset colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_pictures/images/107/448/758/original/IB2258_001.png.png?action=crop&amp;width=500" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a Nike Dunk Low sneaker in muted gray and beige tones with a textured upper and clean white midsole.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, pastel colors, product, fashion, still-life, photorealism, graphic design, vintage, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_pictures/images/117/041/514/original/1710333_00.png.png?action=crop&amp;width=500" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant purple and turquoise Nike basketball shoe with white sole, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, complementary colors, aquatic colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_pictures/images/115/797/691/original/1747433_00.png.png?action=crop&amp;width=240" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A two-tone Gucci automatic watch with a star-patterned dial and textured bracelet, photographed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, monotone, bright colors, product, still-life, fashion, photorealism, graphic design, typography, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_pictures/images/111/614/019/original/1647208_00.png.png?action=crop&amp;width=240" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white, fluffy bunny-costumed character with large eyes and metallic wings, standing against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, bright colors, pastel colors, product, still-life, staged, cartoon, graphic design, illustration, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/116/978/695/original/1758597_02.jpg.jpeg?action=crop&amp;width=500" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a white Adidas Adizero Adios Pro Evo 3 running shoe with black dotted stripes and text details.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, close up shot, solid, transparent, light, monotone, two tone, grayscale, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://image.goat.com/transform/v1/attachments/product_template_pictures/images/101/372/006/original/1436397_00.png.png?action=crop&amp;width=360" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Nike backpack with silver accents and reflective stripes, photographed against a plain background in studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+

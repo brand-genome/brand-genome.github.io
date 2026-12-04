@@ -188,3 +188,88 @@ visual_term_image_urls: {}
 
 - Meetingräume & Eventspace Ihr seid ein 3-Personen-Team und wollt euer eigenes Büro im Space haben? Das Office 3er bietet euch ca. 23qm möblierte Fläche. volle Gestaltbarkeit und gesicherten Zugang zum Büro. Auf Wunsch können folgende Leitungen und zusätzliche Ausstattung hinzugebucht werden. Ihr habt einen besonderen Wunsch für euer Event oder Meeting. Sprecht uns einfach an. • Getränke & Snacks • individuelles Catering • Workshopmaterial Raum: Raum: Eventspace: Maui Green land Ocean Dein Raum für kreative Ideal geeignet für deine Bring your Message across! Ideen und Meetings der professionellen Meetings, Veranstalte deinen Event besonderen Art. Zwischen Pitches und Workshops. mit bis zu 60 Gästen bei Couch und Palme lassen Bringe deine Ideen mit den uns im Space. Auf Wunsch sich eben die besten richtigen Leuten in die auch mit individuellem Gedanken finden. richtige Richtung. Catering. 18€J Kontakt Nicht lange blättern! Schreib uns, ruf durch oder komm doch direkt mal bei uns im Space vorbei. Oder buche deine Tour bei uns auf unserer Website. Basislager Coworking GmbH +49 381 365 155 Richard-Wagner-Straße 1a info@basislager-rostock.de 18055 Rostock www.basislager-rostock.de instagram/facebook : Basislager.Rostock
 - Meetingräume & Eventspace Ihr seid ein 3-Personen-Team und wollt euer eigenes Büro im Space haben? Das Office 3er bietet euch ca. 23qm möblierte Fläche, volle Gestaltbarkeit und gesicherten Zugang zum Büro. Auf Wunsch können folgende Leitungen und zusätzliche Ausstattung hinzugebucht werden. Ihr habt einen besonderen Wunsch für euer Event oder Meeting. Sprecht uns einfach an. • Getränke & Snacks • individuelles Catering • Workshopmaterial Raum: Raum: Eventspace: Maui Green land Ocean Dein Raum für kreative Ideal geeignet für deine Bring your Message across! Ideen und Meetings der professionellen Meetings, Veranstalte deinen Event besonderen Art. Zwischen Pitches und Workshops. mit bis zu 60 Gästen bei Couch und Palme lassen Bringe deine Ideen mit den uns im Space. Auf Wunsch sich eben die besten richtigen Leuten in die auch mit individuellem Gedanken finden. richtige Richtung. Catering. Kontakt Nicht lange blättern! Schreib uns, ruf durch oder komm doch direkt mal bei uns im Space vorbei. Oder buche deine Tour bei uns auf unserer Website. Basislager Coworking GmbH +49 381 365 155 Richard-Wagner-Straße 1a info@basislager-rostock.de 18055 Rostock www.basislager-rostock.de instagram/facebook : Basislager.Rostock
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.basislager.co/storage/app/resized/529/a14/9da/IMG_5846_resized_529a149da324ae30e8622a7317372ee0702eb37a.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person with tattoos and glasses stands in a bright, modern interior, wearing a black shirt and orange beanie, with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, transparent, light, monotone, two tone, bright colors, portrait, interior, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://www.basislager.co/storage/app/resized/3a9/a80/667/IMG_5886-2_resized_3a9a80667aa7a1c0b8cec5303feec150ca3bb2a6.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with tattoos in a light blue top stands in a bright, modern office space with blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, light, transparent, pastel colors, bright colors, analogous colors, portrait, candid, fashion, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.basislager.co/storage/app/resized/287/759/5bc/IMG_3352_resized_2877595bc067c0e011e553ad6a4db302e8d778a1.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people posing together in a modern indoor setting, wearing colorful outfits with a plant and neutral wall in the background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, bright colors, pastel colors, analogous colors, group, portrait, fashion, photorealism, staged, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.basislager.co/storage/app/media/Bilder/Startseite/basislager%20coworking%20space%20leipzig%20arbeiten%20remote%20cowork.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern office space with employees working at desks, using computers, with natural light and partitioned workstations.
+- Keywords: natural, bright, soft, audience perspective, rule of third, centered composition, blurred, textured, light, monotone, grayscale, two tone, candid, interior, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, multiple focal points, low saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.basislager.co/storage/app/resized/712/b53/ce3/carlotta-3_resized_712b53ce38b98aa9d801d446b3f79fbff50fa4fb.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern office space with people working on laptops, featuring white walls, wooden furniture, and large windows with blue curtains.
+- Keywords: natural, bright, soft, audience perspective, centered composition, rule of third, solid, light, textured, monotone, pastel colors, analogous colors, interior, candid, architectural, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://www.basislager.co/storage/app/resized/5cd/8ce/79b/IMG_3407_resized_5cd8ce79b0e0d5272c4d64e104467023eef8dae6.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people posing together in a modern office space with large windows and wooden furniture.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, transparent, wood, textured, monotone, bright colors, analogous colors, group, portrait, interior, photorealism, staged, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.basislager.co/storage/app/resized/0a3/a95/eeb/IMG_1953_resized_0a3a95eebc57aa746d1b526ba89e72748d59adae.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a Yamaha audio mixer on a desk with blurred speakers in the background, showcasing a music production setup.
+- Keywords: soft, natural, light on subject, low angle photo, corner shot, framed image, blurred, solid, light, monotone, grayscale, two tone, still-life, product, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, low saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.basislager.co/storage/app/resized/487/766/901/9-Event-Space-Dein-Event_resized_487766901e37fadf4be66e045814cad5adf035c3.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern, minimalist interior space with white tables, wooden benches, and plants, illuminated by natural light and industrial ceiling fixtures.
+- Keywords: natural, soft, moderate, centered composition, vertical composition, audience perspective, solid, light, textured, monotone, two tone, pastel colors, interior, architectural, staged, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, low saturation
+
+#### Image 9
+
+<img src="https://www.basislager.co/storage/app/resized/21f/097/5a8/8-Event-Space-Dein-Meeting_resized_21f0975a8764a7eec59bd59860aaf01d37ac2bb3.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist office meeting room with a long table, black chairs, potted plants, and a wooden door, captured in soft natural light.
+- Keywords: natural, soft, moderate, centered composition, audience perspective, vertical composition, solid, light, textured, monotone, two tone, grayscale, interior, architectural, still-life, photorealism, incomplete art, graphic design, fully focused subject, wide angle shot, multiple focal points, low saturation, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.basislager.co/storage/app/resized/544/d27/bf7/IMG_1337_resized_544d27bf73f18169fe97cadf7e54965ba8448751.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gathered around a table in a bright, modern space, engaged in conversation with coffee and food.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, light, monotone, analogous colors, low saturation, candid, group, interior, photorealism, vintage, incomplete art, multiple focal points, partly focused subject, shallow depth of field, asymmetry, negative space
+

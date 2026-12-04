@@ -406,6 +406,91 @@ visual_term_image_urls: {}
 - Dalhousie's social media channels are held to a high level of integrity. Content should be written in Dalhousie's voice and tone: honest and authentic. Posts should also follow Web Content Accessibility Guidelines.
 - Our Social Media Guidelines highlight the policies and regulations set out for accounts created under the refreshed Dalhousie brand. New brand logos can be downloaded here.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.dal.ca/research-and-innovation/support-for-researchers/_jcr_content/root/maincontent/main/container_1221917904_1071461697/teaser_1571672464.coreimg.jpeg/1780310194052/corey-filiaggi-zebrafish-lab.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in gloves and a floral shirt works in a lab with rows of transparent tanks, reaching upward in a brightly lit environment.
+- Keywords: bright, light on subject, natural, low angle photo, vertical composition, centered composition, transparent, blurred, bright colors, autumnal colors, analogous colors, candid, portrait, interior, photorealism, incomplete art, textured, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 2
+
+<img src="https://www.dal.ca/about/leadership-governance/academic-integrity/_jcr_content/root/maincontent/main/container_1276046115/teaser.coreimg.jpeg/1709141546042/convocation-high-five-tiger.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduate in cap and gown high-fives a tiger mascot wearing a graduation cap, holding a Dalhousie University diploma, outdoors on a sunny day.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, portrait, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.dal.ca/admissions/how-to-apply/undergraduate-admissions/_jcr_content/root/maincontent/main/container/list.coreimg.jpeg/content/www/en/admissions/how-to-apply/undergraduate-admissions/ib-applicants/_jcr_content/_cq_featuredimage/1771524588693/dalhousie-students-wickwire-field.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three young adults sitting outdoors, smiling and conversing near a sports field with blurred background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.dal.ca/study/faculties/_jcr_content/root/maincontent/main/container_copy_15908_1017502412/teaser_308711180_cop.coreimg.jpeg/1724676765973/computer-science-alumni.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern glass and metal building facade with 'Goldberg Computer Science Building' signage, reflecting trees and sky.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, transparent, textured, blurred, monotone, two tone, grayscale, architectural, interior, still-life, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://www.dal.ca/information-faculty-staff/_jcr_content/root/maincontent/main/container_393870657_/container/teaser.coreimg.jpeg/1709227678999/teaching-moment.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women collaborate at a table in a classroom, reviewing documents with a laptop and map in the background.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, solid, light, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.dal.ca/study/plan-your-degree/exams-grades-transcripts/_jcr_content/root/maincontent/main/container_1255804495/teaser.coreimg.jpeg/1771262263680/computer-science-giving.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a hoodie studies at a table with a laptop, books, and headphones, in a cozy living room setting.
+- Keywords: natural, soft, light on subject, high angle photo, corner shot, rule of third, blurred, textured, wood, pastel colors, analogous colors, bright colors, candid, interior, portrait, photorealism, staged, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.dal.ca/admissions/open-house-and-tours/_jcr_content/root/maincontent/main/container_1221917904/teaser_1571672464.coreimg.jpeg/1727888688137/students-cheering-dalhousie-orientation.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people celebrate outdoors on a grassy lawn, with a brick building in the background, wearing casual clothes and wristbands.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.dal.ca/research-and-innovation/support-for-researchers/external-funding/_jcr_content/root/maincontent/main/container_copy_copy/teaser.coreimg.jpeg/1732292064785/person-on-laptop.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses works on a laptop from a high-angle view, with a blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, point of view shot, blurred, textured, dark, monotone, analogous colors, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.dal.ca/life-at-dal/off-campus-living/renting/_jcr_content/root/maincontent/main/container_copy_1452228796/titledcontainer/container/list.coreimg.jpeg/content/www/en/life-at-dal/off-campus-living/renting/steps-to-renting/_jcr_content/_cq_featuredimage/1768587256029/apartment-stairwell.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a wooden staircase with dark railings and carpeted steps, leading down to a hardwood floor and beige walls.
+- Keywords: natural, moderate, light on subject, high angle photo, bird eye view, point of view shot, solid, wood, textured, monotone, analogous colors, two tone, architectural, interior, still-life, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, vanishing point, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.dal.ca/life-at-dal/new-students/new-student-orientation/_jcr_content/root/maincontent/main/container_1599157259/teaser.coreimg.jpeg/1770314026371/pep-rally-duo.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in Dalhousie University apparel celebrate on a field, holding yellow noisemakers and signs, surrounded by peers in a lively outdoor event.
+- Keywords: natural, bright, light on subject, eye level, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, two tone, candid, group, action, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

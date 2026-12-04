@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 - [https://www.lrt.lt/pl/wiadomosci](https://www.lrt.lt/pl/wiadomosci)
 - [https://www.lrt.lt/ua/novini](https://www.lrt.lt/ua/novini)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.lrt.lt/img/2026/06/09/2411811-963654-1287x836.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a maroon blazer poses against a dark blue gradient background, lit softly in a studio setting.
+- Keywords: soft, light on subject, studio, rule of third, vertical composition, centered composition, solid, gradient, dark, complementary colors, two tone, autumnal colors, portrait, staged, fashion, photorealism, graphic design, asymmetry, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.lrt.lt/img/2026/06/11/2413736-287605-756x425.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands in front of a wall with colorful posters, overlaid with bold white text promoting 'KLASIKĄ IŠ VISOS LIETUVOS'.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, solid, bright colors, two tone, complementary colors, portrait, staged, interior, typography, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.lrt.lt/img/2025/10/11/2209987-655848-393x221.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with glasses smiles in a formal setting, with blurred figures in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, light, monotone, analogous colors, bright colors, portrait, candid, group, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.lrt.lt/img/2026/06/11/2413155-431228-756x425.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Toma Vičiūnė in a circular frame against a colorful gradient background with text overlays for a podcast promotion.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, framed image, gradient, blurred, solid, bright colors, complementary colors, analogous colors, portrait, staged, professional, graphic design, typography, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.lrt.lt/img/2026/06/10/2412743-30155-1287x836.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a woman with dark hair, wearing a navy blazer, against a dark gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.lrt.lt/img/2026/06/11/2413494-89807-756x425.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior of a grand cathedral with ornate ceiling, columns, and natural light, overlaid with bold white text.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, vertical composition, textured, pattern, dark, monotone, analogous colors, autumnal colors, architectural, interior, historical, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.lrt.lt/img/2026/06/10/2412433-607991-1287x836.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red tractor with a crane loads tree branches onto a trailer under a bright blue sky with scattered clouds.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, textured, blurred, bright colors, analogous colors, complementary colors, action, landscape, amateur, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.lrt.lt/img/2026/06/11/2413641-765597-1287x836.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer ball caught in the net of a goal, viewed from a low angle with a dark, blurred stadium background.
+- Keywords: dark, light on subject, soft, low angle photo, framed image, corner shot, blurred, textured, monotone, two tone, grayscale, action, still-life, staged, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.lrt.lt/images/projektai/games/crossword.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid of nine rounded squares in green and blue arranged in a circle, with a soft gradient background.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, gradient, light, bright colors, complementary colors, two tone, abstract, still-life, product, illustration, graphic design, cartoon, fully focused subject, close up shot, isolated focal point, symmetric, high saturation, artificial shadow
+
+#### Image 10
+
+<img src="https://www.lrt.lt/img/2025/10/14/2212339-821611-393x221.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a dark coat and tie stands outdoors, captured in a close-up portrait with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, dark, textured, monotone, two tone, portrait, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

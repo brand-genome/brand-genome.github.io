@@ -214,3 +214,88 @@ visual_term_image_urls: {}
 - A clear space is defined to maintained the signature s integrity If the minimum clear space is not applied, the signature s impact will be compromised
 - Do not allow any graphic elements, such as copy, photography or background patterns, to clutter up the clear space X Clear Space
 - The clear space is determined by the height of the C & the leading space between the two Cs Do not let other graphics or text violate this space X X CMO COUNCIL' ' ' X X
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cmocouncil.org/data/images/b/b/d/bbd458068a5106d174f805d5aae9767f.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a smiling older man in a casual setting with a wooden background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, textured, wood, blurred, grayscale, monotone, portrait, candid, amateur, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.cmocouncil.org/data/images/4/c/0/4c089a9a87e025ef2229533bae1548fd.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a smiling man in a suit, centered against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, grayscale, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.cmocouncil.org/img/executive-team/Kevin_Headshot_CMOC.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man with a beard, wearing a maroon shirt against a light gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, monotone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.cmocouncil.org/img/why-join-world-map.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A world map infographic showing regional percentages with red circles and labels, emphasizing North America's dominance.
+- Keywords: bright, light on subject, natural, bird eye view, centered composition, panorama view, solid, transparent, light, two tone, grayscale, monotone, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.cmocouncil.org/img/subscription-08.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a smartphone displaying a news article, with a blurred background and clear focus on the screen content.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, light, two tone, bright colors, analogous colors, candid, product, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.cmocouncil.org/data/images/5/3/d/53dafe75dbd672db2c54bac7ab393733.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a smiling man in a suit, shot against a plain white background with studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, portrait, staged, professional, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.cmocouncil.org/data/images/2/a/6/2a60559ce03a363ba29771a18e9153f3.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop merging with an open book against a vibrant gradient background, promoting access to 160-plus reports by CMO Council.
+- Keywords: dark, colored, light on subject, altered perspective, centered composition, corner shot, gradient, blurred, bright colors, galaxy colors, complementary colors, product, abstract, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.cmocouncil.org/data/images/2/d/4/2d441aba137bde1e7fc73467551dba0d.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow graphic illustration promoting a video series on future-proof customer engagement with Douglas Zarkin.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, solid, light, bright colors, two tone, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.cmocouncil.org/data/images/0/2/1/021ad2723113d4d96a12ad5ce614db24.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold black text '[a]list' on a plain white background, centered and typographically styled.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, solid, transparent, light, monotone, grayscale, two tone, abstract, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.cmocouncil.org/img/nav/executive-appointments.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands holding glasses over a laptop keyboard, with a blurred background and soft natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, corner shot, blurred, solid, light, analogous colors, pastel colors, two tone, candid, still-life, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+

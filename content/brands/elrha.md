@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.elrha.org/assets/6717cb06ce07add984aae0df/69bbc1fd3d0ff9397df3e82a_DSC07357.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of diverse people waving on stage at the elrha Humanitarian Innovation Forum, Day 3, with vibrant pink and blue backdrops.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, low angle photo, solid, textured, wood, bright colors, complementary colors, analogous colors, group, staged, live stage, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://jobs.elrha.org/jobs/custom/Elrha_01/resources/images/custom/jobAlerts.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children joyfully running on a sandy playground with colorful equipment under bright daylight.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, textured, solid, light, bright colors, complementary colors, analogous colors, candid, group, action, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, motion capture
+
+#### Image 3
+
+<img src="https://www.elrha.org/assets/6717cb06ce07add984aae0df/69ccdc4cb11562c44aec7b18_Zoom%20call_Unsplash.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Top-down view of a person using a laptop for video call, with notebooks, a cup of tea, and a wooden desk.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, centered composition, textured, wood, solid, bright colors, analogous colors, two tone, still-life, staged, interior, photorealism, graphic design, illustration, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.elrha.org/assets/6717cb06ce07add984aae0df/69e62a605fcf6cc88d9dc5a0_pexels-yunustug-30723398%20(2).jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden sieve rests on a pile of golden grains under natural sunlight, casting a distinct shadow.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, rule of third, textured, solid, light, monotone, analogous colors, autumnal colors, still-life, candid, amateur, photorealism, vintage, incomplete art, fully focused subject, close up shot, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.elrha.org/assets/6717cb06ce07add984aae0df/67d4700bc01975b57a0dc1dc_Humanitarian%20Innovation%20forum%20banner.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant pink graphic design poster for the Humanitarian Innovation Forum 2025 in Nairobi, Kenya, featuring bold white text and a patterned background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, pattern, textured, solid, monotone, bright colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.elrha.org/assets/6717cb06ce07add984aae0df/69cb7aa6649e00f3d621af1b_C0059%20-%20frame%202.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a tablet with a red case displaying a fetal illustration, set against a blurred earthy background.
+- Keywords: natural, moderate, light on subject, point of view shot, high angle photo, corner shot, blurred, textured, solid, bright colors, complementary colors, two tone, candid, amateur, still-life, illustration, graphic design, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, low contrast
+
+#### Image 7
+
+<img src="https://www.elrha.org/assets/6717cb06ce07add984aae0df/67d4700bc01975b57a0dc1dc_Humanitarian%20Innovation%20forum%20banner-p-500.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant pink graphic design poster for the Humanitarian Innovation Forum 2025 in Nairobi, Kenya, featuring bold white text and a patterned background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, pattern, textured, solid, monotone, bright colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.elrha.org/assets/6717cb06ce07add984aae0df/69b95276cc6a690ca739c465_Boston%20College%20Photo-p-500.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baby in floral pants sits on an adult's lap, hands gently held, in a public space with a pink bag and another child nearby.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, high angle photo, textured, solid, blurred, pastel colors, bright colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, illustration, close up shot, fully focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.elrha.org/assets/6717cb06ce07add984aae0df/6866814adb953366c63e0cf2_Health_mural.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mural on a wall promotes handwashing to stop Ebola, featuring bold text and illustrations with surrounding vegetation.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, textured, solid, light, bright colors, analogous colors, complementary colors, street, amateur, historical, illustration, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.elrha.org/assets/6717cb06ce07add984aae0df/67db06e34cd04172c8c9a5d7_Research%20forum%20webinar-p-800.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy graphic design promoting a webinar on community engagement in humanitarian research, with a Venn diagram and blue-green color scheme.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, analogous colors, two tone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

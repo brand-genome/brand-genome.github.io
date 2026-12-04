@@ -330,6 +330,91 @@ visual_term_image_urls: {}
 
 - The design and copy guidelines in this document refer to digital usages as well as print. The complexities that digital creative can present, however, require some specific guidelines. As we continue to define Elavon’s digital properties, detailed usage guidelines will be included within this style guide.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.elavon.com/content/dam/elavon/en-us/globalcomps/images/shopkeeper-homepage.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an apron stands in a shop window, looking out, with clothing and ceramics visible inside.
+- Keywords: natural, soft, light on subject, framed image, rule of third, vertical composition, transparent, textured, blurred, autumnal colors, analogous colors, bright colors, portrait, interior, candid, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.elavon.com/content/dam/elavon/en-us/globalcomps/images/jordon-owen.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with blonde hair, wearing a striped shirt and beige blazer against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, two tone, pastel colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.elavon.com/content/dam/elavon/en-us/refresh/images/your-business/portrait-happy-woman-standing-doorway.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a yellow shirt and gray apron stands at a restaurant doorway holding a tablet, with a blurred interior background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, blurred, textured, background as frame, bright colors, analogous colors, complementary colors, portrait, interior, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://www.elavon.com/content/dam/elavon/en-us/refresh/images/industry/food-truck-employee-hands-out-burger.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman pays with a card at a food truck counter while a vendor hands her a bag, with a chalkboard menu visible.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, audience perspective, textured, wood, transparent, bright colors, analogous colors, autumnal colors, candid, street, amateur, photorealism, text heavy, incomplete art, mid shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.elavon.com/content/dam/elavon/en-us/globalcomps/images/homepageecomm12012025.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a pink sweater holds a tablet displaying an e-commerce shopping cart interface with a red dress in the bag.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, point of view shot, solid, light, bright colors, two tone, monotone, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.elavon.com/content/dam/elavon/global/common-images/leaders/photo-pari-sawant-400x400.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a blazer and glasses, smiling against a light solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, two tone, pastel colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.elavon.com/content/dam/elavon/en-us/globalcomps/images/small-business-owner-cleaning-windows.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white shirt stands in a red-framed shop doorway, looking upward, with interior and street reflections visible in the glass.
+- Keywords: natural, soft, light on subject, framed image, centered composition, audience perspective, transparent, textured, blurred, bright colors, analogous colors, pastel colors, candid, interior, portrait, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.elavon.com/content/dam/elavon/global/common-images/leaders/JohnKelly.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man with glasses, wearing a dark sweater over a white collared shirt, against a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.elavon.com/content/dam/elavon/global/common-images/leaders/Hemlata_Narasimhan.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a black top against a light gradient background, smiling softly at the camera.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, monotone, two tone, dark, portrait, staged, professional, photorealism, graphic design, symmetric, fully focused subject, mid shot, isolated focal point, neutral density filter, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.elavon.com/content/dam/elavon/global/common-images/leaders/Paul_Sari.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a navy suit and patterned tie, set against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, analogous colors, pastel colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

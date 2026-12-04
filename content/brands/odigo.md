@@ -294,3 +294,88 @@ visual_term_image_urls: {}
 ##### Brand Imagery
 
 - Photography March 2021 -version 2.0
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://odigo.com/wp-content/uploads/2026/02/203c87dad63b720aa41151cf9ac714561c184ced-300x245.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A riverside restaurant on a barge in Paris, with historic buildings and trees along the Seine under a bright blue sky.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, rule of third, textured, solid, aquatic colors, analogous colors, bright colors, architectural, landscape, interior, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://odigo.com/wp-content/uploads/2025/12/shutterstock_1798792015-1024x576.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue shirt and tie holds a tablet in a modern, bright office with colleagues working in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, transparent, bright colors, analogous colors, two tone, portrait, candid, interior, photorealism, staged, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://odigo.com/wp-content/uploads/2022/04/Frost_Sullivan_image-300x300.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist blue background with white text reading 'FROST & SULLIVAN' in a centered, elegant typographic layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, dark, light, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://odigo.com/wp-content/uploads/2025/12/Website-Blog-images-Banking-300x200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a classical bank building's stone facade with carved details and the word 'BANK' prominently displayed.
+- Keywords: natural, moderate, light on subject, low angle photo, vertical composition, corner shot, solid, textured, light, monotone, two tone, grayscale, architectural, historical, still-life, typography, text heavy, vintage, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://odigo.com/wp-content/uploads/2026/02/front-view-call-center-2-scaled.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals wearing headsets work at computers in a dimly lit office, focused on their tasks.
+- Keywords: soft, light on subject, moderate, rule of third, point of view shot, centered composition, blurred, dark, textured, monotone, analogous colors, two tone, portrait, candid, staged, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://odigo.com/wp-content/uploads/2026/03/2026-03-16_Website-Page-Banner-14-300x93.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling older woman with short white hair and glasses talks on a phone while sitting in a cozy, softly lit indoor space.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, centered composition, blurred, textured, light, pastel colors, bright colors, analogous colors, portrait, candid, interior, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high saturation, negative space
+
+#### Image 7
+
+<img src="https://odigo.com/wp-content/uploads/2026/03/2026-03-16_Website-Page-Banner-11-1024x318.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a car wearing earphones, holding a blue phone, with a blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, framed image, blurred, dark, background as frame, pastel colors, bright colors, complementary colors, portrait, candid, staged, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://odigo.com/wp-content/uploads/2026/03/2026-03-16_Website-Page-Banner-3-1024x317.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses sits on a couch, clapping hands while looking at a laptop in a warmly lit room.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, dark, pastel colors, sunset colors, analogous colors, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://odigo.com/wp-content/uploads/2026/03/2026-03-16_Website-Page-Banner-7-300x93.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a hard hat talks on a phone in front of solar panels, with a blurred natural background.
+- Keywords: natural, bright, light on subject, rule of third, framed image, centered composition, blurred, textured, pattern, bright colors, analogous colors, two tone, portrait, staged, landscape, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://odigo.com/wp-content/uploads/2026/03/Rectangle-1-300x236.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four professionals collaborate around a laptop in a bright, modern office with large windows and neutral tones.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, solid, light, analogous colors, pastel colors, bright colors, group, candid, staged, photorealism, graphic design, typography, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+

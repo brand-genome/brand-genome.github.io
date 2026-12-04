@@ -341,3 +341,88 @@ visual_term_image_urls: {}
 - Set, Seal & Repair includes the outdoor construction and repair products that help hold together all the parts of the homeowner's space.
 - All products for building and finishing vertical surfaces. from cladding to brick and block products. are covered in the Wall Surfaces category.
 - As part of the Oldcastle APG visual identity system, icons have been developed to showcase the new category organization. The colors and icon shapes are category specific and should not be altered. The line weight for these icons should also not be changed.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn11.bigcommerce.com/s-8stzzickir/images/stencil/500x659/products/289/3146/g%252F115%252Faeribzuamd3ufxjlxdvi__67535__39129__15554.1780545277.jpg?c=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray concrete block with two circular cutouts, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, architectural, photorealism, staged, fully focused subject, close up shot, isolated focal point, cut-out, negative space, high contrast
+
+#### Image 2
+
+<img src="https://cdn11.bigcommerce.com/s-8stzzickir/images/stencil/500x659/products/502/3078/Highland-Stone_FSW_3pc__56648.1780520431.jpg?c=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three gray concrete blocks arranged in a triangular composition against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://cdn11.bigcommerce.com/s-8stzzickir/images/stencil/320w/products/184/754/cf2e4ac06f6c9b41080ddae3810cc5283f670fa9__22033.1752158442.jpg?c=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Techniseal NextGel Porcelain Paver Jointing Sand bag, showcasing product details and features on a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, analogous colors, bright colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://cdn11.bigcommerce.com/s-8stzzickir/images/stencil/160w/products/605/2886/e32e149c226266f1749a4fd34fa425c220a720e3__28955__46069.1769193040.jpg?c=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black rectangular panel with a white pebble-like pattern, resembling a decorative screen or architectural element.
+- Keywords: bright, light on subject, soft, centered composition, framed image, vertical composition, pattern, solid, textured, monotone, grayscale, two tone, abstract, product, still-life, graphic design, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://cdn11.bigcommerce.com/s-8stzzickir/images/stencil/500x659/products/578/2325/kzknsxubv51l4q88n8nm__62619__49842.1769189824.jpg?c=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A square, textured stone bowl photographed in studio lighting against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 6
+
+<img src="https://cdn11.bigcommerce.com/s-8stzzickir/images/stencil/640w/products/184/754/cf2e4ac06f6c9b41080ddae3810cc5283f670fa9__22033.1752158442.jpg?c=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a Techniseal NextGel Porcelain Paver Jointing Sand bag, showcasing its packaging and features against a clean background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, analogous colors, bright colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cdn11.bigcommerce.com/s-8stzzickir/images/stencil/500x659/products/272/931/94602e25d724275776547f5e6510e694aa95c4f0__03486.1754076120.jpg?c=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray concrete brick with arched indentations on its sides, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, architectural, photorealism, staged, fully focused subject, isolated focal point, close up shot, cut-out, negative space, high contrast
+
+#### Image 8
+
+<img src="https://cdn11.bigcommerce.com/s-8stzzickir/images/stencil/500x659/products/805/3047/p%2F632%2Ffjeoppntrtimghxjbcgh__54740__93593.1779918613.jpg?c=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray rectangular block with a textured surface, photographed against a plain white background in a studio setting.
+- Keywords: studio, soft, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://cdn11.bigcommerce.com/s-8stzzickir/images/stencil/500x659/products/620/2435/agi0d4orvqpnmlaubbzk__94073__47880.1769189834.jpg?c=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stainless steel gas grill with blue-lit control knobs, shown against a plain white background in a studio product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.oldcastleapg.com/wp-content/uploads/2022/07/BOL-Acquisition-Signature-Image-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully lit outdoor patio with a stone bar, umbrella, stools, and potted plants, set against a warm sunset sky.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, textured, pattern, gradient, sunset colors, analogous colors, bright colors, architectural, staged, interior, photorealism, graphic design, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+

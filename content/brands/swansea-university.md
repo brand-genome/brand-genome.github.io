@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.swansea.ac.uk/business-and-industry/develop-your-workforce/CPD-Banner.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair looks at a bulletin board covered in papers in a brightly lit hallway.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, light, bright colors, analogous colors, two tone, portrait, candid, interior, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.swansea.ac.uk/the-college/Postgraduate.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling professionals, a man and a woman, working together at a laptop in a bright, modern office setting.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, solid, blurred, light, bright colors, analogous colors, two tone, candid, group, portrait, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.swansea.ac.uk/international-students/international-student-courses/how-to-apply/1170x500-6270-3J7A4132.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students study at a table in a modern room with a blue and white chevron-patterned wall.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, panorama view, pattern, textured, solid, bright colors, analogous colors, aquatic colors, candid, interior, amateur, photorealism, wave pattern, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://hwb.swansea.ac.uk/academic-life/libraries-and-collections/360x345-9082-international-marketing-images-0079.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a bookstore reads a book, wearing a polka-dot apron, with blurred shelves and people in the background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, textured, bright, bright colors, analogous colors, complementary colors, candid, portrait, street, photorealism, vintage, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.swansea.ac.uk/international-students/52035512819_798141b6f5_o-2smallsmall.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three friends laughing and chatting at an outdoor cafe, enjoying drinks and desserts in a lively, colorful setting.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, live stage, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.swansea.ac.uk/press-office/news-events/news/2026/06/DDT_Banner.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses stands beside a book cover titled 'Disability: A History of Resistance' by David Turner, set against a textured blue background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, solid, dark, monotone, two tone, aquatic colors, portrait, amateur, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.swansea.ac.uk/postgraduate/open-days/STUDY-pg.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four students sit on stone-like seats in front of a large screen displaying 'STUDY' with greenery on both sides.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, background as frame, bright colors, analogous colors, complementary colors, candid, group, interior, typography, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://hwb.swansea.ac.uk/cy/cyllid/UG-fees-funding.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young people walking outdoors on a sunny day near a building with greenery in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, candid, street, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://hwb.swansea.ac.uk/academic-life/examinations/large-group-of-students-taking-test-id182059956-180302.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students focused on writing in a classroom, seated at desks in rows, captured from a side angle with natural lighting.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, textured, wood, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.swansea.ac.uk/research/research-highlights/culture-communication-heritage/welsh-copper/Alumni.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized blue-toned illustration of a DNA double helix with glowing effects and scientific symbols in the background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, blurred, transparent, monotone, aquatic colors, analogous colors, abstract, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

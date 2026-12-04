@@ -263,6 +263,91 @@ visual_term_image_urls: {}
 
 - All aircraft should bear the distinctively clean, and bright aircraft interiors, with Jetstar’s famously comfortable leather seats.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/7fc5d2e69809aa05f52fcc788ab6077a8ccae387-3200x800.jpg?w=1920&amp;auto=format&amp;fit=crop&amp;crop=center&amp;max-h=750&amp;min-h=220" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in kimonos walk down a traditional Japanese alley toward a pagoda at sunset, with cherry blossoms and wooden buildings lining the path.
+- Keywords: natural, bright, light glare, panorama view, point of view shot, centered composition, textured, wood, blurred, sunset colors, bright colors, analogous colors, street, architectural, candid, photorealism, vintage, historical, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, high saturation
+
+#### Image 2
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/dba18d608fa4f16be65e338d8593e9fb54b5a13a-3200x800.png?w=1920&amp;auto=format&amp;fit=crop&amp;crop=center&amp;max-h=750&amp;min-h=220" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a sandy beach with turquoise waters, lush green hills, and a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, horizontal composition, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, sky, botanical, photorealism, natural scene, outdoor scenery, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/346bbabc73e56223f6ed3b72ff1fdb382d93cb84-1920x1080.png?w=1920&amp;auto=format&amp;fit=crop&amp;crop=center&amp;max-h=750&amp;min-h=220" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a serene lake surrounded by mountains, trees, and a lakeside town under a bright blue sky.
+- Keywords: natural, bright, soft, panorama view, centered composition, rule of third, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, sky, botanical, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/a8d0c6257209c90dadc098a4bd6d1134cd833639-1920x1080.png?w=1920&amp;auto=format&amp;fit=crop&amp;crop=center&amp;max-h=750&amp;min-h=220" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny beach scene with palm trees, people relaxing on sand, turquoise water, and green mountains in the distance.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, blurred, bright colors, aquatic colors, analogous colors, landscape, candid, amateur, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/b6749c87a263b0ae259d9f78ade099e7cabe88f1-2000x1334.jpg?rect=0,371,2000,645&amp;w=3840&amp;auto=format" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mother and her two children walk through an airport terminal with luggage, smiling and enjoying their journey.
+- Keywords: natural, bright, light on subject, rule of third, panorama view, audience perspective, blurred, transparent, textured, bright colors, analogous colors, complementary colors, candid, group, street, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, motion capture
+
+#### Image 6
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/899b86e34df18d8c13ff91f0a0f78b6fbb8d312c-3200x800.png?w=1920&amp;auto=format&amp;fit=crop&amp;crop=center&amp;max-h=750&amp;min-h=220" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white dress and straw hat walks toward a lighthouse surrounded by palm trees on a sunny day.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, corner shot, textured, background as frame, solid, bright colors, complementary colors, two tone, landscape, candid, architectural, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 7
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/7662848d0c8ea9001c9cbea0dc09805abfec856f-1920x1080.png?w=1920&amp;auto=format&amp;fit=crop&amp;crop=center&amp;max-h=750&amp;min-h=220" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright panoramic view of a river with a boat and rowers, modern buildings, green lawns, and a clear blue sky.
+- Keywords: bright, natural, light on subject, panorama view, high angle photo, rule of third, textured, blurred, bright colors, aquatic colors, complementary colors, landscape, architectural, candid, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/b600dead5bcfb868fe49e0d48ee30a6139b231a0-1920x1080.png?w=1920&amp;auto=format&amp;fit=crop&amp;crop=center&amp;max-h=750&amp;min-h=220" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic view of a coastal town with turquoise waters, hills, and buildings under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, high angle photo, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, architectural, street, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/60f075470b8bbb82c4ca59f3377270bcec4f449c-3200x800.png?w=1920&amp;auto=format&amp;fit=crop&amp;crop=center&amp;max-h=750&amp;min-h=220" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people enjoy ice cream outside a café in Melbourne, with bold text overlay and vibrant geometric design elements.
+- Keywords: natural, moderate, light on subject, corner shot, centered composition, audience perspective, textured, blurred, gradient, two tone, complementary colors, bright colors, street, candid, portrait, photorealism, typography, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://cdn.sanity.io/images/g1i9e5jz/admin-ui-prod/ac9c89fe5f20b30a427075fd5d89548df1621b1e-3200x800.jpg?w=1920&amp;auto=format&amp;fit=crop&amp;crop=center&amp;max-h=750&amp;min-h=220" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a coastal landscape with lush greenery, a house on a hill, and a blue bay under a clear sky.
+- Keywords: bright, natural, light on subject, panorama view, bird eye view, high angle photo, textured, blurred, bright colors, analogous colors, aquatic colors, landscape, botanical, architectural, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -224,6 +224,91 @@ visual_term_image_urls: {}
 - Formato 210x297mm.
 - Stampa 1 colore Pantane 300 U
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.federugby.it/wp-content/themes/iquiisport/assets/images/staff_mask_mob.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist design with a gold background, white curved shape, and a small emblem with 'F.I.R. ITALIA' text in the corner.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, dark, light, monotone, two tone, analogous colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://www.federugby.it/wp-content/themes/iquiisport/assets/images/anno.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist abstract image featuring two overlapping golden ovals on a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, two tone, analogous colors, abstract, still-life, product, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://federugby.it/wp-content/uploads/oltre-le-sbarre-1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rugby players in action during a match on a grass field, with a concrete building in the background.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, audience perspective, textured, solid, blurred, two tone, complementary colors, action, candid, group, photorealism, live stage, incomplete art, fully focused subject, wide angle shot, multiple focal points, motion capture, asymmetry
+
+#### Image 4
+
+<img src="https://www.federugby.it/wp-content/uploads/DSC_4324_a9cba39a-6d10-4967-b216-25de069cafcd_20240915022135-300x200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaking into a microphone against a solid blue background during a formal event or press conference.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, audience perspective, solid, gradient, blurred, monotone, analogous colors, pastel colors, portrait, staged, live stage, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.federugby.it/wp-content/uploads/gonzalo.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit sits in front of a branded backdrop for the Italian Rugby Federation, speaking during a press event.
+- Keywords: bright, light on subject, soft, corner shot, centered composition, vertical composition, pattern, solid, textured, monotone, analogous colors, two tone, portrait, staged, candid, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://federugby.it/wp-content/uploads/TP1_4289-1_2022031233750860-1-1024x683.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight people wearing white caps pose together on a stadium field with a large, curved roof structure in the background.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, bright colors, analogous colors, two tone, group, portrait, staged, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.federugby.it/wp-content/uploads/emisferonord-300x167.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic poster for the 2026 Nations Championship rugby series in Italy, listing match dates, venues, and teams with logos and text.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, transparent, monotone, two tone, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.federugby.it/wp-content/themes/iquiisport/assets/images/ovale.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two overlapping beige oval rings on a transparent background, forming a minimalist abstract design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, transparent, solid, light, monotone, pastel colors, two tone, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, low saturation
+
+#### Image 9
+
+<img src="https://settoretecnico.federugby.it/templates/it_royalty/custom/images/stories/guru/categories/livello-3-adult-upgradei.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for F.I.R. Italia Level 3 Adult Upgrade, featuring a group of athletes in a stadium with a blue-toned, text-heavy design.
+- Keywords: colored, soft, light on subject, corner shot, centered composition, altered perspective, solid, blurred, dark, monotone, two tone, aquatic colors, group, candid, staged, graphic design, typography, text heavy, partly focused subject, shallow depth of field, blurred background, asymmetry, low saturation, high contrast
+
+#### Image 10
+
+<img src="https://www.federugby.it/wp-content/uploads/mattia-300x294.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young rugby player in a red and blue jersey smiles at the camera during a team gathering outdoors.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, bright colors, sunset colors, complementary colors, portrait, candid, amateur, photorealism, text heavy, incomplete art, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

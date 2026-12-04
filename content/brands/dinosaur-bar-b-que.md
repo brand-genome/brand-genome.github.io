@@ -183,6 +183,91 @@ visual_term_image_urls: {}
 
 - The Veneer type family includes an “Extras” set which has a variety of distressed icons. These symbols may be used to add iconography to a design.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2024/08/IMG_7997-1-scaled-v1.1-320x320.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green t-shirt with 'DINOSAUR BAR-B-QUE' text displayed on a wooden surface against a red brick wall.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, textured, wood, pattern, two tone, analogous colors, monotone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2023/04/Dino-Mechanic-Shirt-600x400-1-320x213.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person with tattooed arms wears a black branded shirt, standing in front of a woodpile behind metal bars.
+- Keywords: natural, light on subject, moderate, centered composition, framed image, vertical composition, textured, wood, dark, monotone, two tone, portrait, fashion, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2023/04/SensSlathering_white-320x320.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Dinosaur Bar-B-Que sauce bottle with a white background, showcasing its label and branding.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, analogous colors, bright colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2023/04/Devils-Duel-Front-1-1-320x320.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Hellacious Dinosaur Bar-B-Que Devil's Duel Habanero Hot Pepper Sauce bottle against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, analogous colors, two tone, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2025/08/edited-cheers-drinks-320x214.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding mason jars with colorful berry drinks, grilled wings, and hot sauce bottles on a wooden table.
+- Keywords: natural, bright, light on subject, point of view shot, low angle photo, centered composition, wood, textured, solid, bright colors, analogous colors, complementary colors, candid, still-life, amateur, photorealism, vintage, text heavy, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2023/04/Big-Action-Spice-Rub-Back-Square-320x320.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a spice container with a black label, set against a plain white background.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, autumnal colors, product, still-life, staged, text heavy, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2024/09/IMG_8007-v1.1-320x320.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two beer bottles in branded koozies on a wooden table against a brick wall background.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, wood, solid, monotone, two tone, dark, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2023/03/harlem-interior.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A warmly lit, rustic interior of a restaurant with wooden barrels, exposed beams, and vintage decor, viewed from the entrance.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, altered perspective, textured, wood, dark, autumnal colors, analogous colors, high saturation, interior, architectural, still-life, vintage, text heavy, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 9
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2023/05/IMG_1412-1600x1067.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black bottle opener with 'DINOSAUR BAR-B-QUE' text lies on a textured wooden surface, viewed from above.
+- Keywords: moderate, natural, light on subject, bird eye view, centered composition, high angle photo, textured, wood, pattern, monotone, two tone, autumnal colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://dinosaurbarbque.com/wp-content/uploads/2023/04/Mix-and-Match-Case-of-Sauce-320x320.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five bottles of Dinosaur Bar-B-Que sauce arranged in a row against a white background, showcasing different flavors and colorful labels.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, analogous colors, complementary colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

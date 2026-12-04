@@ -700,6 +700,91 @@ visual_term_image_urls: {}
 - Endorsed Brand Logo Migration Original Brand Logo Endorsed Brand Lockup Migrating Brand by Honeywell Transition Lockup Option 1 Honeywell Migrating Brand Transition Lockup Option 2 Honeywell Migrating Brand Product or Service Master Branded Honeywell
 - Brands are co-branded with the Honeywell name. In most cases, they have their own logos, brand colors and identity standards.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.honeywellstore.com/store/images/products/large_images/hwt-m1b-honeywell-cordless-led-desk-lamp-black-3.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black touch-controlled LED table lamp with dimensions and features displayed in a product-style image with text overlays.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, high angle photo, textured, gradient, dark, monotone, two tone, product, still-life, interior, graphic design, text heavy, typography, fully focused subject, isolated focal point, mid shot, artificial shadow, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.honeywellstore.com/store/images/products/thumbnails/h11mfs-honeywell-mini-compact-freezer-for-countertops-stainless-steel.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A front-facing product shot of a Honeywell whiteboard with a dark frame and centered brand text.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://automation.honeywell.com/content/dam/sps/en/images/search-bar-v3/tool-tip.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product search results page for Honeywell BW™ Flex gas detectors, showing product images, part numbers, and support links.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.honeywellstore.com/store/images/products/large_images/hrf-arvp300-honeywell-hepa-filter-and-pre-filter-combo-pack-hpa300-series-1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product image of a Honeywell air purifier filter kit with 3 HEPA filters and 4 pre-filters, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, monotone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.honeywellstore.com/store/images/products/thumbnails/hvc10amewt01us-honeywell-aeromax-elite-cordless-vacuum-cleaner.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and silver cordless stick vacuum cleaner with a red brush head, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.honeywellstore.com/store/images/products/thumbnails/rchtsensor-honeywell-home-t9-smart-sensor-2-pack.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two white Honeywell Home smart devices displayed against a clean, light background with clear branding.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.honeywellstore.com/store/images/products/large_images/hrf-r3-true-hepa-replacement-filter-r-3-pack.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a Honeywell Certified HEPA Air Purifier Filter box, showcasing filters and compatible models with clear text and branding.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, vertical composition, solid, transparent, two tone, bright colors, monotone, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.honeywellstore.com/store/images/products/thumbnails/ff-1-d.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a Honeywell FIRMFIT box with orange inserts, displayed against a clean, light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, corner shot, solid, light, transparent, two tone, pastel colors, monotone, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.honeywellstore.com/store/images/products/large_images/hev615w-honeywell-top-fill-cool-moisture-tower-humidifier-3.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person opens the dustbin of a white air purifier on a wooden floor in a modern living room.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, wood, textured, light, monotone, two tone, pastel colors, product, interior, staged, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://play.vidyard.com/z7hkT9hN7WKZrLVA9msM4C.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and a woman focus on a laptop in a bright, modern indoor setting, suggesting collaboration or learning.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, solid, light, grayscale, monotone, two tone, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, low saturation, low contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

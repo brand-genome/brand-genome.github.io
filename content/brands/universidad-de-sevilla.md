@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.us.es/sites/default/files/cabeceras/cabecera-politica-linguistica.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in a modern office discuss spelling differences on a whiteboard, with flags of the US and UK displayed.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, textured, blurred, transparent, bright colors, analogous colors, complementary colors, candid, group, interior, text heavy, photorealism, incomplete art, mid shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.us.es/sites/default/files/cabeceras/cabecera-banco_1124991695.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a denim shirt works on a laptop at a wooden table in a cozy café with blurred background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, wood, analogous colors, two tone, moderate, candid, interior, portrait, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.us.es/sites/default/files/cabeceras/cabecera-shutterstock_319973618.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Multiple national flags waving on flagpoles against a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, low angle photo, panorama view, centered composition, solid, blue sky, bright colors, complementary colors, analogous colors, landscape, sky, staged, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.us.es/sites/default/files/cabeceras/Elecciones.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand placing a ballot into a wooden box, with a red and gold embroidered banner in the background.
+- Keywords: moderate, light on subject, soft, point of view shot, centered composition, audience perspective, pattern, textured, solid, bright colors, analogous colors, autumnal colors, candid, historical, still-life, photorealism, vintage, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.us.es/sites/default/files/cabeceras/cabecera-guias-bienvenida.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four students with backpacks walking away down a bright, red-accented school corridor, viewed from behind.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, centered composition, textured, solid, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://www.us.es/sites/default/files/evento/images/evento1914.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people sit at a diner table by a window with blinds, eating and drinking, in a moody, natural-lit scene.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, textured, wood, pattern, analogous colors, autumnal colors, two tone, candid, interior, portrait, photorealism, vintage, incomplete art, mid shot, fully focused subject, multiple focal points, asymmetry, low saturation, high contrast
+
+#### Image 7
+
+<img src="https://www.us.es/sites/default/files/noticia/evento1912.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young men in white shirts playfully interact on a sandy beach with waves in the background.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, centered composition, blurred, textured, light, monotone, pastel colors, grayscale, action, candid, staged, photorealism, vintage, wave pattern, shallow depth of field, fully focused subject, isolated focal point, low saturation, low contrast, motion capture
+
+#### Image 8
+
+<img src="https://www.us.es/sites/default/files/cabeceras/cabecera-US-internacional.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with a red backpack stands before an ornate stone fountain in a sunlit architectural setting.
+- Keywords: natural, bright, light on subject, point of view shot, framed image, rule of third, textured, background as frame, dark, bright colors, complementary colors, analogous colors, candid, architectural, street, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.us.es/sites/default/files/cabeceras/cabecera_Rectorado-287.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a historic stone building with people walking in front on a sunny day.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, audience perspective, textured, solid, light, monotone, bright colors, analogous colors, architectural, street, candid, photorealism, vintage, historical, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://www.us.es/sites/default/files/cabeceras/cabecera-cooperacion.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Multiple hands stacked together in unity, symbolizing teamwork and collaboration in a professional setting.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, wood, analogous colors, bright colors, group, candid, staged, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, high saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

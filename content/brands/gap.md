@@ -324,6 +324,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://8f7eaa.a-cdn.akinoncloud.com/products/2026/05/13/794169/a06378e6-939f-479c-b833-316fec15c0e5_size384x544_cropCenter.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman models a navy blue cable-knit hooded sweater and matching skirt against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, analogous colors, dark, fashion, product, portrait, photorealism, staged, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.shopgap.com/cdn/shop/files/cn62522879_1050x1400.jpg?v=1779746202" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a navy blue shirt and dark jeans stands against a plain light background, hands in pockets, in a studio fashion portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, analogous colors, two tone, fashion, portrait, product, photorealism, staged, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.shopgap.com/cdn/shop/files/cn61333021_228x300_crop_center.jpg?v=1779893776" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a person wearing gray sweatpants and black sneakers against a plain light background.
+- Keywords: studio, soft, light on subject, vertical composition, centered composition, rule of third, solid, light, bright, monotone, grayscale, two tone, fashion, product, staged, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.shopgap.com/cdn/shop/files/cn58153416_1024x1366.jpg?v=1779312361" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white t-shirt and navy skirt shown from the back, standing against a plain white background.
+- Keywords: bright, studio, light on subject, vertical composition, centered composition, point of view shot, solid, light, monotone, two tone, bright colors, fashion, product, portrait, photorealism, staged, graphic design, fully focused subject, mid shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://8f7eaa.a-cdn.akinoncloud.com/products/2024/08/27/688051/88d7e1ea-2c10-4c20-b774-de8423d4af96_size512x736_cropCenter.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five pairs of patterned men's underwear stacked vertically against a plain light background, showcasing various festive designs.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, bright colors, complementary colors, analogous colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://8f7eaa.a-cdn.akinoncloud.com/products/2026/06/01/795080/ed11a8f0-4146-4d71-b5ca-14f05bac8f47_size384x544_cropCenter.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white baby onesie with a repeating pattern of small cartoon bears, photographed against a plain light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, light, pastel colors, monotone, two tone, product, fashion, still-life, illustration, cartoon, graphic design, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.shopgap.com/cdn/shop/files/cn62692016_171x225_crop_center.jpg?v=1780459085" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman stands back-facing in a white t-shirt, black tank top, beige pants, and white loafers against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, light, monotone, two tone, pastel colors, fashion, product, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://www.shopgap.com/cdn/shop/files/cn28365400_512x683.jpg?v=1780459034" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three pairs of men's boxer shorts in blue and white patterns displayed against a light solid background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, pastel colors, analogous colors, two tone, product, fashion, still-life, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, mid shot, negative space, high contrast
+
+#### Image 9
+
+<img src="https://8f7eaa.a-cdn.akinoncloud.com/products/2026/05/08/789667/027b817b-21dd-40d9-9236-f7e9af0dba9c_size384x544_cropCenter.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl in a white denim jacket and matching skirt poses against a plain white background in a studio fashion shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, monotone, bright colors, pastel colors, fashion, product, portrait, photorealism, staged, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://8f7eaa.a-cdn.akinoncloud.com/products/2025/03/07/717928/3acdc6ca-ebb4-41f6-b9ca-630a7a933dea_size512x736_cropCenter.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy stands in a studio setting wearing a black t-shirt, gray shorts, and black slip-on shoes against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, two tone, grayscale, fashion, product, portrait, photorealism, staged, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

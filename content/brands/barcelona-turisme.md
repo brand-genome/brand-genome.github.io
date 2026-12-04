@@ -330,3 +330,88 @@ visual_term_image_urls: {}
 - Composició tipogràfica Open Sans 17/22 i 27/30
 - Tintes d’impressió: 4+0 tintes
 - Exemple de bossa de paper amb dues aplicacions diferents: - Mes promocional, amb l’aplicació d’algun programa o Producte - Corporativa, amb els colors corporatius i el logo institucional
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ajuntament.barcelona.cat/accessible/sites/default/files/styles/destacat/public/2023-03/destacat_3.png?h=c9f29796&amp;itok=YdRrRFQs" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand with colorful finger puppets against a bright orange background, promoting family-friendly accessible shows.
+- Keywords: bright, light on subject, studio, point of view shot, centered composition, vertical composition, solid, colored, bright colors, complementary colors, analogous colors, staged, product, still-life, graphic design, typography, cartoon, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://ajuntament.barcelona.cat/sites/default/files/2024-10/Retrato_Alcalde_554x322.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man with gray hair and beard smiles in a studio portrait with a blurred dark background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, audience perspective, blurred, textured, dark, monotone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://ajuntament.barcelona.cat/neteja-i-residus/sites/default/files/styles/mv_card_horitzontal/public/2021-12/slide2-cap-a-residu-zero-767x479.jpg?h=d15e7bcf&amp;itok=UCGh9naK" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women browse clothing at an outdoor recycling and custom fashion event, examining garments on racks with visible signage.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, blurred, wood, bright colors, complementary colors, analogous colors, street, candid, fashion, text heavy, photorealism, graphic design, mid shot, fully focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://ajuntament.barcelona.cat/turisme/sites/default/files/2025-02/PLENARIA-TURISME-63_11zon_0.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panel discussion at a municipal council meeting with speakers at a table, a projected agenda in Catalan, and a formal setting.
+- Keywords: light on subject, moderate, soft, audience perspective, centered composition, rule of third, blurred, dark, solid, monotone, two tone, candid, live stage, group, text heavy, photorealism, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://ajuntament.barcelona.cat/transparencia/sites/default/files/styles/ajbcn_banner_quadrat/public/2026-01/presupuesto_252x252%20%282%29.jpg?itok=OQmJvY-D" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red graphic with 'Presupuesto Municipal 2026' text and a photo of two people viewing a cityscape from behind.
+- Keywords: natural, moderate, light on subject, corner shot, point of view shot, audience perspective, solid, bright, textured, monotone, two tone, bright colors, architectural, candid, street, typography, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://prod.premsa.dtibcn.cat/premsa/wp-content/uploads/2026/06/destaquem_premsa-1-1-300x167.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of women in period clothing gathered in a city square, some holding flags, in a historical black-and-white photograph.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, high angle photo, textured, pattern, solid, grayscale, monotone, two tone, historical, group, street, vintage, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://ajuntament.barcelona.cat/personesgrans/sites/default/files/2024-07/ajudes.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people walking away across a yellow-striped crosswalk on a tree-lined urban street on a sunny day.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, analogous colors, bright colors, pastel colors, candid, street, group, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, vanishing point, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://ajuntament.barcelona.cat/pla-accio-govern2023-2027/sites/default/files/2025-04/cover-pla-barris.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively outdoor gathering with people socializing at tables, framed by tree leaves in the foreground.
+- Keywords: natural, bright, light on subject, framed image, audience perspective, rule of third, blurred, textured, background as frame, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://ajuntament.barcelona.cat/hisenda/sites/default/files/styles/slider_900/public/2025-12/calendari-fiscal-banner1-740x480-en.jpg?itok=RScQSk89" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image combining street and architectural photos with bold text 'TAX SCHEDULE 2026' and a red square.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, solid, transparent, blurred, two tone, bright colors, monotone, street, architectural, candid, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://ajuntament.barcelona.cat/sites/default/files/2026-04/banner-accgovern-mapa-507x330_1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital map of Barcelona with numbered location markers, showing districts and geographical features in a top-down view.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, transparent, textured, pattern, bright colors, two tone, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, asymmetry
+

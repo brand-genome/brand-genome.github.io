@@ -240,3 +240,88 @@ visual_term_image_urls: {}
 - This crop is consistent to ensure that the star within the symbol is fully visible.
 - The supergraphic may be used in full color, monochrome in any of the core brand colors, or in black and white.
 - Transparency may be used to make the graphic chevrons appear more subtle or to have them integrate better with backgrounds.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://oklahoma.gov/content/dam/ok/en/oubcc/images/OKC%20Skyline%202.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant city skyline at twilight with illuminated skyscrapers, green spaces, and a clear blue sky.
+- Keywords: natural, colored, light on subject, bird eye view, high angle photo, panorama view, gradient, textured, bright, bright colors, complementary colors, analogous colors, architectural, landscape, sky, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, long exposure, high saturation, high contrast
+
+#### Image 2
+
+<img src="https://oklahoma.gov/content/dam/ok/en/behavioralhealth/images/global/BHL-white.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://oklahoma.gov/optometry/_jcr_content/responsivegrid-second/container/container_973532506__1186199928/container/image.coreimg.100.640.jpeg/1737487864944/card-3.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a phoropter in an eye clinic, showing detailed dials and lenses against a neutral background.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, high angle photo, solid, light, blurred, monotone, two tone, grayscale, product, still-life, interior, photorealism, vintage, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://oklahoma.gov/content/dam/ok/en/broadband/documents/website-design/laptop-dashboard%20copy.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person typing on a laptop with a data dashboard displaying a map and project statistics on the screen.
+- Keywords: natural, soft, light on subject, point of view shot, corner shot, audience perspective, blurred, solid, dark, bright colors, analogous colors, two tone, candid, product, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://oklahoma.gov/tax/contact/visit-us2/_jcr_content/responsivegrid/container_1852869805/image.coreimg.jpeg/1678484314675/card-image-visitus4.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front entrance of Oklahoma Tax Commission and Oklahoma Lottery building with glass doors and signage.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, horizontal composition, transparent, textured, solid, monotone, two tone, grayscale, architectural, interior, still-life, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://oklahoma.gov/content/dam/ok/en/nursing/images/photos/submit.png.transform/xlarge/img.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a white keyboard with a prominent blue 'SUBMIT' key, surrounded by standard keys.
+- Keywords: bright, soft, light on subject, high angle photo, corner shot, centered composition, solid, light, textured, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://oklahoma.gov/education/_jcr_content/responsivegrid-second/responsivegrid/image_11520572.coreimg.100.640.png/1741368950101/search-for-a-school.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface with a search bar for schools, overlaid on a blurred background image of a student with a backpack.
+- Keywords: dark, moderate, soft, centered composition, audience perspective, vertical composition, blurred, textured, monotone, grayscale, two tone, product, staged, graphic design, text heavy, typography, shallow depth of field, partly focused subject, blurred background, high contrast, low saturation, negative space
+
+#### Image 8
+
+<img src="https://oklahoma.gov/able-commission/_jcr_content/responsivegrid-second/container_copy/image.coreimg.100.640.jpeg/1772136006210/waiter-1.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling waiter in a vest serves a drink to a woman in a polka-dot dress at an outdoor setting.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, blurred, solid, bright colors, complementary colors, sunset colors, candid, portrait, staged, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://oklahoma.gov/top/government-efficiency/_jcr_content/responsivegrid-second/responsivegrid_1726118685/image_436396220.coreimg.100.2048.png/1675580996525/gem-infographic-vert.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic on Oklahoma's Operational Transformation Workshops, highlighting participation, action items, and progress across four efficiency pillars.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, solid, light, transparent, bright colors, two tone, complementary colors, graphic design, illustration, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://oklahoma.gov/content/dam/ok/en/top/images/teaser/mobile-banner.png.transform/xlarge/img.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image featuring the Oklahoma State Capitol with bold blue text welcoming viewers to Transparent Oklahoma Performance.
+- Keywords: bright, natural, soft, centered composition, corner shot, vertical composition, transparent, pattern, textured, two tone, grayscale, monotone, architectural, historical, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+

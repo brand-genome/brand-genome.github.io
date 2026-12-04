@@ -211,3 +211,88 @@ visual_term_image_urls: {}
 - 4.1.5. Bolsa de papel y tela
 - 4.1.6. Tazas
 - 4.1.7. Llaveros
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2024/09/control_int-300x219.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional office scene with two individuals in suits, documents, glasses, and a text overlay reading 'ÓRGANO DE CONTROL INSTITUCIONAL'.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, light, grayscale, two tone, monotone, staged, still-life, interior, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2024/09/obras-por-inpuesto-768x432.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Cusco's municipal construction projects, featuring aerial views of urban development and infrastructure.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, corner shot, solid, gradient, transparent, two tone, bright colors, complementary colors, architectural, street, landscape, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2024/09/registro_civil_1-300x200.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family receives a baby's footprint document at a clinic, with a healthcare worker handing it over.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, solid, pastel colors, bright colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2024/09/REGIDORES-768x349.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of ten regidores in suits behind an orange banner with the word 'REGIDORES' on a light blue patterned background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, pattern, solid, light, bright colors, two tone, analogous colors, group, staged, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, cut-out
+
+#### Image 5
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2024/09/Procurador-publico.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals seated in a row, attentively taking notes during a meeting or presentation.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, centered composition, solid, blurred, bright colors, analogous colors, sunset colors, group, portrait, staged, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-14-at-2.52.26-PM-300x200.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits hold certificates in a formal setting with a wooden door and framed artwork in the background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, wood, textured, solid, bright colors, analogous colors, complementary colors, portrait, staged, group, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2025/05/Presupuesto_Participativo-819x1024.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal announcement poster from the Municipalidad Provincial del Cusco promoting participatory budgeting with text, logos, and illustrative graphics.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, pattern, solid, textured, two tone, bright colors, analogous colors, staged, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2025/01/planeamiento_integral-768x543.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a mountainous settlement with overlaid text detailing a 2024-2034 integrated planning document.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, blurred, gradient, monotone, two tone, low saturation, landscape, architectural, historical, text heavy, graphic design, typography, wide angle shot, multiple focal points, partly focused subject, vignette, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2024/09/segunda-audiencia-ok.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for a public accountability event in Cusco, featuring photos of infrastructure, cultural activities, and a speaker, with event details and municipal branding.
+- Keywords: natural, bright, light on subject, bird eye view, centered composition, rule of third, solid, transparent, light, bright colors, analogous colors, two tone, portrait, architectural, candid, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://web.cusco.gob.pe/wp-content/uploads/2024/09/consejo-de-coordinacion.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful raised hands symbolizing civic participation with Mexican emblem and text for local coordination council 2024-2026.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, cut-out, asymmetry
+

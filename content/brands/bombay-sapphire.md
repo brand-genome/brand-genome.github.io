@@ -309,6 +309,91 @@ visual_term_image_urls: {}
 - Wherever possible, we combine matte materials with a metallic or reflective material.
 - We should always avoid faking materials. If replacing a premium material for a cost-effective substitute, we should ensure the finish stays true, representing as closely as possible the intended material.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://media.bacardilimited.com/company-files/8/thumbs/ce4d65511f7de5781a604e6f4f5d64df-360.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a floral dress poses on a blue backdrop with logos, holding a trophy, in a bright, staged fashion portrait.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, audience perspective, solid, textured, bright colors, analogous colors, complementary colors, fashion, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://media.bacardilimited.com/company-files/8/thumbs/bcb8c723fb0bf64609038c7a9553e605-4k.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven people pose with drinks in front of a modern glass greenhouse and a brick building on an overcast day.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, panorama view, transparent, textured, background as frame, monotone, analogous colors, grayscale, group, architectural, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, low saturation, neutral density filter
+
+#### Image 3
+
+<img src="https://media.bacardilimited.com/company-files/3/thumbs/128ab0566ab636b752e39cf7391e1451-360.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Amber liquid pours from a decorative bottle into a glass on a patterned surface, with blurred arched shelves in the background.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, framed image, blurred, pattern, dark, autumnal colors, analogous colors, two tone, still-life, product, staged, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, high saturation, motion capture
+
+#### Image 4
+
+<img src="https://shop.bombaysapphire.com/cdn/shop/files/bombay-sapphire.jpg?v=1762866045&amp;width=280" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Bombay Sapphire gin bottle on a bar with blurred background bottles, emphasizing the product's blue color and label details.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, audience perspective, blurred, dark, solid, aquatic colors, bright colors, monotone, product, still-life, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://media.bacardilimited.com/company-files/3/thumbs/93e9b89f304976c147fedda1c1029665-720.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Martini Bianco bottle and cocktail on a marble table with a Mediterranean backdrop, garnished with fruit and herbs.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, blurred, background as frame, bright colors, complementary colors, pastel colors, product, still-life, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://d1y79tpeaemgj5.cloudfront.net/wp-content/uploads/sites/2/2025/06/20073244/Pool_SHOT_12-780x318.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Bombay Sapphire gin bottle and cocktail sit on a white surface beside sparkling blue water, evoking a refreshing, luxurious vibe.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, textured, blurred, bright colors, aquatic colors, complementary colors, product, still-life, staged, photorealism, wave pattern, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://media.bacardilimited.com/company-files/9/thumbs/534ad908c96d97861ae311a844758e06-360.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle shot of a cocktail tray with martinis, fries, and Grey Goose vodka, served by a gloved hand on a white table.
+- Keywords: studio, bright, light on subject, high angle photo, centered composition, corner shot, solid, dark, light, complementary colors, bright colors, two tone, still-life, product, staged, photorealism, graphic design, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://shop.bombaysapphire.com/cdn/shop/files/french-75-cocktail.png?v=1712936997&amp;width=240" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A champagne flute with a frothy drink and lemon garnish on a hexagonal tile surface against a light blue textured wall.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, textured, solid, light, pastel colors, analogous colors, monotone, still-life, product, staged, photorealism, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://media.bacardilimited.com/company-files/3/thumbs/23990d7aecf7851191752ccd9c721a06-360.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A styled product shot of a St-Germain glassette set with champagne, liqueur, and accessories on a patterned tablecloth under natural light.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, corner shot, solid, pattern, light, pastel colors, complementary colors, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, natural shadow, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://media.bacardilimited.com/company-files/14/thumbs/13a9cb98c0bf180936241ae496c12e98-360.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue dress relaxes on a beach chair, sipping a drink, with a bottle on a side table and lush greenery in the background.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, bright colors, analogous colors, aquatic colors, staged, portrait, product, photorealism, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

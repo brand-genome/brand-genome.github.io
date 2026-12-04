@@ -214,3 +214,88 @@ visual_term_image_urls: {}
 ##### Brand Architecture
 
 - Branded House : [Figure description: **Deft Company Hierarchy Chart** - The image features a light blue background with a central diagram illustrating a hierarchy or organizational chart. At the top is the logo of 'deft visuals,' which consists of a stylized, geometric design resembling a play button or arrow, followed by the text 'deft visuals' in lowercase, dark gray font. Extending downward from this logo are three lines branching out horizontally, each connecting to a separate element. The left branch connects to the word 'deft branding' written in lowercase purple text, with the same stylized logo preceding it. The right branch connects to 'deft production' in lowercase blue text, also accompanied by the logo. The lines and texts are clean, simple, and evenly spaced, creating a clear hierarchical structure that emphasizes the company's three main segments: visuals, branding, and production.]
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:937cf07c-7c57-4ed1-bf88-775173d1126f/as/LMS-home-price-budget-2x.png?width=640&amp;preferwebp=true" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustration of stacked green dollar bills with a dollar sign, set against a light orange circular background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, pastel colors, analogous colors, two tone, still-life, product, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, negative space, symmetric, cut-out
+
+#### Image 2
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1d353589-5ad3-4142-83cf-117e3c5564e7/as/learn-homepage-a-hero_-illustration-dsk-v03-2x.png?width=1200&amp;preferwebp=true" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated person sits at a desk using LinkedIn Learning, with a focus on career goals and learning plans displayed on screen.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, solid, transparent, bright colors, analogous colors, aquatic colors, illustration, graphic design, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ac6532e4-0dfe-4c26-9f32-f79d5814ac90/as/engage-2x.png?width=1200&amp;preferwebp=true" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a LinkedIn message interface with AI writing assistance, featuring a professional outreach message to Phoebe Kwok.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, pastel colors, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://brandingstyleguides.com/wp-content/guidelines/2023/12/AlaskaSeafood-2021-1-500x304.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling fisherwoman holds a large salmon on a boat, with mountains and water in the background, alongside branding text for Alaska Seafood Marketing Institute.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, audience perspective, blurred, textured, gradient, aquatic colors, analogous colors, two tone, candid, action, portrait, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:56cd71a0-7d7f-4420-8e31-e02643e9cfdd/original/as/brandg-homepg-hero-dsk-v05-2x.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with headphones sits in a blue chair, smiling softly, with natural light and a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, solid, light, two tone, bright colors, complementary colors, portrait, candid, interior, photorealism, graphic design, incomplete art, fully focused subject, shallow depth of field, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f6add5b0-887f-4568-a8bc-95c0b4b0701e/as/LMS-home-price-bid-2x.png?width=640&amp;preferwebp=true" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a dollar sign on a stick against a light blue circular background, illustrated in a flat, pastel-colored style.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, light, transparent, pastel colors, bright colors, two tone, abstract, still-life, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, negative space, cut-out, symmetric
+
+#### Image 7
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1bcb0dc5-f1c2-4129-b33c-a7fedadd8b9b/as/stat-advanced-45-2x.png?width=1199&amp;preferwebp=true" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold black text graphic showing '45% ↑ bigger deals' on a white background, emphasizing growth in deals.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, altered perspective, solid, transparent, monotone, grayscale, two tone, graphic design, typography, abstract, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://brandingstyleguides.com/wp-content/guidelines/2023/10/incubator-studio-190114-1-500x281.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a workspace with hands writing in a notebook, a mug, and design tools on a white wooden surface, overlaid with bold text about brand identity guidelines.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, textured, wood, light, bright colors, two tone, analogous colors, still-life, staged, interior, typography, text heavy, graphic design, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61dccd6f-1cea-4dd7-ba39-c4976dea338f/original/as/brandg-homepg-hero-mob-port-v05-2x.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair and colorful earrings sits in a blue chair, wearing headphones, with a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, portrait, candid, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:20d39820-ef13-4568-b67f-f7bb3a301b8a/as/LMS-home-price-control-2x.png?width=640&amp;preferwebp=true" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a calculator against a soft pink circular background in a flat illustration style.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, vertical composition, solid, transparent, light, pastel colors, two tone, bright colors, still-life, product, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, negative space, cut-out, symmetric
+

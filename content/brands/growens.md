@@ -299,3 +299,88 @@ visual_term_image_urls: {}
 - Bits are the signature graphic pattern of our brand. Their shape and irregular distribution along horizontal lines recalls computer "bits" or Morse code. Use them as suggested in the template as dividers, cover elements and colour accents for otherwise blank slides. Do not change their orientation (e.g. vertically).
 - At the end of the presentation template you will find a gallery of on-brand icons to choose from. Icons should always be outlined and Rubine Red in colour. Please refer to the Icons chapter of this Brand Book for more information.
 - When using images, please refer to the Images chapter to know which ones are suitable.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/64942e7300c2898fa7449d1c/64ddfd3a82ca1efc36956c05_Beefree-Collaboration-process-p-500.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital chat interface with pastel background, colorful user avatars, and text messages discussing background color change.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, vertical composition, solid, light, transparent, pastel colors, two tone, bright colors, product, graphic design, still-life, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/64b4ec95c518539ca982f3df/6673ebcecbae51c1274a09ff_book-a-demo-w-p-500.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a person working on a laptop, surrounded by digital interface elements, against a dark purple background.
+- Keywords: dark, colored, light on subject, centered composition, altered perspective, high angle photo, solid, gradient, monotone, pastel colors, analogous colors, abstract, staged, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/6495758c052e260635fe09fd/65eec60953b3bfd867702d2d_IMG_20220307_130329.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a striped shirt with a pink collar, photographed indoors with a blurred office background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, transparent, light, two tone, bright colors, complementary colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.agiletelecom.com/images/qlara-shortlink.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital dashboard interface displaying analytics for a shortened URL with charts, statistics, and navigation menus.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, pastel colors, analogous colors, product, graphic design, abstract, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/64942e7300c2898fa7449d1c/6557e928646db42ab9a32719_2FA-Beefree-p-500.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A user interface dialog for turning off two-factor authentication with a verification code input field and confirmation buttons.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, two tone, bright colors, product, graphic design, still-life, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/64942e7300c2898fa7449d1c/64c1232bc5ee7abe34fe05d3_Collaboration-made-easy-p-500.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design mockup of a meal prep website with chat overlays, featuring food imagery and promotional text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, pastel colors, analogous colors, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/6495758c052e260635fe09fd/65eec609af767654d6de9751_Massimo-Arrigoni.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling man with glasses and a beard, captured in natural light with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, vintage, close up shot, shallow depth of field, isolated focal point, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.growens.io/wp-content/uploads/2023/08/growens-investor-call-fy2022-1-300x251.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern workspace with a computer screen showing a video call and financial data, viewed from a user's perspective.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, solid, dark, blurred, monotone, two tone, grayscale, still-life, product, interior, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, mid shot, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://agiletelecom.com/images/documentazione.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a man standing confidently with arrows and documents around him, symbolizing progress and achievement.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, complementary colors, analogous colors, illustration, abstract, staged, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/64942e7300c2898fa7449d1c/6659a32359cbce243a9a4ab2_Collaboration-made-easy-p-500.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pastel-colored digital illustration of a sales proposal layout with a team working at a desk, featuring text elements and design components.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, gradient, light, pastel colors, bright colors, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high saturation
+

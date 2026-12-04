@@ -71,6 +71,91 @@ visual_term_image_urls: {}
 - [https://petcolove.careasy.org/home](https://petcolove.careasy.org/home)
 - [https://www.petcofoundation.org](https://www.petcofoundation.org)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d1xo1ei89o6wi.cloudfront.net/photos/pet/123396849/5b2bbdb2-9deb-4ac8-9383-f5dd623e14c4.jpeg?width=384&amp;format=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray kitten is held up by a person's hand, looking directly at the camera with wide eyes, in a dimly lit indoor setting.
+- Keywords: light on subject, moderate, soft, point of view shot, centered composition, high angle photo, blurred, textured, dark, monotone, grayscale, two tone, candid, portrait, amateur, photorealism, incomplete art, vintage, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://d1xo1ei89o6wi.cloudfront.net/photos/pet/123405269/e3f116bb-ac5b-414e-8f6c-2804356e53ff.jpeg?width=384&amp;format=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a tabby kitten with striking blue eyes, looking up from under a countertop, partially wrapped in blue fabric.
+- Keywords: natural, soft, light on subject, low angle photo, point of view shot, centered composition, textured, blurred, solid, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, incomplete art, illustration, close up shot, shallow depth of field, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://d1xo1ei89o6wi.cloudfront.net/photos/pet/123404352/3c1bed6f-df2c-4e39-b87f-6015a4812a2a.jpeg?width=384&amp;format=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white cat resting on a patterned blanket, partially curled, with soft lighting and a dark, textured background.
+- Keywords: dark, soft, light on subject, high angle photo, corner shot, centered composition, textured, solid, monotone, two tone, candid, amateur, portrait, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, low saturation, low contrast, asymmetry
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/gynu23gx3hnw/3uySfwEqcTtIvXiRjiHuG0/26b3d35611ecaf8b27ef12f0719e8701/4mth_vax_release_image.jpg?w=1920&amp;fm=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A ginger cat is being held by a vet tech while a male vet in purple scrubs prepares an injection in a clinic setting.
+- Keywords: bright, light on subject, soft, point of view shot, low angle photo, rule of third, blurred, solid, light, bright colors, analogous colors, two tone, candid, portrait, amateur, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://d1xo1ei89o6wi.cloudfront.net/photos/pet/123401974/3bd0f276-32b8-4a25-b8dd-cc1633faef29.jpeg?width=384&amp;format=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray and white cat with green eyes sits attentively on a soft surface, framed by a blurred interior background.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, audience perspective, solid, blurred, dark, monotone, two tone, analogous colors, portrait, interior, staged, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://d1xo1ei89o6wi.cloudfront.net/photos/pet/123398391/f0fdf72b-3ee2-4f06-8764-099040ca4d3e.jpeg?width=384&amp;format=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brown dog on a pink leash looks up at the camera from a speckled floor, captured from a high angle.
+- Keywords: moderate, natural, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, solid, autumnal colors, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, illustration, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/gynu23gx3hnw/70L5vKgc29aRHtXkLk9luV/029afdb6c8bb1bbbf71353ea821a1514/lost-pet-tips-hero-image.jpeg?w=640&amp;fm=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A ginger cat sits by a window, gazing outside, with green plants in the foreground and soft natural light illuminating the scene.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, framed image, blurred, transparent, textured, autumnal colors, analogous colors, bright colors, candid, interior, botanical, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://d1xo1ei89o6wi.cloudfront.net/photos/pet/123401794/e644a74e-0695-48c3-9bc6-039ee75b46b5.jpeg?width=384&amp;format=webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brown and white dog rests on a fluffy white blanket on a green couch, looking directly at the camera with soft, natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, audience perspective, textured, blurred, solid, analogous colors, pastel colors, two tone, portrait, candid, interior, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://d1xo1ei89o6wi.cloudfront.net/photos/pet/123402288/273a31d9-a4ba-49ba-a847-746db3cdd2d6.jpeg?width=384&amp;format=webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a gray puppy being held by a person in a tie-dye shirt, with a kitchen visible in the blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, textured, blurred, solid, bright colors, aquatic colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, close up shot, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/gynu23gx3hnw/2tVsAuScyUFcSkTo3lgx6H/688aba7825099de41d3d2380afd873ed/Wide_View_of_a_Lost_Cat_Flyer_on_a_Metal_Pole.jpeg?w=3840&amp;fm=webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lost pet poster with a cat photo is taped to a pole in a park with a blurred natural background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, monotone, analogous colors, street, amateur, candid, text heavy, photorealism, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

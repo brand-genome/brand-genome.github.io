@@ -446,6 +446,91 @@ visual_term_image_urls: {}
 - On color backgrounds with sufficient contrast the channel lockup is white, never color.
 - Do not skew/distort AOL wordmark or the lockup. Always use the supplied artwork.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s.aolcdn.com/membership/omp-static/pages/aol-tech-support/tech-support-landing-page-hero-large@2x.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with blonde hair wearing a headset, working at a computer in a softly lit office environment.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, dark, monotone, pastel colors, analogous colors, portrait, candid, staged, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://s.aolcdn.com/membership/omp-static/aol-mail/aol-mail-hero-figure@2x.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A father and daughter share a joyful moment on a couch, using a tablet together in a bright, plant-filled living room.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, autumnal colors, bright colors, analogous colors, candid, portrait, interior, photorealism, illustration, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://s.aolcdn.com/membership/omp-static/pages/aol-subscriptions/aol-subs-hub-hero-fig-1@2x.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women sit at a wooden table, using a laptop while baking, with one mixing ingredients and the other typing, in a bright, cozy home setting.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, light, textured, pastel colors, analogous colors, bright colors, candid, interior, group, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://s.aolcdn.com/membership/omp-static/pages/aol-identity-protection/identity-landing-page-hero-large@2x.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman views a secure phone screen while using a laptop, emphasizing digital privacy in a dimly lit, textured outdoor setting.
+- Keywords: dark, natural, soft, high angle photo, point of view shot, corner shot, textured, blurred, monotone, grayscale, two tone, staged, portrait, product, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, isolated focal point, low saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://s.aolcdn.com/membership/tandt/AOL/LandingPages/ad-free_aol_mail/ad-free-mail-large-hero-v2@2x.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying AOL Mail on a wooden desk with a cup of coffee, set against a softly blurred background.
+- Keywords: natural, bright, soft, centered composition, audience perspective, rule of third, blurred, gradient, light, bright colors, two tone, analogous colors, still-life, product, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://s.aolcdn.com/membership/aol-blog/images/you-are-on-vacation-is-your-personal-data-really-secure@2x.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in casual wear walks down a cobblestone street, pulling a suitcase and holding a phone, with potted plants and colorful buildings in the background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, textured, pattern, blurred, bright colors, analogous colors, pastel colors, street, candid, fashion, photorealism, vintage, illustration, fully focused subject, shallow depth of field, isolated focal point, vanishing point, high saturation, asymmetry
+
+#### Image 7
+
+<img src="https://s.aolcdn.com/membership/omp-static/pages/aol-subscriptions/utilities/aol-subs-utility-hero-fig@2x.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands typing on a laptop keyboard with a search bar overlay, blurred background, soft natural lighting.
+- Keywords: soft, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, transparent, light, monotone, pastel colors, analogous colors, candid, still-life, product, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://s.aolcdn.com/membership/omp-static/pages/plans-aol-complete/man-with-laptop@2x.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a beard and glasses in a striped shirt sits focused on a laptop in a bright, modern room.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, point of view shot, blurred, solid, light, monotone, two tone, analogous colors, portrait, candid, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://s.aolcdn.com/membership/omp-static/pages/aol-safety-security/security-hero-fig-3@2x.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands typing on a laptop keyboard with a blurred background and a search bar overlay.
+- Keywords: soft, natural, light on subject, point of view shot, centered composition, low angle photo, blurred, transparent, light, monotone, two tone, pastel colors, candid, product, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://s.aolcdn.com/membership/omp-static/pages/id-protection-by-aol/man-working-at-laptop@2x.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a beard works on a laptop at a wooden table, with a sandwich and mug nearby, in a modern home with a staircase in the background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, analogous colors, monotone, pastel colors, portrait, interior, candid, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -66,6 +66,91 @@ visual_term_image_urls: {}
 - [https://www.flysfo.com](https://www.flysfo.com)
 - [https://flysfo.com](https://flysfo.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2024-07/SFO-Brand-Guidelines-thumbnail_0.png.webp?itok=cAOe4UG0" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned architectural image with overlaid text 'BRAND IDENTITY GUIDELINES' and a cityscape background.
+- Keywords: soft, natural, colored, low angle photo, centered composition, panorama view, blurred, gradient, textured, monotone, aquatic colors, architectural, landscape, abstract, typography, graphic design, text heavy, shallow depth of field, partly focused subject, blurred background, vanishing point, low saturation, negative space
+
+#### Image 2
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2024-10/International_Passengers_1920x1920_10.08.2024.jpg.webp?itok=mVg-Zn96" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale architectural diagram of an airport terminal layout with labeled gates and transfer points.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, architectural, graphic design, abstract, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.flysfo.com/sites/default/files/styles/banner_full_mobile_1x/public/2025-11/IR-Hero-1-Cropped.jpg.webp?itok=pAHVMg_U" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Nighttime panoramic view of San Francisco International Airport with blue-lit facade and active ground traffic.
+- Keywords: colored, bright, light on subject, panorama view, high angle photo, centered composition, transparent, textured, aquatic colors, monotone, bright colors, architectural, landscape, street, typography, text heavy, photorealism, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2025-03/Grand-Hyatt-SFO-2025.jpg.webp?itok=uOT2K2Ft" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern Grand Hyatt hotel at dusk with illuminated sculpture in foreground and clear blue sky.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, rule of third, gradient, solid, dark, monotone, analogous colors, sunset colors, architectural, landscape, still-life, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.flysfo.com/sites/default/files/styles/vendor_card_single_desktop_1x/public/SFFD4_1180x520.jpg.webp?itok=x66o6fmy" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits converse on an airfield with a green vehicle and crowd in the background under overcast skies.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, blurred, textured, solid, monotone, two tone, candid, street, action, photorealism, incomplete art, live stage, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2025-11/Flysfo_AirTrain_Stations_11.04.25_v2.jpg.webp?itok=-34aCPu8" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A schematic diagram of the AirTrain system at SFO airport, showing stations, lines, and connections with clear labels and directional flow.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2024-08/Int_Terminal_A_Escalator_2024.06.27_web.jpg.webp?itok=P6jKcEPI" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A long exposure shot of an airport terminal with escalators, people in motion, and directional signs leading to gates A1-A10.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vanishing point, blurred, textured, monotone, bright colors, analogous colors, architectural, candid, interior, photorealism, text heavy, graphic design, motion blur, multiple focal points, wide angle shot, long exposure, symmetric
+
+#### Image 8
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2023-10/BART-web.jpg.webp?itok=-UliMu4H" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white subway train at a station platform with yellow safety line, illuminated by overhead lights.
+- Keywords: moderate, light on subject, artificial, centered composition, audience perspective, low angle photo, textured, dark, solid, monotone, two tone, grayscale, architectural, street, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, vanishing point, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2026-03/FlySFO-FIFA_WC26_Final_Submission_LeRoid_David.jpg.webp?itok=4_IYfEDJ" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated poster for FIFA World Cup 26 featuring a stylized bridge and soccer ball with vibrant background elements.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, textured, bright colors, complementary colors, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.flysfo.com/sites/default/files/styles/home_vendor_desktop_1x/public/2022-06/Boarding_D_Pinkberry_EXT.jpg.webp?itok=6fojXZYe" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright interior shot of a Pinkberry and The Plant food kiosk in a modern mall with customers and staff visible.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, solid, textured, bright colors, analogous colors, two tone, architectural, interior, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

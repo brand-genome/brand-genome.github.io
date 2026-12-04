@@ -208,3 +208,88 @@ visual_term_image_urls: {}
 - Rosa Estades Muntaner Tècnica de Comunicació restades@calvia2000.es - Tel.: 971 699 200 www.calvia2000.es
 - calvia2000.es
 - Si us plau, pensi en el medi ambient abans d'imprimir aquest correu. Por favor, piense en el medio ambiente antes de imprimir este correo. [Aviso legal]
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://b.tile.osm.org/13/4156/3114.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map view of coastal areas including Palma, Foners, and Nou Levant with labeled regions and water bodies.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, light, transparent, pastel colors, aquatic colors, two tone, landscape, architectural, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="http://b.tile.osm.org/14/8304/6229.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down map illustration of a green landscape with paths, trees, and small structures, rendered in soft pastel tones.
+- Keywords: natural, moderate, soft, bird eye view, centered composition, high angle photo, pattern, textured, light, pastel colors, analogous colors, monotone, landscape, abstract, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, asymmetry, low contrast, negative space
+
+#### Image 3
+
+<img src="https://www.calvia.com/es/recursos/document-images/dsc07190.jpg/@@images/image-600-343e5633ff129e369284b6689a3f92ab.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a beige blazer and blue trousers stands smiling in front of the Ajuntament de Cana building, with natural lighting and a clean architectural background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, solid, light, analogous colors, two tone, pastel colors, portrait, staged, architectural, photorealism, typography, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="http://b.tile.osm.org/14/8306/6230.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down map view showing roads, green areas, buildings, and text labels in a structured, illustrative layout.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, pattern, textured, light, pastel colors, two tone, analogous colors, abstract, graphic design, illustration, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="http://c.tile.osm.org/16/33222/24923.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down map view showing roads, buildings, and text labels, including Ma-1014 and Urbanització Galatzó.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, pattern, textured, transparent, pastel colors, two tone, monotone, architectural, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 6
+
+<img src="http://c.tile.osm.org/15/16615/12466.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist pastel blue background with a small pink abstract element in the bottom corner.
+- Keywords: bright, soft, light on subject, vertical composition, corner shot, centered composition, solid, light, pastel colors, monotone, two tone, abstract, still-life, product, illustration, incomplete art, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, high saturation, asymmetry
+
+#### Image 7
+
+<img src="http://a.tile.osm.org/15/16615/12461.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map view of Son Caliu showing streets, coastline, and labeled locations with pastel colors and text overlays.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, light, pastel colors, bright colors, two tone, architectural, landscape, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="http://c.tile.osm.org/15/16611/12464.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bird's-eye view map of Son Ferrer showing streets, green areas, and labeled roads in a clean, graphic design style.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, pattern, textured, pastel colors, two tone, monotone, architectural, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="http://c.tile.osm.org/18/132871/99640.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist map view showing intersecting roads with text labels, rendered in grayscale with a clean, geometric layout.
+- Keywords: bright, moderate, natural, bird eye view, centered composition, vertical composition, solid, light, transparent, grayscale, monotone, two tone, abstract, architectural, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 10
+
+<img src="http://a.tile.osm.org/11/1038/777.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map view showing a coastal region with green land, blue water, and orange triangular markers.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, corner shot, solid, gradient, light, pastel colors, two tone, aquatic colors, landscape, abstract, graphic design, illustration, incomplete art, wide angle shot, fully focused subject, multiple focal points, negative space, asymmetry, low saturation
+

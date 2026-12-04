@@ -317,6 +317,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d11o8pt3cttu38.cloudfront.net/wp-content/uploads/sites/29/2022/08/moving-home-300x194.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person carrying stacked cardboard boxes, face hidden, against a textured blue background with a 'Moving home guide' caption.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, textured, solid, light, monotone, pastel colors, analogous colors, staged, portrait, still-life, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://d11o8pt3cttu38.cloudfront.net/wp-content/uploads/sites/29/2022/06/distribution-network-operator-300x201.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in an orange uniform and white helmet inspects equipment on a yellow industrial platform with pipes and valves.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, framed image, textured, pattern, bright colors, complementary colors, analogous colors, staged, action, product, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_800_crop-v4/image_uploads/3fc0a449-e482-48c7-b6d6-7238d858235a/original.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue shirt works at her desk in a bright, modern office with colleagues in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, pastel colors, portrait, candid, interior, photorealism, staged, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://d11o8pt3cttu38.cloudfront.net/wp-content/uploads/sites/29/2022/08/enstroga-customers-300x193.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a residential neighborhood at sunset with warm lighting and parked cars along the streets.
+- Keywords: natural, bright, light glare, bird eye view, high angle photo, corner shot, textured, blurred, sunset colors, autumnal colors, bright colors, landscape, architectural, street, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, high saturation, high contrast
+
+#### Image 5
+
+<img src="https://d11o8pt3cttu38.cloudfront.net/wp-content/uploads/sites/29/2022/06/compare-gas-prices-300x201.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a gas stove burner with blue flames against a dark background, highlighting energy and heat.
+- Keywords: colored, light on subject, dark, centered composition, corner shot, high angle photo, solid, blurred, monotone, aquatic colors, still-life, product, abstract, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://d11o8pt3cttu38.cloudfront.net/wp-content/uploads/sites/29/2022/08/fixed-variable-energy-explained-300x194.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man sits at a desk by a window, working on a laptop in a bright, modern office space with white brick walls.
+- Keywords: natural, soft, light on subject, rule of third, corner shot, audience perspective, textured, bright, solid, analogous colors, bright colors, two tone, interior, portrait, candid, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://d11o8pt3cttu38.cloudfront.net/wp-content/uploads/sites/29/2022/06/utilita-300x193.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nighttime aerial view of a city with illuminated buildings and river, overlaid with network lines and text about Utilita tariffs in 2022.
+- Keywords: dark, natural, light on subject, bird eye view, high angle photo, centered composition, blurred, textured, two tone, complementary colors, architectural, landscape, cityscape, graphic design, typography, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://d11o8pt3cttu38.cloudfront.net/wp-content/uploads/sites/29/2022/06/npower-300x193.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Low-angle view of a power transmission tower against a bright sky with sun glare and overlaid text.
+- Keywords: natural, bright, light glare, low angle photo, centered composition, vanishing point, gradient, textured, two tone, monotone, sunset colors, architectural, sky, abstract, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://d11o8pt3cttu38.cloudfront.net/wp-content/uploads/sites/29/2022/06/shell-energy-300x193.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Shell Energy flag waving in front of a brick building under a clear blue sky, with text overlay about 2022 tariffs and prices.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, vertical composition, solid, textured, bright colors, complementary colors, two tone, architectural, sky, still-life, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://d11o8pt3cttu38.cloudfront.net/wp-content/uploads/sites/29/2022/06/generate-enlectricity-300x200.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men installing solar panels on a roof with a scenic mountain and forest background under bright sunlight.
+- Keywords: bright, natural, light on subject, high angle photo, corner shot, rule of third, blurred, textured, bright colors, complementary colors, sunset colors, candid, landscape, action, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

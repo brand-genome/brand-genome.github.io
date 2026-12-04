@@ -204,6 +204,91 @@ visual_term_image_urls: {}
 
 - A large and personal image of the employee is not only easier for identification, but also makes the item more personal to the individual.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.kingcounty.gov/-/media/king-county/depts/council/sarah-perry/images/2023/east-lake-sammamish-trail_10-2023_770x500.jpg?h=500&amp;iar=0&amp;w=770&amp;rev=dc9d204a622d4ca68ff68b50839e7940&amp;hash=68379B675460612EC4BAE0F11BA2A269" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people holds a banner celebrating the East Lake Sammamish Trail, surrounded by trees and greenery on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, aquatic colors, analogous colors, group, candid, amateur, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://cdn.kingcounty.gov/-/media/king-county/depts/dph/images/health-safety/environmental-health/pet-business/pet-business-guide-cover.png?rev=2ac77f515e254f9eb58f8deb26df26f4&amp;hash=CF6566419915A35F11D305357F9EF1EB" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and her dog browse pet bowls in a store, alongside a guide for pet business permits in King County.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, point of view shot, solid, dark, textured, bright colors, two tone, complementary colors, candid, product, interior, graphic design, typography, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://cdn.kingcounty.gov/-/media/king-county/depts/executive/zahilay/images/home/2025-12-08-girmay-hero.png?rev=5da685eb0a75479bb7aa46731f99e986&amp;hash=8FF43423D2724F41BBBCE919AE929FEF" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a dark suit smiles with arms crossed against a solid dark blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://cdn.kingcounty.gov/-/media/king-county/depts/kcit/gis-center/images/imap_latlongsearch_screenshot.png?rev=c85d72a1acb74ed19aa9d430c269f630&amp;hash=A6F95743D6AA98A13E7371D1BECF40FA" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a digital map interface showing coordinates and location markers with a text overlay.
+- Keywords: bright, moderate, natural, bird eye view, centered composition, high angle photo, solid, light, transparent, monotone, grayscale, two tone, abstract, product, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://cdn.kingcounty.gov/-/media/king-county/depts/council/rod-dembowski/images/2025/housebill.jpg?h=447&amp;w=700&amp;rev=cd8c2173a69c467d8c61c2a90cb440b5&amp;hash=EDD132CA84A6374A723316D3BEB7F78B" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight professionals, including a police officer, pose together in a formal room with patterned walls and red furnishings.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, pattern, textured, solid, monotone, analogous colors, bright colors, group, portrait, staged, photorealism, vintage, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, asymmetry
+
+#### Image 6
+
+<img src="https://cdn.kingcounty.gov/-/media/king-county/depts/dhr/images/eap-mle/sandwichfamily2.jpg?h=333&amp;iar=0&amp;w=500&amp;rev=e6809834508a43948288962750602e4a&amp;hash=D46B5A4147E380076861662869647BAD" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three generations of women smiling closely together in a warm, natural-lit portrait with a soft blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, analogous colors, pastel colors, portrait, group, staged, photorealism, graphic design, illustration, close up shot, shallow depth of field, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://kingcounty.gov/en/shared-topics/about-king-county/-/media/king-county/shared-topics/dec2025-flood-recovery/green-river--flood-phase-3--dec-14-2025jpg.jpg?h=599&amp;iar=0&amp;w=800&amp;hash=01A7FDEB6BCA9EA2CCD1FA3B505C890C" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a flooded area with muddy water, trees, roads, and industrial buildings in the background.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, rule of third, textured, blurred, dark, monotone, autumnal colors, low saturation, landscape, architectural, amateur, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, low contrast
+
+#### Image 8
+
+<img src="https://cdn.kingcounty.gov/-/media/king-county/depts/council/images/2026/king-county-council-grp-2026_1600x700.jpg?h=700&amp;iar=0&amp;w=1600&amp;rev=439d334644124cd8af6864b3309428ba&amp;hash=03CCBDC75CE8CDBD8B9B019D10A3E977" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal group portrait of the King County Council members seated and standing in front of a branded backdrop with flags.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, framed image, solid, textured, wood, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 9
+
+<img src="https://cdn.kingcounty.gov/-/media/king-county/depts/executive-services/regional-animal-services/images/potw/2026/20260603-bruno.jpg?h=800&amp;iar=0&amp;w=800&amp;rev=74bb402e208444cdab12c6694313d1eb&amp;hash=0A667B8C6A8F3A652A00B9E4F0702759" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a white dog named Bruno, framed with a playful dog-patterned background and text overlays.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, pattern, background as frame, textured, pastel colors, two tone, monotone, portrait, candid, amateur, graphic design, typography, cartoon, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cdn.kingcounty.gov/-/media/king-county/depts/local-services/director/programs/participatory-budgeting/2023-pb-steering-committee-1080x382.jpg?h=382&amp;w=1080&amp;rev=96fef25b647f49a39bcbc5ca4f267c85&amp;hash=EF3B2011F05F0E8FB77DDFC39839B367" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of people posing together outdoors in a natural setting with trees and buildings in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, wood, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

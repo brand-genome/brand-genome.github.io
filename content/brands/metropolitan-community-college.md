@@ -438,6 +438,91 @@ visual_term_image_urls: {}
 - Fax templates
 - Letterhead templates
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mcckc.edu/images/non-mcc-employee-photos/McElhaney_Angie.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with shoulder-length brown hair, wearing a navy blazer over a light blue top, against a blurred brick wall background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, audience perspective, textured, blurred, pattern, analogous colors, two tone, pastel colors, portrait, staged, professional, photorealism, illustration, graphic design, close up shot, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.mccneb.edu/getmedia/7a3f3e03-ede1-4640-8f4d-ba5b4a6a0bd0/AdobeStock_498978620.jpg?width=440&amp;height=380&amp;ext=.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands typing on a keyboard with braille keys, on a wooden surface, natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, close up shot, centered composition, blurred, wood, textured, monotone, grayscale, two tone, candid, still-life, product, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.mccneb.edu/getmedia/d966930f-1c26-4a9e-ae72-e1eed4542b6c/AdobeStock_5.jpg?width=440&amp;height=380&amp;ext=.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of stacked orange folders filled with papers, with a blurred background, emphasizing office organization and paperwork.
+- Keywords: natural, soft, light on subject, close up shot, vertical composition, centered composition, blurred, solid, light, monotone, pastel colors, analogous colors, still-life, product, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.mccneb.edu/getmedia/e5985348-70b0-4876-abf4-95b3eb4f8d08/Academic-advisor-teaching-information-technology-student.jpg?width=990&amp;height=600&amp;ext=.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people collaborate at a desk in a bright office, using laptops and a large screen, engaged in a discussion.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, solid, textured, bright colors, complementary colors, aquatic colors, candid, interior, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.mcckc.edu/admissions/images/Entry.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and yellow heart-shaped sign with the word 'ENTRY' in bold, centered text, set against a transparent background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, transparent, two tone, complementary colors, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, cut-out
+
+#### Image 6
+
+<img src="https://www.mcckc.edu/images/stock-photos/Food-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A triptych showcasing muffins, a sandwich, and a burger, each with vibrant colors and close-up details on a textured background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, blurred, textured, wood, bright colors, analogous colors, autumnal colors, product, still-life, staged, photorealism, graphic design, incomplete art, close up shot, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.mcckc.edu/images/mcc-employee-photos/Beatty_Kimberly.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed woman in a red dress and navy blazer poses confidently against a light background, wearing glasses and jewelry.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, solid, blurred, light, bright colors, complementary colors, two tone, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.mcckc.edu/financial-aid/images/ScholarshipUniverse2.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a scholarship management interface with a blue header, white background, and text-heavy layout displaying scholarship listings.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, product, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.mccneb.edu/getmedia/8e1d4ad9-7127-4a3b-9629-1b46a6a9e89d/20210525_AnnualFilmingStills-01705.png?width=440&amp;height=380&amp;ext=.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman works at a computer in an office, with soft natural lighting and a blurred background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, solid, dark, monotone, analogous colors, portrait, candid, staged, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://mcckc.edu/images/stock-photos/atsi-view.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior of Advanced Technical Skills Institute building with glass facade, blue accents, and concrete steps under natural daylight.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, transparent, textured, blurred, two tone, monotone, analogous colors, architectural, interior, still-life, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

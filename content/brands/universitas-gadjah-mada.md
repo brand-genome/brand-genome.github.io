@@ -318,6 +318,59 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://rsa.ugm.ac.id/wp-content/uploads/sites/60/Pop-Up-Website-RSA-UGM-1.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A happy family of three poses together against a bright blue gradient background in a staged promotional health advertisement.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, bright colors, analogous colors, aquatic colors, staged, group, portrait, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://ugm.ac.id/wp-content/themes/ugm-theme-2022/polylang/en_US.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://residence.ugm.ac.id/wp-content/uploads/sites/1094/2020/03/DSC05983.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women in traditional attire holding small Indonesian flags, posing together in front of a stone arch structure outdoors.
+- Keywords: natural, bright, light on subject, centered composition, framed image, audience perspective, textured, background as frame, blurred, bright colors, analogous colors, two tone, group, candid, amateur, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="http://satgasppks.ugm.ac.id/wp-content/uploads/sites/1787/2023/02/BANNER-PP-removebg.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated document with a scale, checkmark, and signature, accompanied by bold text 'UNDUH PERATURAN PERUNDANGAN' on a clean background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, pastel colors, two tone, bright colors, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://residence.ugm.ac.id/wp-content/uploads/sites/1094/2019/04/20190330113516_IMG_3103.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people on stage during a World Water Day event, with banners, musical instruments, and waste bins displayed.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, textured, pattern, transparent, bright colors, complementary colors, analogous colors, live stage, group, staged, text heavy, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://residence.ugm.ac.id/wp-content/uploads/sites/1094/2019/10/19800101000113_IMG_4856.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven people on stage at a tolerance event at Universitas Gadjah Mada, with a banner in the background.
+- Keywords: light on subject, moderate, soft, audience perspective, centered composition, rule of third, textured, solid, dark, two tone, analogous colors, bright colors, group, live stage, amateur, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

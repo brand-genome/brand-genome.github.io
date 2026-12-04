@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.census.gov/content/census/en/library/stories/2020/03/who-conducted-the-first-census-1790/_jcr_content/root/responsivegrid/textimage_90261516_c_861794234.textthumbnail.jpg/1659021018297.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated grayscale portrait of a man in formal attire, likely historical, with a solid dark background and text credit at the bottom.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, point of view shot, solid, dark, textured, grayscale, monotone, two tone, portrait, historical, staged, vintage, photorealism, incomplete art, fully focused subject, close up shot, isolated focal point, pixelated image, low contrast, low saturation
+
+#### Image 2
+
+<img src="https://www.census.gov/library/stories/2020/02/through-the-decades-how-the-census-bureau-protects-your-privacy/_jcr_content/root/responsivegrid/imagecore448.coreimg.jpeg/1581597986273/history-privacy-protection.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic timeline showing the history of census privacy protections from 1790 to 2020.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, gradient, transparent, two tone, analogous colors, bright colors, historical, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.census.gov/library/stories/2025/06/native-american-language-use/_jcr_content/root/responsivegrid/responsivegrid_1971482390/imagecore.coreimg.jpeg/1748430504276/figure-1-native-american-language-use.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bar chart showing percentage change in Native North American language speakers from 2013 to 2021, with data for specific tribes and overall languages.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, bright colors, complementary colors, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.census.gov/content/dam/Census/data/developers/api-workshop.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue gradient background with white text promoting virtual workshops on using the Census API by the United States Census Bureau.
+- Keywords: bright, soft, colored, centered composition, vertical composition, rule of third, gradient, solid, dark, monotone, analogous colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.census.gov/partners/toolkits/_jcr_content/root/responsivegrid/responsivegrid_1760248708/imagecore.coreimg.80.640.png/1717790668084/community-outreach-toolkit1.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy infographic with a blue and white color scheme, featuring a quote about census impact and actionable strategies.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, light, two tone, monotone, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.census.gov/content/census/en/newsroom/press-releases/2026/2020-census-names-data.articleitem.jpg/1776111346213/names-and-surnames.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful handwritten names on lined paper, arranged diagonally, creating a vibrant text-heavy composition.
+- Keywords: bright, natural, light on subject, high angle photo, corner shot, altered perspective, solid, transparent, light, bright colors, pastel colors, complementary colors, still-life, abstract, amateur, typography, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.census.gov/programs-surveys/sis/activities/overview/_jcr_content/root/responsivegrid/responsivegrid0/imagecore3381.coreimg.png/1719337149996/state-facts-for-students-sis2-th.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful educational graphic showing a U.S. map divided by regions with interactive elements and student images.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, bright colors, analogous colors, complementary colors, product, illustration, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.census.gov/library/stories/2026/06/america-counts-250-years/_jcr_content/root/responsivegrid/accordion/item_1776971422052/responsivegrid_72607/imagecore.coreimg.jpeg/1778265912623/seatondevice.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage line illustration of a wooden chest with metal reinforcements and locking mechanisms, shown in three-quarter view.
+- Keywords: moderate, light on subject, soft, corner shot, centered composition, vertical composition, solid, textured, light, grayscale, monotone, two tone, still-life, historical, product, illustration, vintage, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.census.gov/topics/research/stat-research/_jcr_content/root/responsivegrid_1843152900/teasercore_copy.coreimg.jpeg/1723027796978/csrm.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D scatter plot with color-coded data points and a vertical color bar, displayed on a transparent grid background.
+- Keywords: bright, moderate, light on subject, bird eye view, centered composition, corner shot, solid, transparent, light, bright colors, grayscale, two tone, abstract, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.census.gov/content/experience-fragments/census/programs_surveys/decennial-census/Decade/_2030_census_decade/about_the_2030_censu/planning_the_count/research_and_testing/_2026_census_test_/recruiting/pay_and_locations/huntsville-al/master/_jcr_content/root/responsivegrid_copy_/imagecore.coreimg.png/1764848696187/2026ct-huntsville-al.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed map of a test site in Huntsville, Alabama, showing roads, counties, and selected places with a legend and scale.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, light, transparent, monotone, two tone, pastel colors, architectural, historical, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

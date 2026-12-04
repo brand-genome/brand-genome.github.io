@@ -193,3 +193,88 @@ visual_term_image_urls: {}
 - DO NOT SWITCH THE COLORS
 - Isolation space is 25% of the CURT Group X-height
 - Note: Neither the ‘g’ of the Logo nor Tagline are considered when planning for Isolation Space.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.curtmfg.com/media/catalog/product/5/8/58141_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black 7-way RV blade connector by CURT displayed in front of its packaging against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.curtmfg.com/media/catalog/product/2/3/23546_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brass padlock with two keys on a keyring, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.curtmfg.com/media/catalog/product/1/9/19251_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two metallic hardware pieces, an L-shaped tool and a circular ring with a bar, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, illustration, graphic design, photorealism, fully focused subject, isolated focal point, close up shot, cut-out, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.curtmfg.com/media/catalog/product/5/1/51533_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Curt brake control harness in packaging, with coiled black cable and connectors, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.curtmfg.com/media/catalog/product/1/5/15510_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black metal trailer hitch receiver with mounting brackets, shown against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.curtmfg.com/media/catalog/product/1/7/17512_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black and gray tool-like object with a curved tip and handle, set against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, point of view shot, solid, transparent, light, monotone, two tone, grayscale, product, still-life, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://www.curtmfg.com/media/catalog/product/1/6/16580_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black CURT A25 trailer hitch receiver with a lever and locking mechanism, shown against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.curtmfg.com/media/catalog/product/4/5/45789_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray metal tool with a square socket and holes, featuring red text, photographed against a white background.
+- Keywords: studio, bright, light on subject, centered composition, corner shot, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.curtmfg.com/media/catalog/product/6/0/60690_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black metal trailer hitch with a chrome ball mount and side hooks, shown against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, cut-out, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.curtmfg.com/media/catalog/product/2/0/20002_1024x768_a.jpg?width=300&amp;height=300&amp;store=default&amp;image-type=image" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black car side mirror with a clip-on mount, shown against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+

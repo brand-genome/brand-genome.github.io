@@ -72,6 +72,91 @@ visual_term_image_urls: {}
 - [https://www.pacificu.edu](https://www.pacificu.edu)
 - [https://www.pacific.edu](https://www.pacific.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pacificu.edu/sites/default/files/styles/featured_content_360x360/public/Images/Classroom%20Blogs%20Teaser.jpg?itok=P-V1AL3L" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young children crouching on a patio, focused on an activity, with a blurred outdoor background featuring trees and a red wagon.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, point of view shot, textured, blurred, wood, bright colors, analogous colors, pastel colors, candid, amateur, group, photorealism, incomplete art, vintage, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.pacificu.edu/sites/default/files/inline-images/001_2023_terranlastgun_risethroughtheair_7_5_8_x_12_1_4in_0.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand-drawn, color-coded diagram on graph paper with handwritten labels, depicting a layered structure with yellow and white sections.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, textured, light, bright colors, analogous colors, two tone, still-life, abstract, amateur, illustration, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.pacificu.edu/sites/default/files/styles/page_banner/public/PreMed%20Banner.jpeg?itok=GX45GUxl" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students work in a lab with laptops and scientific equipment, engaging in collaborative learning.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, text heavy, shallow depth of field, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.pacificu.edu/sites/default/files/styles/page_banner/public/EstimatedCost-Graduation.png?itok=2rquV9Nw" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate in cap and gown stands in front of classmates, surrounded by floating bubbles on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, point of view shot, blurred, textured, bright colors, complementary colors, analogous colors, portrait, candid, group, photorealism, staged, illustration, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, motion capture
+
+#### Image 5
+
+<img src="https://www.pacificu.edu/sites/default/files/styles/page_banner/public/EyeClinic.jpg?itok=pqCgWldY" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman undergoes an eye scan using a medical device while a technician monitors the screen in a clinical setting.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, centered composition, solid, blurred, light, bright colors, analogous colors, two tone, candid, portrait, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.pacificu.edu/sites/default/files/styles/featured_content_360x360/public/esther-kim-teaser-092525.jpg?itok=aAK0d1Tp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and a naval officer in uniform pose together, holding a framed award, with an American flag visible in the background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, textured, two tone, monotone, bright colors, portrait, staged, group, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.pacificu.edu/sites/default/files/inline-images/McCORMICK-dbl-room-layout.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white floor plan of a dorm room with two XL twin beds, desks, and a wall unit with closets and mirrors.
+- Keywords: bright, light on subject, soft, bird eye view, centered composition, vertical composition, solid, light, transparent, grayscale, monotone, two tone, architectural, interior, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.pacificu.edu/sites/default/files/styles/page_banner/public/KinesiologyAT.jpg?itok=HtV6YJJi" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of black dumbbells arranged on a rack in a gym, with weights labeled and a blurred background showing exercise equipment.
+- Keywords: moderate, natural, light on subject, low angle photo, corner shot, audience perspective, textured, blurred, dark, monotone, two tone, still-life, interior, product, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.pacificu.edu/sites/default/files/styles/block_teaser380x208/public/Images/20161018_AP_24.jpg?itok=NrztuD2R" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands writing in a notebook, wearing colorful bracelets, with a blurred wooden desk background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, wood, textured, pastel colors, analogous colors, bright colors, candid, amateur, still-life, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.pacificu.edu/sites/default/files/styles/featured_content_360x360/public/Images/Argentina.jpg?itok=ZBIBXKMP" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny day at a public square with a large equestrian statue, historic church, and people walking around.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, solid, bright colors, analogous colors, complementary colors, street, architectural, historical, photorealism, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

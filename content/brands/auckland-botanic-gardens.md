@@ -273,3 +273,88 @@ visual_term_image_urls: {}
 ##### Signage Guidelines
 
 - The full nikau palm and pohutukawa logo is used in full colour on all wayfinding, location, and information signage at the gardens.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/b12m1llg/38-261856.jpg?width=970&amp;height=400&amp;v=1dc817180b47570" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People walking near a modern glass building with green landscaping and trees under bright daylight.
+- Keywords: natural, bright, soft, centered composition, rule of third, audience perspective, transparent, textured, bright colors, analogous colors, two tone, architectural, candid, group, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, negative space
+
+#### Image 2
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/dikjssb0/7.jpg?width=205&amp;height=205&amp;quality=100&amp;v=1dc862a8dcbe2d0" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A thatched-roof hut surrounded by lush tropical plants under a partly cloudy sky.
+- Keywords: natural, moderate, soft, centered composition, vertical composition, rule of third, textured, blurred, dark, bright colors, analogous colors, landscape, botanical, interior, photorealism, staged, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/2241/apprentices.jpg?rxy=0.47108843537414968,0.15051020408163265&amp;width=970&amp;height=400&amp;v=1d886294e3b7450" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in black vests holding tools pose outdoors in a wooded area, smiling and looking at the camera.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, wood, blurred, analogous colors, bright colors, group, candid, action, photorealism, staged, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/lc0jxd2k/winter-veges.jpg?width=215&amp;height=215&amp;quality=100&amp;v=1d88c88d6115290" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic showcasing winter vegetables with close-up photos and descriptive text in Chinese.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, high angle photo, solid, blurred, light, bright colors, analogous colors, complementary colors, botanical, still-life, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/2819/aloe-thraskii-3.jpg?width=970&amp;height=400&amp;v=1d5302425630560" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vibrant orange-yellow flower spikes of a torch lily in full bloom, with green stems and blurred foliage in the background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, close up shot, blurred, textured, dark, bright colors, analogous colors, autumnal colors, botanical, still-life, landscape, photorealism, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/1579/sundial.jpg?width=1200&amp;height=600&amp;v=1d886f2ce883430" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children and adults gather around a colorful hopscotch path as a costumed performer engages them in an outdoor garden setting.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, textured, wood, pattern, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/3750/perennials-12-12-05-b.jpg?cc=0,0.24473958333333334,0.0000000000000001263187085796,0.13670371563573894&amp;width=970&amp;height=400&amp;v=1d617023b8dcad0" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant garden scene with purple and red flowers in the foreground, a calm water body and trees in the background.
+- Keywords: natural, bright, soft, low angle photo, rule of third, centered composition, textured, blurred, bright colors, complementary colors, analogous colors, botanical, landscape, still-life, photorealism, staged, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/3303/magnolia-_mixed-up-miss_.jpg?width=1200&amp;height=1200&amp;v=1d5541ff1294230" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a white magnolia flower with green leaves, softly lit and blurred background, showcasing natural beauty.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, dark, analogous colors, two tone, bright colors, botanical, still-life, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast
+
+#### Image 9
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/2414/img_4658.jpg?rxy=0.50119331742243434,0.46236559139784944&amp;width=215&amp;height=215&amp;quality=100&amp;v=1d5790ca169c690" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a clump of freshly dug plants with purple stems and green leaves against a blurred grassy background.
+- Keywords: natural, bright, light on subject, point of view shot, low angle photo, centered composition, blurred, textured, bright colors, analogous colors, natural colors, botanical, amateur, still-life, photorealism, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.aucklandbotanicgardens.co.nz/media/1501/spring-blossom-valley-2.jpg?cc=0,0.09661948918171466,0,0.28512569202309734&amp;width=970&amp;height=400&amp;v=1d0c942679b4d40" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of delicate pink cherry blossoms on a branch with a soft blurred green and white background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, blurred, gradient, textured, pastel colors, analogous colors, bright colors, botanical, landscape, still-life, photorealism, incomplete art, abstract, shallow depth of field, bokeh effect, isolated focal point, negative space, asymmetry, low contrast
+

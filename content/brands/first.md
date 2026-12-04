@@ -223,6 +223,91 @@ visual_term_image_urls: {}
 - Formato 210x297mm.
 - Stampa 1 colore Pantane 300 U
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/54642242995_a016f70b63_w.jpg?width=400&amp;height=267&amp;name=54642242995_a016f70b63_w.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students from Shanghai High School International Division pose at a science fair exhibit with banners and a robot on display.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, dark, textured, bright colors, two tone, analogous colors, group, staged, amateur, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/web/resource/FIRST%20in%20the%20News/FIRST%20press%20room.jpg?width=2048&amp;height=1536&amp;name=FIRST%20press%20room.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals seated in front of a FIRST-branded backdrop during a studio interview setup with lighting and monitoring equipment.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, vertical composition, pattern, solid, textured, pastel colors, bright colors, analogous colors, staged, portrait, group, text heavy, graphic design, photorealism, fully focused subject, mid shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/tgoptions1.webp?width=2496&amp;height=1298&amp;name=tgoptions1.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured table showing availability of FIRST LEGO League and related programs by region and category.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, light, transparent, bright colors, complementary colors, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/20230420_bm_0125.jpg?width=2000&amp;name=20230420_bm_0125.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in safety goggles work on a complex robot at a FIRST Robotics Competition event.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, framed image, solid, blurred, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, close up shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/web/program/frc/resources/career-resources-scholarships_1280x850.webp?width=1280&amp;height=850&amp;name=career-resources-scholarships_1280x850.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people at a college fair booth, engaging with visitors at a Worcester Polytechnic Institute display.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, rule of third, solid, dark, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, text heavy, photorealism, graphic design, mid shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/web/program/frc/awards/dla-winners-2023.jpg?width=600&amp;height=400&amp;name=dla-winners-2023.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people in blue shirts pose with an adult at a FIRST Dean's List Awards event, standing in front of a branded backdrop.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, pattern, solid, bright colors, analogous colors, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/image-library/web/volunteers-championship.png?width=300&amp;height=201&amp;name=volunteers-championship.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in colorful costumes and accessories at a lively event, with one woman in a red cape smiling at the camera.
+- Keywords: bright, light on subject, colored, centered composition, audience perspective, rule of third, blurred, pattern, bright colors, complementary colors, analogous colors, group, candid, live stage, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/web/program/frc/events/district-map.png?width=2000&amp;name=district-map.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of the United States with selected states highlighted in blue against a white background.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, transparent, light, two tone, monotone, aquatic colors, abstract, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/web/program/frc/resources/2025-champs-eligibility-page.jpg?width=400" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in red shirts and hats take a selfie on stage, holding a trophy, with a crowd and stage lights in the background.
+- Keywords: bright, colored, light on subject, point of view shot, centered composition, audience perspective, blurred, dark, textured, bright colors, analogous colors, complementary colors, group, selfie, live stage, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.firstinspires.org/hs-fs/hubfs/1992_ghwbush_scan1_1.webp?width=2048&amp;height=1400&amp;name=1992_ghwbush_scan1_1.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people, including officials and students, observe a robot competition at the FIRST National Championship in February 1992.
+- Keywords: moderate, light on subject, soft, audience perspective, framed image, centered composition, textured, brick, dark, monotone, low saturation, pastel colors, candid, group, historical, vintage, text heavy, photorealism, multiple focal points, partly focused subject, wide angle shot, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

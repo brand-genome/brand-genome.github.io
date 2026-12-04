@@ -165,3 +165,88 @@ visual_term_image_urls: {}
 - Medium (500) Bold (700)
 - Oswald
 - Bold (700)
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Assembly/New%20Assembly%20Website/AW%20Team%20Photos/Angel/angel%20and%203%20friends.jpg?width=1290&amp;height=1039&amp;name=angel%20and%203%20friends.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women smiling together in a sunny park, taking a selfie with green trees and grass in the background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, vertical composition, blurred, textured, bright colors, pastel colors, analogous colors, selfie, group, candid, photorealism, amateur, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Assembly/New%20Assembly%20Website/AW_Pastel_Landscape_Mountains_Hero_Right_1920x1021px.jpg?width=1920&amp;height=1021&amp;name=AW_Pastel_Landscape_Mountains_Hero_Right_1920x1021px.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated landscape with a winding river, rolling hills, and a sunset sky, transitioning into a dark blue background.
+- Keywords: natural, soft, colored, bird eye view, panorama view, rule of third, solid, gradient, dark, sunset colors, pastel colors, analogous colors, landscape, abstract, botanical, illustration, graphic design, wave pattern, wide angle shot, multiple focal points, fully focused subject, negative space, asymmetry, high saturation
+
+#### Image 3
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Examining-Premium-Cost-by-age.png?width=590&amp;height=456&amp;name=Examining-Premium-Cost-by-age.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy infographic displaying long-term care insurance premium costs by age and gender, with data from AARP and Assembly.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, grayscale, two tone, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Assembly/New%20Assembly%20Website/AW_Journey_Lifetime_eBook_Thumbnail_Right_800px.png?width=223&amp;height=258&amp;name=AW_Journey_Lifetime_eBook_Thumbnail_Right_800px.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book cover with a scenic landscape illustration and bold text promoting financial planning and wealth building.
+- Keywords: bright, natural, soft, centered composition, vertical composition, framed image, solid, gradient, textured, autumnal colors, bright colors, complementary colors, product, landscape, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Assembly/New%20Assembly%20Website/AW%20Team%20Photos/Gabriel%20F.%20Burczyk/Gabriel-Burczyk-Family-8.jpg?width=235&amp;height=261&amp;name=Gabriel-Burczyk-Family-8.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young child in a blue jacket stands at a campsite, smiling near a cooking pan on a grill, with trees and camping gear in the background.
+- Keywords: natural, moderate, light on subject, high angle photo, rule of third, vertical composition, textured, wood, dark, two tone, analogous colors, candid, portrait, amateur, photorealism, vintage, incomplete art, mid shot, fully focused subject, shallow depth of field, low saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Assembly/New%20Assembly%20Website/AW%20Team%20Photos/Sydney%20Shaw/AW-Sydney-Shaw-Blue-Circle-500px.png?width=500&amp;height=331&amp;name=AW-Sydney-Shaw-Blue-Circle-500px.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed woman smiling in a circular teal-framed portrait with a bright, clean background.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, background as frame, two tone, aquatic colors, bright colors, portrait, staged, fashion, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Assembly/New%20Assembly%20Website/AW%20Team%20Photos/Valerie%20De%20Vol/4%20Val%20molly%20katie%20candid.jpg?width=1500&amp;height=1125&amp;name=4%20Val%20molly%20katie%20candid.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women smiling in a selfie indoors, with a blurred background featuring plants and windows.
+- Keywords: light on subject, soft, natural, point of view shot, centered composition, vertical composition, blurred, textured, wood, bright colors, analogous colors, pastel colors, selfie, group, portrait, photorealism, amateur, illustration, close up shot, fully focused subject, shallow depth of field, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Goldthorpe%20web%20blob.png?width=300&amp;height=300&amp;name=Goldthorpe%20web%20blob.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a purple shirt against a teal circular background, professionally lit and framed for a portrait.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, background as frame, two tone, bright colors, analogous colors, portrait, staged, professional, graphic design, photorealism, cut-out, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Assembly/New%20Assembly%20Website/AW%20Team%20Photos/Jesse%20Hindson/Jesse_Skiing_Profile_1200px.jpg?width=1200&amp;height=1983&amp;name=Jesse_Skiing_Profile_1200px.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in ski gear poses against a snowy mountain backdrop under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, bright colors, complementary colors, analogous colors, portrait, candid, landscape, photorealism, text heavy, incomplete art, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.letsassemble.com/hs-fs/hubfs/Assembly/New%20Assembly%20Website/AW%20Team%20Photos/Declan%20Lynch/AW-Declan-Lynch-SQ-800px.jpg?width=800&amp;height=728&amp;name=AW-Declan-Lynch-SQ-800px.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses and a green shirt looks off to the side in a softly lit, blurred indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, blurred, solid, bright, analogous colors, monotone, pastel colors, portrait, candid, staged, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+

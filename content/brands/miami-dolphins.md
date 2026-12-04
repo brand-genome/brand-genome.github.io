@@ -244,6 +244,91 @@ visual_term_image_urls: {}
 - Partner logos and the Miami Dolphins mark are equal in visual proportion and separated by a vertical line. Partner logos should always be placed on the right of the line with the Dolphins logo on the left.
 - There are unique partnership instances where specific branding is created in support of the partnership.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.clubs.nfl.com/image/private/t_editorial_landscape_8_desktop_mobile/t_lazy/f_auto/dolphins/zejqfckmcdddpje6dtaz.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://s44051.pcdn.co/wp-content/uploads/2023/05/122219-CINvsMIA-RK0414-1024x683.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Spectators in a stadium suite watch a football game, with a view of the field and crowd through large windows.
+- Keywords: natural, moderate, light on subject, audience perspective, point of view shot, framed image, blurred, transparent, textured, bright colors, aquatic colors, analogous colors, candid, group, live stage, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 3
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/dolphins/tgynis9jkihxtaagzwx5.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale image with indistinct text and shapes, featuring dark background and soft lighting.
+- Keywords: dark, soft, light on subject, centered composition, altered perspective, point of view shot, blurred, solid, grayscale, monotone, two tone, abstract, still-life, amateur, typography, text heavy, incomplete art, gaussian blur, unfocused subject, shallow depth of field, low contrast, negative space
+
+#### Image 4
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_png/dolphins/hup1bsii865xjuxufuzd.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale image with indistinct text and shapes, featuring soft lighting and a dark gradient background.
+- Keywords: dark, soft, moderate, centered composition, high angle photo, vertical composition, blurred, gradient, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, gaussian blur, unfocused subject, shallow depth of field, low contrast, negative space
+
+#### Image 5
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/dolphins/rfgdgb96fpzyskmsnw74.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale abstract image with indistinct shapes, possibly depicting motion or an obscured subject in a dark, soft-lit environment.
+- Keywords: dark, soft, moderate, centered composition, high angle photo, altered perspective, blurred, gradient, grayscale, monotone, two tone, abstract, action, street, incomplete art, vintage, gaussian blur, unfocused subject, shallow depth of field, low contrast, negative space
+
+#### Image 6
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/f_png/dolphins/i682biipcbxl3ap9nvnx.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A football player in action on the field, with a graphic overlay promoting how to watch Week 14 on CBS and Paramount+.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, blurred, solid, textured, bright colors, complementary colors, two tone, action, sports, staged, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://static.clubs.nfl.com/image/upload/t_new_photo_album/t_lazy/f_auto/dolphins/jzvfhgu5luwkwaoj57cn.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four Miami Dolphins players in red practice jerseys and white helmets during a training session, one holding a football.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, horizontal composition, blurred, solid, light, bright colors, complementary colors, two tone, action, group, candid, photorealism, incomplete art, wave pattern, shallow depth of field, partly focused subject, isolated focal point, motion capture, negative space, high contrast
+
+#### Image 8
+
+<img src="https://static.clubs.nfl.com/image/upload/t_new_photo_album_2x/f_auto/dolphins/uzxmdcybga5nipq69pui.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Miami Dolphins quarterback in a red jersey prepares to throw a football during a sunny outdoor practice session.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, solid, gradient, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, high saturation, negative space
+
+#### Image 9
+
+<img src="https://static.clubs.nfl.com/image/upload/t_new_photo_album/t_lazy/f_auto/dolphins/x1nbkb54uqi125lu2lm5.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively indoor gathering of people in Miami Dolphins jerseys, dining and socializing in a modern venue with teal chairs and patterned walls.
+- Keywords: bright, moderate, light on subject, high angle photo, centered composition, audience perspective, pattern, textured, dark, bright colors, analogous colors, aquatic colors, candid, group, interior, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, neutral density filter
+
+#### Image 10
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_png/dolphins/hib12styp5mrqndob3sw.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale image with text elements, likely a graphic design or abstract composition with soft lighting and shallow depth.
+- Keywords: moderate, soft, light on subject, centered composition, rule of third, high angle photo, blurred, solid, light, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, gaussian blur, unfocused subject, shallow depth of field, pixelated image, low contrast, low saturation
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -228,6 +228,91 @@ visual_term_image_urls: {}
 - Elementos adicionais da marca derivam do logo 2D MEO. Têm como objetivo dinamizar as peças de comunicação e ambientes.
 - Elementos adicionais 3D da marca MEO têm como objetivo dinamizar as peças de comunicação e ambientes. As suas formas derivam do logo MEO, e assumem as várias cores da marca.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://medias.fcacanada.ca//specs/alfaromeo/tonalephev/year-2025/media/images/model-tray/CC25_GC9L74_2DB_PRR_APA_XXX_XXX_XXX_7f369e38d999c7f44b11f2052c074778-480x243.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Alfa Romeo SUV photographed in a studio setting with a clean white background, showcasing its design and features.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, bright colors, monotone, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://medias.fcacanada.ca//specs/alfaromeo/media/images/history/designer//pininfarina_945cf18b221c96f8d432c9f646bcd585.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage white convertible car photographed in studio lighting with a dark gradient background, showcasing classic design and elegance.
+- Keywords: studio, light on subject, soft, centered composition, rule of third, corner shot, solid, dark, gradient, monotone, grayscale, two tone, product, staged, historical, vintage, photorealism, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, vignette
+
+#### Image 3
+
+<img src="https://medias.fcacanada.ca//specs/alfaromeo/giulia/year-2025/media/images/competitive-compare/2025-alfa-comp-comp-guilia-hero_ef0a58cf6810d2bec3e43c6286f3b039-1200x800.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant blue Alfa Romeo sedan parked in front of a stone building, showcasing its sleek design and glossy finish.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, low angle photo, textured, solid, dark, bright colors, analogous colors, aquatic colors, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://medias.fcacanada.ca//specs/alfaromeo/tonalephev/year-2025/media/images/sufu-email/2024-tonale-phev-sufu-signup_d91bff59b646862552e4af478abd754f-369x262.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant green SUV parked on a city street, with a stone building in the background, captured in natural daylight.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, solid, blurred, bright colors, analogous colors, two tone, product, street, staged, photorealism, graphic design, typography, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://medias.fcacanada.ca//specs/alfaromeo/media/images/offers/2026-alfa-giulia-offer_929b3e18df7701761ebb45592590d483-1000x1000.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green Alfa Romeo sedan in motion on a winding road, set against a blurred natural landscape during golden hour.
+- Keywords: natural, light on subject, soft, rule of third, low angle photo, centered composition, blurred, textured, dark, analogous colors, autumnal colors, bright colors, action, product, staged, photorealism, illustration, motion blur, shallow depth of field, fully focused subject, motion capture, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://medias.fcacanada.ca//specs/alfaromeo/stelvio/year-2025/media/images/vlp-gallery/2025-stelvio-gallery-thumbnail-03_2b3efdea4bb1958cca414e073f661566-1400X1400.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a red Alfa Romeo car's front grille and headlights on a textured ground surface.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, textured, blurred, solid, bright colors, analogous colors, two tone, product, staged, still-life, photorealism, graphic design, symmetric, close up shot, fully focused subject, isolated focal point, high saturation, high contrast
+
+#### Image 7
+
+<img src="https://medias.fcacanada.ca//specs/alfaromeo/media/images/offers/2026-alfa-romeo-giulia-hp-offer_32959a005f737d3337e1a84f0bc1ba0e-1440x729.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green Alfa Romeo sedan in motion on a winding road, captured with natural lighting and a blurred background.
+- Keywords: natural, light on subject, soft, rule of third, low angle photo, centered composition, blurred, textured, dark, analogous colors, autumnal colors, bright colors, action, product, staged, photorealism, illustration, shallow depth of field, fully focused subject, motion blur, motion capture, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://medias.fcacanada.ca//specs/alfaromeo/giulia/year-2025/media/images/pano/2025-Giulia-Performance-Hero_d6a0842bf963b09c96a8f33ec2266f48-1600x600.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Alfa Romeo sedan in motion on a road, with blurred green fields and trees in the background under soft natural light.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, centered composition, blurred, textured, gradient, bright colors, complementary colors, analogous colors, product, action, staged, photorealism, graphic design, motion blur, fully focused subject, shallow depth of field, motion capture, high contrast, high saturation
+
+#### Image 9
+
+<img src="https://medias.fcacanada.ca//specs/alfaromeo/stelvio/year-2025/media/images/vlp-gallery/2025-stelvio-gallery-03_9f7067cb5b9d9f8c833086b868f21221-1520x734.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a red Alfa Romeo car's front, showcasing headlights, grille, and wheel with vibrant lighting and sharp details.
+- Keywords: natural, bright, light on subject, low angle photo, corner shot, centered composition, textured, blurred, solid, bright colors, analogous colors, two tone, product, staged, still-life, photorealism, graphic design, incomplete art, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://medias.fcacanada.ca/jellies/renditions/2026/365x232/CC26_GUGL74_2DM_PW1_APA_XXX_XXX_XXX.de30237ed6c05876b86eadf7f5757f58.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Alfa Romeo SUV photographed in a studio setting with clean lighting and a solid background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, bright colors, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

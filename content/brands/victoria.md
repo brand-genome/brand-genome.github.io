@@ -429,3 +429,88 @@ visual_term_image_urls: {}
 - BRAND PERSONALITY The Wise Visionary – expanding peoples’ consciousness, making the ordinary extraordinary, leaving people in amazement and wonder
 - BRAND PERSONALITY The Courageous Leader – determined to improve the world
 - BRAND PERSONALITY The Playful Creator – contextually expressing unconventional thinking and change
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.justice.vic.gov.au/themes/contrib/djr_bootstrap/images/vic-brand/print-banner.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometric abstract design with blue gradient shapes on a white background, featuring sharp angles and modern composition.
+- Keywords: bright, colored, light on subject, corner shot, centered composition, vertical composition, solid, gradient, two tone, analogous colors, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.vic.gov.au/sites/default/files/2025-05/DPC110-OpeningDoors_Primary-campaign-graphic_699X411_V01.png?width=715" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of modern front doors in various colors and styles, showcasing architectural design and exterior aesthetics.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, framed image, solid, textured, background as frame, bright colors, two tone, analogous colors, architectural, product, interior, photorealism, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.vic.gov.au/sites/default/files/2020-01/Am-I-at-risk-of-fire-burning-house.png?width=768" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An old wooden house engulfed in flames, surrounded by trees, captured in a natural, dramatic outdoor setting.
+- Keywords: natural, hard, light on subject, framed image, rule of third, centered composition, textured, blurred, dark, sunset colors, high contrast, autumnal colors, landscape, action, historical, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, asymmetry, motion capture
+
+#### Image 4
+
+<img src="https://www.vic.gov.au/sites/default/files/2026-02/25-089-Protect_Wordmark_Colour.png?width=825" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold orange 'PROTECT' text with a diagonal slash on a white background, emphasizing clarity and design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, corner shot, solid, transparent, monotone, two tone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.vic.gov.au/sites/default/files/2025-06/SES-attending-to-storm-damage-on-a-street.jpg?width=768" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: SES rescue teams clear fallen trees from a road after a storm, with emergency vehicles and damaged vehicles visible.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, blurred, dark, bright colors, complementary colors, analogous colors, candid, action, street, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.vic.gov.au/sites/default/files/2023-05/TYNTK.jpg?width=328" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling teacher interacts with young children at a table in a bright classroom setting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, solid, blurred, bright colors, analogous colors, pastel colors, candid, group, portrait, photorealism, staged, illustration, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.vic.gov.au/sites/default/files/2021-01/NDIS-worker-screening-check-primary-campaign.jpg?width=715" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and a boy with glasses play with bubbles outdoors on a sunny day, smiling and engaged in a joyful moment.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, bright colors, analogous colors, complementary colors, candid, portrait, amateur, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.vic.gov.au/sites/default/files/2023-09/CG-queensliff.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rescue boat on calm blue waters with a lighthouse and rocky coastline in the background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, textured, gradient, bright colors, aquatic colors, complementary colors, action, landscape, candid, photorealism, text heavy, wave pattern, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.vic.gov.au/sites/default/files/2023-07/Support-for-veterans-feature-image.png?width=768" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Line art illustration of multiple military personnel in various uniforms against a pastel gradient background.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, rule of third, gradient, solid, light, pastel colors, monotone, two tone, group, portrait, abstract, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, isolated focal point, asymmetry, low saturation, negative space
+
+#### Image 10
+
+<img src="https://www.seniorsonline.vic.gov.au/_nuxt/img/torres-strait-islander-flag.64def33.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flag with horizontal green and blue stripes, black borders, and a white emblem with a star in the center.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, symmetric, solid, light, two tone, complementary colors, bright colors, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+

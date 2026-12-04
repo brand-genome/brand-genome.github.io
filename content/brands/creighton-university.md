@@ -400,6 +400,91 @@ visual_term_image_urls: {}
 - The 2500 California Plaza address is still usable, but it is not as streamlined as the ZIP+4 system, which is designed for more timely and efficient mail delivery across campus.
 - Creighton University has operations at several campus facilities within Omaha and the surrounding areas. The addresses to the right are approved for use.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.creightonian.com/wp-content/uploads/2026/05/Screenshot_30-4-2026_222645_-768x358.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale street map showing Cuming, Burt, and Cass Streets with numbered blocks and building outlines.
+- Keywords: bright, moderate, soft, bird eye view, centered composition, vertical composition, solid, light, transparent, grayscale, monotone, two tone, architectural, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 2
+
+<img src="https://alumni.creighton.edu/sites/default/files/styles/ur_800_scale_width/public/overheadwys.jpg?itok=2D88i-Bf" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial rendering of a sports complex with baseball field, buildings, and green spaces, showcasing architectural design and urban planning.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, analogous colors, two tone, architectural, illustration, staged, graphic design, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.creightonian.com/wp-content/uploads/2025/12/IMG_1438-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Female volleyball players in action during a match, with one spiking the ball over the net as opponents block.
+- Keywords: bright, light on subject, hard, low angle photo, audience perspective, rule of third, blurred, dark, textured, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, motion capture, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.creighton.edu/sites/default/files/styles/header_image/public/2025-01/deglman-center-hero.webp?itok=yqBYC4KH" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of historic stone church and adjacent building under clear blue sky, surrounded by autumn trees.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, gradient, textured, autumnal colors, bright colors, analogous colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 5
+
+<img src="https://www.creightonian.com/wp-content/uploads/2025/04/67b611c952f16.image_-1024x682.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three female basketball players in white Creighton jerseys posing together at a game, with a blurred audience in the background.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, rule of third, blurred, dark, textured, bright colors, analogous colors, two tone, group, portrait, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.creightonian.com/wp-content/uploads/2026/04/AKS_0206-scaled.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four softball players stand on a field holding flowers, with framed jerseys in front of them during a nighttime ceremony.
+- Keywords: light on subject, bright, soft, centered composition, framed image, audience perspective, blurred, dark, textured, two tone, complementary colors, bright colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.creightonian.com/wp-content/uploads/2026/03/PowerliftingArt-1-200x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a muscular man in a tank top, yelling, with a textured dark background and dramatic lighting.
+- Keywords: moderate, light on subject, soft, vertical composition, centered composition, low angle photo, textured, dark, solid, grayscale, monotone, two tone, portrait, staged, abstract, illustration, photorealism, incomplete art, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://alumni.creighton.edu/sites/default/files/styles/ur_640_scale_width/public/CCASGeneral_FeatImageOption2_0.jpg?itok=L2m03Ine" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a Creighton Bluejays shirt stands in a laboratory, with scientific equipment blurred in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, wood, bright colors, complementary colors, analogous colors, portrait, candid, staged, photorealism, text heavy, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.creighton.edu/sites/default/files/styles/header_image/public/2025-01/diversity-inclusion-hero.webp?itok=6ohhALm6" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, clear day view of a grand stone church with twin spires, a fountain, and benches in a paved plaza, with a modern building in the background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, solid, textured, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, symmetric, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.creightonian.com/wp-content/uploads/2026/02/AKS_8763-scaled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a white jersey with 'GRAVES 5' is embraced by a coach during a game, with a blurred crowd in the background.
+- Keywords: bright, light on subject, soft, audience perspective, point of view shot, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, action, live stage, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

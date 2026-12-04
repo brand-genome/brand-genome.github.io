@@ -320,6 +320,91 @@ visual_term_image_urls: {}
 - NOTE: A proof point may be featured in green type below a headline.
 - Right justification may be used for short headlines or when it is essential in layout.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://specialmissions.txtav.com/-/media/special-missions/aftermarket/proadvantage/proadvantage_program_aftermarket_14-949_497.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white propeller plane flies over a winding river in a golden marshland during sunset.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, sunset colors, analogous colors, autumnal colors, landscape, action, sky, photorealism, illustration, staged, fully focused subject, wide angle shot, multiple focal points, motion capture, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://beechcraft.txtav.com/-/media/beechcraft/images/aircraft/king-air/350er/exterior-gallery/ka350er-ext-gallery-14-945_1187.jpg?la=en&amp;h=400&amp;w=800&amp;hash=0B43C2A00DCB8C62258B6E378B093360" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a vintage-style pendant light with a wire cage and warm glow, set against a softly blurred background.
+- Keywords: soft, light on subject, colored, low angle photo, centered composition, point of view shot, blurred, textured, light, monotone, analogous colors, sunset colors, product, still-life, interior, vintage, photorealism, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://txtav.com/-/media/textron-aviation/images/careers/military/john-joaish-team.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in branded polo shirts smiling, split diagonally, in a professional indoor setting with blurred background.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, rule of third, blurred, solid, light, two tone, monotone, bright colors, portrait, candid, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, asymmetry, cut-out, high contrast
+
+#### Image 4
+
+<img src="http://txtav.com/-/media/textron-aviation/images/service/service-centerrs/new-york-service-center/newyork-service-collage.jpg?la=en&amp;h=691&amp;w=856&amp;hash=9CA6CF30D0117998A55B4165C800C22E" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage showing aircraft maintenance, a lounge area, and tail painting, highlighting aviation operations and facilities.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, low angle photo, blurred, dark, textured, monotone, bright colors, analogous colors, interior, candid, architectural, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://defense.txtav.com/-/media/beechcraft-defense/images/at-6/missonready/missionready_homelanddefense.jpg?la=en&amp;h=417&amp;w=700&amp;hash=2D9CFFB16D8F5F59046A58D336E0AD41" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Pilot in cockpit wearing helmet and oxygen mask, flying above clouds and landscape, viewed from inside the aircraft.
+- Keywords: natural, bright, light on subject, point of view shot, framed image, centered composition, blurred, transparent, textured, monotone, analogous colors, dark, action, portrait, candid, photorealism, incomplete art, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://hawker.txtav.com/-/media/hawker/images/global/hawker-care/header-plane.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white private jet with red accents is shown in a high-angle studio shot against a transparent background.
+- Keywords: bright, light on subject, studio, centered composition, high angle photo, vertical composition, transparent, solid, monotone, two tone, bright colors, product, staged, still-life, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric
+
+#### Image 7
+
+<img src="https://cessna.txtav.com/-/media/cessna/images/aircraft/jets/cj4-gen3/specs/cj4g3_height.png?la=en&amp;h=644&amp;w=1900&amp;hash=D0771EC2CC6838933E21BDD20372F510" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a Cessna Citation CJ4 private jet with a white and blue livery, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, high angle photo, solid, transparent, light, two tone, analogous colors, bright colors, product, staged, architectural, illustration, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, cut-out, negative space
+
+#### Image 8
+
+<img src="https://cessna.txtav.com/-/media/cessna/images/aircraft/piston/skyhawk/specs/skyhawk_length.png?la=en&amp;h=652&amp;w=1900&amp;hash=52372B137F56ED68D6CCE28615FF146A" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Cessna Skyhawk aircraft with blue and gray stripes, shown in side profile against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, point of view shot, solid, transparent, light, two tone, analogous colors, bright colors, product, staged, still-life, illustration, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, cut-out, negative space
+
+#### Image 9
+
+<img src="https://cessna.txtav.com/-/media/cessna/images/aircraft/piston/turbo-skylane/exterior-360/t182glide3600097.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and white Cessna Skylane TC aircraft in a studio-style render with clean background and sharp details.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, high angle photo, solid, transparent, two tone, complementary colors, bright colors, product, staged, still-life, illustration, graphic design, photorealism, fully focused subject, isolated focal point, wide angle shot, artificial shadow, cut-out, negative space
+
+#### Image 10
+
+<img src="https://upgrades.txtav.com/-/media/upgrades/images/pages/avionics/dual-mcdu-replacement/capture.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a cockpit display screen showing flight navigation data with colorful text on a gradient background.
+- Keywords: colored, moderate, light on subject, corner shot, point of view shot, high angle photo, gradient, textured, dark, galaxy colors, bright colors, complementary colors, product, still-life, abstract, text heavy, graphic design, typography, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

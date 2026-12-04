@@ -467,6 +467,51 @@ visual_term_image_urls: {}
 - PowerPoint template
 - For all visual identity assets, contact: brandtools@impinj.com
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.impinj.com/getmedia/626970e1-7be8-47aa-85b4-785b9200878e/Avery-Announcement-blog_Listing-Image-600x400.png?width=600&amp;height=400&amp;ext=.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Side-by-side logos of Avery Dennison and Impinj on red and white backgrounds, featuring clean typography and brand symbols.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, symmetric, gradient, solid, two tone, complementary colors, bright colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.impinj.com/getmedia/22576af8-0f29-40e3-bb08-6b82963613fa/impinj-building-2.jpg?width=600&amp;height=400&amp;ext=.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A twilight cityscape featuring illuminated buildings, with a prominent 'IMPRINT' sign, framed by trees and a dark sky.
+- Keywords: dark, natural, soft, high angle photo, vertical composition, centered composition, gradient, blurred, monotone, analogous colors, architectural, landscape, street, photorealism, typography, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 3
+
+<img src="https://www.impinj.com/getmedia/ecde802c-e8ae-49d8-8c33-dedeaf76b26d/Impinj-customers-400x600@2x.jpg?width=400&amp;height=600&amp;ext=.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid of six company logos including Adient, Cisco, Coca-Cola, Haier, Topgolf, and Volvo on a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, bright colors, two tone, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.impinj.com/getmedia/8d2226e7-aea3-4e41-9274-3346f3c49498/Impinj-R700-Listing-600x400@2x.jpg?width=600&amp;height=400&amp;ext=.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Impinj R700 device with four connectors, displayed against a blue gradient background with digital patterns.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, high angle photo, gradient, pattern, textured, two tone, complementary colors, aquatic colors, product, still-life, staged, graphic design, illustration, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://embed-ssl.wistia.com/deliveries/a24670e0f4f7c8a094ae94a311ee86c5.webp?image_crop_resized=640x360" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man examines a specimen through a Leica microscope in a lab with computer monitors in the background.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, vertical composition, solid, blurred, light, bright colors, complementary colors, two tone, candid, portrait, product, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

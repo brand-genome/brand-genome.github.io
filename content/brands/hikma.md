@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hikma.com/media/cbqp2iiw/hussein-arkhagha-insight-image.jpg?width=798&amp;height=506&amp;v=133715727945070000&amp;format=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a bald man in a dark suit and blue tie, against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.hikma.com/media/b2qdil2l/508x446-1-790x506.jpg?width=508&amp;height=446&amp;v=133988957905670000&amp;format=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses and a beard wearing a gray polo shirt, standing against a plain light background in a straightforward portrait shot.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, two tone, grayscale, portrait, staged, amateur, photorealism, incomplete art, text heavy, fully focused subject, close up shot, isolated focal point, neutral density filter, low contrast, negative space
+
+#### Image 3
+
+<img src="https://www.hikma.com/media/1fzfyt2u/img_1161.png?rmode=max&amp;width=405&amp;height=548" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with long dark hair, wearing a dark blazer, against a blurred warm-toned background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, framed image, blurred, solid, dark, monotone, analogous colors, portrait, staged, beauty, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, vignette, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.hikma.com/media/t1qbtrku/bassam.jpg?width=508&amp;height=446&amp;v=133566295689700000&amp;format=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a dark suit and pink tie, smiling against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.hikma.com/media/kh5dh3s5/employee-in-the-office-04.jpeg?width=800&amp;height=947&amp;v=133521574467730000&amp;format=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a striped shirt and glasses laughs while sitting at a desk in a bright office environment.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, blurred, transparent, light, monotone, two tone, bright colors, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.hikma.com/media/c1vmbbd1/injectables-port-25.jpg?width=800&amp;height=947&amp;v=133988963301530000&amp;format=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat examines a test tube under bright lighting, with a blurred laboratory background.
+- Keywords: bright, soft, light on subject, low angle photo, rule of third, vertical composition, blurred, solid, light, bright colors, analogous colors, two tone, portrait, staged, candid, photorealism, text heavy, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.hikma.com/media/0rflkh54/medical-reps-office-shot.jpg?width=800&amp;height=947&amp;v=133500428391730000&amp;format=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in business attire collaborate on a tablet in a modern office setting.
+- Keywords: bright, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, transparent, light, analogous colors, monotone, two tone, staged, portrait, group, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.hikma.com/media/qlgfwrpy/op-employees-walking-hallways-sterile-small.jpg?width=800&amp;height=947&amp;v=133513871618300000&amp;format=webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in blue scrubs and hairnets walk down a bright, sterile hallway in a cleanroom environment.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, light, monotone, bright colors, two tone, architectural, candid, interior, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ba73ddd7a6094d9da9f4e1/f9bcc76c-63f6-4c29-acf2-bb2ca43c6b33/EHRon+HP_2.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of volunteers in blue vests assist individuals in a clinic setting, focusing on a tablet device.
+- Keywords: natural, moderate, light on subject, high angle photo, point of view shot, audience perspective, textured, solid, wood, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, incomplete art, mid shot, multiple focal points, partly focused subject, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.hikma.com/media/5v5new3o/zeena-murad.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long hair in a bright, modern office setting, wearing a beige cardigan over a white top.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, light, textured, pastel colors, analogous colors, bright colors, portrait, staged, interior, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

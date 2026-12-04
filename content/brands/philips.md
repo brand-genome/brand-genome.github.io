@@ -160,6 +160,91 @@ visual_term_image_urls: {}
 - [https://philips.com.au](https://philips.com.au)
 - [https://philips.co.nz](https://philips.co.nz)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.usa.philips.com/c-dam/b2c/category-pages/health-and-wellness/OHC-blog-articles/halitosis/woman-men-smiling-kitchen-article-thumbnail.jpg?wid=305&amp;hei=172" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white blouse smiles warmly at a man in a bright, blurred indoor setting.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, transparent, bright colors, monotone, pastel colors, portrait, candid, staged, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.usa.philips.com/c-dam/b2c/philips-one/yellow-handle-sub.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white t-shirt brushing his teeth in a bathroom with yellow tiled walls and a towel hanging nearby.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, light, pastel colors, analogous colors, bright colors, portrait, staged, interior, photorealism, graphic design, illustration, fully focused subject, mid shot, isolated focal point, high saturation, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.lighting.philips.com/content/dam/signify-multibrand/master/applications/office/discover-philips-trueslim.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A long, black, perforated metal strip with a small end cap, isolated on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.usa.philips.com/c-dam/b2c/philips-one/miami-new-feature.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A coral-colored Philips electric toothbrush with its case, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, pastel colors, bright colors, monotone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.usa.philips.com/c-dam/b2c/domestic-appliances/garment-care/group-page/gen-z/lifecycle-feature-thumbnail-desktop.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling couple in vibrant outfits poses closely together outdoors under a bright blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, bright colors, complementary colors, analogous colors, fashion, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.usa.philips.com/c-dam/b2c/master/experience/ho/watercare/everyday-bottle-l.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a car holds a mint green water bottle with a straw, viewed from the side with a blurred outdoor background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, solid, textured, pastel colors, two tone, analogous colors, product, candid, still-life, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.usa.philips.com/c-dam/b2c/category-pages/Household/kitchen-appliances/updated/pasta-maker.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A variety of colorful pasta types arranged on a wooden board, showcasing different shapes and hues in a still-life composition.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, wood, textured, solid, bright colors, analogous colors, pastel colors, still-life, product, staged, photorealism, fully focused subject, close up shot, multiple focal points, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://www.usa.lighting.philips.com/consumer/outdoor-lighting/_jcr_content/root/responsive_grid_comp/section_component_13/responsivegrid/story_cards_componen_1130761205/item_1739435388903.signifyimg.82.320.jpeg/1742309694441.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Outdoor solar pathway lights illuminate a garden path at night, with a blurred house and greenery in the background.
+- Keywords: soft, natural, light on subject, low angle photo, centered composition, rule of third, blurred, textured, wood, analogous colors, warm colors, two tone, landscape, product, still-life, photorealism, staged, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.usa.philips.com/c-dam/b2bhc/master/About-Us/contact-us/1a_contact-us-main-L.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a call center wearing a headset, working at a desk with dual monitors and office supplies.
+- Keywords: moderate, soft, light on subject, point of view shot, rule of third, audience perspective, solid, blurred, dark, monotone, analogous colors, candid, portrait, interior, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, low contrast
+
+#### Image 10
+
+<img src="https://www.usa.philips.com/c-dam/corporate/newscenter/global/standard/resources/healthcare/2026/ai-moves-from-promise-to-practice/philips-brings-innovation-and-entertainment-thumbnail.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks into a microphone on stage under a bubble arch, with a product display in the background and audience members in the foreground.
+- Keywords: light on subject, moderate, soft, audience perspective, framed image, centered composition, blurred, gradient, background as frame, galaxy colors, bright colors, complementary colors, live stage, candid, group, graphic design, photorealism, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

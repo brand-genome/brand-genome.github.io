@@ -84,6 +84,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://world.casio.com/content/casio/locales/intl/en/corporate/corporate/library/_jcr_content/root/responsivegrid/container_713978428_/container/container_copy_56779/container_copy/container_1628324320/container/image.casiocoreimg.jpeg/1770359617419/panel-sustainability-2025-en.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometrically designed cover for Casio's Sustainability Report 2025 with orange gradients and centered text.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, vertical composition, gradient, pattern, background as frame, analogous colors, pastel colors, sunset colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://world.casio.com/content/dam/casio/global/corporate/en/corporate/history/chapter04/img52.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver digital watch with a photo display and text, shown against a light background in a studio product shot.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, blurred, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://protrek.com/img/casio-mens-outdoor-watch-top.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a black and silver Casio Pro Trek watch with digital and analog displays, set against a transparent background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, dark, monotone, two tone, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 4
+
+<img src="https://world.casio.com/content/casio/locales/intl/en/corporate/ir/library/annual/2019/_jcr_content/root/responsivegrid/container_713978428_/container_455534647/container_1858680791/container/container/container_copy_copy_/container/image_copy.casiocoreimg.jpeg/1705907529693/report-2019-en.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract design of triangular shapes flowing across a white background with Casio's 2019 Integrated Report text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, bright colors, complementary colors, analogous colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 5
+
+<img src="https://world.casio.com/content/casio/locales/intl/en/corporate/csr/environment/recycle_greenstar/_jcr_content/root/responsivegrid/container_713978428_/container/container_copy_21253_367432764/container_468445015/container/container_copy/image_copy_1742259400.casiocoreimg.png/1767759375353/recycle-02.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pyramid diagram showing Casio Green Star and Super Green Star products with environmental performance labels.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, two tone, analogous colors, pastel colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://world.casio.com/content/casio/locales/intl/en/corporate/csr/environment/balance/_jcr_content/root/responsivegrid/container_713978428_/container/container_copy_21253_367432764/container_1741906644/container/image_copy.casiocoreimg.jpeg/1767759387650/balance.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed infographic showing Casio's fiscal 2025 material balance with inputs, outputs, and environmental impacts.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://world.casio.com/content/casio/locales/intl/en/corporate/ir/individual/_jcr_content/root/responsivegrid/container_190930776_/container_1173324820/image.casiocoreimg.jpeg/1705910343341/ir-category-img06.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of two hands shaking, one in a gray sweater and the other in a plaid shirt, against a bright, blurred background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, solid, monotone, two tone, grayscale, candid, staged, portrait, photorealism, vintage, graphic design, close up shot, shallow depth of field, isolated focal point, high contrast, low saturation, negative space
+
+#### Image 8
+
+<img src="https://world.casio.com/content/casio/locales/intl/en/corporate/ir/_jcr_content/root/responsivegrid/container_513244870__1343869037/container_1149850326_1380949444/container_1270466275_264388345/container_39885417/container_copy_73560_1919204230/container_copy_copy/container/image.casiocoreimg.jpeg/1780302304512/ir-img06.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of two hands shaking, one in a gray sweater and the other in a checkered shirt, against a bright, blurred background.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, bright, transparent, monotone, two tone, grayscale, staged, portrait, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://world.casio.com/content/dam/casio/global/support/sites/images/product-category/panel_calculators.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Casio calculators displayed side by side against a clean white background, showcasing their design and display features.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, monotone, bright colors, product, still-life, staged, graphic design, text heavy, photorealism, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://world.casio.com/content/dam/casio/global/corporate/en/corporate/brothers/story01/image_02_sp.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white historical photo of a worker in uniform operating machinery in a dimly lit industrial setting.
+- Keywords: dark, light on subject, hard, centered composition, vertical composition, audience perspective, blurred, textured, grayscale, historical, candid, portrait, vintage, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

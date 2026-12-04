@@ -196,6 +196,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.sanity.io/images/kbqq3e0r/production/3e986133690965ae2144e15e80554289062fe2b0-800x445.jpg?w=1920&amp;q=100" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals pose in stylish outfits against a concrete wall, featuring bold graphics and branding.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, solid, dark, bright colors, complementary colors, two tone, fashion, portrait, staged, graphic design, typography, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://cdn.sanity.io/images/kbqq3e0r/production/1c6b3aa922723d46ca605537d3a58dc04283a4d9-1200x667.jpg?w=1920&amp;q=100" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand pours honey hot sauce over a KFC Fan Favorites Box filled with fried chicken, fries, biscuits, and dipping sauces.
+- Keywords: bright, studio, light on subject, high angle photo, centered composition, rule of third, solid, light, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://cdn.sanity.io/images/kbqq3e0r/production/1b40b960e14251f9d1c7f8d33691fa86f14d52c6-1200x667.jpg?w=1920&amp;q=100" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A KFC Original Recipe Tenders Box with fries and sauces, displayed on a table with a scenic background and promotional text.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, framed image, blurred, textured, background as frame, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 4
+
+<img src="https://cdn.sanity.io/images/kbqq3e0r/production/2699feabb5920cb7888ade86328876648a34bcc3-824x876.jpg?w=1920&amp;q=100" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern KFC restaurant at dusk, featuring red perforated walls, illuminated signage, and a clear view of the entrance and surrounding street.
+- Keywords: natural, moderate, light on subject, low angle photo, corner shot, centered composition, textured, gradient, solid, bright colors, two tone, complementary colors, architectural, street, interior, photorealism, typography, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/9tka4b3550oc/5PRA2oLJi5A30yvZBKreLa/6cb940211bd0fef95ef3255922620eff/KFC_Box_Feasts_Items.png?q=75&amp;w=1680" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant studio shot of KFC fried chicken sandwiches, fries, and drinks arranged on a red tiled surface.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, audience perspective, pattern, textured, solid, bright colors, analogous colors, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, artificial shadow
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/9tka4b3550oc/7lDlLllnU75ApdRkslYgC6/ba103c810bf21bd77eb46efe184b6e4f/MA_family_2.png?w=256" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family enjoys a meal together at a Kentucky Fried Chicken restaurant, seated around a red table with food and drinks.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, wood, textured, solid, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://cdn.sanity.io/images/kbqq3e0r/production/9d204867651f37f85ebe388136cc192367f34d52-2880x792.jpg?w=1920&amp;q=100" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A KFC bucket filled with fried chicken, tortilla chips, and coleslaw, presented against a black background with branding visible.
+- Keywords: studio, light on subject, soft, centered composition, high angle photo, corner shot, solid, dark, black, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, artificial shadow
+
+#### Image 8
+
+<img src="https://cdn.sanity.io/images/kbqq3e0r/production/8cab9a549a5bc09e4bcc391632d8640d495f4bd3-1200x667.png?w=1920&amp;q=100" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of Kentucky Fried Chicken buckets and pieces with dipping sauces, presented in a bright, studio-lit setting.
+- Keywords: bright, studio, light on subject, centered composition, point of view shot, audience perspective, blurred, solid, light, bright colors, two tone, analogous colors, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.sanity.io/images/kbqq3e0r/production/3ea02604a1f0ba5bce8c6ff020013d78689f169f-2048x1536.jpg?w=1920&amp;q=100" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people posing together in a modern office space, smiling and making gestures, with colorful decor and large windows in the background.
+- Keywords: bright, light on subject, soft, fish eye view, high angle photo, altered perspective, textured, transparent, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://cdn.sanity.io/images/kbqq3e0r/production/5ef67e9fb289fb2152c7657f67d569a069a408c4-1522x968.png?w=1920&amp;q=100" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six women in a virtual meeting grid, each with a name tag, against a purple gradient background with partial text 'WOMEN'S STORY HEALTH'.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, vertical composition, gradient, solid, dark, pastel colors, bright colors, analogous colors, portrait, group, staged, graphic design, text heavy, typography, fully focused subject, close up shot, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

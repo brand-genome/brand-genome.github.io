@@ -190,6 +190,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/inline-images/TTU%20BBM%20lancement.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in formal attire participates in a ceremonial wood-cutting event in a workshop setting.
+- Keywords: moderate, natural, light on subject, centered composition, audience perspective, vertical composition, textured, wood, solid, monotone, analogous colors, dark, group, staged, architectural, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/inline-images/Mediation.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Scrabble tiles spelling 'MEDIATION' arranged on a wooden surface with scattered letters around.
+- Keywords: natural, soft, light on subject, high angle photo, corner shot, rule of third, wood, textured, solid, monotone, two tone, still-life, product, staged, typography, text heavy, incomplete art, close up shot, fully focused subject, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/inline-images/AP%202026%20SB_web_0.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated poster for a 2026 project call by ICF Habitat and SNCF Immobilier, featuring community illustrations and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, bright colors, analogous colors, illustration, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/inline-images/Laur%C3%A9ats%20Appel%20%C3%A0%20Projets%202026_0.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale table listing cities, residences, associations, and projects in a structured grid format.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, grayscale, monotone, two tone, still-life, product, amateur, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/styles/medium/public/page-img-thumbs/CG.jpeg.jpg?itok=4Qm31CCZ" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses and short brown hair, wearing a dark jacket, standing outdoors with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, solid, monotone, two tone, analogous colors, portrait, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/inline-images/2010G-024Alis-Miramas%20.JPG" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A painted rock-filled gabion bench with a wooden top, placed on grass near a wooden fence.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, rule of third, textured, wood, solid, bright colors, analogous colors, complementary colors, still-life, landscape, amateur, photorealism, incomplete art, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/inline-images/residence_zup_du_lac_moins_1Mo_0.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of a modern white building framed by green tree branches under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, framed image, solid, background as frame, monotone, bright colors, analogous colors, architectural, botanical, landscape, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/inline-images/Montage%20photo%20Villemomble%201511.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of four street scenes showing people at a memorial event with candles, an excavator, and a performer, under overcast lighting.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, blurred, textured, dark, monotone, pastel colors, analogous colors, street, candid, group, photorealism, live stage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/inline-images/Notre%20organisation.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green rounded rectangle with white text 'Notre organisation' in a clean, minimalist graphic design style.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, solid, light, monotone, bright colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.icfhabitat.fr/sites/icf/files/inline-images/Bordeaux%20Les%20acacias%202.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern white building with teal accents, outdoor seating, and greenery under overcast sky.
+- Keywords: natural, soft, moderate, centered composition, audience perspective, vertical composition, solid, textured, light, pastel colors, two tone, analogous colors, architectural, interior, botanical, photorealism, graphic design, wave pattern, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

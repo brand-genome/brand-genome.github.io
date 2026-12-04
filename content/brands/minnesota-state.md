@@ -667,3 +667,88 @@ visual_term_image_urls: {}
 - The logo with secondary signature (partners, collaborations, consortiums, divisions, or initiatives) should only be used in instances where the identifier or partnership has been approved by the Marketing and Communications Office.
 - The Board of Trustees Seal is the official seal of the Board of Trustees, and is only used by the Board of Trustees and by member colleges and universities for ceremonial documents.
 - A screened seal is used as a design element on stationery templates, but is not to be used beyond the approved templates.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://research.mnsu.edu/globalassets/research/research-hero.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students interact with a digital anatomy display in a classroom setting, pointing at internal organs on a large screen.
+- Keywords: bright, soft, light on subject, rule of third, point of view shot, vertical composition, textured, blurred, solid, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, graphic design, illustration, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.mnstate.edu/contentassets/7ebecc7f3dd0465dbcff10c50c2d107c/nelson-hall.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit dorm room with wooden furniture, a bed, desk, chair, and red accents, viewed from a corner perspective.
+- Keywords: bright, natural, light on subject, corner shot, audience perspective, centered composition, solid, light, textured, bright colors, analogous colors, two tone, interior, staged, architectural, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.minnesota.edu/sites/default/files/styles/550x344_2x/public/2024-08/Joe%20Bessler%20resized.jpg.webp?itok=YkZEu6vF" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up selfie of a man in a blue shirt, taken indoors near wooden cabinets and a sign reading 'Care Center'.
+- Keywords: moderate, light on subject, natural, point of view shot, selfie, centered composition, textured, wood, solid, analogous colors, two tone, portrait, candid, photorealism, text heavy, incomplete art, close up shot, fully focused subject, shallow depth of field, asymmetry, low contrast
+
+#### Image 4
+
+<img src="https://www.mnsu.edu/globalassets/maverick/homepageblocks/homepage_msulife_imagepromoblock.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women smiling while taking a selfie in a bright indoor setting, with the phone screen showing the group photo.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, pastel colors, complementary colors, selfie, group, candid, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.mnsu.edu/globalassets/maverick/maverick-stories/sharingnate-and-betsys-wedding---matt-copy.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in formal attire smiling outdoors, with trees and a field in the softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, analogous colors, two tone, autumnal colors, portrait, bridal, group, photorealism, vintage, staged, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.mnsu.edu/globalassets/maverick/academic-programs/earth-science/earthscience_earthsystemslab_imagepromoblock.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in a lab, one examining a specimen under a microscope, with equipment and storage visible in the background.
+- Keywords: bright, light on subject, soft, point of view shot, rule of third, audience perspective, blurred, textured, light, bright colors, analogous colors, aquatic colors, candid, amateur, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.mnsu.edu/globalassets/maverick/paying-for-college/workstudy_promocard.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students walk past a career development center entrance in a brightly lit hallway with purple signage and patterned flooring.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, framed image, pattern, textured, transparent, bright colors, analogous colors, complementary colors, candid, interior, architectural, text heavy, photorealism, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 8
+
+<img src="https://www.minnesota.edu/sites/default/files/styles/hero_tall_medium/public/2024-08/Dental%20Assisting%20hero%20cropped.jpg.webp?itok=O0Wh5Ecz" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three dental professionals in masks examine a patient in a dental chair under bright clinical lighting.
+- Keywords: bright, light on subject, soft, point of view shot, rule of third, centered composition, blurred, textured, solid, bright colors, analogous colors, two tone, candid, group, interior, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.mnsu.edu/globalassets/maverick/student-support/health-services/schedule-appt.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person works at a wooden desk, using a laptop with a calendar planner and writing in a notebook, surrounded by office supplies.
+- Keywords: natural, soft, light on subject, point of view shot, high angle photo, rule of third, wood, textured, blurred, analogous colors, bright colors, autumnal colors, candid, still-life, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.mnsu.edu/globalassets/maverick/becomeastudentblocks/returning-column-promo-block.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a white t-shirt with 'MANCHESTER' text uses a laptop in a warmly lit, blurred indoor setting.
+- Keywords: soft, light on subject, colored, rule of third, point of view shot, framed image, blurred, textured, dark, bright colors, analogous colors, complementary colors, portrait, candid, interior, photorealism, text heavy, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+

@@ -400,3 +400,88 @@ visual_term_image_urls: {}
 - Always use the Endeavor logo and mark for your local office -don't create other logos. This dilutes the strength of our Endeavor brand.
 - When using local office names in copy or text, follow these rules: • Unless you are referring specifically to your local office, simply use "Endeavor". We use Endeavor to mean Endeavor Global. • Only use the official name for your local office. Use "Endeavor Italy" not a variation like "Endeavor IT".
 - Naming Guidelines • Do not use "Insight" or "Insights" in naming as it dilutes from Endeavor Insight. • Do not use "Catalyst" or "Catalyze" in naming as it dilutes from Endeavor Catalyst. • Do not use "Outliers" when not in context of the Endeavor Outliers. • Do not overuse "Scale Up". • Do not overuse "High-Impact".
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://us.endeavor.org/wp-content/uploads/2023/01/Squire-1650x1650.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold black letter 'S' centered on a plain white background, with high contrast and minimal design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, grayscale, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 2
+
+<img src="https://indonesia.endeavor.org/wp-content/uploads/2023/07/Foto_Dara-1650x1650.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a branded jacket stands in front of a neon-lit, patterned background with visible text.
+- Keywords: light on subject, soft, colored, centered composition, vertical composition, audience perspective, pattern, textured, transparent, monotone, analogous colors, aquatic colors, portrait, candid, amateur, photorealism, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://endeavor.org/wp-content/uploads/2025/11/Athens-Main-1-391x260.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Sunset view of the Acropolis in Athens, featuring the Parthenon and surrounding ancient ruins with warm golden light.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, high angle photo, textured, gradient, sunset colors, analogous colors, bright colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, vanishing point
+
+#### Image 4
+
+<img src="https://colombia.endeavor.org/wp-content/uploads/2023/12/HABI-PORTRAITS-_H6A0503-1650x1650.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman stand together on a rooftop with a blurred city skyline behind them, both smiling at the camera.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, bright, bright colors, complementary colors, analogous colors, portrait, group, staged, photorealism, wave pattern, textured, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://us.endeavor.org/wp-content/uploads/2023/11/Danny-Ellis_Tom-Brady-III-1650x1650.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professional headshots in circular frames with a light blue background and subtle wave pattern.
+- Keywords: soft, light on subject, natural, centered composition, framed image, vertical composition, solid, pattern, blurred, pastel colors, two tone, light, portrait, staged, group, graphic design, wave pattern, photorealism, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, cut-out
+
+#### Image 6
+
+<img src="https://portugal.endeavor.org/wp-content/uploads/2026/01/endeavor-30-1650x1650.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black notebook with white text rests on a woven wooden chair, illuminated by natural light casting sharp shadows.
+- Keywords: natural, hard, light on subject, bird eye view, centered composition, high angle photo, textured, wood, pattern, monotone, two tone, dark, product, still-life, interior, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://images.teamtailor-cdn.com/images/s3/teamtailor-production/user_picture_800_square-v3/image_uploads/4cec4621-75cd-42d7-a151-9842226520ca/original.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist teal line illustration of two figures interacting with a globe-like shape, symbolizing global collaboration or connection.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, aquatic colors, bright colors, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://endeavor.org/wp-content/uploads/2025/03/Web-Header-1-576x220.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of diverse individuals in colorful, gradient backgrounds, each framed in a portrait-style composition with bright, studio lighting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, gradient, pattern, solid, bright colors, pastel colors, complementary colors, portrait, staged, group, graphic design, wave pattern, photorealism, fully focused subject, isolated focal point, close up shot, high saturation, cut-out, asymmetry
+
+#### Image 9
+
+<img src="https://us.endeavor.org/wp-content/uploads/2023/01/2022-ISP-in-Greece-157-mobile-375x574.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven smiling people posing together outdoors at sunset, with a scenic water and sky background.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, audience perspective, blurred, gradient, textured, pastel colors, sunset colors, bright colors, group, candid, portrait, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://us.endeavor.org/wp-content/uploads/2023/03/DavidCohen-200x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a gray jacket and red shirt stands outdoors with a blurred background, captured in natural light.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, point of view shot, blurred, solid, light, two tone, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+

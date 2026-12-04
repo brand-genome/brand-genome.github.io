@@ -226,6 +226,91 @@ visual_term_image_urls: {}
 - The notice should always contain: 1. The symbol © (the letter C in a circle), or the word “Copyright”; 2. The year of first publication of the work; and 3. The name of the owner of copyright in the work.
 - EXAMPLE: © 2009 Mellanox Technologies.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/gtcf22/embedded-systems/jetson-orin/jetson-kv-ai-summit-23-bb460_420-d.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital display with glowing panels radiating from a central illuminated cube against a dark background.
+- Keywords: dark, colored, light on subject, centered composition, altered perspective, high angle photo, solid, transparent, monotone, two tone, aquatic colors, abstract, product, staged, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/industries/robotics/robots-and-edge-ai-lg-offset-desktop.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic industrial complex with robots and trucks, illuminated against a dark background, showcasing automation and logistics.
+- Keywords: dark, studio, light on subject, bird eye view, high angle photo, centered composition, solid, transparent, monotone, two tone, architectural, product, staged, illustration, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/products/mgx/nvidia-mgx-bm-m460-d.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of server racks illuminated against a dark background, showcasing technology in a minimalist, professional studio setting.
+- Keywords: dark, studio, light on subject, vertical composition, corner shot, centered composition, solid, black, monotone, two tone, grayscale, product, staged, architectural, photorealism, graphic design, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/professional-desktop-gpus/nvidia-rtx-pro-desktop-bm-l580-d.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek, dark-themed product setup featuring a desktop, monitors, and peripherals with glowing wave patterns in a studio environment.
+- Keywords: dark, studio, light on subject, centered composition, panorama view, audience perspective, solid, pattern, monotone, grayscale, two tone, product, staged, still-life, graphic design, wave pattern, photorealism, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/industries/automotive/automotive-industry-bm-m460-d.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of six images showcasing car design, simulation, manufacturing, and urban driving scenarios with digital and real-world elements.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, dark, transparent, bright colors, grayscale, complementary colors, product, staged, abstract, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, isolated focal point, high contrast, motion capture, symmetric
+
+#### Image 6
+
+<img src="https://docs.nvidia.com/ngc/latest/_images/ngc-add-existing-user.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a team management interface showing user lists and buttons, with a highlighted 'Add Existing User' option.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, grayscale, monotone, two tone, product, abstract, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/ada/technologies/dlss/geforce-rtx-dlss-fragpunk-thumb-300x169@2x.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: First-person view of a futuristic scope in a stone temple with glowing purple waves and on-screen performance metrics.
+- Keywords: colored, moderate, light on subject, point of view shot, centered composition, framed image, textured, dark, pattern, complementary colors, bright colors, two tone, action, abstract, interior, graphic design, wave pattern, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/industries/healthcare/ai-healthcare-life-sciences-multi-img-lg580-d.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white robot with blue eyes navigates a hospital hallway, accompanied by medical equipment and inset images of a lab robot and a protein structure.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, solid, light, monotone, bright colors, pastel colors, product, interior, staged, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 9
+
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/raw-html-components/banners/still-frame-desktop-2560x1440.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A transparent futuristic device with internal circuitry and glowing elements, floating above a circuit-patterned surface in a bright, ethereal environment.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, altered perspective, gradient, blurred, transparent, monotone, bright colors, analogous colors, product, abstract, still-life, illustration, graphic design, photorealism, fully focused subject, isolated focal point, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.nvidia.com/content/dam/en-zz/solutions/autonomous-vehicles/simulation/av-simulation-bm-lg580-glass-d.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street view from a car's perspective showing traffic, palm trees, and urban buildings under bright sunlight with a vertical split effect.
+- Keywords: bright, natural, light glare, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, street, candid, action, photorealism, incomplete art, graphic design, fully focused subject, wide angle shot, multiple focal points, vignette, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

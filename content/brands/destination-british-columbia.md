@@ -197,3 +197,88 @@ visual_term_image_urls: {}
 ##### Web Guidelines
 
 - { "category": "web_guidelines", "guidelines": [ { "guideline": "The Super, Natura/ British Columbia website tile is available for members of British Columbia's tourism industry, including sector associations, communities, destination marketing organizations, and individual tourism businesses within British Columbia, to use on their websites to promote BC as a tourism destination.", "pages": [L-2] }, { "guideline": "Register or sign in at ImageBank.DestinationBC.net to download the web tile, usage guidelines and licence agreement. For assistance and to confirm usage, email MarketingCommunications@DestinationBC.ca.", "pages": [L-2] }, { "guideline": "There are two logo sizes available for use: 150x198px and 250x330px and, two colour options to choose from: a black logo on white background or a white logo on black background, each with a corresponding hover state option. Please do not alter the size or colours of the tile.", "pages": [L-2] }, { "guideline": "The colour choice should be made based on the surrounding website imagery and content. Each option has a hover state, with corresponding files. If your website allows for hover state functionality please use both files; however a hover state is not essential.", "pages": [L-2] }, { "guideline": "The tile is best suited to a vertical placement along either the top or bottom edge, or housed within the header or footer of a site. Please consider the position of the tile on all devices (desktop, tablet and mobile). Ensure the tile is not cropped out of view if the website doesn't scale in size for viewing on smaller devices. Given the space constrictions associated with mobile, position the tile vertically close to the centre of the site, or incorporate into the footer. Finally, be sure to allow for some clear space around the tile.", "pages": [L-2] } ] }
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.destinationbc.ca/content/uploads/2026/05/AU-content-creators-768x450.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two tablet screens display vibrant summer and winter scenes with overlaid text, featuring beach and snowy landscapes with people enjoying outdoor activities.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, high angle photo, blurred, textured, bright colors, complementary colors, aquatic colors, candid, selfie, landscape, typography, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.destinationbc.ca/content/uploads/2025/10/Supernatural-BC-768x450.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tablet displays a travel website for British Columbia featuring scenic landscapes, a seaplane, and text promoting outdoor adventures.
+- Keywords: natural, soft, moderate, bird eye view, centered composition, panorama view, blurred, gradient, textured, aquatic colors, analogous colors, landscape, sky, action, typography, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.destinationbc.ca/content/uploads/2025/11/TIL-BoA25-Winners-768x450.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A celebratory graphic with confetti, congratulating 'SPARK' winners, presented by tourism and innovation organizations in British Columbia.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, dark, bright colors, analogous colors, aquatic colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.destinationbc.ca/content/uploads/2025/09/80343_Web-1200px-300x200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in traditional attire walks toward two people on a sunlit path surrounded by desert vegetation and a cultural building.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, centered composition, textured, blurred, analogous colors, bright colors, autumnal colors, candid, group, historical, photorealism, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.destinationbc.ca/content/uploads/2026/05/China-Team-BC-1536x1024.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people pose on a wooden deck in Shanghai, holding FIFA 2026 and Vancouver signs, with the Oriental Pearl Tower and Chinese flag in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, wood, blurred, bright colors, complementary colors, analogous colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.destinationbc.ca/content/uploads/2026/03/141215-1-768x450.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle sunset view of a city by a lake with mountains in the background, featuring warm autumnal tones and urban architecture.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, panorama view, gradient, textured, blurred, sunset colors, autumnal colors, analogous colors, landscape, architectural, sky, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, silhouette, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.destinationbc.ca/content/uploads/2019/04/29252_dbc_1200_px-768x450.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lone hiker with a backpack walks along a rocky beach lined with driftwood and trees, facing a calm sea under a soft, overcast sky.
+- Keywords: natural, soft, moderate, rule of third, point of view shot, audience perspective, blurred, textured, gradient, monotone, pastel colors, analogous colors, landscape, candid, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, negative space, asymmetry, low saturation
+
+#### Image 8
+
+<img src="https://www.destinationbc.ca/content/uploads/2025/10/247275_Web-1200px-768x450.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A twilight cityscape of Vancouver featuring BC Place stadium, illuminated skyscrapers, and distant mountains under a gradient sky.
+- Keywords: natural, colored, light on subject, bird eye view, high angle photo, panorama view, gradient, blurred, dark, sunset colors, complementary colors, bright colors, architectural, landscape, cityscape, photorealism, symmetric, asymmetry, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://www.destinationbc.ca/content/uploads/2026/01/231662_Web-1200px-768x450.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three friends toasting with drinks on a wooden deck, smiling, with buildings and trees in the blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, wood, textured, bright colors, autumnal colors, complementary colors, candid, group, amateur, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, natural lighting
+
+#### Image 10
+
+<img src="https://www.destinationbc.ca/content/uploads/2026/03/83519-1-768x450.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern city skyline at sunset with mountains and water in the background, featuring a prominent stadium.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, gradient, sunset colors, analogous colors, bright colors, architectural, landscape, cityscape, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+

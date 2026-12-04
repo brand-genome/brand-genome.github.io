@@ -538,3 +538,88 @@ visual_term_image_urls: {}
 - La charte doit etre appliquee lors de chacune de nos prises de parole (stands grand public, espaces RP), tout en integrant nos outils identitaires dans les creations :Brand Flag, Bloc Marque, Bloc Logo.
 - Attention: il est imperatif de toujours associer We Are Tennis a la marque BNP Paribas (ou a la marque locale).
 - Principe du Bloc Marque il doit etre applique en tenant compte des contraintes terrain (couleurs, positionnement des juges de lignes, des cameras...). En fonction de la hauteur de la bache, on y ajoutera des petits «BNP Paribas » en rappel de marque, afin d'assurer la visibilite sur les plans serres, ou la signature si besoin de preciser l'activite (pays ou BNP Paribas est peu connu).
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2025/11/IMG-20251115-WA0009-675x900.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man sits in an office chair, smiling, with desks, laptops, and shelves in the background.
+- Keywords: natural, moderate, light on subject, low angle photo, rule of third, corner shot, textured, wood, solid, monotone, analogous colors, pastel colors, candid, interior, portrait, photorealism, incomplete art, asymmetry, mid shot, fully focused subject, multiple focal points, low saturation
+
+#### Image 2
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/02/dn.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A balanced scale with coins and a passport on a textured world map background, symbolizing value comparison.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, pattern, solid, two tone, analogous colors, monotone, still-life, staged, product, illustration, graphic design, vintage, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, artificial shadow
+
+#### Image 3
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/05/Werner-Kapp.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit outdoor portrait of a man in a suit with a blurred natural background, featuring soft lighting and shallow depth of field.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, point of view shot, blurred, textured, analogous colors, bright colors, two tone, portrait, staged, candid, photorealism, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2022/10/RYrwl8MStB1AWs_H1EQPI2P8H9XlOSIO-y-9iSEV3xo-690x388.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a vibrant cityscape with modern buildings, a river, and busy roads under a bright sky.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, gradient, blurred, bright colors, complementary colors, aquatic colors, architectural, landscape, street, photorealism, graphic design, typography, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/02/Safaricom-750x536-1.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a Safaricom podium during a formal event, with a patterned backdrop.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, audience perspective, pattern, textured, solid, bright colors, complementary colors, analogous colors, portrait, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2020/11/Online-1-click-shop-768x460.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person uses a laptop displaying a checkout service website, with hands on the keyboard and a bright, modern workspace in the background.
+- Keywords: bright, natural, soft, point of view shot, corner shot, high angle photo, textured, wood, blurred, pastel colors, bright colors, analogous colors, staged, product, interior, graphic design, text heavy, illustration, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/05/image-47-300x169.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized black-and-white portrait of a woman against a blue geometric background with TechCabal branding.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, framed image, gradient, pattern, textured, two tone, grayscale, monotone, portrait, abstract, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 8
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2025/08/AyaHQ-scaled.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in matching black 'BUILD' t-shirts pose together at an AyaHQ event, with banners and branding visible in the background.
+- Keywords: bright, soft, light on subject, centered composition, low angle photo, audience perspective, solid, textured, blurred, monotone, two tone, high contrast, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, asymmetry
+
+#### Image 9
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/02/Screenshot-2026-02-03-at-16.53.56-768x626.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a man in a white shirt and gray vest against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, gradient, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/06/founder_headshot-scaled.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men sit at a wooden table, facing the camera, in a softly lit indoor setting with curtains in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, analogous colors, two tone, monotone, portrait, group, staged, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+

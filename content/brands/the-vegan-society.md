@@ -70,6 +70,91 @@ visual_term_image_urls: {}
 
 - [https://www.vegansociety.com](https://www.vegansociety.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.vegansociety.com/sites/default/files/uploads/Base_TM_385.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three stacked glass jars with metallic lids containing pastel-colored cosmetic powders, labeled vegan, on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, pastel colors, analogous colors, bright colors, product, beauty, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.vegansociety.com/sites/default/files/uploads/cop26banners/eat_vegan_placard_thumbnail.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, illustrated graphic promoting veganism with a bee and text about reducing environmental impact.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, analogous colors, two tone, graphic design, still-life, illustration, text heavy, fully focused subject, isolated focal point, close up shot, negative space, high saturation, symmetric
+
+#### Image 3
+
+<img src="https://www.vegansociety.com/sites/default/files/uploads/Chefs_960.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Chefs preparing vegetables on a green cutting board with fresh produce in the foreground.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, point of view shot, blurred, solid, light, bright colors, complementary colors, analogous colors, still-life, staged, product, photorealism, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://vegansociety.com/sites/default/files/uploads/Campaigns/VOTG/votg_tw_image_1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated graphic showing a cheerful character promoting vegan options on the high street with bold text and logos.
+- Keywords: bright, light on subject, soft, centered composition, framed image, audience perspective, solid, transparent, light, bright colors, complementary colors, analogous colors, illustration, graphic design, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, high saturation, high contrast
+
+#### Image 5
+
+<img src="https://www.vegansociety.com/sites/default/files/uploads/TattoingImage_0.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tattoo artist in black gloves uses a blue tattoo machine on a client's arm, captured in a close-up, focused shot with blurred background.
+- Keywords: soft, light on subject, moderate, point of view shot, close up shot, centered composition, blurred, dark, textured, monotone, two tone, action, candid, still-life, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.vegansociety.com/sites/default/files/uploads/Sanita.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a woman with long dark hair, resting her chin on her hand, seated on a textured couch.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, textured, dark, grayscale, monotone, portrait, staged, beauty, photorealism, vintage, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.vegansociety.com/sites/default/files/uploads/Family.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of four walks away through a grassy field, holding hands and embracing, with trees and greenery in the background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, candid, group, portrait, photorealism, staged, illustration, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.vegansociety.com/sites/default/themes/the_vegan_society/assets/images/footer/newsletter-email-mockup.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant still-life photo of a colorful vegan salad with text overlay promoting The Vegan Society.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, analogous colors, complementary colors, still-life, product, botanical, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 9
+
+<img src="https://www.vegansociety.com/sites/default/files/uploads/Marcelo.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses and a beard, wearing a blue shirt and dark blazer, against a plain light background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, audience perspective, solid, light, blurred, monotone, analogous colors, pastel colors, portrait, staged, amateur, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.vegansociety.com/sites/default/files/uploads/pexels-karolina-grabowska-4750272.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Watering plants in a greenhouse with a metal can, capturing droplets mid-air under natural light.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, transparent, analogous colors, bright colors, botanical, candid, action, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, motion capture, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

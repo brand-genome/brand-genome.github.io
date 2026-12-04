@@ -366,6 +366,91 @@ visual_term_image_urls: {}
 - When the logos are in color, the Ogilvy logo should always be in Ogilvy Red and the other brand’s logo should always be in the brand’s preferred brand color. If this color is not known, the other brand’s logo should be set in black.
 - The stroke weight is 2.5% the logo height, or 2.5 points for every 100 points of logo height. A 200-point high logo would have a 5-point stroke. A 600-point high logo would have a 15-point stroke. The competing logo is scaled to a proportional visual size so that neither logo is larger or smaller than the other.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_image_gallery_1440_width/public/work/details/WORK%201_29.jpg?itok=3dmBoYXQ" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three cracked-screen ads for Clash Royale featuring game characters and bold text promoting resilience and victory.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, textured, pattern, dark, bright colors, complementary colors, sunset colors, graphic design, illustration, action, typography, cartoon, fully focused subject, close up shot, multiple focal points, high contrast, pixelated image, asymmetry
+
+#### Image 2
+
+<img src="https://www.ogilvy.com/ar/sites/g/files/dhpsjz351/files/styles/splash_image_medium/public/work/splash/regular/postre-Sahne-nuss.png?itok=6Pb_d2-G" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a chocolate-hazelnut spread container on a wooden surface with scattered nuts and blurred background.
+- Keywords: soft, light on subject, natural, centered composition, low angle photo, audience perspective, blurred, wood, textured, autumnal colors, analogous colors, warm tones, product, still-life, staged, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_grid_medium_600x400/public/work/grid/medium/SPLASH-HOME-MOBILEFaceof10-3.jpg?itok=CoLjo1Ee" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling girl with colorful paint dots on her face, making peace signs with her fingers, in a bright, softly lit portrait.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, light, bright colors, pastel colors, complementary colors, portrait, candid, beauty, photorealism, incomplete art, graphic design, close up shot, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_image_gallery_1440_width/public/work/details/WORK%202_11.jpg?itok=MSa1_C4I" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softly lit bedroom with a bed covered in mist, a dining nook, and a ladder shelf, evoking a dreamy, intimate atmosphere.
+- Keywords: soft, colored, light on subject, centered composition, audience perspective, vertical composition, solid, textured, blurred, pastel colors, monotone, two tone, interior, staged, abstract, photorealism, incomplete art, graphic design, partly focused subject, shallow depth of field, motion blur, motion capture, low contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.ogilvy.com/ca/sites/g/files/dhpsjz126/files/styles/splash_image_thumbnail/public/work/splash/regular/%5BOGILVY%5D%20Cost%20of%20Beauty%20-%20PR%20Film.png?itok=7rQE47PD" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling girl with blonde hair holds a pink phone case, standing in front of a light green wall with a patterned chair and a Mickey Mouse plush nearby.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, solid, textured, light, pastel colors, bright colors, analogous colors, portrait, candid, amateur, photorealism, vintage, incomplete art, mid shot, fully focused subject, shallow depth of field, low contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_image_gallery_1440_width/public/work/details/WORK%201%20LEFT%20Filter%20Caps.jpg?itok=iqSZcFQ_" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits outdoors, pouring liquid from one plastic bottle to another in a rural, arid setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, dark, monotone, low saturation, analogous colors, candid, portrait, street, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.ogilvy.com/de/sites/g/files/dhpsjz241/files/styles/splash_image_thumbnail/public/work/splash/regular/Q8_2023_5484_1440x960.png?itok=tTC765N5" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands beside a luxury SUV in front of a modern curved building under clear skies.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, solid, textured, gradient, monotone, analogous colors, pastel colors, product, architectural, staged, photorealism, illustration, graphic design, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://www.ogilvy.com/tw/sites/g/files/dhpsjz331/files/styles/splash_image_thumbnail/public/work/splash/regular/BarhunterGO.jpg?itok=SgNNH48s" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Diageo's BarHunter GO! featuring Mortlach, with blurred bar background and prominent text overlays.
+- Keywords: soft, moderate, light on subject, centered composition, audience perspective, vertical composition, blurred, dark, textured, monotone, analogous colors, autumnal colors, staged, product, interior, typography, graphic design, text heavy, shallow depth of field, bokeh effect, partly focused subject, high contrast, symmetric, vignette
+
+#### Image 9
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_image_gallery_1440_width/public/work/details/WORK%202_13.jpg?itok=rg1YF6XG" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer player in a yellow and green jersey dribbles a ball on a dark field under focused studio lighting.
+- Keywords: dark, studio, light on subject, centered composition, low angle photo, corner shot, solid, textured, bright colors, complementary colors, analogous colors, action, staged, sports, photorealism, silhouette, artificial shadow, fully focused subject, isolated focal point, shallow depth of field, negative space
+
+#### Image 10
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_grid_medium_600x400/public/work/grid/large/HOME-LARGE-001-MACMA.jpg?itok=dKGfGKDE" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand gently touching a bare chest, with warm, textured lighting and a blurred, dark background.
+- Keywords: soft, light on subject, moderate, close up shot, centered composition, point of view shot, textured, blurred, dark, monotone, autumnal colors, analogous colors, portrait, staged, abstract, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, pixelated image, low saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

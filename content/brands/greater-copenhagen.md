@@ -293,3 +293,88 @@ visual_term_image_urls: {}
 - Our company language is in British English, so any narration in vidoes should also be in British English.
 - All videos end with our Greater Copenhagen Logo. The logo should always be centered. Add stakeholder logos, if necesary.
 - Look to logo hierarchy and placement on page 8 as a guide for ordering logos.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.greatercph.com/sites/default/files/2023-01/welcome-to-greater-copenhagen-thomas-rousing.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a historic European city with canals, red-roofed buildings, and prominent spires under bright daylight.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, panorama view, textured, blurred, gradient, grayscale, monotone, analogous colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 2
+
+<img src="https://www.greatercph.com/sites/default/files/HP%20DK.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale landscape of a bridge over water with overlaid text promoting a 2024-2025 action plan for Greater Copenhagen.
+- Keywords: natural, moderate, soft, centered composition, low angle photo, horizontal composition, textured, gradient, blurred, grayscale, monotone, two tone, landscape, architectural, staged, typography, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, low saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.greatercph.com/sites/default/files/2026-05/GC_Kosmopol_DSC6304%202.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panel discussion at a Greater Copenhagen event with speakers on stage and an audience in the foreground.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, rule of third, blurred, solid, light, monotone, bright colors, analogous colors, live stage, group, candid, text heavy, graphic design, photorealism, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.greatercph.com/sites/default/files/16%20x%209%20utan%20tagline.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of Europe highlighting Greater Copenhagen in orange with '10 år' text, celebrating a 10-year milestone.
+- Keywords: dark, moderate, colored, bird eye view, centered composition, panorama view, gradient, textured, two tone, monotone, grayscale, abstract, graphic design, illustration, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.greatercph.com/sites/default/files/2023-01/press_1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A camera in silhouette frames a sunset over a long bridge stretching across calm water under a colorful sky.
+- Keywords: natural, soft, colored, panorama view, point of view shot, rule of third, gradient, blurred, light, sunset colors, analogous colors, pastel colors, landscape, sky, architectural, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, silhouette, vanishing point, negative space
+
+#### Image 6
+
+<img src="https://www.greatercph.com/sites/default/files/2024-02/lufthavn%20samfund%20forside%20400%20.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of Copenhagen Airport terminal with a statue in the foreground and text overlay on an orange background.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, blurred, textured, transparent, grayscale, monotone, two tone, architectural, candid, interior, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 7
+
+<img src="https://www.greatercph.com/sites/default/files/fakta-t%C3%A5g.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic map of Greater Copenhagen with text overlay discussing its potential as a European hub for green technology and sustainability.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, grayscale, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.greatercph.com/sites/default/files/2023-01/greater-copenhagen-tech-background_0.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cyclist rides across a bridge over a calm river at sunset, with city buildings and a colorful sky in the background.
+- Keywords: natural, soft, colored, framed image, centered composition, rule of third, gradient, textured, dark, sunset colors, analogous colors, two tone, street, landscape, architectural, photorealism, silhouette, negative space, wide angle shot, multiple focal points, fully focused subject, vignette
+
+#### Image 9
+
+<img src="https://www.greatercph.com/sites/default/files/2023-02/Green_3.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A presentation on Greater Copenhagen Green with speakers and audience in a tented event space with large display boards and screens.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, solid, textured, bright colors, complementary colors, analogous colors, live stage, candid, group, text heavy, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.greatercph.com/sites/default/files/inline-images/vindm%C3%B8ller.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Wind turbines stand tall against a soft sunset sky, creating a serene landscape with natural lighting and depth.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, vertical composition, gradient, blurred, light, sunset colors, analogous colors, pastel colors, landscape, sky, architectural, photorealism, illustration, incomplete art, wide angle shot, multiple focal points, fully focused subject, silhouette, negative space, asymmetry
+

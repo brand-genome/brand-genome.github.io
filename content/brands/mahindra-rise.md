@@ -178,6 +178,91 @@ visual_term_image_urls: {}
 - Modern, crisp and clean lines characterise Eurostile and Arial, our selected fonts that match the wordmark with their square shapes and rounded edges.
 - Our photography guidelines create both unity and differentiation amongst our companies and offerings, with specific and nuanced instructions for Corporate, Mobility and Non-mobility businesses [B2B and B2C).
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mahindra.com/sites/default/files/2025-06/Manoj%20Bhat__1204%20x%201508%20%281%29.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a navy suit and pink tie poses confidently against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.mahindra.com/sites/default/files/2025-09/GEB%20413%20%C3%97%20430%20px%202.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a dark suit and blue tie, standing against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, complementary colors, portrait, staged, professional, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, neutral density filter, negative space
+
+#### Image 3
+
+<img src="https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dwc28e8d2d/MAXX/imaxx/mobile/255x155_route-planning.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying a route planning app is centered over a winding mountain road from a bird's-eye view.
+- Keywords: natural, moderate, soft, bird eye view, centered composition, high angle photo, textured, blurred, dark, monotone, two tone, landscape, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://insights.techmahindra.com/styles/inner01/s3/images/mei-banner_opton.jpg?h=06ac0d8c" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern multi-story building with glass windows and greenery in the foreground under bright daylight.
+- Keywords: natural, bright, light on subject, low angle photo, corner shot, centered composition, textured, solid, analogous colors, two tone, bright colors, architectural, botanical, landscape, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://insights.techmahindra.com/styles/inner01/s3/images/makers_lab_banner.jpeg?h=f78b8ebb" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowing, translucent blue abstract form with smooth curves and highlights against a light blue gradient background.
+- Keywords: bright, soft, colored, centered composition, altered perspective, vertical composition, gradient, solid, light, monotone, aquatic colors, analogous colors, abstract, still-life, product, wave pattern, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://insights.techmahindra.com/styles/inner01/s3/images/paga_banner.jpeg?h=3d40b645" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract gradient background with flowing curves in dark blue and purple tones, creating a modern, dynamic visual effect.
+- Keywords: dark, colored, vignette, centered composition, vertical composition, corner shot, gradient, solid, analogous colors, two tone, galaxy colors, abstract, still-life, graphic design, wave pattern, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://insights.techmahindra.com/styles/inner01/s3/images/testing-services.jpeg?h=d1cb525d" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract blue gradient background with smooth wave patterns and dark to light transitions.
+- Keywords: dark, soft, colored, centered composition, vertical composition, corner shot, gradient, solid, monotone, analogous colors, two tone, abstract, graphic design, still-life, wave pattern, illustration, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://insights.techmahindra.com/styles/inner01/s3/images/cyber-sec_banner.jpeg?h=036f3151" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized abstract design with glowing vertical bars forming text against a dark background, using pastel gradients and symmetry.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, transparent, pastel colors, analogous colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://insights.techmahindra.com/styles/inner01/s3/images/ai-delivered_banner.jpeg?h=3d40b645" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dynamic abstract composition of flowing pink and orange lines against a dark gradient background, creating a sense of motion and depth.
+- Keywords: colored, soft, light on subject, corner shot, altered perspective, vertical composition, solid, dark, gradient, bright colors, complementary colors, analogous colors, abstract, still-life, product, graphic design, wave pattern, illustration, fully focused subject, isolated focal point, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://insights.techmahindra.com/styles/inner01/s3/images/app_services_banner.jpeg?h=d1cb525d" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract blue wave pattern with smooth gradients and flowing curves, creating a dynamic and modern visual effect.
+- Keywords: bright, soft, colored, centered composition, vertical composition, altered perspective, gradient, solid, pattern, monotone, analogous colors, aquatic colors, abstract, graphic design, still-life, wave pattern, illustration, fully focused subject, multiple focal points, isolated focal point, symmetric, high saturation, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

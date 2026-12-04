@@ -309,3 +309,88 @@ visual_term_image_urls: {}
 - We're one OSU, with one mission, and now one identity.
 - The OSU Brand was updated again in 2019, but the most significant development is that the brand will now represent all of Oklahoma State University, not just its athletic department.
 - This logo is widely recognized and associated regionally, nationally and internationally with Oklahoma State University. It provides the opportunity to educate, motivate and inspire wherever our Brand appears.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://okstateposse.com/assets/media/pages/memberhip/cowboy-vip/vip-carousel/slide-7.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four bourbon tasting glasses with branded lids arranged on a tray, showcasing golden liquid under soft, focused lighting.
+- Keywords: dark, soft, light on subject, high angle photo, centered composition, rule of third, blurred, solid, autumnal colors, analogous colors, two tone, still-life, product, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://okstateposse.com/assets/media/pages/events/auction-2026/carousel/2.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing with a large cowboy mascot at a lively event, smiling and making hand gestures.
+- Keywords: bright, light on subject, colored, audience perspective, centered composition, rule of third, blurred, textured, dark, bright colors, complementary colors, analogous colors, group, candid, live stage, photorealism, staged, graphic design, shallow depth of field, multiple focal points, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://okstateposse.com/assets/media/pages/memberhip/recent-grad-program/grads.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of graduates in caps and gowns stand in rows during a commencement ceremony, holding diplomas, with an audience in the background.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, panorama view, blurred, textured, dark, monotone, two tone, group, candid, live stage, photorealism, staged, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://okstateposse.com/assets/media/pages/who-we-are/staff/addison-ufkes-2022.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman in a black blazer and orange top against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, two tone, bright colors, complementary colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://okstateposse.com/assets/media/pages/memberhip/student-posse/football-fans.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively crowd of Oklahoma State Cowboys fans cheering in orange apparel at a sporting event.
+- Keywords: natural, bright, light on subject, panorama view, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, monotone, candid, group, action, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://enbrightenme.com/cdn/shop/files/OSU-Enbrighten-EternityLights-1515x1451_1.jpg?v=1756141856&amp;width=800" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying a smart lighting app with color modes and presets for accent lights.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, abstract, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://okstateposse.com/assets/media/pages/parking/fb-parking-flag.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Football players in gray and orange uniforms run onto the field with an American flag, cheered by a packed stadium crowd.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, action, group, candid, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://okstateposse.com/assets/media/pages/memberhip/cowboy-vip/vip-event.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in orange jackets socializing at an indoor event with floral decorations and wine.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, bright, textured, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://okstateposse.com/assets/media/pages/parking/donor-parking-bps.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Orange and white tents with Oklahoma State branding set up in front of Boone Pickens Stadium, with people gathering under them on a cloudy day.
+- Keywords: natural, moderate, soft, centered composition, audience perspective, rule of third, textured, solid, bright, bright colors, analogous colors, two tone, candid, amateur, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, high saturation
+
+#### Image 10
+
+<img src="https://okstateposse.com/assets/media/pages/giving-opportunities/major-gift-5.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A football stadium filled with spectators in orange, viewed from the field during a daytime game.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, high angle photo, textured, solid, bright colors, analogous colors, two tone, candid, action, group, photorealism, live stage, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+

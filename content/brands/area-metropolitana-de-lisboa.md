@@ -188,6 +188,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.aml.pt/wp-content/uploads/2026/06/Jazz-na-Vila-2026-240x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant poster for 'Jazz na Vila '26' featuring bold orange text on a blue background with event details and dates.
+- Keywords: bright, colored, light on subject, vertical composition, centered composition, rule of third, solid, gradient, bright colors, complementary colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.aml.pt/wp-content/uploads/2026/05/cruzeiro_programa_aml-300x212.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A religious and cultural event poster featuring a procession with a statue of Our Lady, set against a stone arch and blue sky, with detailed schedule text.
+- Keywords: natural, bright, light on subject, centered composition, framed image, audience perspective, textured, background as frame, bright colors, analogous colors, complementary colors, candid, group, historical, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://comunidadesemacao.aml.pt/wp-content/uploads/2026/03/aml-noticias-poceirao-marateca-2-300x169.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A banner promoting community development in Poceirão e Marateca, with an outdoor seating area and white buildings in the background.
+- Keywords: natural, bright, light on subject, corner shot, framed image, audience perspective, textured, solid, bright colors, analogous colors, two tone, architectural, interior, candid, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.aml.pt/wp-content/uploads/2026/04/PR_26_04_24_Tecnicos_Comissao_FogosRurais_AML_reuniaoLoures-300x169.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people attending a technical meeting in a bright, wooden room with a projector screen displaying '18ª Reunião Técnica'.
+- Keywords: natural, bright, light on subject, audience perspective, point of view shot, high angle photo, wood, textured, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.aml.pt/wp-content/uploads/2023/03/Desafios-768x432.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Lisbon's 25 de Abril Bridge and cityscape with overlaid event text about housing challenges in the metropolitan area.
+- Keywords: natural, bright, soft, bird eye view, panorama view, high angle photo, blurred, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, architectural, sky, graphic design, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, negative space
+
+#### Image 6
+
+<img src="https://www.aml.pt/wp-content/uploads/2026/05/Festival-Lacos_Transformacoes-300x169.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of people in front of a textured wall with colorful graphic elements and event text overlay.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, high angle photo, textured, solid, dark, grayscale, bright colors, complementary colors, group, staged, portrait, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.aml.pt/wp-content/uploads/2026/05/Cinemafra-Divina-Comedia-cartaz-207x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple rides a pink scooter on a city road, wearing helmets, with text overlay indicating a film poster.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, gradient, pastel colors, two tone, monotone, staged, action, portrait, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, low saturation, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.aml.pt/wp-content/uploads/2026/05/arraial_alema_OML-300x295.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful triangular flags hang across a narrow street, creating a festive canopy between old buildings under bright daylight.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, centered composition, pattern, textured, bright colors, complementary colors, analogous colors, street, architectural, candid, photorealism, graphic design, vintage, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://www.aml.pt/wp-content/uploads/2026/05/NEVES_E_SOUSA_CRISTINA_SAMPAIO_aml-212x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon boy stands below a military helicopter, pulling a toy cart, with a grayscale village scene in the background.
+- Keywords: bright, natural, light on subject, worm eye view, low angle photo, centered composition, solid, transparent, textured, grayscale, two tone, monotone, illustration, abstract, historical, cartoon, graphic design, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.aml.pt/wp-content/uploads/2026/02/efeitos-tempestades-na-regiao-aml-768x431.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A damaged rural road with orange traffic cones, surrounded by greenery and hills under an overcast sky.
+- Keywords: natural, moderate, soft, rule of third, centered composition, audience perspective, textured, blurred, monotone, analogous colors, grayscale, landscape, street, amateur, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

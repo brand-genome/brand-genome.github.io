@@ -611,6 +611,91 @@ visual_term_image_urls: {}
 
 - 8.2 PR Statements Manual For further information regarding Public Relations Statements, including please read the PR Statements in the link below www.aies.ec/brand-assets
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2023/03/SESSION-ISMI-300x169.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screen capture of a Turkish website promoting hosting earthquake victims, with bold text and a blue-red color scheme.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, solid, two tone, bright colors, complementary colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2021/03/Cover-Image-1-1170x1169.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A surreal image of Earth wearing a surgical mask against a dark starry background, symbolizing global health crisis.
+- Keywords: dark, soft, light on subject, centered composition, altered perspective, vertical composition, solid, transparent, monotone, aquatic colors, abstract, staged, still-life, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, silhouette, negative space, low saturation
+
+#### Image 3
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2017/07/montreal-690737_1920-1170x678.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy city skyline at dusk with illuminated skyscrapers, snow-covered streets, and light trails from moving vehicles.
+- Keywords: natural, moderate, colored, bird eye view, panorama view, high angle photo, gradient, textured, dark, analogous colors, sunset colors, two tone, architectural, landscape, street, photorealism, vintage, graphic design, wide angle shot, multiple focal points, motion blur, long exposure, high contrast, motion capture
+
+#### Image 4
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2019/07/LeadershipbyHarvardBusiness_1453698833-300x200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Scattered paper strips with bold black text like 'Leadership', 'Influence', and 'Direction' on a light background.
+- Keywords: bright, soft, light on subject, high angle photo, centered composition, corner shot, solid, light, transparent, grayscale, monotone, two tone, still-life, staged, abstract, typography, text heavy, graphic design, close up shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2018/12/AdobeStock_140707975-300x200.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people in business attire hold a small green plant with soil in their cupped hands, symbolizing growth and sustainability.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, light, analogous colors, two tone, staged, botanical, still-life, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, high contrast
+
+#### Image 6
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2023/03/image_6487327-300x168.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people in matching white shirts poses together in a grand hall, holding letters spelling 'MAYOMI' in the front row.
+- Keywords: bright, light on subject, soft, fish eye view, panorama view, centered composition, textured, wood, solid, monotone, bright colors, two tone, group, staged, amateur, typography, text heavy, photorealism, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, high saturation
+
+#### Image 7
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2023/11/global-classroom-2-300x180.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman shakes hands with a line of smiling children in orange uniforms at an outdoor event.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, live stage, amateur, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2017/06/WhatsApp-Image-2017-06-28-at-11.42.51-1170x619.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person jumps over a wave at sunset, silhouetted against a golden sky, with others swimming in the ocean.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, centered composition, gradient, textured, blurred, sunset colors, analogous colors, bright colors, action, candid, landscape, photorealism, wave pattern, silhouette, fully focused subject, wide angle shot, multiple focal points, motion capture, high contrast
+
+#### Image 9
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2017/06/photo-1445251836269-d158eaa028a6-768x512.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A skateboarder performs a trick at sunset in a concrete skatepark with silhouetted figures and a vibrant sky.
+- Keywords: natural, light on subject, soft, low angle photo, centered composition, rule of third, gradient, textured, dark, sunset colors, analogous colors, two tone, action, street, candid, photorealism, silhouette, motion capture, fully focused subject, wide angle shot, multiple focal points, high contrast
+
+#### Image 10
+
+<img src="https://blog.aiesec.org/wp-content/uploads/2021/04/49593570241_fe8a223604_k-2-1696x1130.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid group photo in a warmly lit indoor setting, featuring two people in conversation with a blurred background.
+- Keywords: soft, light on subject, moderate, point of view shot, rule of third, audience perspective, blurred, textured, light, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

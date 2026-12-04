@@ -168,6 +168,91 @@ visual_term_image_urls: {}
 - Primary: BLACK Pantone PMS Black Print (CMYK) C=0, M=0, Y=0, K=0 Screen (RGB) R=0, G=0, B=0 Web (HEX) 000000
 - Secondary: GOLD Pantone PMS 466 C Print (CMYK) C=6, M=14, Y=55, K=27 Screen (RGB) R=184, G=164, B=106 Web (HEX) B8A46A Embroidery 1305 (Madeira) 2570 (Robinson-Anton)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/erskinecollegesports.com/images/2026/4/14/Untitled_design__3_.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A women's golf team poses with a championship banner and trophy on a sunny day at a golf course.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.erskine.edu/wp-content/uploads/2026/06/US_Flag_Backlit-1536x1150.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: American flag waving in the wind against a clear blue sky, captured from a low angle.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, solid, gradient, bright colors, complementary colors, two tone, landscape, sky, still-life, photorealism, wave pattern, incomplete art, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, motion capture
+
+#### Image 3
+
+<img src="https://451.imgix.net/erskine/public/files/1irKxtJtwHxKkIrBzhsy/SOAR%20-%20group.jpg?w=1200" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students poses outdoors with Erskine College signs and apparel, celebrating their enrollment on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, solid, bright colors, analogous colors, complementary colors, group, candid, amateur, text heavy, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://i0.wp.com/alumni.erskine.edu/wp-content/uploads/sites/7/2023/03/ABOUT-ERSKINE-COLLEGE-11.png?resize=1024%2C312&amp;ssl=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A campus scene with autumn foliage, a glass building, and a bench, overlaid with a 'GIVING' text box.
+- Keywords: natural, moderate, soft, rule of third, centered composition, audience perspective, textured, blurred, dark, autumnal colors, bright colors, landscape, architectural, botanical, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://i0.wp.com/seminary.erskine.edu/wp-content/uploads/2024/08/24-25-Cover.jpg?resize=224%2C300&amp;ssl=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style academic catalog cover featuring a historical portrait of a man in academic regalia with text overlay.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, textured, dark, solid, monotone, autumnal colors, two tone, portrait, historical, staged, vintage, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://i0.wp.com/bac.erskine.edu/wp-content/uploads/sites/5/2023/03/Lessons-of-Legend-web2.png?fit=792%2C1224&amp;ssl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A poster for 'Lessons of Legends' exhibit featuring a lion illustration and text about Tolkien and Lewis, set against a clean white background.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/erskinecollegesports.com/images/2025/11/18/DSC00989.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A football team in maroon and gold uniforms runs onto the field during a sunny day, led by a coach.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, action, group, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://www.erskine.edu/wp-content/uploads/2026/04/Erskine-College-Hawkins-Wins-1000-1024x684.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softball team celebrates 1,000 wins with a banner and signs on a field, with the scoreboard and trees in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, blurred, bright colors, analogous colors, complementary colors, group, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://i0.wp.com/seminary.erskine.edu/wp-content/uploads/2024/06/Cover.jpg?resize=232%2C300&amp;ssl=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style magazine cover featuring a portrait of John Calvin with text overlays and a dark textured background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, framed image, textured, blurred, dark, monotone, analogous colors, autumnal colors, portrait, historical, staged, text heavy, graphic design, vintage, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://451.imgix.net/erskine/public/files/5YCHXDpz3WXa9yfcEdZu/Fleet%20Family%20-%20cropped.jpg?w=1200" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling women in maroon shirts hold a 'FLEET Family' sign on a sunny campus lawn with trees and buildings in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, complementary colors, group, portrait, staged, typography, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

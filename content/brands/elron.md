@@ -199,6 +199,91 @@ visual_term_image_urls: {}
 - Elron värvimaailm. Värvimaailm koosneb jõulisest oranžist ja seda toetavatest rahulikest toonidest. Põhitoonid: Hall, Valge, Roheline, Helesinine, Lilla RGB: 234 • 234 • 234, 0 • 176 • 146, 187 • 231 • 230, 176· 177 • 217 #EAEAEA, #00B092, #BBE7E6, #B0B1D9 CMYK: 3.3.6.7, 100 • 57 • 12 • 70, 87·0·59·0, 24·0.7.0, 30·27.0.0 PMS: WarmGrayl, 317, 2635
 - Elron värvimaailm: üleminekutoonid. Graafikas (nt sõiduplaanid, veeb, mustrid, illustratsioonid) on võimalik kasutada ka üleminekutoone. Need tekivad lisatoonide omavahelisel segamisel ja need on ära näidatud siin. Lihtsuse mõttes on üleminekutoone kokku neli. Ära kasuta neid lisatoonide asemel. Elroni oranži tooni ei tohi kunagi muuta.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://elron.ee/sites/default/files/2026-04/S%C3%B5iduplaan_eng.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed train schedule for Tallinn-Riga-Vilnius and Vilnius-Riga-Tallinn routes with times, stops, and journey types.
+- Keywords: bright, light on subject, natural, vertical composition, centered composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://elron.ee/sites/default/files/styles/uudis_ja_kampaania/public/2021-11/j%C3%B5ulukampaania%20pilt2_0.jpg?itok=irLh99NY" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of stuffed animals holding signs against an orange background with falling snow effects.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, audience perspective, solid, textured, bright colors, analogous colors, monotone, staged, product, group, graphic design, text heavy, photorealism, fully focused subject, multiple focal points, close up shot, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://elron.ee/sites/default/files/styles/uudis_ja_kampaania/public/2021-12/DSC08552_1.jpg?itok=_fjHt97q" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy train station with an orange and silver train, overhead lines, and a no-smoking sign on a pole.
+- Keywords: natural, soft, moderate, rule of third, centered composition, vertical composition, textured, blurred, solid, bright colors, complementary colors, analogous colors, architectural, street, landscape, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://elron.ee/sites/default/files/styles/news/public/2026-05/tallinn---tartu---riia---vilnius-henduse-kivitamine_54249830396_o.jpg?itok=5w_Nnd46" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern train with red and white livery at a station platform at night, featuring text and logos.
+- Keywords: light on subject, moderate, light glare, low angle photo, rule of third, corner shot, textured, dark, blurred, two tone, bright colors, complementary colors, street, product, architectural, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://elron.ee/sites/default/files/styles/job/public/2024-10/2d2a78ed9b6f22ddc999ffe3431982ff.jpg?itok=9zdg5k6L" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling train conductor stands in a modern train carriage, holding a scanner near a ticket machine with instructional text.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, framed image, blurred, transparent, textured, analogous colors, bright colors, two tone, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://elron.ee/sites/default/files/styles/job/public/2026-06/_DSF9093-1.jpg?itok=SC1Qj3Ob" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a uniform stands in a train cabin with blue seats and wooden panels, looking directly at the camera.
+- Keywords: soft, light on subject, bright, centered composition, audience perspective, rule of third, blurred, textured, wood, two tone, complementary colors, bright colors, portrait, staged, interior, photorealism, text heavy, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://elronventures.com/wp-content/uploads/Screenshot-2026-05-25-125632-300x104.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based graphic announcing Axonius surpassing $200 million in revenue and appointing Joe Diamond as CEO, dated May 19, 2026.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://elron.ee/sites/default/files/inline-images/DSC00600.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit sits comfortably in a modern train seat, with windows and interior details visible around him.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, low angle photo, transparent, textured, solid, monotone, two tone, analogous colors, portrait, interior, staged, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="http://www.elron.ee/sites/default/files/inline-images/Elva_Tartu_veeb_0.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration of train and bus routes between Tartu, Elva, and Valga with April and May calendars and schedule details.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, bright colors, two tone, complementary colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://elron.ee/sites/default/files/styles/job/public/2024-12/kontorit%C3%B6%C3%B6.jpg?itok=28Rci62I" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while seated in an orange chair in a modern, brightly lit office setting with blurred background elements.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, bright, bright colors, complementary colors, analogous colors, portrait, staged, interior, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

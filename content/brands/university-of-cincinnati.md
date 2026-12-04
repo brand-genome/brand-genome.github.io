@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.uc.edu/content/uc/about/accessibility/_jcr_content/image.img.cq5dam.thumbnail.500.500.jpg/1755195025307.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic high-angle view of a university campus at dusk, featuring brick buildings, a central green, and autumn trees.
+- Keywords: natural, soft, moderate, bird eye view, panorama view, high angle photo, textured, gradient, light, autumnal colors, analogous colors, natural colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.uc.edu/content/uc/about/cetl/_jcr_content/image.img.cq5dam.thumbnail.500.500.jpg/1752513675922.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman collaborate at a table with laptops in a classroom setting, surrounded by other participants engaged in discussion.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, incomplete art, mid shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.uc.edu/content/uc/about/event-services/_jcr_content/image.img.cq5dam.thumbnail.500.500.jpg/1779815560478.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern auditorium with rows of black chairs, a large screen, and red-black banners on white walls, viewed from the audience perspective.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, panorama view, solid, textured, monotone, two tone, complementary colors, architectural, interior, staged, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://www.uc.edu/content/uc/about/financial-aid/manage-aid/_jcr_content/image.img.cq5dam.thumbnail.500.500.jpg/1666636023566.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits outdoors in a park, writing in a notebook with a pen, wearing glasses and casual clothes, with a green bottle beside her.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.uc.edu/content/uc/about/ethics-compliance-community/about/statements/jcr:content/main/image.img.jpeg/1754603469233/campus-aerial-from-scioto.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic high-angle view of a city campus at dusk, showcasing illuminated modern and historic buildings with green spaces and pathways.
+- Keywords: natural, moderate, light on subject, bird eye view, panorama view, high angle photo, gradient, textured, transparent, sunset colors, analogous colors, two tone, architectural, landscape, cityscape, photorealism, graphic design, incomplete art, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.uc.edu/content/uc/about/event-services/services/conference-planning/jcr:content/main/image_1618046116.img.jpeg/1586554740146/conference-speaker.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A double-exposure image of a person in a suit holding a phone, overlaid with a cityscape, viewed from behind in a softly lit, blurred environment.
+- Keywords: soft, natural, light on subject, point of view shot, altered perspective, rule of third, blurred, transparent, textured, pastel colors, monotone, sunset colors, abstract, architectural, candid, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.admissions.uc.edu/content/admissions/visit/_jcr_content/main/responsive_section_59010079/par/image.img.jpeg/1584988889914/student-coop-experience.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two workers in hard hats and safety gear smile and converse in an industrial setting with pipes and warm lighting.
+- Keywords: light on subject, moderate, colored, point of view shot, rule of third, vertical composition, textured, blurred, dark, monotone, analogous colors, sunset colors, candid, portrait, amateur, photorealism, text heavy, illustration, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.uc.edu/content/uc/about/event-services/venues/_jcr_content/main/textimage_228940886/image.img.jpeg/1583536317022/crc-east-plaza-1.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern architectural building with glass and steel facade under clear blue sky, featuring a flower bed in the foreground.
+- Keywords: bright, natural, hard, low angle photo, centered composition, rule of third, solid, textured, dark, monotone, two tone, bright colors, architectural, landscape, still-life, photorealism, asymmetry, negative space, wide angle shot, fully focused subject, multiple focal points, high contrast
+
+#### Image 9
+
+<img src="https://www.uc.edu/content/uc/about/event-services/contact-us/meet-the-team/jcr:content/main/accordion_1186498455/par/contact_card_8648290.img.png/1772724508091/kyle-augustitus.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling man in a white shirt and patterned tie, with a blurred light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, light, two tone, bright colors, analogous colors, portrait, staged, amateur, photorealism, incomplete art, text heavy, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.uc.edu/content/uc/about/event-services/services/promotional-tabling/jcr:content/main/image.img.jpeg/1583175681482/promotional-tabling-1.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people sit at a blue United States Census 2020 table with informational materials, while others interact in the background.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, textured, solid, light, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

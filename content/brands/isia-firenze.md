@@ -220,3 +220,88 @@ visual_term_image_urls: {}
 - Carta Fedrigoni Splndorgel EW da 300 gr/mq
 - Formato 210x297mm.
 - Stampa 1 colore Pantane 300 U
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/isia_firenze_ai_contact_tesi_02-300x169.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cozy bedroom corner with a glowing lamp, phone on a book, and soft lighting on a bed with pillows.
+- Keywords: soft, light on subject, colored, corner shot, centered composition, audience perspective, textured, solid, light, pastel colors, two tone, analogous colors, interior, still-life, product, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, artificial shadow, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/phd_sdps-768x432.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful geometric wooden blocks arranged in a pattern with overlaid text about PhD in Service Design for Public Sector.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, pattern, textured, wood, bright colors, complementary colors, analogous colors, still-life, product, staged, graphic design, typography, illustration, fully focused subject, multiple focal points, close up shot, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/flora_pezzatini_elisa-300x224.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white blazer demonstrates a model house with electronics to an audience in a lecture setting.
+- Keywords: bright, light on subject, soft, audience perspective, rule of third, point of view shot, blurred, solid, light, monotone, pastel colors, bright colors, candid, live stage, still-life, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/isia_firenze_stampa_3d-covid19-300x224.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red 3D-printed object on a black print bed of an Anycubic 3D printer with a warning label on the extruder.
+- Keywords: bright, light on subject, soft, high angle photo, centered composition, vertical composition, blurred, textured, dark, bright colors, two tone, analogous colors, product, still-life, amateur, incomplete art, photorealism, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/laboratorio-foto-video-isia-firenze-3.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A film crew shoots a scene by a river, with actors in period clothing and a camera operator in focus.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, dark, grayscale, monotone, two tone, staged, candid, portrait, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, isolated focal point, low saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/Frame-12.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people collaboratively drawing and discussing at a table, with the word 'Didattica' overlaid in white text.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, audience perspective, solid, blurred, light, bright colors, analogous colors, complementary colors, candid, group, amateur, typography, text heavy, incomplete art, mid shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/isia_firenze_lin1-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women collaborate on a craft project using bamboo and pencils at a table, focused on their work.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, solid, light, blurred, bright colors, analogous colors, complementary colors, candid, group, still-life, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/isiafirenze_05w2-300x198.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men seated at a table with microphones, one speaking, in a formal setting, captured in black and white.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, solid, dark, textured, grayscale, monotone, candid, historical, group, vintage, photorealism, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/ISIA_LEZIONI_DI_DESIGN_01_0413-NEF_HD-1024x684.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An audience seated in a dimly lit hall watches a speaker on stage, illuminated by spotlights, with red chairs and tables in the foreground.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, high angle photo, textured, dark, blurred, autumnal colors, bright colors, complementary colors, live stage, candid, group, photorealism, staged, wide angle shot, multiple focal points, partly focused subject, artificial shadow, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.isiadesign.fi.it/wp-content/uploads/progetto-sumo-pascolini-isia-firenze-300x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern living room with a glass coffee table, black sofa, and wooden patterned wall, showcasing minimalist interior design.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, vertical composition, pattern, wood, textured, monotone, analogous colors, two tone, interior, staged, product, photorealism, wave pattern, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+

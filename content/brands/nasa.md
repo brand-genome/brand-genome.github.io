@@ -1218,6 +1218,91 @@ visual_term_image_urls: {}
 - This page contains camera-ready reproduction artwork for the NASA seal. This artwork may be reduced or enlarged photographically.
 - For additional supplies of reproduction art, contact the graphics coordinator at NASA Headquarters.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/OceaNutrientStress2.png?w=600&amp;h=206&amp;fit=crop&amp;crop=faces%2Cfocalpoint" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A global map showing ocean temperature variations with color gradients, highlighting warm and cold regions across continents and seas.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, centered composition, gradient, textured, bright colors, analogous colors, sunset colors, landscape, abstract, scientific visualization, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25729/PIA25729.jpg?w=400&amp;h=400&amp;fit=crop&amp;crop=faces%2Cfocalpoint" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up view of Jupiter's swirling cloud bands and storms against the dark backdrop of space.
+- Keywords: natural, light on subject, moderate, corner shot, vertical composition, altered perspective, solid, dark, textured, galaxy colors, analogous colors, high saturation, landscape, sky, abstract, photorealism, wave pattern, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/exo-explore/exoplanet-artists-concepts/e1-6000-exoplanets-artists-concept-web.jpg?w=1536&amp;h=1018&amp;fit=crop&amp;crop=faces%2Cfocalpoint" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Artist's concept of colorful, egg-shaped celestial bodies arranged in a grid against a dark background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, altered perspective, pattern, solid, bright colors, pastel colors, galaxy colors, abstract, still-life, product, illustration, graphic design, artist's concept, fully focused subject, multiple focal points, bokeh effect, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/exo-explore/2023/09/wallpaper_kepler_16b.jpeg?w=400&amp;h=225&amp;fit=crop&amp;crop=faces%2Cfocalpoint" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An astronaut stands in a red desert valley, framed by rocks, gazing at distant purple mountains under a warm sunset sky.
+- Keywords: natural, colored, light on subject, centered composition, framed image, point of view shot, gradient, textured, background as frame, sunset colors, analogous colors, two tone, landscape, abstract, staged, illustration, graphic design, cartoon, fully focused subject, wide angle shot, multiple focal points, silhouette, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/154000/154648/ISS072-E-896652_front.jpg?w=720&amp;h=480&amp;fit=clip&amp;crop=faces%2Cfocalpoint" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A view from space showing Earth's curved horizon with atmospheric glow and star trails, captured from a spacecraft.
+- Keywords: dark, natural, colored, bird eye view, point of view shot, altered perspective, gradient, blurred, sunset colors, analogous colors, two tone, landscape, sky, abstract, photorealism, incomplete art, motion blur, radial blur, partly focused subject, long exposure, motion capture, high contrast
+
+#### Image 6
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/04/a2744.jpg?w=864&amp;h=864&amp;fit=clip&amp;crop=faces%2Cfocalpoint" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant cosmic scene with glowing nebulae, stars, and galaxies in deep space, showcasing rich purple, pink, and blue hues.
+- Keywords: bright, colored, light on subject, centered composition, panorama view, bird eye view, gradient, textured, dark, galaxy colors, bright colors, complementary colors, sky, abstract, landscape, photorealism, graphic design, illustration, wide angle shot, multiple focal points, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://images-assets.nasa.gov/image/jsc2026e014322/jsc2026e014322~orig.jpg?w=1280&amp;h=960&amp;fit=clip&amp;crop=faces%2Cfocalpoint" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Microscopic grayscale image showing numerous circular structures with concentric rings, likely cells or particles, under high magnification.
+- Keywords: dark, moderate, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, grayscale, monotone, two tone, abstract, scientific, still-life, wave pattern, photorealism, graphic design, fully focused subject, macro shot, close up shot, high contrast, asymmetry, low saturation
+
+#### Image 8
+
+<img src="https://science.nasa.gov/wp-content/uploads/2024/03/es2a-banner-white.png?w=1998" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of circular images depicting space, Earth, scientists, engineers, and emergency responders in various professional settings.
+- Keywords: bright, natural, light on subject, centered composition, framed image, point of view shot, transparent, solid, blurred, bright colors, aquatic colors, complementary colors, candid, group, product, photorealism, graphic design, illustration, fully focused subject, multiple focal points, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/internal_resources/6011/Rosa_Castro.jpeg?w=320&amp;h=320&amp;fit=clip&amp;crop=faces%2Cfocalpoint" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair in a natural outdoor setting, captured in a close-up portrait with a blurred green background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, bright colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://science.nasa.gov/wp-content/uploads/2023/06/uranus-pia18182-1920x640-1-jpg.webp?w=1536" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pale blue spherical celestial body centered against a solid black background, resembling a planet in space.
+- Keywords: light on subject, soft, bright, centered composition, vertical composition, panorama view, solid, dark, transparent, monotone, pastel colors, aquatic colors, landscape, sky, abstract, photorealism, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

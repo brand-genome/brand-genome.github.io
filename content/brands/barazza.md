@@ -198,3 +198,88 @@ visual_term_image_urls: {}
 ##### Certifications
 
 - CERTIFICAZIONI
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.barazza.shop/537-medium_default/smart-power-socket-holder-with-usb-ports-built-in.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two metallic circular objects on a dark countertop near a stainless steel cooktop, captured in a clean, minimalist product shot.
+- Keywords: studio, soft, light on subject, high angle photo, corner shot, centered composition, solid, dark, textured, monotone, two tone, grayscale, product, still-life, interior, photorealism, graphic design, staged, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.barazza.shop/557-medium_default/multi-purpose-black-hpl-drainer-chopping-board.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a green onion on a gray cutting board with water droplets, shot from a high angle with soft lighting.
+- Keywords: bright, soft, light on subject, high angle photo, corner shot, centered composition, solid, light, textured, monotone, grayscale, two tone, still-life, product, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.barazza.shop/520-medium_default/kit-of-3-boxes-for-vacuum-sealing.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern stainless steel kitchen appliance with a pull-out drawer containing a jar of red contents, set against a dark background.
+- Keywords: studio, light on subject, soft, high angle photo, corner shot, centered composition, solid, dark, blurred, monotone, two tone, grayscale, product, still-life, interior, photorealism, staged, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.barazza.shop/541-medium_default/kit-of-pop-up-plug-for-square-bowls-r15.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern stainless steel sink with a sleek chrome faucet, captured in a studio setting with gradient background.
+- Keywords: studio, light on subject, soft, corner shot, high angle photo, centered composition, gradient, solid, dark, grayscale, monotone, two tone, product, interior, still-life, photorealism, graphic design, staged, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.barazza.shop/722-medium_default/black-stainless-steel-rotating-socket-holder.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black electronic device with ports and a connected smartphone, displayed on a dark surface with tools nearby.
+- Keywords: dark, studio, vignette, bird eye view, corner shot, high angle photo, solid, textured, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.barazza.shop/480-medium_default/polished-stainless-steel-basket.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern kitchen sink with a faucet, dish rack, and onions, set against a dark countertop and background.
+- Keywords: studio, hard, light on subject, bird eye view, corner shot, high angle photo, solid, dark, textured, monotone, two tone, grayscale, product, still-life, interior, photorealism, staged, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.barazza.shop/1351-medium_default/aisi-304-stainless-steel-pizza-peel.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pizza baking inside a modern black oven with the door open, illuminated by internal light.
+- Keywords: light on subject, bright, soft, centered composition, high angle photo, vertical composition, dark, solid, transparent, monotone, two tone, product, still-life, interior, photorealism, staged, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.barazza.shop/1401-medium_default/black-power-pull-out-socket-tower.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek kitchen countertop with a wireless charger and a tablet displaying a photo, under soft, directional lighting.
+- Keywords: soft, moderate, light on subject, high angle photo, corner shot, rule of third, solid, dark, textured, grayscale, monotone, two tone, product, still-life, interior, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.barazza.shop/1482-medium_default/black-stainless-steel-container-tray-with-fenix-draining-rack-with-pegs.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A monochromatic close-up of a modern kitchen sink with utensils and plates, emphasizing texture and minimal design.
+- Keywords: dark, soft, light on subject, high angle photo, corner shot, centered composition, solid, textured, grayscale, monotone, two tone, product, still-life, interior, photorealism, staged, graphic design, fully focused subject, close up shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.barazza.shop/1516-medium_default/smart-steel-dispenser.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern stainless steel kitchen faucet with a sleek design, set against a blurred dark background with greenery in the mid-ground.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, blurred, solid, dark, monotone, grayscale, two tone, product, interior, still-life, photorealism, staged, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, symmetric
+

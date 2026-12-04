@@ -408,6 +408,91 @@ visual_term_image_urls: {}
 - The following navigational and social media iconography is to be used on our digital and print collaterals, such as the website and emailers.
 - For full iconography list, please refer to the iconography ai file in the master folder.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2024/05/FEATURES_1200X655_1-8-300x164.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage green convertible drives along a curved road lined with palm trees and waterfalls under a bright, sunny sky.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, framed image, textured, gradient, bright colors, analogous colors, sunset colors, landscape, staged, architectural, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, vanishing point, high saturation, symmetric
+
+#### Image 2
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2025/09/FEATURES_1200X655_1-20-300x164.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern luxury villa with a pool at dusk, featuring glass walls, outdoor seating, and vibrant landscaping under a colorful sky.
+- Keywords: natural, soft, colored, centered composition, low angle photo, vertical composition, gradient, textured, blurred, pastel colors, sunset colors, aquatic colors, architectural, interior, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2025/10/FEATURES_1200X655_2-1-300x164.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women practicing yoga on a rooftop terrace overlooking a city skyline and marina at sunrise.
+- Keywords: natural, soft, light on subject, rule of third, high angle photo, framed image, blurred, transparent, bright, pastel colors, analogous colors, sunset colors, architectural, staged, landscape, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2025/09/PRO_INT_5-1024x740-1-300x217.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern, minimalist living room with neutral tones, built-in shelving, and soft ambient lighting.
+- Keywords: bright, soft, natural, corner shot, centered composition, audience perspective, textured, pattern, light, monotone, pastel colors, analogous colors, interior, architectural, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2020/03/DCH_MAP-e1676033188233-300x189.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist grayscale map of Dubai highlighting key districts, landmarks, and transportation routes with clear text labels.
+- Keywords: bright, soft, light on subject, bird eye view, panorama view, centered composition, solid, transparent, light, grayscale, monotone, two tone, architectural, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2024/05/ARABIAN_RANCHES_MAP-e1676034520955-3-300x187.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist grayscale map of Dubai highlighting key districts, landmarks, and transportation routes with clear text labels.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, panorama view, solid, transparent, light, grayscale, monotone, two tone, architectural, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, negative space, symmetric, low contrast
+
+#### Image 7
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2024/08/FEATURES_1200X655_4-2-300x164.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant community park with children playing, families relaxing on grass, and modern buildings in the background under bright natural light.
+- Keywords: natural, bright, soft, rule of third, audience perspective, centered composition, textured, blurred, bright colors, analogous colors, architectural, candid, landscape, photorealism, illustration, staged, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2026/01/BB_MAP-1.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist map of Dubai's downtown area, highlighting key districts and landmarks with light blue water features and gray road networks.
+- Keywords: bright, soft, natural, bird eye view, centered composition, high angle photo, transparent, solid, light, monotone, grayscale, pastel colors, architectural, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, low contrast
+
+#### Image 9
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2024/05/CREEK_WATERS_2_DCH_WEBSITE_PROPERTY_FEATURE_2-1024x559.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a modern cityscape at dusk, featuring a luxurious balcony with a pool and seating area overlooking illuminated buildings and waterways.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, gradient, blurred, dark, analogous colors, sunset colors, two tone, architectural, interior, landscape, photorealism, illustration, staged, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://www.dubaiemaar.cn/wp-content/uploads/2024/08/FEATURES_1200X655_1-1-1-300x164.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant urban park with children playing, modern buildings in the background, and a large canopy providing shade.
+- Keywords: bright, natural, light on subject, high angle photo, rule of third, centered composition, textured, blurred, bright colors, complementary colors, analogous colors, architectural, candid, action, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, motion capture
+
+
 ## Additional Properties
 
 | Property | Value |

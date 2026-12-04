@@ -155,3 +155,88 @@ visual_term_image_urls: {}
 - Des règles ont été conçues pour assurer une parfaite homogénéité quelles que soient les utilisations.
 - Le respect de ces règles est le gage d’une communication cohérente.
 - Le logo est placé au centre pour favoriser sa visibilité. Le pavé centré en bas de page comprend: - le nom commercial de la école s'inscrivant sur une ligne centrée en Myriad Pro Regular; - l'adresse postale ainsi que l'ensemble des références, téléphone, courrier électronique et site internet; - la dénomination sociale et les mentions légales.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://studio.ican-design.fr/ecole-infographie/sites/3/2017/08/image-titre-demoreel-2-768x475.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red cartoon airplane flies low over the ocean under a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, textured, gradient, blurred, bright colors, complementary colors, two tone, action, landscape, sky, illustration, cartoon, graphic design, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://studio.ican-design.fr/ecole-infographie/sites/3/2018/03/img007-300x185.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style portrait of a man in a hat and vest beside a window, with bold 'Peaky Blinders' text and tagline on a dark background.
+- Keywords: natural, soft, light on subject, vertical composition, rule of third, framed image, solid, dark, textured, grayscale, monotone, two tone, portrait, staged, historical, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, vignette, negative space
+
+#### Image 3
+
+<img src="https://studio.ican-design.fr/ecole-infographie/sites/3/2023/01/iso3d00Ali-825x510.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed 3D-rendered music studio diorama with instruments, soundproofing, and an 'ON AIR' sign, viewed from a high angle.
+- Keywords: dark, studio, soft, high angle photo, corner shot, altered perspective, textured, pattern, monotone, two tone, analogous colors, interior, staged, still-life, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, artificial shadow, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://studio.ican-design.fr/ecole-infographie/sites/3/2023/12/eden04-300x165.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D rendered steampunk airship with gold accents, alongside its line art sketches, set against a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, illustration, incomplete art, graphic design, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, cut-out
+
+#### Image 5
+
+<img src="https://studio.ican-design.fr/ecole-infographie/sites/3/2024/01/chromatic00-300x185.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a board game layout with colorful illustrated tiles arranged on a white surface.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, light, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, illustration, cartoon, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://studio.ican-design.fr/ecole-infographie/sites/3/2024/06/tl03-1-1024x576.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated scene of two women near a car at night, with soft lighting and pastel tones, rendered in a stylized cartoon style.
+- Keywords: dark, soft, colored, centered composition, audience perspective, vertical composition, blurred, textured, pastel colors, two tone, analogous colors, portrait, staged, abstract, illustration, cartoon, graphic design, mid shot, fully focused subject, isolated focal point, asymmetry, low saturation, negative space
+
+#### Image 7
+
+<img src="https://studio.ican-design.fr/ecole-infographie/sites/3/2021/02/monster00-300x185.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated poster for 'Bride of Frankenstein' with a stylized character, mechanical elements, and green text on a dark background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, rule of third, solid, textured, monotone, two tone, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://studio.ican-design.fr/studio-ican-images/sites/3/2014/07/tousegaux06.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two tablet screens displaying educational illustrations of a human figure with interactive text bubbles and questions in French.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, illustration, graphic design, cartoon, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://studio.ican-design.fr/ecole-infographie/sites/3/2023/01/Noel-person-Plume-259x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a man in a suit with a TARDIS behind him, framed by a diamond-shaped portal in a starry space background.
+- Keywords: dark, colored, light on subject, framed image, centered composition, altered perspective, gradient, background as frame, galaxy colors, pastel colors, complementary colors, portrait, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://studio.ican-design.fr/ecole-infographie/sites/3/2021/01/AfficheClassicMonsters00-300x185.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, illustrated poster featuring a mummy with glowing eyes, holding a staff, with French text promoting an event on October 30 & 31.
+- Keywords: dark, colored, light on subject, corner shot, centered composition, vertical composition, solid, textured, monotone, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+

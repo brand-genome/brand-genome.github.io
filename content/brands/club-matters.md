@@ -260,3 +260,88 @@ visual_term_image_urls: {}
 
 - Logos for digital Full colour rgb jpeg Black rgb jpeg White rgb png Only files supplied by Club Matters may be used for the Club Matters logo.
 - Logos for digital Full colour rgbjpeg Black rgbjpeg White rgb png Only files supplied by Club Matters may be used for the Club Matters logo.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/max_width_740px/public/2023-06/02032022%20-%20044%20%20-%20740.jpg?VersionId=OH2LS5pYoLv6Hh0yaXXhthWCqnOPjRd2&amp;itok=0TlK34PC" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rugby players in action during a match, with one player holding the ball and others attempting to tackle him on a grassy field.
+- Keywords: natural, moderate, light on subject, rule of third, low angle photo, audience perspective, blurred, textured, green, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/max_width_700px/public/2023-10/22539876_140097110069238_6688260439877619689_n_1266x593_3.jpg?VersionId=kI31xSXOoLWNU.2BxpFVcj5vW99U0VLl&amp;itok=E5lOjnob" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group of people in wetsuits and orange caps entering the ocean, creating splashes in bright daylight.
+- Keywords: natural, bright, light on subject, eye level, rule of third, audience perspective, textured, blurred, aquatic colors, bright colors, analogous colors, action, group, candid, photorealism, wave pattern, incomplete art, wide angle shot, multiple focal points, partly focused subject, motion capture, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/max_width_1266px/public/2026-03/020%20-%2003042023%20-1266.jpg?VersionId=m.bfF5LQARase5PUxgQqzi7JcomEBeh1&amp;itok=M31jlsPi" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl performs a handstand with assistance from an instructor in a gym, wearing a black and pink cap, with mats and shields visible in the background.
+- Keywords: moderate, light on subject, soft, rule of third, low angle photo, centered composition, textured, solid, light, bright colors, two tone, complementary colors, action, candid, amateur, photorealism, incomplete art, asymmetry, fully focused subject, mid shot, multiple focal points, motion capture, high contrast
+
+#### Image 4
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/max_width_1266px/public/2023-03/071019%20-%20069%20-%201266.jpg?VersionId=QbMpIMXWs.u8sv2.W4c2il9ZeTko8sGN&amp;itok=jT30_asc" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student in school uniform dribbles a basketball during a game in a gym, with teammates and opponents in motion around.
+- Keywords: bright, light on subject, soft, rule of third, point of view shot, audience perspective, solid, blurred, light, bright colors, analogous colors, complementary colors, action, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, isolated focal point, motion capture, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/max_width_1266px/public/2023-11/14022022%20-%20049%20-%201266.jpg?VersionId=WT7NI1ijlD0OdI9Vo7T.y7h7FusvKBSE&amp;itok=6GeRJ5b3" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and children climb a grassy hill using a rope, with one child in a helmet and another in a colorful jacket.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, point of view shot, blurred, textured, bright colors, analogous colors, pastel colors, candid, group, action, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/cards_view/public/2023-11/040120-002_420x280.jpg?VersionId=rNnBrwLOhCW7oGjv.n._qAcJ.5l2FBS6&amp;itok=AsR_HlGW" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a high-visibility vest smiles outdoors, with blurred figures and trees in the background during what appears to be late afternoon.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, vertical composition, blurred, textured, dark, autumnal colors, bright colors, analogous colors, candid, portrait, street, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space
+
+#### Image 7
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/max_width_1266px/public/2023-11/006%20-%2003042023%20-%201266.jpg?VersionId=W4R.FFYkXKesYX2Naq4DDHsGfGI8xHPJ&amp;itok=RE0HG3po" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A coach guides a young gymnast in a purple leotard during a training session, with another child practicing in the background.
+- Keywords: moderate, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, candid, action, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, partly focused subject, isolated focal point, motion capture, negative space
+
+#### Image 8
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/max_width_1266px/public/2024-10/wheel%20cycle%201266%203.jpg?VersionId=Bp2We1FNzOHGZlLP1I8oLPrJNi1LRt6Y&amp;itok=X9sq_cXJ" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a bright green jacket and helmet rides a handcycle on a paved path in a park with trees and fallen leaves.
+- Keywords: natural, moderate, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, dark, autumnal colors, bright colors, analogous colors, candid, action, street, photorealism, incomplete art, illustration, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/max_width_740px/public/2023-11/040120-017_700x400.jpg?VersionId=PsZ629m3YeyO0cTKKm9fpuxOC44dX4av&amp;itok=wU2xdM1r" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman gives a thumbs-up outdoors with blurred trees in the background under bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, bright colors, autumnal colors, complementary colors, portrait, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://sportengland-production-files.s3.eu-west-2.amazonaws.com/s3fs-public/styles/max_width_740px/public/2025-11/Blaydon%20Tennis%20Club%20740.jpg?VersionId=su1foGMSzqpsrcXUfIvyfC5oGWPpacVZ&amp;itok=Lcz024-A" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding tennis rackets over a basket of balls on a green court, with rainbow wristbands visible.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, point of view shot, textured, solid, dark, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, close up shot, high saturation, high contrast, asymmetry
+

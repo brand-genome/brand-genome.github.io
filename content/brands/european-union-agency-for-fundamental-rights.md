@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://fra.europa.eu/sites/default/files/styles/fra_highlights_thumb/public/fra_images/roma-dvs-image.jpg?itok=qfXYE-h6" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horizontal bar chart comparing percentages across EU countries and groups, using two-tone color bars and labeled text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, two tone, monotone, pastel colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://fra.europa.eu/sites/default/files/styles/fra_highlights_thumb/public/fra_images/thumbnail_website_4-3.jpg?itok=6YcLKINi" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women's portraits arranged in a grid with overlaid text stating '1 in 3 face physical or sexual violence.'
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, blurred, solid, light, bright colors, complementary colors, portrait, candid, staged, typography, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://fra.europa.eu/sites/default/files/styles/fra_highlights_thumb/public/fra_images/Children%20in%20migration%20cover.jpg?itok=lW5EUAeh" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child stands behind a chain-link fence, hands raised, gazing into a blurred outdoor landscape, evoking themes of separation and longing.
+- Keywords: natural, bright, light on subject, point of view shot, framed image, centered composition, pattern, textured, blurred, monotone, two tone, low saturation, candid, portrait, street, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://european-union.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/media_avportal_thumbnails/YBHG0aCHObIBXxwEPRN-0HNvSkOYESJ0zic-5Ibc2c8.jpg?itok=QLu_7flF" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people walking near a crumbling mud brick structure in a dry, sunlit environment, one wearing a vest with 'OLAF' on the back.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, textured, blurred, dark, monotone, autumnal colors, candid, historical, street, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://fra.europa.eu/sites/default/files/styles/fra_large/public/fra_images/eu-flag.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue flag with twelve yellow stars arranged in a circle, representing the European Union.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, dark, blue, two tone, bright colors, complementary colors, still-life, graphic design, abstract, illustration, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space
+
+#### Image 6
+
+<img src="https://european-union.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2025-12/Partners_Western_Balkans_1.jpg?itok=fdXgPi7h" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six national flags displayed in a grid on a light background, each with distinct colors and symbols.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, bright colors, complementary colors, two tone, still-life, product, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://fra.europa.eu/sites/default/files/styles/landscape_with_border/public/fra_images/fra-2019-facial-recognition-technology-focus-paper-cover-image_en1.jpg?itok=c47VkuQn" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document cover with blue and yellow gradient background, featuring text about facial recognition technology and fundamental rights.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, gradient, solid, two tone, complementary colors, bright colors, product, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://fra.europa.eu/sites/default/files/styles/fra_teaser_style/public/fra_images/vlcsnap-2026-03-13-13h33m35s938.png?itok=KD5iTHnn" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black blazer stands centered in a blurred urban background with overlaid text stating 'No woman should feel ashamed'.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, dark, monotone, two tone, low saturation, portrait, staged, fashion, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://fra.europa.eu/sites/default/files/styles/large/public/fra_images/photo_by_oliver_cole_on_unsplash-640px.jpg?itok=xUqGpglb" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vibrant graffiti-style artwork with bold orange text 'EQUAL' on a colorful, patterned background featuring abstract shapes and flowers.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, high angle photo, pattern, textured, bright colors, complementary colors, analogous colors, street, abstract, graphic design, typography, text heavy, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://european-union.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2023-07/Blue%20card.PNG?itok=vxu5as4p" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated EU Blue Cards with a photo and name, arranged in a stack on a light background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, two tone, bright colors, analogous colors, product, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

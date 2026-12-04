@@ -102,6 +102,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt5-pro/video/huawei-watch-gt-5-pro-product-video-xs.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a sleek, dark metallic object with illuminated edge and engraved text, set against a black background.
+- Keywords: dark, studio, light on subject, low angle photo, vertical composition, centered composition, solid, textured, grayscale, monotone, two tone, product, still-life, abstract, photorealism, incomplete art, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, negative space, artificial shadow
+
+#### Image 2
+
+<img src="https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/pura80/images/design/huawei-pura-80-ultra-chroma-xmage-picture-pop-5.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two colorful parakeets perched on a hand, gently touching beaks, with a blurred natural background.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, wood, bright colors, complementary colors, analogous colors, portrait, candid, staged, photorealism, illustration, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://r-h2.huaweistatic.com/s/gray/hwtalent/lst/assets/img/helpTeam.12d4d6da.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five smiling professionals in business attire giving thumbs up, standing in a bright, blurred office background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, bright colors, analogous colors, monotone, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-ultimate-design-spring-edition/list-spring-edition.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A luxurious diamond-encrusted smartwatch with a green gemstone dial, displaying battery, steps, and heart rate on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, two tone, bright colors, complementary colors, product, fashion, still-life, graphic design, illustration, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, cut-out
+
+#### Image 5
+
+<img src="https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/pc/matebook-d-14-2024-13th-gen-core/video/huawei-matebook-d-14-2024-13th-gen-core-metaline.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a boat on a calm lake uses a Huawei laptop, surrounded by lush greenery under a bright blue sky.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, aquatic colors, bright colors, analogous colors, staged, portrait, product, photorealism, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/mate-xt-ultimate-design/images/experience/experience-screen-1-modal-00.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red foldable smartphone with a stand is displayed on a table, with hands interacting nearby and a cup in the background.
+- Keywords: soft, dark, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, monotone, analogous colors, autumnal colors, product, staged, still-life, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, fully focused subject, artificial shadow, high contrast, negative space
+
+#### Image 7
+
+<img src="https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/phones/pura80-pro/images/design/specimen-img.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a red smartphone's triple-camera module with a textured back, captured in bright studio lighting.
+- Keywords: studio, bright, light on subject, corner shot, high angle photo, altered perspective, solid, transparent, monotone, bright colors, analogous colors, product, staged, still-life, photorealism, graphic design, symmetric, close up shot, fully focused subject, isolated focal point, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://career.huawei.com/reccampportal/servlet/portal/attachment/17561741.jpg?dlType=ImageAttachment&amp;attachmentType=PortalPicAttachment&amp;attachmentId=18101525" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals collaborates in a bright, modern office setting, smiling and engaging with documents and devices.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, transparent, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/routers/ws5200-new-2022/img/HUAWEI-WiFi-WS5200-NEW.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white wireless router with four antennas on a clean white background, photographed in a studio setting.
+- Keywords: bright, studio, light on subject, corner shot, rule of third, high angle photo, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 10
+
+<img src="https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/plp-x/monitors-v5/nav/mateview-se-series-27inch-qhd.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black monitor displaying a vibrant abstract wallpaper with teal, green, and orange hues, set against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, illustration, wave pattern, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

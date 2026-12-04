@@ -164,3 +164,88 @@ visual_term_image_urls: {}
 - Bearcat Silver (In lieu of use *Pantone* 877) Process Equivalent: none RGB Equivalent: none Madeira Thread: Metallic FS #15 Hex Code: none Restrictions: Prior written approval required for use.
 - In addition to the primary palette show above, the Northwest Missouri State athletics marks may utilize Bearcat Gray as an optional support color.
 - The Bearcat Silver shown on the left is a restricted Northwest color. Bearcat Silver may be substitute for Bearcat Gray only in approved "special cases." Prior written approval must be obtained.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nwmissouri.edu/academics/images/majors/highlights/EnglishEdQuote.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a smiling woman with blonde hair and glasses, framed in a circular crop with soft lighting and blurred background.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, framed image, blurred, dark, transparent, bright colors, analogous colors, pastel colors, portrait, candid, selfie, photorealism, vintage, incomplete art, close up shot, shallow depth of field, isolated focal point, high contrast, vignette, light glare
+
+#### Image 2
+
+<img src="https://www.nwmissouri.edu/academics/images/majors/highlights/nursing-collaborative-conference-spring2022-la167.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red shirt raises her hand in a conference room filled with seated attendees, some wearing lanyards and focused on a presentation.
+- Keywords: moderate, soft, light on subject, audience perspective, rule of third, centered composition, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.nwmissouri.edu/academics/images/majors/highlights/campus-architecture-093spring2016-jb.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior view of McKemy Center with green sign, grass, trees, and building under clear blue sky.
+- Keywords: bright, natural, light on subject, rule of third, high angle photo, centered composition, textured, solid, bright colors, analogous colors, complementary colors, architectural, landscape, botanical, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.nwmissouri.edu/images/homepage/content/homepage-major-botany-lab-fall2017-tw-03667-700x350.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in a classroom arrange colorful artificial flowers in buckets labeled 'Botany' while others work in the background.
+- Keywords: bright, light on subject, soft, rule of third, point of view shot, audience perspective, wood, textured, blurred, bright colors, complementary colors, analogous colors, candid, botanical, amateur, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.nwmissouri.edu/academics/images/quote-headshots/Shaviyah-Sese.00_06_12_14.Still011-1-copy.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with dark hair, nose rings, and earrings, framed in a circular cut-out against a light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, bright colors, analogous colors, monotone, portrait, staged, beauty, photorealism, graphic design, cut-out, close up shot, fully focused subject, isolated focal point, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://nwbearcatnation.com/cdn/shop/files/COHC11710_NMSC_MF.jpg?v=1705597022&amp;width=246" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green baseball cap with 'NORTHWEST BEARCATS' embroidered in white and gray, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.nwmissouri.edu/academics/images/quote-headshots/Baker-Abigail-copy.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long brown hair in a circular frame, outdoors near water with a blurred natural background.
+- Keywords: natural, bright, light on subject, centered composition, framed image, point of view shot, blurred, background as frame, light, bright colors, aquatic colors, analogous colors, portrait, candid, selfie, photorealism, incomplete art, shallow depth of field, fully focused subject, bokeh effect, cut-out, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://www.nwmissouri.edu/academics/images/majors/highlights/marketing-and-management-meet-the-pros-spring2024-la-0615.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students seated in rows in a well-lit room, facing a panel of four people in the foreground during a discussion or presentation.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, point of view shot, textured, pattern, solid, bright colors, analogous colors, complementary colors, group, candid, interior, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, vanishing point, high contrast
+
+#### Image 9
+
+<img src="https://www.nwmissouri.edu/academics/images/majors/general/mckemy-center-ribbon-cutting-fall2023-la-430.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in VR headset practices welding with guidance from a man in a workshop setting with industrial equipment.
+- Keywords: bright, light on subject, soft, point of view shot, centered composition, rule of third, solid, textured, light, bright colors, analogous colors, aquatic colors, candid, interior, action, photorealism, staged, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.nwmissouri.edu/academics/images/majors/highlights/hyvee-kids-fit-spring2019-bb-3122.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a gray shirt interacts with a child on an indoor sports field, with a group of people and a 'Northwest Bearcats' banner in the background.
+- Keywords: natural, moderate, light on subject, point of view shot, centered composition, audience perspective, textured, blurred, dark, bright colors, analogous colors, complementary colors, candid, group, action, photorealism, text heavy, typography, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+

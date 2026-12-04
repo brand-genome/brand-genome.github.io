@@ -389,6 +389,91 @@ visual_term_image_urls: {}
 - - Reproduce the complete logo and claim all in white on a dark background.
 - The logo may be etched, stamped, engraved or embossed on metal, leather or similar materials.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.basf.com/api/imaging/pdf-din-portrait/dam/basf/www/global/documents/en/news-and-media/news-releases/2019/10/P367e_BASF_Q3_2019_News_Release.pdf/jcr:content.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy news release document from BASF with a green header and black text on white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://energy-resources.basf.com/api/imaging/focalarea/16x9/768x/dam/jcr%3A646cc0a6-7a9e-3570-a8c2-077e3d9fc90e/AdobeStock_44044757.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a massive open-pit mine with terraced layers of red, orange, and blue rock, winding roads, and heavy machinery.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, panorama view, textured, dark, gradient, autumnal colors, complementary colors, high saturation, landscape, architectural, abstract, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 3
+
+<img src="https://www.basf.com/api/imaging/focalarea/16x9/210x/dam/jcr%3Aabfaaa3c-c9fa-4ad3-bd67-056240e97d19/teaser-hv-2026.jpg?vid=MlxRXoiLQdQjheqccyF1F_UXdCL40AnJ" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large audience watches a speaker on stage at a corporate event with a bright blue and green backdrop displaying German text.
+- Keywords: bright, colored, light on subject, audience perspective, centered composition, high angle photo, gradient, blurred, bright colors, analogous colors, two tone, live stage, group, staged, text heavy, graphic design, wave pattern, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.basf.com/api/imaging/focalarea/16x9/1920x/dam/jcr%3A6f9d469f-5ee4-3834-9286-0505c7d180e2/BASF_Gas_flame.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a gas stove burner with blue flames, softly lit, blurred background, focused on the flame's edge.
+- Keywords: colored, light on subject, soft, centered composition, worm eye view, vertical composition, blurred, solid, light, two tone, aquatic colors, monotone, still-life, product, abstract, photorealism, wave pattern, incomplete art, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.basf.com/api/imaging/pdf-din-portrait/dam/basf/www/global/documents/en/news-and-media/news-releases/2024/10/P309e_Important_Figures.pdf/jcr:content.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy document presenting BASF Group's 3rd Quarter 2024 financial figures in a structured, professional format.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.basf.com/api/imaging/focalarea/16x9/210x/dam/jcr%3A61afee87-6b2c-3a38-9fe7-c71fe5511d3d/third-quarter-2023.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large offshore wind turbine with a red and yellow crane during installation, set against a clear blue sky and ocean.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, bright colors, complementary colors, analogous colors, architectural, landscape, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.basf.com/api/imaging/focalarea/16x9/210x/dam/jcr%3A3baed861-dfd2-4a71-b6ec-0a3c9fe6b02a/climate-protection.jpg?vid=dTloPj57vGcFbzAT27fZhoXPN7FDsyM9" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a wind turbine in a green agricultural field with red-and-white blades and clear shadows.
+- Keywords: natural, bright, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, solid, analogous colors, bright colors, two tone, landscape, architectural, abstract, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.basf.com/api/imaging/pdf-din-portrait/dam/basf/www/global/documents/en/news-and-media/news-releases/2025/07/P146e_BASF-Group-in-second-quarter-2025.pdf/jcr:content.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy news release document from BASF with a blue header and black text on white background, dated July 30, 2025.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.basf.com/api/imaging/pdf-din-portrait/dam/basf/www/global/documents/en/news-and-media/news-releases/2022/04/P206e_Advance_Notice_virtual_Shareholders_Meeting_2022.pdf/jcr:content.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy news release document from BASF SE announcing a virtual annual shareholders' meeting and quarterly statement for Q1 2022.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.basf.com/api/imaging/focalarea/16x9/210x/dam/jcr%3A6545ab47-5112-3437-81cc-5a2bd7ccffe4/third-quarter-2020.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab pours liquid from a bottle into a flask, wearing safety goggles and gloves, with shelves of chemicals in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, two tone, portrait, staged, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -194,6 +194,67 @@ visual_term_image_urls: {}
 - Partnerships: With a broad range of technology alliance partners, Mimecast teams up with a "+" symbol. We always try and visually balance both brands which will dictate size and relationship.
 - PARTNERSHIP LOCKUP mimecast + ROWDSTRIKE
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://play.vidyard.com/qBZVHiv4YTUaVaTSV79Zwn.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist image with bold red text 'CANC0M' centered on a light gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, gradient, solid, light, two tone, monotone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://us.v-cdn.net/6038356/uploads/IXEX14YBOMAS/sohr-2026-community-banner.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged product photo of a report cover and open pages displayed on a textured wall, featuring text-heavy design and professional group imagery.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, framed image, textured, solid, dark, monotone, two tone, grayscale, product, staged, group, text heavy, graphic design, typography, fully focused subject, multiple focal points, mid shot, negative space, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://careers.mimecast.com/media/yyphkzw1/were-agents-of-change.png?width=800&amp;height=600&amp;rnd=133764809363370000&amp;rmode=crop&amp;format=webp&amp;quality=75" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold blue and pink graphic with the text 'We're agents of change' in white and pink, emphasizing a message of transformation.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, solid, gradient, two tone, bright colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://play.vidyard.com/McKsKsCqgo2b2xXrSMVGWR.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark background with bokeh lights and two company logos, CYQUEO and Mimecast, displayed prominently in white and blue text.
+- Keywords: dark, colored, soft, centered composition, vertical composition, corner shot, blurred, solid, two tone, complementary colors, galaxy colors, abstract, graphic design, typography, text heavy, bokeh effect, shallow depth of field, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://careers.mimecast.com/media/fv2lnebq/47.jpg?width=600&amp;height=450&amp;rnd=133573642026630000&amp;width=600&amp;height=450&amp;rmode=crop&amp;format=webp&amp;quality=75" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals walking in a modern office hallway with glass walls and exposed ceiling, engaged in conversation.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, transparent, textured, wood, monotone, analogous colors, bright colors, candid, group, interior, photorealism, staged, graphic design, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://careers.mimecast.com/media/e51boxku/32.jpg?width=600&amp;height=450&amp;rnd=133573641927030000&amp;width=600&amp;height=450&amp;rmode=crop&amp;format=webp&amp;quality=75" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse people joining hands in unity, captured from a low angle with a blurred background.
+- Keywords: natural, soft, light on subject, worm eye view, low angle photo, centered composition, blurred, textured, solid, analogous colors, bright colors, two tone, group, candid, portrait, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://careers.mimecast.com/media/lq2pja1u/22.jpg?width=600&amp;height=450&amp;rnd=133573641863970000&amp;width=600&amp;height=450&amp;rmode=crop&amp;format=webp&amp;quality=75" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a light shirt sits by a large window, holding a phone, gazing thoughtfully outside at green trees.
+- Keywords: natural, soft, light on subject, rule of third, framed image, vertical composition, blurred, transparent, textured, monotone, grayscale, analogous colors, portrait, candid, interior, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, negative space, asymmetry, low saturation
+
+
 ## Additional Properties
 
 | Property | Value |

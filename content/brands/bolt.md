@@ -596,3 +596,88 @@ visual_term_image_urls: {}
 - 3.3 -Horizontal lockup Inverse Production ready logo files for use can be found at Team Drives > Design > Design <> External > Logo. If you need Drive access, please contact IT. Be sure to choose the correct file format based on the medium (print vs digital) and choose the logo option that will work with the background color (light vs dark).
 - 3.4 -Vertical lockup Production ready logo files for use can be found at Team Drives > Design > Design <> External > Logo. If you need Drive access, please contact IT. Be sure to choose the correct file fonnat based on the medium (print vs digital) and choose the logo option that will work with the background color (light vs dark).
 - 3.5 -Vertical lockup inverse Production ready logo files for use can be found at Team Drives > Design > Design <> External > Logo. If you need Drive access, please contact IT. Be sure to choose the correct file format based on the medium you intend to use to logo with (print vs digital) and choose the logo option that will work with the background color (light vs dark).
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.careers-v3.bolt.eu/3.9.70/public/images/life-at-bolt/desktop/media04.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black background with white and green text displaying a 'Customers First' philosophy and code-like statement, branded with 'Bolt'.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, framed image, solid, transparent, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://assets.cms.bolt.eu/md_audio_trip_recording_600472bfa5.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman drives a car with a smiling man in the backseat using his phone, captured in bright natural light.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, centered composition, blurred, textured, bright colors, analogous colors, autumnal colors, candid, portrait, staged, photorealism, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://assets.cms.bolt.eu/sm_Women_Driver_Media_14_c8207922fe.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying a safety toolkit overlay on a map, with options like 'Call the police' and 'Share location'.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, blurred, monotone, two tone, bright colors, product, staged, still-life, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://assets.cms.bolt.eu/sm_bolt_accelerator_9fa6d75e58.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people stand on stage holding winner certificates in front of a green Bolt | civitta backdrop, smiling during an award ceremony.
+- Keywords: bright, light on subject, studio, centered composition, audience perspective, vertical composition, solid, textured, bright colors, pastel colors, analogous colors, group, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://assets.cms.bolt.eu/sm_Driver_Phase_1_Media_10_eaa72288be.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying a ride-sharing app interface with map, earnings, and driver stats.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, bright colors, analogous colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://assets.cms.bolt.eu/sm_Newsroom_Media_2_d8e6d2798f.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a dark jacket over a white shirt, standing against a solid green background in a studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, gradient, monotone, two tone, analogous colors, portrait, staged, fashion, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, negative space, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://assets.cms.bolt.eu/sm_Featured_Article_6_0ac8d67e2e.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people interact outdoors near scooters and a wooden bench, with one using a laptop and another checking a phone.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, wood, textured, blurred, analogous colors, bright colors, two tone, candid, street, group, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://assets.cms.bolt.eu/sm_Urban_Fund_Media_2_00baaf07f4.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist design with 'Bolt Urban Fund' text in cream color on a dark green solid background.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, solid, monotone, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://assets.cms.bolt.eu/sm_Sustainability_Media_6_9d47ad82ef.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling couple in a car's backseat, looking at a smartphone together, with natural light and blurred urban background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, rule of third, blurred, transparent, light, analogous colors, monotone, pastel colors, candid, portrait, group, photorealism, staged, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://assets.cms.bolt.eu/sm_a11y_Media_6_c627108932.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D-rendered cartoon-style handshake with green cuffs, set against a plain light background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, high angle photo, solid, light, transparent, two tone, bright colors, analogous colors, product, still-life, staged, cartoon, graphic design, illustration, fully focused subject, close up shot, isolated focal point, artificial shadow, negative space, symmetric
+

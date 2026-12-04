@@ -221,3 +221,88 @@ visual_term_image_urls: {}
 
 - Nous décrivons un partenariat avec Alpha de la manière suivante: • En partenariat avec Alpha • Soutenu par Alpha
 - Nous pouvons introduire du contenu comme provenant d'Alpha en ces termes: • En association avec Alpha • Généré par Alpha • Soutenu par Alpha
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.squarespace-cdn.com/content/v1/67e3e5a2f58ee67192a74839/fb363608-1c09-4122-af49-2312c33e8c4d/Height4.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side-profile portrait of a woman with long hair, softly lit, against a blurred natural background.
+- Keywords: natural, soft, light on subject, vertical composition, rule of third, point of view shot, blurred, textured, dark, monotone, analogous colors, autumnal colors, portrait, candid, beauty, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, low saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/67e3e5a2f58ee67192a74839/aa406787-d446-4ff6-bee7-692c034cc67d/Untitled-8.png?format=500w" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold red number '11' in a stylized font on a transparent background, with no additional elements.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, bright colors, high saturation, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, cut-out
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/67e3e5a2f58ee67192a74839/1832d2ee-3c05-451b-8461-b7a1b9bf9cae/Screenshot+2025-07-08+at+14.00.43.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A series of six portrait photos of individuals with names and cities, arranged horizontally with text labels on dark background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, solid, monotone, pastel colors, analogous colors, portrait, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://bible.alpha.org/assets/img/WjXG9xXWOM-1200.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman with a backpack sits on a park bench, focused on her phone, surrounded by lush greenery and dappled sunlight.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, horizontal composition, blurred, textured, dark, analogous colors, natural colors, bright colors, candid, street, portrait, photorealism, shallow depth of field, bokeh effect, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://bible.alpha.org/assets/img/SKL7rBq-7m-1200.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people on a subway, engrossed in their phones, wearing earphones, with a yellow scarf and plaid shirt standing out.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, vertical composition, blurred, solid, light, analogous colors, autumnal colors, bright colors, candid, street, amateur, photorealism, vintage, incomplete art, mid shot, fully focused subject, shallow depth of field, asymmetry, low saturation, high contrast
+
+#### Image 6
+
+<img src="https://images.squarespace-cdn.com/content/v1/67e3e5a2f58ee67192a74839/7efdedd6-9cc5-40fc-a788-27596da2c1d5/Everyone+invited.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of friends laughing and enjoying a meal together at an outdoor dinner table with natural lighting and soft decor.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, blurred, textured, light, pastel colors, analogous colors, monotone, candid, group, still-life, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low saturation, negative space
+
+#### Image 7
+
+<img src="https://images.squarespace-cdn.com/content/v1/67e3e5a2f58ee67192a74839/5d1b5adc-b827-4828-8161-4dcfa25df35a/MissionofJoy_DRWebinar.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for 'Overflow: The Mission of Joy' event, featuring blurred group background and prominent pink text on a dark blue backdrop.
+- Keywords: dark, soft, colored, centered composition, audience perspective, vertical composition, blurred, gradient, two tone, pastel colors, monotone, group, candid, graphic design, typography, text heavy, gaussian blur, unfocused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://images.squarespace-cdn.com/content/v1/67e3e5a2f58ee67192a74839/1743177673394-YM0QHAT6EJIGVBT4I7XT/UniW.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses sits relaxed in a chair, wearing a patterned shirt, with green plants and a textured wall in the background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, textured, blurred, solid, analogous colors, monotone, two tone, portrait, candid, interior, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://images.squarespace-cdn.com/content/v1/67e3e5a2f58ee67192a74839/bcc836f3-027c-473f-a217-a093758ab4db/Sticks-05.png?format=750w" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A holographic, pixelated text design with iridescent background, featuring bold, angled typography in vibrant, shifting colors.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, vertical composition, gradient, textured, transparent, bright colors, pastel colors, galaxy colors, abstract, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, pixelated image, high saturation, asymmetry
+
+#### Image 10
+
+<img src="https://bible.alpha.org/assets/img/qHENL2Q9e--1080.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magnifying glass over a map with overlaid text promoting daily Bible reading through app, podcast, or web.
+- Keywords: soft, natural, light on subject, high angle photo, centered composition, point of view shot, textured, pattern, transparent, monotone, two tone, pastel colors, still-life, product, staged, text heavy, graphic design, typography, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+

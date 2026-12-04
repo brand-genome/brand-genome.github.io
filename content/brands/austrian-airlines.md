@@ -74,6 +74,59 @@ visual_term_image_urls: {}
 - [https://www.austrian.com](https://www.austrian.com)
 - [http://www.aua.com](http://www.aua.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.austrian.com/content/dam/aua/images/frontify_variations/1/c-255420997-07_Deal_Laugeneck_10031.jpg.transform/lh-dcep-transform-width-2560/img.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sandwich with arugula and cheese on a plate, next to a glass and bottle of orange juice, set against a soft pink background.
+- Keywords: soft, studio, light on subject, rule of third, centered composition, audience perspective, solid, textured, light, pastel colors, analogous colors, bright colors, still-life, product, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high saturation
+
+#### Image 2
+
+<img src="https://www.austrian.com/content/dam/aua/images/frontify_variations/4/c-900713516-Travel_ID_Leisure_CLEAN_sRGB.jpg.transform/lh-dcep-transform-width-2560/img.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green shirt sits against a wall with red 'ID' text, using her phone, with a skateboard beside her.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, centered composition, textured, solid, light, analogous colors, bright colors, complementary colors, candid, portrait, street, typography, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://www.austrian.com/content/dam/aua/images/local_images/company/dieter_vranckx_01.png.transform/lh-dcep-transform-width-2560/img.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a navy blazer and white shirt sits at a table by a window, gesturing while speaking, with a blurred cityscape in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, transparent, bright, monotone, analogous colors, bright colors, portrait, staged, interior, photorealism, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.austrian.com/content/dam/aua/images/frontify_variations/4/c-1784651899-AUA-TAG-012278_sRGB.jpg.transform/lh-dcep-transform-width-2560/img.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A happy family of four enjoys time together on a couch, laughing while using a laptop, with playful props like goggles and a pink flamingo float.
+- Keywords: bright, natural, soft, audience perspective, centered composition, rule of third, solid, blurred, light, bright colors, pastel colors, complementary colors, candid, group, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.austrian.com/content/dam/aua/images/frontify/2026/q1/Destinations_Greece_Mykonos_JMK_AS_164068594.jpg.transform/lh-dcep-transform-width-2560/img.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright coastal scene with white windmills, blue sea, and people along a stone path under a clear sky.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, low angle photo, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, architectural, candid, photorealism, wave pattern, symmetric, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://www.austrian.com/content/dam/aua/images/frontify_variations/8/c-148493620-Destinations_Thailand_BKK_AS_206348652_sRGB.jpg.transform/lh-dcep-transform-width-2560/img.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman runs joyfully on a sandy beach with turquoise water and towering limestone cliffs under a clear blue sky.
+- Keywords: bright, natural, light on subject, rule of third, low angle photo, audience perspective, textured, gradient, bright colors, aquatic colors, analogous colors, landscape, candid, action, photorealism, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

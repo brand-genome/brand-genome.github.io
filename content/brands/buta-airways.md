@@ -125,6 +125,91 @@ visual_term_image_urls: {}
 - Sample The logotype can be used as shown here
 - PANTONE RED 032 C CMYK 0/93/76/0 RGB 206/58/67 PANTONE Process Cyan C CMYK 100/0/0/0 RGB 0/160/227 PANTONE 288 C CMYK 100/87/33/23 RGB 0/51/102
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.airtrfx.com/media-em/j2/urgench.jpg?width=1200&amp;quality=80&amp;fit=crop&amp;format=auto&amp;opt=true" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grand monument with a statue stands before a large building under a clear blue sky, with text displayed prominently on the facade.
+- Keywords: bright, natural, light on subject, centered composition, panorama view, low angle photo, solid, textured, bright colors, analogous colors, two tone, architectural, historical, landscape, typography, text heavy, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.azal.az/_next/static/media/Samir_Rzayev_734c90c9f8.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a man in a suit standing in front of the Azerbaijani flag in an office setting.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, framed image, blurred, wood, textured, bright colors, complementary colors, analogous colors, portrait, staged, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://assets.airtrfx.com/media-em/j2/batumi.jpg?width=1200&amp;quality=80&amp;fit=crop&amp;format=auto&amp;opt=true" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic sunset view of a vibrant coastal city skyline with illuminated buildings, a Ferris wheel, and a glowing tower by the water.
+- Keywords: natural, colored, light on subject, bird eye view, panorama view, high angle photo, gradient, textured, blurred, sunset colors, bright colors, complementary colors, landscape, architectural, sky, photorealism, graphic design, illustration, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, high saturation
+
+#### Image 4
+
+<img src="https://assets.airtrfx.com/media-em/j2/delhi.jpg?width=1200&amp;quality=80&amp;fit=crop&amp;format=auto&amp;opt=true" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a grand red sandstone mausoleum with a large dome, set against a bright sky with wispy clouds and green lawns in the foreground.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, audience perspective, gradient, textured, sunset colors, analogous colors, bright colors, architectural, historical, landscape, photorealism, illustration, vintage, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://www.azal.az/_next/static/media/AZAL_A320neo_news_300426_708a1a5135.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Azerbaijan Airlines crew poses in front of an A320neo aircraft with large '#flyAZAL A320neo' letters on the tarmac.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, audience perspective, textured, solid, blurred, bright colors, complementary colors, two tone, group, staged, product, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://assets.airtrfx.com/media-em/j2/atyrau.jpg?width=1200&amp;quality=80&amp;fit=crop&amp;format=auto&amp;opt=true" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic view of an orange Orthodox church with golden domes under a clear blue sky, surrounded by trees and buildings.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, low angle photo, solid, textured, bright colors, complementary colors, analogous colors, architectural, landscape, sky, photorealism, historical, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.azal.az/_next/static/media/cloudenrollmenttop.6be3053d.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist abstract image with soft, bright, and mostly white tones, featuring faint cloud-like shapes in the corner.
+- Keywords: bright, soft, natural, centered composition, corner shot, high angle photo, solid, transparent, monotone, grayscale, pastel colors, abstract, sky, landscape, incomplete art, negative space, fully focused subject, shallow depth of field, isolated focal point, low contrast
+
+#### Image 8
+
+<img src="https://azal.az/_next/static/application_service/media/cities/BCN.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Sagrada Familia under a blue sky, framed by pink blossoms, with a reflective pond in the foreground.
+- Keywords: bright, natural, light on subject, centered composition, framed image, low angle photo, textured, background as frame, bright colors, complementary colors, analogous colors, architectural, landscape, botanical, photorealism, incomplete art, illustration, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.azal.az/_next/static/media/Artboard05092025_e123649280.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and white Azul Brazilian Airlines plane taxis in front of a modern glass airport terminal at dusk.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, rule of third, textured, transparent, gradient, two tone, aquatic colors, complementary colors, architectural, landscape, product, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.azal.az/_next/static/media/flight_more_earn_more2400x1350_aze_b94a235315.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for AZALMiles showing a globe surrounded by membership cards and flight-related elements, highlighting bonus miles.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, vertical composition, gradient, textured, dark, aquatic colors, analogous colors, bright colors, graphic design, still-life, product, typography, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

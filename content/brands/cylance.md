@@ -568,6 +568,91 @@ visual_term_image_urls: {}
 - The logo placements should follow the formatting standards described on page 13.
 - Digital display advertising of any form, including but not limited to, web banners, ad words, and landing pages must be approved by the Design and/or Marketing departments.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://arcticwolf.com/wp-content/uploads/2026/04/AW-Aurora-Hex-Layers-02.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hexagonal shape with a blue-to-cyan gradient border on a white background, no text or subjects present.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, analogous colors, bright colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast
+
+#### Image 2
+
+<img src="https://arcticwolf.com/wp-content/uploads/2026/05/journey-269x300.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue shield-shaped graphic with arrows forming a circular flow, on a white background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, transparent, monotone, two tone, bright colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://arcticwolf.com/wp-content/uploads/2023/12/Above-the-Law-300x167.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White text 'ABOVE THE LAW' on a blue gradient background with abstract vertical patterns.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, altered perspective, gradient, blurred, textured, monotone, aquatic colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://arcticwolf.com/wp-content/uploads/2024/11/warranty-1-260x300.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue outlined shield shape on a white background, stylized and minimalist, with no text or additional elements.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, monotone, two tone, bright colors, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, cut-out
+
+#### Image 5
+
+<img src="https://arcticwolf.com/wp-content/uploads/2025/02/aw_cylance_blog-300x169.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Arctic Wolf and Cylance logos displayed on a blue circuit-patterned background with a plus sign between them.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, symmetric, gradient, pattern, textured, monotone, analogous colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 6
+
+<img src="https://arcticwolf.com/wp-content/uploads/2022/12/AW-news-article-Help-Net-Security-300x167.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black background with white text 'HELP NETSECURITY' and a yellow square with a plus sign, centered and minimalist in design.
+- Keywords: dark, light on subject, studio, centered composition, vertical composition, rule of third, solid, black, monotone, two tone, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric
+
+#### Image 7
+
+<img src="https://arcticwolf.com/wp-content/uploads/2026/05/Solution-Guide-300x167.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue abstract background with glowing blue hexagonal outlines creating a futuristic, layered geometric design.
+- Keywords: dark, colored, light on subject, corner shot, altered perspective, vertical composition, solid, gradient, monotone, two tone, aquatic colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://arcticwolf.com/wp-content/uploads/2026/01/Govtech_Webinar_PF_blank-1024x557.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue abstract background with glowing network lines and bokeh, evoking a digital or technological theme.
+- Keywords: dark, soft, colored, corner shot, altered perspective, vertical composition, gradient, blurred, monotone, aquatic colors, analogous colors, abstract, still-life, graphic design, wave pattern, illustration, bokeh effect, shallow depth of field, partly focused subject, asymmetry, negative space, low contrast
+
+#### Image 9
+
+<img src="https://arcticwolf.com/wp-content/uploads/2024/01/BlogThumbail_IR_4-1-1024x557.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a speech bubble over a network of connected nodes with numbers and locks, symbolizing secure communication.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, altered perspective, blurred, pattern, transparent, monotone, grayscale, two tone, abstract, graphic design, still-life, illustration, typography, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, low contrast
+
+#### Image 10
+
+<img src="https://arcticwolf.com/wp-content/uploads/2025/08/aw-SP-LP-bg-mobile-01-250812.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman wearing glasses smiles while using a laptop in a dimly lit, blue-toned environment with a blurred background.
+- Keywords: dark, colored, light on subject, centered composition, point of view shot, audience perspective, blurred, gradient, monotone, aquatic colors, portrait, candid, abstract, photorealism, incomplete art, shallow depth of field, unfocused subject, bokeh effect, low saturation, low contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

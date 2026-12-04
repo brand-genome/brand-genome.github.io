@@ -327,6 +327,91 @@ visual_term_image_urls: {}
 - PowerPoints Agenda Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod temper invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. 1. Subheading text Lorem ipsum dolor sit amet, consetetur sadipscing elitr sed diam. 2. Subheading text Lorem ipsum dolor sit amet, consetetur sadipscing elitr sed diam. Double-click to add your slide title here Subheading text DJ DAvENP0RT UNIVERSITY Double-click to add your title here Subheading text Presenter's name and/or date etetur Lorem ipsum dolor sit amet, consetetur yeirmod sadipscing elitr, sed diam nonumy eirmod tempor.
 - Postcards More than 5,000 employers are seeking SHRM credential holders each month. Prepare for your SHRM Certified Professional (SHRM-CP) or SHRM Senior Certified Professional (SHRM-SCP) exam through IPEx's certification exam prep course. Stay on track to earn your certification with a structured learning experience Utilize the SHRM Learning System® with SmartPath" that adapts to your proficiency level Understand and apply the behavioral competencies needed to pass the exam Classroom I Mondays 6 pm -9 pm September 9 -December 12, 2019 Davenport University IPEx, 45 Ottawa Ave NW, Grand Rapids (parking available) Online I accessible 24/7 September 9 -December 12, 2019 Instructor led online course using Blackboard Register today -classes fill up fast. Visit davenport.edu/SHRM or call (616) 233-2589 UNIVERSITY II DAVENPORT Institute for Professional Excellence @JIPEx 5a5a @JIPEx Institute for Professional Excellence 45 Ottawa Ave NW Grand Rapids, Ml 49503 NON-PROFIT U.S. POSTAGE PAID GRAND RAPIDS Ml PERMIT 322 e-Ready to reach the next level in your career? Let SHRM certification get you there.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.davenport.edu/sites/default/files/styles/feature/public/2019-01/Student%20Smiling_0.jpg?itok=yV5J-49b" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man wearing sunglasses and a sleeveless shirt, standing on a grassy field with a blurred background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, solid, bright colors, analogous colors, aquatic colors, portrait, candid, amateur, photorealism, incomplete art, graphic design, close up shot, shallow depth of field, isolated focal point, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.davenport.edu/sites/default/files/styles/feature/public/2019-02/The%20Zone.jpg?itok=ycoEBN32" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long blonde hair sits at a table in a brightly lit cafe with a green booth behind her.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, solid, bright colors, analogous colors, pastel colors, candid, portrait, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.davenport.edu/sites/default/files/styles/banner/public/2019-05/Arts%20and%20Sciences%402x%20%281%29.jpg?itok=9Vavoto0" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up side profile of a young woman with dark hair, softly lit, against a blurred dark background with another person out of focus.
+- Keywords: soft, light on subject, moderate, rule of third, point of view shot, audience perspective, blurred, dark, solid, monotone, pastel colors, two tone, portrait, candid, beauty, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, partly focused subject, negative space, high contrast
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/dupanthers.com/images/2026/1/19/BDP_0548.JPG?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female ice hockey player in a white jersey with number 11 looks back on the rink during a game, with a referee blurred in the background.
+- Keywords: bright, light on subject, soft, rule of third, point of view shot, audience perspective, blurred, solid, light, two tone, bright colors, complementary colors, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.davenport.edu/sites/default/files/styles/banner/public/2021-08/RS1885_9Q0A3942-scr.jpg?itok=zQXECin8" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of students gathered on a football field, cheering and clapping, with a speaker holding a microphone in the center.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.davenport.edu/sites/default/files/styles/subpage/public/2019-05/Life%20Outside%202%402x%20%281%29.jpg?itok=zYsBk3eX" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man passionately speaks into a microphone, arms raised, wearing a 'Panther Nation' shirt against a bright sky and green trees.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, altered perspective, blurred, gradient, bright colors, analogous colors, two tone, action, candid, live stage, photorealism, text heavy, typography, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/dupanthers.com/images/2025/7/21/LIZ_TEAGUE_7530672.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Portrait of Liz Teague, new head coach of Davenport Cheer and Stunt, framed with a textured gray background and bold text.
+- Keywords: studio, soft, light on subject, centered composition, framed image, vertical composition, pattern, textured, background as frame, grayscale, monotone, two tone, portrait, staged, graphic design, typography, wave pattern, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.davenport.edu/sites/default/files/styles/subpage/public/2025-04/RS4584_DavenportMarch2022-0_585.jpeg?h=b3adff2b&amp;itok=pzsT3pAY" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students dining in a bright cafeteria with green chairs and a 'Shamrock Shake Dance' sign on the wall.
+- Keywords: natural, bright, soft, audience perspective, rule of third, centered composition, textured, solid, light, bright colors, analogous colors, complementary colors, candid, interior, group, photorealism, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, high saturation, asymmetry, natural lighting
+
+#### Image 9
+
+<img src="https://www.davenport.edu/sites/default/files/styles/banner/public/2025-04/RS1808_DSC_1919-58%20%281%29-min.jpg?h=e2a6bd3f&amp;itok=zyyUQnbP" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of graduates in red caps and gowns at a ceremony, with decorated hats and a stage in the background.
+- Keywords: moderate, soft, light on subject, audience perspective, high angle photo, point of view shot, blurred, dark, solid, bright colors, monotone, analogous colors, group, live stage, candid, text heavy, photorealism, typography, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/dupanthers.com/images/2026/3/23/MIVA_champs.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A men's volleyball team poses with a trophy on a gym court, wearing black and red uniforms, flanked by coaches.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, wood, pattern, bright colors, complementary colors, two tone, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, neutral density filter
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -275,3 +275,88 @@ visual_term_image_urls: {}
 - Still life photographs are a great way to communicate digital concepts such as containers, security, or automation using objects or scenes from the physical world.
 - Photos should be of the real world, without added objects or graphics. Edits are acceptable, but should always enhance -the best edits are not noticeable.
 - The photo should have a single focal point or subject. In general stay away from repeating patterns, solid surfaces, or abstract spaces. Keep in mind that the subject of a photo does not have to be one-to-one with a title or headline.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://anchore.com/wp-content/uploads/2021/11/markus-winkler-afW1hht0NSs-unsplash.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magnifying glass with a black handle lies on a textured light blue surface, viewed from above.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, textured, light, monotone, pastel colors, aquatic colors, still-life, product, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, high saturation, symmetric
+
+#### Image 2
+
+<img src="https://anchore.com/wp-content/uploads/2026/04/anchoredod.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image showing a Venn diagram with Anchore and U.S. Department of Defense logos on a blue-to-green gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, solid, two tone, complementary colors, aquatic colors, graphic design, abstract, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://anchore.com/wp-content/uploads/2026/04/CompOps_WP.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Anchore's white paper on making Kubernetes audit-ready with CompOps, featuring a diagram and text on a gradient blue-green background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, solid, two tone, complementary colors, aquatic colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://anchore.com/wp-content/uploads/2024/05/carbon-3.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed code window displaying SPDX metadata for an Alpine Linux package, set against a blue gradient background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, gradient, solid, monotone, two tone, analogous colors, still-life, product, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://anchore.com/wp-content/uploads/2024/09/WEB_SECURE_NT-1.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular security-themed graphic with a padlock center, concentric rings, and labeled segments like CVE, malware, secrets, and config.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, symmetric, solid, gradient, transparent, two tone, analogous colors, aquatic colors, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 6
+
+<img src="https://anchore.com/wp-content/uploads/2026/05/Fedramp20x-recap.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for a FedRAMP 20x Pivot event featuring speakers from Anchore and InfusionPoints with logos and headshots.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, pattern, solid, analogous colors, bright colors, two tone, graphic design, typography, staged, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://anchore.com/wp-content/uploads/2024/11/Quote_webinar-1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with a quote from a survey respondent about software supply chain security, set against a blue-green gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, solid, pattern, two tone, complementary colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://anchore.com/wp-content/uploads/2025/02/Source-Code-Image.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A terminal window displaying Syft output for Ubuntu:latest with package details and debug logs on a blue gradient background.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, framed image, gradient, solid, monotone, two tone, analogous colors, abstract, still-life, product, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://anchore.com/wp-content/uploads/2026/04/dod-devsecops-ref-design.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional datasheet for Anchore Enterprise and DoD DevSecOps, featuring a gradient blue background and text-heavy layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, gradient, solid, pattern, two tone, complementary colors, bright colors, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://anchore.com/wp-content/uploads/2025/02/4.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image featuring DORA and Anchore logos with a circular star motif and abstract tech-themed background elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, pattern, two tone, bright colors, complementary colors, graphic design, abstract, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+

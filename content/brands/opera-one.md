@@ -201,6 +201,91 @@ visual_term_image_urls: {}
 - Each case will be unique based on the partners logo, but the illustrated baseline gives a solid anchor point for visual balance
 - 50% Icon Width
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www-static-blogs.operacdn.com/russia/wp-content/uploads/sites/12/2019/10/block-trackers-300x202.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying Opera browser settings with tracker blocking features, set against a vibrant red and white background with branding elements.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, corner shot, solid, gradient, bright colors, complementary colors, two tone, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www-static-blogs.operacdn.com/africa/wp-content/uploads/sites/22/2025/12/image1-300x158.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a smartphone displaying the Africa Cup of Nations group table, with Opera Mini branding and promotional text on a green background.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, rule of third, solid, gradient, bright colors, pastel colors, complementary colors, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www-static-blogs.operacdn.com/news/wp-content/uploads/sites/2/2025/10/HEADLINE-ENG-300x169.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, red-lit gaming setup with a monitor, keyboard, and microphone, featuring a bold 'LOCK IN BEFORE YOU GO LIVE' text overlay.
+- Keywords: dark, colored, light on subject, centered composition, audience perspective, high angle photo, solid, gradient, two tone, monotone, high contrast, staged, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cdn-production-opera-website.operacdn.com/staticfiles/assets/images/sections/2023/slider/about/opera__browser--about--slider-box-4%402x.afbb00b8f57d.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cut-out portrait of a man in front of a blurred group of people wearing 'OperaCrew' lanyards, with a blue-toned background.
+- Keywords: soft, light on subject, studio, centered composition, framed image, audience perspective, blurred, gradient, dark, monotone, two tone, colored, portrait, group, staged, graphic design, text heavy, cut-out, shallow depth of field, isolated focal point, fully focused subject, high contrast, low saturation
+
+#### Image 5
+
+<img src="https://www-static-blogs.operacdn.com/news/wp-content/uploads/sites/2/2026/04/16_9-PR_Sound-Feature2-1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image of Opera browser showcasing its Volume Booster feature with a colorful, blurred galaxy background.
+- Keywords: dark, colored, soft, centered composition, altered perspective, framed image, gradient, blurred, galaxy colors, complementary colors, bright colors, product, abstract, staged, graphic design, illustration, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www-static-blogs.operacdn.com/germany/wp-content/uploads/sites/15/2024/06/Bild_2024-06-20_140435782-300x145.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing Opera browser on mobile and desktop with vibrant illustrations and a blurred background.
+- Keywords: bright, natural, soft, centered composition, altered perspective, point of view shot, blurred, gradient, bright colors, pastel colors, analogous colors, product, staged, graphic design, illustration, typography, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www-static-blogs.operacdn.com/tips-and-tricks/wp-content/uploads/sites/21/2024/10/Split-Screen-2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of Opera browser displaying two web pages: Wondermind and Medium, with a gradient background and text-heavy content.
+- Keywords: soft, moderate, colored, centered composition, audience perspective, vertical composition, gradient, solid, transparent, pastel colors, sunset colors, analogous colors, product, abstract, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www-static-blogs.operacdn.com/africa/wp-content/uploads/sites/22/2026/04/Image_20260424145439_1523_3.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration introducing Celo Rewards with a rocket, logos, and a space-themed gradient background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, gradient, textured, bright colors, complementary colors, galaxy colors, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://media-production-opera-website.operacdn.com/media/images/fp-unit-converter-hero-desktop.width-1180.format-png.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop screen displays a Lonely Planet Mexico travel guide product page with a colorful cover and price details.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, gradient, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://media-production-opera-website.operacdn.com/media/images/2024-opera-browser-fp-banner-snaps.width-1366.format-png_ywIEnuc.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair sits cross-legged on a gradient purple-pink background, using a laptop, wearing a white sweater and black pants.
+- Keywords: soft, studio, light on subject, centered composition, audience perspective, rule of third, gradient, solid, light, pastel colors, analogous colors, bright colors, portrait, staged, fashion, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, negative space, asymmetry, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

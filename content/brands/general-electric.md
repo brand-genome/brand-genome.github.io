@@ -97,6 +97,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gevernova.com/content/dam/gepower-new/global/en_US/images/gas-new-site/resources/featured/LTSA_Infographic_GEV.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic promoting long-term service agreements with GE Vernova, highlighting benefits and services in a circular layout.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, solid, dark, gradient, bright colors, analogous colors, two tone, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.gevernova.com/news/sites/default/files/2024-05/image006.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a spacious industrial workshop with blue and yellow overhead cranes, machinery, and workers in safety gear.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, textured, solid, light, bright colors, analogous colors, two tone, architectural, interior, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.geaerospace.com/sites/default/files/inline-images/supplier-portal.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a jet engine's fan blades and central cone, showcasing sleek metallic surfaces and a black-and-white design.
+- Keywords: dark, studio, light on subject, worm eye view, centered composition, low angle photo, solid, textured, grayscale, monotone, two tone, product, still-life, abstract, photorealism, graphic design, symmetric, close up shot, fully focused subject, isolated focal point, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.gevernova.com/news/sites/default/files/2026-05/hvdc-converter-station.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial interior with complex electrical infrastructure, featuring large conduits, insulators, and structured wiring in a bright, spacious facility.
+- Keywords: bright, light on subject, natural, low angle photo, centered composition, vertical composition, textured, solid, light, monotone, grayscale, two tone, architectural, interior, still-life, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://www.geaerospace.com/sites/default/files/LM2500%2BG4_0.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two naval warships sailing in formation on calm blue ocean under clear sky, with distant vessels visible on horizon.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, solid, textured, monotone, aquatic colors, two tone, landscape, action, historical, photorealism, symmetric, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, motion capture
+
+#### Image 6
+
+<img src="https://www.geaerospace.com/sites/default/files/aetna-cost-resource-qr-code.JPG" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white QR code centered on a plain white background with no additional elements.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, abstract, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.gevernova.com/content/dam/gepower-new/global/en_US/images/gas-new-site/products/power-plants/hero-power-plant-life-cycle.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two construction workers in safety gear smile upward on a sunny day, framed by metal beams under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, framed image, point of view shot, textured, background as frame, bright colors, complementary colors, analogous colors, candid, architectural, group, photorealism, staged, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 8
+
+<img src="https://www.geaerospace.com/news/sites/default/files/inline-images/ticker_SQ2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage Edison stock ticker with brass mechanisms and black casing, displayed with informational plaques on a white surface.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, blurred, solid, light, two tone, monotone, analogous colors, still-life, historical, product, vintage, text heavy, photorealism, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.gevernova.com/content/dam/gepower-new/global/en_US/images/gas-new-site/services/outage-services/odc00010-outage-express-kit-r3.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic showing four stages of GE Vernova's Outage Express Kits journey from preparation to restocking.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, point of view shot, solid, dark, gradient, two tone, monotone, aquatic colors, product, staged, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.geaerospace.com/sites/default/files/2023-11/true-choice-digital-solutions-hero.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man works at a desk with multiple monitors displaying data, in a dimly lit control room environment.
+- Keywords: dark, colored, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, monotone, grayscale, two tone, candid, interior, still-life, text heavy, photorealism, graphic design, multiple focal points, partly focused subject, shallow depth of field, asymmetry, low saturation, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

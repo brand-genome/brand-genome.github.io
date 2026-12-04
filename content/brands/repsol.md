@@ -85,6 +85,91 @@ visual_term_image_urls: {}
 - [https://factura.repsol.com.mx](https://factura.repsol.com.mx)
 - [https://www.repsol.pe](https://www.repsol.pe)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.repsol.es/content/dam/images-ecommerce/particulares/asesoramiento/articulos/cabecera-post-quien-paga-la-luz-en-un-alquiler.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a denim shirt sits on a mustard sofa, intently reading papers with a laptop nearby in a cozy, well-lit living room.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright, analogous colors, bright colors, autumnal colors, candid, portrait, interior, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.repsol.pe/content/dam/repsol-paises/pe/sostenibilidad/portada%20inf%20sost%202024%203.png.transform/rp-rendition-md/image.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cover of Repsol Peru's 2024 Sustainability Report with illustrated scenes of energy, transport, and urban life in orange and white tones.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, bright colors, two tone, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.repsol.es/content/dam/images-ecommerce/empresas/coque-combustible/hero.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of coal-filled train cars, showcasing industrial freight transport under bright natural light.
+- Keywords: natural, bright, hard, high angle photo, bird eye view, corner shot, textured, dark, solid, monotone, grayscale, two tone, landscape, still-life, architectural, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 4
+
+<img src="https://www.repsol.es/content/dam/repsol-ecommerce/tienda/productos/b/barbacoa-de-ladrillo-refractario-imor-santa-clara/barbacoa-de-ladrillo-refractario-imor-santa-clara-001.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black metal grill cart with a silver grate, side shelf, and wheels, shown against a plain white background.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.repsol.es/content/dam/images-ecommerce/particulares/wible/wible-card-reconnocimiento-2.jpg.transform/rp-rendition-md/image.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person inside a Kia car, hands on steering wheel and dashboard, with phone mounted and controls visible.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, centered composition, blurred, dark, solid, monotone, two tone, candid, interior, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.repsol.es/content/dam/repsol-ecommerce/tienda/productos/a/adaptador-para-portabicicletas-thule-proride-fatbike-5981/adaptador-para-portabicicletas-thule-proride-fatbike-5981-001.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Thule bike rack with black and silver components, shown against a clean white background in a studio product shot.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, two tone, monotone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, cut-out, high contrast
+
+#### Image 7
+
+<img src="https://www.repsol.es/content/dam/images-ecommerce/empresas/asesoramiento-b2b/cabeceras-posts/cabecera-post-como-monetizar-caes.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate on a laptop in a warehouse, surrounded by shelves of goods, engaged in discussion.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright, analogous colors, two tone, bright colors, staged, portrait, group, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 8
+
+<img src="https://www.repsol.pe/content/dam/repsol-paises/pe/productos-y-servicios/neotech-2025/banner%20desktop%20neotech.png.transform/rp-rendition-md/image.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of a scientist in a lab with glassware, a microscope, and colorful liquids on a white background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, horizontal composition, solid, transparent, light, bright colors, complementary colors, two tone, still-life, staged, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.repsol.es/content/dam/repsol-ecommerce/tienda/productos/l/limpia-salpicaderos-wizard/limpia-salpicaderos-wizard-001.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Repsol Wizard 500ml spray cockpit cleaner bottle with an orange nozzle against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, bright colors, analogous colors, two tone, product, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, high contrast
+
+#### Image 10
+
+<img src="https://www.repsol.es/content/dam/images-ecommerce/empresas/luz-y-gas/calculadoras/card-cae.jpg.transform/rp-rendition-sm/image.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a bright office setting, engaged in a collaborative meeting around a white table.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, framed image, transparent, blurred, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

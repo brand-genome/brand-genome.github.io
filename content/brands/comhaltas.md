@@ -329,6 +329,91 @@ visual_term_image_urls: {}
 - When using please do not split the map.
 - A PDF of this map is available from the brand assets library. Please content our marketing director to request.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://comhaltas.ie/wp-content/uploads/2025/03/Comhaltas-2024-037-scaled.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands playing a harp, adorned with floral sleeves and a ring, against a wooden instrument background.
+- Keywords: soft, light on subject, moderate, high angle photo, close up shot, centered composition, wood, textured, blurred, autumnal colors, bright colors, analogous colors, live stage, candid, still-life, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://comhaltas.ie/wp-content/uploads/2024/05/competitions-300x200.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children and adults playing musical instruments together in a casual outdoor setting, with focus on a boy playing a recorder.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, blurred, solid, light, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://comhaltas.ie/wp-content/uploads/2023/10/IMG_2891a-scaled.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a teal shirt plays a banjo with intricate inlays, captured in natural light with a blurred background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, dark, bright colors, analogous colors, aquatic colors, candid, street, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://comhaltas.ie/wp-content/uploads/2024/01/Cork-Volunteers-at-work-Munster-convention-2023-scaled.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women seated at a table with nameplate 'CORCAÍSH', smiling at camera in a conference or event setting with people in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, blurred, textured, wood, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://comhaltas.ie/wp-content/uploads/2023/05/image-3-1-300x231.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively street performance with dancers in motion, surrounded by an engaged crowd, musicians playing, and onlookers capturing the moment.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, textured, solid, bright colors, complementary colors, autumnal colors, street, candid, action, photorealism, live stage, text heavy, multiple focal points, motion blur, partly focused subject, motion capture, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://comhaltas.ie/wp-content/uploads/2026/05/GARRY-SHANNON-FRIENDS-scaled.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live traditional music band performs on stage with instruments and a green backdrop featuring 'Comhaltas.ie'.
+- Keywords: colored, light on subject, moderate, audience perspective, centered composition, low angle photo, gradient, textured, solid, bright colors, complementary colors, analogous colors, live stage, group, staged, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://comhaltas.ie/wp-content/uploads/2024/03/Learning-2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl smiles while playing an accordion as a man with a violin guides her in a music class setting.
+- Keywords: soft, light on subject, moderate, rule of third, point of view shot, centered composition, blurred, solid, dark, analogous colors, bright colors, complementary colors, candid, portrait, amateur, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://comhaltas.ie/wp-content/uploads/2025/03/IMG_3543-scaled.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a spiral-bound book cover titled 'The Wexford Tunebook' with sheet music background and text overlay.
+- Keywords: soft, natural, light on subject, corner shot, high angle photo, centered composition, textured, pattern, background as frame, grayscale, monotone, two tone, product, still-life, historical, vintage, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://comhaltas.ie/wp-content/uploads/2024/04/Culturlann-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pale green, three-story building with white window frames and a yellow door, featuring Irish text above the entrance, under an overcast sky.
+- Keywords: natural, soft, moderate, low angle photo, corner shot, vertical composition, solid, textured, light, pastel colors, analogous colors, two tone, architectural, historical, amateur, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, neutral density filter
+
+#### Image 10
+
+<img src="https://comhaltas.ie/wp-content/uploads/2024/04/Comhaltas_Global-Reach-Map_FA-600x424.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A world map with marked locations and text listing global cities, showcasing Comhaltas' global reach in a clean, typographic design.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, gradient, solid, light, pastel colors, two tone, monotone, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

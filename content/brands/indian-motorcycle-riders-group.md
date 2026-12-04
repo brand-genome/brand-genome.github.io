@@ -174,3 +174,88 @@ visual_term_image_urls: {}
 - Clear space is equal to the height of RIDERS GROUP
 - Minimum Size Usage This is the recommended size for the Indian Motorcycle Riders Group® logo. This minimum size ensures the elements of the logo are retained. If you want to use the logo in a smaller application, it would need to be approved by Indian Motorcycle® to ensure clarity and definition. When the corporate logo is used in a smaller format, each of the elements of the logo must be retained. This includes the Indian, Motorcycle and® elements. Scale the® to ensure it is legible. All logo applications are subject to full approval. As a guide, when the ® becomes illegible, it can be scaled up to a size of no more than 75% of the size of the MOTORCYCLE lettering.
 - 1.5" in height
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.indianmotorcycle.in/fileadmin/templates/model_24/features24/challenger-dh/f4-3.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a black speaker grille with chrome trim and 'Indian' branding on a sleek, dark interior surface.
+- Keywords: dark, studio, light on subject, close up shot, centered composition, corner shot, solid, blurred, monotone, two tone, grayscale, product, still-life, interior, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, high contrast, negative space, vignette
+
+#### Image 2
+
+<img src="https://calendar.imrgmember.eu/data/uploads/2026/04/calendar.imrgmember.eu-faro-faro-721x900.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for Moto Clube Faro 2026 event, featuring bold typography, red curtains, and motorcycle-themed graphics.
+- Keywords: dark, colored, light on subject, centered composition, framed image, vertical composition, textured, background as frame, two tone, complementary colors, high contrast, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, artificial shadow
+
+#### Image 3
+
+<img src="https://www.indianmotorcycle.in/fileadmin/templates/model_24/features24/challenger-elite/f1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A motorcyclist in black leather and helmet sits on a sleek black Indian motorcycle, posed in front of a modern building with warm interior lighting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, point of view shot, blurred, textured, dark, monotone, two tone, high contrast, product, staged, fashion, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.indianmotorcycle.in/fileadmin/templates/model_24/swap/intl/challenger-limited/challenger-limited-black.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Indian motorcycle with chrome accents, shown in profile against a white background, featuring saddlebags and a windshield.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, horizontal composition, solid, transparent, monotone, two tone, grayscale, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.indianmotorcycle.in/fileadmin/templates/model_26/main/pursuit-limited-112-lg.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman pose with a green Indian Pursuit motorcycle in a desert landscape with rocky mountains in the background.
+- Keywords: natural, bright, light on subject, rule of third, panorama view, centered composition, blurred, textured, analogous colors, bright colors, two tone, staged, product, landscape, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://cdn1.polaris.com/globalassets/indian/root/history-redesign/indian-returns/tiles/travis-pastrana-lg.jpg?v=88f9b4e5&amp;format=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a star-patterned leather jacket sits on an Indian Scout motorcycle, with a blurred urban background and bright natural lighting.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, vertical composition, blurred, textured, bright colors, complementary colors, two tone, portrait, fashion, staged, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.indianmotorcycle.in/fileadmin/templates/model_24/nav-menu/intl/chieftain-limited.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and chrome cruiser motorcycle is shown in profile against a clean white background, highlighting its sleek design and details.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, vertical composition, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.indianmotorcycle.in/fileadmin/templates/model_24/features24/scout-1250/sport-scout/f3.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a motorcycle's handlebar and front assembly with a blurred wooden background, emphasizing metallic and black components.
+- Keywords: natural, soft, light on subject, low angle photo, corner shot, point of view shot, blurred, wood, dark, two tone, monotone, product, still-life, staged, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.indianmotorcycle.in/fileadmin/templates/ind_MY19/images/select-a-model.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Indian motorcycle is displayed in a studio setting with a clean white background, showcasing its design and details.
+- Keywords: studio, soft, light on subject, centered composition, rule of third, point of view shot, solid, transparent, light, grayscale, monotone, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, cut-out
+
+#### Image 10
+
+<img src="https://www.indianmotorcycle.in/fileadmin/templates/model_24/features24/pursuit-dh-premium/f3-1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a sleek gray Indian motorcycle front with clear windshield, modern headlights, and blurred background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, blurred, solid, light, monotone, two tone, grayscale, product, staged, still-life, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+

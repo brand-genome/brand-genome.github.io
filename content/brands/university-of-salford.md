@@ -70,6 +70,91 @@ visual_term_image_urls: {}
 - [http://www.salford.ac.uk](http://www.salford.ac.uk)
 - [http://www.salford.ac.uk/homepage.html](http://www.salford.ac.uk/homepage.html)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.salford.ac.uk/sites/default/files/2024-09/three-people-yellow-background.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black line illustration of three people under a sun on a solid yellow background.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, high angle photo, solid, light, monotone, two tone, bright colors, group, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.salfordsu.com/pageassets/advice/wellbeing/2024-Photography-Checklist-MORE-CHILL-OFFICERS-2.jpg?thumbnail=true&amp;height=350&amp;width=468&amp;resize_type=CropToFit" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men sitting on a park bench, engaged in conversation, with a green lawn and trees in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, portrait, group, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.salford.ac.uk/sites/default/files/styles/landing_item/public/2026-02/theatre-photograph.jpg?itok=rY7h0SmT" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white group photograph of a large ensemble in period costumes, posed in rows in front of a brick wall.
+- Keywords: moderate, natural, light on subject, centered composition, vertical composition, audience perspective, textured, wood, dark, grayscale, monotone, two tone, group, historical, staged, vintage, photorealism, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, low saturation
+
+#### Image 4
+
+<img src="https://www.salfordsu.com/asset/News/6013/Aoife-group-photo.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of friends poses for a selfie in a warmly lit, brick-walled restaurant with visible text 'ATMOSPHERE' in the background.
+- Keywords: bright, light on subject, soft, fish eye view, point of view shot, corner shot, textured, pattern, wood, bright colors, analogous colors, warm tones, group, selfie, amateur, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, high saturation
+
+#### Image 5
+
+<img src="https://www.salfordsu.com/asset/News/6013/community-helping-sad-man-close-up.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group supports a distressed individual in a therapy session, with hands on shoulders and attentive expressions.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, rule of third, solid, light, blurred, autumnal colors, analogous colors, bright colors, candid, group, portrait, photorealism, incomplete art, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.salford.ac.uk/sites/default/files/styles/landing_item/public/2025-04/King-Street.jpg?itok=Qq1O1yMb" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people walking on a city street decorated with red lanterns, with storefronts and digital ads in the background.
+- Keywords: natural, soft, moderate, rule of third, audience perspective, centered composition, blurred, textured, bright, monotone, bright colors, complementary colors, street, candid, fashion, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://www.salfordsu.com/asset/News/6013/full-shot-man-painting-watercolors.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male artist in a studio, seated with an easel, painting a seascape, surrounded by plants and art supplies.
+- Keywords: soft, natural, light on subject, rule of third, centered composition, audience perspective, textured, wood, solid, bright colors, analogous colors, aquatic colors, portrait, interior, staged, photorealism, incomplete art, wave pattern, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.salford.ac.uk/sites/default/files/styles/3x1_extra_extra_large/public/2024-11/registration-banner_0.webp?itok=g64ML1-l" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaking to a group in a bright, sunlit room with blurred background and warm tones.
+- Keywords: bright, natural, light glare, point of view shot, audience perspective, rule of third, blurred, solid, bright colors, sunset colors, analogous colors, candid, group, portrait, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, silhouette, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.salfordsu.com/asset/News/6013/Screenshot-2026-03-31-at-16.10.11.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a coffee cup with latte art on a textured fabric, bathed in warm natural light.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, solid, monotone, analogous colors, autumnal colors, still-life, product, staged, photorealism, vintage, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.salfordsu.com/asset/News/6013/support-network.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of seven people raising hands toward a sunset, standing in a field with a scenic horizon.
+- Keywords: natural, dark, light on subject, centered composition, audience perspective, horizontal composition, gradient, textured, sunset colors, analogous colors, two tone, group, landscape, sky, photorealism, silhouette, staged, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

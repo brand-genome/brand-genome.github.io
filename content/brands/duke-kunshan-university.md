@@ -257,6 +257,91 @@ visual_term_image_urls: {}
 - The usage of Supergraphic on picture should comply with the relevant specifications.
 - The colors of text, pictures or blocks used should not be close to the color of Supergraphic.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://newstatic.dukekunshan.edu.cn/admissions/2020/10/07153810/127-284x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together in a modern office space with colorful furniture, captured from a high angle.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, dark, solid, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://newstatic.dukekunshan.edu.cn/mainsite/2025/08/15111022/Screen-Shot-2022-04-06-at-17.48.40-1-768x592.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of the Duke Kunshan University area with roads, landmarks, and bilingual labels in green and white.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, pastel colors, illustration, graphic design, abstract, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://newstatic.dukekunshan.edu.cn/admissions/sites/3/2020/10/07153853/182-300x194.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five graduates in caps and gowns pose with a Duke University photo frame and flags, smiling for a group portrait.
+- Keywords: bright, natural, light on subject, framed image, centered composition, audience perspective, blurred, transparent, light, bright colors, two tone, complementary colors, group, portrait, staged, text heavy, graphic design, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://newstatic.dukekunshan.edu.cn/commencement/2026/04/16164356/UG-Speaker_Amanda-Gonzalez-Mejia-scaled.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a white ruffled dress poses against a stone column with wooden doors in the background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, framed image, textured, wood, blurred, monotone, bright colors, analogous colors, portrait, fashion, staged, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://newstatic.dukekunshan.edu.cn/news/2026/06/05134657/DKU-awards-tenure-and-promotions-to-nine-faculty-members-1-320x400.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a man with curly hair wearing a black turtleneck, set against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, portrait, staged, amateur, photorealism, illustration, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, low saturation, low contrast
+
+#### Image 6
+
+<img src="https://executive-education.dukekunshan.edu.cn/wp-content/uploads/2024/09/Frame-3-1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals collaboratively working on a project at a table in an office setting.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, blurred, textured, wood, analogous colors, monotone, pastel colors, candid, group, staged, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://newstatic.dukekunshan.edu.cn/zuchongzhi/2022/03/23140244/%E8%B5%84%E6%BA%90-3%404x-1536x312.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green gradient diamond shape on a white background, centered and isolated with soft lighting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, pastel colors, analogous colors, abstract, still-life, product, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://newstatic.dukekunshan.edu.cn/calendar/wp-content/uploads/2023/07/31132257/%E5%9B%BE%E7%89%871.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for an alumni talk featuring three portrait photos of speakers against a solid blue background with event details.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, blurred, monotone, two tone, high contrast, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric
+
+#### Image 9
+
+<img src="https://newstatic.dukekunshan.edu.cn/admissions/sites/3/2020/10/12164951/Classrooms-Lab-005-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students collaborates in a classroom, with some writing Chinese characters on a whiteboard and others seated at a table with books and supplies.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, solid, light, blurred, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, incomplete art, multiple focal points, partly focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://newstatic.dukekunshan.edu.cn/news/2026/05/15171023/DKU-honors-455-graduates-at-2026-commencement-38.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduate in cap and gown speaks at a podium during a ceremony at Duke Kunshan University, with colorful banners in the background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, portrait, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

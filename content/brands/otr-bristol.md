@@ -279,3 +279,88 @@ visual_term_image_urls: {}
 ##### Out And About
 
 - Here are some examples of how OTR looks out and about. We hope you enjoy spotting us across Bristol, South Gloucestershire and North Somerset!
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://movement.otrbristol.org.uk/wp-content/uploads/2023/10/peer-300x214.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together outdoors in a narrow alleyway with brick walls and trees, wearing casual clothing and name tags.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, solid, wood, pastel colors, analogous colors, bright colors, group, amateur, portrait, photorealism, text heavy, vintage, fully focused subject, multiple focal points, wide angle shot, asymmetry, low saturation
+
+#### Image 2
+
+<img src="https://www.otrbristol.org.uk/wp-content/uploads/2018/01/Project_NHS_more-1200x158.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue abstract pattern with repeating zigzag shapes, creating a wave-like design across the image.
+- Keywords: moderate, colored, light on subject, centered composition, panorama view, vertical composition, pattern, solid, textured, monotone, analogous colors, two tone, abstract, graphic design, still-life, wave pattern, typography, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.otrbristol.org.uk/wp-content/uploads/2026/03/Noods-Levels-OTR-Map-Final-Design-Youth-Music-1-1-scaled.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated map-style poster for TREAD Open Space, featuring locations, a van, animals, and musical elements with text describing a youth sound culture programme.
+- Keywords: bright, soft, natural, bird eye view, centered composition, vertical composition, textured, solid, pattern, pastel colors, analogous colors, bright colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.otrbristol.org.uk/wp-content/uploads/2017/11/Hubs-02-1200x225.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design with a pink speech bubble containing 'HUBS' surrounded by yellow speech bubbles on a teal background with black dots.
+- Keywords: bright, colored, light on subject, centered composition, panorama view, audience perspective, solid, pattern, bright colors, complementary colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.otrbristol.org.uk/wp-content/uploads/2023/09/OTR-Photo-2-1-400x400.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman running on a grass field in athletic wear, framed in a circular cutout with bold graphic design and text promoting 'The 2023 (Mile) Challenge'.
+- Keywords: natural, light on subject, moderate, rule of third, framed image, corner shot, blurred, textured, gradient, bright colors, complementary colors, analogous colors, action, candid, portrait, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.otrbristol.org.uk/wp-content/uploads/2023/11/IMG-20240519-WA0031-400x300.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five women in matching yellow shirts pose together at a sunny outdoor race event, wearing race bibs and smiling.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, two tone, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.otrbristol.org.uk/wp-content/uploads/2025/01/community-partnerships-team-1-768x283.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four individual portraits with names and roles, set against a vibrant pink background with green and yellow patterns and text overlays.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, pattern, solid, bright colors, complementary colors, analogous colors, portrait, staged, amateur, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high saturation, cut-out, symmetric
+
+#### Image 8
+
+<img src="http://www.otrbristol.org.uk/wp-content/uploads/2016/08/Sketchbook-Club-724x1024.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated poster for a Sketchbook Club, featuring a sketchbook with space-themed drawings and event details for young people.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, gradient, pastel colors, two tone, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.otrbristol.org.uk/wp-content/uploads/2017/08/Project_freedom_more-1200x158.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horizontal rainbow flag with six solid colored stripes: red, orange, yellow, green, blue, and purple.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, panorama view, solid, pattern, bright colors, rainbow colors, analogous colors, abstract, graphic design, still-life, typography, wave pattern, fully focused subject, multiple focal points, wide angle shot, high saturation, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.otrbristol.org.uk/wp-content/uploads/2023/03/Marathon-8-1024x1024.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic featuring a man in a cap and sports shirt, with text promoting Sidcot School's Bristol 10K event for OTR.
+- Keywords: natural, light on subject, soft, framed image, centered composition, vertical composition, solid, bright, blurred, bright colors, two tone, analogous colors, portrait, candid, staged, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+

@@ -161,3 +161,88 @@ visual_term_image_urls: {}
 - Utilizing these colors consistently on both print and web applications, will create a cohesive brand experience.
 - The examples on this page demonstrate incorrect logo usage of the BAP logo. Avoid the following: 1. Stretching the logo 2. Using inappropriate colors 3. Putting the logo into shapes without the appropriate clear space. 4. Adding shadow to the logo 5. Changing the placement of the text 6. Adding additional text to the logo 7. Placing the logo on busy photographs 8. Resizing the elements 9. Changing, or replacing the font
 - The examples on this page demonstrate incorrect logo usage of the BAP star logo. In addition to the examples on the previous page, please avoid the following. Please, do not: 1. Add multiple certification numbers to one logo 2. Remove the certification number 3. Add or remove stars designations 4. Include more than one star designation logo on one product 5. Include more than one bulk packaging logo on one product
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bapcertification.org/assets/resources/informational/thumbnails/gsa-bap-bsp-flyer-jan2025.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Global Seafood Alliance featuring a fisherman with a net, text overlays, and event details for a summit in Cartagena, Colombia.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, pattern, textured, blurred, two tone, aquatic colors, analogous colors, action, landscape, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, negative space, silhouette
+
+#### Image 2
+
+<img src="https://www.bapcertification.org/assets/images/pi_hero_image.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A raw shrimp rests on an open palm, held gently by another hand, against a blurred dark background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, high angle photo, blurred, textured, dark, aquatic colors, monotone, analogous colors, still-life, candid, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, fully focused subject, negative space, low saturation
+
+#### Image 3
+
+<img src="https://bapcertification.org/assets/images/whoweare_cropped.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in overalls examines oysters near stacked fishing nets on a bright, sunny day.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, pattern, blurred, monotone, analogous colors, aquatic colors, candid, portrait, still-life, photorealism, incomplete art, wave pattern, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://bapcertification.org/assets/images/gsa_building.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior view of the Global Seafood Alliance building with large glass windows under a blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, corner shot, centered composition, solid, light, transparent, two tone, analogous colors, aquatic colors, architectural, still-life, interior, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.bapcertification.org/assets/images/people/Mcastellanos_headshot.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a puffer jacket stands in front of a scenic mountain landscape with snow-capped peaks, rushing water, and yellow flowers.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, bright colors, complementary colors, aquatic colors, portrait, selfie, landscape, photorealism, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://bapcertification.org/assets/images/wheretobuy.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a pink shirt and black pants pushes a shopping cart down a brightly lit grocery store aisle.
+- Keywords: bright, light on subject, natural, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, street, amateur, photorealism, incomplete art, vintage, wide angle shot, fully focused subject, shallow depth of field, vanishing point, motion capture, high contrast
+
+#### Image 7
+
+<img src="https://bap.globalseafood.org/hs-fs/hubfs/processing_fish_bap_aquaculture_plants.jpeg?width=500&amp;height=500&amp;name=processing_fish_bap_aquaculture_plants.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Workers in protective gear pack items in a warehouse, focusing on food or medical supplies in crates and boxes.
+- Keywords: bright, light on subject, soft, point of view shot, rule of third, centered composition, solid, blurred, light, pastel colors, bright colors, analogous colors, candid, action, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.bapcertification.org/assets/images/third_party/endorsers/factor.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black and white image featuring bold, centered typography spelling 'FACTOR_' on a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, grayscale, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.bapcertification.org/assets/images/faces/Testimonials/annie_st_onge.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular portrait of a smiling woman with dark hair against a light solid background, framed with a white border.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, framed image, solid, light, background as frame, monotone, grayscale, two tone, portrait, staged, amateur, photorealism, graphic design, cut-out, close up shot, fully focused subject, isolated focal point, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.bapcertification.org/assets/images/cert_enhancements_hero_3200.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic coastal view with fish farms, a boat, green hills, and distant islands under a cloudy sky.
+- Keywords: natural, soft, moderate, panorama view, high angle photo, bird eye view, textured, gradient, blurred, aquatic colors, analogous colors, pastel colors, landscape, sky, amateur, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, fully focused subject, high saturation, asymmetry, negative space
+

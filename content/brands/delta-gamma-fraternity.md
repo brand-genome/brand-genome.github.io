@@ -304,3 +304,88 @@ visual_term_image_urls: {}
 - Typeset the text in Adobe Garamond, 11 pt type with 14 pt leading. It is acceptable substitute Garamond for the Adobe Garamond serif font if Adobe Garamond is not available.
 - Additional fonts should not be used without proper approval from the communications team at Delta Gamma Executive Offices.
 - Labels are shown at 100% actual size.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2025/04/Delta-Gamma-Pay-Your-Dues-About-Alumnae-Dues@2x-1024x596.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a light blue Delta Gamma sweatshirt holds a bouquet of flowers, with a wooden background and soft natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, wood, textured, solid, pastel colors, two tone, bright colors, candid, portrait, still-life, typography, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, asymmetry, negative space, high saturation
+
+#### Image 2
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2025/04/Delta-Gamma-Campus-Partners-How-We-Suuport-Our-Campus@2x-1024x952.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women pose with anchor signs at a colorful, nautical-themed party with layered tissue paper backdrop.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, gradient, pastel colors, bright colors, analogous colors, candid, group, amateur, typography, graphic design, wave pattern, fully focused subject, mid shot, multiple focal points, high saturation, symmetric, asymmetry
+
+#### Image 3
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2025/04/Delta-Gamma-Our-Impact-Annual-Impact-Report-2022-23@2x.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pastel-toned graphic design featuring bold typography promoting the Delta Gamma Foundation's 2022-23 annual impact report.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, pattern, pastel colors, two tone, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2025/09/CB04-Lectureships-Instance-1-300x279.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photo of two individuals posing in front of a scholarship recipients display board.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, audience perspective, textured, pattern, dark, grayscale, monotone, two tone, portrait, staged, historical, vintage, text heavy, typography, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, low saturation
+
+#### Image 5
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2025/11/FY26-BOT-Nominations-FB.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with blue line illustrations and text promoting nominations for the Do Good Sisterhood Foundation Board of Trustees.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, pattern, light, pastel colors, two tone, monotone, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2025/04/Delta-Gamma-Donor-Recognition-Lifetime-Giving-Societies@2x-300x175.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of colorful enamel pins with anchor and laurel designs arranged on a light textured surface.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, high angle photo, solid, light, textured, pastel colors, bright colors, analogous colors, product, still-life, staged, graphic design, illustration, vintage, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high saturation
+
+#### Image 7
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2026/01/DG-safety.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight women posing together indoors in a well-lit, modern hallway with mirrors and decorative lighting.
+- Keywords: bright, soft, light on subject, centered composition, framed image, audience perspective, textured, pattern, solid, monotone, analogous colors, bright colors, group, portrait, interior, photorealism, staged, graphic design, fully focused subject, multiple focal points, mid shot, symmetric, high contrast, neutral density filter
+
+#### Image 8
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2026/01/DGLeadership-300x199.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven women posing together on a blue tufted sofa in a bright, minimalist studio setting.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, textured, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, symmetric, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2025/04/Delta-Gamma-Alumnae-Initiate-Program-Qualities-of-an-Alumnae-Aspiration@2x-300x238.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women take a mirror selfie in front of a window with 'SEE YOURSELF IN DG' text, outdoors on a sunny day.
+- Keywords: natural, bright, light on subject, framed image, point of view shot, vertical composition, transparent, blurred, bright colors, analogous colors, two tone, selfie, group, portrait, typography, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high contrast, high saturation, negative space
+
+#### Image 10
+
+<img src="https://www.deltagamma.org/wp-content/uploads/2025/07/EO-Ribbon-Cutting-16-1024x682.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern exhibition space with glass displays, a central rotating case, and informational signage on fashion and jewelry.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, transparent, solid, light, monotone, pastel colors, two tone, interior, architectural, still-life, text heavy, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+

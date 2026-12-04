@@ -202,3 +202,88 @@ visual_term_image_urls: {}
 
 - El logo CRUP está asociado a los conceptos de dinamismo, movimiento, acción, conexión representados gráficamente con la idea y forma de “Molino de viento”: máquina que emplea la energía del viento (eólica) para diferentes tareas. Esta energía proviene de la acción de la fuerza del viento sobre unas aspas oblicuas unidas a un eje común. El eje giratorio se puede conectar a varios tipos de maquinaria para moler grano, bombear agua o generar electricidad. De esta forma el logo habla de la adaptación de la institución a los diferentes tiempos del país, avanzar y adaptarse a esos tiempos, para generar energía nueva en cumplimiento de sus objetivos, trabajando en conjunto y en unidad.
 - El logotipo: forma gráfica del nombre, diferenciado por estilo tipográfico y color. El isotipo: símbolo de la marca, "molino de viento" vinculado a los conceptos de dinamismo, movimiento, acción, conexión. Las formas triangulares se inscriben dentro de un cuadrado el cual representa estabilidad y orden. Las lineas rectas que conforman el logotipo se vinculan a la tecnología, la formalidad y la seriedad.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://realcup.org/wp-content/uploads/2024/05/futuros-768x765.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rocket launches from an open book against a dark gradient background, symbolizing innovation in university education.
+- Keywords: colored, light on subject, vignette, centered composition, low angle photo, vertical composition, gradient, dark, solid, bright colors, complementary colors, sunset colors, abstract, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.crup.pt/crupsite/wp-content/uploads/2021/03/universidade_coimbra-300x109.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a historic white colonial-style building complex with a clock tower under a cloudy sky.
+- Keywords: natural, soft, moderate, panorama view, centered composition, audience perspective, textured, solid, light, monotone, two tone, pastel colors, architectural, historical, landscape, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, symmetric, vanishing point, negative space
+
+#### Image 3
+
+<img src="https://realcup.org/guayaquil2026/wp-content/uploads/2026/04/Jamil_Salmi-768x960.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a suit and tie stands outdoors with a blurred natural background, captured in natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, background as frame, monotone, analogous colors, autumnal colors, portrait, staged, professional, photorealism, vintage, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.crup.pt/crupsite/wp-content/uploads/2021/03/universidade_tras-os-montes-300x109.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people walks along a curved path beside a reflective pond, surrounded by blooming white trees in a serene park setting.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, pastel colors, landscape, candid, botanical, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://web.crup.org.ar/wordpress/wp-content/uploads/2024/10/Captura-eduUSA-300x182.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A navy blue star with a red and white flame-like design cutting through it, set against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, complementary colors, bright colors, graphic design, abstract, still-life, illustration, typography, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+#### Image 6
+
+<img src="https://crup.org.ar/wp-content/uploads/2026/05/image-2-768x192.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional banner for Guayaquil REALCUP 2026 featuring a modern building, blue wave patterns, and event details.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, bright colors, aquatic colors, analogous colors, architectural, landscape, sky, graphic design, typography, wave pattern, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://crup.org.ar/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-01-at-3.26.19-PM-1-300x293.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An older man in a black coat and yellow tie is being interviewed by a woman holding a microphone, with a blurred group in the background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, solid, gradient, monotone, two tone, analogous colors, candid, portrait, street, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://realcup.org/guayaquil2026/wp-content/uploads/2026/04/IMG_8204-300x200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live stage event for São Paulo REALCUP 2025 with speakers, a podium, and a large screen displaying event branding and cityscape.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, rule of third, blurred, pattern, textured, bright colors, pastel colors, complementary colors, live stage, group, staged, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://realcup.org/wp-content/uploads/2024/04/0_2-300x168.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spacious library with wooden bookshelves, students studying at desks, and people browsing books on upper levels.
+- Keywords: natural, moderate, soft, centered composition, audience perspective, high angle photo, wood, textured, pattern, analogous colors, autumnal colors, bright colors, architectural, interior, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, vanishing point, high contrast
+
+#### Image 10
+
+<img src="https://www.crup.pt/crupsite/wp-content/uploads/2021/03/PARSUK-1146x573.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunset view of London's Houses of Parliament and Big Ben with a bridge over the Thames, overlaid with PARUK branding and Portuguese text.
+- Keywords: natural, soft, colored, centered composition, panorama view, audience perspective, blurred, gradient, textured, sunset colors, analogous colors, pastel colors, architectural, landscape, historical, photorealism, graphic design, text heavy, motion blur, multiple focal points, partly focused subject, long exposure, high contrast, negative space
+

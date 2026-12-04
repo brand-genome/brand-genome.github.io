@@ -197,3 +197,88 @@ visual_term_image_urls: {}
 - A colour outside of the selected brand colour scheme has been used. This is not recommended as it confuses the brand image.
 - Replacing the font is a definite no-no. The selected typeface should be used at all times with the presentation of the logo.
 - The logo is presented in it’s primary colours using the primary typeface that has been selected for the logotype.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://hppcl.com.np/wp-content/uploads/2023/12/WhatsApp-Image-2023-11-30-at-10.40.09_f68f3238-1024x768.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four individuals pose formally in front of the Embassy of Nepal in Doha, Qatar, with flags and official signage visible in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, textured, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://hppcl.com.np/wp-content/uploads/2022/01/chamomile-300x172.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of white daisies with yellow centers in a sunlit garden, with a blurred green background and a bee on one flower.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, botanical, still-life, amateur, photorealism, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://hppcl.com.np/wp-content/uploads/2024/12/c-3-259x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a young green plant growing in soil, with a blurred background, under natural soft lighting.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, vertical composition, blurred, textured, solid, bright colors, analogous colors, botanical, still-life, amateur, photorealism, incomplete art, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high saturation, asymmetry
+
+#### Image 4
+
+<img src="https://hppcl.com.np/wp-content/uploads/2024/12/n-1024x768.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal meeting in progress with participants seated at long tables, facing a speaker at the front, under bright indoor lighting.
+- Keywords: bright, moderate, light on subject, centered composition, audience perspective, high angle photo, textured, solid, wood, monotone, two tone, analogous colors, group, candid, interior, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, vanishing point, high contrast
+
+#### Image 5
+
+<img src="https://hppcl.com.np/wp-content/uploads/2024/12/b-4-1024x768.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman in formal attire stand in an office, smiling while holding a document together.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, pattern, textured, light, bright colors, complementary colors, analogous colors, portrait, staged, group, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 6
+
+<img src="https://web.nepl.com.np/wp-content/uploads/2022/09/dryer-balls.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of four off-white felt balls arranged in a pyramid on a bright white background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, light, monotone, pastel colors, grayscale, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://hppcl.com.np/wp-content/uploads/2022/08/1660025821129.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals, including a woman in traditional attire, walk through a grassy outdoor area, possibly during an inspection or field visit.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, blurred, analogous colors, pastel colors, candid, group, street, photorealism, live stage, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://hppcl.com.np/wp-content/uploads/2023/11/Picture2-300x213.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals posing together indoors, standing behind a table with documents, in a well-lit office environment.
+- Keywords: moderate, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, solid, bright colors, analogous colors, complementary colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, neutral density filter
+
+#### Image 9
+
+<img src="https://hppcl.com.np/wp-content/uploads/2024/12/e-1152x1536.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people pose indoors with a framed certificate; one holds it, others stand beside, in a formal group setting with curtains in the background.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, pattern, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 10
+
+<img src="https://web.nepl.com.np/wp-content/uploads/2013/10/Australia-flag.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration of Australia's map overlaid with the Australian flag, set against a transparent background.
+- Keywords: bright, natural, light on subject, centered composition, bird eye view, vertical composition, transparent, solid, bright colors, complementary colors, two tone, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, symmetric
+

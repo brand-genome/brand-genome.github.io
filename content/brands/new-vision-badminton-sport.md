@@ -178,3 +178,88 @@ visual_term_image_urls: {}
 - This page shows possible compositional solutions for Brand Symbol. Use only the options listed below
 - It is essential that The Brand Symbol remain free of graphics, photography, typography, and other ele­ments. The Brand SYmbol must always be the most legible and viewable element in any given graphic space.
 - The unit of measure equals the half height of the NVBS Brand Symbol.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2022/10/26-scaled-e1666113143559-821x1024.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A newspaper clipping showing a cricket match with players in action, accompanied by a headline and article text.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, rule of third, blurred, textured, light, bright colors, analogous colors, two tone, group, candid, action, text heavy, graphic design, typography, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2022/10/35-scaled-e1666114914567-1024x777.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of young badminton players and coaches at a tournament, taken in a gymnasium with text overlay from a newspaper article.
+- Keywords: natural, moderate, light on subject, centered composition, high angle photo, vertical composition, solid, dark, textured, grayscale, monotone, two tone, group, amateur, candid, vintage, text heavy, photorealism, fully focused subject, multiple focal points, wide angle shot, low saturation, low contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2022/07/contact-1-300x169.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold red background with a white wavy line and the word 'CONTACT' in white, minimalist graphic design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, solid, two tone, bright colors, monotone, abstract, graphic design, typography, wave pattern, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2022/07/services-1024x576.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold red background with a white wavy line and the word 'SERVICES' in white, centered in a minimalist graphic design style.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, monotone, two tone, bright colors, abstract, graphic design, typography, wave pattern, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2022/10/GT_cba98a5f-5image_story-300x172.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children and adults pose together outdoors after a race, wearing medals and event shirts, with greenery and a banner in the background.
+- Keywords: natural, bright, light on subject, fish eye view, centered composition, altered perspective, textured, blurred, bright colors, analogous colors, complementary colors, group, amateur, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2024/07/A3-copy-544-768x1086.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A newspaper clipping featuring a headline and article about new standards for NHS management, with a photo of two individuals.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, grayscale, monotone, two tone, historical, amateur, still-life, typography, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-03-at-12.12.09-PM-768x533.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of four men in a casual setting with overlaid Tamil text, likely from a news or magazine article.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, dark, bright colors, two tone, high contrast, group, candid, amateur, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2024/09/n1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A newspaper front page with multiple images, text blocks, and advertisements in Malayalam, featuring group photos and product displays.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, blurred, light, bright colors, two tone, high contrast, group, portrait, product, text heavy, graphic design, typography, fully focused subject, multiple focal points, shallow depth of field, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2022/10/7-scaled-e1666111349583-1024x938.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five students posing for a photo after a chess tournament, with text overlay describing the event and participants.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, solid, blurred, light, bright colors, analogous colors, two tone, group, portrait, amateur, photorealism, vintage, text heavy, fully focused subject, mid shot, shallow depth of field, low saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.nvbs.com.qa/wp-content/uploads/2024/07/A3-new-1-724x1024.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A newspaper front page in Malayalam with multiple articles, images, and advertisements, featuring bright colors and text-heavy layout.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, two tone, complementary colors, product, portrait, group, text heavy, graphic design, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+

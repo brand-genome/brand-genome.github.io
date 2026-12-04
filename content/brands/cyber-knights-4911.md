@@ -301,3 +301,88 @@ visual_term_image_urls: {}
 - In all written and verbal communication, Team 4911 should always be referred to as: • King’s High School Robotics • King’s High School Robotics Team 4911 • CyberKnights • Team 4911 • CyberKnights 4911 • Team 4911 CyberKnights
 - Team 4911 should not be referred as “The Knights,” “Knights,” “The CyberKnights” in titles or headlines, or any other alias stated above.
 - The team name and nickname cannot be changed without unanimous consent of the team coach, CyberKnights student leaders, and team mentors.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/68a12e9c-88e8-4057-b2d3-6b2d748f128e/IMG_1363.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young man in a red shirt is captured in a candid moment at an indoor event with blurred background spectators.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, point of view shot, blurred, textured, dark, bright colors, analogous colors, two tone, candid, portrait, amateur, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/e9799ec8-9946-4048-8677-4118d6d58ae5/54368348770_6a0f8dc05b_o.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in safety glasses interact with a microphone at a lively event, with a blue backdrop and other attendees in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, solid, blurred, bright colors, complementary colors, analogous colors, candid, amateur, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/29036494-528c-46d5-8e14-1c58c2cfc710/file.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of students and adults in matching red and black shirts, standing in front of a brick building.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, solid, pattern, two tone, bright colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/a084eceb-4a18-44ca-8b91-c658e7560c50/IMG_2042.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in matching red and black shirts pose with a mechanical device in a workshop setting.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, wood, solid, bright colors, two tone, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, neutral density filter
+
+#### Image 5
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/a2db88f2-1441-4604-a446-b1f93ce96fe7/54497210801_2cd2aa9db7_o.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A robotics competition scene with a robot near a purple structure, people in the background, and a blue curtain backdrop.
+- Keywords: moderate, natural, light on subject, audience perspective, centered composition, high angle photo, solid, textured, blurred, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/66d9cd61-2311-4dfc-8523-5687bf442309/IMG_1978.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in red and black uniforms pose with a robot and a sign reading 'WHO ARE THE 4911 CYBERKNIGHTS?' at a robotics event.
+- Keywords: bright, light on subject, soft, centered composition, low angle photo, audience perspective, textured, wood, solid, bright colors, two tone, analogous colors, group, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/32796621-7a0f-4b10-b708-b15e4df09309/PXL_20250303_003926570.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in red and black team shirts huddle together outdoors, with a coach standing nearby and cars in the background.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, high angle photo, textured, blurred, solid, bright colors, two tone, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/df36362e-8880-4e20-a64d-ac371f061d39/PXL_20231015_212733185.TS_exported_1139_1698795713105.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a red and black shirt shouts into his hand at a school event with 'REDHAWKS' banners and a crowd in the background.
+- Keywords: bright, light on subject, moderate, centered composition, audience perspective, low angle photo, textured, pattern, blurred, bright colors, two tone, complementary colors, candid, action, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/8b105940-b325-45a7-85f7-6b98456e9c55/IMG_6213.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in matching red and black uniforms pose together indoors, smiling for a team photo against a wooden wall.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, wood, textured, solid, bright colors, two tone, complementary colors, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, asymmetry
+
+#### Image 10
+
+<img src="https://images.squarespace-cdn.com/content/v1/66736cd660653e7bf531a8bb/6a0f0215-1c7f-4bf5-8066-4149d502afc3/IMG_5590.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in matching red and black shirts pose together at a Sammamish robotics event with spectators in the background.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+

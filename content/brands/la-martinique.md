@@ -257,3 +257,88 @@ visual_term_image_urls: {}
 ##### Direct Mailer
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.martinique.org/sites/mq_main/files/styles/responsive_1_1_1400w/public/image/Capture%20d%E2%80%99e%CC%81cran%202023-09-13%20a%CC%80%2022.06.49.png.webp?h=05683e25&amp;itok=LvJ4fPi7" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Thatched-roof huts in a lush, green landscape with mountains in the background, under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, rule of third, corner shot, audience perspective, textured, blurred, monotone, analogous colors, earth tones, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, natural lighting, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://prescripteurs.martinique.org/sites/mq_prescripteur/files/styles/responsive_400w/public/media/image/200825_179_WEB_0.jpg.webp?itok=Ro7RnZPl" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a tropical beach with palm trees, clear turquoise water, and people enjoying the shore under a bright blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, candid, amateur, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.martinique.org/sites/mq_main/files/styles/responsive_1_1_1600w/public/image/valentinpacaut_theexplorers_martinique_bassedef_0220620_30.jpg.webp?h=7f1729e8&amp;itok=bbKF_O6m" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green polo shirt smells whiskey from a glass in a barrel-filled cellar.
+- Keywords: natural, soft, light on subject, point of view shot, vertical composition, rule of third, blurred, wood, textured, autumnal colors, analogous colors, warm tones, portrait, candid, still-life, photorealism, vintage, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.martinique.org/sites/mq_main/files/styles/responsive_1_1_600w/public/image/200825_138_WEB.jpg.webp?h=12568ed2&amp;itok=Rb2GrFNS" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a pristine tropical beach with turquoise waters, white sand, and lush greenery under bright sunlight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, candid, sky, photorealism, wave pattern, asymmetry, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://mice.martinique.org/sites/mq_mice/files/styles/responsive_3_2_400w/public/image/valentinpacaut_theexplorers_martinique_HabitationClement_20220620_2_22.jpg.webp?h=1cfdeebe&amp;itok=YjRP2ONZ" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in green shirts tasting wine in a dimly lit cellar with wooden barrels in the background.
+- Keywords: soft, light on subject, moderate, point of view shot, rule of third, vertical composition, blurred, textured, wood, analogous colors, autumnal colors, two tone, candid, portrait, interior, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.martinique.org/sites/mq_main/files/styles/responsive_1_1_1600w/public/image/Capture%20d%E2%80%99e%CC%81cran%202023-09-13%20a%CC%80%2022.06.49.png.webp?h=05683e25&amp;itok=ryXJxa_z" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Traditional thatched huts in a lush green landscape with mountains in the background under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, rule of third, corner shot, audience perspective, textured, blurred, monotone, analogous colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://www.martinique.org/sites/mq_main/files/styles/responsive_400w/public/image/200825_081_WEB.jpg.webp?itok=qGEutd3y" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a lush green island with turquoise waters, a small dock, and a secluded beach.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, rule of third, textured, blurred, dark, aquatic colors, analogous colors, bright colors, landscape, botanical, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://presse.martinique.org/sites/mq_presse/files/styles/responsive_800w/public/media/image/200830_125_WEB.jpg.webp?itok=ghs5cIoR" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a straw hat walks through dense tropical foliage, surrounded by large green leaves in a dark, natural jungle setting.
+- Keywords: natural, dark, soft, high angle photo, framed image, rule of third, textured, background as frame, monotone, analogous colors, landscape, botanical, candid, photorealism, vintage, wide angle shot, multiple focal points, partly focused subject, low saturation, low contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.martinique.org/sites/mq_main/files/styles/responsive_800w/public/media/gallery/plage%202.jpg.webp?itok=q-bRkJhm" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a tropical beach with turquoise water, palm trees, and distant mountains under a cloudy sky.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, rule of third, textured, gradient, blurred, bright colors, aquatic colors, analogous colors, landscape, candid, amateur, photorealism, natural scene, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://pro.martinique.org/sites/mq_pro/files/styles/responsive_400w/public/media/image/3-Formations-webinaires-up_0.png.webp?itok=vH14DQ3i" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a bright, colorful office setting engaged in a collaborative meeting with laptops and documents.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+

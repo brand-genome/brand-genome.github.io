@@ -352,3 +352,88 @@ visual_term_image_urls: {}
 - Effie ads, communications, and materials should embody an awareness of sustainability. Effie partners are encouraged to select recycled paper and other forms of sustainable communications and materials.
 - Effie Worldwide encourages programs in their advertising to celebrate the individuals responsible for the Effies —the creators of the most effective marketing ideas of the year from both the client and the agency side.
 - Effie ads may not use trademarked images of other companies or brands (including award shows, branded companies, etc.) or actors/individuals without the specific written approval of that company or actor/individual.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://effie.org/wp-content/uploads/2026/05/Untitled-design-19-300x157.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people on stage at an event with a golden textured backdrop and a large screen displaying food and Uber Eats branding.
+- Keywords: bright, light on subject, colored, audience perspective, centered composition, low angle photo, textured, pattern, bright colors, complementary colors, autumnal colors, group, live stage, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://effie.org/wp-content/uploads/2024/11/AS1_9420-aspect-ratio-303-173-300x171.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling and presenting hand-drawn sketches on large papers in a bright, professional setting.
+- Keywords: bright, soft, light on subject, rule of third, centered composition, audience perspective, solid, blurred, light, bright colors, two tone, analogous colors, candid, group, staged, illustration, incomplete art, graphic design, fully focused subject, mid shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://effie.org/wp-content/uploads/2024/11/Effie-Awards-Chile-2024-scaled.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people celebrate on stage with sparklers and an award, under bright stage lighting and a large screen backdrop.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, low angle photo, solid, dark, blurred, monotone, bright colors, complementary colors, group, live stage, staged, photorealism, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, motion capture
+
+#### Image 4
+
+<img src="https://effie.org/wp-content/uploads/2024/11/2023-Effie-US-Gala_61-aspect-ratio-383-393-292x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An audience views a speaker on stage at an Effie awards event in a grand, ornate hall with large screens and golden lighting.
+- Keywords: colored, moderate, light on subject, audience perspective, centered composition, framed image, textured, pattern, dark, monotone, analogous colors, live stage, candid, group, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://effie.org/wp-content/uploads/2026/06/2026_US_2026_E-11039-453_hero_3-scaled-aspect-ratio-325-467-209x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white puppy with blue eyes lies against a purple night sky with a full moon and lightning, creating a mystical and surreal atmosphere.
+- Keywords: soft, light on subject, colored, centered composition, vertical composition, high angle photo, gradient, textured, dark, galaxy colors, complementary colors, pastel colors, portrait, staged, abstract, illustration, photorealism, graphic design, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://effie.org/wp-content/uploads/2026/04/Aubree-Curtis_Headshot-aspect-ratio-362-504-215x300.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a woman with blonde hair, wearing a black top and jacket, against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://effie.org/wp-content/uploads/2024/11/2014-Effie-Costa-Rica-3-aspect-ratio-834-587.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals poses on stage at the Effie Awards Costa Rica, holding an award under bright stage lighting.
+- Keywords: bright, light on subject, colored, centered composition, audience perspective, vertical composition, blurred, solid, bright colors, complementary colors, analogous colors, group, live stage, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://effie.org/wp-content/uploads/2024/11/Become-a-Judge-1-aspect-ratio-288-149.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with braided hair and glasses speaks animatedly, holding a pen, in a warmly lit indoor setting with a red background.
+- Keywords: light on subject, soft, moderate, centered composition, audience perspective, vertical composition, solid, dark, blurred, autumnal colors, bright colors, analogous colors, portrait, candid, interior, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://effie.org/wp-content/uploads/2024/11/Img-1-scaled-aspect-ratio-288-149-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals engaged in a discussion in a modern office space with red seating and decorative balloons.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://effie.org/wp-content/uploads/2026/01/The-Creative-Dividend-key-visual-300x162.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design featuring stacked colorful cubes, text 'The Creative Dividend', and logos for System1 and effie against a dark gradient background.
+- Keywords: dark, colored, light on subject, centered composition, framed image, altered perspective, gradient, blurred, bright colors, complementary colors, sunset colors, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+

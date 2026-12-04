@@ -73,6 +73,91 @@ visual_term_image_urls: {}
 - [https://urfu.ru/en](https://urfu.ru/en)
 - [http://www.ustu.ru](http://www.ustu.ru)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://urfu.ru/fileadmin/_processed_/5/f/csm_20240710_bas_4829018416.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A drone hovers in mid-air against a blurred autumnal forest backdrop with overlaid institutional logos and text.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, bird eye view, blurred, gradient, solid, autumnal colors, analogous colors, bright colors, action, product, staged, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://sport.urfu.ru/fileadmin/_processed_/d/6/csm_20260506_veloprobeg_8e39a56329.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing outdoors with bicycles, waving and smiling, in a park-like setting with trees and natural light.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, rule of third, textured, blurred, wood, bright colors, analogous colors, group, candid, amateur, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://urfu.ru/fileadmin/_processed_/c/c/csm_aspirant_intl_74217de142.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat is being interviewed by a reporter holding a microphone with 'РОССИЯ' text, with microscopes in the background.
+- Keywords: bright, soft, light on subject, rule of third, audience perspective, horizontal composition, solid, blurred, light, bright colors, analogous colors, two tone, candid, portrait, live stage, photorealism, text heavy, incomplete art, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://urfu.ru/fileadmin/_processed_/0/7/csm_DEVOCHKA_S_TETRADKOI_4_814842a0cc.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in the foreground holds colorful brochures, with blurred people in the background, suggesting a promotional or educational setting.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, bright colors, complementary colors, analogous colors, portrait, staged, product, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://urfu.ru/fileadmin/_processed_/f/7/csm_image_4081848_6964026_c618ad3e3e.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people, two in wheelchairs, working together at a table in a bright, pastel-colored illustration.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, framed image, solid, transparent, pastel colors, bright colors, complementary colors, group, staged, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, cut-out
+
+#### Image 6
+
+<img src="https://urfu.ru/fileadmin/_processed_/0/9/csm_Head_Stud_02_47b297a443.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling student with glasses, holding notebooks and a pencil, standing in a bright, blurred hallway.
+- Keywords: bright, natural, light on subject, centered composition, panorama view, audience perspective, blurred, transparent, bright colors, complementary colors, analogous colors, portrait, staged, fashion, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, negative space, high saturation, symmetric
+
+#### Image 7
+
+<img src="https://urfu.ru/fileadmin/_processed_/8/a/csm_Head_VIK_b68b5c9f6b.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional banner for the All-Russian Engineering Competition featuring a robot in a graduation cap against a blue background with logos and text.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, solid, dark, light, monotone, two tone, analogous colors, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://urfu.ru/fileadmin/_processed_/2/4/csm_o1gmlxze91g_cd2f686554.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of four people in white shirts with colorful lanyards, joining hands in a circle, photographed from above against a dark background.
+- Keywords: moderate, light on subject, soft, high angle photo, centered composition, vertical composition, solid, dark, blurred, monotone, bright colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://urfu.ru/fileadmin/_processed_/d/d/csm_svo_help2_74fd9615e6.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands holding each other, one wearing an orange bracelet, in a natural outdoor setting with blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, light, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://soc.urfu.ru/fileadmin/_processed_/f/5/csm_6W5A4773_1e2e975cba.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brightly colored interior space with people working at a table, surrounded by vibrant wall murals and modern furniture.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, audience perspective, pattern, textured, bright colors, complementary colors, analogous colors, interior, candid, group, illustration, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

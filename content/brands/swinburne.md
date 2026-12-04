@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.swinburne.edu.au/content/dam/media/place/atc-exterior.jpg/jcr:content/renditions/cq5dam.web.1792.1008.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of Swinburne University's modern white building with circular perforations, set against a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, centered composition, solid, textured, monotone, two tone, bright colors, architectural, sky, landscape, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/mztxss8vura4/Rt4sQBDQTZ6V2wzROGz2p/4e7cc0cb00c7118827b183cbaa9f03bc/calendar.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white graphic illustration of a bell-shaped structure with a solid background and symmetrical design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, grayscale, two tone, abstract, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.swinburne.edu.au/content/dam/media/campaigns-restricted/adastra/images/quantum-leap-4-thumbnail.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals collaborates at a workstation with multiple monitors, laptops, and a brick wall background in a modern office setting.
+- Keywords: moderate, soft, light on subject, rule of third, point of view shot, audience perspective, textured, pattern, blurred, analogous colors, bright colors, two tone, candid, group, interior, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.swinburne.edu.au/content/dam/media/study-areas/Newsfeed-V3.jpg/_jcr_content/renditions/cq5dam.web.256.144.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man wearing headphones and glasses works at a laptop, writing notes in a notebook in a bright, indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, light, analogous colors, pastel colors, bright colors, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.swinburne.edu.au/content/dam/media/place/CROP-1-glenferriestation-banner.jpg/_jcr_content/renditions/cq5dam.web.256.144.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid street photo of a train station platform with a blue sign reading 'Glenferrie' and people boarding a train.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, horizontal composition, blurred, textured, bright, bright colors, two tone, analogous colors, street, candid, amateur, text heavy, typography, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.swinburne.edu.au/content/dam/media/study-areas/istcok-Business-center-skyline.jpg/jcr:content/renditions/cq5dam.web.1792.1008.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic cityscape with modern skyscrapers under a clear blue sky, showcasing urban architecture and green spaces.
+- Keywords: bright, natural, light on subject, panorama view, high angle photo, bird eye view, gradient, textured, bright colors, analogous colors, complementary colors, architectural, landscape, sky, photorealism, graphic design, asymmetry, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 7
+
+<img src="https://www.swinburne.edu.au/content/dam/media/place/Webpage-header---Student-Stories.jpg/jcr:content/renditions/cq5dam.web.1920.1080.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman smiling at each other in a modern interior with patterned wall and warm lighting.
+- Keywords: soft, light on subject, moderate, rule of third, point of view shot, audience perspective, pattern, textured, blurred, two tone, monotone, analogous colors, candid, portrait, interior, photorealism, wave pattern, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.swinburne.edu.au/content/dam/media/place/STOCK_Melbourne_Skyline.jpg/_jcr_content/renditions/cq5dam.web.256.144.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women carrying surfboards on a sandy beach at sunset, with ocean waves in the background.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, centered composition, blurred, textured, gradient, sunset colors, pastel colors, aquatic colors, candid, action, landscape, photorealism, wave pattern, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.swinburne.edu.au/content/dam/media/place/Library_HAW_05A6064.jpg/_jcr_content/renditions/cq5dam.web.256.144.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People working at tables in a modern, well-lit indoor space with green chairs and plants in the background.
+- Keywords: moderate, soft, light on subject, audience perspective, rule of third, centered composition, blurred, textured, wood, bright colors, analogous colors, pastel colors, candid, interior, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, low contrast, negative space
+
+#### Image 10
+
+<img src="https://www.swinburne.edu.au/content/dam/media/students/CROP-gerald-marketing-communication-2.jpg/jcr:content/renditions/cq5dam.web.1920.1080.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses smiles softly, seated in front of lush green plants with a wooden background.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, wood, textured, blurred, analogous colors, bright colors, portrait, candid, interior, photorealism, staged, botanical, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -310,6 +310,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.eppgroup.eu/sites/default/files/styles/crop_618x463/public/photo/2022/10/GettyImages-1388623544.jpg?itok=jFXMiMU5" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman charges her electric car at a station, holding a card, with a gas station in the blurred background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, light, bright colors, analogous colors, pastel colors, portrait, staged, product, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.eppgroup.eu/sites/default/files/styles/crop_618x463/public/photo/2018/10/gettyimages-538358248.jpg?itok=TzSHio-l" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children and adults in a museum, one child raising hand, guide pointing at statues in the background.
+- Keywords: soft, light on subject, moderate, audience perspective, point of view shot, low angle photo, blurred, textured, dark, analogous colors, pastel colors, bright colors, candid, group, historical, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.eppgroup.eu/sites/default/files/styles/crop_618x463/public/photo/2024/10/GettyImages-1159931467.jpg?itok=K-oCcMb7" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A police van parked near an airplane with a jet bridge at dusk on an airport tarmac.
+- Keywords: dark, natural, light on subject, low angle photo, rule of third, corner shot, gradient, solid, two tone, analogous colors, candid, street, action, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.eppgroup.eu/sites/default/files/styles/crop_493x353/public/photo/2018/10/gettyimages-462806257.jpg?itok=Przd1xZU" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A one-euro coin rests on a yellow star of the European Union flag, symbolizing economic unity.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, textured, solid, blue, bright colors, complementary colors, two tone, still-life, product, staged, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.eppgroup.eu/sites/default/files/styles/crop_618x463/public/photo/2018/10/gettyimages-726800975.jpg?itok=ce0aetCT" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a person in colorful clothing holding a mobile phone, with a notebook and pen nearby, suggesting daily life or work.
+- Keywords: natural, moderate, light on subject, point of view shot, centered composition, high angle photo, pattern, textured, solid, bright colors, complementary colors, analogous colors, candid, street, amateur, photorealism, incomplete art, wave pattern, close up shot, fully focused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.eppgroup.eu/sites/default/files/styles/crop_618x463/public/photo/2023/03/GettyImages-1455471769.jpg?itok=mid5RUNv" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family charges their white electric SUV at a station in a sunny, tree-lined parking lot.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, pastel colors, analogous colors, candid, group, staged, photorealism, illustration, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast
+
+#### Image 7
+
+<img src="https://www.eppgroup.eu/themes/customs/eppgroup/Pagelets/Infography/images/infographic_2_circle_mobile.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Concentric blue circles with labeled rings A to E, centered composition, abstract graphic design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, gradient, light, monotone, analogous colors, aquatic colors, abstract, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, negative space
+
+#### Image 8
+
+<img src="https://www.eppgroup.eu/sites/default/files/styles/crop_493x353/public/photo/2023/01/GettyImages-175708542.jpg?itok=TKi7RDxP" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy winter evening view of a historic European town with illuminated buildings and snow-covered rooftops.
+- Keywords: natural, soft, colored, bird eye view, high angle photo, rule of third, gradient, textured, dark, sunset colors, analogous colors, two tone, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.eppgroup.eu/sites/default/files/styles/crop_493x353/public/photo/2018/10/gettyimages-970806318.jpg?itok=QQnSYSPX" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a floral shirt and hat checks his phone while standing in front of a bright airport departure board.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, analogous colors, autumnal colors, candid, street, portrait, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.eppgroup.eu/sites/default/files/styles/crop_493x353/public/photo/2018/10/gettyimages-686734457.jpg?itok=_zYk-InV" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in safety gear holds a wind turbine model at a wind farm with colleagues in the background.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, portrait, staged, landscape, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

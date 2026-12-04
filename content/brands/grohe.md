@@ -277,6 +277,91 @@ visual_term_image_urls: {}
 - GROHE's commitment to quality is not only expressed in the products we design and manufacture, but also in the sophisticated way we display them.
 - The detailed catalogue for displays is available on the intranet.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.cloud.grohe.com/prod/20/29/29403AL0/1280/29403AL0_1_1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brushed metal Grohe Spa faucet with a modern, angular design, shown against a clean white background.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, architectural, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 2
+
+<img src="https://cdn.cloud.grohe.com/prod/00/07/07182000/1280/07182000_1_1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and silver mechanical component with a circular top and hexagonal base, photographed against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://cdn.cloud.grohe.com/Web/4_3/ZZH_T24177I01_000_01_4_3/4_3/1440/ZZH_T24177I01_000_01_4_3_4_3.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman applies makeup in a modern, minimalist bathroom with large windows, natural light, and sleek black fixtures.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, dark, solid, monotone, two tone, grayscale, interior, staged, architectural, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://cdn.shopify.com/s/files/1/0866/6811/6281/files/154507_29426000_2_0_CDNwebp_480x.webp?v=1758260146" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek chrome wall-mounted faucet with a minimalist design, featuring a square handle and a rectangular plate, photographed against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, grayscale, two tone, product, still-life, architectural, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://cdn.cloud.grohe.com/prod/10/19/ZZF_19317001_004_01/1280/ZZF_19317001_004_01_1_1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek, modern Grohe Spa shower control panel with a metallic finish and red and blue temperature indicators.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, studio, gradient, solid, light, monotone, grayscale, two tone, product, still-life, staged, graphic design, illustration, typography, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://cdn.cloud.grohe.com/Web/local_assets_4_3/news/de_de/grohe_studying_4_3/4_3/1440/grohe_studying_4_3_4_3.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people in Grohe-branded clothing jumping joyfully against a white background, promoting apprenticeship opportunities.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, high angle photo, solid, transparent, two tone, bright colors, monotone, group, action, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, motion capture, cut-out, negative space
+
+#### Image 7
+
+<img src="https://cdn.cloud.grohe.com/prod/20/29/29402DC0/1280/29402DC0_1_1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek, brushed stainless steel wall-mounted faucet with a modern geometric design and visible brand text.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, high angle photo, solid, transparent, monotone, grayscale, two tone, product, still-life, architectural, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 8
+
+<img src="https://cdn.cloud.grohe.com/prod/20/20/ZZF_20188DL1_005_01/1280/ZZF_20188DL1_005_01_1_1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rose gold Grohe Spa faucet set with two handles, displayed against a clean white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, pastel colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 9
+
+<img src="https://cdn.cloud.grohe.com/Web/21_9/StartRound_Keyvisual_Desktop/21_9/1280/StartRound_Keyvisual_Desktop_21_9.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern bathroom with green tiled walls, a white wall-mounted toilet, wooden vanity, and natural light.
+- Keywords: natural, soft, light on subject, corner shot, rule of third, audience perspective, pattern, textured, solid, pastel colors, analogous colors, two tone, interior, staged, architectural, photorealism, incomplete art, fully focused subject, multiple focal points, wide angle shot, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.grohe.us/cdn/shop/files/Lineare_EnvironmentFull_23794GNA_26569GN0_35117GN0_26465GN0_0001_May2023.jpg?v=1758296244" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern bathroom with gold fixtures, dark tiled walls, dual sinks, and city view through large windows.
+- Keywords: natural, bright, soft, corner shot, centered composition, audience perspective, textured, pattern, dark, monotone, two tone, analogous colors, interior, architectural, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

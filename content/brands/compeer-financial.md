@@ -196,3 +196,88 @@ visual_term_image_urls: {}
 - Use a combination of solid and colored strokes to achieve a layered icon style. This style compliments the brand logo mark without competing with the same style. The rounded forms and lines tie into the look of the logo mark.
 - Iconography may be used in digital and print applications. Consider your audience when using iconography. Be sure that it is applicable to the customer's operations and shows knowledge of the selected audience's day-to-day operations.
 - The Compeer Financial gradient may be used within marketing materials. It may be used as a fill in illustrations, icons and other graphic elements. It should be implemented at a 90 degree angle with the lighter tone on top transitioning to the darker tone at the bottom and never reversed or otherwise altered.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.compeer.com/getmedia/236ea65b-e73d-4524-99e3-52f2092e2a7f/Cloquet_Exterior_After8-1200x798-36b7a2e_1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior view of a hospital building with an ambulance entrance, under a partly cloudy sky.
+- Keywords: natural, moderate, light on subject, corner shot, low angle photo, rule of third, textured, solid, gradient, analogous colors, two tone, bright colors, architectural, street, amateur, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.compeer.com/getmedia/bf6309d1-1242-4bec-948f-aaf749edaa6b/1200x300-Header-Transition-planning-appraisals-article.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a rural farm with red barns, silos, and fields under bright natural light.
+- Keywords: natural, bright, soft, bird eye view, panorama view, high angle photo, textured, gradient, bright colors, autumnal colors, analogous colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://www.compeer.com/getattachment/afe2a87c-111f-41f5-ad3f-4eaa0c8e8c7c/Compeer_Website_Banners_1200x225-11-2023-DAIRY1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional banner for dairy robotics featuring a robotic milking arm and text overlay on a gradient background.
+- Keywords: bright, natural, light on subject, corner shot, high angle photo, centered composition, gradient, solid, blurred, two tone, analogous colors, bright colors, product, staged, interior, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.compeer.com/getmedia/db2ed69c-c47e-4597-854b-a516f234ff3c/Compeer_HR_TopWorkplace2026_1440x360.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of workplace photos and awards showcasing employees and top workplace recognitions for 2026.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, high angle photo, blurred, solid, textured, bright colors, analogous colors, complementary colors, group, portrait, candid, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://compeer.com/getmedia/c434eb44-46a2-45ab-b6fa-b0db27b24e92/cattle-vohland-family-il-2024-erinehnlebrown_0j0a9299-1200x800-5b2df79_1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three generations of men walking together through a golden field under a cloudy sky, surrounded by tall grass and trees in the distance.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, gradient, autumnal colors, analogous colors, candid, group, landscape, photorealism, vintage, illustration, shallow depth of field, partly focused subject, multiple focal points, negative space, asymmetry, low contrast
+
+#### Image 6
+
+<img src="https://www.compeer.com/getmedia/7d53b503-acfe-4434-b443-3d251a6966ed/Slowey-Family-2025-Dairy-WI-(398)-1200x800-5b2df79_1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and a young girl in matching farm sweatshirts interact with a calf in a barn, pointing at it while standing beside feeding stalls.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, textured, wood, blurred, pastel colors, analogous colors, bright colors, candid, portrait, amateur, photorealism, text heavy, vintage, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.compeer.com/getmedia/bfdc7d5d-03a9-4638-b157-4c038e3cdc62/Compeer_Stiegler_Fall-(49)-1200x800-5b2df79.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant green field under a bright blue sky with fluffy white clouds, featuring distant farm buildings and trees.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, panorama view, textured, gradient, bright colors, complementary colors, analogous colors, landscape, sky, botanical, photorealism, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.compeer.com/getmedia/0999a924-fb8a-4064-a72b-1e76fa53c844/GettyImages-2214428049-1200x800-5b2df79.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a red apron stands in a warehouse, leaning on hay bales with shelves of folded fabrics behind him.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, dark, analogous colors, autumnal colors, bright colors, portrait, candid, interior, photorealism, vintage, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.compeer.com/getmedia/017b5d3c-d605-4eb1-8b4f-d9d40674a819/Mostaert-Troy.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a man in a suit and tie against a neutral gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.compeer.com/getattachment/723dcac4-26d0-4be1-a4b4-d899756fa5b0/C6X-(1).jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a smiling woman with blonde hair, wearing a dark blazer and blue top against a gradient gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, dark, two tone, complementary colors, analogous colors, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+

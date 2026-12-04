@@ -609,6 +609,91 @@ visual_term_image_urls: {}
 - As a general rule, the elements in the pattern should not be cropped on the vertical axis. Where needed, the pattern may be cropped on the horizontal axis at the top and bottom of the 21. Always make sure that the 21 reads correctly and is not flipped or rotated.
 - The Wordmark pattern can also be used as a complementary element, The letters should not be clipped as a general rule. If there are special cases that involve cropping the pattern, only crop the letters on the horizonal axis. The letters on the vertical axis should always stay intact.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.century21.pt/d1c12afc-f770-4536-8882-0aa2b0c3b731/LCM8776-HDR.jpg?width=1024&amp;height=768&amp;quality=100" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny park scene with a thatched umbrella, manicured greenery, a pool, and trees under a clear blue sky.
+- Keywords: bright, natural, hard, high angle photo, centered composition, rule of third, textured, gradient, bright colors, analogous colors, autumnal colors, landscape, botanical, architectural, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://images.century21.pt/d9c80174-e831-4751-a11e-f882d8e2efbd/IMG3051.JPEG?width=1024&amp;height=768&amp;quality=100" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern kitchenette with white cabinetry, wooden countertop, and open shelving, viewed through vertical slats with a trash bin and appliances visible.
+- Keywords: bright, soft, light on subject, corner shot, framed image, audience perspective, solid, textured, wood, monotone, two tone, pastel colors, interior, architectural, still-life, photorealism, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/3mblvi7gubtq/5YuVscXheCLlLhO0s3eelt/5d2398e2a027e85a4dbcf1890b55bca7/Screenshot_2024-08-14_at_10.23.00.png?w=568&amp;h=327&amp;q=80&amp;fm=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a suit holds keys and a pen over a clipboard with a calculator, suggesting a real estate or financial transaction.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, point of view shot, solid, blurred, dark, monotone, two tone, bright colors, staged, still-life, product, photorealism, graphic design, typography, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.century21.com.tr/assets/images/ip-3.jpg?v=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern interior space with Century 21 sign, large windows overlooking ocean, and minimalist furniture.
+- Keywords: natural, bright, soft, centered composition, corner shot, audience perspective, textured, transparent, bright colors, aquatic colors, monotone, interior, architectural, staged, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://static2.century21.com.au/190/listing/630060/630060_6502787original.1920x0.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, minimalist bedroom with a single bed, white walls, wooden floor, and vertical blinds, featuring soft natural lighting.
+- Keywords: natural, bright, soft, corner shot, centered composition, audience perspective, solid, light, wood, monotone, two tone, pastel colors, interior, architectural, staged, photorealism, incomplete art, vintage, fully focused subject, wide angle shot, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://blog.century21mexico.com/wp-content/uploads/2024/01/apartment-architecture-balcony-139111.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brick house with blue windows and flower-adorned balconies, captured in natural daylight with a centered architectural composition.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, high angle photo, textured, solid, light, bright colors, complementary colors, analogous colors, architectural, still-life, botanical, photorealism, vintage, illustration, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://static2.century21.com.au/1406/listing/610877/610877_6406744original.1920x0.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An empty garage with exposed brick walls, wooden beams, and two sofas, one open garage door revealing a street outside.
+- Keywords: natural, bright, light on subject, corner shot, high angle photo, rule of third, textured, brick, wood, analogous colors, autumnal colors, two tone, interior, architectural, amateur, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://images-listings.century21.com/WA_PRMLS/29/01/55/_P/290155_P00.jpg?format=webp&amp;quality=70&amp;width=600" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A two-story apartment building with blue and gray siding, a central staircase, and a grassy lawn under a clear blue sky.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, solid, textured, light, two tone, analogous colors, pastel colors, architectural, amateur, landscape, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://images-listings.century21.com/NSMLS/70/41/35/6/_P/7041356_P02.jpg?format=webp&amp;quality=70&amp;width=900" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day view of a single-story brick house with a green lawn, trees, and a wooden fence in the foreground.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, gradient, bright colors, analogous colors, pastel colors, architectural, landscape, still-life, photorealism, vintage, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://images.century21.pt/img-7508_89bb6228-bb96-4e21-867c-26a36635bc0e.JPG?width=1024&amp;height=768&amp;quality=100" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of a rural property with a house, trees, and dry grass under a clear blue sky.
+- Keywords: bright, natural, light on subject, high angle photo, rule of third, centered composition, textured, gradient, bright colors, analogous colors, autumnal colors, landscape, architectural, amateur, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

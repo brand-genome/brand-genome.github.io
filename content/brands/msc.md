@@ -255,3 +255,88 @@ visual_term_image_urls: {}
 - The MSC Cruises logo has only one colour. This colour cannot be changed for any reason.
 - PANTONE: 282C (coated paper) or 282U (uncoated paper) LAB: L = 12; A = 1; B = -28 WEB: #000033
 - Pay attention to the difference between the positive and negative versions: the structure of the compass rose is different.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.msc.org/images/default-source/msc-english/content-banner/content-hero-images-1920px-x-1080px/msc550_1309_msc-136-loblaw-companies-limited-msc-1920.tmb-labelhome.jpg?Status=Master&amp;Culture=en&amp;sfvrsn=49c8d64d_4" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of supermarket shelves displaying canned seafood with MSC sustainable seafood labels prominently featured.
+- Keywords: bright, light on subject, natural, low angle photo, corner shot, audience perspective, blurred, textured, solid, bright colors, analogous colors, aquatic colors, product, still-life, candid, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.msc.org/images/default-source/na-library/jackie-blog1e968fce5e7e4b259cdc6370cc9d5dba.tmb-thumb300.jpg?Culture=en-US&amp;sfvrsn=54a05115_4" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a can of premium cat food with tuna, labeled MSC, in a store aisle with blurred background.
+- Keywords: natural, light on subject, soft, point of view shot, centered composition, audience perspective, blurred, textured, bright, bright colors, analogous colors, aquatic colors, product, still-life, candid, typography, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.msc.org/images/default-source/na-library/imagefull-infographics-and-youvideo---912x513/lobster-tails4a252c16b78c4b84b9a795d6fc1fa511.tmb-thumb300.jpg?Culture=en-US&amp;sfvrsn=307c1270_4" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up overhead shot of fresh lobster tails arranged in a blue container, showcasing their textured shells and white meat.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, textured, dark, bright colors, analogous colors, aquatic colors, still-life, product, amateur, photorealism, incomplete art, asymmetry, close up shot, fully focused subject, multiple focal points, high saturation, high contrast
+
+#### Image 4
+
+<img src="https://www.msc.org/images/default-source/default-album/shahzadi-devje_high-res-head-shot-sd_cropped.tmb-labelhome.jpg?Culture=en-US&amp;sfvrsn=ee98521e_2" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair and glasses in a bright, softly lit indoor setting with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, portrait, candid, interior, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.msc.org/images/default-source/na-library/misc-sizes/protein.tmb-medresize.png?Status=Master&amp;Culture=en-US&amp;sfvrsn=a114e40a_1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line graph from Google Trends showing interest over time in the United States over the past five years, with a blue line on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.msc.org/images/default-source/msc-english/content-banner/content-hero-images-1920px-x-1080px/msc19299_fishing-mackerel-2414-large-vessel-1920.jpg?Status=Master&amp;sfvrsn=f4c6d711_6" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a fishing boat at sea with a crane and yellow net, under a clear blue sky.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, dark, aquatic colors, analogous colors, two tone, landscape, action, candid, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.msc.org/images/default-source/na-library/misc-sizes/website-1366x768-2.png?sfvrsn=d388d9d1_1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Fishermen in orange gear handle large black fishing nets under a clear blue sky on a boat.
+- Keywords: bright, natural, light on subject, low angle photo, framed image, altered perspective, solid, textured, bright colors, complementary colors, two tone, action, candid, group, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, vanishing point
+
+#### Image 8
+
+<img src="https://www.msc.org/images/default-source/msc-english/cookbook-24/halibut-and-colourful-zoodles---step-2.jpg?Status=Master&amp;sfvrsn=a365050f_1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White creamy liquid being poured into a saucepan with golden-brown sauce against a bright blue background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, light, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, incomplete art, wave pattern, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.msc.org/images/default-source/na-library/misc-sizes/6.tmb-medresize.png?Status=Master&amp;Culture=en-US&amp;sfvrsn=4c4e963c_1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand reaches for canned beans among various food items arranged on a bright, clean surface, suggesting meal prep or grocery organization.
+- Keywords: bright, natural, light on subject, high angle photo, point of view shot, centered composition, solid, light, transparent, bright colors, analogous colors, complementary colors, still-life, product, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, close up shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.msc.org/images/default-source/na-library/misc-sizes/book-preview-small.tmb-labelhome.png?Status=Master&amp;Culture=en-US&amp;sfvrsn=44db1c6c_1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid of sixteen books with ocean and marine themes, displayed on various textured backgrounds, featuring vibrant covers and prominent titles.
+- Keywords: natural, bright, light on subject, bird eye view, centered composition, vertical composition, wood, textured, solid, bright colors, aquatic colors, pastel colors, still-life, product, amateur, text heavy, illustration, graphic design, fully focused subject, close up shot, multiple focal points, high saturation, symmetric, negative space
+

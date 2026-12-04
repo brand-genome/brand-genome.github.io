@@ -75,6 +75,75 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://bookstore.cnc.bc.ca/images/Slide3Full.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man browses books in a store aisle, with shelves of books in focus in the foreground and blurred background.
+- Keywords: moderate, soft, light on subject, point of view shot, rule of third, corner shot, blurred, textured, pattern, monotone, pastel colors, analogous colors, candid, still-life, interior, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low contrast, negative space
+
+#### Image 2
+
+<img src="http://bookstore.cnc.bc.ca/images/Slide4full.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men working at a table with laptops and papers in a modern, well-lit classroom or office setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, solid, light, bright colors, analogous colors, two tone, candid, portrait, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="http://bookstore.cnc.bc.ca/images/Slide1Full.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman tries on a green uniform in front of a mirror, viewed from behind another person adjusting the garment.
+- Keywords: bright, natural, light on subject, point of view shot, framed image, centered composition, blurred, background as frame, bright colors, two tone, analogous colors, portrait, candid, fashion, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="http://bookstore.cnc.bc.ca/images/Slide7Full.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five people sit in a circular seating area with birch wood walls, engaged in discussion around a central table with laptops.
+- Keywords: bright, soft, light on subject, centered composition, framed image, audience perspective, textured, wood, pattern, monotone, analogous colors, pastel colors, interior, group, candid, photorealism, graphic design, fully focused subject, multiple focal points, mid shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="http://bookstore.cnc.bc.ca/images/Slide2Full.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a turtleneck examines pens in a store, with blurred background and focused foreground.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, pattern, bright colors, analogous colors, two tone, candid, portrait, product, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="http://bookstore.cnc.bc.ca/images/HeroFullSize-5.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman reads a red book at a table in a modern indoor space, with blurred figures in the background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, dark, bright colors, analogous colors, two tone, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 7
+
+<img src="http://bookstore.cnc.bc.ca/images/Slide5Full.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue hoodie smiles while reading papers, with posters on the wall behind her and a laptop in the foreground.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, solid, blurred, light, bright colors, analogous colors, complementary colors, candid, portrait, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="http://bookstore.cnc.bc.ca/images/Slide6Full.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, clear day view of a modern building with large red 'CNC' letters in the foreground and a concrete archway entrance.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, solid, textured, bright colors, two tone, complementary colors, architectural, still-life, amateur, typography, photorealism, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

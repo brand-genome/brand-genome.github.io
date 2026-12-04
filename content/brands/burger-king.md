@@ -214,6 +214,91 @@ visual_term_image_urls: {}
 - [https://www.burgerking.pe](https://www.burgerking.pe)
 - [https://burgerkingve.com](https://burgerkingve.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_mx/ed6024fc80cba55c8a6a81e7561cfdd1d6ecddb9-1000x500.png?w=1077&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image of a Snackbox with fries and onion rings, dips, and bold text on a red and beige background.
+- Keywords: bright, studio, light on subject, high angle photo, centered composition, corner shot, solid, textured, light, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, artificial shadow
+
+#### Image 2
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_gb/a9c0a19bfed31127b638c9e2f5b6365b74067fe7-870x570.png?w=750&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stack of golden fried chicken nuggets with a Smoky BBQ dipping sauce packet on a white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, transparent, bright colors, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, high contrast
+
+#### Image 3
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_pt/58d47951371571209a5170f92e972736068d176c-1333x1333.png?w=750&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Burger King meal featuring a double cheeseburger, fries, and a glass of Coca-Cola, presented against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 4
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_za/3d7f5a3deec403638eae921d62b279e570394e41-1200x1200.png?w=750&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a loaded chicken burger with fries and a Pepsi, presented against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, low angle photo, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, artificial shadow, cut-out
+
+#### Image 5
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_za/04aa23d72b3b91edaede07f27452bc5bb79e0dce-1080x1080.png?w=750&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two cheeseburgers, fries, and Pepsi drinks arranged neatly on a white background for a product shot.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, cut-out
+
+#### Image 6
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_pt/419ef002f65e2e0d407196043e58a34bc17c4db2-1333x1333.png?w=750&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Burger King fries, crispy chicken nuggets, and a glass of Coca-Cola Zero Açúcar arranged on a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_pt/894b2a26ee910d12d43f4ae495185688de234bf2-1333x1333.png?w=750&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pile of loaded fries with cheese, bacon, and ranch sauce, presented on a white background with a bold orange text label.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, corner shot, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 8
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_pt/31eacea3996e4d9646620d073b85bd47ac74d686-1333x1333.png?w=750&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of Burger King fries, chicken nuggets, and a glass of Coca-Cola Zero Açúcar on a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 9
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_gb/b6af4a45b0e28ec9db86de3c05356d3a954a8095-870x570.png?w=750&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Frozen Fanta strawberry cup with a frosted top, centered against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, two tone, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+
+#### Image 10
+
+<img src="https://cdn.sanity.io/images/czqk28jt/prod_bk_pt/f77d78a9e5b34e4032c00ddccabc60e3e405e995-1333x1333.png?w=750&amp;q=40&amp;fit=max&amp;auto=format" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Burger King Cowboy meal featuring a loaded burger, fries, and Fanta, presented with bold text and vibrant colors.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

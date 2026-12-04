@@ -172,3 +172,88 @@ visual_term_image_urls: {}
 - 0©000 @ACTVETuae actvet.gov.ae
 - @ACTVETuae I actvet.gov.ae
 - For further inquiries, please contact: social.media@actvet.gov.ae +971 2 613 2128
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.actvet.gov.ae/en/EducationSystem/PublishingImages/TVET_Sturcture_en.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured infographic illustrating the TVET system in Abu Dhabi, showing regulatory, educational, and training components.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, gradient, light, monotone, two tone, pastel colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.actvet.gov.ae/en/PublishingImages/H.E%20Mubark.jpg?RenditionID=8?RenditionID=18" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in traditional white attire and headwear, set against a neutral background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, textured, light, monotone, two tone, bright colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.actvet.gov.ae/_catalogs/masterpage/Actvet/common/img/edu-system-overview.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic illustrating the UAE's technical and vocational education pathway from secondary to higher education levels.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, grayscale, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.actvet.gov.ae/en/Media/PublishingImages/Pages/MediaAccreditation/Media_Resources.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A camera screen displays a man in traditional attire speaking at an event, with blurred warm lights in the background.
+- Keywords: soft, colored, light on subject, point of view shot, framed image, centered composition, blurred, solid, light, monotone, sunset colors, analogous colors, live stage, candid, portrait, photorealism, text heavy, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.actvet.gov.ae/en/Media/PublishingImages/E-Library/_w/ACTVET_OSH_Policy_2025_Ara_jpg.jpg?RenditionID=16?RenditionID=16" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy graphic design with Arabic typography on a light background, featuring numbered points and a header.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, monotone, two tone, bright colors, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.actvet.gov.ae/en/AboutUs/PublishingImages/Lists/SeniorManagersLD/AllItems/1%20(2).jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman wearing a black hijab, centered against a plain light background with soft studio lighting.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, grayscale, portrait, staged, beauty, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.actvet.gov.ae/en/PublishingImages/img2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a red dart above a yellow and black target, with a laptop and documents in the blurred background.
+- Keywords: soft, natural, light on subject, point of view shot, centered composition, high angle photo, blurred, solid, dark, bright colors, complementary colors, two tone, staged, still-life, product, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.actvet.gov.ae/en/Initiatives/PublishingImages/ESNC2025_Skills%20List_Web-01.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured list of senior and junior skills in a professional, text-heavy graphic design layout with a dark blue gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, gradient, solid, dark, two tone, monotone, aquatic colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.actvet.gov.ae/en/Media/NewsAndPressReleases/PublishingImages/Newsletters/ACTVET%20Newsletter%20Q3_Jul-Sep2025.jpg?RenditionID=19?RenditionID=16" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue graphic design cover for ACTVET INSIGHT magazine with bilingual text and a structured layout.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, framed image, solid, gradient, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.actvet.gov.ae/en/Initiatives/PublishingImages/Skills_Challenge_banner.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for the ACTVET Skills Challenge featuring images of students in technical training with event details and logos.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, blurred, transparent, two tone, analogous colors, bright colors, staged, portrait, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+

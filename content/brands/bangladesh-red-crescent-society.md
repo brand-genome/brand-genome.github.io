@@ -282,3 +282,48 @@ visual_term_image_urls: {}
 - DIGITAL MEDIUM Website
 - DIGITAL MEDIUM Social Media Platforms
 - DIGITAL MEDIUM Wallpapers
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://bdrcs.org/wp-content/uploads/2021/01/Who-we-are-534x400.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A volunteer in red uniform and PPE hands a bottle to an elderly woman in a wheelchair on a street.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, textured, blurred, solid, bright colors, complementary colors, analogous colors, street, candid, portrait, photorealism, incomplete art, graphic design, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://bdrcs.org/wp-content/uploads/2021/01/getinvolve-image-2-1-768x359.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red-jacketed aid workers in rain gear interact with a family at a wooden doorway in a rural setting.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, centered composition, textured, wood, dark, bright colors, two tone, analogous colors, candid, street, group, photorealism, text heavy, graphic design, mid shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://bdrcs.org/wp-content/uploads/2021/01/getinvolve-image-3-768x359.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A humanitarian aid worker distributes red buckets at a relief distribution center in Cox's Bazar, Bangladesh.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, wood, blurred, bright colors, complementary colors, two tone, candid, street, amateur, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://bdrcs.org/wp-content/uploads/2021/01/volunteer-1.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three hands in red and white, layered within a red circular frame, symbolizing unity or protection.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, transparent, two tone, bright colors, complementary colors, abstract, graphic design, still-life, illustration, symmetric, fully focused subject, isolated focal point, close up shot, artificial shadow, high contrast
+
+#### Image 5
+
+<img src="https://bdrcs.org/wp-content/uploads/2021/01/people-reached.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red silhouettes of five people standing in a row inside a red circular frame on a light background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, bright colors, group, abstract, staged, graphic design, illustration, silhouette, fully focused subject, isolated focal point, multiple focal points, symmetric, cut-out
+

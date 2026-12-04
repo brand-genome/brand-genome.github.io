@@ -215,3 +215,88 @@ visual_term_image_urls: {}
 - Don't place the brand mark on an image
 - To ensure the brand mark always appears clearly and prominently on all communications, there needs to be a clearance area that surrounds it. No text or visual element should encroach upon this area. It is calculated by measuring the height of the 'P' in the word mark. This then becomes a minimum measurement surrounding the brand mark and descriptor.
 - Note that this is a minimum area, the clearance area should be increased wherever possible.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/promo/public/images/53.22%20our%20support%20FI_01.png?itok=868CcQmy" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant abstract design with diagonal stripes in purple, orange, pink, and teal colors.
+- Keywords: bright, colored, light on subject, corner shot, vertical composition, centered composition, solid, pattern, bright colors, complementary colors, analogous colors, abstract, graphic design, still-life, illustration, asymmetry, fully focused subject, isolated focal point, multiple focal points, high saturation, negative space
+
+#### Image 2
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/promo/public/images/children-awaiting-food-in-a-canteen.jpg?itok=TczVlWYX" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children in a school cafeteria receiving lunch from a staff member dressed as a superhero, with colorful food and bright surroundings.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, solid, textured, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/promo/public/images/4.149_FEATURE.png?itok=0JENwf-H" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful geometric background with bold white text reading 'Improvement and assurance framework for local government'.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, pattern, gradient, bright colors, complementary colors, pastel colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/promo/public/images/Data_FI.png?itok=TNX83ImV" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration of a magnifying glass over a bar chart, set against a geometric blue and gray background.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, pattern, gradient, solid, analogous colors, aquatic colors, pastel colors, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, close up shot, artificial shadow, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/n/public/images/sexual%20helath%20services.jpg?itok=dQBTIYYH" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five people standing side by side, shown from the waist down, against a white brick wall.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, audience perspective, textured, solid, light, analogous colors, monotone, two tone, group, candid, portrait, photorealism, incomplete art, graphic design, fully focused subject, mid shot, multiple focal points, low saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/promo/public/images/54.15%20Devo%20assets_additional_Local_Gov_Reorg_1.png?itok=LN97hPev" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with white text 'Local government reorganisation' on a purple gradient background.
+- Keywords: bright, soft, colored, centered composition, vertical composition, altered perspective, gradient, solid, dark, monotone, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/promo/public/images/Copy%20of%2011.252%20Procurement%20Hub_FI_01.png?itok=3GQDqyu7" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant geometric background with bold diagonal color blocks and white text reading 'Procurement events'.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, gradient, pattern, bright colors, sunset colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/page_banner/public/images/90.3_CHoSS_Hub_assets_Web_banner.png?itok=ptxH9rpD" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful cartoon illustration of a row of houses with trees on a green lawn under a blue sky.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, audience perspective, solid, gradient, bright colors, pastel colors, analogous colors, architectural, landscape, still-life, illustration, cartoon, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/promo/public/images/Nick-Brigid-Alice-Rosie-web.jpg?itok=zvjQyv8P" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people, including a woman holding a baby, pose outdoors with a red sign supporting parental leave for councillors.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www2.local.gov.uk/sites/default/files/styles/page_banner/public/images/53.22-Our-support-web-banner.png?itok=LZm-cCOl" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, geometric pattern of overlapping chevrons in bright, complementary colors arranged in a symmetrical, abstract design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, pattern, solid, bright colors, complementary colors, analogous colors, abstract, graphic design, still-life, illustration, wave pattern, fully focused subject, multiple focal points, isolated focal point, symmetric, high saturation, high contrast
+

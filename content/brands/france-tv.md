@@ -87,6 +87,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://medias.france.tv/-M0kjyWxvN050h4f5p5XTYVGExg/970x0/filters:quality(85):format(webp)/g/g/k/phpsu3kgg.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized portrait of Brigitte Macron with overlaid text and digital effects, set against a dark, fragmented background.
+- Keywords: dark, colored, light on subject, centered composition, framed image, altered perspective, blurred, transparent, monotone, galaxy colors, portrait, abstract, staged, graphic design, text heavy, typography, close up shot, partly focused subject, shallow depth of field, high contrast, pixelated image, asymmetry
+
+#### Image 2
+
+<img src="https://medias.france.tv/DgCyNnCiF99CoiTRvngVQKt_3g0/970x0/filters:quality(85):format(webp)/1/4/5/2a252800ddf34f189e12b503347ac541.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A double-exposure image of a man and woman over a cityscape with ethereal jellyfish, blending urban and surreal elements.
+- Keywords: dark, vignette, colored, centered composition, altered perspective, rule of third, gradient, blurred, transparent, monotone, aquatic colors, complementary colors, abstract, portrait, architectural, graphic design, illustration, partly focused subject, multiple focal points, shallow depth of field, silhouette, asymmetry
+
+#### Image 3
+
+<img src="https://medias.france.tv/oYui_UGECxaiQ05Y5SVGSQelrQY/650x0/filters:quality(85):format(webp)/r/i/p/phpjilpir.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a gray t-shirt stands against a blue geometric background with bold text 'HORS JEU' overlaid on her shirt.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, audience perspective, pattern, gradient, solid, pastel colors, two tone, monotone, portrait, staged, fashion, typography, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://medias.france.tv/wEi5rwCn-KEiwEd6NdKPatm9PRE/650x0/filters:quality(85):format(webp)/m/g/j/phpeo6jgm.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle panoramic view of Nice with overlaid text and graphic elements, indicating the end of Olympic Games plans.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, gradient, blurred, textured, bright colors, complementary colors, analogous colors, landscape, architectural, street, graphic design, typography, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://static.francetelevisions.fr/styles/scale_1580/public/2026-03/CLIPSERIMANIA_2026_16x9_VF_RS_FTV_0.jpg?itok=ycmsiAKt" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A textured green abstract background with white French text 'Créer La plus belle des libertés' centered in the frame.
+- Keywords: soft, moderate, colored, centered composition, vertical composition, panorama view, textured, gradient, dark, analogous colors, aquatic colors, monotone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://static.francetelevisions.fr/styles/crop_12_5/public/2026-01/CES2026.jpg?itok=gCAI00Hm" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior of Las Vegas Convention Center West Hall during CES, featuring large glass facade, signage, and parked taxis.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, altered perspective, transparent, pattern, textured, bright colors, complementary colors, two tone, architectural, street, candid, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 7
+
+<img src="https://static.francetelevisions.fr/styles/scale_535/public/2026-06/francofolies-2026-page-de-liste.jpg?itok=ortvPH4o" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic poster for Francofolies 2023 in La Rochelle, featuring a circular design with artist names in orange and light blue gradient background.
+- Keywords: bright, soft, colored, centered composition, vertical composition, framed image, gradient, solid, light, two tone, pastel colors, sunset colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://static.francetelevisions.fr/styles/scale_728/public/2026-05/K-Beauty.jpg?itok=XfChbu_e" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women closely examine a display at an indoor event, with others in the background under colored lighting.
+- Keywords: colored, light on subject, moderate, point of view shot, audience perspective, rule of third, blurred, wood, textured, analogous colors, bright colors, autumnal colors, candid, group, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://medias.france.tv/aQtsvUhvez1IiC7u1BIDUgYOKog/650x0/filters:quality(85):format(webp)/i/f/1/phpkq81fi.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red-toned historical group image with overlaid French text about American Prohibition and French opportunity, set against a textured map background.
+- Keywords: colored, light on subject, hard, centered composition, vertical composition, altered perspective, textured, solid, gradient, monotone, two tone, high contrast, historical, group, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, silhouette, cut-out
+
+#### Image 10
+
+<img src="https://medias.france.tv/40T0EeYb-w_6pv86s2Wt7GeBBfY/650x0/filters:quality(85):format(webp)/7/6/c/f6546e2686f343e293fe73db8e354c67.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in an orange swimsuit takes a selfie in a colorful, art-filled room with a large painted mural behind her.
+- Keywords: soft, colored, light on subject, centered composition, point of view shot, audience perspective, pattern, textured, bright, pastel colors, bright colors, complementary colors, selfie, portrait, staged, illustration, graphic design, incomplete art, fully focused subject, mid shot, isolated focal point, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -354,3 +354,88 @@ visual_term_image_urls: {}
 - A consistent typographic style is an important component in building and reinforcing the Granite brand. The effective use of specific fonts plays a key role in the look and feel of Granite’s visual communications.
 - For everyday business use, Arial was selected as the secondary typeface for its readability and versatility. Within the Arial family, the preferred fonts are Arial Regular, Arial Bold, and Arial Narrow.
 - The primary typeface for marketing and other visual communication pieces is Frutiger. Within the Frutiger family, the preferred fonts are: Frutiger Light, Frutiger Roman, Frutiger Bold
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://graniteexpoonline.com/wp-content/uploads/2024/05/Local-Quartz-Countertop-Artisans-Virginia-768x537.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A luxurious marble bathroom with large windows, a glass shower, and a bathtub, showcasing natural light and elegant design.
+- Keywords: bright, natural, soft, centered composition, vertical composition, corner shot, textured, solid, light, monotone, pastel colors, analogous colors, interior, architectural, staged, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://graniteexpoonline.com/wp-content/uploads/2024/05/Popular-Granite-Edge-Options-For-Kitchens-768x512.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spacious, modern open-concept kitchen and living area with large windows, a central island, and a fireplace, illuminated by natural and recessed lighting.
+- Keywords: bright, natural, soft, corner shot, audience perspective, centered composition, solid, textured, light, monotone, analogous colors, two tone, interior, architectural, staged, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://graniteexpoonline.com/wp-content/uploads/2024/07/The-Formation-of-Granite-768x512.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a stone tile sample over a display of material swatches on a wooden table, viewed from above.
+- Keywords: natural, soft, light on subject, bird eye view, point of view shot, high angle photo, wood, textured, solid, monotone, analogous colors, neutral colors, product, interior, still-life, photorealism, staged, graphic design, close up shot, fully focused subject, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.graniteconstruction.com/sites/default/files/styles/card/public/2025-12/Rewarding%20Work_720x480.jpg?itok=quYIAkCw" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three construction workers in safety gear smile at the camera on a worksite with blurred background activity.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, staged, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.graniteconstruction.com/sites/default/files/styles/page_header/public/2025-03/ak%20photo%203.PNG?itok=nwEaRleF" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a bridge under construction spanning a deep canyon with rugged terrain and construction equipment visible.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, solid, dark, two tone, analogous colors, bright colors, landscape, architectural, action, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, long exposure, vanishing point, high contrast
+
+#### Image 6
+
+<img src="https://graniteexpoonline.com/wp-content/uploads/2024/05/Personalized-Granite-Edge-Finishes-In-Virginia-768x427.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Large stone slabs displayed in a warehouse with industrial ceiling and concrete floor, illuminated by overhead lights.
+- Keywords: moderate, light on subject, light glare, centered composition, rule of third, audience perspective, solid, textured, dark, monotone, grayscale, two tone, architectural, interior, product, photorealism, wave pattern, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.graniteconstruction.com/sites/default/files/styles/page_header/public/2024-09/Layne%20header_1440x520.jpg?itok=-zIuZ-j2" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in safety gear adjusts equipment with gauges against a blue gradient background.
+- Keywords: bright, light on subject, studio, centered composition, point of view shot, audience perspective, gradient, solid, bright colors, complementary colors, analogous colors, staged, portrait, product, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 8
+
+<img src="https://www.graniteconstruction.com/sites/default/files/styles/page_header/public/2024-01/Contact%20Us_1440x520.jpg?itok=lKaWep6x" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person typing on a black keyboard on a wooden desk with a Granite mug and notebook nearby.
+- Keywords: natural, soft, light on subject, high angle photo, corner shot, point of view shot, wood, textured, solid, monotone, two tone, analogous colors, still-life, candid, product, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, close up shot, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.graniteconstruction.com/sites/default/files/styles/page_header/public/2026-04/Website%20image%20banner_1440x520.jpg?itok=q4OjtJXA" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a coastal highway with construction, flanked by greenery, homes, and the ocean under bright daylight.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, bright colors, analogous colors, aquatic colors, landscape, architectural, street, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast
+
+#### Image 10
+
+<img src="https://www.graniteconstruction.com/sites/default/files/styles/card/public/2024-06/PFAS.jpg?itok=M72ON-Td" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial piping system with green pipes, red valves, and a control panel with gauges and switches.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, high angle photo, solid, textured, dark, monotone, two tone, bright colors, industrial, still-life, product, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, neutral density filter
+

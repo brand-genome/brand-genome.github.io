@@ -305,6 +305,91 @@ visual_term_image_urls: {}
 - ONE COLOR (REVERSED OUT PMS COLOR THAT PROVIDES HIGH CONTRAST)
 - Don't alter the streetcar icon.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://kcstreetcar.org/wp-content/uploads/2015/11/River-Market-Rail-Rally-E-Invite1-e1437075665883-198x300.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant blue poster advertising the River Market Rail Rally with event details, artwork unveiling, and streetcar promotion.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, high angle photo, solid, pattern, monotone, bright colors, aquatic colors, graphic design, typography, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://kcstreetcar.org/wp-content/uploads/2026/05/Screenshot-2026-05-22-at-10.23.34-AM-1536x798.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bar chart showing daily ridership for April 2026, totaling 380,609, with labeled bars and a clean, data-focused design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://kcstreetcar.org/wp-content/uploads/2026/05/RM-300x132.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized transit map showing two routes with stations labeled, using blue and red lines on a clean white background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, two tone, complementary colors, monotone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://kcstreetcar.org/wp-content/uploads/2020/06/Artintheloop_Banner_updated-0-1-1024x461.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant illustration of diverse people in motion near a train, with bold colors, patterns, and dynamic composition.
+- Keywords: bright, colored, light on subject, altered perspective, centered composition, point of view shot, pattern, gradient, textured, bright colors, complementary colors, two tone, abstract, street, group, illustration, graphic design, cartoon, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, pixelated image
+
+#### Image 5
+
+<img src="https://kcstreetcar.org/wp-content/themes/kcsc/images/streetcar.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side-view illustration of a RideKC Streetcar with a white and gray design, displaying 'Union Station' on its digital sign.
+- Keywords: bright, studio, light on subject, centered composition, panorama view, horizontal composition, transparent, solid, light, monotone, grayscale, two tone, product, architectural, staged, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, cut-out, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://kcstreetcar.org/wp-content/uploads/2015/11/IMG_5967-e1447259566892-300x110.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A construction worker in safety gear stands in an industrial setting, talking on a phone near a tool cabinet and electrical panels.
+- Keywords: moderate, light on subject, natural, rule of third, centered composition, audience perspective, textured, solid, dark, analogous colors, two tone, bright colors, candid, interior, architectural, photorealism, text heavy, vintage, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://kcstreetcar.org/wp-content/uploads/2015/11/Press-Release-3-Charts_4.1.2015-e1427916753232-700x400-300x171.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three pie charts showing KC Streetcar construction progress in utilities, track, and Singleton Yard as of April 1, 2015.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, bright colors, two tone, complementary colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://kcstreetcar.org/wp-content/uploads/2024/02/2024_Riverfront_Extension_Map-1-300x171.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial map of KC Streetcar Riverfront Extension with labeled routes, stops, and surrounding infrastructure near the Missouri River.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, transparent, solid, bright colors, complementary colors, analogous colors, architectural, landscape, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 9
+
+<img src="https://kcstreetcar.org/wp-content/uploads/2016/04/Downtown-TDD-Map-236x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Boundary map of the Kansas City Downtown Streetcar TDD showing streets, highways, and the designated transit district area.
+- Keywords: bright, moderate, natural, bird eye view, centered composition, vertical composition, solid, transparent, grayscale, monotone, two tone, architectural, historical, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://kcstreetcar.org/wp-content/uploads/2015/11/DSCN3788-e1431615909345-300x225.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Construction site on a city street with wooden forms, barriers, and skyscrapers in the background under bright daylight.
+- Keywords: bright, natural, hard, rule of third, centered composition, high angle photo, textured, wood, bright colors, analogous colors, two tone, street, architectural, amateur, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

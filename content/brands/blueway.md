@@ -187,3 +187,88 @@ visual_term_image_urls: {}
 ##### Naming Conventions
 
 - The identifying Blueway route name is an important part of the logo. The name should be in Amsi Pro and the route should always be in Myraid Pro (italic) and should run over two lines.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.gov.ie/static/images/35307941-b073-4ea4-9bca-a634a356f.2e16d0ba.fill-2560x840.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green background with bold text 'REDUCE YOUR USE' and a circular gauge replacing the 'O' in 'YOUR'.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, light, pastel colors, analogous colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, negative space, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/544fd2dc-bfd6-4a40-bba8-b4e60c8c537c/header-dingle-marina-county-kerry.jpg?w=1880&amp;h=540&amp;q=66&amp;fit=crop&amp;dpr=1.2&amp;fm=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a harbor with numerous boats docked, colorful buildings along the shore, and rolling hills under a cloudy sky.
+- Keywords: natural, moderate, soft, panorama view, centered composition, audience perspective, textured, blurred, gradient, bright colors, aquatic colors, analogous colors, landscape, architectural, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 3
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/2e2229a1-a90e-4239-9254-ef78f6dc016f/view-of-galtee-mountains.jpg?w=1332&amp;q=66&amp;h=750&amp;fit=crop&amp;fm=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic landscape view from a high vantage point, showcasing lush green trees in the foreground and distant rolling hills under a clear sky.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, blurred, textured, gradient, analogous colors, autumnal colors, bright colors, landscape, sky, botanical, photorealism, illustration, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://assets.gov.ie/static/images/e7a5a8e2ee9b-26bf5061-818f-471f-a125-b262f5d3d5.2e16d0ba.fill-720x480.png.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing fluffy white plants on the left and a coastal stone lighthouse on the right under a blue sky, with 'Heritage Ireland 2030' text.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, vertical composition, blurred, textured, bright colors, aquatic colors, analogous colors, landscape, architectural, botanical, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/08a15c87-0728-47b5-8df5-d4b8edf15eae/Suir%20BlueWay%2C%20Co%20Tipperary_Web%20Size%20%281%29.jpg?w=1880&amp;h=540&amp;q=66&amp;fit=crop&amp;dpr=1.2&amp;fm=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two cyclists on a riverbank watch kayakers in the background, with bright colors and natural lighting.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, framed image, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, action, landscape, photorealism, incomplete art, illustration, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/6b3c3d39-fd52-4484-9799-f1aa0a9f4e3d/header-roz-purcell.jpg?w=674&amp;q=66&amp;h=364&amp;fit=crop&amp;fm=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a floral dress poses by rocky shores with a calm blue sea and hilly landscape in the background.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, textured, blurred, bright colors, aquatic colors, complementary colors, portrait, candid, landscape, photorealism, incomplete art, wave pattern, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://assets.gov.ie/static/images/c1988a545a78-c7f1492a-4e0d-4937-92b6-2a0d89a065.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of clear glass funnels with blue text, arranged vertically, illuminated by bright natural light with a blurred background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, blurred, transparent, light, monotone, aquatic colors, pastel colors, product, still-life, staged, typography, text heavy, photorealism, shallow depth of field, partly focused subject, bokeh effect, high saturation, symmetric, negative space
+
+#### Image 8
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/cb9a11e7-a10e-4bcc-aca9-6662841cb1b2/glenveagh-national-park-co-donegal.jpg?w=674&amp;q=66&amp;h=364&amp;fit=crop&amp;fm=jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three hikers walk along a path near a lake surrounded by rugged mountains under a bright blue sky with scattered clouds.
+- Keywords: natural, bright, light on subject, rule of third, panorama view, audience perspective, textured, blurred, bright colors, analogous colors, autumnal colors, landscape, candid, group, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, negative space
+
+#### Image 9
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/67493545-c47a-4913-b0c2-0ebbf748c92d/bantry-bay-harbour-co-cork.jpg?w=1332&amp;q=66&amp;h=750&amp;fit=crop&amp;fm=webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunset over a harbor with fishing nets in the foreground and boats and buildings in the background.
+- Keywords: natural, light glare, bright, low angle photo, rule of third, centered composition, textured, gradient, blurred, sunset colors, analogous colors, warm tones, landscape, still-life, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, silhouette, high contrast, negative space
+
+#### Image 10
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/ed94d37d-73fd-475d-a95f-ad069c194216/cushendale-woollen-mills-showroom.jpg?w=674&amp;q=66&amp;h=364&amp;fit=crop&amp;fm=jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit interior of a store showcasing folded and hanging towels on wooden shelves and racks.
+- Keywords: natural, soft, light on subject, corner shot, centered composition, audience perspective, textured, wood, solid, pastel colors, analogous colors, bright colors, interior, product, still-life, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, high contrast
+

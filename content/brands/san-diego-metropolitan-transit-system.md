@@ -189,6 +189,75 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sdmts.com/sites/default/files/attachments/downtownmap_2025.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful transit map of Downtown San Diego showing light rail lines, bus routes, and key landmarks with clear directional indicators.
+- Keywords: bright, light on subject, colored, bird eye view, centered composition, vertical composition, solid, gradient, transparent, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.sdmts.com/sites/default/files/styles/banner_hero/public/banner-image/2026-04/stormwater-webbanner-2026.jpg?h=d79cac84&amp;itok=H_pLt6a7" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dynamic blue water surface with overlaid text promoting clean transit and stormwater protection in San Diego.
+- Keywords: dark, natural, colored, bird eye view, centered composition, panorama view, textured, gradient, aquatic colors, analogous colors, two tone, landscape, underwater, abstract, typography, text heavy, wave pattern, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.sdmts.com/sites/default/files/styles/mts_express/public/hot-feature.jpg?itok=QBYu_AI-" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three transit workers in uniform pose smiling in front of a red bus on a sunny day.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, textured, bright colors, analogous colors, two tone, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://www.sdmts.com/sites/default/files/styles/banner_hero/public/banner-image/2021-11/headerimages.jpg?h=efb740eb&amp;itok=AR1McQif" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a busy transit station with red and white MTS buses and trolleys, palm trees, and a hillside in the background.
+- Keywords: bright, natural, hard, panorama view, high angle photo, bird eye view, textured, solid, bright colors, complementary colors, two tone, street, architectural, landscape, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.sdmts.com/sites/default/files/styles/homepage_news_thumbnail/public/transit_store_interior.jpg?itok=yL406XDF" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern transit information center with red and white design, featuring people at service counters and a large map display.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, vertical composition, transparent, textured, two tone, bright colors, complementary colors, architectural, interior, staged, graphic design, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.sdmts.com/sites/default/files/styles/banner_hero/public/banner-image/2024-07/zoo-215_header.jpg?h=d79cac84&amp;itok=4zkw82p9" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and white articulated bus labeled '215 DOWNTOWN' passes by the San Diego Zoo entrance on a sunny day.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, street, landscape, botanical, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://pix.pub/t.png?&amp;t=1781543440788&amp;l=tvscientific-pix-o-11d9c8a9-480b-4377-af5e-c3d3cbd0aa29&amp;u3=https://www.sdmts.com/about/history" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.sdmts.com/sites/default/files/styles/tiny_thumbnail/public/517fc1cb8535ef72e8b30121b2b3721e.png?itok=kYkdpovc" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized checkered flag on a pole, depicted in black and white with a transparent background, resembling a digital illustration.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, transparent, solid, light, grayscale, two tone, monotone, still-life, product, abstract, graphic design, illustration, cartoon, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

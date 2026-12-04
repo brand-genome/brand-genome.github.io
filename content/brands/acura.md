@@ -270,6 +270,91 @@ visual_term_image_urls: {}
 - Digital Minimum: 200 px
 - Standard 300x250 Animated Banner:
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.acura.ca/-/media/Images/Warranty/extended-warranty/Acura-extended-warranty_landscapecard_d_GetOutandDrive.png?h=344&amp;iar=0&amp;w=612&amp;rev=50dfa3c311714df2831ad83a1bd16b4f&amp;hash=88E56787FC5CE381BDFC0203A032EC26" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue Acura SUV drives along a lakeside road with blurred motion, showcasing dynamic action and scenic background.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, centered composition, blurred, textured, bright colors, analogous colors, aquatic colors, action, product, staged, photorealism, illustration, motion blur, fully focused subject, isolated focal point, motion capture, high contrast, high saturation
+
+#### Image 2
+
+<img src="https://www.acura.ca/-/media/Images/Legal/legal_people_hovercard_D_Grouplookingatpaperwork.jpg?h=300&amp;iar=0&amp;w=400&amp;rev=ef9390dbc9124178ac66c70c78f21bf7&amp;hash=D518E77A9334455E1BD1650C0D7620A4" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals discuss documents at a table in a modern living room setting.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, textured, wood, pastel colors, analogous colors, bright colors, candid, group, interior, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.acura.ca/-/media/Brands/Acura/Recalls/desktop/Acura---Portrait-Card---612x344.png?h=344&amp;iar=0&amp;w=612&amp;rev=d8c80b775a6247e99cb6100d0c7a4ea0&amp;hash=24CA063540939B14684A6C2D440F9CB1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mechanic inspects a vehicle's undercarriage while holding a clipboard in a workshop setting.
+- Keywords: moderate, light on subject, soft, point of view shot, low angle photo, rule of third, textured, solid, dark, monotone, two tone, candid, staged, portrait, photorealism, text heavy, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.acura.ca/-/media/Brands/Acura/Models/RDX/2026/01-Overview/02-Performance/MY26_RDX_612x344_Desktop_OverviewPerformance2colLandscapeCard.png?h=689&amp;iar=0&amp;w=1224&amp;rev=8b4879ea8dc34356a5d7aa17a9fe96e5&amp;hash=74B11FDCC5AC44B59EBF6C6589643FD2" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red SUV in sport mode, illuminated by orange light, on a dark, motion-blurred track with dynamic mode options displayed.
+- Keywords: colored, dark, light on subject, low angle photo, rule of third, altered perspective, blurred, pattern, sunset colors, analogous colors, two tone, product, action, staged, graphic design, typography, illustration, motion blur, radial blur, isolated focal point, motion capture, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://images.honda.ca:443/accessories/A/2026/75569_thumbnail.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio product shot of electrical and automotive accessories including a coiled cable, brass fitting, and a battery charger with clamps.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, rule of third, solid, transparent, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.acura.ca/-/media/Images/PartsandService/Parts/gps_shop_for_tires_landscapeCard3.jpg?h=344&amp;iar=0&amp;w=612&amp;rev=-1&amp;hash=5B7B5FA6D8A4531BAC5A4E39AEB634BA" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up studio shot of a white Acura vehicle's side profile, showcasing wheels and side skirts with branding text below.
+- Keywords: studio, bright, light on subject, low angle photo, corner shot, centered composition, solid, transparent, two tone, monotone, bright colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.acura.ca/-/media/Brands/Acura/Models/ADX/2025/3-Trims/02-A-SPEC/BAP/SSM/01_MY25_ADX_ASPEC_SSM_3250x2400_Desktop_BAPColourSelector_FrontLeft.png?h=2400&amp;iar=0&amp;w=3250&amp;rev=c8709b43acf84e59ac27246ab1372ebc&amp;hash=E9F08B6D206D634C0B8AB58FA2C1A0EB" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver Acura SUV is shown in a studio setting with a clean white background, highlighting its sleek design and modern features.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, negative space
+
+#### Image 8
+
+<img src="https://www.acura.ca/-/media/Images/ExperienceAcura/Innovation/innovation_experience_portraitcard_D_brandwideengine.jpg?h=225&amp;iar=0&amp;w=400&amp;rev=d3af47e544304b998e0e1b525694f6d7&amp;hash=D91AF5D6EEBB83FD9CB9CC8505EF1A74" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up view of a car engine with visible components, wiring, and labels including 'V6' and 'Honda'.
+- Keywords: dark, moderate, light on subject, high angle photo, centered composition, close up shot, textured, blurred, monotone, two tone, still-life, product, staged, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.acura.ca/-/media/Images/Warranty/standard-warranty/Acura-standard-warranty_landscapecard_d_AcuraPlusRoadsideAssistance.png?h=344&amp;iar=0&amp;w=612&amp;rev=351e745e39cd4038904c919ae688b1ea&amp;hash=7B2A41B5219BF47165716F0FF4D2DE21" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver SUV drives along a coastal road with blurred green hills and blue water in the background, captured from a high angle.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, rule of third, blurred, textured, analogous colors, bright colors, aquatic colors, action, product, staged, photorealism, graphic design, motion blur, fully focused subject, isolated focal point, motion capture, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.acura.ca/-/media/Images/Warranty/appearance-protection/Acura-appearance-and-protection_landscapecard_d_apperanceprotection.jpg?h=344&amp;iar=0&amp;w=612&amp;rev=eac3e6058f0c41579dacaa032c428965&amp;hash=CFBC2657A6B6237AC6A0C344B1F984C3" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a luxury SUV with brown leather seats and a panoramic sunroof overlooking a forest.
+- Keywords: natural, bright, soft, point of view shot, centered composition, audience perspective, transparent, blurred, two tone, analogous colors, bright colors, interior, product, staged, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

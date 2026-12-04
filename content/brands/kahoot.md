@@ -196,3 +196,88 @@ visual_term_image_urls: {}
 - DON’T thoughtlessly place illustrations.
 - They should serve a distinct purpose, especially alongside text.
 - DON’T use neutral colors as a base. Illustrations should be colorful, based off our official brand colors.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://kahoot.com/files/2025/06/2506_AI-in-Bronze_all-plans_hero-devices.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing Kahoot! One Max with multiple devices displaying game interfaces, participant lists, and AI tools.
+- Keywords: colored, bright, light on subject, centered composition, point of view shot, audience perspective, gradient, blurred, dark, bright colors, complementary colors, analogous colors, product, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://kahoot.com/files/2025/03/GTM-Web-landingpage-Hero-visual-600x416.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tablet and smartphone display a Kahoot! trivia game with cartoon avatars and a Batman film ordering question.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, point of view shot, solid, gradient, light, bright colors, pastel colors, complementary colors, product, staged, still-life, graphic design, cartoon, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://trust.kahoot.com/files/2026/02/Trust-Center-Seals-300x189.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three certification logos for data privacy and information security displayed on a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, pastel colors, analogous colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://kahoot.com/files/2025/04/feature02-JP-300x205.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop and smartphone display a colorful coding interface with Hello Kitty, set against a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, pastel colors, complementary colors, product, staged, still-life, graphic design, cartoon, text heavy, fully focused subject, isolated focal point, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://trust.kahoot.com/files/2026/03/Data-Safety-Rules-for-Kids-300x165.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, illustrated graphic for Kahoot! Data Safety Rules for Kids, set against a soft, blurred sky and cloud background.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, high angle photo, blurred, gradient, light, bright colors, pastel colors, aquatic colors, illustration, graphic design, still-life, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://kahoot.com/files/2025/07/The-Hills-Grammar-3-1-300x169.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two children in green uniforms sit at a white table using laptops, viewed from behind in a colorful classroom setting.
+- Keywords: bright, soft, light on subject, point of view shot, high angle photo, centered composition, textured, blurred, pattern, bright colors, analogous colors, complementary colors, candid, interior, amateur, photorealism, graphic design, illustration, mid shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://kahoot.com/files/2025/05/Ashley-Hatch-2-324x422.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow bee shirt smiles in a classroom with educational materials and whiteboard in the background.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, vertical composition, textured, pattern, bright colors, analogous colors, two tone, selfie, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://kahoot.com/files/2025/04/2504_Kahoot-one_Evergreen-300x109.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing Kahoot! on multiple devices with colorful cartoon avatars and interactive quiz features.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, point of view shot, gradient, blurred, bright colors, pastel colors, complementary colors, product, staged, graphic design, illustration, cartoon, multiple focal points, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://kahoot.com/files/2025/04/image-26-300x171.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands in front of a classroom screen displaying a video call interface, smiling and gesturing with his hand.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, solid, textured, light, bright colors, analogous colors, two tone, candid, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://kahoot.com/files/2025/04/feature02-KR-300x205.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop and smartphone display a colorful cartoon app interface with Hello Kitty, set against a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, pastel colors, complementary colors, product, staged, still-life, graphic design, cartoon, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+

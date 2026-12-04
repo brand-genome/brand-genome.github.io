@@ -309,3 +309,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.nysapphire.com/wp-content/uploads/2025/04/07191136/AriaBanks-4-204x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster featuring adult superstar Aria Banks in blue lingerie, set against a vibrant gradient background with event details.
+- Keywords: studio, bright, light on subject, vertical composition, centered composition, framed image, gradient, blurred, bright colors, complementary colors, sunset colors, portrait, fashion, beauty, graphic design, text heavy, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, high saturation, asymmetry
+
+#### Image 2
+
+<img src="https://sapphirepattaya.com/wp-content/uploads/2023/07/355508085_659204456251840_7047643504671805157_n.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in revealing outfits pose together in a vibrant, neon-lit club setting with overlaid text and branding.
+- Keywords: colored, light on subject, bright, centered composition, vertical composition, audience perspective, blurred, dark, gradient, bright colors, complementary colors, analogous colors, portrait, fashion, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://sapphirepattaya.com/wp-content/uploads/2023/01/323443498_705618447637047_1021541356483980561_n-768x758.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women pose with a money-filled basket at a club event, smiling for the camera in a vibrant, colorful setting.
+- Keywords: colored, light on subject, soft, centered composition, audience perspective, vertical composition, blurred, dark, textured, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://sapphirepattaya.com/wp-content/uploads/2022/09/305767480_8961425917204439_3511984460351934221_n-768x744.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in white 'PENTHOUSE' crop tops pose in front of a neon 'Las Vegas' sign at a modeling night event.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, blurred, dark, textured, bright colors, complementary colors, sunset colors, group, fashion, portrait, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://cdn.nysapphire.com/wp-content/uploads/2025/03/20180537/image-13-e1742494289324-300x191.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for 'Last Night Out' at Sapphire, featuring blurred partygoers and bold text over a dark, colorful background.
+- Keywords: colored, dark, light on subject, centered composition, audience perspective, framed image, blurred, gradient, bright colors, two tone, candid, group, staged, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, silhouette, cut-out
+
+#### Image 6
+
+<img src="https://cdn.nysapphire.com/wp-content/uploads/2024/08/12125628/CindyStarfall39-204x300.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster featuring adult superstar Cindy Starfall in black lingerie and gloves, set against a vibrant gradient background with event details.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, gradient, pattern, bright colors, complementary colors, sunset colors, portrait, fashion, beauty, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, high saturation, symmetric
+
+#### Image 7
+
+<img src="https://cdn.nysapphire.com/wp-content/uploads/2024/07/05180258/Welcome-to-The-Classic-Boys-Night-Out-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit interior of Primal Cut Steakhouse with dark wood paneling, leather booths, and modern lighting fixtures.
+- Keywords: dark, soft, light on subject, audience perspective, centered composition, vertical composition, textured, wood, monotone, two tone, interior, architectural, staged, photorealism, text heavy, typography, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://sapphirepattaya.com/wp-content/uploads/2023/11/396720561_740134074825544_959367353212576304_n-768x1342.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white top and black skirt poses confidently in a vibrant, neon-lit club setting with colorful background lights.
+- Keywords: colored, light on subject, soft, low angle photo, vertical composition, centered composition, blurred, pattern, textured, bright colors, complementary colors, analogous colors, fashion, portrait, beauty, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.nysapphire.com/wp-content/uploads/2024/04/29192026/Frame-27-6-300x184.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a person's buttocks with a tattoo, wearing black underwear, under dramatic lighting with bold text overlay promoting 'Twerk Friday'.
+- Keywords: hard, light on subject, colored, low angle photo, centered composition, close up shot, solid, dark, blurred, bright colors, sunset colors, analogous colors, fashion, staged, beauty, typography, graphic design, text heavy, fully focused subject, isolated focal point, high contrast, artificial shadow, high saturation
+
+#### Image 10
+
+<img src="https://sapphirepattaya.com/wp-content/uploads/2023/07/359833393_676613991177553_2491023191000469094_n-768x1183.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in pink mesh outfits dancing on stage under colorful lights in a nightclub setting.
+- Keywords: colored, light on subject, bright, low angle photo, centered composition, vertical composition, blurred, gradient, dark, bright colors, complementary colors, analogous colors, live stage, action, fashion, photorealism, staged, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+

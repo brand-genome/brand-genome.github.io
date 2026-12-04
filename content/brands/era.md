@@ -143,3 +143,88 @@ visual_term_image_urls: {}
 ##### Brand Partnerships
 
 - En sa qualité de partenaire officiel de la Coupe de Ligue, ERA Immobilier bénéficie de la possibilité d'utiliser le logotype officiel ci-dessous sur ses supports de communication durant toute la durée du partenariat.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images-listings.era.com/KY_LBAR/26/01/20/09/_P/26012009_P01.jpg?format=webp&amp;quality=70&amp;width=900" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day view of a single-story house with a stone chimney, asphalt driveway, and lush green lawn under a blue sky.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, solid, bright colors, analogous colors, two tone, architectural, landscape, amateur, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://images-listings.era.com/GDAR/21/29/39/80/_P/21293980_P00.jpg?format=webp&amp;quality=70&amp;width=600" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-maintained suburban home with a lush green lawn, stone pathway, and mature trees under a bright blue sky.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, solid, bright colors, analogous colors, complementary colors, architectural, landscape, staged, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://images-listings.era.com/NC_TRIAD/12/22/89/5/_P/1222895_P01.jpg?format=webp&amp;quality=70&amp;width=900" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny day view of a grassy field bordered by dense green trees, with a curved paved path on the left.
+- Keywords: bright, natural, light on subject, rule of third, high angle photo, centered composition, textured, blurred, dark, bright colors, analogous colors, landscape, botanical, amateur, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://images-listings.era.com/IN_SIRA/20/26/08/98/5/_P/202608985_P00.jpg?format=webp&amp;quality=70&amp;width=1200" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dense green treeline borders a paved road under bright natural light, with a utility pole on the left.
+- Keywords: natural, bright, light on subject, centered composition, eye level, audience perspective, textured, dark, analogous colors, bright colors, monotone, landscape, botanical, amateur, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.eraimmobilier.com/assets/imgs/themes/bordeaux.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a historic stone bridge with ornate lampposts, people walking, and a cathedral spire in the background under a clear blue sky.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, gradient, textured, bright colors, analogous colors, two tone, architectural, landscape, street, photorealism, vintage, historical, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 6
+
+<img src="https://erareal.com/files/2023/09/communities-collage-home-page-rev-300x300.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of coastal scenes including beaches, boats, a bicycle, jets, and aerial views of a waterfront town.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, point of view shot, blurred, textured, bright colors, aquatic colors, complementary colors, landscape, candid, action, photorealism, incomplete art, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://images-listings.era.com/NY_GENRIS/S1/68/74/54/_P/S1687454_P01.jpg?format=webp&amp;quality=70&amp;width=900" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-maintained two-story suburban home with a manicured lawn, colorful flowers, and a clear blue sky background.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, textured, solid, bright colors, analogous colors, two tone, architectural, staged, landscape, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://images-listings.era.com/LI/10/07/17/4/_P/1007174_P00.jpg?format=webp&amp;quality=70&amp;width=600" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, well-maintained suburban home with white siding, green lawn, and white fence under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, rule of third, solid, textured, bright colors, analogous colors, two tone, architectural, landscape, amateur, photorealism, vintage, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://images-listings.era.com/KY_LBAR/26/01/28/23/_P/26012823_P00.jpg?format=webp&amp;quality=70&amp;width=1200" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white two-story house with a porch under a partly cloudy sky, surrounded by green grass and neighboring homes.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, altered perspective, textured, gradient, monotone, two tone, bright colors, architectural, amateur, landscape, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 10
+
+<img src="https://images-listings.era.com/NY_GENRIS/S1/67/31/67/_P/S1673167_P00.jpg?format=webp&amp;quality=70&amp;width=600" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow two-story house with a red door, white garage, and green lawn, surrounded by bare trees on a clear day.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, pastel colors, analogous colors, bright colors, architectural, staged, landscape, photorealism, vintage, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+

@@ -166,3 +166,88 @@ visual_term_image_urls: {}
 ##### Co Branding
 
 - When partnering with another organisation, our Healthy I reland logo appears equal in scale and value to the third party logo. Both logos should sit on the same centre line, and where they are similar in proportion should both appear at the same height. Some third party brandmarks may be of extreme proportions, that is, very wide or very high. In these cases, please use your judgement to ensure the brandmarks follow a ratio that clearly communicates our desired relationship.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.gov.ie/static/images/31f000df73ab-ee0757c0-7a2c-446b-a268-a32d17e44e.2e16d0ba.fill-720x480.png.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern conference room with wooden flooring, black leather chairs, and recessed lighting, viewed from the center of the table.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, textured, wood, solid, monotone, analogous colors, two tone, architectural, interior, staged, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space
+
+#### Image 2
+
+<img src="https://assets.gov.ie/static/images/4f73aca03441-0def73f8-e215-4915-9ba8-7784463458.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman preparing food in a bright kitchen with a green banner reading 'EATING WELL' at the bottom.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, light, textured, bright colors, analogous colors, pastel colors, candid, still-life, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://assets.gov.ie/static/images/d598873967b5-bb813c0d-1907-4e23-a72a-21bb948f63.2e16d0ba.fill-720x480.png.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional meeting with hands clasped, documents on table, and participants in business attire, captured from a first-person perspective.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, centered composition, blurred, light, solid, pastel colors, analogous colors, bright colors, candid, staged, group, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://assets.gov.ie/static/images/90f39ec3692c-6a1b65504064-55251802817_b9d0cf903.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal outdoor ceremony with military personnel and dignitaries standing in a garden setting with greenery and flowers.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, bright colors, analogous colors, autumnal colors, group, staged, historical, photorealism, vintage, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://assets.gov.ie/static/images/000554b09603-5138a54c-f583-4895-a1a6-3078e60b88.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow and white school bus with 'bus scoile' and 'Bus Éireann' text, captured in natural daylight with a low-angle perspective.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, corner shot, blurred, solid, bright colors, two tone, analogous colors, product, amateur, still-life, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://assets.gov.ie/static/images/0baf4b246ae0-6918718c-1714-420f-a4af-539b78d0fe.2e16d0ba.fill-720x480.png.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-organized wooden bookshelf filled with colorful books arranged in neat rows, showcasing a variety of spines and bindings.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, wood, textured, solid, analogous colors, bright colors, two tone, interior, still-life, architectural, photorealism, text heavy, vintage, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://assets.gov.ie/static/images/8550459bcc1c-34b0d6878e23-Min_Heydon3.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a man in a dark suit and green tie against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, two tone, analogous colors, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://assets.gov.ie/static/images/f6c5377aa8de-Web_team_-_Jumpbox_72.2e16d0ba.fill-720x480.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an apron checks plants in a garden with a tablet, with a text overlay about employee contributions to MyFutureFund.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, corner shot, blurred, textured, wood, bright colors, analogous colors, complementary colors, botanical, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://assets.gov.ie/static/images/bf0f4857d060-769bd750-c024-4805-889a-cade9acbe1.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young girl in a blue dress raises her arms, captured in a warm, natural-lit indoor setting with a blurred wooden background.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, blurred, wood, textured, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://assets.gov.ie/static/images/ad6916fe61094a9ea45a8ee664fd5b13.2e16d0ba.fill-607x303.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a weathered sign for the Department of Health, featuring bilingual text in Irish and English, with a textured background and natural lighting.
+- Keywords: natural, soft, light on subject, corner shot, altered perspective, vertical composition, textured, solid, light, monotone, grayscale, two tone, architectural, still-life, interior, typography, text heavy, vintage, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+

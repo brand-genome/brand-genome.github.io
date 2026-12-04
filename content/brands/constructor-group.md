@@ -274,6 +274,91 @@ visual_term_image_urls: {}
 - constructor.org Constructing the future BMW 3
 - CONSTRUCTOR Constructingthefuture ---------_
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.constructor-gmh.com/globalassets/images/case-studies/dk/grafisk/grafisk-4.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a light blue shirt stands in a warehouse with shelves and boxes labeled in the background.
+- Keywords: moderate, light on subject, natural, centered composition, vertical composition, audience perspective, textured, wood, blurred, pastel colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.constructor-gmh.com/globalassets/images/case-studies/fi/iittalagroup/cs-standard-aisle-iitalla-finland-03.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit warehouse interior with tall metal shelving units filled with boxes and pallets on the floor.
+- Keywords: bright, moderate, light on subject, high angle photo, centered composition, rule of third, textured, solid, light, monotone, two tone, grayscale, architectural, interior, still-life, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.constructor-gmh.com/globalassets/images/case-studies/dk/kni/ls3-kni-4.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two metal shelving units in a warehouse, labeled 5 and 6, stocked with boxes and crates, under bright overhead lighting.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, textured, solid, light, monotone, two tone, bright colors, architectural, interior, product, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.constructor-gmh.com/globalassets/images/case-studies/dk/jorgen-hansen-biler/cs-jorgenhansen-denmark-03.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial warehouse interior with metal shelving units storing stacked tires and wooden pallets.
+- Keywords: natural, moderate, light on subject, corner shot, rule of third, high angle photo, textured, dark, solid, monotone, grayscale, two tone, interior, architectural, still-life, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.constructor-gmh.com/globalassets/images/products/accessories/palletracking/pallet-racking-load-and-assembly-sign.jpg?w=320&amp;h=320&amp;mode=crop" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A warehouse interior with safety signage in focus, surrounded by shelving and stored materials under bright lighting.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, textured, dark, blurred, bright colors, two tone, high contrast, architectural, interior, product, text heavy, typography, graphic design, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.constructor-gmh.com/globalassets/images/products/pallet-racking/crane/pp-craneracking-01.jpg?w=800&amp;h=400" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a warehouse with tall metal shelving units filled with boxes, illuminated by natural light from above.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, textured, dark, solid, monotone, two tone, analogous colors, architectural, interior, still-life, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast
+
+#### Image 7
+
+<img src="https://www.constructor-gmh.com/globalassets/images/case-studies/dk/kopenhagen-fur/kopenhagenfur_henrikb.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a plaid shirt stands in a warehouse aisle, surrounded by stacked cardboard boxes on metal shelves.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, audience perspective, textured, pattern, dark, monotone, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, incomplete art, fully focused subject, mid shot, multiple focal points, vanishing point, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://constructor.org/sites/default/files/styles/rss/public/2024-12/174.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in caps and gowns celebrate outdoors, tossing hats, with a university promotional graphic overlay on the left.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, corner shot, blurred, textured, two tone, bright colors, complementary colors, candid, group, action, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, motion capture, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.constructor-gmh.com/globalassets/images/products/shelving/miniload/pp-miniload-1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial warehouse interior with blue metal shelving units and yellow safety railings, viewed from an elevated walkway.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, vertical composition, solid, textured, light, two tone, bright colors, analogous colors, architectural, interior, still-life, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.constructor-gmh.com/globalassets/images/case-studies/fi/rtech/fi-cs-tornado-rtech-01.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a black shirt handles orange packages on a conveyor system in a modern industrial facility with a monitor nearby.
+- Keywords: bright, light on subject, soft, high angle photo, bird eye view, corner shot, solid, dark, textured, monotone, two tone, bright colors, candid, interior, action, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

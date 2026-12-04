@@ -218,6 +218,91 @@ visual_term_image_urls: {}
 - If usage is limited to text, the name “Ivy Tech Community College” is preferred. (The words “Ivy Tech” can be used if “Ivy Tech Community College” is not a viable option.) Any other designation must always be stacked beneath the “Ivy Tech Community College” name, and must never be larger than the “Ivy Tech Community College” name.
 - When choosing a color for the item, green, gray, black, and white are recommended. In all cases where the logo is used, it must be reproduced only in the color combinations shown on the approved logos. The logo should never be reproduced in colors other than green, gray, black, and white.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ivytech.edu/media/jwgbc2zb/image-2-2-24-at-2-17-pm.jpeg?width=1410&amp;height=800&amp;quality=90&amp;v=1dbfb31bc816ed0" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior of a modern building with white brick and dark metal siding, labeled 'School of Advanced Manufacturing, Engineering & Applied Sciences'.
+- Keywords: natural, moderate, soft, corner shot, low angle photo, rule of third, textured, solid, light, monotone, two tone, grayscale, architectural, still-life, interior, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.ivytech.edu/media/tvidupe5/screen-shot-2022-11-07-at-9-48-53-am.png?width=1410&amp;height=800&amp;quality=90&amp;v=1dbf674e5e39c60" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red floral shirt sits in an office setting, speaking directly to the camera with text overlay identifying her as a scientist.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, solid, bright colors, analogous colors, two tone, portrait, staged, interior, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://ivytech.com/public/filestorage/462.webp?t=1706784621" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in colorful costumes pose together in a warehouse-like setting, smiling for the camera.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, high angle photo, solid, textured, bright colors, complementary colors, analogous colors, group, staged, amateur, photorealism, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.ivytech.edu/media/2ogas3ze/screen-shot-2022-12-13-at-3-35-00-pm.png?width=1410&amp;height=800&amp;quality=90&amp;v=1dbf6753ec0f080" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green gradient background with a silhouette of a graduate and clipboard, overlaid with white text about scholarship essay tips.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, audience perspective, gradient, textured, monotone, two tone, analogous colors, graphic design, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, silhouette, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.ivytech.edu/media/zo4nfgqt/ivy-tech-kokomo-637346_web.jpg?width=1252&amp;height=798&amp;quality=90&amp;v=1dbfa794a8a5c50" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of men working on network cables in a server room, with one man in a gray shirt demonstrating the setup.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, solid, light, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, incomplete art, mid shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.ivytech.edu/media/e1idqcra/p1091659.jpg?width=1200&amp;height=799.8133022170362" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman in a black top works on a laptop at a kitchen counter, with a notebook and water bottle nearby, in a bright, modern home.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, light, monotone, analogous colors, pastel colors, portrait, candid, interior, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.ivytech.edu/media/prkolrto/screen-shot-2023-07-05-at-12-20-20-pm.png?width=425&amp;height=261&amp;rmode=max" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing potential savings for students starting at Ivy Tech and finishing at various universities, with text and color-coded bars.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, two tone, monotone, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.ivytech.edu/media/o1peftd0/itccb-graduation-2025-153-ceremony.jpg?rxy=0.5050125313283208,0.4678391886331785&amp;width=1252&amp;height=798&amp;quality=90&amp;v=1dcde5526e069a0" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduation ceremony at Ivy Tech Community College with graduates, faculty, and a large green screen backdrop.
+- Keywords: colored, light on subject, moderate, audience perspective, centered composition, high angle photo, solid, bright, monotone, bright colors, analogous colors, group, live stage, staged, typography, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://ivytech.com/public/filestorage/524.webp?t=1739951654" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in matching purple shirts pose under a branded arch in an urban outdoor setting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, pastel colors, analogous colors, group, candid, amateur, text heavy, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.ivytech.edu/media/00rb3304/video-still_the-importance-of-understanding-sap.png?width=1410&amp;height=800&amp;quality=90&amp;v=1dbf67570f67c50" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman studies a book at a desk in a library with overlaid text about SAP importance and a colorful graphic.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, bright colors, complementary colors, analogous colors, staged, portrait, interior, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

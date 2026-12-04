@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ocadu.ca/sites/default/files/styles/header_medium_desktop/public/2024-10/Picture4%20%281%29.jpg.webp?itok=ccQ8I1_g" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person sits on a bench in a dimly lit gallery, viewing large projections of silhouetted figures against a cloudy sky.
+- Keywords: dark, colored, light on subject, corner shot, audience perspective, centered composition, solid, gradient, monotone, aquatic colors, two tone, interior, abstract, architectural, silhouette, incomplete art, graphic design, multiple focal points, partly focused subject, wide angle shot, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.ocadu.ca/sites/default/files/styles/header_medium_desktop/public/2024-11/indigenous-graduates.jpg.webp?itok=PVH2Sdca" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduate in traditional attire shakes hands with faculty on stage during a ceremony, with audience seated in the background.
+- Keywords: colored, light on subject, moderate, audience perspective, centered composition, panorama view, wood, solid, textured, monotone, complementary colors, live stage, group, candid, photorealism, staged, fully focused subject, wide angle shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.ocadu.ca/sites/default/files/styles/1_5_1_large/public/2024-09/Creative%2BEntrepreneurship%2BResources.jpg.webp?itok=AkHf7vJk" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A whimsical illustration of tiny figures working on a pink toolbox with tools, set against a soft green and purple gradient background.
+- Keywords: bright, soft, light on subject, corner shot, altered perspective, centered composition, gradient, textured, transparent, bright colors, pastel colors, complementary colors, still-life, abstract, staged, illustration, cartoon, graphic design, fully focused subject, multiple focal points, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 4
+
+<img src="https://admissions.ocadu.ca/sites/default/files/video_thumbnails/K0qPbyDwLj0.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tattooed photographer takes a photo indoors, with OCAD University branding and alumni text overlay.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, corner shot, blurred, textured, wood, bright colors, two tone, analogous colors, portrait, candid, interior, graphic design, typography, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.ocadu.ca/sites/default/files/styles/header_medium_desktop/public/2024-10/gep-banner.jpg.webp?itok=WVEYR7Nx" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized portrait with purple and teal tones, overlaid with bold text 'GLOBAL EXPERIENCE PROJECT' in a graphic design style.
+- Keywords: colored, light on subject, soft, centered composition, altered perspective, vertical composition, solid, textured, two tone, complementary colors, aquatic colors, portrait, abstract, staged, typography, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.ocadu.ca/sites/default/files/styles/16_9_medium/public/2024-10/cead.jpg.webp?itok=UPVw5BAL" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid shot of a busy office reception area with people interacting, bright lighting, and colorful decor in the foreground.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, candid, interior, group, illustration, graphic design, incomplete art, wide angle shot, multiple focal points, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.ocadu.ca/sites/default/files/2024-10/Maria%20Thereza%20Alves%20%281%29.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a brown coat stands among lush green and purple foliage, framed by plants with a stone wall in the background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, textured, blurred, background as frame, autumnal colors, analogous colors, natural colors, portrait, botanical, candid, photorealism, vintage, illustration, fully focused subject, shallow depth of field, isolated focal point, asymmetry, natural lighting, high contrast
+
+#### Image 8
+
+<img src="https://admissions.ocadu.ca/sites/default/files/styles/image_card_xs_1x/public/2021-09/KaiaBush.jpg?h=5a3aedb9&amp;itok=TwITHRg_" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant abstract illustration of intertwined hands and flowing forms in bold pink and purple hues against a dark gradient background.
+- Keywords: colored, dark, light on subject, centered composition, vertical composition, altered perspective, gradient, textured, bright colors, complementary colors, two tone, abstract, still-life, staged, illustration, graphic design, cartoon, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, high saturation
+
+#### Image 9
+
+<img src="https://www.ocadu.ca/sites/default/files/2024-11/08-WorkshopsEventsandIndustryInfoSessions.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flat design illustration of a briefcase with documents and a pencil, set against a light blue circular background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, pastel colors, two tone, bright colors, still-life, product, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high saturation
+
+#### Image 10
+
+<img src="https://www.ocadu.ca/sites/default/files/styles/16_9_x_large_1280_x_720/public/2024-10/53236534041_daecd8e051_k.jpg.webp?itok=b2GhOvaM" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in green shirts pose together at a campus welcome event with colorful banners and digital screens in the background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, solid, transparent, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

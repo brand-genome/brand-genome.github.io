@@ -1259,6 +1259,91 @@ visual_term_image_urls: {}
 - In more complicated pieces that mention many products or trademarks (like brochures), we provide a comprehensive list at the end that includes both the copyright line and a list of all trademarks and service marks used in the piece.
 - ® Y, Z, Action Office, Aeron, Ambi, Avive, Caper, Celle, Co/Struc, Eames, Ethospace, Ergon 3, Equa 2, Herman Miller Options, Meridian, Mirra, My Studio, Pedastool, Resolve, V-Wall, and Vivo are among the registered trademarks of Herman Miller, Inc. ™ Intent, My Studio Environments, Stackable, Setu, Stackable Storage, and Vantage are among the trademarks of Herman Miller, Inc.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.hermanmiller.group/m/373ca5d90207af7f/W-HM_2574440_100517002_timbre_v1_2077_no_pillows.png?auto=format&amp;mediaId=2EF41F1C-9187-48D8-AFEEFD411E0B7736&amp;rect=.0002%2C.5993%2C.8986%2C.3372&amp;auto=format&amp;w=1000&amp;h=1000&amp;q=50" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern living room with a yellow chair, cream sofa, wooden dresser, and black coffee table on a striped rug.
+- Keywords: bright, natural, soft, rule of third, corner shot, audience perspective, solid, textured, light, bright colors, analogous colors, two tone, interior, product, staged, photorealism, vintage, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://images.hermanmiller.group/m/27b0f58739c3b887/W-HM_2197622_lispenard_prone_lute_v1_326.png?auto=format&amp;viewType=grid&amp;mediaId=A72114DB-B288-4830-90E15FA7D8663908&amp;rect=0%2C0%2C.9999%2C.9938&amp;auto=format&amp;w=400&amp;q=50" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern, well-lit living room with a beige sectional sofa, wooden furniture, and large glass windows overlooking a stone wall and greenery.
+- Keywords: natural, bright, soft, corner shot, centered composition, audience perspective, textured, transparent, wood, pastel colors, analogous colors, autumnal colors, interior, staged, architectural, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://destore.hermanmiller.com/cdn/shop/files/Herman_Miller_Aeron_Jasper_and_Nightfall-HPSBS.jpg?height=1050&amp;v=1780412580&amp;width=1250" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits on a dark blue office chair, smiling while holding a phone, next to an identical black chair against a plain white background.
+- Keywords: studio, bright, soft, centered composition, rule of third, audience perspective, solid, light, monotone, two tone, analogous colors, product, staged, portrait, photorealism, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://images.hermanmiller.group/m/2ff5236b72c55b0f/W-HM_519_100068566_white_V1_139.png?auto=format&amp;mediaId=5E897524-4718-475F-A3B56EE492C5F802&amp;rect=.3325%2C0%2C.6672%2C.9999&amp;auto=format&amp;w=1000&amp;q=40" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully staged outdoor dining scene on a wooden deck surrounded by lush greenery, featuring a white table set with food and wire chairs.
+- Keywords: natural, bright, soft, centered composition, audience perspective, rule of third, textured, blurred, wood, autumnal colors, bright colors, analogous colors, staged, interior, still-life, photorealism, vintage, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://images.hermanmiller.group/asset/e6a8ddef-861f-455e-b856-e45320b4089e/W/HMG_2609373_100755246_Coyl_Gaming_blk_mid_1_SHADOW.png?trim=auto&amp;trim-sd=2&amp;blend-mode=none&amp;blend=fafafa&amp;bg=transparent&amp;auto=format&amp;w=600&amp;q=72&amp;h=600&amp;pad=60&amp;fit=fill" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black standing desk with red accents and coiled cable, photographed against a clean white background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://images.hermanmiller.group/asset/a7f3fa01-3e76-40da-9f9c-7eceab23e54c/W/HM_MIR_22519.png?trim=auto&amp;trim-sd=1&amp;blend-mode=darken&amp;blend=fafafa&amp;bg=fafafa&amp;auto=format&amp;w=400&amp;h=400q=90" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern ergonomic office chair with a blue and red mesh back, white frame, and five-wheeled base, photographed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, two tone, product, staged, interior, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast
+
+#### Image 7
+
+<img src="https://images.hermanmiller.group/m/63c9961a0a6733b7/W-DWR_2197172_100503551_sesame_f.png?trim=auto&amp;trim-sd=2&amp;blend-mode=darken&amp;blend=fafafa&amp;bg=fafafa&amp;auto=format&amp;w=1200&amp;q=68&amp;h=1200&amp;pad=120&amp;fit=fill" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall, minimalist wooden shelving unit with multiple horizontal shelves, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, analogous colors, product, still-life, interior, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 8
+
+<img src="https://images.hermanmiller.group/m/34f00867c12f4b64/W-DWR_2517916_100180682_walnut_v4_031.png?auto=format&amp;mediaId=1C80B304-C05C-4B15-A3F24B007F044866&amp;rect=0%2C.0531%2C.9999%2C.8431&amp;auto=format&amp;w=400&amp;q=50" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern dining setup with wooden table and chairs, white pendant lights, and a scenic view through large windows.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, transparent, blurred, textured, analogous colors, two tone, monotone, interior, still-life, product, photorealism, staged, symmetric, fully focused subject, multiple focal points, wide angle shot, negative space, high contrast
+
+#### Image 9
+
+<img src="https://images.hermanmiller.group/m/1d8d97e04c16f5ad/W-HMG_Sayl_Detail_Black_Red_2160x2160.png?auto=format&amp;mediaId=6B2D54A4-79AB-468D-BD8382E2803909BB&amp;rect=.1122%2C0%2C.7999%2C.9999&amp;w=1000q=60" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black ergonomic office chair with mesh back and red adjustment lever, photographed from a low angle against a neutral gray background.
+- Keywords: studio, soft, light on subject, low angle photo, vertical composition, altered perspective, solid, light, gradient, monotone, two tone, grayscale, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://images.hermanmiller.group/m/6459dc1938e53f19/W-HM_712_104623_v1_001.png?auto=format&amp;mediaId=D4B1E99F-92AA-42B1-93DD8CB4007C9B25&amp;rect=0%2C0%2C.6457%2C.4946&amp;w=1000&amp;fit=clip&amp;q=60" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White ribbed pendant lamps hang in a softly lit interior space with wooden accents and blurred background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, high angle photo, blurred, wood, textured, monotone, two tone, pastel colors, product, interior, still-life, photorealism, wave pattern, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

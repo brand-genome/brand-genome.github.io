@@ -237,6 +237,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.volvotrucks.us/news-and-stories/press-releases/2018/april/volvo-trucks-celebrates-35-years-of-innovation-and-aerodynamic-truck-design-in-north-america/media_15ed7a190df2e4bf48fede7ec726c061a18f70242.jpeg?width=750&amp;format=jpeg&amp;optimize=medium" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized semi-truck with red wave patterns against a dark background, featuring dramatic lighting and abstract design elements.
+- Keywords: dark, colored, light on subject, centered composition, altered perspective, horizontal composition, solid, gradient, two tone, complementary colors, monotone, abstract, staged, product, graphic design, wave pattern, illustration, fully focused subject, motion blur, radial blur, high contrast, motion capture, asymmetry
+
+#### Image 2
+
+<img src="https://www.volvopenta.com/-/media/volvopenta/about-us/news-media/news/2026/connectivity-conexpo-hero.webp?mh=287&amp;mw=501&amp;v=gpZ8Pw&amp;c=1&amp;cw=501&amp;ch=282&amp;jq=80&amp;webp=1&amp;hash=6046D07923C3690BA1A74C56CEED69AE" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, corner-shot composition featuring industrial machinery, a worker, and construction scenes on a textured background.
+- Keywords: dark, moderate, light on subject, corner shot, altered perspective, framed image, textured, solid, grayscale, monotone, two tone, product, still-life, staged, graphic design, photorealism, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.volvopenta.com/-/media/volvopenta/marine/leisure-solutions/super-yacht/a-quiet-kind-of-power.webp?mh=173&amp;mw=298&amp;v=v7d-Pw&amp;c=1&amp;cw=298&amp;ch=168&amp;jq=80&amp;webp=1&amp;hash=E6DCB408094296BDCACA6732EF80C5A0" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dynamic ocean wave crashes beside a wooden deck, captured from a low-angle point of view under bright natural light.
+- Keywords: natural, bright, light on subject, point of view shot, low angle photo, corner shot, textured, blurred, dark, aquatic colors, two tone, bright colors, action, landscape, candid, wave pattern, photorealism, incomplete art, wide angle shot, multiple focal points, partly focused subject, motion capture, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.volvopenta.com/-/media/volvopenta/about-us/news-media/news/2023/hydrobingo.webp?mh=287&amp;mw=501&amp;v=-RV2Pw&amp;c=1&amp;cw=501&amp;ch=282&amp;jq=80&amp;webp=1&amp;hash=BE7DECE5EFD371BE70FBB50FAA88E00E" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and blue hydrogen-powered ferry named HYDROBINGO moves through water, creating waves, with a dark, blurred shoreline in the background.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, rule of third, textured, blurred, dark, two tone, aquatic colors, bright colors, action, landscape, amateur, photorealism, text heavy, wave pattern, fully focused subject, wide angle shot, multiple focal points, motion capture, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.volvopenta.com/-/media/volvopenta/pim/leisure/984_a2017_6724.webp?mh=333&amp;mw=249&amp;v=6ElqPw&amp;c=0&amp;cw=249&amp;ch=333&amp;webp=1&amp;hash=72653AC516FB70CF26E8825E85FF8927" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a green outboard motor and propeller, displayed against a clean white background with clear focus and minimal shadow.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, pastel colors, aquatic colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, cut-out, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.volvotrucks.com/content/dam/volvo-trucks/markets/global/trucks/volvo-vnx-series/volvo-trucks-VNX.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black semi-truck hauling a yellow Volvo mining dump truck on a gravel road in a quarry setting.
+- Keywords: natural, moderate, light on subject, rule of third, low angle photo, centered composition, textured, dark, blurred, two tone, analogous colors, monotone, action, product, staged, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.volvotrucks.us/news-and-stories/press-releases/2018/may/volvo-trucks-rolls-out-online-configurator/media_1587999262c257f43c57534fa4981c6462eb16acf.jpg?width=750&amp;format=jpg&amp;optimize=medium" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio-rendered Volvo VNL 760 truck in Forest Green, displayed on a customization webpage with options for bumper, fog lights, and side fairings.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, audience perspective, solid, light, transparent, monotone, analogous colors, pastel colors, product, staged, architectural, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.volvotrucks.us/news-and-stories/press-releases/2021/september/volvo-trucks-adds-electric-fleet-charging-startup/media_1a5d08c0b1beb86faa29fb677e1922de3925082d9.jpeg?width=750&amp;format=jpeg&amp;optimize=medium" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green electric semi-truck is charging at a dedicated station with yellow bollards and a sign reading 'RESERVED PARKING ELECTRIC VEHICLES ONLY'.
+- Keywords: bright, natural, light on subject, rule of third, low angle photo, centered composition, solid, textured, bright colors, complementary colors, analogous colors, product, staged, architectural, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.volvotrucks.us/news-and-stories/press-releases/2017/september/volvo-trucks-enhances-the-volvo-vhd-vocational-series-with-new-interiors/media_154a5dd32e3beffdb5e00c0b19bdfaf97b5e1c77d.jpg?width=750&amp;format=jpg&amp;optimize=medium" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man driving a truck on a wet road, viewed from inside the cab with a focus on the driver and dashboard.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, dark, grayscale, monotone, two tone, candid, action, amateur, photorealism, vintage, incomplete art, mid shot, partly focused subject, multiple focal points, vanishing point, low saturation, low contrast
+
+#### Image 10
+
+<img src="https://www.volvopenta.com/-/media/volvopenta/industrial/off-road/agriculture-2326x800.webp?mh=207&amp;mw=606&amp;v=-ehUPw&amp;c=1&amp;cw=368&amp;ch=207&amp;jq=80&amp;webp=1&amp;hash=5B2642B6FA687C1BACD2C76756234EF0" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red tractor exits a barn at dawn, with a person climbing aboard and another walking away, framed by soft morning light and trees.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, blurred, textured, dark, autumnal colors, analogous colors, two tone, candid, landscape, action, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, isolated focal point, silhouette, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

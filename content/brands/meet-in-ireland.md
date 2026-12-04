@@ -234,3 +234,88 @@ visual_term_image_urls: {}
 - When stacked the logos should be aligned to the right. The "D" in Meet in Ireland logo should align with the "d" in the Failte Ireland logo.
 - Horizontal Co-branding: The Meet in Ireland icon is used to measure the distance between the 2 logos.
 - Stacked Co-branding: Both logos should be right aligned. The Meet in Ireland icon is used to measure the distance between the 2 logos.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/c766c18e-a1e2-4ede-a8d5-d05f479e7b8d/event-partners.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant alleyway at night illuminated by colorful umbrellas suspended overhead, creating a whimsical and artistic urban scene.
+- Keywords: colored, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, dark, blurred, bright colors, complementary colors, galaxy colors, architectural, street, interior, photorealism, graphic design, vintage, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/e857b50c-0966-4bad-a8a4-04048b572219/Screenshot%202026-02-13%20144918.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic coastal landscape of Ireland with cliffs and ocean, overlaid with text promoting the World Finance Conference 2026 at University of Limerick.
+- Keywords: natural, moderate, soft, bird eye view, panorama view, centered composition, textured, blurred, aquatic colors, analogous colors, landscape, sky, architectural, typography, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/696b0a2d-d54e-4cdf-b97b-baecd2487bd3/867952ea-7c93-485b-88af-b128381d5a04_96500.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Nighttime cityscape with illuminated buildings reflected in calm water, showcasing urban architecture and colorful lighting.
+- Keywords: colored, moderate, light on subject, low angle photo, centered composition, horizontal composition, dark, blurred, gradient, analogous colors, sunset colors, two tone, architectural, landscape, still-life, photorealism, graphic design, text heavy, long exposure, motion blur, multiple focal points, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/653c924e-6e4c-4912-acf5-d3556e6aa206/de22d8bd-d89c-40eb-b67c-c6522793e0f8_96481.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of a landscaped terrace overlooking a lake and snow-capped mountains under a clear blue sky.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, framed image, blurred, gradient, textured, bright colors, aquatic colors, analogous colors, landscape, architectural, still-life, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/cfb0089c-f9fb-474f-b676-74cb3e808c9d/buswells-hotel.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Luxurious vintage-style living room with ornate furniture, fireplaces, and warm lighting, showcasing opulent interior design.
+- Keywords: soft, moderate, light on subject, centered composition, audience perspective, rule of third, textured, pattern, wood, autumnal colors, analogous colors, bright colors, interior, staged, architectural, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/7cb8d709-3afa-4eea-b88a-91b76bb4fd0a/Dublin-1-Hotel.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern hotel room with a neatly made bed, blue walls, wooden flooring, and luggage placed beside the bed.
+- Keywords: moderate, soft, light on subject, corner shot, centered composition, audience perspective, solid, textured, wood, analogous colors, two tone, aquatic colors, interior, staged, architectural, photorealism, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/a3640870-319d-484b-88d5-ada143874ec2/a-touch-of-ireland.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large dinosaur puppet is operated by performers in a red-lit courtyard at night, with onlookers watching the event.
+- Keywords: colored, light on subject, light glare, centered composition, audience perspective, low angle photo, textured, dark, solid, monotone, sunset colors, street, candid, live stage, photorealism, staged, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, motion capture
+
+#### Image 8
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/68672689-ebf4-42c5-9737-610eea459415/Barberstown%20Castle_0003_Layer%201.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a grand white estate with a stone tower, surrounded by lush green fields and trees under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, vanishing point
+
+#### Image 9
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/713442f8-4bee-410d-bf9e-52061bbd51d3/moloney-kelly-gala-dinner-at-christchurch-cathedral.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Elegantly set banquet tables in a grand cathedral with colored lighting and floral centerpieces.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, dark, complementary colors, two tone, pastel colors, interior, staged, architectural, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, vanishing point, high contrast
+
+#### Image 10
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ef047d08-1d58-0178-15c7-078db6e22a46/06d97f23-530a-4690-9a12-00ce1ed565ef/clayton-conference-hotel-burlington-road.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large event hall filled with guests, illuminated in blue light, with a stage and a camera in the foreground capturing the performance.
+- Keywords: colored, light on subject, bright, audience perspective, panorama view, centered composition, blurred, pattern, textured, monotone, aquatic colors, live stage, group, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, high saturation
+

@@ -529,6 +529,91 @@ visual_term_image_urls: {}
 - The required whitespace around the logo must be observed and maintained. No slogans, business units, product names, phrase or other element may encroach the reserved whitespace surrounding the logo.
 - Promotional items intended to build teamwork or promote employee community may use a second imprint on the item, such as a team name, accomplishment or initiative. In all instances, the clear space around the logo must be observed.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2026/02/Donate-Now-Edmonton-food-bank-V7-300x237.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people and a mascot holding food donations, promoting a food bank campaign with a call to donate.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, vertical composition, gradient, solid, bright colors, complementary colors, two tone, group, staged, portrait, graphic design, typography, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, cut-out
+
+#### Image 2
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2025/08/DC-Callout-Below-V2-270x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, blue-toned data center interior with server racks and overlaid text highlighting strategic locations for development.
+- Keywords: dark, colored, light on subject, centered composition, high angle photo, vertical composition, textured, pattern, monotone, aquatic colors, two tone, architectural, interior, staged, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2026/04/Edmonton-People-001-1-e1776779363140-1024x517.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight professionals posing with laptops in a modern office lounge, seated and standing around a curved sofa.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, textured, solid, dark, analogous colors, bright colors, two tone, group, portrait, staged, photorealism, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2025/02/2025-Capital-Power-Roadmap-2048x1015.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured infographic roadmap to a lower-carbon future with three stages: Reliable & Affordable, Lower Carbon, and Beyond, detailing growth and fleet strategies.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, analogous colors, two tone, bright colors, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2025/03/Capital-Power-La-Paloma-web-small-300x180.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An industrial facility with tall cylindrical towers under a clear blue sky, featuring paved pathways and surrounding structures.
+- Keywords: bright, natural, hard, low angle photo, centered composition, rule of third, solid, textured, monotone, analogous colors, bright colors, architectural, landscape, still-life, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 6
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2024/08/MSR-Image-300x156.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a metallic, geometrically structured object with a blurred blue background, showcasing industrial design and precision engineering.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, low angle photo, blurred, gradient, monotone, aquatic colors, two tone, product, still-life, architectural, photorealism, graphic design, symmetric, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2024/09/Captial-Power-Data-Centre-276x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic server room illuminated with blue and purple lights, reflecting on a glossy floor, creating a high-tech, immersive atmosphere.
+- Keywords: colored, light on subject, bright, centered composition, vertical composition, altered perspective, textured, dark, transparent, complementary colors, galaxy colors, aquatic colors, architectural, interior, abstract, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2026/04/20221013-Goreway-443-2-1024x683.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern industrial plant with tall chimneys stands behind a grassy field with autumn trees and a small pond under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, textured, solid, autumnal colors, bright colors, analogous colors, architectural, landscape, still-life, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2025/12/MCV-Drone-809x1024.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of an industrial power plant complex under a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, solid, bright colors, analogous colors, two tone, architectural, landscape, sky, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://www.capitalpower.com/wp-content/uploads/2023/07/Indigenous-Relations-bursaries-300x133.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in profile against a blurred blue sky, with soft natural lighting and a shallow depth of field.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, blurred, gradient, solid, monotone, analogous colors, aquatic colors, portrait, beauty, fashion, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

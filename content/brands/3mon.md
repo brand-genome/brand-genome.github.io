@@ -191,3 +191,88 @@ visual_term_image_urls: {}
 - ## Business Cards [Figure description: **Rescue Partner Logo Card** - The image is of a rectangular, horizontally oriented box or card with a dark gray or black background. Centered prominently on the surface is a logo consisting of the text '3MON' with a distinctive design: the number '3' is in bold orange color, the 'MON' part is in white with the letters 'M' and 'N' in a normal weight and the 'O' stylized as a circular shape. Below the '3MON' logo, there is smaller, uppercase text reading 'RESCUE PARTNER' in white. The design appears modern, clean, and minimalistic, emphasizing the brand or organization name. The surface is flat, with no visible textures or patterns, and the logo is crisp and clear, suggesting high print quality. The image is well-lit with a subtle shadow cast to the left and behind, indicating a light source from the right.]3MON RESCUE PARTNER
 - [Figure description: **Business Card Layout Design** - The image should feature a vibrant orange background with a smooth gradient that transitions from a darker orange on the left to a lighter shade on the right. In the upper left corner, the text 'Ing. Simona Kalinovská' should be prominently displayed in white, utilizing a modern, sans-serif font. Directly beneath, the title 'CEO' should be included in slightly smaller font size. In the bottom left corner, contact information should be presented in white text, including a phone number '+421 918 641 394' and an email address 'kalinovska@3mon.sk', both in a clean, legible font. To the right side of the image, a design element consisting of multiple white, curved, parallel lines that form a stylized, flowing pattern should be positioned, creating a dynamic visual flow from the middle toward the right edge. The overall composition should balance text and graphic elements, with the vibrant background enhancing clarity and visual appeal.]Ing. Simona Kalinovska CEO +421918641394 kalinovska@3mon.sk
 - ## Email Signature [Figure description: **Contact and Message Interface Design** - The image should contain a digital communication interface with two sections: on the left, a message composition window titled 'New Message' featuring fields for 'Recipient' and 'Subject', followed by a text area with placeholder text, and a 'Send' button at the bottom; on the right, a contact card for Ing. Simona Kalinovská displaying the company logo '3MON RESCUE PARTNERS' at the top, with the name and title, contact information including a phone number, email, and address, and icons for social media or additional contact options. The contact card has a clean, professional layout with the logo and contact details aligned, separated by subtle lines or spacing, on a light background. The overall design is modern, with clear typography, aligned elements, and iconography.]New Message - X Ing. Simona Kalinovska Recipients 3MON CEO Subject Contacts Address M: +421 918 641 394 lvanska cesta 2, Hello (Client), W: 3mon.sk 821 04 Bratislava, E: kalinovska@3mon.sk Slovakia Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse et massa facilisis tortor hendrerit tincidunt. Suspendisse ligula mi, placerat quis pellentesque eget, aliquam a mi. Nullam vestibulum felis at dui tristique fermentum. Donec scelerisque accumsan accumsan. Vivamus pellentesque diam in accumsan ultricies. Vivamus nee ante nee mauris iaculis porta sit amel a neque. Vivamus a o• nibh at massa fringilla pharetra et ut turpis. Regards, Simona Kalinovska] 3MON Ing. Simona Kalinovska CEO Contacts Address M: +421 918 641 394 Ivanska cesta 2, W: 3mon.sk 821 04 Bratislava, E: kalinovska@3mon.sk Slovakia o© [ij
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://3mon.sk/wp-content/uploads/2026/03/FireTec-ConceptTM-300x300.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman presents on stage in front of a large screen showing helicopter firefighting images, with an audience seated in front and illuminated 'EPIC' letters below.
+- Keywords: colored, light on subject, moderate, audience perspective, centered composition, high angle photo, solid, bright, blurred, bright colors, complementary colors, analogous colors, live stage, action, group, typography, text heavy, graphic design, multiple focal points, partly focused subject, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://3mon.sk/wp-content/uploads/2025/10/rozcestnik-EPS-a-hasenie-pre-fotovolticke-strechy-2-768x768.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle illustration of a photovoltaic roof with fire protection pipes and text overlay in Slovak.
+- Keywords: bright, natural, light on subject, corner shot, high angle photo, altered perspective, solid, gradient, bright colors, complementary colors, analogous colors, architectural, product, staged, illustration, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, negative space
+
+#### Image 3
+
+<img src="https://3mon.sk/wp-content/uploads/2025/06/Vodna-hmla-Riesenia-pre-kancelarie-300x300.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern glass office building under a blue sky with orange text overlay promoting water mist solutions for offices.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, altered perspective, solid, gradient, bright colors, complementary colors, two tone, architectural, product, staged, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://3mon.sk/wp-content/uploads/2026/04/3MON_15-rokov-201-500x374.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing in front of a colorful mural featuring a helicopter and autumnal landscape.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, pattern, textured, bright colors, autumnal colors, sunset colors, group, portrait, staged, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://3mon.sk/wp-content/uploads/2025/06/poziarne_prestupy-500x500.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial interior with copper pipes mounted on metal racks, featuring fire safety text overlay in Slovak.
+- Keywords: bright, light on subject, soft, high angle photo, centered composition, vertical composition, solid, light, textured, two tone, bright colors, analogous colors, architectural, interior, product, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://3mon.sk/wp-content/uploads/2026/04/IMG_5850-2-500x374.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A no-pushing-handcart sign painted on a concrete floor with yellow lines, viewed from above.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, corner shot, textured, solid, light, two tone, monotone, bright colors, street, still-life, amateur, graphic design, typography, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://3mon.sk/wp-content/uploads/2025/06/eps_rozcestnik-768x768.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A ceiling-mounted smoke detector in a modern, brightly lit interior with blurred background and orange text overlay promoting fire safety.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, blurred, solid, bright colors, two tone, monotone, product, interior, architectural, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://3mon.sk/wp-content/uploads/2026/05/Vodna-hmla_blog-500x374.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit, foggy underground parking garage with empty spaces and faint overhead lights creating a moody, atmospheric scene.
+- Keywords: dark, soft, light glare, centered composition, point of view shot, audience perspective, textured, blurred, grayscale, monotone, two tone, architectural, interior, abstract, photorealism, vintage, incomplete art, wide angle shot, partly focused subject, multiple focal points, vanishing point, negative space, low saturation
+
+#### Image 9
+
+<img src="https://3mon.sk/wp-content/uploads/2025/06/poziarne_uzavery_rozcestnik-300x300.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands installing a fire door closer, with text overlay promoting fire protection services.
+- Keywords: bright, soft, light on subject, point of view shot, vertical composition, centered composition, solid, textured, light, monotone, two tone, bright colors, product, staged, interior, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://3mon.sk/wp-content/uploads/2026/05/AHRS_clenstvo_3MON-1-500x374.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern mountain hotel illuminated at dusk, surrounded by fog and evergreen trees, with warm interior lights contrasting the cool blue exterior.
+- Keywords: soft, colored, light on subject, centered composition, vertical composition, low angle photo, blurred, dark, textured, two tone, analogous colors, aquatic colors, architectural, landscape, interior, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, negative space
+

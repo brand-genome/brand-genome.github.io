@@ -74,6 +74,67 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://aerospaceamerica.aiaa.org/wp-content/uploads/2026/05/ATS_9114-300x199.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in suits speak on stage at a conference, with one holding a microphone and a large banner in the background.
+- Keywords: light on subject, moderate, soft, audience perspective, rule of third, centered composition, dark, blurred, pattern, sunset colors, galaxy colors, analogous colors, live stage, group, candid, text heavy, typography, photorealism, mid shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://aerospaceamerica.aiaa.org/wp-content/uploads/2025/09/MyDailyLaunch-Image-300x235.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital graphic for AIAA's 'My Daily Launch' featuring Purdue University, Armstrong Space Prize, and an article on Kessler Syndrome with text and imagery.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, framed image, gradient, solid, dark, two tone, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://aerospaceamerica.aiaa.org/wp-content/uploads/2026/05/Image-12-300x198.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panel of experts discusses space exploration at the Global Leaders Space Exploration Forum, seated on stage with a large screen and banners in the background.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, point of view shot, textured, pattern, dark, monotone, analogous colors, pastel colors, group, live stage, candid, text heavy, graphic design, photorealism, multiple focal points, fully focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://aerospaceamerica.aiaa.org/wp-content/uploads/2026/05/Image-8-scaled-e1779982723101-206x300.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue suit speaks at a podium during the ASCEND Global Leaders Space Exploration Forum, with a banner and artwork in the background.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, audience perspective, solid, dark, textured, sunset colors, analogous colors, two tone, live stage, portrait, staged, text heavy, graphic design, photorealism, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://aerospaceamerica.aiaa.org/wp-content/uploads/2026/05/Image-20-scaled-e1779982568194-300x189.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speaker presents at a conference podium to an audience seated in rows, with a screen and banners visible in the background.
+- Keywords: moderate, light on subject, soft, audience perspective, rule of third, centered composition, solid, textured, light, monotone, analogous colors, two tone, candid, live stage, group, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://aerospaceamerica.aiaa.org/wp-content/uploads/2026/05/Image-22-scaled-e1779982671776-300x265.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Panel discussion at Global Leaders Space Exploration Forum with speakers on stage and presentation screen in background.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, rule of third, solid, textured, dark, sunset colors, analogous colors, bright colors, group, live stage, staged, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://aerospaceamerica.aiaa.org/wp-content/uploads/2026/05/Image-16-300x225.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks at a podium during a Global Leaders Space Exploration Forum event, with flags and a large painting in the background.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, solid, dark, textured, monotone, analogous colors, pastel colors, live stage, staged, portrait, text heavy, photorealism, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/things-to-do/11-11-challenge-image.jpg?sfvrsn=f10b416c_6&amp;method=CropCropArguments&amp;width=1600&amp;height=847" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plate of cupcakes with red poppy decorations held by hands against a red background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, high angle photo, blurred, solid, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/get-support/overseas_support_medals_hero.jpg?sfvrsn=e03b4d5b_4&amp;method=CropCropArguments&amp;width=1600&amp;height=847" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a red poppy pin and military medals on a dark blue uniform, symbolizing remembrance and service.
+- Keywords: natural, soft, light on subject, close up shot, point of view shot, centered composition, blurred, textured, dark, bright colors, complementary colors, analogous colors, historical, portrait, still-life, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/get-support/istock-1411325489-edited.jpg?sfvrsn=148887aa_0&amp;method=CropCropArguments&amp;width=1600&amp;height=847" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people seated in a circle, engaged in conversation, with focus on hands gesturing in the foreground.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, low angle photo, blurred, bright, solid, monotone, analogous colors, pastel colors, candid, group, interior, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, low contrast
+
+#### Image 4
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/default-album/celia.jpg?sfvrsn=64eee2f9_0&amp;method=ResizeFitToAreaArguments&amp;width=440&amp;height=660" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue coat speaks at a ceremony beside a Union Jack-draped coffin, with mourners in the foreground.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, low angle photo, textured, blurred, solid, bright colors, complementary colors, two tone, historical, candid, group, photorealism, live stage, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/get-support/55066.jpg?sfvrsn=55353ad4_0&amp;method=CropCropArguments&amp;width=452&amp;height=452" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in military attire stands in front of a historic building, with a blurred background of people and architecture.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, monotone, two tone, low saturation, portrait, historical, candid, photorealism, vintage, illustration, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, low contrast
+
+#### Image 6
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/default-album/the-fields-of-remembrance_-westminster-2018.jpg?sfvrsn=8616a7b2_0&amp;method=CropCropArguments&amp;width=452&amp;height=452" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman places a poppy at a memorial of crosses in a grassy urban space, with buildings and trees in the background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, framed image, textured, blurred, solid, autumnal colors, complementary colors, two tone, candid, historical, street, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/get-support/44292.jpg?sfvrsn=f7a8f308_0&amp;method=CropCropArguments&amp;width=1600&amp;height=847" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a floral blouse and yellow headband smiles while talking on a landline phone at a white table in a bright office setting.
+- Keywords: bright, natural, light on subject, rule of third, framed image, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, portrait, candid, interior, photorealism, staged, incomplete art, mid shot, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/get-support/47644.jpg?sfvrsn=8c15d85e_0&amp;method=CropCropArguments&amp;width=452&amp;height=452" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a navy polo shirt with logos sits at a table, working on a laptop with a phone beside him, in a bright, naturally lit room with a blurred green outdoor background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, blurred, background as frame, light, monotone, two tone, analogous colors, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/ways-to-give/rbl-plastic-free-poppy.jpg?sfvrsn=c51f8a0b_3&amp;method=CropCropArguments&amp;width=1600&amp;height=847" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of red paper poppies with black centers and green stems, symbolizing remembrance, arranged in a textured cluster.
+- Keywords: bright, soft, light on subject, high angle photo, centered composition, vertical composition, textured, blurred, solid, bright colors, two tone, complementary colors, still-life, product, botanical, photorealism, graphic design, text heavy, close up shot, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://functions.rblcdn.co.uk/sitefinity/images/default-source/stories/force-atlantic-2021/force-atlantic-team-celebrating-new-world-record.jpg?sfvrsn=27dc745_5&amp;method=CropCropArguments&amp;width=452&amp;height=452" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people celebrate on a sailboat, holding a banner for Talisker Whisky Atlantic Challenge, announcing a new world record.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, blurred, solid, bright colors, aquatic colors, two tone, group, candid, action, text heavy, photorealism, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

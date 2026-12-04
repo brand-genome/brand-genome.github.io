@@ -216,3 +216,88 @@ visual_term_image_urls: {}
 
 - When demonstrating (or simply suggesting the function of) UI elements, we can use a simplified vector illustration of the function instead of a raster screengrab.
 - These illustrations simplify the UI, removing text elements and smaller icons for a clearer depiction of the app than a screenshot.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/620a5c9ba7bc6d3ea5a0ef87/62dfa36052e67635794b2ac9_tyler-franta-iusJ25iYu1c-unsplash.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of a modern workspace with laptop, coffee, and office tools on a clean white desk.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, centered composition, solid, light, monotone, two tone, grayscale, still-life, interior, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/69379d3bc8c4f3e80e41d85d_Provide%20Exceptional_Retail-p-500.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface displaying a customer support chat with text, links, and interactive buttons on a clean, light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, pastel colors, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://genio.co/hs-fs/hubfs/Genio%20illustrations_PRESENT%20general.png?width=800&amp;name=Genio%20illustrations_PRESENT%20general.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An isometric illustration of a laptop with a clapperboard, globe, and spotlight, symbolizing digital media and content creation.
+- Keywords: bright, colored, light on subject, corner shot, altered perspective, high angle photo, solid, transparent, light, bright colors, two tone, complementary colors, still-life, product, abstract, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, artificial shadow, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a15fc9225515204f2fab790_Draft%20tailored%20proposals%20faster.-p-500.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy digital interface with a light gray dotted background and centered text blocks.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, light, monotone, two tone, grayscale, product, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/613513981b0efaf850830620/6864f4c37a13c26630129aa8_Webinar%20Background-34-p-800.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for an AI-powered engineering webinar featuring two speakers against a gradient background with logos and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, bright colors, complementary colors, analogous colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a078c1c986620a6572e6100_evaluate%20agent%20builders-p-500.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a scheduling interface with a gradient background, text fields, and a highlighted 'Manage schedule' section.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, transparent, pattern, pastel colors, two tone, bright colors, product, abstract, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/69714097394b00e22123eb31_Frame%202083934935%20(2).webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, abstract infographic with a shield at center, connected to text boxes for lead evaluation, competitive intelligence, and customer insights.
+- Keywords: bright, soft, colored, centered composition, vertical composition, framed image, gradient, pattern, transparent, pastel colors, bright colors, sunset colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, negative space
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/68d45ee454c911914af717a8_Assistant%20Tab%20Section%20Desktop%203-p-1080.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy screenshot showing a work process with headings and bullet points on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, grayscale, two tone, product, still-life, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/620a5c9ba7bc6d3ea5a0ef87/6711338406dfd333ebc8dbba_Fynnio-05.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, modern graphic design for Fynn.io with floating UI elements, blue accents, and a dotted circular frame on a white background.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, framed image, solid, transparent, two tone, bright colors, complementary colors, product, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/620a5c9ba7bc6d3ea5a0ef87/62f5550feb37c776bf0ba599_TheInsiderArticle-01.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professional headshots of individuals, each with a distinct background and lighting, arranged side by side in a composite image.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, blurred, solid, dark, monotone, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, cut-out, shallow depth of field, fully focused subject, bokeh effect, high contrast, symmetric
+

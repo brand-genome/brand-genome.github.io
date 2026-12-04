@@ -301,3 +301,88 @@ visual_term_image_urls: {}
 - learn more at getguru.com
 - Our business cards feature your fancy new headshots because we're all about the humans here. Keeps things interesting and feels more personal. 3.3" x 2.16 Becca Dierolf Brand Designer rdierolf@getguru.com 215.555.1234 back 3.3" x 2.16"
 - It's hard to forget a person when you have a card with their face on it.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://guruofficialbrand.com/cdn/shop/files/oc.png?v=1779439469&amp;width=500" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pale yellow sweatshirt with red 'GURU' embroidery and red inner collar, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, light, pastel colors, two tone, analogous colors, product, fashion, graphic design, typography, fully focused subject, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://guruofficialbrand.com/cdn/shop/files/RX.png?v=1779437307&amp;width=1023" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white sweatshirt with blue floral pattern and red text on the sleeve, photographed against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, pastel colors, two tone, analogous colors, product, fashion, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://guruofficialbrand.com/cdn/shop/files/19.jpg?v=1779357225&amp;width=500" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white t-shirt and black shorts stands confidently in front of a colorful graffiti wall in an urban setting.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, pattern, blurred, two tone, bright colors, complementary colors, fashion, portrait, street, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space
+
+#### Image 4
+
+<img src="https://guruofficialbrand.com/cdn/shop/files/guru23.png?v=1779360633&amp;width=500" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow and lavender tie-dye t-shirt with small red floral and bow embroidery, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, pastel colors, bright colors, product, fashion, still-life, graphic design, illustration, cartoon, fully focused subject, isolated focal point, mid shot, symmetric, high saturation, negative space
+
+#### Image 5
+
+<img src="https://guruofficialbrand.com/cdn/shop/files/croppwhite.png?v=1779784135&amp;width=500" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white cropped T-shirt with pink beaded 'GURU' text and a green tag, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, light, bright colors, two tone, complementary colors, product, fashion, typography, graphic design, text heavy, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/5da60b8bfc98fdf11111b791/6967b5c4f10792ddc8eb0136_KA-Quality-Automation_HERO%402%20(1)-p-800.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showcasing a Knowledge Agent Audit Center with verified and unverified content cards, featuring UI elements and verification statuses.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, point of view shot, solid, dark, transparent, monotone, two tone, bright colors, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/5da60b8bfc98fdf11111b791/6814e1f6e335d9212a899cce_FDP_Extension_Hero-p-500.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a Gmail interface with a sales response tool overlay, showing a comparison between NestSafe and Seedling.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, dark, transparent, bright colors, two tone, complementary colors, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/5da60b8bfc98fdf11111b791/6626a319afaa89ed73ca52b4_integrations-image_-google-chrome--1-2X-p-1080.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showing an email conversation and a suggested answer overlay with a gradient background.
+- Keywords: bright, soft, colored, centered composition, point of view shot, audience perspective, gradient, solid, pastel colors, bright colors, analogous colors, product, staged, abstract, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://guruofficialbrand.com/cdn/shop/files/24.jpg?v=1779356058&amp;width=500" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman in a navy crop top with 'GURU' text and colorful patches, standing against a brick and white wall, hand in pocket.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, solid, dark, monotone, complementary colors, pastel colors, fashion, portrait, staged, photorealism, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://guruofficialbrand.com/cdn/shop/files/gurugreen.png?v=1779352178&amp;width=500" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright lime green T-shirt with a white flower graphic and 'GURU' text in red, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, bright colors, complementary colors, product, fashion, graphic design, cartoon, illustration, fully focused subject, isolated focal point, high saturation, symmetric, negative space
+

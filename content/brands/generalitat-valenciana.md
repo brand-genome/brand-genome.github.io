@@ -240,3 +240,64 @@ visual_term_image_urls: {}
 - Quan el sfmbol funciona com a signatura, no com a element qrafic, es considera un us incorrecte seccionar o incrustar el sfmbol en un camp qrafic que limite la seua visi6.
 - L’avatar de les xarxes socials està format únicament pel símbol de la Generalitat Valenciana.
 - L’avatar de les xarxes socials dels organismes dependents estarà format per la marca de l’organisme i un fragment del símbol de la Generalitat Valenciana. En aquest cas, excepcionalment, el símbol pot anar seccionat, perquè la seua funció és la de quedar en un segon pla, com un component gràfic.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://hisenda.gva.es/o/adaptive-media/image/401513115/xl/SUBHASTAval.png?t=1770036724995" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated image of an auctioneer at a podium with a gavel, promoting a property auction by the Generalitat Valenciana.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, gradient, monotone, analogous colors, autumnal colors, illustration, graphic design, still-life, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://cvcultura.es/wp-content/uploads/PG-ple-de-maig-300x168.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals seated around a long conference table during a meeting in a well-lit, formal room with flags and bookshelves in the background.
+- Keywords: natural, bright, soft, centered composition, audience perspective, high angle photo, textured, wood, solid, analogous colors, bright colors, monotone, group, candid, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.avl.gva.es/wp-content/uploads/2022/07/98408534_gettyimages-502558269-300x169.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Scattered wooden Scrabble tiles on a game board, showcasing letters and numbers in a close-up, well-lit still-life composition.
+- Keywords: bright, natural, light on subject, high angle photo, corner shot, centered composition, pattern, textured, light, monotone, pastel colors, two tone, still-life, product, staged, typography, text heavy, incomplete art, close up shot, fully focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://ceice.gva.es/o/adaptive-media/image/392307729/xl/ADMINOVA+B%C3%80NER+GEN%C3%88RIC+VALENCI%C3%80+2025-2026.png?t=1746541274331" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic design promoting school admission for 2025-2026 with illustrated children and bold text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.gva.es/o/adaptive-media/image/399278074/xl/Juanfran-Perez-Llorca.JPG?t=1770820451030" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a dark suit sits at a wooden desk in a formal assembly hall, with red chairs and blurred background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, wood, textured, blurred, monotone, analogous colors, dark, portrait, candid, historical, photorealism, text heavy, illustration, fully focused subject, mid shot, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.ces.gva.es/sites/default/files/2025-10/Acto%20inaugural%20III%20Encuentro.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men in a virtual panel discussion on technology and communication impact, with text overlay and bookshelf backgrounds.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, textured, bright colors, two tone, analogous colors, portrait, group, live stage, text heavy, graphic design, typography, fully focused subject, shallow depth of field, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://mediambient.gva.es/o/adaptive-media/image/401771272/xl/Balance+Reconstruccion.jpg?t=1770619369134" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster with text overlaying images of construction and landscapes, promoting Valencia's reconstruction efforts.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, two tone, analogous colors, architectural, landscape, historical, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, cut-out, negative space, high contrast
+

@@ -617,3 +617,56 @@ visual_term_image_urls: {}
 ##### Information Design
 
 - Information design for Ohio materials should reflect the straightforward, honest and approachable tone of the identity. Eliminating unnecessary details will add clarity and power to mundane facts and figures. By keeping information unaffected and graphically bold through color use, scale and whitespace, visual interest is added to our information graphics. The geometry of the "O" provides special opportunities to use this form in information graphics, making these uniquely Ohio.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/q3i90m1u8zsl/1XhW8NNOs017JFVd1kKhrx/5960d9102add556a1e7dea9de084c557/columbus-arts-festival-hero.webp?w=1920&amp;q=70&amp;fm=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a lively riverside park with bridges, crowds, and greenery under bright daylight.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, blurred, bright colors, analogous colors, landscape, architectural, candid, photorealism, live stage, historical, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/q3i90m1u8zsl/2dOBYZUgGBilIeqalbg7yg/13fb4ebf9f51c4203db3bff15fc56a91/register-to-vote-overlay-desktop.png?w=1080&amp;q=70&amp;fm=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based graphic with 'Register to Vote' in gold script and 'VoteOhio.gov' below in light gray, on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, pastel colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/q3i90m1u8zsl/3GEbwblqMWVL7N3nL9fWJ2/5b2460165cfbf1c635de2322922bb6c3/E-2026-theme-vote-buckeye-background-desktop.png?w=1920&amp;q=70&amp;fm=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, minimalist design featuring faint botanical illustration and cursive typography on a solid background.
+- Keywords: dark, soft, low contrast, corner shot, centered composition, asymmetry, solid, transparent, monotone, grayscale, two tone, botanical, still-life, abstract, typography, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, low saturation
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/q3i90m1u8zsl/6fUsWzgziEpfcaKiW9e7XP/1f2d50041fe9ecd4a29a7b4c0460c3a7/results-lots-of-data.jpg?w=1920&amp;q=70&amp;fm=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, abstract digital dashboard with overlapping charts, graphs, and data visualizations in monochrome tones.
+- Keywords: dark, soft, colored, bird eye view, altered perspective, corner shot, textured, pattern, monotone, grayscale, two tone, abstract, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, shallow depth of field, low saturation, low contrast, asymmetry
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/q3i90m1u8zsl/5Kswb1wkEsIdLBYRoOBz4u/6a234acbc35005b18e424936ca545e0e/business-roadmap-hero-image.jpg?w=1200&amp;q=70&amp;fm=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cafe entrance with an 'Open' sign on the glass door, showing staff inside and a display of baked goods.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, framed image, blurred, transparent, textured, monotone, two tone, analogous colors, candid, interior, street, typography, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/q3i90m1u8zsl/6TH5JURRmenT62Un7DcLz2/20973830d7b69fe8d81d6d18720ec5e8/official-election-results-text-overlay.png?w=1080&amp;q=70&amp;fm=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Golden cursive text reading 'Official Election Results' on a plain white background, styled as a formal graphic design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, pastel colors, analogous colors, typography, graphic design, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+

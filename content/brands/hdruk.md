@@ -195,6 +195,91 @@ visual_term_image_urls: {}
 
 - No data was found in the selected collection for your question. This could be due to a system configuration issue, or there may not be relevant data matching your query. Suggestion: Try rephrasing your question with more specific information, or contact support if you believe this is a technical error.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://storage.googleapis.com/hdr-gw-wordpress-preprod/2024/10/7b62e8fd-collections5-768x293.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a web interface showing a resource management table with action buttons and publication details.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, monotone, two tone, bright colors, product, still-life, abstract, graphic design, text heavy, typography, fully focused subject, multiple focal points, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.hdruk.ac.uk/wp-content/uploads/2024/07/BI-07-1600x900.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses and dyed hair engages in conversation at a professional event, surrounded by others in a blurred background.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, point of view shot, blurred, solid, light, bright colors, analogous colors, complementary colors, candid, portrait, group, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://storage.googleapis.com/hdr-gw-wordpress-prod/2025/08/5cef0943-dar-submission-2-768x293.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a data access request form with navigation menu, input fields, and guidance text on a clean, structured interface.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, product, staged, abstract, graphic design, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://storage.googleapis.com/hdr-gw-wordpress-preprod/2024/10/fc4befcd-tm2-300x185.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a user interface showing a pop-up to add team members with a dropdown and role selection.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, dark, transparent, grayscale, monotone, two tone, product, abstract, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.hdruk.ac.uk/wp-content/uploads/2023/01/shutterstock_413064823-1600x900.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunset view of Edinburgh from Calton Hill, featuring the Dugald Stewart Monument and city skyline with warm, colorful skies.
+- Keywords: natural, soft, colored, bird eye view, high angle photo, rule of third, textured, blurred, gradient, sunset colors, analogous colors, pastel colors, landscape, architectural, historical, photorealism, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, vanishing point
+
+#### Image 6
+
+<img src="https://www.hdruk.ac.uk/wp-content/uploads/2022/12/Ruby-Bhatti-768x752.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with shoulder-length dark hair, wearing a light blue shirt, against a plain light background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, point of view shot, solid, light, bright, pastel colors, monotone, two tone, portrait, staged, amateur, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://storage.googleapis.com/hdr-gw-wordpress-prod/2025/08/4f1ba26c-data-custodian-onboarding-768x353.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a dataset metadata on-boarding form with a highlighted Data Custodian section and progress indicators.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, product, still-life, abstract, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://storage.googleapis.com/hdr-gw-wordpress-prod/2025/08/a5cf93d3-dar-process-dc--300x167.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart diagram illustrating the data access request process in the HDRUK Gateway, with steps for researchers and data providers.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, bright colors, complementary colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://storage.googleapis.com/hdr-gw-wordpress-prod/2025/08/e31f75d1-image-178x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a software interface showing a menu with 'Data Access Requests' highlighted in a red box.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, product, abstract, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://storage.googleapis.com/hdr-gw-wordpress-preprod/2024/10/aee431c2-publications5-300x139.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a web interface showing a modal for adding related resources with a search for 'cancer' and a list of data uses.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, transparent, dark, grayscale, monotone, two tone, product, abstract, staged, graphic design, text heavy, typography, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

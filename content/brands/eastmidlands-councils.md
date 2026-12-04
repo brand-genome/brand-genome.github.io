@@ -231,3 +231,88 @@ visual_term_image_urls: {}
 ##### Accessibility Guidelines
 
 - A statement concerning accessibility must also be included on the document, as follows: This document is available in Braille, large print format and tape format on request. East Midlands Councils publications are also available in a range of languages if required. For more information please call 01664 502 599 or e-mail: info@emcouncils.gov.uk
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2024/02/Events_Hero_New_D-1-300x55.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people clapping in a bright, professional setting with a shallow depth of field and natural lighting.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, transparent, pastel colors, bright colors, analogous colors, candid, group, portrait, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2024/02/East_Midlands_Councils_Home_M-300x140.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue shirt at a group meeting, with blurred background participants and natural bright lighting.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, transparent, bright colors, analogous colors, pastel colors, candid, group, portrait, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2025/02/Screenshot-2025-02-24-110215-260x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a historic stone viaduct over a green field under a bright sky, with text overlay for an annual report.
+- Keywords: natural, bright, light on subject, low angle photo, corner shot, centered composition, textured, gradient, bright colors, analogous colors, two tone, architectural, landscape, historical, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2025/06/image-261x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic aerial view of rolling green hills with a winding road, overlaid with text for East Midlands Councils Business Plan 2025/26.
+- Keywords: natural, soft, bright, bird eye view, high angle photo, rule of third, textured, blurred, gradient, sunset colors, analogous colors, bright colors, landscape, staged, architectural, graphic design, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2025/08/Resettlement-Map-June-2025_page-0001-212x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of East Midlands resettlement in June 2025, showing population distribution by district with color-coded data and text annotations.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, light, transparent, pastel colors, monotone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2025/07/Growth-Productivity-Investment-in-the-East-Midlands-768x432.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic displaying economic data for the East Midlands, including population, GDP, employment, and manufacturing statistics.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, two tone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2024/02/AsylumAnd-Refugee_Hero_D-1-300x55.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling women engaged in conversation, one wearing a hijab, in a softly lit indoor setting with a blurred background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, solid, light, pastel colors, analogous colors, bright colors, candid, portrait, group, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2024/05/Our-Shared-Vision-for-the-East-Midlands--300x157.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple high-speed train in motion on tracks, with a gradient sunset background and overlaid text promoting East Midlands transport vision.
+- Keywords: natural, bright, colored, low angle photo, centered composition, altered perspective, gradient, blurred, sunset colors, bright colors, analogous colors, action, product, staged, graphic design, typography, text heavy, motion blur, partly focused subject, multiple focal points, motion capture, high saturation, vignette
+
+#### Image 9
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2025/07/Electrification-Paused-300x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-speed train in motion with a red 'Electrification PAUSED' stamp overlaid, indicating a halt in electrification plans.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, point of view shot, blurred, transparent, light, pastel colors, bright colors, two tone, action, product, staged, graphic design, typography, text heavy, motion blur, partly focused subject, shallow depth of field, motion capture, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.emcouncils.gov.uk/wp-content/uploads/2025/02/image-262x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a winding road through green hills at sunset, overlaid with text for East Midlands Councils Business Plan 2024/25.
+- Keywords: natural, soft, bright, bird eye view, high angle photo, panorama view, textured, blurred, gradient, sunset colors, analogous colors, bright colors, landscape, staged, architectural, graphic design, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, negative space
+

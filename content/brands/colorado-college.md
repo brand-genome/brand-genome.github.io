@@ -72,6 +72,91 @@ visual_term_image_urls: {}
 - [https://www.coloradocollege.edu](https://www.coloradocollege.edu)
 - [http://www.coloradocollege.edu](http://www.coloradocollege.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.coloradocollege.edu/newsevents/newsroom/_images/11.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman stands on a wooden platform overlooking a lush jungle with a Mayan temple in the distance.
+- Keywords: natural, moderate, light on subject, rule of third, framed image, audience perspective, textured, blurred, wood, bright colors, analogous colors, portrait, landscape, historical, photorealism, staged, amateur, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.coloradocollege.edu/facilities/_images/baca-campus.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern adobe-style building set against snow-capped mountains under a clear blue sky, surrounded by dry grassland.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, horizontal composition, textured, gradient, solid, autumnal colors, complementary colors, bright colors, architectural, landscape, sky, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.coloradocollege.edu/test/landingpages/img/news_events_events.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red dress sings into a microphone on stage, illuminated by colored lights with a dark, blurred background.
+- Keywords: light on subject, colored, soft, centered composition, vertical composition, audience perspective, dark, blurred, solid, bright colors, analogous colors, autumnal colors, live stage, portrait, candid, photorealism, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.coloradocollege.edu/academics/dept/environmentalstudiesscience/IMG_2144.JPG" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women posing joyfully in a mountainous landscape, with one raising arms, wearing hats and outdoor gear, surrounded by rocky hills and evergreen trees.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, gradient, bright colors, analogous colors, complementary colors, group, landscape, amateur, photorealism, text heavy, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.coloradocollege.edu/academics/dept/anthropology/_images/julieta-lechini-thumb.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with long brown hair smiles at the camera outdoors on a sunny day, wearing a patterned jacket, with a blurred background of trees and buildings.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, autumnal colors, portrait, candid, amateur, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.coloradocollege.edu/academics/dept/geology/_images/images/course_photos/gy140_1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of hikers with backpacks views a towering red rock formation under a bright blue sky with scattered clouds.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, centered composition, textured, gradient, bright colors, analogous colors, complementary colors, landscape, group, candid, photorealism, amateur, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, asymmetry
+
+#### Image 7
+
+<img src="https://www.coloradocollege.edu/test/landingpages/img/giving_peak.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of snow-capped mountains under a clear blue sky, with warm sunlight illuminating the foreground hills.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, high angle photo, solid, gradient, textured, sunset colors, analogous colors, bright colors, landscape, sky, photorealism, illustration, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.coloradocollege.edu/test/landingpages/img/campus_life_activities.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four smiling women in hats and sunglasses sit together on grass at an outdoor event, surrounded by people and trees.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, wood, bright colors, analogous colors, complementary colors, group, candid, portrait, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.coloradocollege.edu/test/landingpages/img/admission-speed-of-life.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of graduation cords, medallion, and academic regalia with colorful braided ribbons and text details.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, textured, solid, dark, bright colors, complementary colors, analogous colors, still-life, product, staged, typography, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 10
+
+<img src="https://www.coloradocollege.edu/newsevents/newsroom/_images/Pak-Lasmawan-with-Award_Square1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in traditional attire holds a certificate outdoors, with a colorful floral backdrop and text visible on the certificate.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, portrait, staged, amateur, text heavy, photorealism, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

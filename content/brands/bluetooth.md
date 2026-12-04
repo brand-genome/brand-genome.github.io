@@ -198,3 +198,88 @@ visual_term_image_urls: {}
 - Aside from the two limited exceptions discussed below, always make sure that the integrity of the Bluetooth figure mark is preserved by making use of at least a “free zone” within which no text, picture, illustration, or other element shall be present. The two exceptions to the free zone requirement are as follows: • The registered trademark symbol “®” is to be printed as a subscript of the figure mark, as illustrated on the right, and should be displayed in the same color as the oval of the figure mark. • The free zone may be reduced to a minimum of one-eighth (1/8) of the height of the figure mark when using the figure mark (standing alone) in electronic displays where size limitations prevent a larger free zone. For example, the free zone may be reduced when using the figure mark near the edge of an electronic display screen or adjacent to an electronic display divider line. It is not acceptable, however, to use a reduced free zone when the figure mark is displayed next to an informational element such as a company name, third party logo or other graphic element. This particular exception only pertains to electronic displays; all printed materials and product packaging must adhere to the standard “half the height of the figure mark” free zone requirement.
 - The distance between the figure mark and the edges of the free zone is equal to half the height of the figure mark as shown above.
 - When using the Bluetooth figure mark on an electronic display or screen, a licensee may display the Runic B component of the full figure mark in blue, black, white or another solid color that is consistent with the other icons on the electronic display. The oval design must, however, remain in blue, black or white. This is an exception to the standard figure mark guideline that the Runic B be displayed in white or color matched to the solid color background; see page 11. If, for purposes of maintaining consistency on electronic display screens or because of the nature of the electronic display, the licensee would like to use a different color for the Runic B or oval design or display the figure mark on a patterned or non­solid color background, express approval from the Bluetooth SIG must be obtained prior to such use. Please contact brand.manager@bluetooth.com for any such requests or questions. Please note that such exceptions will only be considered for use of the figure mark on electronic displays; all printed materials, product packaging, labeling, user documentation and advertising materials must conform to the standard figure mark guidelines.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2025/04/2504_BMU_IMG_Fitness-Trackers-600x600.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands interacting with a smartwatch during sunset, with a blurred background and warm lighting.
+- Keywords: natural, light glare, light on subject, point of view shot, close up shot, corner shot, blurred, bright, gradient, sunset colors, warm tones, analogous colors, candid, portrait, action, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, high contrast, vignette
+
+#### Image 2
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2023/04/Video-7-full-experience-1536x804.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people observe a mannequin wearing headphones in a modern, well-lit indoor space with decorative lighting and wooden walls.
+- Keywords: colored, light on subject, moderate, audience perspective, centered composition, rule of third, textured, blurred, wood, monotone, pastel colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2025/03/GettyImages-549616871-1000-600x307.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses looks up at a bokeh-filled background of bright, blurred lights, creating a dreamy, abstract portrait.
+- Keywords: bright, light on subject, soft, low angle photo, point of view shot, centered composition, blurred, pattern, monotone, bright colors, pastel colors, portrait, candid, abstract, photorealism, incomplete art, bokeh effect, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2025/03/GettyImages-1412615365-1000-300x169.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of a robotic arm assembling solar panels on a clean, modern factory production line.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, light, textured, bright colors, analogous colors, two tone, architectural, product, staged, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2025/03/GettyImages-1175118054-1000-600x400.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue shirt uses a tablet in a modern factory surrounded by industrial machinery and robots.
+- Keywords: bright, light on subject, soft, centered composition, framed image, audience perspective, blurred, textured, bright colors, analogous colors, two tone, candid, portrait, staged, photorealism, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2025/03/Innovative-Workspace-for-Modern-Engineering-and-Design-600x338.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white shirt and glasses works on a laptop in a modern industrial office with blurred background and technical models on the desk.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, blurred, light, transparent, monotone, analogous colors, grayscale, portrait, staged, interior, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2025/03/GettyImages-2049701776-1000-300x225.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle night shot of a modern curved building illuminated with purple lights against a dark sky.
+- Keywords: colored, dark, light on subject, low angle photo, vertical composition, corner shot, solid, gradient, monotone, analogous colors, architectural, abstract, still-life, photorealism, asymmetry, wave pattern, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2025/06/800x800-Auracast-shutterstock_1034331310-600x600.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with white hair wearing a hearing aid, set against a blue-green gradient background with AuraCast branding.
+- Keywords: bright, soft, light on subject, vertical composition, rule of third, centered composition, gradient, blurred, aquatic colors, complementary colors, bright colors, portrait, product, beauty, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2025/03/GettyImages-1525756674-1000-768x512.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men sitting on a wooden bench outdoors at sunset, looking at a smartphone together, with a blurred urban background.
+- Keywords: natural, light on subject, light glare, rule of third, centered composition, audience perspective, blurred, textured, wood, sunset colors, bright colors, analogous colors, candid, portrait, group, photorealism, vintage, illustration, shallow depth of field, fully focused subject, bokeh effect, high contrast, high saturation, negative space
+
+#### Image 10
+
+<img src="https://www.bluetooth.com/wp-content/uploads/2026/05/inside-church-335x600.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior of a church with wooden pews, stained glass windows, and a Christmas tree, viewed from the back toward the altar.
+- Keywords: natural, moderate, soft, centered composition, vertical composition, high angle photo, textured, wood, solid, analogous colors, two tone, monotone, architectural, interior, historical, photorealism, vintage, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast
+

@@ -178,6 +178,91 @@ visual_term_image_urls: {}
 
 - À chaque plateforme son savoir-faire Le partage de la connaissance internationale de HAL est schématisé par un rond, forme universelle et planétaire. Dans le même principe, Episciences est représenté par une géométrie tranchée, représentant l'article validé : le carré. Sciencesconf est porté par le polygone de la conférence, de l'espace, de la rencontre et du partage.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://doc.hal.science/images/Compte-profil/Connexion_compte.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A login form with text fields, buttons, and links, featuring a clean layout with blue, green, and red buttons on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, bright colors, two tone, complementary colors, product, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://doc.sciencesconf.org/_images/relecture-old.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a French-language web interface showing sections for deposits, registration, and review with text-heavy layout and minimal design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.sciencesconf.org/wp-content/uploads/2023/01/SC_cycle_es-1-768x328.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured table showing user roles and module privileges with checkmarks, using pastel and dark blue colors.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, pastel colors, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://doc.hal.science/images/feuille-de-styles-css-images-adaptatives.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometric orange line illustration on a light background with text boxes showing '282' and 'Chiffres clés' on the right.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, vertical composition, solid, light, transparent, monotone, two tone, bright colors, abstract, graphic design, still-life, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, vanishing point, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.ccsd.cnrs.fr/wp-content/uploads/2026/04/author-editor-example-768x427.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a digital messaging interface with text threads, timestamps, and reply buttons, displayed in a clean, structured layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, grayscale, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://doc.hal.science/images/creation_structure.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating hierarchical structure creation in a repository, with colored boxes and connecting arrows showing relationships between institution, laboratory, department, and team.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://doc.sciencesconf.org/en/_images/depot-comm.en.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a file upload interface with text instructions and a selected PDF file named 'Resume0.pdf'.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, grayscale, two tone, still-life, product, abstract, text heavy, graphic design, typography, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://doc.hal.science/images/recherche-avancee-mots-cl%C3%A9s.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a web interface showing an advanced search form with highlighted options and red arrows pointing to specific elements.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, monotone, two tone, bright colors, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://doc.hal.science/images/tableau-de-bord-1.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dashboard interface displaying statistics and graphs with text and numerical data in a clean, structured layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, product, abstract, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.ccsd.cnrs.fr/wp-content/uploads/2025/07/Sans-titre-1_Plan-de-travail-1_Plan-de-travail-1-768x370.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals pose in front of a banner for Open Repositories 2025, outdoors on a sunny day with a modern building in the background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, textured, background as frame, bright colors, analogous colors, two tone, portrait, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

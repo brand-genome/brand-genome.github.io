@@ -158,6 +158,91 @@ visual_term_image_urls: {}
 - In the context of the corporate brand, the secondary colours are used to highlight key information and create differentiation between sectors.
 - They can be used more expressively when applied to internal communication such as brand engagement.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://afz.gov.ae/media/AFZ/Images/Tiles/contactus/contact12x-1.jpg?h=1326&amp;w=1400&amp;la=ar-AE&amp;hash=44884B3550D414BD1FDC3EFD83665643" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands using a smartphone on a desk with blurred background, natural lighting, and soft focus.
+- Keywords: bright, natural, soft, point of view shot, centered composition, high angle photo, blurred, light, solid, pastel colors, analogous colors, candid, still-life, product, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, close up shot, low saturation, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://afz.gov.ae/media/new-images/channel-partner/channel-partner-hero-new2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two businesspeople shaking hands with a city skyline and digital network overlay, symbolizing partnership and connectivity.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, altered perspective, blurred, gradient, transparent, monotone, two tone, sunset colors, staged, abstract, portrait, graphic design, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://afz.gov.ae/media/AFZ/Images/Tiles/Type-Of-Business/businessTypes32x-1.jpg?h=760&amp;w=1400&amp;la=ar-AE&amp;hash=5F78516EE6395A96F1870FAA203BD5D8" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four professionals celebrate with high-fives in a bright, modern office setting, conveying teamwork and success.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, transparent, bright colors, analogous colors, pastel colors, group, candid, staged, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://afz.gov.ae/media/AFZ/Images/shutterstock207235936-1-1.jpg?h=1881&amp;w=2821&amp;la=en&amp;hash=E978A908D5EA23DADFA725AC5028B6BB" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat and gloves works with test tubes and lab equipment in a well-lit laboratory setting.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, bright colors, pastel colors, complementary colors, candid, portrait, still-life, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://afz.gov.ae/media/AFZ/Images/Tiles/Licence/licenseType32x.jpg?h=1026&amp;w=1472&amp;la=en&amp;hash=265C4EA89299641C83C63E4914214E2B" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals analyzing financial charts and data at a desk with calculators, notebooks, and glasses, in a bright office setting.
+- Keywords: natural, bright, light glare, point of view shot, rule of third, centered composition, blurred, transparent, bright colors, analogous colors, pastel colors, candid, still-life, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://afz.gov.ae/media/AFZ/Images/IMG_0212.jpg?h=3262&amp;w=5811&amp;la=en&amp;hash=B8D28F78FDA28732C48F4CB54C6D0E22" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass building complex with blue reflective windows, surrounded by greenery and roads, under a clear sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, solid, textured, bright colors, aquatic colors, analogous colors, architectural, landscape, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://afz.gov.ae/media/AFZ/Images/Tiles/Product/settingUpClaims52x-2.jpg?h=760&amp;w=1420&amp;la=zh-CN&amp;hash=40F738B54D3C8C3ADB885EA3AEDBFD1F" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Construction workers on a site with a crane at sunset, one using surveying equipment.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, blurred, gradient, sunset colors, bright colors, analogous colors, architectural, candid, action, photorealism, staged, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 8
+
+<img src="https://afz.gov.ae/media/AFZ/Images/Tiles/PressKit/gallery52x-1.jpg?h=502&amp;w=720&amp;la=en&amp;hash=70B6C56A1AEC71F2BA53F4B1BBE95B33" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern blue glass buildings with UAE flag, green trees, and clear sky in a bright architectural shot.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, transparent, bright colors, aquatic colors, analogous colors, architectural, landscape, interior, photorealism, symmetric, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://afz.gov.ae/media/AFZ/Images/Tiles/communites/community22x.jpg?h=1826&amp;w=1464&amp;la=en&amp;hash=0A963F8334BE7A83155E35A16A6EC43A" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: China Mall exterior at dusk with flags of China, UAE, and a third flag, taxis parked in front, and Arabic and Chinese signage.
+- Keywords: natural, soft, moderate, low angle photo, centered composition, vertical composition, gradient, textured, solid, bright colors, sunset colors, complementary colors, architectural, street, candid, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://afz.gov.ae/media/AFZ/Images/Banners/statergy-hero.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands assembling puzzle pieces over a cityscape background with warm, glowing light effects.
+- Keywords: bright, colored, light on subject, point of view shot, centered composition, altered perspective, transparent, blurred, gradient, sunset colors, bright colors, analogous colors, abstract, staged, architectural, graphic design, incomplete art, illustration, partly focused subject, multiple focal points, shallow depth of field, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

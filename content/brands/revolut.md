@@ -243,6 +243,91 @@ visual_term_image_urls: {}
 - The font Zombie Checklist Alpha must not be used for commercial purposes outside of Fashion Revolution, or the font owner may pursue legal action.
 - We appreciate your respectful use of this branding for personal use, digital media, placards and other creative means of promoting the spirit of the movement, and thanks again for being part of Fashion Revolution!
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.revolut.com/published-assets-v3/57be82db-06cf-43fa-92ab-ca3af4a4653c/365ab869-930b-429d-8211-629afbe88d09.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person sits at a table in a wooden interior, overlaid with a circular budget tracker showing £680 left to spend.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, wood, textured, blurred, analogous colors, two tone, moderate, candid, portrait, interior, graphic design, typography, text heavy, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://assets.revolut.com/published-assets-v3/65e032f6-6500-4074-b27b-eb64fbf7fc1d/e4944018-ff9d-4d13-95e6-bc2632881a83.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacked black metallic blocks with currency symbols, arranged vertically against a white background, showcasing a clean, modern design.
+- Keywords: studio, bright, light on subject, vertical composition, centered composition, altered perspective, solid, transparent, light, monotone, two tone, high contrast, product, still-life, staged, graphic design, illustration, typography, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space
+
+#### Image 3
+
+<img src="https://assets.revolut.com/published-assets-v3/5ed92e48-65e0-4ed1-b5a4-8d0e08ee547f/b687c25a-2811-4ebb-b0b0-736f6b398b97.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized globe with blue and white tones, wrapped in transparent rings, and a paper airplane in front, set against a white background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, altered perspective, solid, transparent, two tone, aquatic colors, monotone, abstract, still-life, product, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://assets.revolut.com/published-assets-v3/371eb275-a711-4fff-b4ab-834f08b6cbd0/10beb7ce-3912-412a-b1e9-e54470ded762.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chef plating pasta with vegetables using tongs, with a pan and induction cooktop in the background.
+- Keywords: soft, light on subject, moderate, point of view shot, centered composition, vertical composition, blurred, dark, textured, monotone, analogous colors, still-life, staged, product, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://assets.revolut.com/published-assets-v3/a5527255-ddfd-44ac-bc5c-8192258d4ae9/56312b0d-9084-4156-99be-a61698328deb.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouette of a hiker with backpack standing on a mountain ridge above a sea of clouds during sunrise or sunset.
+- Keywords: natural, dark, light on subject, rule of third, high angle photo, centered composition, gradient, blurred, sunset colors, monotone, analogous colors, landscape, sky, candid, photorealism, silhouette, incomplete art, wide angle shot, fully focused subject, multiple focal points, negative space, high contrast
+
+#### Image 6
+
+<img src="https://assets.revolut.com/published-assets-v3/e5622b69-bb5f-4e98-b5ad-91ef4bf243f5/cbe6ff07-208c-464a-a3d8-4382adf2b218.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person uses a Revolut card with a smartphone for contactless payment on a glass table, shown in a dark, focused, staged setting.
+- Keywords: dark, vignette, light on subject, point of view shot, corner shot, rule of third, blurred, transparent, monotone, two tone, grayscale, product, staged, still-life, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, negative space, high contrast
+
+#### Image 7
+
+<img src="https://assets.revolut.com/published-assets-v3/a2adce5a-b69f-4e54-a209-0840f4e41e7c/33bf83bd-a3ba-4073-b99c-944ab90c85f1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chat interface mockup showing a customer support conversation with a blue message bubble and white reply, set against a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, transparent, light, two tone, bright colors, monotone, product, staged, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://assets.revolut.com/published-assets-v3/a6172a6b-a51b-4baa-a2e0-39cf9bd4c27a/3f58e9a3-95b4-49c6-91e8-440027472772.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a monitor displaying a business subscription dashboard against a dark gradient background.
+- Keywords: studio, soft, vignette, centered composition, vertical composition, framed image, gradient, textured, dark, grayscale, monotone, two tone, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 9
+
+<img src="https://assets.revolut.com/published-assets-v3/ebbe579e-f8e4-43b2-a74d-526c1d30ab34/4abc3eb7-6b57-47c4-8ca0-1cd780194451.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A composite image showing a customer support chat on a phone, with a support agent and user in separate frames.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, framed image, solid, blurred, transparent, monotone, two tone, grayscale, product, staged, portrait, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, cut-out
+
+#### Image 10
+
+<img src="https://assets.revolut.com/published-assets-v3/5170f25d-89b6-4940-984d-e1b1f799a02e/cd94be97-5b83-4ab8-9728-4b2a2c9304a8.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacked black square blocks with currency symbols, arranged vertically against a neutral gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, light, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, illustration, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

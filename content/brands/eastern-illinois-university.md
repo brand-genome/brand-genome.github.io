@@ -249,6 +249,91 @@ visual_term_image_urls: {}
 
 - WEB
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.eiu.edu/ipur/images/holi.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant crowd celebrates a color festival, arms raised, covered in colorful powder under bright natural light.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, pastel colors, candid, group, action, photorealism, live stage, incomplete art, wide angle shot, multiple focal points, partly focused subject, high saturation, motion capture, high contrast
+
+#### Image 2
+
+<img src="https://www.eiu.edu/advising/images/advisingstaff.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight people posing creatively around large white letters spelling 'ETU' in an outdoor campus setting with trees and buildings in the background.
+- Keywords: natural, bright, light on subject, centered composition, altered perspective, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.eiu.edu/careers/images/CareerServicesWeb3.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four smiling people walking together outdoors in front of a brick building, holding drinks and books.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, solid, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, staged, vintage, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.eiu.edu/grklife/images/fslwebsitesliding7.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a suburban town at sunset with winding roads, residential buildings, and green spaces under dramatic clouds.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, textured, gradient, blurred, sunset colors, analogous colors, pastel colors, landscape, architectural, sky, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://www.eiu.edu/_eiu15/images/homepage/homepage-poster-2023.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women gather outdoors, examining plants, with natural lighting and a blurred green background.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, blurred, textured, background as frame, bright colors, analogous colors, complementary colors, candid, group, botanical, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, low saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/eiupanthers.com/images/2026/5/22/EIUBA_OVCTrny_SIUE_7872.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baseball team poses together on a field with a championship bracket and trophy display, celebrating their victory.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, low angle photo, gradient, textured, blurred, bright colors, complementary colors, analogous colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.eiu.edu/dining/images/stevenson_twostudents.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two staff members in aprons and caps serve food from a large pot in a brightly lit cafeteria setting.
+- Keywords: bright, soft, light on subject, rule of third, audience perspective, framed image, blurred, textured, bright colors, analogous colors, complementary colors, candid, amateur, interior, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, bokeh effect
+
+#### Image 8
+
+<img src="https://www.eiu.edu/assess/images/2022EWPFlyer.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for Eastern Illinois University's Electronic Writing Portfolio with a 3D illustrated student at a desk and a QR code.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, gradient, two tone, bright colors, analogous colors, illustration, graphic design, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.eiu.edu/scholarships/images/latinx.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling women posing outdoors in front of a blurred building and trees, wearing casual clothing with vibrant colors.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, pastel colors, group, portrait, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://thekeep.eiu.edu/assets/md5images/9327cc4179873f9b65727e517d3ce308.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, panorama view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

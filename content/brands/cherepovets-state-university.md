@@ -300,6 +300,59 @@ visual_term_image_urls: {}
 - Логотип Череповецкого государственного университета состоит из двух компонентов: шрифтового написания – «Череповецкий государственный университет», набранного в шрифте Calibri Bold, и графического знака: круг как символ объединения, централизации, в который вписана буква. Первые буквы двух слов из названия вуза «череповецкий» и «университет» – «Ч» и «У» – в определенном начертании имеют графическое сходство.
 - Это позволило спроектировать изобразительную часть знака с использованием графического символа, который может трактоваться как графема буквы «Ч» и «У» одновременно. Следует отметить, что из трех слов названия именно эти два слова формируют осмысленное сокращенное обозначение «Череповецкий университет».
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://sun9-43.userapi.com/impg/4njw7V2QhpHrO9dPuPLW949m_6Q3Vkc5Pheb3Q/p3S4eupy68U.jpg?size=2560x1707&amp;quality=96&amp;sign=1173b0fd24075f4c0e5fd4b3942007b1&amp;type=album" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in a lecture hall applauding, seated in wooden benches with a light green wall in the background.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, solid, blurred, light, pastel colors, analogous colors, bright colors, candid, group, amateur, photorealism, text heavy, incomplete art, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://sun9-79.userapi.com/impg/SHvfZxtzYb7PuADzusFAEkTTmGVx0Lg71Dbwgw/J7yZ-O3BtjY.jpg?size=2560x1151&amp;quality=95&amp;sign=a9ccc34a35adfbc839fa41a1a228f990&amp;type=album" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing on stage in front of a bright blue backdrop with text and cat illustrations, holding awards and confetti on the floor.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, horizontal composition, solid, pattern, bright colors, aquatic colors, complementary colors, group, live stage, staged, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://sun9-17.userapi.com/impg/LPqKEgCQicM2D_mtwaiiGiqEk0VP7j6WYX_Skw/Z0r4DCw_7sI.jpg?size=2560x1707&amp;quality=95&amp;sign=8bf9f84c845d30d7fc5487e590bac843&amp;type=album" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people posing for a photo in a grand, wood-paneled hall with digital screens displaying event information.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, textured, wood, solid, bright colors, analogous colors, complementary colors, group, interior, staged, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 4
+
+<img src="https://sun9-71.userapi.com/impg/nFlQOUUf2NKQeGk9QbqtP7RGi18c-M2Etnp_WQ/rg2-tU8TP4E.jpg?size=2560x1707&amp;quality=96&amp;sign=b9d6ff7a87c684c2104d90a91adc6ea1&amp;type=album" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five women stand on a stage at a university event; one speaks into a microphone while others listen attentively.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, rule of third, pattern, solid, textured, bright colors, analogous colors, two tone, group, candid, live stage, text heavy, graphic design, photorealism, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://sun9-34.userapi.com/impg/h0spSTlY7J7nJLcNddRuG74e-EZype97iNsGBQ/_R98Cw8vWzM.jpg?size=1620x2160&amp;quality=95&amp;sign=fe5d9e58ae3d68f731542610d2025867&amp;type=album" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in formal attire stands in an ornate hall with columns and wooden benches, wearing a lanyard with event details.
+- Keywords: moderate, soft, light on subject, low angle photo, centered composition, vertical composition, textured, wood, pattern, monotone, analogous colors, pastel colors, portrait, interior, architectural, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://sun9-27.userapi.com/impg/LRgWat5W6PwbECNYBQmCn-dc3CHm1DuSHVMTog/zK6nMyWxzOs.jpg?size=2560x1707&amp;quality=95&amp;sign=747e3215dbdd4de538f30d8aa76cdcbb&amp;type=album" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people on stage holding gifts, standing in front of a large screen displaying 'БИТВА СНО' with cartoon cats and blue lighting.
+- Keywords: colored, light on subject, bright, bird eye view, centered composition, high angle photo, solid, gradient, bright colors, aquatic colors, complementary colors, group, live stage, staged, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

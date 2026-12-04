@@ -242,3 +242,88 @@ visual_term_image_urls: {}
 
 - Be Equal Podcast Series
 - Be Equal Sonic ID Audio Available
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://newsroom.ibm.com/image/IBM_Quantum_System_Two_banner.v2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of the IBM Quantum System Two in a modern, minimalist data center with reflective surfaces and transparent enclosures.
+- Keywords: bright, soft, light on subject, panorama view, centered composition, framed image, transparent, dark, solid, grayscale, monotone, two tone, architectural, interior, product, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--fba5d9a9-002d-466f-8bb4-a7deed3e9bb8/2022-think2022-conniezhou-01.jpg?preferwebp=true&amp;width=1584" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant purple-lit stage with the word 'think' in bold letters, featuring a modern desk and gradient background.
+- Keywords: colored, bright, light on subject, centered composition, audience perspective, vertical composition, gradient, solid, monotone, bright colors, analogous colors, staged, architectural, live stage, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 3
+
+<img src="https://newsroom.ibm.com/image/Anderon_newsroom_header_%401x.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a colorful quantum wafer with bold orange text 'Anderon' and tagline 'A quantum wafer foundry' on a white background.
+- Keywords: bright, colored, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, galaxy colors, complementary colors, product, still-life, abstract, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--4e8047b1-8086-4280-8141-6a0a42b2220d/novacompbobarch.png?preferwebp=true&amp;width=1152" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating legacy to modernized architecture transformation using AI-first modernization with IBM Bob.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, light, two tone, monotone, pastel colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--487e7098-d881-4f57-be63-a2e61ca54350/04-sre-carlos-2.png?preferwebp=true&amp;width=960" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital dashboard interface displaying system health, application metrics, and operational insights with a clean, text-heavy design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, pastel colors, product, abstract, still-life, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--b5978eb6-3ba2-4041-b5ea-44c5ed809da4/leadspace-retourenlager-hermes-fulfilment-versandzentrum.jpg?preferwebp=true&amp;width=512" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall industrial storage facility with metal shelving units and a person standing in the aisle, emphasizing scale and order.
+- Keywords: natural, moderate, light on subject, vertical composition, altered perspective, rule of third, textured, solid, dark, monotone, grayscale, two tone, architectural, interior, still-life, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--b517f813-737a-44e8-a01e-ecd31e03623d/viclinicarch1.jpg?preferwebp=true&amp;width=1280" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating the ViClinic Agentive Healthcare Operating System (AHOS) with data sources, execution layer, user channels, and governance controls.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, bright colors, analogous colors, graphic design, typography, abstract, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--f0b67138-b75f-41c1-8601-76cac19ab46e/rmn9996-edit.jpg?preferwebp=true&amp;width=512" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic view of a modern city skyline with a prominent tower, waterfront, and blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, rule of third, blurred, gradient, bright colors, aquatic colors, complementary colors, architectural, landscape, sky, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast
+
+#### Image 9
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--301309a0-3761-470d-ae90-8a1731d152b7/ls-leadspace-assistant.png?preferwebp=true&amp;width=320" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface of IBM Planning Analytics with a chatbot and 3D charts, displayed at an isometric angle on a grid background.
+- Keywords: bright, soft, light on subject, corner shot, altered perspective, high angle photo, solid, pattern, light, two tone, pastel colors, complementary colors, product, staged, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, vanishing point
+
+#### Image 10
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--4c5cdf76-6809-4bde-9b4d-2873eaf30f63/filenet-architecture-diagram.png?preferwebp=true&amp;width=1536" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram of FileNet Configuration Manager's two-layer architecture with presentation, application, and data layers, highlighting governance, rollback, and dual interface features.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, gradient, light, pastel colors, bright colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+

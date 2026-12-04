@@ -426,6 +426,91 @@ visual_term_image_urls: {}
 - Yellow PMS 116 CMYK 0/19/92/0 RGB 255/206/8 HEX #ffce08
 - See pg. 29 – pg. 33 for guidance
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.datocms-assets.com/12810/1602528596-gettyimages-123167791.jpg?ar64=MTox&amp;crop=faces&amp;fit=crop&amp;fm=webp&amp;w=200" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman warmly embraces a younger person in a heartfelt hug outdoors, with a softly blurred natural background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, dark, analogous colors, monotone, candid, portrait, group, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.datocms-assets.com/12810/1726310803-oh_pic.png?ar64=MTY6OQ&amp;fill=blur&amp;fit=fill&amp;fm=webp&amp;w=640" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a patterned shirt stands outdoors in a green park, with a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, gradient, textured, monotone, analogous colors, portrait, staged, amateur, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://www.datocms-assets.com/12810/1572255543-gettyimages-1013020878.jpg?ar64=MTox&amp;crop=faces&amp;fit=crop&amp;fm=webp&amp;w=200" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with short white hair, glasses, and a red top against a light gray textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, textured, light, two tone, bright colors, complementary colors, portrait, staged, fashion, photorealism, graphic design, vintage, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.datocms-assets.com/12810/1774037287-jennifer-moffett-2026-blog-2.jpg?ar64=MTY6OQ&amp;fill=blur&amp;fit=fill&amp;fm=webp&amp;w=640" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people posing together indoors at an event, wearing name tags, with flags and a framed emblem in the background.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, wood, textured, solid, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 5
+
+<img src="https://www.datocms-assets.com/12810/1587489841-photo-pamela-gabbay.jpg?ar64=MTY6OQ&amp;fill=blur&amp;fit=fill&amp;fm=webp&amp;w=640" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with blonde hair against a dark gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, gradient, monotone, analogous colors, autumnal colors, portrait, staged, professional, photorealism, vintage, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, vignette, symmetric
+
+#### Image 6
+
+<img src="https://www.datocms-assets.com/12810/1726310803-kinslow_pic.jpg?w=400&amp;h=400&amp;crop=faces&amp;fit=crop&amp;fm=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a white shirt and striped tie against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, bright colors, portrait, staged, professional, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, neutral density filter, high contrast
+
+#### Image 7
+
+<img src="https://www.datocms-assets.com/12810/1776786669-karen-vaden-overnight-2026-blog-2.jpg?ar64=MTY6OQ&amp;fill=blur&amp;fit=fill&amp;fm=webp&amp;w=640" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of four people posing outdoors under a garden arch, dressed formally for a wedding or celebration.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, blurred, textured, background as frame, pastel colors, complementary colors, bright colors, group, portrait, bridal, photorealism, staged, vintage, shallow depth of field, fully focused subject, bokeh effect, high saturation, symmetric
+
+#### Image 8
+
+<img src="https://www.datocms-assets.com/12810/1592247354-909354997.jpg?ar64=MTY6OQ&amp;fill=blur&amp;fit=fill&amp;fm=webp&amp;w=640" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks at an event for the American Foundation for Suicide Prevention, with text overlay identifying her and her affiliation.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, audience perspective, solid, pattern, bright, monotone, two tone, high contrast, portrait, staged, candid, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.datocms-assets.com/12810/1769434259-standley-c-j-headshot-2c.jpg?ar64=MTox&amp;crop=faces&amp;fit=crop&amp;fm=webp&amp;w=360" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a man in a suit and tie, wearing glasses, against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, gradient, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.datocms-assets.com/12810/1779460848-pitt-ato-edited.png?ar64=MTY6MTM&amp;crop=faces&amp;fit=crop&amp;fm=webp&amp;q=40&amp;w=1536" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young men pose with a 'HOPE WALKS HERE #STOPSUICIDE' banner on a sunny day in a city plaza with trees and buildings in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, pattern, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

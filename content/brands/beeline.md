@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://3bqdrb5nxj.a.trbcdn.net/shop/media/goods/334x434/b40a37b7-6f75-4785-81d6-6ef9308ed2da.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Side view of a sleek black smartphone with visible buttons and ports against a plain white background.
+- Keywords: studio, moderate, light on subject, vertical composition, centered composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.beeline.com/hs-fs/hubfs/Stressed_3.png?width=730&amp;height=730&amp;name=Stressed_3.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stressed woman at her desk, hands on head, surrounded by papers and a laptop, framed in a green hexagon.
+- Keywords: bright, soft, light on subject, centered composition, framed image, audience perspective, blurred, transparent, light, monotone, bright colors, analogous colors, candid, portrait, interior, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, isolated focal point, cut-out, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://3bqdrb5nxj.a.trbcdn.net/shop/media/goods/334x434/ee6ba43f-ade4-4d3b-a14e-3a97a90dcee5.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front and back view of a light blue Huawei smartphone with a circular camera module and dark screen displaying abstract blue waves.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, gradient, dark, pastel colors, two tone, aquatic colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.beeline.com/hs-fs/hubfs/Neil%20Bryson_Beeline_Headshot%20Standing_2025.jpg?width=250&amp;name=Neil%20Bryson_Beeline_Headshot%20Standing_2025.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a suit, with a blurred bright background and soft studio lighting.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, blurred, bright, gradient, monotone, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://static.beeline.ru/upload/images/banners/26324_mp_service_img.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying a mobile app interface with service options and text in Russian, set against a dark background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, transparent, monotone, two tone, product, staged, still-life, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://static.beeline.ru/upload/dpcupload/contents/342/mini-bs.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio-rendered product shot of a gray industrial electronic device with cables, set against a clean white background.
+- Keywords: studio, soft, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.beeline.com/hs-fs/hubfs/compliance_transparent-1.png?width=267&amp;height=267&amp;name=compliance_transparent-1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular graphic design with alternating shield and circle shapes in a gradient of teal to gold, forming a symmetrical, abstract emblem.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, transparent, solid, gradient, analogous colors, pastel colors, aquatic colors, abstract, graphic design, still-life, illustration, symmetric, fully focused subject, isolated focal point, multiple focal points, negative space, high saturation
+
+#### Image 8
+
+<img src="https://3bqdrb5nxj.a.trbcdn.net/shop/media/goods/334x434/5e9c0b32-b6cd-48e8-a495-3a98af81d8f8.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dual-view product shot of a gray Huawei smartphone with red screen display, showcasing rear camera module and branding.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, gradient, two tone, complementary colors, sunset colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://3bqdrb5nxj.a.trbcdn.net/shop/media/goods/334x434/f9317ba8-b3e2-485c-8152-73dcdaf0ce60.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying a pastel-colored abstract wallpaper with two overlapping bubbles in blue and beige.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, solid, light, pastel colors, two tone, complementary colors, product, still-life, staged, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.beeline.com/hs-fs/hubfs/AI-Generated%20Media/Images/BE%20direct%20sourcing%20image.webp?width=570&amp;height=428&amp;name=BE%20direct%20sourcing%20image.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses and a light blue shirt sits in a blurred office setting, with a smartphone displaying profile avatars to the side.
+- Keywords: soft, natural, light on subject, centered composition, framed image, corner shot, blurred, textured, wood, pastel colors, analogous colors, bright colors, portrait, staged, candid, photorealism, graphic design, incomplete art, shallow depth of field, bokeh effect, fully focused subject, cut-out, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

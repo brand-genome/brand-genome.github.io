@@ -354,6 +354,91 @@ visual_term_image_urls: {}
 - Whilst – try to avoid using it. It’s a clumsy word. Use ‘while’ instead.
 - Wi-Fi – capital ‘W’ and ‘F’, hyphenated.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bournemouth.ac.uk/sites/default/files/styles/b_16_9_desktop/public/assets/images/Student-using-laptop-in-student-centre-summary-2.jpg?itok=s4iakEzy" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a yellow hoodie wearing headphones works on a laptop by a window in a modern indoor setting.
+- Keywords: natural, light on subject, soft, rule of third, audience perspective, centered composition, blurred, transparent, textured, bright colors, analogous colors, complementary colors, candid, portrait, interior, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.bournemouth.ac.uk/sites/default/files/styles/b_16_9_desktop/public/assets/images/Beach-huts-along-Bournemouth-beach.jpg?itok=89ipF_BB" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful beach huts line a sandy shore under a bright blue sky with gentle waves in the background.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, rule of third, textured, solid, bright colors, complementary colors, aquatic colors, landscape, candid, architectural, photorealism, incomplete art, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.bournemouth.ac.uk/sites/default/files/assets/images/talbot-campus-facilities.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a modern university campus with students walking along paved pathways surrounded by contemporary buildings under a clear sky.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, rule of third, textured, gradient, monotone, analogous colors, bright colors, architectural, landscape, candid, photorealism, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.bournemouth.ac.uk/sites/default/files/assets/images/tom-rayner-web-quote.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a black t-shirt sits at a table in a library with bookshelves blurred in the background.
+- Keywords: light on subject, soft, bright, centered composition, vertical composition, audience perspective, blurred, textured, monotone, bright colors, analogous colors, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="http://www.bournemouth.ac.uk/sites/default/files/styles/b_16_9_desktop/public/assets/images/students-in-weston-library.jpeg?itok=2KbYGOfY" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women browsing books in a well-lit library, viewed from a high angle.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, altered perspective, textured, solid, light, bright colors, analogous colors, two tone, candid, interior, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.bournemouth.ac.uk/sites/default/files/styles/b_16_9_desktop/public/assets/images/meet-us-pg.jpg?itok=Zl3_4n2t" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women interacting at a university service desk with computers and promotional materials in a bright, modern office setting.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, rule of third, solid, textured, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://stories.bournemouth.ac.uk/discover-bournemouth-and-beyond/assets/MGY3ZCwHjV/drone-loop-frame-0ms-750x422.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a coastal city with a pier extending into the sea, under a cloudy sky.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, panorama view, textured, blurred, gradient, aquatic colors, monotone, analogous colors, landscape, architectural, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, low saturation
+
+#### Image 8
+
+<img src="https://www.bournemouth.ac.uk/sites/default/files/styles/b_16_9_desktop/public/assets/images/apprenticeships-wide-summary.jpg?itok=FvGxfxsA" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four individuals pose with awards at the Dorset Apprenticeship Awards 2024 event, standing in front of a branded backdrop.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, gradient, bright colors, analogous colors, pastel colors, group, portrait, staged, text heavy, typography, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.bournemouth.ac.uk/sites/default/files/styles/b_16_9_desktop/public/assets/images/library-sculpture.jpg?itok=DenAM0_g" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern sculpture in front of a Library & Learning Centre, with blurred foreground plants and reflective surfaces.
+- Keywords: natural, bright, light on subject, centered composition, altered perspective, framed image, blurred, textured, transparent, monotone, two tone, analogous colors, architectural, abstract, still-life, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, vanishing point
+
+#### Image 10
+
+<img src="https://www.bournemouth.ac.uk/sites/default/files/assets/images/KJ-2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling blonde woman in a light gray top, photographed in a studio setting with soft lighting and a neutral background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, pastel colors, monotone, bright colors, portrait, staged, beauty, photorealism, graphic design, illustration, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

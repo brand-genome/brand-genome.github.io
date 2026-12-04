@@ -280,6 +280,91 @@ visual_term_image_urls: {}
 - When placing the logo on a colored background, be sure there is a high contrast between the field of color and the logo. Pay special attention to readability and accessibility in every circumstance.
 - Use best judgment based on color contrast and readability and to avoid confusion with competitive university brands.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://news.drake.edu/wp-content/uploads/2020/09/cropped-android-chrome-256x256-1-300x300.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold blue letter 'D' with a gradient effect on a white background, centered and stylized for graphic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+#### Image 2
+
+<img src="https://localist-images.azureedge.net/photos/52676186565355/square_300@2x/45217ba57c3feb6b0e31ff5a43921725a3c48817.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four men posing with a golf cart outdoors on a sunny day, wearing casual attire and hats.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, point of view shot, blurred, textured, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://apply-drake-edu.cdn.technolutions.net/www/images/Email%20header%20Apply%20now%20generic%20.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bulldog in a blue sweater is featured in a promotional image for Drake University with bold text urging applicants to apply now.
+- Keywords: bright, studio, light on subject, centered composition, low angle photo, audience perspective, solid, transparent, bright colors, complementary colors, two tone, portrait, staged, product, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://apply-drake-edu.cdn.technolutions.net/www/images/Sneak%20Peek%20header.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bulldog mascot in a harness runs on a track at Drake University, with promotional text overlaying the image.
+- Keywords: natural, bright, light on subject, corner shot, framed image, centered composition, textured, blurred, solid, bright colors, two tone, complementary colors, action, staged, candid, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://localist-images.azureedge.net/photos/52923523122958/card@2x/5e59a6d1a10d241c1bd23677b80ff519a5419c06.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people from Drake University pose with flags and a banner at an outdoor event, surrounded by a crowd and trucks.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, blurred, bright colors, complementary colors, analogous colors, group, candid, amateur, text heavy, photorealism, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://oncampus.wp.drake.edu/wp-content/uploads/sites/88/2023/06/20200528_Campus_Spring63-1038x576.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, symmetrical campus pathway lined with trees and banners leading to a red brick building with a steeple.
+- Keywords: natural, bright, soft, centered composition, framed image, audience perspective, textured, background as frame, bright colors, analogous colors, complementary colors, architectural, landscape, botanical, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 7
+
+<img src="https://localist-images.azureedge.net/photos/52923523122958/square_300@2x/5e59a6d1a10d241c1bd23677b80ff519a5419c06.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people holding a Drake University banner at an outdoor event, with a truck and crowd in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, blurred, textured, bright colors, analogous colors, two tone, group, candid, amateur, text heavy, photorealism, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://news.drake.edu/wp-content/uploads/2024/04/pumpkin-bbc-winner_2024-300x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bulldog dressed in a royal blue and gold costume with a crown, being held by hands, against a dark blue background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, bright colors, complementary colors, analogous colors, staged, portrait, live stage, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://localist-images.azureedge.net/photos/52923762245172/card@2x/83fbf299131fa924954470057384119cea0e34ea.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five people posing together outdoors on a sunny day, wearing casual clothes and sunglasses, with a park-like background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://localist-images.azureedge.net/photos/51969181695842/square_300@2x/b4f37ad50e4664b304138929d49a4c8723fe9b79.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue background with white text promoting an interfaith youth leadership camp, featuring bold typography and a clean design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, dark, light, monotone, two tone, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

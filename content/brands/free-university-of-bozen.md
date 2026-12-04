@@ -74,6 +74,91 @@ visual_term_image_urls: {}
 - [https://aws.unibz.it/exup/en/Account/Logon?ReturnUrl=%2fexup%2fit%2fApplication%2fIndex](https://aws.unibz.it/exup/en/Account/Logon?ReturnUrl=%2fexup%2fit%2fApplication%2fIndex)
 - [http://www.unibz.it](http://www.unibz.it)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.unibz.it/assets/Images/Faculty-Economics/EDUNEXT-EU-BAR_White_unibz.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horizontal banner displaying logos of European and Italian institutions, including EU, Ministry of University and Research, Italia domani, EDUNEXT, and Free University of Bozen.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, bright colors, complementary colors, two tone, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.unibz.it/assets/Newsroom/2021_08_Lanz-Oswald_2s__FocusFillMaxWyIwLjAwIiwiMC4wMCIsNjg4LDUxNl0.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white shirt stands in a hallway, facing the camera with a neutral expression, against a softly blurred background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, audience perspective, blurred, textured, dark, monotone, two tone, bright colors, portrait, staged, interior, photorealism, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, vanishing point, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.unibz.it/assets/Newsroom/Downloads/Personen/Prof__FocusFillMaxWyIwLjAwIiwiMC4wMCIsNjg4LDUxNl0.-Marco-Gobbetti.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands in a modern office hallway with plants and tables in the background, lit by natural light.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, light, monotone, two tone, grayscale, portrait, staged, interior, photorealism, fully focused subject, shallow depth of field, isolated focal point, vanishing point, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.unibz.it/assets/Images/Faculty-Design/elisabeth_tauber_03__FocusFillMaxWyIwLjAwIiwiMC4wMCIsNjg4LDUxNl0.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a patterned blue blouse engaged in conversation, with a softly lit indoor background and blurred surroundings.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, solid, blurred, light, bright colors, analogous colors, autumnal colors, portrait, candid, interior, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.unibz.it/assets/Images/Faculty-Economics/Prof__FocusFillMaxWyIwLjAwIiwiMC4wMCIsNjg4LDUxNl0.-Marjaana-Gunkel_quer.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a dark blazer stands in a wooden lecture hall, hands resting on a seat, with rows of empty benches behind her.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, wood, textured, blurred, monotone, analogous colors, pastel colors, portrait, staged, interior, photorealism, illustration, graphic design, fully focused subject, shallow depth of field, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.unibz.it/assets/Newsroom/2024-05_Alber-Birgit_2s__FocusFillMaxWyIwLjAwIiwiMC4wMCIsNjg4LDUxNl0.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with curly red hair, wearing a black top and necklace, standing in a modern indoor setting with blurred glass background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, light, monotone, analogous colors, bright colors, portrait, staged, professional, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.unibz.it/assets/Images/Faculty-Design/DES-slider-01__FocusFillMaxWyIwLjAwIiwiMC4wMCIsNzQwLDQxNl0.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person walks down a bright, arched hallway in a modern interior space with minimal decor and natural lighting.
+- Keywords: bright, natural, soft, centered composition, point of view shot, framed image, solid, light, monotone, two tone, grayscale, architectural, interior, candid, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.unibz.it/assets/Images/Services/Language-Test__FocusFillMaxWyIwLjAwIiwiMC4wMCIsMzQ2LDI2MF0.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people seated at a long table, engaged in conversation, with a shallow depth of field emphasizing the foreground subjects.
+- Keywords: soft, light on subject, natural, audience perspective, rule of third, centered composition, blurred, solid, light, bright colors, complementary colors, two tone, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high saturation, negative space
+
+#### Image 9
+
+<img src="https://www.unibz.it/assets/Images/Faculty-Scitech/Prof-Gasparella-Andrea-unibz__FocusFillMaxWyItMC4wMSIsIi0wLjI1IiwzNDYsMjYwXQ.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green sweater stands between two industrial machines in a well-lit technical room.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, textured, light, monotone, analogous colors, bright colors, portrait, interior, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.unibz.it/assets/Images/Applicants/Incoming-students-unibz-1__FocusFillMaxWyItMC4wNiIsIjAuMTUiLDUyNCwyOTVd.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young adults walking together outdoors in a city, dressed warmly in winter clothing, with buildings and trees in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, solid, monotone, analogous colors, dark, candid, group, street, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

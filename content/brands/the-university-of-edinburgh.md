@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ed.ac.uk/sites/default/files/styles/card_image_top_extra_small/public/2026-06/GettyImages-1449338007.jpg.webp?itok=U6oAmAgz" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman lies on a bed in a softly lit room, clutching her stomach, with natural light streaming through a window.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, vertical composition, textured, solid, light, pastel colors, monotone, two tone, portrait, candid, interior, photorealism, vintage, incomplete art, fully focused subject, mid shot, shallow depth of field, negative space, asymmetry, low contrast
+
+#### Image 2
+
+<img src="https://alumni.ed.ac.uk/sites/default/files/styles/convert_to_webp/public/thumbnails/image/upcoming-900x400.jpg.webp?itok=ir2b7nXO" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling woman with blonde hair, captured in natural light with a blurred background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, dark, textured, pastel colors, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://semester-dates.ed.ac.uk/sites/default/files/styles/banner_1500x275/public/banner/semester-dates-banner.jpg.webp?itok=2bP8FB2O" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large lecture hall filled with students attentively listening to a professor at the front, captured in a wide panoramic shot.
+- Keywords: bright, natural, light on subject, panorama view, audience perspective, high angle photo, solid, light, bright colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://alumni.ed.ac.uk/sites/default/files/styles/convert_to_webp/public/thumbnails/image/engin_volunteering_poster_0.png.webp?itok=boObqQYz" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design banner with purple background and white center, promoting online volunteering to help Ukrainians learn English.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, bright colors, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://university-of-sanctuary.ed.ac.uk/themes/upstream/wpp_theme/images/footer-affiliations.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale graphic design featuring logos and text of academic institutions, arranged horizontally with minimal background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, low saturation, low contrast, negative space
+
+#### Image 6
+
+<img src="https://study.ed.ac.uk/sites/default/files/styles/card_image_top_large/public/2025-01/Accomodation_0.jpg.webp?itok=gkr3v2lm" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern multi-story building with white and brown facades, surrounded by green lawn and leafy shrubs, viewed from a garden perspective.
+- Keywords: natural, soft, moderate, centered composition, framed image, audience perspective, textured, solid, background as frame, monotone, two tone, analogous colors, architectural, landscape, botanical, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, negative space, low contrast
+
+#### Image 7
+
+<img src="https://www.ed.ac.uk/sites/default/files/styles/card_image_top_large/public/2024-11/Accomodation.jpg.webp?itok=dLXyG8Ls" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern white and brown building complex with a green courtyard, framed by leafy and bare branches in the foreground.
+- Keywords: natural, soft, moderate, framed image, centered composition, rule of third, textured, solid, background as frame, monotone, two tone, analogous colors, architectural, landscape, botanical, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, negative space, low contrast
+
+#### Image 8
+
+<img src="https://alumni.ed.ac.uk/sites/default/files/styles/card_image_top/public/thumbnails/image/140469032_0.jpg.webp?itok=VrSi9hFc" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of vintage books arranged in a corner, showcasing worn spines in pastel and earthy tones.
+- Keywords: moderate, natural, soft, corner shot, high angle photo, altered perspective, textured, dark, solid, pastel colors, analogous colors, autumnal colors, still-life, interior, historical, vintage, photorealism, text heavy, close up shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.ed.ac.uk/sites/default/files/styles/card_image_top_large/public/thumbnails/image/golden-boy-window.png.webp?itok=r8rlXxMY" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of golden statues atop a white arched structure, with blurred background and focused central figure.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, framed image, blurred, background as frame, transparent, monotone, two tone, grayscale, architectural, still-life, abstract, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.ed.ac.uk/sites/default/files/styles/convert_to_webp/public/imports/fileManager/staff-news.jpg.webp?itok=_J1OabYk" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young adults interacting in a modern, brightly lit lounge area with blue furniture and casual attire.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, graphic design, incomplete art, mid shot, partly focused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

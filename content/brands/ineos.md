@@ -81,6 +81,91 @@ visual_term_image_urls: {}
 - [http://www.ineos.com](http://www.ineos.com)
 - [http://ineos.com](http://ineos.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://res.cloudinary.com/ineoslive/image/upload/c_auto,w_1280/IneosCapitalv3/contentassets/332472ded52d4a3e8e73c6102169122e/lavera-france_low-res-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of an industrial port complex with storage tanks, refineries, and coastal infrastructure near a large body of water.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, blurred, monotone, aquatic colors, grayscale, landscape, architectural, historical, photorealism, graphic design, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 2
+
+<img src="https://www.ineos.com/contentassets/711633002e974b44b7cbf08f0f03bfcf/cgregory-ineos-britannia_20210124_cam00606-1024x1024.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek INEOS sailboat glides on turquoise waters with Barcelona's skyline and Sagrada Familia in the background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, rule of third, blurred, textured, bright colors, aquatic colors, complementary colors, landscape, action, architectural, photorealism, text heavy, typography, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.ineos.com/globalassets/ineos-group/sites/images/zandvliet.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large container ship docked at a port with cranes and colorful shipping containers under a bright sky.
+- Keywords: bright, natural, light on subject, panorama view, low angle photo, rule of third, textured, blurred, bright colors, complementary colors, aquatic colors, landscape, architectural, action, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://res.cloudinary.com/ineoslive/image/upload/c_auto,w_1280/IneosCapitalv3/contentassets/2faad6d91a6d42cc89fda337bd55d0ec/launch-resizes.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large red and black INEOS Energy ship docked at a port with steam rising, under an overcast sky.
+- Keywords: natural, soft, moderate, low angle photo, rule of third, centered composition, textured, solid, blurred, two tone, analogous colors, bright colors, architectural, landscape, action, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, motion capture, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.ineos.com/globalassets/ineos-group/businesses/ineos-olefins-and-polymers-europe/images/construction-headers.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of construction workers and cranes against a vibrant sunset sky, capturing the essence of urban development.
+- Keywords: natural, soft, light on subject, rule of third, panorama view, horizontal composition, gradient, blurred, bright, sunset colors, analogous colors, warm tones, architectural, landscape, candid, photorealism, silhouette, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.ineos.com/globalassets/headers/business-5.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a modern office meeting room, discussing work around a table with large windows and city view.
+- Keywords: natural, bright, light on subject, panorama view, rule of third, audience perspective, transparent, blurred, monotone, grayscale, two tone, group, interior, candid, photorealism, staged, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://res.cloudinary.com/ineoslive/image/upload/c_auto,w_1280/IneosCapitalv3/contentassets/a1d77904dc5e481993068a81598e32e5/chocolate-bayou-solar.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a solar farm at sunset with rows of panels reflecting warm orange and pink hues across the horizon.
+- Keywords: natural, colored, light on subject, bird eye view, centered composition, high angle photo, gradient, blurred, dark, sunset colors, analogous colors, bright colors, landscape, sky, architectural, photorealism, symmetric, vanishing point, wide angle shot, fully focused subject, multiple focal points, high contrast
+
+#### Image 8
+
+<img src="https://res.cloudinary.com/ineoslive/image/upload/c_auto,w_1280/IneosCapitalv3/contentassets/69b360dabd9346b091d2800e0ba2bba4/ineos-and-the-daily-mile-10-year-partnership.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of children and adults, including a person in a wheelchair, pose together outdoors at a school or community event on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, blurred, textured, bright colors, pastel colors, complementary colors, group, candid, amateur, photorealism, staged, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://res.cloudinary.com/ineoslive/image/upload/w_864,c_fill,f_auto,dpr_2.0/IneosCapitalv3/globalassets/inch-magazine/issue-4/images/ineos-marathon-banner.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A runner in a marathon wearing an INEOS and Virgin Money bib, captured mid-stride with blurred background and bright daylight.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, street, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 10
+
+<img src="https://res.cloudinary.com/ineoslive/image/upload/c_auto,w_1280/IneosCapitalv3/contentassets/d733abec1b104a869ffd6856799b6e9a/palng_2_trains_nw_1berth_lowres.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of an industrial facility along a river, surrounded by green wetlands and waterways.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, gradient, aquatic colors, analogous colors, architectural, landscape, staged, illustration, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

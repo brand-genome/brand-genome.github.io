@@ -71,6 +71,67 @@ visual_term_image_urls: {}
 - [https://www.pmi.org.in](https://www.pmi.org.in)
 - [http://www.pmi.org](http://www.pmi.org)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pmi.org/-/media/pmi/headless-images/homepage/connect-network.png?iar=0&amp;rev=c34cec07c00e4edda22c1ead1bf48bfb&amp;w=200" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five people in matching white shirts with colorful text stand together, smiling, against a blurred dark background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, dark, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.pmi.org/-/media/pmi/headless-images/certifications/certification-landing/shape-container-capm.png?iar=0&amp;rev=0b84c48d01e3450aa6175a550cf31357&amp;sc_lang=en&amp;w=200" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular abstract image with a blue gradient and a horizontal cut-out, creating a minimalist and modern design.
+- Keywords: soft, colored, light on subject, centered composition, vertical composition, symmetric, gradient, solid, light, monotone, aquatic colors, analogous colors, abstract, still-life, product, graphic design, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, artificial shadow
+
+#### Image 3
+
+<img src="https://www.pmi.org/-/media/pmi/headless-images/certifications/certification-landing/shape-container-specialized.png?h=572&amp;iar=0&amp;w=600&amp;rev=2477c70572594961b91372b29b804063&amp;sc_lang=en" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A folded brown paper shape with a central crease, creating a 3D illusion against a transparent background.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, altered perspective, transparent, solid, textured, monotone, two tone, analogous colors, abstract, still-life, product, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, artificial shadow, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.pmi.org/-/media/pmi/headless-images/homepage/pmp_certified_phase2_hero.png?h=640&amp;iar=0&amp;w=640&amp;rev=c4bbca2d42144668b0f020c7b5ab5123&amp;sc_lang=en" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a dark suit with purple gradient background and 'Certified PMP®' text overlay.
+- Keywords: colored, studio, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, dark, monotone, two tone, sunset colors, portrait, staged, fashion, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, cut-out
+
+#### Image 5
+
+<img src="https://www.pmi.org/-/media/pmi/headless-images/homepage/level-up-your-skills.png?iar=0&amp;rev=95dc763036e746e88d5a0d5d62ac3fc4&amp;w=200" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid group shot of people seated in an audience, focused forward, with blurred background and moderate lighting.
+- Keywords: moderate, natural, light on subject, audience perspective, rule of third, vertical composition, blurred, solid, dark, monotone, two tone, low saturation, candid, group, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, low contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.pmi.org/-/media/pmi/headless-images/certifications/certification-landing/shape-container-pmp.png?iar=0&amp;rev=98eac2edcd0b4278aa89415e5ab4fdef&amp;sc_lang=en&amp;w=200" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple gradient triangle with a central vertical fold, resembling a folded paper or abstract geometric design.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, symmetric, solid, gradient, dark, monotone, analogous colors, abstract, still-life, product, graphic design, illustration, fully focused subject, isolated focal point, close up shot, negative space
+
+#### Image 7
+
+<img src="https://www.pmi.org/-/media/pmi/headless-images/homepage/give-back.png?iar=0&amp;rev=2ec79350c4214c6cb1884e442ce0f8d4&amp;w=200" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People packing boxes in a well-lit indoor space, likely a warehouse or store, with focus on teamwork and activity.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

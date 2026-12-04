@@ -389,6 +389,91 @@ visual_term_image_urls: {}
 - To download the Affinity Partner badges, please go to channel.A10networks.com/English.
 - For eligibility and use of partner-level badges, please contact A10partners@A10networks.com.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.a10networks.com/wp-content/uploads/A10-AI-Firewall-Product-Guardrail-Management-Alt.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a software dashboard for AI guardrail management with a dark sidebar and light content area.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, product, staged, abstract, graphic design, text heavy, typography, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.a10networks.com/wp-content/uploads/Blog-Making-a-FUS-out-of-WAPP_Sidebar.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital illustration with glowing cubes and text promoting unified platform protection for the app ecosystem.
+- Keywords: colored, light on subject, bright, bird eye view, centered composition, altered perspective, gradient, blurred, dark, galaxy colors, complementary colors, bright colors, abstract, graphic design, still-life, typography, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.a10networks.com/wp-content/uploads/Dhrupad-350x350-1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man with gray hair, glasses, and a suit, smiling against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.a10networks.com/wp-content/uploads/GSLB_StopLosingCustomers_Img-1536x1003.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A businessman in a suit walks through a modern office doorway, carrying a briefcase, framed by geometric color overlays.
+- Keywords: moderate, natural, light on subject, rule of third, framed image, vertical composition, gradient, pattern, transparent, two tone, complementary colors, aquatic colors, staged, architectural, abstract, graphic design, photorealism, incomplete art, motion blur, partly focused subject, multiple focal points, motion capture, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.a10networks.com/wp-content/uploads/Featured-Product_A10-Control-Tour-Lg.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a software dashboard displaying device analytics, resource utilization, and traffic metrics with a clean, modern interface.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, pastel colors, two tone, product, still-life, abstract, graphic design, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.a10networks.com/wp-content/uploads/battle-for-access-standards-267x300.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale newspaper page with text-heavy layout, diagrams, and headlines about communications standards and data symposiums.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, grayscale, monotone, two tone, historical, still-life, amateur, typography, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, low saturation
+
+#### Image 7
+
+<img src="https://www.a10networks.com/wp-content/uploads/MulticloudWebinarMarquee_1500x750-768x384.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white outline of a gear and clouds on a solid blue background, symbolizing cloud computing or technology.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, dark, monotone, two tone, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://s201.q4cdn.com/775649631/files/images/environmental-commitment-b.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Green electric vehicle parking signs on a modern building exterior under a clear blue sky.
+- Keywords: natural, bright, light on subject, corner shot, vertical composition, rule of third, solid, textured, bright colors, analogous colors, two tone, architectural, street, still-life, text heavy, photorealism, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.a10networks.com/wp-content/uploads/Intro_A10-AI-Solutions-Predictive-Performance-300x168.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with glasses in a dimly lit room, framed by geometric shapes, with code reflected in her lenses.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, blurred, background as frame, two tone, complementary colors, analogous colors, portrait, staged, abstract, graphic design, photorealism, incomplete art, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.a10networks.com/wp-content/uploads/A10-Brand-Guide@2x-300x166.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue brand guidelines cover for A10 Networks with vertical text repetition on the right and minimal text on the left.
+- Keywords: dark, soft, colored, vertical composition, centered composition, corner shot, solid, gradient, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

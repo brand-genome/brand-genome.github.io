@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.aerosociety.com/media/3701/dukeofargyll.jpg?width=374.251497005988&amp;height=500" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage portrait of an elderly man in formal attire, framed ornately and mounted on a wooden wall.
+- Keywords: soft, light on subject, moderate, centered composition, framed image, vertical composition, wood, textured, solid, monotone, two tone, dark, portrait, historical, interior, vintage, photorealism, illustration, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.aerosociety.com/media/15221/thin-af_irc002.jpg?width=500&amp;height=208.8084378563284" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person interacts with a flight simulator display, viewed from the side with multiple screens showing cockpit views.
+- Keywords: dark, moderate, light on subject, point of view shot, audience perspective, centered composition, blurred, solid, monotone, pastel colors, bright colors, staged, action, live stage, illustration, graphic design, cartoon, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.aerosociety.com/media/3817/air_power1.jpg?anchor=center&amp;mode=crop&amp;width=200&amp;height=200&amp;mode=scale&amp;bgcolor=f5f5f5&amp;rnd=131951488850000000" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fighter jet in flight against a cloudy sky, captured from a low angle with natural lighting and sharp focus on the aircraft.
+- Keywords: natural, light on subject, moderate, low angle photo, centered composition, vertical composition, blurred, gradient, light, monotone, grayscale, two tone, action, sky, staged, photorealism, illustration, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.aerosociety.com/media/15256/air-transport-london-city-skyline.jpg?anchor=center&amp;mode=crop&amp;width=200&amp;height=200&amp;mode=scale&amp;bgcolor=f5f5f5&amp;rnd=132545891670000000" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An airplane approaches for landing over a city skyline during golden hour, with clear skies and urban buildings in the background.
+- Keywords: natural, bright, light on subject, rule of third, horizontal composition, centered composition, blurred, gradient, sunset colors, analogous colors, bright colors, landscape, action, sky, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, motion capture
+
+#### Image 5
+
+<img src="https://www.aerosociety.com/media/3816/greenerbydesign1.jpg?anchor=center&amp;mode=crop&amp;width=200&amp;height=200&amp;mode=scale&amp;bgcolor=f5f5f5&amp;rnd=131951488850000000" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A commercial airplane flying high in a clear blue sky, leaving multiple white contrails behind.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, vertical composition, solid, blue, monotone, two tone, bright colors, sky, action, landscape, photorealism, incomplete art, motion capture, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.aerosociety.com/media/10327/hal-official-20181004-0753-011.jpg?anchor=center&amp;mode=crop&amp;width=1267&amp;height=1080&amp;rnd=133286148540000000" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A schoolgirl in uniform holds a model airplane, posing in front of a Royal Air Force banner at an indoor event.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, textured, blurred, solid, bright colors, complementary colors, analogous colors, candid, action, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.aerosociety.com/media/11933/caes-space-jou.jpg?anchor=center&amp;mode=crop&amp;width=378&amp;height=213&amp;rnd=132106848740000000" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned graphic design cover of the CEAS Space Journal with centered text and a gradient background.
+- Keywords: bright, moderate, colored, centered composition, vertical composition, corner shot, solid, gradient, dark, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.aerosociety.com/media/10756/uk-satellite-view-nats.png?crop=0.27508768435195596,0.27281746031746029,0.021875195288089053,0.094994121374363055&amp;cropmode=percentage&amp;width=774&amp;height=435&amp;rnd=131969725560000000" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a world map with glowing blue lines representing global network connections.
+- Keywords: bright, colored, light on subject, bird eye view, centered composition, altered perspective, dark, textured, transparent, monotone, aquatic colors, bright colors, abstract, landscape, graphic design, illustration, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, vanishing point
+
+#### Image 9
+
+<img src="https://www.aerosociety.com/media/23186/atmsg_webpage_001.jpg?width=500&amp;height=281.30434782608694" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic aviation scene with airplanes flying around a glowing digital globe, near an airport control tower, with data overlays.
+- Keywords: bright, light on subject, colored, low angle photo, centered composition, altered perspective, gradient, dark, blurred, galaxy colors, complementary colors, bright colors, abstract, action, staged, graphic design, illustration, typography, multiple focal points, partly focused subject, radial blur, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.aerosociety.com/media/27888/plaque-2.jpg?anchor=center&amp;mode=crop&amp;width=774&amp;height=435&amp;rnd=134067243650000000" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four elderly men stand in front of a green wall with a plaque commemorating the Aeronautical Heritage Award at Royal Aircraft Establishment, Bedford.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, solid, dark, monotone, analogous colors, group, portrait, historical, photorealism, text heavy, vintage, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

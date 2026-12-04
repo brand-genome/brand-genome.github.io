@@ -247,3 +247,88 @@ visual_term_image_urls: {}
 - The two waves should always be combined as presented on the previous page. Using only one of the waves is not permitted.
 - Using the wavy gradients texture pattern many times on the same layout is not permitted.
 - Do not stretch, deform, or change the texture.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ispe.org/sites/default/files/training/2023%20training/GMP-training-750px.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technician in a lab coat and mask inspects a product near industrial machinery in a cleanroom environment.
+- Keywords: moderate, soft, light on subject, rule of third, centered composition, audience perspective, blurred, solid, light, monotone, pastel colors, two tone, candid, product, still-life, photorealism, graphic design, text heavy, mid shot, fully focused subject, shallow depth of field, low saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://ispewebassets.org/files/styles/homepage_slider_medium/public/2026-06/iStock-1210864965_0.jpg.webp?itok=kWidt-5v" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing blue and cyan wave pattern on a dark blue background, creating a futuristic abstract design.
+- Keywords: colored, light on subject, bright, centered composition, vertical composition, altered perspective, solid, dark, gradient, analogous colors, monotone, aquatic colors, abstract, still-life, graphic design, wave pattern, illustration, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://ispe.org/sites/default/files/2025-06/BTEC%20ISPE%2000001.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Scientists in cleanroom suits work at a lab bench with equipment under bright lighting.
+- Keywords: bright, light on subject, colored, point of view shot, audience perspective, centered composition, pattern, textured, transparent, bright colors, two tone, analogous colors, candid, group, interior, photorealism, text heavy, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://ispewebassets.org/files/styles/teaser_image/public/2026-05/Oligonucleotide%20Manufacturing-blog-750px.jpg?itok=B_ejQf2J" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a white protective suit walks through a clean, brightly lit industrial facility with stainless steel tanks and pipes.
+- Keywords: bright, light on subject, hard, centered composition, rule of third, audience perspective, solid, textured, monotone, pastel colors, aquatic colors, architectural, interior, staged, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://ispe.org/sites/default/files/women-in-pharma/Mentor%20Program/WIP%20Mentorship750px.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals shaking hands in a bright, modern office setting, conveying collaboration and success.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, transparent, bright colors, analogous colors, pastel colors, group, staged, portrait, photorealism, graphic design, illustration, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://jobs.ispe.org/themes/nextgen/images/home/skills-cover.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smartphones displaying job overview screens with charts and text, set against a clean white background.
+- Keywords: bright, soft, light on subject, corner shot, altered perspective, centered composition, solid, transparent, monotone, two tone, bright colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, negative space, symmetric, cut-out
+
+#### Image 7
+
+<img src="https://ispe.org/sites/default/files/initiatives/APQ%20Program/pda-guide-thumbnail.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy cover of the ISPE-PDA guide with blue vertical bars and logos, set against a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, monotone, two tone, aquatic colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://ispe.org/sites/default/files/assets/images/membership/tizra-membership-page-500x300.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person using a tablet to read a document on water system commissioning, viewed from over the shoulder in a well-lit indoor setting.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, high angle photo, solid, light, blurred, bright colors, analogous colors, two tone, candid, product, interior, text heavy, graphic design, photorealism, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://ispewebassets.org/files/styles/teaser_image/public/2026-03/Board-Chair_Vivianne%20Arencibia.jpg?itok=HRJ2Jj0W" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Vivianne Arencibia with a text overlay on a split background, featuring soft studio lighting and a clean, modern design.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://ispewebassets.org/files/styles/site_hero_1_medium/public/2025-05/EU25-v1-lg.jpg.webp?itok=cQumMarY" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience at a conference hall watching a presentation on stage with blue lighting and large screens displaying text and imagery.
+- Keywords: colored, light on subject, moderate, audience perspective, high angle photo, centered composition, solid, gradient, textured, aquatic colors, analogous colors, two tone, live stage, group, candid, text heavy, graphic design, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+

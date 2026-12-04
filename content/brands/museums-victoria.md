@@ -434,6 +434,91 @@ visual_term_image_urls: {}
 - BRAND PERSONALITY The Courageous Leader – determined to improve the world
 - BRAND PERSONALITY The Playful Creator – contextually expressing unconventional thinking and change
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://collections.museumsvictoria.com.au/content/media/18/278918-thumbnail.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red vintage-style suitcase is open, revealing its interior, with a tag attached, set against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, light, bright colors, monotone, two tone, product, still-life, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://collections.museumsvictoria.com.au/content/media/45/922595-thumbnail.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of an ancient coin featuring a profile bust with inscriptions 'CAESAR' and 'SATRAN' on a dark, textured background.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, textured, grayscale, monotone, two tone, historical, still-life, product, vintage, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://collections.museumsvictoria.com.au/content/media/47/1753197-thumbnail.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up selfie of a woman with gray-streaked hair, wearing a black top, in front of a row of labeled white storage boxes.
+- Keywords: soft, light on subject, natural, point of view shot, centered composition, vertical composition, textured, solid, dark, monotone, two tone, portrait, selfie, candid, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://collections.museumsvictoria.com.au/content/media/36/2061886-thumbnail.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio photograph of an ancient terracotta vase with black-figure decoration, featuring stylized floral and animal motifs.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, blurred, monotone, two tone, autumnal colors, still-life, historical, product, vintage, wave pattern, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://collections.museumsvictoria.com.au/content/media/15/275215-thumbnail.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a textured, patterned fabric with reddish-brown geometric shapes on a dark background, displayed diagonally.
+- Keywords: dark, soft, light on subject, corner shot, high angle photo, vertical composition, solid, textured, monotone, two tone, autumnal colors, still-life, historical, product, vintage, wave pattern, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://collections.museumsvictoria.com.au/content/media/48/885798-thumbnail.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a necklace made of ivory-like tusks arranged in a fan shape against a dark textured background.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, high angle photo, solid, textured, monotone, two tone, still-life, product, staged, photorealism, symmetric, incomplete art, fully focused subject, close up shot, isolated focal point, silhouette, negative space
+
+#### Image 7
+
+<img src="https://collections.museumsvictoria.com.au/content/media/5/752455-thumbnail.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage Australian identity document with handwritten details, photographed in grayscale with moderate lighting.
+- Keywords: moderate, natural, light on subject, centered composition, vertical composition, high angle photo, solid, textured, light, grayscale, monotone, two tone, historical, documentary, still-life, text heavy, vintage, typography, fully focused subject, close up shot, isolated focal point, low saturation, low contrast, asymmetry
+
+#### Image 8
+
+<img src="https://collections.museumsvictoria.com.au/content/media/40/237090-small.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two pale, speckled bird eggs in a padded box with identification labels, photographed from above against a dark background.
+- Keywords: soft, light on subject, studio, bird eye view, centered composition, framed image, solid, dark, textured, monotone, pastel colors, grayscale, still-life, historical, product, vintage, photorealism, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, low contrast
+
+#### Image 9
+
+<img src="https://collections.museumsvictoria.com.au/content/media/27/188777-thumbnail.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage model of a steam engine on a wooden base, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, analogous colors, still-life, product, historical, vintage, photorealism, illustration, fully focused subject, isolated focal point, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://collections.museumsvictoria.com.au/content/media/18/521418-thumbnail.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage botanical illustration of a diamond snake coiled around a branch with leaves and berries, labeled with scientific text.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, solid, textured, light, monotone, grayscale, two tone, botanical, historical, still-life, illustration, vintage, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

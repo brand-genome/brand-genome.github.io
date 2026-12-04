@@ -274,3 +274,88 @@ visual_term_image_urls: {}
 - Het label kan zowel boven-als onderaan worden geplaats.
 - Endorsement logo Optioneel Hashtag outline Verloop voor meer contrast Label (1/5 van hoogte beeld)
 - Endorsement van betrokken partijen
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/67c082b01fd2c/oip.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photo of a marching band and crowd at a public event, with banners and spectators in the background.
+- Keywords: natural, moderate, light on subject, high angle photo, bird eye view, centered composition, textured, blurred, dark, grayscale, monotone, two tone, historical, group, street, vintage, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 2
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/67dc63b501b58/de-asschuur-1788.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage watercolor illustration of a riverside scene with wooden buildings, trees, and people near a boat and dock.
+- Keywords: natural, soft, moderate, centered composition, rule of third, framed image, textured, gradient, solid, pastel colors, monotone, analogous colors, landscape, historical, architectural, illustration, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, low saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/672bd96d22571/dorpstraat-haz-nieuw.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street intersection with brick buildings, traffic signs, and autumn trees under an overcast sky.
+- Keywords: natural, soft, moderate, centered composition, audience perspective, high angle photo, textured, solid, gradient, monotone, autumnal colors, low saturation, street, architectural, landscape, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, low contrast
+
+#### Image 4
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/67a4ce4c2bd93/erfgoed2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two ancient rings with engraved stones displayed on a beige surface against a dark green background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, textured, monotone, analogous colors, still-life, historical, product, vintage, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/670650fab18b3/bentwoud.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle landscape with tall grass, trees, a lake, and a blue sky with scattered clouds.
+- Keywords: natural, bright, light on subject, panorama view, low angle photo, rule of third, textured, gradient, bright colors, analogous colors, complementary colors, landscape, sky, botanical, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/67c082bc50e22/kaart-hlpolders-width-800.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of polder areas near Koudekerk aan den Rijn, showing agricultural fields, waterways, and urban settlement with labeled regions.
+- Keywords: natural, bright, moderate, bird eye view, high angle photo, centered composition, textured, pattern, solid, analogous colors, bright colors, two tone, landscape, architectural, historical, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 7
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/67dc63c032a7d/csm-449210-geerlof-foto-1-de-aschman-a30b72a0d7.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage illustration of a man pushing a cart while a woman gestures from a doorway, depicting a historical street scene.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, vertical composition, solid, textured, wood, grayscale, monotone, two tone, historical, street, illustration, vintage, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/672bd907f3b36/40502484-704019659960765-4310883852093489152-n.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage street scene with people, bicycles, and houses, featuring a church spire in the distance.
+- Keywords: natural, moderate, soft, centered composition, audience perspective, rule of third, textured, pattern, solid, grayscale, monotone, two tone, historical, street, group, vintage, photorealism, wide angle shot, multiple focal points, fully focused subject, vanishing point, low contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/67a4ce596adc9/erfgoed4.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An indoor museum display with a glass case, informational poster, and artifacts against a brick wall.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, solid, wood, analogous colors, aquatic colors, two tone, interior, historical, still-life, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.hierisalphen.nl.production.insiders.dev/uploads/media/67e5685cf1994/snapins-ai-449876748-822473856261358-3807179786103419614-n-1080.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four children joyfully running through a wooden net structure in a sandy playground on a bright day.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, framed image, textured, wood, pattern, bright colors, pastel colors, analogous colors, candid, action, group, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, motion capture, asymmetry
+

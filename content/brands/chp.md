@@ -184,3 +184,88 @@ visual_term_image_urls: {}
 - Photography that shows visitor experiences within the context of land are encouraged.
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://chpbrasil.com.br/wp-content/uploads/2023/01/Design-sem-nome-1024x1024.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An industrial machine with 'CHP BRASIL' branding under a blue sky, featuring pipes and cooling units, set in an outdoor facility.
+- Keywords: bright, natural, light on subject, corner shot, low angle photo, altered perspective, textured, blurred, bright colors, two tone, complementary colors, product, industrial, still-life, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.chp.ca.gov/contentassets/414705ac091c4ebfb894b296c53ab1a2/chp-hq-edited.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, clear day view of the California Highway Patrol building with flags flying and a brick sign in the foreground.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, centered composition, solid, textured, bright colors, complementary colors, analogous colors, architectural, still-life, amateur, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://media.chp.org.tr/haberler/2026/4/20/dc5a30ae-7537-4cd1-a0b6-25af16a27d5d.jpg?w=400&amp;h=225" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium in front of a red background with Turkish symbols and text.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, audience perspective, solid, dark, textured, monotone, two tone, portrait, staged, historical, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://chpbrasil.com.br/wp-content/uploads/2023/09/Manutencao-editado-1-1024x768.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a hard hat and ear protection repairs industrial pipes in a brick-walled facility.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, pattern, solid, monotone, analogous colors, dark, candid, action, amateur, photorealism, incomplete art, vintage, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.chp.ca.gov/siteassets/images/division-office.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A California Highway Patrol vehicle is parked in front of a building with visible signage and landscaping.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, textured, pattern, solid, two tone, complementary colors, high contrast, architectural, street, still-life, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.chp.ca.gov/siteassets/midcentury.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photo of a police officer issuing a ticket to a driver on a highway, with a speed limit sign visible.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, centered composition, blurred, textured, solid, grayscale, monotone, two tone, historical, street, candid, vintage, photorealism, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://media.chp.org.tr/haberler/2026/5/17/2e2f0772-cfca-491b-89b8-fa7efbfbd7a3.jpeg?w=800&amp;h=450" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit sits at a desk in an office, smiling at the camera with decorative items and a nameplate in front of him.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, vertical composition, solid, light, textured, monotone, analogous colors, bright colors, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://media.chp.org.tr/haberler/2026/3/19/da0092a4-d7bb-4e54-810b-f4424deba38a.jpg?w=800&amp;h=450" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks into a microphone at night with a lit mosque in the blurred background.
+- Keywords: dark, light on subject, colored, low angle photo, rule of third, audience perspective, blurred, textured, monotone, sunset colors, live stage, portrait, candid, photorealism, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://media.chp.org.tr/haberler/2025/11/2/3bae1830-10d2-4ce9-b94e-4447abdf74ad.jpg?w=800&amp;h=450" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium with microphones, beside a red flag, in a formal press setting.
+- Keywords: light on subject, soft, studio, centered composition, vertical composition, audience perspective, solid, blurred, bright, two tone, complementary colors, bright colors, portrait, staged, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://media.chp.org.tr/haberler/2026/1/13/1b3a8362-d49d-47c2-9f73-10d8eb5e104a.jpg?w=800&amp;h=450" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium to a clapping audience in a formal hall with wooden paneling.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, blurred, wood, textured, monotone, analogous colors, bright colors, candid, group, live stage, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+

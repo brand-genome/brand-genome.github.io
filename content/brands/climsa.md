@@ -161,3 +161,88 @@ visual_term_image_urls: {}
 - | PALE MAUVE | c65 m60 y0 k10 | R102 V100 B159 | #66649F |
 - | EMERALD GREEN | c72 m9 y35 k5 | R56 V164 B163 | #38A4A3 |
 - | GOLDEN BROWN | c32 m35 y77 k15 | R168 V143 B71 | #A88F47 |
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://wmo.int/sites/default/files/styles/prose_1x/public/2024-12/AdobeStock_589351003.jpeg?itok=YkTP3qqh" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large white scientific balloon on a launch platform in a desert landscape under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, rule of third, textured, gradient, bright colors, analogous colors, two tone, landscape, sky, staged, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://wmo.int/sites/default/files/styles/news_card_mobile_1x/public/2025-02/thumbnails_6.jpg?h=d1cb525d&amp;itok=VdvRMn94" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Satellite view of a powerful hurricane with a clear eye, swirling clouds, and intense storm patterns over the ocean.
+- Keywords: natural, bright, light on subject, bird eye view, centered composition, vertical composition, textured, dark, pattern, grayscale, monotone, two tone, landscape, sky, abstract, photorealism, wave pattern, symmetric, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 3
+
+<img src="https://wmo.int/sites/default/files/styles/featured_image_x1_768x512/public/IntraACP.jpg?h=292f0f43&amp;itok=cnXI1foR" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Farmers harvesting tea leaves in a lush green field, carrying woven baskets, under overcast skies.
+- Keywords: natural, soft, moderate, rule of third, low angle photo, audience perspective, textured, blurred, bright, bright colors, analogous colors, candid, landscape, botanical, photorealism, wide angle shot, multiple focal points, partly focused subject, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://wmo.int/sites/default/files/styles/news_card_mobile_1x/public/taxonomy/featured_media/Bulletin_70_1_Cover.png?h=50f9fd1e&amp;itok=eIGBdIgO" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dramatic stormy sky with lightning bolts and overlaid text about ocean, climate, and weather.
+- Keywords: natural, hard, dark, centered composition, vertical composition, high angle photo, textured, gradient, monotone, analogous colors, sky, landscape, action, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://wmo.int/sites/default/files/styles/person_profile_mobile_1x/public/2026-03/Daniel%20Trup.jpeg?h=8da1bfe6&amp;itok=-FOTRsjm" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man in a leather jacket with a blurred cityscape background, taken in natural light.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, gradient, monotone, two tone, grayscale, portrait, selfie, candid, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://wmo.int/sites/default/files/styles/news_card_mobile_1x/public/2023-07/Central_Asia_SDS_Video.png?h=b33914d8&amp;itok=bT8A_Hzv" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a desert road partially buried by sand dunes, creating an abstract, surreal landscape.
+- Keywords: natural, bright, soft, bird eye view, centered composition, high angle photo, textured, solid, light, monotone, two tone, analogous colors, landscape, abstract, architectural, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 7
+
+<img src="https://wmo.int/sites/default/files/styles/cta_with_image_lg_1x/public/2023-06/20732642615_5becaf5237_k.jpg?h=a1e1a043&amp;itok=s6-bhDdE" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass building with 'OMM-WMO' signage, framed by trees under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, transparent, textured, aquatic colors, analogous colors, bright colors, architectural, landscape, sky, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://wmo.int/sites/default/files/styles/news_card_mobile_1x/public/2026-03/State-of-the-Climate-2025-extreme-weather.png?h=197483aa&amp;itok=z3wnP-yl" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black triangular warning sign with an exclamation mark on a white background.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, solid, transparent, light, monotone, grayscale, two tone, abstract, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://wmo.int/sites/default/files/styles/prose_1x/public/2024-12/AdobeStock_494047887.jpeg?itok=zsjrurvv" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a flooded village with houses partially submerged in muddy water, surrounded by greenery.
+- Keywords: natural, moderate, bright, bird eye view, high angle photo, centered composition, textured, solid, monotone, analogous colors, earth tones, landscape, documentary, amateur, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 10
+
+<img src="https://wmo.int/sites/default/files/styles/prose_1x/public/2024-12/Croatia%20calendar%202024%20%287345%29.jpg?itok=c7J3Sgx1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dramatic storm cloud looms over a cityscape, viewed from a high angle with dark, swirling clouds dominating the sky.
+- Keywords: dark, natural, soft, bird eye view, panorama view, high angle photo, textured, gradient, monotone, aquatic colors, landscape, sky, architectural, photorealism, wave pattern, abstract, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, long exposure
+

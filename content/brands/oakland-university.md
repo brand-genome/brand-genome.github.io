@@ -407,6 +407,91 @@ visual_term_image_urls: {}
 - Rules can frame large headlines and information within layouts.
 - A variety of weights should be used to add hierarchy to a layout, but use them consistently throughout the document.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.oakland.edu/media/Oakland/Assets/Financial-Services/images/banner/FAO-21084_Tuitioncost_subbanner.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women sit at a table in an office, discussing books with visible titles, under natural light from a window.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, centered composition, textured, dark, solid, monotone, analogous colors, candid, portrait, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.oakland.edu/media/Oakland/Assets/Alumni-Engagement/images/banners/ALM-20320_Subpage_Volunteer2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in a meeting around a wooden table with a laptop, in a room with wood paneling.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, wood, textured, solid, analogous colors, bright colors, two tone, candid, group, interior, photorealism, staged, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.oakland.edu/media/Oakland/Assets/OUWB/images/banners/CEME-Banner.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals attending a presentation in a conference room with screens and long tables.
+- Keywords: bright, soft, light on subject, panorama view, audience perspective, rule of third, textured, pattern, solid, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, vanishing point, high contrast
+
+#### Image 4
+
+<img src="https://www.oakland.edu/media/Oakland/Assets/OUWB/images/banners/Admission-FAQs-Banner.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy in goggles and a lab coat interacts with medical students in a bright, modern indoor setting.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, wood, textured, monotone, bright colors, analogous colors, candid, group, portrait, photorealism, text heavy, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.oakland.edu/media/Oakland/Assets/OUWB/images/banners/OUWB-Patch-Banner.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of white medical coats with embroidered patches from Oakland University William Beaumont School of Medicine, in focus on the foreground coat.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, monotone, two tone, bright colors, group, staged, portrait, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://calendar.oakland.edu/live/image/scale/3x/gid/56/width/300/height/300/crop/1/3073_UCM-27461_035.rev.1780421490.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands forming a heart shape framing the sun at sunset with a blurred green park background.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, framed image, blurred, textured, sunset colors, bright colors, analogous colors, candid, portrait, landscape, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.oakland.edu/media/Oakland/Assets/OUWB/images/banners/Alumni-Banner.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in green and black caps and gowns smile during a commencement ceremony, captured in a candid group portrait.
+- Keywords: soft, light on subject, natural, audience perspective, rule of third, centered composition, blurred, textured, dark, bright colors, analogous colors, two tone, candid, group, portrait, photorealism, live stage, staged, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, bokeh effect
+
+#### Image 8
+
+<img src="https://www.oakland.edu/media/Oakland/Assets/Veterans/images/future-students.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soldier in camouflage walks across a campus plaza with a tall brick clock tower under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, solid, textured, bright colors, analogous colors, complementary colors, architectural, candid, action, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, motion capture, negative space
+
+#### Image 9
+
+<img src="https://www.oakland.edu/media/Oakland/Assets/OUWB/images/news/2026/060326-ZekelmanVisit1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people listens to a guide in a museum exhibit featuring historical black-and-white photographs and informational panels.
+- Keywords: moderate, light on subject, soft, audience perspective, rule of third, centered composition, textured, dark, pattern, monotone, grayscale, analogous colors, candid, group, historical, text heavy, vintage, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.oakland.edu/media/Oakland/Assets/President/images/banners/SOTU_Homepage-(1)-(1).jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, spring campus scene with a clock tower, blooming trees, and decorative yellow wave patterns framing the view.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, framed image, background as frame, textured, bright colors, complementary colors, analogous colors, landscape, architectural, botanical, graphic design, wave pattern, photorealism, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

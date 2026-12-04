@@ -313,6 +313,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ccifrance-international.org/fileadmin/_processed_/0/1/csm_orange_treefrog_6ec85ed27b.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four men in suits on stage holding trophies, smiling, with a branded backdrop during an awards ceremony.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, gradient, blurred, solid, bright colors, complementary colors, analogous colors, group, live stage, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.ccifrance-international.org/fileadmin/_processed_/7/b/csm_mission_ae37aac3c1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a vintage mason jar with glowing fairy lights inside, against a soft pink background, creating a warm, nostalgic ambiance.
+- Keywords: colored, light on subject, soft, point of view shot, centered composition, vertical composition, solid, gradient, light, pastel colors, two tone, complementary colors, still-life, product, staged, vintage, typography, text heavy, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.ccifrance-international.org/fileadmin/_processed_/5/e/csm_Couv_bandeau_53c02c9f30.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blue background with white and red text for CCI France International 2018 activity report, featuring a network design on the left.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, dark, textured, monotone, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.ccifrance-international.org/fileadmin/_processed_/3/a/csm_1000025716_22202162d1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of professionally dressed people posing together in a modern, multi-level interior space with wooden floors and white railings.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, wood, textured, bright colors, analogous colors, complementary colors, group, interior, architectural, photorealism, staged, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://www.ccifrance-international.org/fileadmin/_processed_/6/4/csm_back_office_be099f6926.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person sits by a bright window in silhouette, backlit by sunlight, in a modern interior space with blurred background.
+- Keywords: natural, bright, light glare, point of view shot, centered composition, audience perspective, blurred, transparent, pastel colors, monotone, bright colors, portrait, candid, interior, photorealism, silhouette, incomplete art, shallow depth of field, unfocused subject, bokeh effect, negative space
+
+#### Image 6
+
+<img src="https://www.ccifrance-international.org/typo3temp/assets/_processed_/7/5/csm_6f09485cfe_961c4a6783.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital map view showing streets, landmarks, and businesses in San Diego with labeled points of interest and roadways.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, transparent, pattern, textured, bright colors, pastel colors, analogous colors, abstract, graphic design, illustration, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 7
+
+<img src="https://www.ccifrance-international.org/fileadmin/_processed_/8/8/csm_gregory-dalleau-KT4dOfvtZSg-unsplash_504080b120.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A narrow urban street lined with shops and lampposts, leading to a church at the end, captured in soft, muted lighting.
+- Keywords: natural, moderate, soft, centered composition, vanishing point, audience perspective, textured, gradient, dark, monotone, low saturation, grayscale, street, architectural, candid, text heavy, photorealism, vintage, wide angle shot, multiple focal points, fully focused subject, asymmetry
+
+#### Image 8
+
+<img src="https://www.ccifrance-international.org/typo3temp/assets/_processed_/3/d/csm_ef2eacf13a_cbab259dad.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital map view showing streets, parks, and landmarks in Santiago with labeled points of interest and a red pin marker.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, transparent, pattern, textured, pastel colors, bright colors, analogous colors, abstract, graphic design, illustration, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 9
+
+<img src="https://www.ccifrance-international.org/typo3temp/assets/_processed_/f/5/csm_62c23abb8a_26d274a4e3.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital map of Budapest showing landmarks, streets, and points of interest with a red pin marking a central location.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, transparent, pattern, textured, bright colors, pastel colors, analogous colors, architectural, landscape, abstract, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://www.ccifrance-international.org/fileadmin/_processed_/0/6/csm_RAC_2020_couv_618dfcf3df.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern architectural facade with geometric patterns and bold text overlay for a 2020 activity report.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, altered perspective, solid, gradient, textured, two tone, complementary colors, bright colors, architectural, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

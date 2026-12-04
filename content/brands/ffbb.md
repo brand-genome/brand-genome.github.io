@@ -182,6 +182,59 @@ visual_term_image_urls: {}
 - TOUS ENSEMBLE, AVEC KINDER, SOUTENONS L'ÉQUIPE DE FRANCE ! Kinder. FFBB l
 - PARTENAIRE OFFICIEL @ Kinder FFBB 1a.si 1.14 111:1#3 l©!)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ffbb.com/sites/default/files/philippe_ausseur.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a black suit and glasses against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.ffbb.com/sites/default/files/prevenir-et-lutter-contre-les-incivilites-module-de-sensibilisation-rise-360.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball court scene with players and crowd, overlaid with French text promoting a civility awareness module.
+- Keywords: bright, light on subject, natural, centered composition, audience perspective, corner shot, blurred, textured, dark, bright colors, complementary colors, high contrast, action, candid, group, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.ffbb.com/sites/default/files/parcours-ppf.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertical flowchart illustrating the French basketball player development pathway from clubs to national team.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, high angle photo, solid, transparent, light, bright colors, complementary colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://billetterie.ffbb.com/sites/hubber_site_ffbb8/files/2024-09/fond-header-billetterie-1_0.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Crowd waving French flags at a live event, captured from a high angle with dark, muted lighting.
+- Keywords: dark, moderate, natural, audience perspective, high angle photo, centered composition, blurred, textured, grayscale, two tone, complementary colors, candid, group, live stage, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, low saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.ffbb.com/sites/default/files/base_opsismedia.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black-and-white vintage photo of a women's basketball game in action, with players mid-play and spectators in the background.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, rule of third, blurred, dark, textured, grayscale, monotone, two tone, action, historical, amateur, vintage, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high contrast, motion capture, asymmetry
+
+#### Image 6
+
+<img src="https://www.ffbb.com/sites/default/files/35b4be4f61bd3cf4766ebd1930d81ac8_0.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light blue money bag with a white dollar sign, simple and centered, on a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, pastel colors, aquatic colors, still-life, product, abstract, illustration, graphic design, typography, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

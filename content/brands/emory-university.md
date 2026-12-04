@@ -81,6 +81,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.gs.emory.edu/_includes/images/sections/home/spotlight/small-admin.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Sunlit autumn campus scene with students walking near a white building surrounded by colorful trees.
+- Keywords: natural, bright, light glare, rule of third, centered composition, audience perspective, textured, blurred, autumnal colors, bright colors, analogous colors, landscape, architectural, candid, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, negative space
+
+#### Image 2
+
+<img src="http://www.biology.emory.edu/images/3by2-photograph/undergrad_2023.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students engage in conversation at a research poster presentation in a well-lit indoor setting.
+- Keywords: bright, soft, light on subject, audience perspective, rule of third, point of view shot, textured, blurred, pattern, bright colors, analogous colors, pastel colors, candid, group, amateur, text heavy, graphic design, photorealism, multiple focal points, partly focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://emoryrsphmain.widen.net/content/07a01378-89ed-4465-8136-daa2198178b6/web/395A9772.jpg?crop=yes&amp;k=c&amp;w=1920&amp;h=1080&amp;itok=5PlSQdIu" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students smiling and interacting in a classroom setting with laptops and diverse backgrounds.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, rule of third, blurred, wood, textured, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://goizueta.emory.edu/sites/default/files/styles/hero_regular_xl_1920_x_465/public/2019-12/BN7A9905-crop.jpg.webp?h=d8eb6a21&amp;itok=P7ORnEla" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four professionals walk together in a bright office hallway, engaging in conversation near a welcome screen.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, solid, transparent, monotone, pastel colors, bright colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://goizueta.emory.edu/sites/default/files/styles/4_by_3_290w/public/2025-11/EWG-group.jpg?h=3553a78b&amp;itok=_ifJ6k0w" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of women posing together in a high-angle group photo, indoors, with a wooden floor and neutral background.
+- Keywords: moderate, natural, light on subject, bird eye view, high angle photo, centered composition, textured, wood, blurred, bright colors, analogous colors, pastel colors, group, candid, amateur, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, high contrast, symmetric, asymmetry
+
+#### Image 6
+
+<img src="https://studentaid.emory.edu/_includes/images/sections/graduate/index/apply.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand holding a clipboard with a form, in a blurred indoor setting with people in the background.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, audience perspective, blurred, transparent, light, pastel colors, analogous colors, bright colors, candid, amateur, still-life, text heavy, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="http://www.physics.emory.edu/home/images/general/prerequisite-flow-chart.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart diagram showing physics course prerequisites and sequences for Fall 2021 and onward, with color-coded boxes and arrows.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, bright colors, two tone, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://arthistory.emory.edu/images/16by9-standard/hero-undergrad-graduation.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people engaged in a creative workshop outdoors, sitting at tables with art supplies and books, under natural daylight.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, rule of third, textured, blurred, bright colors, analogous colors, complementary colors, candid, group, amateur, text heavy, incomplete art, graphic design, multiple focal points, fully focused subject, wide angle shot, high saturation, asymmetry
+
+#### Image 9
+
+<img src="http://www.family.emory.edu/_includes/images/sections/index/atlanta_b.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five people posing together outdoors in front of a clock tower and building on a sunny day.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, blurred, bright colors, analogous colors, complementary colors, group, portrait, candid, photorealism, amateur, staged, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="http://www.college.emory.edu/includes/images/research-using-whiteboard-3by2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat writes on a whiteboard filled with technical notes and diagrams, viewed from a low angle.
+- Keywords: bright, light on subject, natural, low angle photo, rule of third, vertical composition, transparent, textured, light, monotone, two tone, bright colors, candid, portrait, interior, text heavy, photorealism, incomplete art, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

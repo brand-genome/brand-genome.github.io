@@ -193,6 +193,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://360.uaic.ro/wp-content/uploads/2014/05/10357836_10152143764728105_4615937346851896620_n.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group of people posing for a photo at a formal event, holding awards, in front of a projection screen with text and murals.
+- Keywords: moderate, light on subject, soft, centered composition, high angle photo, vertical composition, textured, wood, pattern, monotone, pastel colors, analogous colors, group, staged, portrait, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, asymmetry
+
+#### Image 2
+
+<img src="http://360.uaic.ro/wp-content/uploads/2025/08/OMS-poza-campanie-210x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five employees in blue uniforms stand confidently in a well-lit supermarket aisle, promoting a job opportunity with text overlays.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, group, staged, portrait, graphic design, text heavy, photorealism, fully focused subject, mid shot, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="http://360.uaic.ro/wp-content/uploads/2026/05/dialog-intercultural-286x278.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic design poster promoting a youth human rights education course with illustrated characters and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, gradient, transparent, light, bright colors, pastel colors, complementary colors, graphic design, illustration, staged, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="http://360.uaic.ro/wp-content/uploads/2018/05/afisparrteneri-212x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated poster for 'Cooltural Express' event featuring a globe-shaped cup with cityscape, flight path, and sponsor logos on a pastel pink background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, pastel colors, bright colors, complementary colors, graphic design, still-life, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 5
+
+<img src="http://360.uaic.ro/wp-content/uploads/2023/12/Afis_conferinta_page-0001.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A poster for a conference featuring a glowing lightbulb surrounded by business sketches, with event details and logos.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, gradient, light, bright colors, complementary colors, analogous colors, still-life, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="http://360.uaic.ro/wp-content/uploads/2015/06/Catalin_CERN-300x281.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue polo shirt with glasses, standing against a plain light-colored wall, facing the camera directly.
+- Keywords: moderate, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, bright colors, two tone, analogous colors, portrait, amateur, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, neutral density filter
+
+#### Image 7
+
+<img src="http://360.uaic.ro/wp-content/uploads/2025/08/STAGIAR-final-resize-278x278.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a woman in an office setting with overlaid text promoting a job opportunity.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, gradient, light, two tone, bright colors, complementary colors, portrait, staged, interior, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="http://360.uaic.ro/wp-content/uploads/2020/02/Afis_film_res-212x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style movie poster featuring a man and woman in period attire, with text promoting a film screening at a cultural center.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, dark, solid, two tone, analogous colors, portrait, staged, historical, graphic design, text heavy, vintage, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="http://360.uaic.ro/wp-content/uploads/2018/11/Balul-Bobocilor-Matematica-300x158.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man in sunglasses and a patterned shirt, with text overlay promoting a special guest event.
+- Keywords: soft, light on subject, colored, centered composition, vertical composition, point of view shot, gradient, solid, dark, autumnal colors, bright colors, complementary colors, portrait, staged, fashion, graphic design, text heavy, typography, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="http://360.uaic.ro/wp-content/uploads/2024/04/Contact-Center-UniCredit-Internship-300x156.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a headset at a contact center, with colleagues in the blurred background, promoting an internship at UniCredit Bank.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, complementary colors, portrait, staged, group, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

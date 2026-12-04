@@ -190,6 +190,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://apply.iccms.edu/portals/5/images/apply_now_graphic_2020.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with bold red and navy text reading 'The Best Start Here' for Itawamba Community College.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, two tone, complementary colors, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.iccms.edu/portals/0/images/elearning/p_tile.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lawyer works on a laptop with a statue of Lady Justice and an open law book in the foreground.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, monotone, analogous colors, pastel colors, still-life, candid, interior, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.iccms.edu/portals/0/Images/Information/Alumni/Faulkner.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale studio portrait of a man in a suit and tie, centered against a dark textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, dark, grayscale, monotone, portrait, staged, photorealism, vintage, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.iccms.edu/portals/0/Images/Information/President/president.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a suit and tie smiles at the camera against a blurred autumnal tree background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, autumnal colors, bright colors, complementary colors, portrait, staged, professional, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 5
+
+<img src="http://www.iccms.edu/portals/0/Images/Information/Publications/mirror_online_header.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant display of ICC yearbooks with bold text overlay promoting online access, set against a red background.
+- Keywords: bright, colored, light on subject, centered composition, high angle photo, vertical composition, solid, bright colors, complementary colors, sunset colors, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.iccms.edu/portals/0/Images/Information/Activities/JazzBand/JazzBand01.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live stage performance by a jazz band with colorful lighting and musicians playing brass instruments.
+- Keywords: colored, light on subject, moderate, centered composition, audience perspective, vertical composition, blurred, dark, gradient, sunset colors, analogous colors, bright colors, live stage, group, staged, photorealism, vintage, text heavy, multiple focal points, partly focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.iccms.edu/portals/0/Images/Workforce/DSC_9698.JPG" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A welder in protective gear works with bright sparks flying, illuminated by intense blue light against a dark background.
+- Keywords: dark, colored, light on subject, centered composition, low angle photo, vertical composition, solid, blurred, monotone, aquatic colors, action, candid, portrait, photorealism, incomplete art, abstract, close up shot, fully focused subject, shallow depth of field, high contrast, motion capture, negative space
+
+#### Image 8
+
+<img src="https://www.iccms.edu/portals/0/images/programs/ce/ist_networking_tile.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women working on laptops in a server room with teal lighting and cables on the floor.
+- Keywords: colored, light on subject, moderate, corner shot, low angle photo, rule of third, dark, textured, background as frame, aquatic colors, two tone, monotone, candid, interior, staged, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, mid shot, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.iccms.edu/portals/0/images/programs/hs/sut_v1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A surgeon in blue scrubs and mask performs a procedure under bright surgical lighting, focused on the patient's exposed area.
+- Keywords: light on subject, bright, hard, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, analogous colors, action, staged, portrait, photorealism, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.iccms.edu/portals/0/images/services/career/news_image.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person reading a newspaper titled 'THE NEWS' at an outdoor café, with blurred greenery in the background and soft natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, dark, pastel colors, analogous colors, monotone, candid, still-life, interior, vintage, text heavy, photorealism, shallow depth of field, bokeh effect, isolated focal point, low saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

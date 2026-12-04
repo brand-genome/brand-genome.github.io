@@ -211,3 +211,88 @@ visual_term_image_urls: {}
 - Il logo in sottofondo può essere utilizzato sui seguenti sfondi: blu dell’Università, colori delle Facoltà (vedi A7) e bianco.
 - – A) su sfondo colorato: 80% colore principale
 - – B) su sfondo bianco: max. 10% blu
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.unibz.it/assets/Images/Advisory-Service/studying-at-unibz__FocusFillMaxWyItMC4wMSIsIi0wLjQ2Iiw1MjQsMjk1XQ.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people conversing on a balcony overlooking a mountainous landscape during golden hour.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, gradient, bright, pastel colors, analogous colors, sunset colors, candid, group, landscape, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.unibz.it/assets/Uploads/Prof__FocusFillMaxWyIwLjE4IiwiMC40OCIsNTI0LDI5NV0.-Schubert-Biotic-factors-.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a fly on a ripening fruit with a blurred green background, showcasing natural lighting and shallow depth of field.
+- Keywords: natural, soft, light on subject, worm eye view, close up shot, centered composition, blurred, textured, green, analogous colors, bright colors, still-life, botanical, macro, photorealism, macro shot, shallow depth of field, isolated focal point, bokeh effect, high contrast
+
+#### Image 3
+
+<img src="https://www.unibz.it/assets/Images/Faculty-Education/MA-Endenspaces/5__FocusFillMaxWyIwLjAwIiwiMC4wMCIsNzQwLDQxNl0.-slideshow-copy.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child plays with wooden blocks indoors, building tall structures near a large window overlooking a snowy landscape.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, vertical composition, transparent, wood, monotone, bright colors, analogous colors, interior, candid, architectural, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.unibz.it/assets/Profiles/Massimo-Tagliavini/profile__Resampled.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit, with soft natural lighting and a blurred dark background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, gradient, dark, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.unibz.it/assets/Newsroom/Downloads/Personen/Prof__FocusFillMaxWyIwLjAwIiwiMC4wMCIsNjg4LDUxNl0.-Marco-Gobbetti.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands in a modern office hallway with plants and tables in the background, lit by natural light.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, light, monotone, two tone, grayscale, portrait, staged, interior, photorealism, fully focused subject, shallow depth of field, isolated focal point, negative space, vanishing point, symmetric
+
+#### Image 6
+
+<img src="https://www.unibz.it/assets/Images/1-University/Research/Eu-fundend-projects__FocusFillMaxWyIwLjAwIiwiMC4wMCIsNTI0LDI5NV0.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a plaid shirt points at a whiteboard with diagrams and handwritten notes during a presentation or workshop.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, vertical composition, solid, light, monotone, two tone, grayscale, candid, interior, amateur, text heavy, graphic design, illustration, fully focused subject, mid shot, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.unibz.it/assets/Images/Faculty-Design/unibz-design-pioniere4__ScaleWidthWzQ1Ml0.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line drawing of a wooden crate labeled 'PIONIERE' filled with pumpkins, viewed from a high angle.
+- Keywords: light on subject, soft, moderate, corner shot, centered composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, still-life, product, botanical, illustration, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.unibz.it/assets/News/Images/sunrise-alliance/Summit-2026/studenti_BIP_2__ScaleWidthWzEwNDhd.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience views a presentation at the Global Impact Forum and Sunrise Summit 2026 in a well-lit auditorium with large screens and stage setup.
+- Keywords: moderate, light on subject, colored, audience perspective, centered composition, point of view shot, solid, textured, wood, bright colors, pastel colors, galaxy colors, live stage, candid, group, graphic design, typography, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.unibz.it/assets/Images/Services/Orientation/Studying-without-Barriers/DSC6995__FocusFillMaxWyIwLjA3IiwiMC42NyIsNTI0LDI5NV0.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women reading books in a library setting with blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, analogous colors, pastel colors, monotone, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.unibz.it/assets/Images/Faculty-Scitech/Prof-Gasparella-Andrea-unibz__FocusFillMaxWyItMC4wMSIsIi0wLjI1IiwzNDYsMjYwXQ.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green sweater stands between two industrial machines in a well-lit technical room with control panels and ductwork.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, textured, light, monotone, analogous colors, bright colors, portrait, interior, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, symmetric, high contrast, negative space
+

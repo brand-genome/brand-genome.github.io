@@ -332,3 +332,88 @@ visual_term_image_urls: {}
 - MINI Motorer (the “m” in motorer should be capitalized when following MINI. Left lowercase when not.) MINI Motoring Advisor
 - MINI Owner (certain words should be capitalized when they follow MINI, such as the “d” in Dealer & the “o” in Owner. If dealer or owner do not follow MINI, they should stay lowercase.)
 - Model names (they come last: MINI Cooper S Clubman, not “MINI Clubman Cooper S”)
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.miniusa.com/content/dam/mini/global-nav/flyouts/models/Cooper4Door.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue Mini Cooper car shown in side profile against a plain white background, highlighting its design and features.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, vertical composition, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, negative space, symmetric
+
+#### Image 2
+
+<img src="https://shop.miniusa.com/content/dam/shopminiusa-com/us/en/jcw-accessories/images/technical-and-tuning.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a car's suspension system with red coil springs and brake disc, set against a dark background.
+- Keywords: dark, studio, light on subject, centered composition, low angle photo, vertical composition, solid, blurred, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, incomplete art, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.miniusa.com/content/dam/mini/offers/2025/january/3f60040c-c072-476b-837d-1c5616878f44.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two MINI cars, one mint green and one silver, parked side by side in front of a textured red wall on a city street.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, solid, dark, pastel colors, complementary colors, bright colors, product, staged, street, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.miniusa.com/content/dam/mini/offers/2025/2door_jcw.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black and red Mini Cooper in motion on a city street, captured with dynamic lighting and shallow depth of field.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, blurred, textured, dark, two tone, complementary colors, bright colors, product, action, street, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, motion blur, motion capture, high contrast, high saturation
+
+#### Image 5
+
+<img src="https://www.miniusa.com/content/dam/mini/offers/2025/2door.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Mini Cooper drives down a city street, captured from a high angle with motion blur and bright natural lighting.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, blurred, textured, solid, two tone, bright colors, complementary colors, product, staged, action, photorealism, illustration, graphic design, fully focused subject, motion blur, wide angle shot, motion capture, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.miniusa.com/content/dam/mini/models/2026/desktop/ICE-All-Models-Cosy.png.miniusaimg.large.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a blue MINI Countryman with black accents, presented in a clean studio setting with a white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, horizontal composition, solid, transparent, light, two tone, analogous colors, monotone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, cut-out, artificial shadow, negative space
+
+#### Image 7
+
+<img src="https://www.miniusa.com/owners/tools-support/recall/_jcr_content/root/par/background_copy_1517/par/image.coreimg.jpeg/1761085557512/safety.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of shiny cars in focus at the front, with blurred background, showcasing side mirrors and headlights in bright daylight.
+- Keywords: bright, natural, light on subject, rule of third, corner shot, point of view shot, blurred, solid, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.miniusa.com/content/dam/mini/pages/test/MINI-USA-Card-Section.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduate in cap and gown stands beside a blue convertible car in front of a modern house with palm trees in the background.
+- Keywords: bright, natural, light on subject, rule of third, framed image, audience perspective, blurred, textured, bright colors, analogous colors, aquatic colors, staged, portrait, product, photorealism, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.miniusa.com/content/dam/mini/offers/2025/2door_s.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mint green MINI Cooper drives on a city street with blurred background, showcasing dynamic motion and urban style.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, textured, solid, pastel colors, two tone, analogous colors, action, product, street, photorealism, staged, graphic design, motion blur, fully focused subject, shallow depth of field, motion capture, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.miniusa.com/content/dam/mini/why-mini/why-mini/thebestownersever/alabama/Rocket_City_MINIs.jpg.miniusaimg.large.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Facebook group cover photo showcasing the evolution of red Mini cars from 1959 to present, arranged in polaroid-style frames on a dark textured background.
+- Keywords: bright, light on subject, studio, centered composition, framed image, high angle photo, textured, dark, solid, bright colors, two tone, complementary colors, product, staged, still-life, graphic design, vintage, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+

@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://store.ferrari.com/dw/image/v2/BGDG_PRD/on/demandware.static/-/Sites-48/default/dw210c4d30/images/zoom/LA0HPf_09_3.jpg?sw=398&amp;sh=507&amp;strip=false" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Ferrari cap with yellow accents and logos, displayed against a plain light background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright colors, two tone, analogous colors, product, staged, still-life, graphic design, photorealism, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+
+#### Image 2
+
+<img src="https://ferrari-view.thron.com/api/xcontents/resources/delivery/getThumbnail/ferrari/0x0/648a17d2-bb12-4f2d-aeb7-e582ed0625c5.jpg?v=203" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of the Ferrari factory complex with modern buildings, greenery, and a prominent entrance sign.
+- Keywords: bright, natural, hard, bird eye view, high angle photo, centered composition, textured, solid, monotone, bright colors, analogous colors, architectural, landscape, interior, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://ferrari-view.thron.com/api/xcontents/resources/delivery/getThumbnail/ferrari/0x0/bbd0daae-b6e5-4209-a724-6c05dad91223.jpg?v=13" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-end racing simulator with a black and yellow design, featuring a Ferrari steering wheel and a large screen displaying a racetrack.
+- Keywords: bright, light on subject, soft, high angle photo, point of view shot, centered composition, solid, dark, textured, two tone, complementary colors, monotone, product, interior, staged, photorealism, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cdn.ferrari.com/cms/network/media/img/resize/5ee777f641abe86fce52d3d8-ferrari-museo-maranello-pavarotti_land.png?width=500&amp;height=304" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day view of a historic European square with classical buildings, arched colonnades, and a central clock tower under a blue sky.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, solid, analogous colors, bright colors, monotone, architectural, historical, landscape, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 5
+
+<img src="https://ferrari-view.thron.com/api/xcontents/resources/delivery/getThumbnail/ferrari/0x0/a7a359c8-ef6c-4543-b919-d0a65e796be4.jpg?v=157" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two red and white Formula 1 race cars displayed on a dark surface in a studio setting.
+- Keywords: studio, soft, light on subject, bird eye view, high angle photo, centered composition, solid, dark, textured, two tone, bright colors, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://ferrari-view.thron.com/api/xcontents/resources/delivery/getThumbnail/ferrari/0x0/d69ebc56-51de-421a-aca3-d54feae9f844.jpg?v=157" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a red shirt waves a large flag with 'BIL' and a crest, surrounded by other flags, under a sunny sky in a European street setting.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, point of view shot, textured, solid, bright colors, complementary colors, analogous colors, street, candid, action, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://ferrari-view.thron.com/api/xcontents/resources/delivery/getThumbnail/ferrari/720x540/4ea39e5c-bbfe-4338-88ec-4702a6dff718.jpg?v=202" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit dining area with Ferrari-themed decor, featuring trophies, driver portraits, and a prancing horse emblem on a red wall.
+- Keywords: colored, light on subject, moderate, centered composition, audience perspective, vertical composition, solid, bright, textured, bright colors, complementary colors, two tone, interior, staged, still-life, photorealism, graphic design, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://ferrari-view.thron.com/api/xcontents/resources/delivery/getThumbnail/ferrari/0x0/831f1c59-e98e-4068-8ed8-be9bb1b71f4d.jpg?v=198" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two high-performance sports cars racing on a track with red and white curbs and green runoff areas.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, corner shot, blurred, textured, pattern, bright colors, complementary colors, two tone, action, sports, staged, photorealism, motion capture, asymmetry, shallow depth of field, partly focused subject, motion blur, high contrast
+
+#### Image 9
+
+<img src="https://ferrari-view.thron.com/api/xcontents/resources/delivery/getThumbnail/ferrari/0x0/7f4eb79b-e8cb-4c11-b503-d77f63c6b1ce.jpg?v=198" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Ferrari sports car on a racetrack, positioned at the checkered finish line with mountains and grandstands in the background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, textured, pattern, solid, bright colors, complementary colors, two tone, product, staged, action, photorealism, illustration, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://ferrari-view.thron.com/api/xcontents/resources/delivery/getThumbnail/ferrari/720x540/91d7697a-4ab2-4930-97c7-ddb77fe55d8e.jpg?v=198" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tailored Ferrari product display featuring carbon fiber, Italian flag colors, and a 'tailor made' plaque on a textured background.
+- Keywords: studio, light on subject, soft, high angle photo, centered composition, corner shot, pattern, textured, dark, monotone, complementary colors, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

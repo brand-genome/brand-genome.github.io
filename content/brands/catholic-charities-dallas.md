@@ -166,3 +166,88 @@ visual_term_image_urls: {}
 ##### Packaging Design
 
 - The front face should feature a logo on the left side, consisting of an orange cross with rounded edges, intertwined with a stylized orange letter 'c', and to the right of this logo, the text 'Catholic Charities Dallas' in black, arranged in three lines: 'Catholic', 'Charities', and 'Dallas', with the first word above the second two. Above the main front face, the top flap should contain black, upside-down text reading, 'Lett the tcatrsripn lvu, Aiya,' centered horizontally. The entire layout suggests a die-cut template with fold lines indicated by thin, black, curved and straight lines outlining the shape of the box, including flaps, edges, and fold points, with the main decorative and textual elements positioned on the front panel, which is the central, largest face of the unfolded box design.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2026/05/B05A0994-400x208.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of white golf carts with people seated, parked in a lot under a clear sky with trees in the background.
+- Keywords: natural, bright, light on subject, panorama view, audience perspective, rule of third, textured, blurred, solid, bright colors, monotone, two tone, candid, group, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2026/04/women-organizing-and-distributing-onions-and-potatoes-200x133.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four volunteers in blue Catholic Charities Dallas shirts pack food at an outdoor event under a bright sky.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2024/06/CDO-Update-Thumbnail-1-320x202.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Kelly Noonan in a bright pink top, with a modern office background and overlaid text promoting a development update video.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, textured, bright colors, complementary colors, two tone, portrait, staged, interior, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2026/04/Summer-Camp.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children and an instructor in a swimming pool, with some on the edge and one being assisted in the water near a '3 FT NO DIVING' sign.
+- Keywords: natural, bright, light on subject, audience perspective, high angle photo, rule of third, solid, textured, bright colors, aquatic colors, analogous colors, candid, group, amateur, photorealism, incomplete art, text heavy, mid shot, multiple focal points, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2025/07/LDS-Milk-Donation-Jul-2025-1024x1024.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of six photos showing people holding milk jugs in a refrigerated storage area, with a central text banner saying 'We are so grateful!'
+- Keywords: bright, light on subject, natural, centered composition, audience perspective, vertical composition, solid, light, transparent, bright colors, two tone, analogous colors, candid, portrait, amateur, graphic design, typography, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2026/05/Angels2026_011-200x133.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior of a grand church with wooden pews, stained glass windows, and attendees seated during a service.
+- Keywords: natural, bright, soft, panorama view, audience perspective, altered perspective, textured, wood, bright colors, analogous colors, complementary colors, architectural, interior, candid, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2018/11/Bill-Keffler-scaled.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a smiling man in a suit and tie against a neutral gray gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, monotone, two tone, complementary colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2022/07/All-Staff-Day-photo-2-scaled.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people in blue shirts waving at the camera from a multi-level indoor space with glass railings and natural light.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, transparent, textured, gradient, bright colors, analogous colors, monotone, group, candid, staged, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2026/05/Angels2026_119-600x400.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six people posing formally in front of a pink cross-patterned backdrop in a well-lit indoor setting.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, bright colors, pastel colors, complementary colors, group, portrait, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high saturation, high contrast
+
+#### Image 10
+
+<img src="https://www.ccdallas.org/wp-content/uploads/2026/05/children-learning-in-a-preschool-classroom-setting.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy plays with colorful letter blocks at a classroom table, with other children and educational materials in the background.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright, bright colors, complementary colors, analogous colors, candid, amateur, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high saturation, negative space
+

@@ -271,3 +271,88 @@ visual_term_image_urls: {}
 - 2. If you are planning to develop something new, and outside of the scope of the brand book, please: a. Reach out to the Marketing Team (Jorge Montoya, Emily McDonald, Kristine Urrutia) and share your graphics request b. Explain what you would like to create with the NICA team before engaging with a designer
 - 3. The Marketing Team will review your request, and provide approval if the design falls under the parameters of the brand book (or perhaps it might be an amazing suggestion we might add to NICA Brand Book as it is a living document)
 - 4. Once approved, the Marketing Team will work with you to develop a launch plan
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://files.nationalmtb.org/hs-fs/hubfs/Regionals/Photos/partners-2.png?width=1200&amp;length=1200&amp;name=partners-2.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young people sit together on a patterned beanbag at an outdoor event, smiling under a branded canopy with clear blue sky behind them.
+- Keywords: bright, natural, light on subject, low angle photo, worm eye view, centered composition, solid, textured, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, high saturation, asymmetry
+
+#### Image 2
+
+<img src="https://www.tcscreenprint.com/cdn/shop/files/nationalmtbcollegesweatshirtnavy_600x600.png?v=1765487979" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark navy sweatshirt with white 'NATIONAL MTB' text in arched typography, displayed flat against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, monotone, two tone, product, staged, fashion, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://files.nationalmtb.org/hs-fs/hubfs/Regionals/Photos/about-5.jpg?width=1200&amp;length=1200&amp;name=about-5.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of female mountain bikers pose with their bikes under a NICA inflatable arch on a sunny day.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, low angle photo, solid, textured, bright colors, complementary colors, analogous colors, group, action, candid, photorealism, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, high saturation, symmetric
+
+#### Image 4
+
+<img src="https://events.nationalmtb.org/hs-fs/hubfs/Regionals/Graphics/NICA-Regionals-Website-Header.png?width=2000&amp;height=209&amp;name=NICA-Regionals-Website-Header.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic banner with horizontal colored stripes and bold text reading 'NICA REGIONALS' in a centered, symmetrical layout.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, panorama view, solid, pattern, bright colors, analogous colors, autumnal colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://files.nationalmtb.org/hs-fs/hubfs/Regionals/Photos/partners-6.png?width=1200&amp;length=1200&amp;name=partners-6.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Trek bike display at an outdoor event under a red canopy with people examining the bike and promotional signage.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, blurred, bright colors, complementary colors, analogous colors, product, candid, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.tcscreenprint.com/cdn/shop/files/Screenshot2025-04-29at11.22.41AM_600x599.png?v=1745943784" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black t-shirt with a vibrant graphic design featuring 'MKOB' and 'MORE KIDS ON BIKES' in bold, colorful typography.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, bright colors, complementary colors, analogous colors, product, staged, still-life, graphic design, typography, wave pattern, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://files.nationalmtb.org/hs-fs/hubfs/Regionals/Photos/about-1.jpg?width=1200&amp;length=1200&amp;name=about-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of mountain bikers racing on grassy terrain, with the lead rider in focus wearing a red jersey and helmet.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, group, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, motion capture, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://files.nationalmtb.org/hs-fs/hubfs/Regionals/Photos/partners-3.png?width=1200&amp;length=1200&amp;name=partners-3.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people attend a presentation under a red tent, with a speaker at a whiteboard and bike components on display.
+- Keywords: natural, bright, light on subject, fish eye view, high angle photo, altered perspective, textured, pattern, solid, bright colors, analogous colors, two tone, group, candid, live stage, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 9
+
+<img src="https://files.nationalmtb.org/hs-fs/hubfs/Regionals/Photos/about-4.jpg?width=1200&amp;length=1200&amp;name=about-4.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman labeled 'Coach' rides a mountain bike on a leaf-covered trail, followed by two riders in a wooded autumn setting.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, wood, autumnal colors, bright colors, analogous colors, action, candid, landscape, photorealism, text heavy, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 10
+
+<img src="https://files.nationalmtb.org/hs-fs/hubfs/Regionals/Photos/partners-1.png?width=1200&amp;length=1200&amp;name=partners-1.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Outdoor bike event with tents, banners, and people under a clear blue sky on a sunny day.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, textured, gradient, bright colors, complementary colors, autumnal colors, candid, street, amateur, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+

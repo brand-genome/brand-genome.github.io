@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/rebrand/discovery/work-and-learn/esim-vs-physical-sim.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a glowing green circuit board with blurred background and illuminated components.
+- Keywords: colored, dark, light on subject, high angle photo, corner shot, altered perspective, blurred, textured, monotone, aquatic colors, analogous colors, still-life, product, abstract, photorealism, graphic design, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/rebrand/skmm-notification/qr.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white QR code with a grid pattern, centered and fully in focus, featuring high contrast and no visible background.
+- Keywords: bright, light on subject, high contrast, centered composition, vertical composition, symmetric, solid, pattern, dark, grayscale, monotone, two tone, abstract, product, still-life, graphic design, text heavy, pixelated image, fully focused subject, isolated focal point
+
+#### Image 3
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/rebrand/lifestyle-revamp/learning/learning-product-card-background-desktop-2x.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist, bright, textured white surface with subtle variations in tone and faint patterns.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, textured, light, monotone, grayscale, abstract, still-life, interior, incomplete art, fully focused subject, wide angle shot, isolated focal point, low contrast, negative space
+
+#### Image 4
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/rebrand/discovery/lifestyle/5g-daily-11-ways-5g-changes-the-way-we-live.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration depicting a futuristic tech ecosystem with 5G, AI, IoT, and smart cities, centered around a human figure with digital enhancements.
+- Keywords: dark, colored, light on subject, centered composition, altered perspective, point of view shot, gradient, pattern, bright colors, complementary colors, two tone, abstract, illustration, graphic design, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/rebrand/devices/oppo/find-x9-ultra-5g/bundle-card-2x.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two OPPO smartphones displayed with promotional offers, set against a light green gradient background with text overlays.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, gradient, solid, light, pastel colors, bright colors, complementary colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/rebrand/devices/apple-iphone-17/iphone-17e/launch/herobanner-desktop-2x.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek iPhone 17e in pink and black is displayed side-by-side on a soft green gradient background with promotional text above.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, gradient, solid, light, pastel colors, two tone, bright colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/rebrand/mobile-plans/esim/steps/android/transfer-esim/bundle-card-step-4-2x.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showing a payment prompt for an eSIM request with green buttons and text on a white background framed by teal sides.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/maxis-career/corporate-responsibility-product-block-desktop.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing with educational technology kits and banners at an award ceremony, smiling and giving thumbs up.
+- Keywords: bright, light on subject, soft, centered composition, low angle photo, audience perspective, solid, dark, blurred, bright colors, analogous colors, complementary colors, group, staged, amateur, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, asymmetry
+
+#### Image 9
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/rebrand/beware-of-scams/revamp/bundle-card/types-of-phishing/9-tac-scam-2x.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white speech bubble with 'TAC' and five asterisks on a dark teal background, featuring clean typography and graphic design elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, dark, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, artificial shadow, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.maxis.com.my/content/dam/mxs/images/rebrand/devices/apple-iphone-17/pre-order/iphone-17-pro-series-preorder-product-tile.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio-style close-up of an orange iPhone 17 Pro with bold text overlay, set against a light gradient background.
+- Keywords: bright, studio, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, light, bright colors, two tone, analogous colors, product, staged, still-life, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

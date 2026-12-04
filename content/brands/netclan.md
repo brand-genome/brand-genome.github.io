@@ -187,3 +187,88 @@ visual_term_image_urls: {}
 - Clear space prevents type, imagery or other graphic elements from interfering with the legibility of our logo. No graphic elements should encroach the border around the logomark.This space is determined by 50% height of logomark on each side. Measure the clear space for primary logomark by the height of the letter N.
 - Do not resize or change the position of the logomark.
 - Do not squish or squash the logo. Any resizing must be in proportion. Don't rotate the logomark and logotype.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/0c/98/72/0c9872dd-3f07-9ea9-5899-956c44643081/54729e98-39ce-4897-b2c1-47bd8d64716e.png/980x1306sr.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, high-angle view of a curved white line on a green and blue gradient sports field, with a dark vignette effect.
+- Keywords: dark, colored, vignette, bird eye view, vertical composition, corner shot, gradient, textured, two tone, analogous colors, aquatic colors, abstract, landscape, still-life, photorealism, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, high contrast
+
+#### Image 2
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/d6/69/c7/d669c79b-e75e-1990-b07c-922611439286/07f13dba-4078-42f7-a674-540291baece8.png/490x176grav.west.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style illustration of a cozy room with a character, desk, hourglass, and floral decorations, viewed from above.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, light, pastel colors, bright colors, analogous colors, interior, still-life, illustration, cartoon, graphic design, fully focused subject, multiple focal points, wide angle shot, artificial shadow, high saturation, asymmetry
+
+#### Image 3
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/40/6a/97/406a9750-74b4-995e-91d9-962a6c1b3775/90313b3c-524d-4014-8bc4-3ef95c8b5da9.png/2040x1148sr.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon dog and king play soccer in a vibrant stadium with confetti and colorful decorations under a bright sky.
+- Keywords: bright, natural, light on subject, fish eye view, low angle photo, centered composition, textured, background as frame, bright colors, complementary colors, analogous colors, action, staged, illustration, cartoon, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vignette
+
+#### Image 4
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/88/d4/8a/88d48ae3-f17a-5072-d4a7-cf7bd980710d/ebbc2cba-422e-49b8-9a49-9752ef877a24.png/920x409CC.ApSHW01.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant digital illustration of a person interacting with music and tech elements in a purple and pink gradient environment.
+- Keywords: colored, bright, light on subject, bird eye view, altered perspective, corner shot, gradient, pattern, solid, bright colors, analogous colors, pastel colors, abstract, illustration, graphic design, wave pattern, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Features122/v4/a3/89/3c/a3893cd2-f9b1-4f64-8013-5cae18949f41/ccfde639-eea3-42ba-99d3-b37a79b9df0a.png/2040x1148MC.ApSCFB01.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful gradient background features a group of cute cartoon characters gathered together in a cheerful, illustrated style.
+- Keywords: bright, soft, colored, centered composition, corner shot, audience perspective, gradient, solid, pastel colors, bright colors, analogous colors, group, illustration, abstract, cartoon, graphic design, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/fd/ef/a8/fdefa88d-851b-f6b4-302f-cca67a251585/7d80f02e-163a-47ac-ac06-56fd4d99d84c.png/490x218CC.ApSHW01.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three soccer players in national jerseys posed dynamically against a colorful gradient background with FIFA branding.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, vertical composition, gradient, pattern, dark, bright colors, complementary colors, sunset colors, staged, portrait, action, graphic design, illustration, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, cut-out, asymmetry
+
+#### Image 7
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/00/c3/42/00c34267-ac6b-1af3-8e1c-a74a58ca1aae/580c0527-c0e9-424f-958d-ec4b2bb90425_3.jpg/300x650bb-60.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed mobile app interface showcasing a voice-initiated chat feature with text bubbles and profile avatars.
+- Keywords: dark, soft, colored, centered composition, vertical composition, point of view shot, solid, gradient, monotone, two tone, product, graphic design, abstract, text heavy, typography, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/54/4a/61544a6d-5ff7-3737-6031-a00961e7a41f/2.png/600x1300bb.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mobile app interface for personal networking with user profiles, search bar, and connection options displayed on a dark gradient background.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, gradient, solid, dark, two tone, monotone, product, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/ba/f5/72/baf5729e-4ff4-208d-3173-a28c0207c572/9dab0ea4-1246-43f9-81c7-a733da641c70.png/394x525sr.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three colorful FIFA-themed cards displayed against a dark gradient background with glowing effects and centered composition.
+- Keywords: colored, light on subject, vignette, centered composition, vertical composition, framed image, gradient, dark, solid, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/3f/d9/fd/3fd9fdff-f761-f408-c078-ef72470cf381/3afb8ab6-18ad-46b6-94d8-0f6b05131bfa_Screenshot_10.jpg/157x340bb.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying virtual event cards with a VR headset image, set against a vibrant gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, blurred, dark, bright colors, complementary colors, galaxy colors, product, staged, abstract, graphic design, typography, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+

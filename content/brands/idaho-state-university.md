@@ -177,6 +177,91 @@ visual_term_image_urls: {}
 - The reversed logo application should be used on dark backgrounds where the primary full color logo isn’t legible enough to read.
 - The white logo application can also be used on applications with busy or dark backgrounds.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.isu.edu/media/top-level/life-at-isu/IS-Formation.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of people in orange shirts forming a large dollar sign on a green field.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, solid, textured, bright colors, two tone, analogous colors, group, staged, landscape, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.isu.edu/media/libraries/academic-affairs/cot-sim-lab_4853.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical students practice emergency care on a mannequin in a simulation lab with instructors observing.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, altered perspective, textured, solid, transparent, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 3
+
+<img src="https://www.isu.edu/media/libraries/school-of-performing-arts/music/CG-Poster.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white portrait of a colorguard member with bold orange and gray text overlays promoting scholarships and the marching band.
+- Keywords: natural, light on subject, bright, rule of third, corner shot, centered composition, blurred, textured, dark, grayscale, two tone, monotone, portrait, staged, action, graphic design, typography, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.isu.edu/media/libraries/college-of-technology/related-programs2/cot-cosmetology_4245.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautician performs a facial treatment on a client in a softly lit, professional setting with blurred background.
+- Keywords: soft, light on subject, studio, point of view shot, rule of third, vertical composition, blurred, solid, light, pastel colors, analogous colors, two tone, beauty, candid, portrait, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.isu.edu/media/libraries/communication-sciences/Explore-our-Campus.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Idaho State University campus featuring Holt Arena, surrounded by trees and buildings under bright natural light.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, autumnal colors, analogous colors, bright colors, architectural, landscape, historical, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.isu.edu/media/libraries/college-of-technology/related-programs2/Diesel.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mechanic in a workshop works on a yellow machine, wearing safety glasses and a cap, with tools and equipment in the background.
+- Keywords: light on subject, moderate, soft, rule of third, point of view shot, low angle photo, blurred, solid, light, bright colors, analogous colors, two tone, candid, action, product, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.isu.edu/media/libraries/trio/first-gen/2.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman holds a '#FutureBENGAL' sign, with bold text overlay 'Be the first to ROAR' in a promotional image.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, corner shot, solid, dark, blurred, bright colors, complementary colors, two tone, portrait, staged, candid, typography, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/isubengals.com/images/2026/3/4/DSC00362.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer coach in a white 'Idaho State Soccer' shirt instructs players on a sunny field with mountains in the background.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, action, amateur, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.isu.edu/media/libraries/office-of-academic-advising/menu-links-pictures/Faculty-&amp;-Advisor-Toolkit.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lightbulb rests on a chalkboard with drawn circles and lines, symbolizing ideas, with text overlay 'Faculty & Advisor Toolkit'.
+- Keywords: moderate, soft, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, dark, grayscale, monotone, two tone, still-life, staged, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.isu.edu/media/publications/headlines/105881047_cot-cyber_7920.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bearded man in a cap and glasses works on a laptop connected to an industrial control panel with colorful wiring.
+- Keywords: dark, light on subject, hard, rule of third, centered composition, point of view shot, blurred, textured, monotone, analogous colors, portrait, staged, candid, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

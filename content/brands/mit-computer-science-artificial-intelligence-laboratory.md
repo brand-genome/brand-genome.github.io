@@ -437,3 +437,88 @@ visual_term_image_urls: {}
 - Pocket folders are a good choice when your documents need to be easily accessible, secure and ready to go at a moment's notice.
 - Our folder showcases current lab research. Pictures and text are updated as projects and research change.
 - If you would like to see your research featured, please contact the CSAIL Logo Committee.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cap.csail.mit.edu/sites/default/files/styles/spotlight_photo/public/2026-03/mariana-13.jpg?h=713adbfe&amp;itok=b_8bQArK" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio portrait of a woman with curly hair wearing a blue top, set against a dark gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, two tone, complementary colors, bright colors, portrait, staged, beauty, photorealism, graphic design, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://tig.csail.mit.edu/images/events-cancel.png?height=400px&amp;classes=border,shadow" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A user interface screen showing event management options with checkboxes, buttons, and descriptive text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, monotone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://news.mit.edu/sites/default/files/styles/term_page__news_article/public/images/202502/mit-PECASE-winners.jpg?itok=9Z6GPjcw" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid of twelve professional headshots featuring diverse individuals with varied backgrounds and lighting, arranged in a structured collage format.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, blurred, solid, bright colors, analogous colors, complementary colors, portrait, group, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 4
+
+<img src="https://www.csail.mit.edu/sites/default/files/styles/primary_image/public/2022-02/Asset-suite-header.png?itok=-exm7Orj" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design layout with bold geometric shapes in yellow, brown, and gray, featuring text 'Our Branding The Assets' in the top left corner.
+- Keywords: bright, soft, light on subject, corner shot, vertical composition, centered composition, solid, gradient, bright colors, analogous colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.mit.edu/files/images/202204/DSC7532.1-Photo%20by%20Christopher%20Harting_preview.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of the Massachusetts Institute of Technology seal, featuring two figures, a central pedestal with 'Science and Arts', and the motto 'Mens et Manus'.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, textured, grayscale, monotone, two tone, architectural, still-life, historical, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.csail.mit.edu/sites/default/files/styles/headshot/public/images/people/card/Lynch%20Photo%20Radcliffe.jpg?h=2353032d&amp;itok=1AUwjepR" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling older woman with white hair and glasses wearing a blue shirt, photographed outdoors with a blurred green background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, light, bright colors, analogous colors, two tone, portrait, staged, amateur, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.csail.mit.edu/sites/default/files/styles/primary_image/public/2025-10/diro_0.jpeg?itok=908QD4Er" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Ten framed black-and-white portraits of individuals displayed on a bright yellow wall, each with a nameplate below.
+- Keywords: bright, studio, light on subject, centered composition, framed image, audience perspective, solid, textured, grayscale, two tone, bright colors, portrait, staged, historical, photorealism, vintage, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://firstyear.mit.edu/files/2025/05/UAC_2lines_white-scaled-1-1536x271.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.csail.mit.edu/sites/default/files/2026-05/MIT%27s%20CALM.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a robot drawing on a wooden table, guided by a human hand, with abstract patterns in the background.
+- Keywords: bright, soft, light on subject, high angle photo, centered composition, altered perspective, pattern, textured, light, pastel colors, two tone, analogous colors, still-life, staged, abstract, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, isolated focal point, pixelated image, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.csail.mit.edu/sites/default/files/styles/headshot/public/images/people/card/regina.jpeg?h=64816626&amp;itok=thT8A3q6" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid portrait of a smiling woman in a black top, seated outdoors with a blurred stone and wooden background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, textured, blurred, dark, monotone, two tone, portrait, candid, amateur, photorealism, incomplete art, vintage, fully focused subject, shallow depth of field, isolated focal point, low saturation, asymmetry
+

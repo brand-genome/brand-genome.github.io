@@ -325,3 +325,88 @@ visual_term_image_urls: {}
 - This is what helps us to deliver innovative ideas and considerable revenue for our partners all around the world.
 - Our collaborative and agile way of working helps us seize every opportunity. And the partnerships we build play a huge role in how we shape and grow our business.
 - We’re delivering innovative ideas and considerable revenue streams for our partners all around the world.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://futureplc.com/wp-content/uploads/2025/07/The_Beauty_Show_Image_1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant collage of a beauty event featuring live stage talks, audience engagement, and bold text overlays promoting brands and face-to-face interactions.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, vertical composition, solid, blurred, bright colors, complementary colors, two tone, candid, live stage, group, typography, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://futureplc.com/wp-content/uploads/2026/03/Prescription-Carousel-Image-2-488x354.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of magazine and website logos arranged in a grid with a tilted perspective, showcasing diverse media brands.
+- Keywords: bright, moderate, soft, bird eye view, altered perspective, corner shot, pattern, solid, textured, grayscale, monotone, bright colors, abstract, product, still-life, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, asymmetry, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://futureplc.com/wp-content/uploads/2025/05/Screenshot-2025-03-28-at-14.34.11-2-488x257.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of volunteers poses with a sign thanking Future PLC for donating 2,495 pounds of food to the Atlanta Community Food Bank.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, bright colors, analogous colors, complementary colors, group, candid, amateur, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://futureplc.com/wp-content/uploads/2025/10/4743329-67769c3d3fd6f-488x306.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A simple purple graphic of two connected circles on a white background, resembling a dumbbell or link.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, bright colors, two tone, abstract, still-life, product, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://futureplc.com/wp-content/uploads/2023/10/simple_12_bottle_group-scaled.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of twelve wine bottles arranged neatly on a white surface against a plain light background.
+- Keywords: bright, studio, soft, centered composition, high angle photo, vertical composition, solid, light, bright colors, analogous colors, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://futureplc.com/wp-content/uploads/2024/05/CFO_SS_Appointment-768x768.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man in a white shirt and brown tie against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://futureplc.com/wp-content/uploads/2021/10/PeriodLiving_wte-1-2048x337.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, panorama view, bird eye view, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://futureplc.com/wp-content/uploads/2021/10/sydney-488x533.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white street view of a city with tram tracks, tall buildings, and people, featuring prominent signage and a cyclist in the center.
+- Keywords: natural, bright, hard, centered composition, vertical composition, vanishing point, textured, pattern, solid, grayscale, monotone, two tone, street, architectural, candid, photorealism, text heavy, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://futureplc.com/wp-content/uploads/2024/03/Ignite-LP-01-488x274.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold red background with white text reading 'IGNITE' and 'The Power of the Passionate Consumer' in a clean, modern typographic design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, monotone, bright colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://images.squarespace-cdn.com/content/v1/5d07fb3cf734df0001507182/1560867665898-OTE8C06YQCRNY2H11ZCY/Screen+Shot+2019-06-18+at+10.20.57+AM.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black background with white text reading 'Watch Journal' in a centered, bold serif font.
+- Keywords: dark, light on subject, soft, centered composition, vertical composition, solid, monotone, grayscale, two tone, typography, graphic design, abstract, text heavy, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+

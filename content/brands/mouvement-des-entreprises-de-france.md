@@ -307,6 +307,91 @@ visual_term_image_urls: {}
 - Le symbole peut aussi être utilisé en tant qu'avatar sur les publications émises par les entités régionales.
 - Dans ce cas, le symbole voit sa taille légèrement réduite et le nom du territoire est affiché en-dessous, en réserve blanche sur fond bleu, en typographie Barlow Condensed Medium. Exemple d'application sur Twitter USAGE DU SYMBOLE SEUL+ NOM DU TERRITOIRE COMME AVATAR
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://extranet.medef.fr/uploads/media/node/0019/99/7b5e7f347542dbc8a65c2df474c5ea33d836529a.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red wooden figure connected by lines to five beige figures on a blue background, symbolizing leadership or networking.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, gradient, two tone, bright colors, complementary colors, still-life, staged, product, graphic design, illustration, photorealism, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://extranet.medef.fr/uploads/media/node/0019/96/7bc2b5d996c2c57f88d41efea86aae2980a42740.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals, including a man in a wheelchair, collaborate in a bright, modern conference room.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, framed image, transparent, solid, light, pastel colors, analogous colors, bright colors, group, candid, interior, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://extranet.medef.fr/uploads/media/node/0001/13/caeec955bfcca422ab364632fa678fd3ced30d8a.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a hand writing with a blue pen on a document, with blurred background and soft natural lighting.
+- Keywords: soft, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, dark, monotone, two tone, analogous colors, candid, still-life, product, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.medef.com/uploads/media/node/0019/99/f192c31bc8478bea7b9370dde1bf47fa60f582bc.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand placing a ballot into a transparent voting box with the French flag blurred in the background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, solid, bright colors, complementary colors, analogous colors, staged, still-life, product, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://extranet.medef.fr/uploads/media/node/0019/99/f192c31bc8478bea7b9370dde1bf47fa60f582bc.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand placing a ballot into a transparent voting box with the French flag blurred in the background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, solid, bright colors, complementary colors, analogous colors, staged, still-life, product, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://extranet.medef.fr/uploads/media/node/0020/08/thumb_1907573_node_958x544.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five diverse professionals pose together against a dark background with promotional text for MEDEF on the right.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, vertical composition, solid, dark, gradient, monotone, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://extranet.medef.fr/uploads/media/node/0020/08/c4b53b5d92d56e8bc1e47faf05cd97ab7a32bacc.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of paper cutout figures holding hands, with one red figure standing out among gray ones on a textured dark surface.
+- Keywords: soft, light on subject, moderate, low angle photo, centered composition, audience perspective, textured, blurred, dark, two tone, complementary colors, monotone, still-life, staged, abstract, graphic design, illustration, cut-out, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.medef.com/uploads/media/node/0019/97/e869437730817facec5dcbc33b710f6df37cba79.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital tunnel with glowing blue data streams and text, creating a sense of depth and motion.
+- Keywords: colored, dark, light glare, centered composition, altered perspective, point of view shot, blurred, pattern, monotone, aquatic colors, analogous colors, abstract, staged, graphic design, text heavy, illustration, radial blur, motion blur, multiple focal points, vanishing point, high contrast, motion capture
+
+#### Image 9
+
+<img src="https://extranet.medef.fr/uploads/media/node/0020/07/d446a4a4bc40cda46b5d388b10b616e062f80c51.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three business professionals walk toward upward-pointing arrows on a gradient blue background, symbolizing career growth and progress.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, gradient, solid, light, monotone, aquatic colors, analogous colors, abstract, staged, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, vanishing point, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.medef.com/uploads/media/node/0020/08/edad1b5f7a1f5ef2fabbc41fd42504b22c2c79fb.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five people seated on stage at an event at Maison de l'Europe Paris, with EU flag and banner in background.
+- Keywords: moderate, soft, light on subject, audience perspective, centered composition, rule of third, solid, light, textured, analogous colors, bright colors, two tone, group, live stage, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

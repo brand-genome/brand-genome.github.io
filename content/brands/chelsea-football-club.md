@@ -379,6 +379,91 @@ visual_term_image_urls: {}
 - The diagram shows CFC Label 03 for textile based products. Please note, it is pictured to scale.
 - The diagram shows the foil block adhesive label, CFC Label 04 that must be attached to all packaging. Please note, it is pictured to scale.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img.chelseafc.com/image/upload/f_auto,w_1400,q_90/editorial/news/2018/9/tambling-lampard-611462330.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men, one in a suit and one in a Chelsea FC jacket, pose with a golden boot award on a football pitch in front of a crowd.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, portrait, staged, group, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 2
+
+<img src="https://www.chelseafc.com/assets/media/img/chelsea-crest.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://tours.chelseafc.com/images/homepage-overlay.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of Chelsea FC's stadium with a tour guide pointing to the pitch, surrounded by blue seats and a well-maintained green field.
+- Keywords: natural, bright, soft, audience perspective, high angle photo, centered composition, textured, pattern, solid, bright colors, analogous colors, two tone, architectural, interior, candid, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 4
+
+<img src="https://img.chelseafc.com/image/upload/f_auto,w_1400,q_90/editorial/news/2026/06/04/BOB.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of Bobby Tambling in a Chelsea FC shirt, arms crossed, with overlaid text indicating his lifespan 1941–2026.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, blurred, gradient, solid, grayscale, monotone, two tone, portrait, historical, staged, photorealism, vintage, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://img.chelseafc.com/image/upload/f_auto,w_1400,q_90/editorial/Academy/Under-21/GOAL_TWO.03_k0buN8GU.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Chelsea football player in a blue kit stands with arms outstretched on a pitch, with teammates and stadium in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, solid, bright colors, analogous colors, monotone, action, candid, sports, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://img.chelseafc.com/image/upload/f_auto,w_1440,c_fill,g_faces,q_90/editorial/news/2026/06/04/Malo_Gusto_in_action_for_France.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two soccer players in action, one in blue and one in orange, competing for the ball during a match.
+- Keywords: bright, light on subject, hard, centered composition, audience perspective, rule of third, blurred, dark, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high contrast, high saturation, motion capture
+
+#### Image 7
+
+<img src="https://img.chelseafc.com/image/upload/f_auto,w_1400,q_90/editorial/news/2024/07/16/cucurella-euro-2024-trophy.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Spanish football player holds the UEFA Euro 2024 trophy, wearing a medal and red jersey, on a green field with blurred background.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, audience perspective, blurred, solid, dark, bright colors, complementary colors, analogous colors, portrait, action, candid, photorealism, text heavy, typography, shallow depth of field, fully focused subject, bokeh effect, high contrast, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://img.chelseafc.com/image/upload/f_auto,w_1440,c_fill,q_90/editorial/Academy/Under-21/academy_oct_2025_IW3_1801.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Chelsea football players celebrate on the field during a match, wearing blue kits with visible sponsor text in the background.
+- Keywords: bright, light on subject, natural, audience perspective, rule of third, centered composition, blurred, textured, solid, bright colors, analogous colors, two tone, action, group, candid, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://hospitality.chelseafc.com/image/A5WuWiLEnasYKpLgr7T6iwuehBUhOld5x9I8S4xkEB8/fetch/cms/f66dd4f6-4040-402a-8a26-7c2e6ef637ba/image.jpg?v=vbPpU6_Y" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Chelsea FC's pre-season tour featuring stadium view, club logos, and Juventus emblem against a blue gradient background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, gradient, solid, blurred, monotone, two tone, aquatic colors, architectural, staged, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, negative space, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://img.chelseafc.com/image/upload/f_auto,w_1400,q_90/editorial/news/2019/12/rainbow_armband_and_laces.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rainbow captain's armband and laces lie on a football pitch with a stadium in the blurred background.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, centered composition, blurred, textured, bright colors, rainbow colors, sunset colors, still-life, product, staged, typography, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -330,3 +330,88 @@ visual_term_image_urls: {}
 - MINIMUM 16mm
 - MINIMUM 12mm
 - Use both images together with equal size and scale.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/57buhi670p02/3n2815KuWc4EJJZomAyZ6K/e15168ad87d247e2d24e8aacae9e63e5/systemtransfers_doubutsu-procedure4_jp.PNG?fm=avif" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style game menu screen with three player avatars and Japanese text, set against a light patterned background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, pattern, solid, light, pastel colors, monotone, two tone, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high saturation
+
+#### Image 2
+
+<img src="https://support.nintendo.com/jp/alarmo/assets/img/setup/img_setup01.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Nintendo-branded earbud with a black cable, shown in a clean studio shot against a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/57buhi670p02/23i4kgGa2SnlN35wnLmCwX/942b6bd887a9114b87bc91821a8d6ac6/nso-expansion-vb_capture_step02_how-to-operate_2_jp.JPG?fm=avif" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and black graphic interface showing Nintendo Switch Joy-Con controls for a tennis game with Japanese text labels.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, two tone, high contrast, graphic design, abstract, still-life, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric
+
+#### Image 4
+
+<img src="https://play.nintendo.com/images/headers-welcome_e4cBiuh.ac55008b.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant group of Mario characters poses cheerfully with 'WELCOME' text in a bright, cartoon-style illustration.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, low angle photo, solid, light, bright colors, complementary colors, analogous colors, group, staged, action, cartoon, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/57buhi670p02/4ygk8pDhv2o0v0pAqlG6oR/9214bbb0b89992cc495d12f88253179d/initialization_capture_step_keyboard-initialization_jp.jpg?fm=avif" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a Japanese system settings menu showing initialization options with highlighted text and a clean, minimal interface.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/57buhi670p02/5b9LfhKK4JoCy5rokx3P1k/6b31042ad7315b1c30d9e05ce6e0fab0/nso_image_sfc-con.png?fm=avif" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Nintendo Super Famicom controller with colorful buttons, shown against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://support.nintendo.com/jp/switch/playmode/img/index/img02.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Nintendo Switch dock in dark gray, shown at an angle against a white background with soft lighting.
+- Keywords: studio, soft, light on subject, centered composition, corner shot, high angle photo, solid, bright, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, negative space, symmetric
+
+#### Image 8
+
+<img src="https://support.nintendo.com/jp/my_nintendo/img/goods3.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product cart screen showing a canvas pouch with text details, pricing, and buttons for checkout.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, product, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.nintendo.com/tw/assets/img/header/character/img-zelda.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a young elf-like character in blue armor, with golden hair and pointed ears, set against a geometric gradient background.
+- Keywords: light on subject, soft, moderate, close up shot, centered composition, vertical composition, gradient, solid, textured, analogous colors, bright colors, aquatic colors, portrait, illustration, staged, cartoon, graphic design, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://support.nintendo.com/jp/switch/secondary/img/transfer/img04.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated diagram showing Nintendo Switch console transfer with user accounts and game data between two devices.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, complementary colors, two tone, product, staged, graphic design, illustration, cartoon, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

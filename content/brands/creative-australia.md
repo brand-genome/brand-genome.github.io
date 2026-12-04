@@ -170,3 +170,88 @@ visual_term_image_urls: {}
 
 - There are two tiers to the design architecture; all materials produced by Creative Australia make up Tier 1, whilst Tier 2 is comprised of projects managed by other organisations with funding assistance from Creative Australia.
 - Please use the appropriate tag line for each tier.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://creative.gov.au/sites/creative-australia/files/styles/wide/public/images/2025-04/38ea5364f81e9e9ab8f42f675092e6ab.jpeg.webp?itok=us3jQUD_" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man holds a handmade protest sign with colorful illustrations and text about police brutality and justice for George Floyd.
+- Keywords: natural, light on subject, bright, centered composition, audience perspective, vertical composition, wood, textured, blurred, bright colors, complementary colors, analogous colors, portrait, candid, amateur, illustration, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://creative.gov.au/sites/creative-australia/files/styles/hero/public/images/2026-05/AUSTRALIA_SABSABI_01%5B1%5D.jpg.webp?itok=3LX18cSM" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three silhouetted figures observe a vibrant, colorful digital art installation in a dark gallery space.
+- Keywords: dark, colored, light on subject, audience perspective, centered composition, point of view shot, pattern, textured, galaxy colors, bright colors, complementary colors, abstract, interior, candid, graphic design, wave pattern, incomplete art, wide angle shot, multiple focal points, fully focused subject, silhouette, high contrast, negative space
+
+#### Image 3
+
+<img src="https://creative.gov.au/sites/creative-australia/files/styles/hero/public/images/2026-03/CA_Arts%20Engagement_26_MajaBaska-3156%20%281%29%20copy.jpg.webp?itok=2YiIukkz" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women standing against a concrete wall, holding papers and smiling, engaged in a collaborative activity.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, textured, solid, light, monotone, two tone, dark, candid, portrait, group, photorealism, incomplete art, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://creative.gov.au/sites/creative-australia/files/images/2025-04/annualReport0910-288x411.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red cover of the Australia Council Annual Report 09/10 with white text and logos, featuring a bold typographic design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, high angle photo, solid, monotone, bright colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://creative.gov.au/sites/creative-australia/files/styles/hero/public/images/2026-05/OnJacksonStreet_BusProjects1-18%20CROPPED.jpg.webp?itok=wo85QEHr" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in an art gallery, some raising hands, surrounded by framed artworks on white walls under bright lighting.
+- Keywords: bright, light on subject, soft, audience perspective, corner shot, point of view shot, solid, textured, light, bright colors, pastel colors, analogous colors, candid, group, interior, typography, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://creative.gov.au/sites/creative-australia/files/styles/hd/public/images/2025-07/M%20and%20M%20stock.jpg.webp?itok=QyYQl3in" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person browsing vinyl records in a store, hands gently touching the spines, with genre labels visible and a softly blurred background.
+- Keywords: soft, natural, light on subject, point of view shot, low angle photo, audience perspective, blurred, textured, dark, analogous colors, monotone, low saturation, candid, still-life, interior, vintage, text heavy, photorealism, shallow depth of field, isolated focal point, partly focused subject, asymmetry, bokeh effect
+
+#### Image 7
+
+<img src="https://creative.gov.au/sites/creative-australia/files/styles/wide/public/images/2025-04/Liquid%20Architecture_Max%20Watts_WR.png.webp?itok=O2J4fW8i" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit concert scene with a DJ on stage, illuminated by blue lights, viewed from the audience in a hazy, atmospheric setting.
+- Keywords: dark, colored, light on subject, audience perspective, low angle photo, centered composition, blurred, textured, monotone, aquatic colors, live stage, candid, action, photorealism, silhouette, vintage, shallow depth of field, unfocused subject, dark focal point, low saturation, high contrast
+
+#### Image 8
+
+<img src="https://creative.gov.au/sites/creative-australia/files/styles/hero/public/images/2025-09/Bumpy%20photo%20credit%20Emily%20Dynes%20copy.jpg.webp?itok=zX3u5fW5" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red dress poses confidently under warm, colored lighting with a gradient orange background.
+- Keywords: colored, light on subject, soft, centered composition, vertical composition, audience perspective, solid, gradient, bright, sunset colors, analogous colors, monotone, portrait, fashion, beauty, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://creative.gov.au/sites/creative-australia/files/styles/hd/public/images/2026-02/%40galleryrecs%20%28Angus%20Russell%29%20copy.jpg.webp?itok=B7aXJElO" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a recording studio, viewed from behind, working with musical equipment and monitors.
+- Keywords: moderate, soft, light on subject, point of view shot, centered composition, audience perspective, solid, textured, dark, monotone, analogous colors, candid, group, interior, photorealism, vintage, graphic design, mid shot, fully focused subject, multiple focal points, low saturation, asymmetry, low contrast
+
+#### Image 10
+
+<img src="https://creative.gov.au/sites/creative-australia/files/inline-images/trudy_2023_bts_00013.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio setup with two people, cameras, lights, and comics on a table, suggesting a video or photo shoot in progress.
+- Keywords: studio, light on subject, soft, high angle photo, point of view shot, altered perspective, solid, textured, dark, monotone, two tone, bright colors, staged, candid, interior, graphic design, text heavy, illustration, mid shot, multiple focal points, fully focused subject, asymmetry, negative space, high contrast
+

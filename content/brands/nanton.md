@@ -244,6 +244,91 @@ visual_term_image_urls: {}
 - Here are examples of collateral that are acceptable within the style guidelines of the NANTON brand.
 - To ensure brand integrity, use of the NANTON logos on print collateral, web, promotional and all other materials must first be approved by: Erin Dancey, Marketing & Communications Coordinator, Town of Nanton Email: edancey@nanton.ca I Phone: 403-646-2029 ext 210
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nanton.ca/sites/19/files/styles/16_9/public/2024-04/Nathan%20Hornburg%20Skatepark.jpeg?itok=SZ2ciX2_" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A paved path winds through a park with grass, shrubs, and trees under a clear blue sky, leading toward distant buildings and a tall tower.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, textured, blurred, gradient, autumnal colors, analogous colors, landscape, botanical, amateur, photorealism, incomplete art, pixelated image, wide angle shot, multiple focal points, partly focused subject, asymmetry, vanishing point
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/61929c82ca1cf524b3ceef61/898a8afb-a5bd-4f5e-9f29-7437bd3d0a3d/nhdb.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage showing architectural plans, construction work, and a modern kitchen interior with design elements.
+- Keywords: natural, bright, light on subject, centered composition, altered perspective, corner shot, solid, textured, transparent, grayscale, monotone, bright colors, architectural, interior, candid, illustration, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, cut-out, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/61929c82ca1cf524b3ceef61/794fb6db-2d5d-4351-b04c-0211cc84e1c1/shutterstock_1163483701.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant field of yellow flowers in the foreground with hay bales and majestic mountains in the background under a clear blue sky.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, rule of third, textured, gradient, bright colors, complementary colors, analogous colors, landscape, botanical, still-life, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.nanton.ca/sites/19/files/styles/wysiwyg_image/public/2026-03/T.%20Vandervalk.jpg?itok=_vKz68nK" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a woman with shoulder-length hair, wearing a buttoned top, against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, grayscale, monotone, portrait, staged, fashion, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.nanton.ca/sites/19/files/styles/16_9/public/2024-06/Spypoint_20240617_120313.jpg?itok=uTaqcyqD" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An outdoor scene with a sign, orange car, concrete barriers, and trees under an overcast sky.
+- Keywords: natural, soft, moderate, point of view shot, rule of third, audience perspective, textured, blurred, solid, monotone, analogous colors, pastel colors, landscape, amateur, still-life, text heavy, photorealism, incomplete art, wide angle shot, multiple focal points, partly focused subject, low saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.nanton.ca/sites/19/files/styles/4_1/public/2024-05/L88A3945.jpg?itok=Ld6fJiEE" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white RCMP police truck parked in front of a building with a sign, under bright daylight, surrounded by trees and greenery.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, blurred, light, bright colors, complementary colors, analogous colors, candid, amateur, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://images.squarespace-cdn.com/content/v1/61929c82ca1cf524b3ceef61/ec6cc75a-db3d-4526-9219-ea1459ceb8b5/PXL_20210826_221726467.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern living space with a red sofa, green plants, and a kitchen bar with white stools and green tiles.
+- Keywords: natural, bright, soft, corner shot, audience perspective, rule of third, textured, wood, pattern, bright colors, complementary colors, analogous colors, interior, architectural, botanical, photorealism, staged, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.nanton.ca/sites/19/files/styles/image_content_row/public/2026-01/Jennie%20M%20headshot.jpg?itok=H7hYg2G8" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses and dark hair in a bun, wearing a black top, against a textured gray background with abstract brown shapes.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, solid, textured, dark, monotone, two tone, portrait, candid, amateur, photorealism, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.nanton.ca/sites/19/files/styles/wysiwyg_image/public/2024-12/Mile56.png?itok=W8e0QJ5N" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial concept plan for Nanton AB Park showing landscaping, parking, lighting, and visitor facilities with a detailed key and annotations.
+- Keywords: natural, soft, bright, bird eye view, high angle photo, centered composition, textured, pattern, solid, pastel colors, analogous colors, bright colors, architectural, landscape, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://images.squarespace-cdn.com/content/v1/61929c82ca1cf524b3ceef61/e58b282a-aec6-45a7-86ae-2c179911f34a/TN-Spotlight-Banner.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style silhouette illustration of a cowboy on horseback with a lasso, near a fence and calf, with a Western building in the corner.
+- Keywords: bright, natural, light on subject, panorama view, corner shot, rule of third, solid, textured, light, monotone, two tone, autumnal colors, landscape, historical, staged, illustration, vintage, graphic design, fully focused subject, multiple focal points, isolated focal point, silhouette, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

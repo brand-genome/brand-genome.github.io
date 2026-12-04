@@ -196,6 +196,91 @@ visual_term_image_urls: {}
 - School name type size is equal to 1/2 height of "State University" type. Spacing between all lines of text is equal [x]. Font: Weiss Bold, all caps Justified to width of logo
 - Never realign or respace typography.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://localist-images.azureedge.net/photos/52516464034778/card@2x/8bf3bcf6b3553d40374ead5d3a5a644bda92e517.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic poster for a poetry showcase featuring a silhouette of a person with a microphone against a dark blue background with bold yellow and orange text.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, rule of third, solid, gradient, two tone, complementary colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, dark focal point, silhouette, high contrast, negative space
+
+#### Image 2
+
+<img src="https://localist-images.azureedge.net/photos/52394822448671/card@2x/610b1e20412bcec625da8754c8e1de4860c092e7.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract illustration promoting a jazz ensemble concert with musical instruments and bold text.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, pattern, gradient, bright colors, complementary colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://localist-images.azureedge.net/photos/53115868554227/card@2x/f7d7334006a04fbb99ef8bb2b825173a278674cf.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people seated in a conference or workshop setting, attentively listening, with a focus on a woman in a purple top in the foreground.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://localist-images.azureedge.net/photos/53053536392897/card@2x/025ea3fbfd12b7d1e39d6d4d6b6a68ba588d8957.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spiritual illustration with figures under a radiant sky, promoting a 2026 international convention with text overlay.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, gradient, textured, sunset colors, pastel colors, analogous colors, landscape, sky, abstract, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://magazine.morgan.edu/wp-content/uploads/2024/09/Wilson-Letter2024.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in front of Morgan State University building with the university's seal and slogan on a blue gradient background.
+- Keywords: natural, light on subject, bright, centered composition, framed image, rule of third, gradient, solid, blurred, aquatic colors, complementary colors, bright colors, portrait, staged, architectural, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, cut-out
+
+#### Image 6
+
+<img src="https://localist-images.azureedge.net/photos/52489369580572/card@2x/e279018f1fc3fbd99b2569bb6f3301fc044c5166.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for a philosophy and mathematics education colloquium featuring a portrait of Euphemia Haynes with event details and text-heavy design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, pattern, grayscale, monotone, two tone, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://localist-images.azureedge.net/photos/52923215935197/card@2x/de35d953e57a025faddc7f53f97090fb373d24c0.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital graphic for Morgan State University's Fall 2026 Faculty Institute with dates, venue, and QR codes on a blue gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, solid, dark, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://localist-images.azureedge.net/photos/53018859385485/card@2x/97a0e884a4858b00ac33bbce232f8c7f217049a9.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional promotional graphic featuring a man in a suit with text about Agentic AI, set against a dark background with bold typography.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, framed image, solid, blurred, two tone, complementary colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://magazine.morgan.edu/wp-content/uploads/2025/10/Microelectronics-Banner.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a cleanroom suit stands in a sterile, white laboratory environment with other workers in the background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, transparent, monotone, grayscale, pastel colors, portrait, interior, staged, photorealism, illustration, graphic design, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space, symmetric
+
+#### Image 10
+
+<img src="https://localist-images.azureedge.net/photos/52691271844969/card@2x/d478755b673f69265ad721d28458bcea3089ce03.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design poster for a Faculty + Student Mixer event with bold typography and colorful geometric patterns.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, pattern, textured, gradient, bright colors, complementary colors, sunset colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, high saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

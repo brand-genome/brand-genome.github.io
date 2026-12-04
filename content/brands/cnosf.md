@@ -207,6 +207,91 @@ visual_term_image_urls: {}
 - Ne pas incliner le logotype
 - Ne pas inverser les éléments du logotype
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cnosf.franceolympique.com/api/media/sites/default/files/2024-03/Les%20porte-drapeaux,%20Franck%20Tekam%20&amp;%20L%C3%A9a%20Casta.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two athletes in blue gear hold the French flag during a ceremonial event, smiling under bright stage lighting.
+- Keywords: light on subject, bright, colored, centered composition, audience perspective, vertical composition, solid, dark, blurred, analogous colors, bright colors, two tone, candid, group, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://cnosf.franceolympique.com/api/media/sites/default/files/2023-12/card-site-dlgation.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for the French delegation at the 2023 Heraklion Mediterranean Beach Games, featuring bold typography on a dark blue background.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, framed image, solid, textured, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://cnosf.franceolympique.com/api/media/sites/default/files/styles/1440x482/public/2025-05/54334938482_ccbfcf9df0_k.jpg?h=f34227e8&amp;itok=3pl9S5Zi" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight people pose formally in front of a banner for the Alpes Françaises 2030 Winter Olympics and Paralympics organizing committee.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, blurred, gradient, dark, monotone, complementary colors, group, staged, portrait, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cnosf.franceolympique.com/api/media/sites/default/files/styles/720x530/public/2025-08/54705900801_ae5b1cc4c5_k.jpg?h=8681dcb0&amp;itok=a3F1zpvF" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: French delegation marches in a vibrant opening ceremony with flag bearers, performers, and large screens displaying the French flag and name.
+- Keywords: bright, colored, light on subject, audience perspective, centered composition, rule of third, pattern, dark, blurred, bright colors, complementary colors, analogous colors, live stage, group, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, motion capture
+
+#### Image 5
+
+<img src="https://cnosf.franceolympique.com/api/media/sites/default/files/styles/790x437/public/2026-05/1776429987158_0.jpg?h=e7bfb199&amp;itok=fAW-y-F0" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men in a meeting, seated at a table with laptops, engaged in discussion in a bright office setting.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, solid, light, blurred, monotone, two tone, analogous colors, candid, group, amateur, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, asymmetry, neutral density filter, high contrast
+
+#### Image 6
+
+<img src="https://cnosf.franceolympique.com/api/media/sites/default/files/styles/790x437/public/2026-06/Plan%20de%20travail%202.png?h=71b03581&amp;itok=xxglRe-R" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design infographic showing three impact points related to volunteer engagement and leadership renewal in sports, with logos and numbered points.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, pastel colors, monotone, graphic design, typography, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://cnosf.franceolympique.com/api/media/sites/default/files/styles/720x530/public/2025-04/Organes%20de%CC%81concentre%CC%81s.png?h=336ddfab&amp;itok=B7H6EWhJ" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three identical logos of the French National Olympic and Sports Committee with acronyms CROS, CDOS, and CTOS below each.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, bright colors, two tone, complementary colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 8
+
+<img src="https://cnosf.franceolympique.com/api/media/sites/default/files/styles/790x437/public/2026-05/1779196495557.jpg?h=4b6a0daa&amp;itok=sFudXhha" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A classroom scene with a teacher presenting to students, projection screen visible, natural lighting, and purple walls.
+- Keywords: natural, moderate, light on subject, audience perspective, high angle photo, centered composition, solid, light, textured, pastel colors, bright colors, analogous colors, candid, group, interior, text heavy, graphic design, photorealism, multiple focal points, partly focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://cnosf.franceolympique.com/api/media/sites/default/files/styles/720x530/public/2025-04/Semaine%20JO%20-Nice@F-Boukla-%20KMSP--124.jpg?h=2de515bb&amp;itok=f6snYvVS" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people in white shirts holding yellow flags gather in front of a stone wall with engraved names.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, high angle photo, textured, solid, bright colors, two tone, analogous colors, group, candid, amateur, text heavy, photorealism, typography, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://rso.franceolympique.com/thumbs/1000x750c/2018-12/purple.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple outline of an abstract, irregular star-like shape on a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, transparent, solid, light, monotone, bright colors, pastel colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

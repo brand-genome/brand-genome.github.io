@@ -237,6 +237,91 @@ visual_term_image_urls: {}
 - Avenir Book should be used for body copy and Heavy should be used for headings when FS Lucas is not an option
 - Avenir is clearly legible, whilst also complementary to the primary typeface of TT Norms Bold. Available in a broad range of weights, to enable a clear and definite hierarchy, Avenir affords a broad range of applications and outputs through both print and digital.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/large/public/2026-04/2026%20iii%20LC.jpeg.webp?itok=jzeWbNyu" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man in a white shirt against a plain light background, evenly lit with soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, grayscale, two tone, portrait, staged, professional, photorealism, cut-out, text heavy, fully focused subject, close up shot, isolated focal point, neutral density filter, negative space
+
+#### Image 2
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/teaser_tile_16_9/public/2026-06/69e0bb4e37a2080008b0b0ea.png?itok=VgJ7C3z4" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and a young boy sit together reading a book in a colorful, child-friendly indoor space with toys and books nearby.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, pattern, bright colors, galaxy colors, complementary colors, candid, portrait, interior, photorealism, text heavy, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/large/public/2026-06/Jewell.jpg.webp?itok=tNEY7wRw" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in glasses and a suit, standing against a light textured background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, textured, light, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/teaser_tile_square/public/2024-10/JKP-240618-9056.jpg?itok=VNWlTWPR" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a black vest shakes hands with someone in purple at a desk in a bright, indoor setting.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, solid, blurred, light, bright colors, complementary colors, analogous colors, candid, portrait, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/content_width_image/public/2026-06/69e0bb5737a2080008b0b106.png?itok=J5f5rrzx" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child and adult reading together on a couch, surrounded by colorful furniture and books in a bright, cozy indoor setting.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, interior, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/teaser_tile_team_photo/public/2024-10/edward_0.jpg?itok=Agyv_Axd" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a man with glasses and a checkered shirt, looking slightly to the side, with a blurred background.
+- Keywords: moderate, natural, light on subject, close up shot, centered composition, point of view shot, blurred, pattern, dark, two tone, monotone, high contrast, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/teaser_tile_square/public/2024-10/DSC_5596.jpg?itok=CytBTAwN" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a plaid shirt converses with a woman in a polka-dot dress at an indoor event, with blurred background elements.
+- Keywords: moderate, soft, light on subject, point of view shot, rule of third, centered composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/large/public/2026-05/Westhoughton%20Library%20Recent%20Picture.jpg.webp?itok=xJCnY0tY" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front view of a red brick building with arched entrance, signage, and black railings under overcast sky.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, low angle photo, textured, solid, dark, monotone, analogous colors, autumnal colors, architectural, historical, amateur, photorealism, vintage, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/teaser_tile_4_3/public/2026-03/Library%20Awards052.JPG?itok=UhAMwuXG" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men shaking hands at a Libraries Connected event, with a podium and presentation screen in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, pattern, solid, bright colors, analogous colors, two tone, staged, portrait, group, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.librariesconnected.org.uk/sites/default/files/styles/teaser_tile_team_photo/public/2024-10/FX1_6675.jpg?itok=QpgylQTz" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling woman with long wavy hair, wearing a light-colored top, against a textured neutral background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, point of view shot, textured, solid, light, monotone, pastel colors, analogous colors, portrait, staged, amateur, photorealism, vintage, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

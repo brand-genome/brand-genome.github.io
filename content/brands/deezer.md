@@ -449,6 +449,91 @@ visual_term_image_urls: {}
 - For positioning rules use the equaliser block to measure the correct clearence space for all extended logotypes.
 - When using our sub-brands we should always be using the examples shown on the left however certain restricted landscape formats will require the landscape options as shown on the right.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn-images.dzcdn.net/images/misc/ecb7567666a11164484fbcb224ad9678/0x1200-000000-75-0-0.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black mesh spherical smart speaker with a glowing multicolored top, isolated on a white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, colored, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, negative space
+
+#### Image 2
+
+<img src="https://cdn-images.dzcdn.net/images/talk/89dc4313fa4ed169c564edf2a2458a91/528x528.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design with bold text 'Radio Ambulante' and a silhouette of a person pushing a cart, set against a light blue background with logos.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, monotone, pastel colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, silhouette, negative space, high contrast
+
+#### Image 3
+
+<img src="https://cdn-images.dzcdn.net/images/misc/e2adab65c62df5fce5033f9ba72ab267/0x1024-000000-90-0-0.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop screen displaying the Deezer music app interface with dark theme, playlists, and personalized music recommendations.
+- Keywords: dark, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, monotone, two tone, galaxy colors, product, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cdn-images.dzcdn.net/images/misc/35ee1472cb409a55ecfc1fb3371f653e/0x1200-000000-75-0-0.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A TV screen displays a Deezer music app interface with a smiling woman in a blue top against a purple and black background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, dark, colored, two tone, bright colors, complementary colors, portrait, fashion, beauty, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://cdn-images.dzcdn.net/images/misc/3c556ce2cc06fce2ec342ab0e37e39be/0x724-000000-75-0-0.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design of overlapping smartphone screens displaying music apps with bold text and colorful interfaces.
+- Keywords: bright, soft, light on subject, corner shot, altered perspective, rule of third, solid, transparent, bright colors, two tone, complementary colors, product, staged, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://cdn-images.dzcdn.net/images/misc/0f1de294d49599bce04aa7adb8f84c7a/0x1200-000000-100-0-0.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three overlapping colored squares with bold text: 'DISCOVERY', 'FLOW', and 'NEW REL' on a white background.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, altered perspective, gradient, solid, transparent, bright colors, pastel colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 7
+
+<img src="https://cdn-images.dzcdn.net/images/misc/de595e0458207988cbb5a53fb09e77fd/0x724-000000-75-0-0.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience silhouettes holding phones at a concert with a glowing white wave pattern on a purple background.
+- Keywords: dark, colored, light on subject, audience perspective, low angle photo, centered composition, gradient, solid, monotone, two tone, live stage, candid, action, wave pattern, graphic design, silhouette, shallow depth of field, unfocused subject, multiple focal points, high contrast, negative space
+
+#### Image 8
+
+<img src="https://cdn-images.dzcdn.net/images/misc/c2ff533e85071cc903f311881fa93567/0x1200-000000-75-0-0.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A central circular graphic with concentric rings surrounded by six diverse images on a soft gradient background.
+- Keywords: soft, light on subject, moderate, centered composition, rule of third, altered perspective, gradient, blurred, light, pastel colors, bright colors, monotone, portrait, fashion, abstract, graphic design, illustration, wave pattern, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high saturation
+
+#### Image 9
+
+<img src="https://cdn-images.dzcdn.net/images/misc/8b67c242cb79b3cf3b93b098a49b7a3f/0x724-000000-80-0-0.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface for a music identification app with a blue gradient background and text displaying song details.
+- Keywords: bright, soft, colored, centered composition, vertical composition, point of view shot, gradient, solid, light, pastel colors, two tone, analogous colors, graphic design, abstract, product, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://cdn-images.dzcdn.net/images/misc/c347a2006e0fbcde6736a78e8b3d6e79/0x1024-000000-95-0-0.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product display of smart speakers, smartwatch, and mobile devices showing music streaming app interfaces with vibrant UIs.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, framed image, solid, gradient, light, bright colors, pastel colors, complementary colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -246,6 +246,91 @@ visual_term_image_urls: {}
 - The video is presented in one international version with english voice-over.
 - Local language versions with exact same message, may be produced locally and based on downloadable file with no languages.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.jotun.com/globalassets-b2b/corporate/media/jotun-stories/nilay-yilmaz-3.jpg?width=2560&amp;quality=70" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow safety suit and white hard hat stands confidently in front of a large ship's hull and propeller in a shipyard.
+- Keywords: natural, light on subject, moderate, centered composition, low angle photo, vertical composition, textured, dark, blurred, bright colors, complementary colors, analogous colors, portrait, staged, architectural, photorealism, text heavy, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.jotun.com/globalassets-b2b/corporate/strategy-and-leadership/leadership-management-hq-gimle-norway2.jpg?width=2208&amp;height=1380&amp;quality=70" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic view of modern white buildings along a waterfront under a clear blue sky with minimal clouds.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, high angle photo, gradient, textured, monotone, aquatic colors, analogous colors, architectural, landscape, sky, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.jotun.com/globalassets-b2b/b2b/architecture-and-design/furniture-and-design/protection-and-durability.jpg?format=webp&amp;width=656&amp;height=410&amp;quality=70" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Raindrops fall on outdoor bar stools and tables, creating a moody, monochromatic scene with blurred background and soft lighting.
+- Keywords: natural, soft, moderate, centered composition, low angle photo, audience perspective, blurred, textured, transparent, grayscale, monotone, two tone, still-life, interior, architectural, photorealism, incomplete art, abstract, shallow depth of field, partly focused subject, bokeh effect, low saturation, low contrast, motion capture
+
+#### Image 4
+
+<img src="https://www.jotun.com/globalassets-b2b/corporate/innovation-and-technology/innovation-collaboration-ntnu-2.jpg?width=2208&amp;height=1380&amp;quality=70" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men signing documents at a modern office table, surrounded by photographers and large windows.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, transparent, textured, monotone, analogous colors, bright colors, candid, interior, staged, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.jotun.com/contentassets-b2b/dc2e6be6845348e294d58f50b7df726d/contact-us-hero-jotun-world-seven-regions-production-and-sales-2024-03.png?format=webp&amp;width=960&amp;height=600&amp;quality=70" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A world map with green continents and colored dots indicating sales offices and production/sales locations, with a legend in the bottom right.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, panorama view, solid, light, transparent, monotone, two tone, pastel colors, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, low contrast
+
+#### Image 6
+
+<img src="https://www.jotun.com/contentassets-b2b/8aa45980bec945fda73cc9b61f3eba0c/optimizely-supplier-page-13.png?format=webp&amp;quality=90&amp;height=800" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man and woman review documents together at a modern office desk, surrounded by laptops and glasses.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, textured, analogous colors, two tone, bright colors, candid, portrait, interior, photorealism, staged, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.jotun.com/globalassets-b2b/b2b/infrastructure/hero_buildings.jpg?width=2208&amp;height=1380&amp;quality=70" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Towering green-covered buildings under a bright blue sky, showcasing modern sustainable architecture with lush vertical gardens.
+- Keywords: bright, natural, light on subject, low angle photo, altered perspective, vertical composition, solid, textured, bright colors, analogous colors, complementary colors, architectural, botanical, landscape, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 8
+
+<img src="https://www.jotun.com/globalassets-b2b/b2b/shipping/shipping_onboard-maintenance-and-repair-.jpg?width=2208&amp;height=1380&amp;quality=70" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in orange gear paints a red ship deck, viewed from above, with vibrant blue ocean waves in the background.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, complementary colors, aquatic colors, action, candid, staged, photorealism, wave pattern, incomplete art, fully focused subject, wide angle shot, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 9
+
+<img src="https://www.jotun.com/contentassets-b2b/3b53f0af4a2c4db1814b9bb890797dd6/optimizely-supplier-page.png?width=288&amp;height=180&amp;quality=70" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a bright office meeting, smiling and engaging around a table with laptops and natural light from large windows.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, transparent, monotone, pastel colors, analogous colors, candid, group, interior, photorealism, staged, graphic design, shallow depth of field, bokeh effect, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.jotun.com/globalassets-b2b/homepage-v2/industryblock_energy.jpg?format=webp&amp;width=469&amp;height=293&amp;quality=70" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An offshore wind farm at dusk with a central platform and turbines silhouetted against a moody sky over dark waters.
+- Keywords: natural, dark, soft, centered composition, rule of third, low angle photo, blurred, gradient, monotone, aquatic colors, sunset colors, landscape, architectural, sky, photorealism, silhouette, incomplete art, wide angle shot, partly focused subject, multiple focal points, negative space, low saturation
+
+
 ## Additional Properties
 
 | Property | Value |

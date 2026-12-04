@@ -143,6 +143,83 @@ visual_term_image_urls: {}
 - Con el objetivo de asegurar la visibilidad y limpieza de la marca institucional del Gobierno del Estado de Oaxaca, es importante contar con un área de restric­ción que lo separe de otros elementos visuales cerca­nos. El espacio definido para esta área es de 2x, en ningún caso puede ser menor.
 - La marca debe reproducirse siempre siguiendo los estándares corporativos recogidos en este manual. En este sentido, no se podrán alterar nunca los colo­res indicados ni las proporciones.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://brandcenter.axa.ch/m/50fac81d1115ecb4/WIDE_480_256-zahlungsmoeglichkeiten_mann-vor-laptop_web.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses and a denim shirt works on a laptop at a wooden desk in a bright, plant-filled room.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, textured, wood, analogous colors, bright colors, two tone, portrait, interior, candid, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://brandcenter.axa.ch/m/3f8866fd61239106/SQUARE_368_368-keyvisual_freelance_gruppe_gespraech_web.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of four professionals collaboratively working on a laptop in a bright, modern office with exposed brick walls.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright, analogous colors, bright colors, autumnal colors, group, candid, interior, photorealism, staged, graphic design, shallow depth of field, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://brandcenter.axa.ch/asset/c4c42af4-ba2d-4ab4-a604-1233ee319f52/ASPECT_480_X2/autorenbild-sara-amati_web.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally lit portrait of a smiling woman with blonde hair, wearing a light blazer over a black top, against a blurred dark background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, dark, background as frame, monotone, two tone, pastel colors, portrait, staged, professional, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://brandcenter.axa.ch/m/501e1044fe9ebc90/SQUARE_368_368_X2_WebP-frau_laptop_zuhause_web.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow shirt sits at a desk with a laptop, smiling thoughtfully, in a bright, modern interior setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, point of view shot, blurred, solid, light, bright colors, analogous colors, two tone, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://brandcenter.axa.ch/m/21ab5fca62abb74c/WIDE_1920_560-frau_gebrochenes_bein_unfall_gipsbein_web.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a striped shirt sits on a couch, talking on the phone with a concerned expression, surrounded by indoor plants.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, wood, bright colors, analogous colors, two tone, portrait, candid, interior, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, partly focused subject, negative space, high contrast
+
+#### Image 6
+
+<img src="https://brandcenter.axa.ch/asset/ef331806-15a9-4cc6-ab0f-97ea9eadd647/WIDE_352_264_X2_WebP/mitarbeitende_meeting_teamwork_office_arbeit_work_besprechung_web.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals engaged in a discussion in a bright, modern office setting with natural light and blurred background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://brandcenter.axa.ch/m/2954647154e0294b/WIDE_1920_480_X2_WebP-u_unternehmen_20_bis_100_web.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals discussing in a modern, plant-filled office space with natural light and wooden furniture.
+- Keywords: natural, bright, soft, rule of third, audience perspective, centered composition, textured, wood, blurred, bright colors, analogous colors, complementary colors, interior, group, candid, photorealism, staged, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://brandcenter.axa.ch/m/52f5dff3cdf87400/WIDE_720_560_X2_WebP-paar_ebike_sport_outdoor_web.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple in helmets stands with electric bikes on a stone path, surrounded by greenery and a rustic cabin.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, analogous colors, bright colors, monotone, staged, group, portrait, photorealism, illustration, fully focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://brandcenter.axa.ch/m/5b23f31797c1807f/ASPECT_768_X2_WebP-en_grafik_reiseversicherung_v2025_web.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated infographic showing travel insurance modules with a couple traveling and a car in the background.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, vertical composition, solid, light, gradient, pastel colors, bright colors, analogous colors, illustration, graphic design, staged, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

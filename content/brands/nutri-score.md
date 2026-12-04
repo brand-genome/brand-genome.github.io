@@ -232,6 +232,75 @@ visual_term_image_urls: {}
 - Don't change fonts
 - Don't remove or separate components
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://sante.fr/_ipx/_/http://service-santefr-drupal.santefr-drupal.svc.cluster.local/sites/default/files/2026-04/BLOC_VIGNETTE_3_1449x614.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist line illustration of a medicine bottle and pill blister pack on a solid orange background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, two tone, bright colors, complementary colors, still-life, product, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.sante.fr/sites/default/files/ETR/Accueil_Fin_de_vie_0.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold blue text 'FIN DE VIE' centered on a plain white background, minimalist and typographic in style.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, two tone, high contrast, typography, graphic design, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space
+
+#### Image 3
+
+<img src="https://www.sante.fr/sites/default/files/styles/etr_width_1080/public/ETR/Picto_Faux_350px.png?itok=IYc8-fnC" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular, textured beige background with the word 'Faux' in orange, centered and casting a soft shadow.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, framed image, textured, solid, light, pastel colors, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.centre-val-de-loire.ars.sante.fr/system/files/styles/a_la_une/private/2026-05/Capture%20d%E2%80%99%C3%A9cran%202026-05-29%20151151.png.webp?itok=qkGHV2AI" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a meeting room, with one man presenting a document while others listen attentively.
+- Keywords: moderate, light on subject, soft, audience perspective, rule of third, centered composition, solid, dark, textured, monotone, pastel colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, asymmetry, low contrast, negative space
+
+#### Image 5
+
+<img src="https://www.martinique.ars.sante.fr/system/files/styles/a_la_une/private/2026-06/1%20%281%29.png.webp?itok=RMigoe_i" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated graphic promoting sexual health with a thoughtful man, text, and colorful design elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, gradient, solid, light, pastel colors, bright colors, complementary colors, illustration, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high saturation
+
+#### Image 6
+
+<img src="https://www.sante.fr/sites/default/files/styles/large/public/viusel-decryptage.jpg?itok=qWDdF4Fz" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white pill box with colorful tablets sits on a textured base against a solid orange background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, textured, pastel colors, bright colors, analogous colors, product, still-life, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.sante.fr/_ipx/_/http://service-santefr-drupal.santefr-drupal.svc.cluster.local/sites/default/files/2026-04/image-scolarit%25C3%25A9.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person writing in a notebook at a desk, surrounded by colorful stationery, with a shallow depth of field and natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, framed image, audience perspective, blurred, textured, background as frame, bright colors, pastel colors, complementary colors, candid, still-life, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high saturation, negative space
+
+#### Image 8
+
+<img src="https://www.sante.fr/sites/default/files/styles/large/public/Visuel%20Decryptage_L%E2%80%99hu%C3%AEtre%20est-elle%20un%20superaliment.png?itok=8rez1HI_" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated cluster of oysters on a light blue circular background, set against a solid orange backdrop with decorative bubbles.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, two tone, autumnal colors, analogous colors, still-life, product, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -313,6 +313,67 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/at-a-glance/15131_Aspire-4G_164-x-104-inch-01.jpg.transform/banner-image/image.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black luxury car with Apollo Aspire tires is showcased in a dark studio setting, emphasizing grip and performance.
+- Keywords: studio, dark, light on subject, low angle photo, rule of third, corner shot, solid, blurred, monotone, grayscale, two tone, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, artificial shadow
+
+#### Image 2
+
+<img src="https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/sustainability-procurement/Initiative%202.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red shirt works with fabric in a workshop, surrounded by stacks of material and other workers.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, dark, pattern, analogous colors, autumnal colors, two tone, candid, amateur, action, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, motion capture, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/career/Career.png.transform/banner-image/image.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of five professional images highlighting workplace values like diversity, global opportunities, rewards, and sustainability.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, bright colors, complementary colors, sunset colors, staged, group, portrait, graphic design, photorealism, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, cut-out, symmetric
+
+#### Image 4
+
+<img src="https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/health--safety-_-environment/health-_-safety/awareness--communication-_-recognition/protect-your-world/Protect-Your-World-Message-from-Benoit.jpg.transform/banner-image/image.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A public health campaign poster urging vaccination with a professional portrait and text emphasizing Covid Appropriate Behavior.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, grayscale, two tone, bright colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/who-we-are/Vision.jpg.transform/banner-image/image.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Apollo Tyres Ltd's vision, purpose, values, and $5Bn revenue goal displayed on a dark background with purple abstract shapes.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, background as frame, two tone, complementary colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/philanthropy/Support-to-disabled.jpg.transform/banner-image/image.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women sit on a patterned carpet, one in a purple hijab, the other in a cap, writing in a notebook during an indoor event.
+- Keywords: moderate, natural, light on subject, low angle photo, rule of third, audience perspective, pattern, textured, solid, bright colors, complementary colors, analogous colors, candid, amateur, portrait, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/press/news/AP-Plant.png.transform/banner-image/image.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A factory worker inspects an Apollo tire in a well-lit industrial setting with machinery and another worker visible in the background.
+- Keywords: bright, light on subject, soft, rule of third, framed image, point of view shot, blurred, textured, dark, monotone, two tone, high contrast, product, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

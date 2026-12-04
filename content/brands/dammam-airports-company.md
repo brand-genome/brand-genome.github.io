@@ -216,3 +216,80 @@ visual_term_image_urls: {}
 ##### External Signage
 
 - External Signage DACO Dammam Airports Company ·,,4 II ส·ป I ฿ _I • เt 'ทI'tว'_.ู T7Wk ศี·รูiัe•• ศ%ต-กมทหู!{] __
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dmmairport.com/wp-content/uploads/2024/09/King-fahd-airport-lounges-300x230.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing three airport lounges with contact details, logos, and interior photos against a dark gradient background.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, dark, monotone, two tone, interior, product, staged, graphic design, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://dmmairport.com/wp-content/uploads/2024/09/Mawgif-parking-at-DMM-airport-300x120.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional web page for a parking app with a maze graphic, pricing details, and a blurred cityscape background.
+- Keywords: natural, soft, moderate, centered composition, audience perspective, high angle photo, blurred, gradient, light, bright colors, complementary colors, analogous colors, product, graphic design, abstract, typography, text heavy, shallow depth of field, partly focused subject, blurred background, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://dmmairport.com/wp-content/uploads/2024/09/MAP_reWidth-1-1-300x223.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale map showing travel times from King Fahd International Airport to Al Qatif, Dammam, and Al Khobar with labeled routes and locations.
+- Keywords: bright, moderate, natural, bird eye view, centered composition, high angle photo, solid, gradient, light, grayscale, monotone, two tone, abstract, graphic design, illustration, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://dmmairport.com/wp-content/uploads/2024/09/pexels-photo-1115358-1115358-1536x1024.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, spacious airport terminal with glass ceiling, moving walkways, and directional signs for gates C9-C23.
+- Keywords: natural, bright, light on subject, centered composition, panorama view, audience perspective, textured, pattern, transparent, monotone, bright colors, analogous colors, architectural, candid, interior, photorealism, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://dmmairport.com/wp-content/uploads/2024/09/Fahd_of_Saudi_Arabia_Portrait-239x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Formal portrait of a man in traditional Middle Eastern attire, wearing a white ghutra and black bisht, against a patterned dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, dark, monotone, two tone, portrait, staged, historical, photorealism, vintage, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, neutral density filter
+
+#### Image 6
+
+<img src="https://dmmairport.com/wp-content/uploads/2024/09/pexels-photo-87500-87500-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouette of a mosque with two minarets against a vibrant sunset sky with layered clouds.
+- Keywords: natural, dark, light on subject, centered composition, vertical composition, low angle photo, gradient, textured, sunset colors, analogous colors, two tone, architectural, landscape, sky, photorealism, silhouette, symmetric, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://dmmairport.com/wp-content/uploads/2024/09/output-7-768x458.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Line graph showing passenger growth at DMM Airport from 2001 to 2023 with increasing trend over time.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://dmmairport.com/wp-content/uploads/2024/09/Duty-free-brands-DMM-Airport-300x256.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid of luxury brand logos displayed over a blurred background, emphasizing text and brand identity in a clean, organized layout.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, blurred, transparent, dark, monotone, pastel colors, two tone, product, staged, graphic design, typography, text heavy, shallow depth of field, partly focused subject, blurred background, negative space, low contrast, asymmetry
+
+#### Image 9
+
+<img src="https://dmmairport.com/wp-content/uploads/2024/09/pexels-photo-1000633-1000633-768x512.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An empty underground parking garage with pink and yellow striped columns, directional arrows, and bright lighting.
+- Keywords: moderate, natural, light on subject, centered composition, low angle photo, altered perspective, textured, solid, dark, two tone, bright colors, analogous colors, architectural, interior, still-life, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+

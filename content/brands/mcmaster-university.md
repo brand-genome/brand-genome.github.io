@@ -433,6 +433,91 @@ visual_term_image_urls: {}
 - As a design option, the mosaic can be used only in those rare occasions when a single picture is not possible. Images can show a combination of people, objects and environment, making sure that the subject is always clear. Also, be aware of colours and tones when selecting images.
 - In the mosaic, each square should be equally sized and spaced. For example, on an 8½ x 8½ inch piece, the squares are 1.7" x 1.7" and the keylines are 3 pt. Adjust sizes according to the size of the overall piece, but always maintain proportions.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.eng.mcmaster.ca//app/uploads/2023/09/Scott_Chen_headshot-300x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man smiling in a studio portrait with a bright, solid white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, two tone, bright colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 2
+
+<img src="https://www.eng.mcmaster.ca//app/uploads/2024/01/EGS-Postcard-1024x941.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight diverse professionals walking outdoors in front of a modern glass building, smiling and dressed in business-casual attire.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, pastel colors, group, portrait, candid, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.eng.mcmaster.ca//app/uploads/2023/09/Mohamed_Hussein_headshot-300x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man with glasses, wearing a collared shirt and coat, against a dark textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, textured, dark, monotone, grayscale, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.eng.mcmaster.ca//app/uploads/2023/11/Incoming_graduate_students_hero_banner.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven diverse professionals walking together outdoors on a paved path near a modern building with glass windows.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, transparent, blurred, analogous colors, pastel colors, bright colors, group, candid, portrait, photorealism, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://cmpa.mcmaster.ca/app/uploads/2024/10/Susan-Dudley-2_jpg-360x202.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a woman with long curly hair, glasses, and a teal top against a white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, transparent, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 6
+
+<img src="https://giving.mcmaster.ca/app/uploads/2025/10/Emma-website-360x202.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling blonde woman in a cream dress stands on a porch with blurred greenery and wooden chairs in the background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, framed image, blurred, wood, transparent, pastel colors, monotone, bright colors, portrait, fashion, staged, photorealism, vintage, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 7
+
+<img src="https://infocus.mcmaster.ca/app/uploads/2025/12/Zhifan-Luo-2-360x202.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softly lit portrait of a person with short hair and glasses, wearing a black turtleneck, against a blurred indoor background.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, framed image, blurred, textured, solid, monotone, two tone, grayscale, portrait, staged, professional, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, soft focus
+
+#### Image 8
+
+<img src="https://equity.mcmaster.ca/app/uploads/2020/05/University-Hall-front-2-360x202.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day view of a historic stone building with ivy-covered walls, steps, and lush greenery in the foreground.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, rule of third, textured, solid, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 9
+
+<img src="https://www.eng.mcmaster.ca//app/uploads/2024/01/student_working_computers.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman works at a computer station with multiple monitors, illuminated by purple ambient lighting in a tech-focused environment.
+- Keywords: colored, light on subject, moderate, corner shot, rule of third, audience perspective, textured, dark, solid, analogous colors, two tone, candid, portrait, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.eng.mcmaster.ca//app/uploads/2024/01/Flowers-outside-JHE-940x632.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vibrant pink flowers in foreground with brick building and greenery in background, captured from a low angle.
+- Keywords: natural, moderate, soft, low angle photo, rule of third, corner shot, textured, blurred, solid, bright colors, complementary colors, analogous colors, botanical, architectural, landscape, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

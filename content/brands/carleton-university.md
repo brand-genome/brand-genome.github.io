@@ -203,6 +203,91 @@ visual_term_image_urls: {}
 - Setting type in capital letters can make a word or line stand out, but formatting an entire paragraph in caps can negatively affect readability. 70% black on white is the threshold for good contrast. See the Access Ability Handbook (referenced in the resource section of this guide) for a full detailed explanation of these best practices.
 - The Association of Registered Graphic Designers of Ontario (RGD) have produced an easy to use guide for designing for accessibility in mind. You can download the guide here: rgd-accessibledesign.com/2015/05/new-handbook-now-available/
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://futurefunder.carleton.ca/assets/uploads/2025/11/Screen-Shot-2025-11-26-at-9-800x600.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow shirt presents to a blurred audience in a bright, modern conference room with overlaid text.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, rule of third, blurred, transparent, bright colors, analogous colors, complementary colors, candid, group, live stage, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://challenge.carleton.ca/wp-content/uploads/2026/03/protecting-canadians-mosquito-1200x800-3-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat works at a fume hood in a well-lit laboratory with equipment and safety signage visible.
+- Keywords: bright, light on subject, soft, rule of third, vertical composition, audience perspective, solid, light, textured, monotone, two tone, bright colors, interior, candid, still-life, photorealism, text heavy, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://admissions.carleton.ca/wp-content/uploads/2024/06/future_learning_lab_students_600x400-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people casually interacting in a modern, brightly lit office space with circular seating and laptops.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, corner shot, blurred, transparent, light, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, incomplete art, text heavy, mid shot, multiple focal points, partly focused subject, asymmetry, high saturation, negative space
+
+#### Image 4
+
+<img src="https://carleton.ca/indigenous/wp-content/uploads/Indigenous-1-240x184.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together indoors, wearing casual and team apparel, in a well-lit room with wooden walls.
+- Keywords: natural, moderate, light on subject, centered composition, high angle photo, audience perspective, wood, textured, solid, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://admissions.carleton.ca/wp-content/uploads/Downtown-Ottawa-1-300x200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people walking hand-in-hand down a lively city street lined with flower-decorated cafes and autumnal decor.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, autumnal colors, street, candid, group, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://calendar.carleton.ca/gallery/campus-quad-300x230.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people sitting outdoors, one using a laptop, with bags and casual clothing, in a relaxed, candid setting.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, blurred, solid, analogous colors, bright colors, two tone, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, low contrast, negative space
+
+#### Image 7
+
+<img src="https://carleton.ca/news/wp-content/uploads/sites/162/2026/05/white-house-reporter-1200x800-2-512x341.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with gray hair and glasses, wearing a dark top, against a warm, textured background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, textured, blurred, solid, monotone, analogous colors, autumnal colors, portrait, staged, professional, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://carleton.ca/people-finance-operations/wp-content/uploads/sites/4/661e6eab_1-512x663.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of Carleton University campus buildings beside a flowing river under a bright sky, with overlaid text for a master plan update.
+- Keywords: natural, bright, soft, low angle photo, centered composition, rule of third, textured, blurred, transparent, aquatic colors, analogous colors, architectural, landscape, sky, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://admissions.carleton.ca/wp-content/uploads/students_HSB_600x400-400x267.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students in Carleton Ravens hoodies pose together indoors with a bright, blurred background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://cu-production.s3.amazonaws.com/theme-wellness/assets/img/wave-full-desktop.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized red and white wavy pattern on a clean white background, resembling a flowing ribbon or abstract wave design.
+- Keywords: bright, light on subject, soft, centered composition, horizontal composition, rule of third, solid, transparent, two tone, bright colors, monotone, abstract, graphic design, still-life, wave pattern, illustration, fully focused subject, wide angle shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

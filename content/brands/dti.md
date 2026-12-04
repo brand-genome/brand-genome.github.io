@@ -315,3 +315,88 @@ visual_term_image_urls: {}
 - • Prototype of the proposed use of the DTI logo.
 - The approval granted shall be exclusive to the proposed activity. Such approval shall not be extended to any other parties.
 - Authorization to use the DTI logo does not confer on those to whom it is granted any right of exclusive use, nor does it allow them to appropriate the Logo either by registration or any other means.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/6835326349a54fd20d519406/68abe33e2a939a0aaf73e8cc_castillo-p-500.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man wearing glasses and a dark blazer over a light shirt, set against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, negative space, high contrast
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/6835326349a54fd20d519406/68c02a93d64f5f558085b0f2_Supply-Chain-and-Logistics-Center.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals poses in front of a banner during a pledge of support event, with flags and logos visible in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, textured, wood, bright colors, analogous colors, complementary colors, group, staged, portrait, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, neutral density filter
+
+#### Image 3
+
+<img src="https://trustmark.dti.gov.ph/img/republika.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The national coat of arms of the Philippines, featuring a shield with stars, sun, eagle, lion, and the text 'REPUBLIKA NG PILIPINAS'.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, two tone, still-life, historical, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/6835326349a54fd20d51939d/68c6c6c065eb10a4059d5d1a_partnership-p-500.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two businessmen shaking hands in a shipping yard with colorful containers blurred in the background.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, bright, bright colors, complementary colors, two tone, staged, portrait, business, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/6835326349a54fd20d519406/69fc2fe89481e9f6430aa5fb_Usec%20(2)-p-500.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Official portrait of Undersecretary Mary Jean T. Pacheco, smiling in front of a blue background with a flag, wearing a dark blue dress and pearls.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, bright, blue, monotone, analogous colors, bright colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/6835326349a54fd20d51939d/68ef385fab0583ebfd3efb3d_logistics%20ecosystem-p-800.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured infographic displaying logos of logistics and transportation companies categorized by service type, from suppliers to consumers.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, solid, transparent, bright colors, high contrast, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space
+
+#### Image 7
+
+<img src="https://ecommerce.dti.gov.ph/wp-content/uploads/2021/03/madali_fb_cover_banner-scaled.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic illustration promoting the DTI Philippines 2022 e-commerce roadmap with themes of market access, digitization, and logistics integration.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, illustration, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/6835326349a54fd20d519406/68ef319c725f45bc238bd091_6-p-500.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five professionals posing together indoors, with a projector screen and wooden paneling in the background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, wood, textured, monotone, analogous colors, bright colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/6835326349a54fd20d51939d/683703de1d8008648a894e55_dti-logistics-banner2.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A composite image showcasing global logistics with a cargo ship, trucks, train, and airplane under a sunset sky.
+- Keywords: natural, bright, light on subject, centered composition, altered perspective, low angle photo, gradient, blurred, sunset colors, bright colors, complementary colors, staged, landscape, abstract, illustration, graphic design, photorealism, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, cut-out
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/6835326349a54fd20d519406/68ac1d9e3e243d517750d2cc_policy-p-500.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black line drawing of a shield with a checkmark inside, on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+

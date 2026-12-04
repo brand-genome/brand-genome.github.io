@@ -364,6 +364,91 @@ visual_term_image_urls: {}
 - If all of these things come together, it means more value will be injected into the product and makes us extremely competitive.
 - Example 1: Rigid Frames-The triple triangle is used to allow one SS/DO/CS assembly to be used throughout the size run. This brings the cost down and/or allows for more features that increase the value of the product.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://gtbicycles.com/cdn/shop/files/Performer_Dirtlip_002.jpg?v=1727724150&amp;width=1180" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a vibrant, cartoon-style bicycle seat with a monster design, mounted on a red bike frame against a blurred concrete background.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, vertical composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, illustration, cartoon, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://gtbicycles.com/cdn/shop/files/G21_G27401M_29MAvalancheSport_BLU_PD.jpg?v=1706838783&amp;width=1150" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and white mountain bike with black tires and components, displayed against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, rule of third, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, symmetric
+
+#### Image 3
+
+<img src="https://gtbicycles.com/cdn/shop/files/G24_G26251M_G47602U_SpeedSeries_Expert_BLK_PD.jpg?v=1731961356&amp;width=1150" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black BMX bike with blue and neon green accents, Kenda tires, and a clean studio background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, rule of third, solid, transparent, bright colors, complementary colors, two tone, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, cut-out
+
+#### Image 4
+
+<img src="https://gtbicycles.com/cdn/shop/files/ZaskarLTElite_PD_GRN.jpg?v=1693607070&amp;width=1150" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark green mountain bike with black tires and white branding, displayed against a clean white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, rule of third, solid, transparent, two tone, analogous colors, monotone, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, symmetric
+
+#### Image 5
+
+<img src="https://gtbicycles.com/cdn/shop/files/Screenshot_2023-07-25_at_12.39.19_PM.png?v=1690313992&amp;width=760" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mountain biker kicks up dust on a rugged trail amidst green hills and misty mountains, with bold text overlay promoting a 2021 GT Collection virtual dealerbook.
+- Keywords: natural, moderate, light on subject, high angle photo, rule of third, vertical composition, textured, blurred, bright colors, analogous colors, action, landscape, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, motion capture, high contrast, negative space
+
+#### Image 6
+
+<img src="https://gtbicycles.com/cdn/shop/files/G21_G27401M_29MAvalancheSport_BLU_3Q.jpg?v=1706838783&amp;width=900" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue mountain bike with black tires and components, displayed against a clean white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, vertical composition, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, cut-out
+
+#### Image 7
+
+<img src="https://gtbicycles.com/cdn/shop/files/ZaskarLTExpert_JGL_3Q.jpg?v=1693606050&amp;width=900" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a light blue mountain bike with black components and Maxxis tires, isolated on a white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, vertical composition, solid, transparent, light, two tone, pastel colors, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, cut-out
+
+#### Image 8
+
+<img src="https://gtbicycles.com/cdn/shop/files/G22_G43802U_16UPerformerPITOS_PIT_PD.jpg?v=1695180599&amp;width=1150" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teal and black BMX bike with GT branding, photographed in studio lighting against a white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, vertical composition, solid, transparent, light, two tone, bright colors, aquatic colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, cut-out
+
+#### Image 9
+
+<img src="https://gtbicycles.com/cdn/shop/files/G21_G22302U_29UForceCrbElite_TAN_3Q_SRAM.jpg?v=1695207832&amp;width=1150" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige and black mountain bike with Maxxis tires, photographed in a clean studio setting with a white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, vertical composition, solid, transparent, light, two tone, pastel colors, monotone, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, symmetric
+
+#### Image 10
+
+<img src="https://gtbicycles.com/cdn/shop/files/ForceCRB_Frame_PD_BLK.jpg?v=1693598157&amp;width=1150" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and gold mountain bike frame with suspension, shown isolated on a white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, two tone, dark, product, still-life, staged, photorealism, incomplete art, graphic design, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

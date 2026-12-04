@@ -353,3 +353,88 @@ visual_term_image_urls: {}
 
 - Having a consistent approach to environments and events is key to building a strong presence for the iX brand. The following pages illustrate how the new iX elements come to life in physical spaces.
 - This page is under development. Please check back regularly for updates.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ibmix.de/wp-content/uploads/2026/04/image-4_3-26-512x384.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a purple sweater works on a laptop at a black speckled table with colorful stationery and a phone nearby.
+- Keywords: soft, light on subject, moderate, bird eye view, high angle photo, corner shot, wood, textured, solid, pastel colors, bright colors, complementary colors, staged, portrait, interior, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://ibmix.de/wp-content/uploads/2026/02/klein3-scaled.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface displaying military and defense-related articles with images of a jet and Earth, emphasizing technology and crisis management.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, grayscale, product, still-life, graphic design, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--b517f813-737a-44e8-a01e-ecd31e03623d/viclinicarch1.jpg?preferwebp=true&amp;width=1280" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating the ViClinic Agentive Healthcare Operating System (AHOS) with data sources, execution layer, user channels, and governance controls.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, bright colors, analogous colors, graphic design, typography, abstract, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://ibmix.de/wp-content/uploads/2026/05/IBM-iX-DACH-DMEXCO-2026-Teaser-724x543.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two overlapping circles with a red 'X' and text 'DM EXCO 26' on a purple background, featuring bold colors and graphic design elements.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, symmetric, solid, dark, gradient, bright colors, complementary colors, two tone, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 5
+
+<img src="https://ibmix.de/wp-content/uploads/2022/03/Teaser-Doka-724x543.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A construction worker in orange safety gear lifts a yellow scaffold beam, with blurred industrial background and visible text markings.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, point of view shot, blurred, textured, bright colors, analogous colors, complementary colors, action, candid, portrait, photorealism, text heavy, typography, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--83cc4d38-2411-4f4a-b672-6c9b66ffd3c0/fa6cc103-1dd5-4de9-adb71b16a4e703ee.jpg?preferwebp=true&amp;width=512" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand interacts with a futuristic holographic interface displaying a global network on a tablet, set against a blurred tech environment.
+- Keywords: bright, light glare, colored, point of view shot, centered composition, altered perspective, blurred, gradient, transparent, monotone, aquatic colors, complementary colors, abstract, staged, product, graphic design, illustration, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://ibmix.de/wp-content/uploads/2026/05/WiT26-KeyVisual_Website-Teaser_3-724x543.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split portrait of a woman in a purple hoodie against a pink background with repeating 'Berlin 2026' text.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, pattern, solid, pastel colors, bright colors, complementary colors, portrait, staged, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://ibmix.de/wp-content/uploads/2022/10/uvex_544x408_checkout_mockup-300x225.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product display featuring ski goggles and digital devices showing an e-commerce checkout process on a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, rule of third, solid, transparent, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://ibmix.de/wp-content/uploads/2023/02/Good-experience-is-good-business-724x543.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals collaborate at a table with sticky notes and laptops in front of a whiteboard labeled 'IBM Garage'.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, rule of third, textured, solid, bright colors, analogous colors, complementary colors, candid, group, staged, text heavy, graphic design, typography, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://ibmix.de/wp-content/uploads/2026/05/IBMiX-Blog-CX-neu-denken-736x414.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person typing on a laptop at a desk with colorful abstract graphics and text overlays in a vibrant, modern design.
+- Keywords: moderate, soft, light on subject, bird eye view, high angle photo, centered composition, gradient, pattern, textured, bright colors, pastel colors, complementary colors, candid, still-life, interior, graphic design, typography, illustration, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+

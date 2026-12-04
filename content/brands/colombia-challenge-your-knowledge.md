@@ -331,3 +331,88 @@ visual_term_image_urls: {}
 - Asegúrese de que las pruebas de diseño y de color sean minuciosas y cuidadosamente revisadas y si se requiere alguna enmienda, comuníquela claramente.
 - Donde haya materiales o medios desconocidos y su uso no sea especificado, siga estos pasos para asegurar la representación del color exacta y lograr su mayor consistencia.
 - Hay una estrecha relación y articulación entre quien suministra la información y quien sigue las especificaciones dadas en esta guía. De su corresponsabilidad depende que todos los pasos aquí indicados se sigan al pie de la letra y cuiden nuestra imagen y la reproducción de nuestra marca.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://colombia.co/sites/default/files/marca-pais/media/images/Felipe-Gonzalez.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person sits by a rustic fireplace, illuminated by candlelight, with food and drinks on a wooden table in a cozy, warmly lit interior.
+- Keywords: soft, colored, light on subject, rule of third, audience perspective, corner shot, wood, textured, dark, autumnal colors, analogous colors, warm tones, interior, candid, still-life, photorealism, vintage, asymmetry, mid shot, multiple focal points, partly focused subject, high contrast, negative space
+
+#### Image 2
+
+<img src="http://www.ccyk.com.co/wp-content/uploads/2024/08/foto-8.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant street scene with colorful flowers, colonial buildings, and people walking under bright sunlight.
+- Keywords: bright, natural, light on subject, corner shot, framed image, rule of third, textured, background as frame, bright colors, complementary colors, analogous colors, street, architectural, botanical, photorealism, graphic design, vintage, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://colombia.co/sites/default/files/styles/banner_slider_simple_xs/public/articles/bicicleta-calle-colonial.webp?itok=ol_-Zonk" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red bicycle leans against a yellow wall beside a tree, with a barred window above, under bright natural light.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, solid, textured, bright colors, analogous colors, two tone, street, still-life, architectural, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://colombia.co/sites/default/files/styles/banner_slider_simple_xs/public/articles/mitos-y-leyendas_1.webp?itok=bN0ldxta" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Split image: muscular half-human half-reptile on left, floral face on right, both in vibrant, stylized digital art.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, altered perspective, blurred, gradient, textured, bright colors, aquatic colors, complementary colors, portrait, abstract, botanical, illustration, graphic design, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://colombia.co/sites/default/files/marca-pais/media/images/banner-personas-bailando-champeta.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant group of people dancing energetically in a colorful, graffiti-decorated alley with festive lights and decorations.
+- Keywords: bright, colored, light on subject, low angle photo, centered composition, rule of third, textured, pattern, bright colors, complementary colors, analogous colors, action, group, staged, photorealism, graphic design, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, motion capture
+
+#### Image 6
+
+<img src="https://colombia.co/sites/default/files/marca-pais/media/images/clara-guerrero-bowling.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female bowler in a red and black uniform holds a purple bowling ball, focused and ready, with a blurred background.
+- Keywords: light on subject, studio, moderate, centered composition, vertical composition, audience perspective, blurred, dark, solid, bright colors, complementary colors, galaxy colors, action, portrait, sports, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://colombia.co/sites/default/files/marca-pais/images/wp-content/uploads/sites/2/2019/08/MOMPOX.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in hats stand at the arched entrance of a bright yellow colonial-style building with white trim and decorative elements.
+- Keywords: natural, bright, light on subject, centered composition, framed image, vertical composition, solid, textured, bright colors, analogous colors, two tone, architectural, street, candid, photorealism, vintage, historical, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://colombia.co/sites/default/files/marca-pais/media/images/esteban-chaves.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cyclist in a red jersey celebrates on a podium with arms raised, wearing a cap and smiling, against a branded digital backdrop.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, low angle photo, pattern, blurred, bright colors, two tone, analogous colors, portrait, action, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://colombia.co/sites/default/files/marca-pais/media/images/Rock-al-Parque-Bogota.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live concert stage with musicians performing under bright colored lights, viewed from the audience perspective.
+- Keywords: bright, colored, light on subject, audience perspective, low angle photo, centered composition, dark, blurred, solid, bright colors, complementary colors, high saturation, live stage, action, candid, photorealism, graphic design, multiple focal points, partly focused subject, wide angle shot, high contrast, asymmetry, motion capture
+
+#### Image 10
+
+<img src="https://colombia.co/sites/default/files/inline-images/expresiones-colombianas-03.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-toned food image with floating ingredients and bold white text reading 'Mugre que no mata engorda' over a green gradient background.
+- Keywords: dark, soft, light on subject, centered composition, high angle photo, vertical composition, gradient, solid, two tone, analogous colors, still-life, product, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+

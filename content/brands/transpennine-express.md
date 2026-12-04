@@ -68,6 +68,91 @@ visual_term_image_urls: {}
 - [https://www.tpexpress.co.uk](https://www.tpexpress.co.uk)
 - [https://attractions.tpexpress.co.uk](https://attractions.tpexpress.co.uk)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.tpexpress.co.uk/-/media/Homepage/Season-Ticket-Brief-promo-box.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern blue and silver train travels across a stone viaduct surrounded by leafless trees in a natural landscape.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, corner shot, textured, blurred, two tone, aquatic colors, bright colors, landscape, action, architectural, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 2
+
+<img src="https://www.tpexpress.co.uk/-/media/Travelling-with-us/Tpexpress-App/2019-09-12-SB-TransPennine-Express-005-min-app-detail.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a smartphone displaying an app while seated in an airplane, with blurred cabin seats in the background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, light, pastel colors, analogous colors, two tone, candid, product, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.tpexpress.co.uk/-/media/Train-tickets/How-to-get-cheap-train-tickets/SC-How-to-get-cheap-train-tickets.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair smiles while using her phone and laptop on a train, seated by the window with natural light.
+- Keywords: natural, bright, light on subject, rule of third, framed image, audience perspective, blurred, textured, light, bright colors, analogous colors, two tone, candid, portrait, interior, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.tpexpress.co.uk/-/media/Explore-the-North-and-Scotland/Together-we-are-going-places/Other-banners/Promo-box-shopping.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women walking on a colorful checkered sidewalk, carrying shopping bags, in front of a café with red umbrellas.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, pattern, textured, solid, bright colors, autumnal colors, complementary colors, street, candid, fashion, photorealism, vintage, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.tpexpress.co.uk/-/media/Special-offers/TPE-x-NORTHERN.png?h=200&amp;w=575&amp;hash=6654F770794A3AF6B9569D147D25E021" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logos of TransPennine Express and Northern displayed side by side on a clean white background with colorful and minimalist design elements.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, bright colors, complementary colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.tpexpress.co.uk/-/media/Promo-boxes/Onboard-facilities-small-navigation.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A branded TransPennine Express coffee cup sits on a wooden table with a blurred blue background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, high angle photo, blurred, solid, wood, complementary colors, bright colors, two tone, product, still-life, staged, graphic design, typography, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.tpexpress.co.uk/-/media/Travelling-with-us/Onboard-facilities/Food-and-drink/West-coast-kitchen-banner.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A train attendant serves food to a passenger in a modern train carriage with visible branding and interior details.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, pattern, bright colors, analogous colors, complementary colors, candid, staged, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.tpexpress.co.uk/-/media/Updated-web-and-app/Canva-4.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a smartphone displaying an app interface, with a blurred background of a dining table and hands interacting with the screen.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, textured, dark, analogous colors, bright colors, two tone, candid, product, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.tpexpress.co.uk/-/media/Homepage/Homepage-CTA-Apply-for-a-train-ticket-refund.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man wearing glasses and earphones focuses on a tablet in a softly lit, blurred indoor setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, light, analogous colors, bright colors, monotone, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.tpexpress.co.uk/-/media/Train-tickets/Season-tickets/Smartcard-small.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue 'SMART TRANSPORT EXPRESS' card lies on a light wooden surface, viewed from above with clean, minimal composition.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, corner shot, wood, textured, solid, two tone, monotone, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

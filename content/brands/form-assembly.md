@@ -255,3 +255,88 @@ visual_term_image_urls: {}
 - This doesn’t work because there is no adequate space to place text or logo legibility.
 - Avoid covering up awkward parts of a photo, such as randomly covering a face with no reason.
 - Do not place text over busy areas in an image or in location with little contrast between the image and text.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.formassembly.com/wp-content/uploads/2025/10/formassembly-atlas-platform-graphic-480x356.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A layered digital illustration of a tech platform with stacked components and connected services, showcasing infrastructure and AI features.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, altered perspective, solid, transparent, light, aquatic colors, analogous colors, bright colors, product, abstract, still-life, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.formassembly.com/wp-content/uploads/2025/07/graphic-300x90.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital banner promoting a GDPR Compliance Checklist with a tablet displaying the checklist on a blue background.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, altered perspective, solid, gradient, bright colors, two tone, complementary colors, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.formassembly.com/wp-content/uploads/2023/02/Boston-World-Tour-Roundup-Header-300x186.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged still-life with a globe, vintage binoculars, camera, and number 4 on a bright blue background with paper clouds.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, light, bright colors, analogous colors, aquatic colors, still-life, product, staged, vintage, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://dyzz9obi78pm5.cloudfront.net/app/image/id/5a2441a0ec161c842fcbaf47/n/screen-shot-2017-12-03-at-12514-pm.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a form's notification options interface with text fields and formatting tools.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.formassembly.com/wp-content/uploads/2026/05/Vs.-HubSpot-300x215.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A comparison image featuring the Firebase and Git logos with 'vs.' text, set against a clean white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, two tone, bright colors, complementary colors, graphic design, abstract, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 6
+
+<img src="https://tfaforms.com/images/FormAssembly_lockup_knockout.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, panorama view, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.formassembly.com/wp-content/uploads/2024/03/Untitled-design-20.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with wavy brown hair in a light pink shirt, resting her chin on her hand, gazing thoughtfully upward against a white background.
+- Keywords: soft, studio, light on subject, rule of third, vertical composition, centered composition, solid, transparent, bright, pastel colors, monotone, analogous colors, portrait, staged, beauty, photorealism, incomplete art, cut-out, fully focused subject, close up shot, isolated focal point, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.formassembly.com/wp-content/uploads/2023/02/PHR-NP_blog-header-2-300x187.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling male doctor in a white coat with a stethoscope holds a tablet in a bright hospital hallway.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, solid, monotone, bright colors, analogous colors, portrait, staged, interior, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.formassembly.com/wp-content/uploads/2024/03/G2-winter-2023-awards-blog-header-1024x639-1-300x187.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image showcasing multiple G2 Leader badges for Winter 2023 across enterprise, mid-market, and small business categories on a blue gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, bright colors, complementary colors, two tone, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.formassembly.com/wp-content/uploads/2026/03/Website-GDPR-CCPA-Consent-1536x819.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman working on a laptop with AI assistant and marketing operations text overlays in a bright, modern office setting.
+- Keywords: soft, natural, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, light, pastel colors, analogous colors, bright colors, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+

@@ -159,6 +159,91 @@ visual_term_image_urls: {}
 - Minimum icon size Width 0.16 in/ 4.23 mm/ 16 px
 - Move icon right of physical center for visual center
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/oaw3z7v3x0ep/162pKEO5GL0XnvC6xJLVXb/05d91ad8762c46454cc1de462faa2128/Snap-052826_1x1_mobile.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital resume for Milena Kowalska displayed on a tablet with floating UI elements against a blue gradient sky background.
+- Keywords: bright, soft, natural, corner shot, altered perspective, centered composition, gradient, solid, transparent, pastel colors, two tone, analogous colors, abstract, product, still-life, graphic design, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/PDP_RockYourRewards_320x216.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design promoting Microsoft Rewards' Rock Your Rewards Concert Series with colorful shapes and bold text on a gradient blue background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, pattern, textured, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/magzter_310x216.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Digital display of magazine covers on tablet and smartphone, showcasing diverse publications with vibrant designs and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/000800000018_310x216.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white dog with a red bullseye on its face against a solid red background, resembling a brand mascot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, close up shot, solid, colored, bright colors, two tone, complementary colors, portrait, product, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, high contrast, high saturation, symmetric
+
+#### Image 5
+
+<img src="https://visualstudio.microsoft.com/wp-content/uploads/2025/12/realmadrid-400x172.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Real Madrid players celebrate on the field, wearing white jerseys with names and numbers, under stadium lights.
+- Keywords: bright, light on subject, natural, audience perspective, centered composition, point of view shot, blurred, dark, transparent, bright colors, monotone, two tone, action, group, candid, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, motion capture
+
+#### Image 6
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/000400000410_320x216.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon character with dual swords stands confidently in front of a dark, patterned background with glowing effects and bold text.
+- Keywords: colored, light on subject, vignette, centered composition, framed image, audience perspective, dark, pattern, blurred, bright colors, complementary colors, high saturation, product, staged, graphic design, cartoon, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/000400000357_310x216.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated Minecraft-themed treasure pile with coins, chests, and a crown under a 'MINECRAFT MINECOINS' title on a dark patterned background.
+- Keywords: moderate, light on subject, vignette, bird eye view, centered composition, high angle photo, pattern, textured, dark, bright colors, analogous colors, two tone, still-life, product, staged, illustration, graphic design, typography, fully focused subject, multiple focal points, isolated focal point, pixelated image, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.bing.com/rp/QR3Kv4rVavxGJ7uWsjL4CHKkFeI.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a magic wand with a star, surrounded by four illustrated landscape cards featuring mountains, a castle, an orange tree, and a hill.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, transparent, solid, bright colors, pastel colors, complementary colors, landscape, still-life, botanical, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://careers.microsoft.com/content/dam/microsoftcareersvnext/en/images/herobanner/fy26/Home_Desktop.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful abstract wave patterns on a light beige background, arranged in a corner composition with soft gradients and vibrant hues.
+- Keywords: bright, soft, colored, corner shot, rule of third, altered perspective, solid, light, gradient, bright colors, pastel colors, complementary colors, abstract, still-life, graphic design, illustration, wave pattern, fully focused subject, multiple focal points, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 10
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/000400000287_310x216.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Microsoft Solitaire Collection featuring playing cards fanned out on a blue patterned background.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, audience perspective, pattern, solid, textured, bright colors, complementary colors, analogous colors, still-life, product, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, artificial shadow, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

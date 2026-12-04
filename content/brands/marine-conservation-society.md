@@ -433,6 +433,91 @@ visual_term_image_urls: {}
 - Written approval is confirmed by MCS as follows.
 - All applications from non-commercial organisations must be directed to MCS's Director of Fundraising and Marketing, mike.crossley@mcsuk.org
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/01/f8/01f8e387-ca97-4a50-a38f-50b162710d80/dsc_12204width-765.jpg__2160x675_q85_crop_progressive_subsampling-2_upscale.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowd at an environmental protest holds signs like 'Tide on Pollution' and '#RestoreOurSeas' in a bright outdoor setting.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, textured, bright colors, aquatic colors, complementary colors, candid, group, street, text heavy, graphic design, typography, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/e5/0c/e50c3a2d-76cd-4ef3-91d1-6cf02fa7d660/leo_k_-_picture_1original.jpg__492x359_q85_progressive_subsampling-2_upscale.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy in a Spider-Man costume holds a gift box, standing beside red and purple balloons in a brightly lit indoor setting.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, light, bright colors, complementary colors, analogous colors, portrait, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/32/35/32356c6a-c8dd-4918-aebe-41d30c730c21/james_arnell_trustee.jpg__382x382_q85_progressive_subsampling-2_upscale.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses takes a selfie with a cityscape background under an overcast sky.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, high angle photo, blurred, textured, light, grayscale, monotone, low saturation, selfie, portrait, candid, photorealism, incomplete art, amateur, fully focused subject, shallow depth of field, isolated focal point, low contrast, negative space
+
+#### Image 4
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/73/a7/73a7d4bc-042e-416b-8d9b-6f15db38774e/porpoise.png__592x592_crop_progressive_subsampling-2_upscale.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized gray dolphin leaping in mid-air against a plain white background, rendered in a cartoonish illustration style.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, illustration, abstract, still-life, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/ba/f4/baf49935-0595-4b3d-bd85-182daf90e30c/mussel_chilean_m_960.png__492x359_progressive_subsampling-2_upscale.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated mussels with one open, revealing orange interior, on a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, light, two tone, bright colors, complementary colors, still-life, product, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/7a/83/7a831b96-5187-4e72-9e37-7d355a910e46/big_blue_dash.png__300x300_crop_progressive_subsampling-2_upscale.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated scene of diverse people running and swimming with fish in a vibrant turquoise aquatic environment.
+- Keywords: bright, colored, light on subject, bird eye view, high angle photo, altered perspective, solid, gradient, bright colors, aquatic colors, complementary colors, action, underwater, abstract, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, motion capture
+
+#### Image 7
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/ce/e8/cee8af6e-ff88-42fb-a602-c82d5b9cd31d/firth_of_forth_pixabay.jpg__382x382_q85_progressive_subsampling-2_upscale.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A coastal landscape with rocky shore, calm blue sea, distant islands, and a partly cloudy sky.
+- Keywords: natural, bright, light on subject, rule of third, high angle photo, centered composition, textured, gradient, solid, aquatic colors, analogous colors, bright colors, landscape, sky, amateur, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/57/17/5717fc3f-2427-43eb-9033-71ee6a9b474a/cockle_m_960.png__492x359_progressive_subsampling-2_upscale.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated image of two seashells, one open revealing pink and orange interior, on a plain white background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, pastel colors, bright colors, analogous colors, still-life, product, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, cut-out, asymmetry, high saturation
+
+#### Image 9
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/01/f8/01f8e387-ca97-4a50-a38f-50b162710d80/dsc_12204width-765.jpg__300x300_q85_crop_progressive_subsampling-2_upscale.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowd at an environmental protest holds signs, with a blue 'Turn the Tide on Pollution' banner in focus.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, aquatic colors, complementary colors, candid, group, street, typography, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.mcsuk.org/media/filer_public_thumbnails/filer_public/23/c9/23c980f5-fe56-41a9-97e8-0ef85de285a1/cuttlefish.png__592x592_crop_progressive_subsampling-2_upscale.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stylized illustration of a squid with patterned body, orange head, and blue eye on a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, autumnal colors, analogous colors, bright colors, abstract, still-life, product, illustration, graphic design, wave pattern, fully focused subject, isolated focal point, close up shot, cut-out, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

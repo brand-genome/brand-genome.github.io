@@ -808,6 +808,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/medium_hq/public/image/2023-02/Possible%20Image%20for%20Packaging%20Complete.jpg?h=9e928053&amp;itok=HRkgcEGx" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple smiles down into a cardboard box from a worm's-eye view, creating a playful and intimate perspective.
+- Keywords: natural, soft, light on subject, worm eye view, point of view shot, framed image, solid, bright, background as frame, monotone, bright colors, analogous colors, candid, portrait, group, photorealism, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/x_large_hq/public/image/2023-02/GettyImages-1353631308.jpg?h=b2774bcf&amp;itok=Q8bKADtH" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A father and child cook together in a bright kitchen, using a tablet for a recipe, surrounded by fresh ingredients.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, pattern, textured, bright colors, analogous colors, complementary colors, candid, interior, still-life, photorealism, staged, illustration, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/medium_hq/public/image/2023-02/Corrugated%20Packaging%20Hero%20Image_.jpg?h=5556b670&amp;itok=p4L76nqe" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl plays with cardboard boxes, pretending to sail a ship, surrounded by stacked boxes and a potted plant in a bright, minimalist room.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, light, wood, monotone, analogous colors, pastel colors, staged, portrait, interior, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/x_large_hq/public/image/2025-01/International%20Paper%20eComm_Porch2.jpg?h=51011592&amp;itok=fWAbJIYy" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacked delivery boxes with various labels sit on a front porch beside a potted plant and door.
+- Keywords: natural, moderate, soft, low angle photo, corner shot, rule of third, textured, blurred, solid, monotone, two tone, bright colors, still-life, product, staged, text heavy, graphic design, typography, multiple focal points, partly focused subject, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/medium_hq/public/image/2023-02/white%20top%202.jpg?h=96d7e372&amp;itok=zn5SfxxV" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a curved white and brown paper edge against a bright white background, emphasizing minimalism and form.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, corner shot, solid, light, monotone, two tone, grayscale, product, still-life, abstract, incomplete art, graphic design, wave pattern, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, cut-out
+
+#### Image 6
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/x_large_hq/public/image/2023-02/People%20Outside%20Mill%20Complete.jpg?h=36e93605&amp;itok=CaLG2ONA" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals in green hard hats review clipboards in a grassy field with an industrial cityscape in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, landscape, architectural, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/x_large_hq/public/image/2026-02/AdobeStock_243114630.jpeg?h=84ffd7b9&amp;itok=DxxBYf7v" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful child carries a box in a bright living room while parents sit on a couch in the background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, audience perspective, blurred, textured, light, bright colors, analogous colors, pastel colors, candid, interior, action, photorealism, staged, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/x_large_hq/public/image/2023-07/GettyImages-1317949192_0.jpg?h=e97e2ba8&amp;itok=B4iQP3de" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman peers into a box from above, holding a blister pack of pills, viewed from a worm's-eye perspective with soft natural lighting.
+- Keywords: bright, natural, soft, worm eye view, framed image, point of view shot, solid, background as frame, monotone, two tone, pastel colors, portrait, staged, still-life, photorealism, incomplete art, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/medium_hq/public/image/2025-03/Bull%20on%20Wall%20Street_AdobeStock_1013631081.jpg?h=cae0768a&amp;itok=OPhFSqPI" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital wireframe bull charging forward against a glowing financial data background with orange and teal hues.
+- Keywords: colored, light on subject, bright, low angle photo, centered composition, altered perspective, blurred, textured, dark, complementary colors, two tone, bright colors, abstract, action, staged, illustration, graphic design, typography, fully focused subject, shallow depth of field, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 10
+
+<img src="https://www.internationalpaper.com/sites/default/files/styles/x_large_hq/public/image/2023-02/Ethics%20Option%20Complete.jpg?h=b2774bcf&amp;itok=0PJyR4KQ" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals shaking hands in an office setting with colleagues observing in the background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, rule of third, blurred, textured, solid, monotone, two tone, analogous colors, candid, staged, group, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -420,6 +420,91 @@ visual_term_image_urls: {}
 
 - OurSpace The use of electronic media within GKN is as important as any other means of communication. Our intranet and internet presence is critical to the flow of communication and maintains our brand values throughout our organisation. Adhering to the parameters of use and defined restrictions outlined in these guidelines will enable continuity of content, quality and design. All electronic media applications must be approved by the Global Communications Team. Contact the Global Communications Team with your artwork requirements, to request a file in your preferred format or for guidance.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gknpm.com/media/ngnkywcz/2024-5-02_gkn_fotos-4614.jpg?width=656&amp;height=421&amp;format=webp&amp;quality=75&amp;v=1db9401aae1e250" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue polo shirt sits at a desk with a laptop, engaged in conversation with someone in the foreground.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, blurred, transparent, pastel colors, bright colors, analogous colors, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://blog.gknpm.com/hs-fs/hubfs/0-Digital%20Marketing%20Images/2020%2005/How%20Digital%20Supports%20Downtime%20(Blog)/Impact%20on%20Manufacturing-1.png?width=1024&amp;name=Impact%20on%20Manufacturing-1.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic on COVID-19's impact on manufacturing with statistics and gear background.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, altered perspective, pattern, textured, monotone, two tone, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, shallow depth of field, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.gknpm.com/media/meefcmro/2016-06-gkn-awarded-for-design-excellence-by-mpif-550x550-min.jpg?width=1023&amp;height=575&amp;format=webp&amp;quality=75&amp;v=1db934fdb7c0880" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of men in formal attire stand on stage holding awards, illuminated by colored lighting against a patterned backdrop.
+- Keywords: light on subject, moderate, colored, centered composition, vertical composition, audience perspective, pattern, textured, blurred, monotone, two tone, complementary colors, group, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, asymmetry
+
+#### Image 4
+
+<img src="https://www.gknpm.com/media/g4yf5rzl/news_peekimage_confluxmeeting_500x500.jpg?width=1023&amp;height=575&amp;format=webp&amp;quality=75&amp;v=1db93482d5c1760" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five men standing together in front of a modern office building on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, solid, monotone, analogous colors, bright colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://blog.gknpm.com/hs-fs/hubfs/Blog%20Images/aluminum%20mmc%20graph.png?width=554&amp;height=553&amp;name=aluminum%20mmc%20graph.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graph showing volume flow rate versus temperature for GKN's aluminum MMC material, comparing Al and Fe under 2000 rpm and 5 Bar conditions.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, gradient, pattern, transparent, two tone, monotone, complementary colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.gknpm.com/media/qiumoo0m/collaboration-postnord-gkn.jpg?width=1023&amp;height=575&amp;format=webp&amp;quality=75&amp;v=1db928a866e2870" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue Posmord truck on a scenic road beside a lake, alongside an abstract mechanical gear emerging from particles.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, high angle photo, blurred, gradient, textured, bright colors, two tone, complementary colors, landscape, product, abstract, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.gknpm.com/media/clqjkqy0/crossflowfilters.png?width=432&amp;height=432" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a metallic cylindrical pipe with a smooth, reflective rim against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://www.gknpm.com/media/yxoj4p1h/fsla_dual_phase_microstructure_after_heat_treatment-550x550.jpg?width=1023&amp;height=575&amp;format=webp&amp;quality=75&amp;v=1db934848b85550" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Microscopic view of a granular, textured material with irregular dark and light patterns, resembling a mineral or cellular structure.
+- Keywords: bright, moderate, light on subject, bird eye view, centered composition, vertical composition, textured, pattern, solid, grayscale, monotone, two tone, abstract, still-life, scientific, photorealism, graphic design, fully focused subject, close up shot, macro shot, high contrast, asymmetry, low saturation
+
+#### Image 9
+
+<img src="https://www.gknpm.com/media/evrpivze/careersgkn.png?width=656&amp;height=656&amp;format=webp&amp;quality=75&amp;v=1db940162cf6a00" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue polo shirt stands in a factory, operating machinery with a bright, natural-lit background.
+- Keywords: bright, natural, light on subject, rule of third, vertical composition, centered composition, blurred, textured, bright colors, analogous colors, two tone, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.gknpm.com/media/wfbh4gq5/mexico-ground-breaking-550-x-550.png?width=1023&amp;height=575&amp;format=webp&amp;quality=75&amp;v=1db9350b550cdc0" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals poses for a groundbreaking ceremony with shovels in a pile of dirt, under bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, audience perspective, textured, solid, light, bright colors, analogous colors, two tone, group, staged, portrait, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

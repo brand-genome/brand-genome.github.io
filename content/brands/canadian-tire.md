@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 - [https://www.canadiantire.ca](https://www.canadiantire.ca)
 - [https://gasplus.canadiantire.ca/en.html](https://gasplus.canadiantire.ca/en.html)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s201.q4cdn.com/326551073/files/images/governance/Business_Ethics.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two businessmen in suits shaking hands in front of a pixelated world map, with documents and a glass of water on a desk.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, pattern, textured, solid, monotone, analogous colors, two tone, staged, portrait, interior, photorealism, graphic design, pixelated image, fully focused subject, mid shot, multiple focal points, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://s201.q4cdn.com/326551073/files/images/community-impact/2024/4-02_Talent-and-Culture.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while folding a blue garment at a counter, with a screen and wood paneling in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, wood, textured, blurred, analogous colors, bright colors, aquatic colors, candid, product, interior, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://roadsideassistance.canadiantire.ca/cdn/shop/files/37648DF4-84E5-4493-B38A-75BF429E79FB_540x.png?v=1653570429" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits in a car trunk, smiling while using a laptop, wrapped in a blanket, with natural light illuminating the scene.
+- Keywords: natural, soft, light on subject, high angle photo, vertical composition, point of view shot, textured, dark, blurred, monotone, analogous colors, pastel colors, candid, portrait, amateur, photorealism, incomplete art, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space, low contrast
+
+#### Image 4
+
+<img src="https://cdn.shopify.com/s/files/1/0122/8124/9892/files/Screenshot_2024-05-21_at_5.22.08_PM_1000x.png?v=1716384866" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children in red jerseys celebrate joyfully outdoors, lifting one girl into the air with raised arms.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, group, candid, action, photorealism, staged, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://s201.q4cdn.com/326551073/files/images/retail/retail-careers-1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling store employee in red shows a bright yellow sneaker to a customer in a well-lit shoe store.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, vertical composition, textured, pattern, bright colors, complementary colors, analogous colors, staged, product, portrait, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://media-www.canadiantire.ca/product/playing/cycling/bicycles/0712040/supercycle-29-comp-f2dd7f8c-dccb-41d1-bcca-d6345bd5f055-jpgrendition.jpg?im=whresize&amp;wid=200&amp;hei=200" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and orange mountain bike with front suspension, shown in a studio setting against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, monotone, bright colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://media-www.canadiantire.ca/product/seasonal-gardening/outdoor-tools/lawn-mowers-tractors/0601748/worx-40v-poly-mower-14--6bd27df3-26ca-47d4-bb7f-c6fdbbaeac15-jpgrendition.jpg?im=whresize&amp;wid=200&amp;hei=200" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and orange cordless lawn mower with a transparent background, shown from a high angle in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, cut-out, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://media.ctfs.com/dash/All-Credit-Cards.png?im=scale&amp;scl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five credit cards arranged in a staggered layout, showcasing different designs and brands against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://cdn.shopify.com/s/files/1/0122/8124/9892/files/Rally2022FR_32c25cab-3ec4-4029-97b3-3367079d8990.jpg?v=1685374023" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three joyful female athletes in racing attire celebrate together under a bright blue sky, promoting girls' sports safety and quality.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, gradient, solid, bright colors, analogous colors, complementary colors, group, action, candid, photorealism, graphic design, text heavy, fully focused subject, close up shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://cdn.shopify.com/s/files/1/0122/8124/9892/files/COVID_Alert_-_English_Cover_500x.jpg?v=1626295886" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four girls wearing masks flex their arms in a group photo with a colorful gradient background and text about COVID-19's impact on girls in sport.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, gradient, blurred, bright colors, complementary colors, two tone, group, staged, portrait, graphic design, typography, text heavy, fully focused subject, close up shot, multiple focal points, high contrast, cut-out, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

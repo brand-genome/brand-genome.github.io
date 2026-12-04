@@ -216,3 +216,88 @@ visual_term_image_urls: {}
 - Margins – the spaces between the edge of the page and the live area – are not defined by a precise system. Rather, they are eyeballed. Simply put, very large and very small margins are to be avoided. Instead, take the Goldilocks Approach: not enough, too much, just right.
 - Grids are always even numbered. The number of columns is always 2, 4, 6, or 12. Not all columns need to be used. Two and four column grids are basic grids used for simple applications, like posters and documents. Six and twelve column grids are for advanced applications, used for complex typography, such as publications and presentations.
 - Never do any of the things shown on this page to type. 1. Don’t squish or compress type 2. Don’t center paragraphs 3. Don’t force justify paragraphs 4. Don’t set bold paragraphs 5. Don’t stack type 6. Don’t use the wrong serif typeface 7. Don’t use the wrong sans typeface 8. Don’t use the really wrong typeface 9. Don’t misuse exclamation marks 10. Do not set type in unreadable colors
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ogilvy.com/at/sites/g/files/dhpsjz361/files/styles/splash_image_thumbnail/public/work/splash/regular/Ogilvy_Hofer_GutesMorgen_OMA_Splash_1440x960px.jpg?itok=MC-5Va21" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of an elderly woman with large glasses, standing outdoors with a blurred urban background.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, transparent, bright, pastel colors, monotone, two tone, portrait, candid, street, photorealism, vintage, illustration, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_grid_medium_600x400/public/work/grid/medium/SPLASH%20HOME%20MOBILE_epic%20night.jpg?itok=_Fda2QTG" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals in bold, styled outfits pose in front of a metallic spoon-covered wall, with one wearing a Coca-Cola chef jacket.
+- Keywords: dark, studio, light on subject, centered composition, vertical composition, framed image, pattern, textured, bright colors, complementary colors, two tone, group, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_image_gallery_1440_width/public/work/details/vasnipWORK%202.jpg?itok=wLi7Fp0J" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man runs along a London riverside path, carrying a blue box, with the London Eye and city skyline in the background.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, framed image, textured, blurred, pattern, bright colors, analogous colors, autumnal colors, action, street, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, motion capture, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_image_gallery_1440_width/public/work/details/WORK%205%20L.jpg?itok=pzqapq_U" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green TD advertisement on a city sidewalk with blurred pedestrians and urban buildings in the background.
+- Keywords: natural, bright, soft, audience perspective, centered composition, vertical composition, textured, blurred, solid, bright colors, two tone, analogous colors, street, architectural, candid, graphic design, text heavy, typography, motion blur, partly focused subject, multiple focal points, long exposure, motion capture, negative space
+
+#### Image 5
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_grid_medium_600x400/public/work/grid/medium/O190913_MEX%20-%20Coke%20AR%20-%20SPLASH%20and%20WORK%20REGULAR%20copy.png?itok=hL8L74Wg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon boy playing a drum next to a Coca-Cola can on a marble surface.
+- Keywords: bright, soft, light on subject, worm eye view, low angle photo, altered perspective, textured, pattern, light, bright colors, two tone, complementary colors, product, still-life, staged, cartoon, illustration, graphic design, close up shot, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_image_gallery_1440_width/public/work/details/WORK%202_19.jpg?itok=7pj5JC5u" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while applying Vaseline to her hair, holding the product in her other hand against a plain light background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright colors, two tone, analogous colors, portrait, beauty, product, photorealism, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_image_gallery_1440_width/public/work/details/WORK%203_4.jpg?itok=hYpYmuKO" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softly lit living room with a red sofa, round mirror, and window view, featuring motion blur and a 'Make Love Last' caption.
+- Keywords: soft, colored, natural, centered composition, audience perspective, vertical composition, solid, blurred, light, pastel colors, analogous colors, sunset colors, interior, staged, still-life, photorealism, graphic design, text heavy, motion blur, partly focused subject, multiple focal points, long exposure, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_grid_medium_600x400/public/work/grid/medium/O191031_IBM_THE_VOICE_OF_ART_HOME%20SMALL%20copy.png?itok=uZrFRp0O" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a painted portrait of a shirtless man with a person wearing headphones in the foreground, viewed from behind.
+- Keywords: natural, soft, light on subject, framed image, centered composition, point of view shot, solid, textured, wood, monotone, analogous colors, autumnal colors, portrait, interior, staged, photorealism, incomplete art, illustration, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_grid_medium_600x400/public/work/grid/medium/SPLASH-HOME-MOBILE-KFC---KFC-Degustation.jpg?itok=GTWjMX8q" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand lifts a glass dome releasing smoke over a plated fried chicken leg on a dark background.
+- Keywords: dark, studio, light on subject, centered composition, high angle photo, vertical composition, solid, textured, monotone, two tone, still-life, product, staged, photorealism, incomplete art, close up shot, fully focused subject, isolated focal point, high contrast, negative space, motion capture
+
+#### Image 10
+
+<img src="https://www.ogilvy.com/sites/g/files/dhpsjz106/files/styles/our_work_image_gallery_1440_width/public/work/details/WORK%201_32.jpg?itok=Ic4a4uQ3" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver metallic clutch with a red 'Diet Coke Break' tag sits beside a chilled Diet Coke can on a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, light, two tone, bright colors, complementary colors, product, still-life, fashion, photorealism, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+

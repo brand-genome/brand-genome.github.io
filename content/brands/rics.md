@@ -587,6 +587,91 @@ visual_term_image_urls: {}
 - When our material is going to be used by a partner/reseller in their own sales channels, a box containing partner/ reseller information should be added to the bottom of the last page. Information that should be present includes their logo, contact details, and a short descriptive text on the nature of their collaboration with us. If the partner is a channel partner, they should also add our channel partner logo.
 - Ericsson-LG is part of our Ericsson family. This means that all rules, guidelines, and assets that are available through the Brand Portal are also applicable for Ericsson-LG. The only visual difference between Ericsson-LG and Ericsson is the logotype solution (the combined Ericsson-LG logo). Accordingly, all templates using a logotype have been created in an Ericsson-LG version.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ricsfirms.com/media/1078/solar-panels.jpg?crop=0,0.22120707947530865,0,0.43657069830246914&amp;cropmode=percentage&amp;width=1600&amp;height=308" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of solar panels in a mountainous landscape under a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, panorama view, low angle photo, rule of third, textured, gradient, bright colors, analogous colors, complementary colors, landscape, architectural, still-life, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast
+
+#### Image 2
+
+<img src="https://www.ricsfirms.com/media/1085/barricade-barrier-border-48246.jpg?crop=0,0.43807933194154491,0,0.26774530271398744&amp;cropmode=percentage&amp;width=1600&amp;height=308" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up row of weathered wooden fence posts with a blurred background, showcasing natural textures and soft lighting.
+- Keywords: natural, soft, light on subject, panorama view, centered composition, rule of third, blurred, textured, wood, monotone, grayscale, analogous colors, still-life, landscape, architectural, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.ricsfirms.com/media/1066/christmas-house.jpg?anchor=center&amp;mode=crop&amp;width=823&amp;height=289" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brick house decorated with Christmas lights, nutcrackers, and snowflakes, illuminated at night.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, low angle photo, textured, dark, pattern, bright colors, complementary colors, analogous colors, architectural, staged, still-life, photorealism, vintage, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://www.ricsfirms.com/media/1112/dutchplusagricultural.jpg?anchor=center&amp;mode=crop&amp;width=300&amp;height=250" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of a vast agricultural field with rows of young green plants under a blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, rule of third, textured, solid, bright colors, analogous colors, complementary colors, landscape, botanical, amateur, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.ricsfirms.com/media/1011/tpo.jpg?anchor=center&amp;mode=crop&amp;width=823&amp;height=289" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a quaint village nestled in lush green hills, featuring a church and stone houses under golden sunlight.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, bright colors, analogous colors, green tones, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.rics.org/regulation/regulatory-governance/standards-regulation-board/_jcr_content/root/responsivegrid_219374894/outerlayout_627199151/responsivegrid/browseimage.coreimg.jpeg/1776423993962/org-chart-2-0.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An organizational chart of RICS Governing Council and Standards and Regulation Board with committees and groups, using color-coded shapes and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, pastel colors, bright colors, two tone, graphic design, illustration, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.ricsfirms.com/media/1082/building-ceiling-classroom-373488.jpg?crop=0,0.36329812974068276,0,0.34800740978614936&amp;cropmode=percentage&amp;width=1600&amp;height=308" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A long, empty school hallway with windows on one side and doors on the other, bathed in soft natural light.
+- Keywords: natural, soft, bright, centered composition, panorama view, audience perspective, textured, blurred, light, pastel colors, monotone, two tone, architectural, interior, still-life, vintage, photorealism, incomplete art, shallow depth of field, partly focused subject, multiple focal points, vanishing point, low saturation, negative space
+
+#### Image 8
+
+<img src="https://www.ricsfirms.com/media/0jleunhb/image.png?mode=max&amp;width=333&amp;height=205" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying the Houzecheck website with a clean, professional design featuring a surveyor and a house illustration.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, gradient, light, two tone, bright colors, complementary colors, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.ricsfirms.com/media/1105/accounting-blur-business-1028726.jpg?crop=0,0.273125,0,0.438125&amp;cropmode=percentage&amp;width=1600&amp;height=308" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand writing with a fountain pen on paper, surrounded by colorful clips and coins, under soft bright lighting.
+- Keywords: bright, soft, light on subject, point of view shot, corner shot, rule of third, blurred, solid, pastel colors, bright colors, analogous colors, still-life, staged, product, incomplete art, photorealism, text heavy, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.ricsfirms.com/media/1168/renting.png?anchor=center&amp;mode=crop&amp;width=823&amp;height=289" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person's arm holding an open cardboard box with colorful striped items inside, against a blurred indoor background.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, corner shot, blurred, solid, light, bright colors, analogous colors, two tone, candid, interior, still-life, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

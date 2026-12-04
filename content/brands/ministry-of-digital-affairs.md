@@ -184,3 +184,88 @@ visual_term_image_urls: {}
 - Photography that shows visitor experiences within the context of land are encouraged.
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://moda.gov.tw/copyright/MODA/h4rh50ez.fki.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Venn diagram illustrating policy, industry, and technological aspects of AI regulation and information integrity.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, pastel colors, bright colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 2
+
+<img src="https://moda.gov.tw/copyright/MODA/snwk4l4m.ack.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man in a suit and glasses against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, transparent, monotone, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://moda.gov.tw/copyright/ACS/wdze3jic.dwf.JPG" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man presents a slide on risks of Chinese-made apps, explaining data leakage through five stages, in a well-lit conference room.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, rule of third, textured, wood, solid, bright colors, pastel colors, analogous colors, live stage, staged, interior, graphic design, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://moda.gov.tw/copyright/MODA/pug3qgnf.c4b.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster with bold text and documents, addressing a land use controversy involving the East Gate Market and digital development ministry.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, bright colors, complementary colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://moda.gov.tw/copyright/MODA/xmfugmmk.qxi.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black blazer and white shirt, wearing glasses, seated in front of a wooden bookshelf filled with books.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, wood, textured, blurred, monotone, two tone, dark, portrait, staged, interior, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://moda.gov.tw/copyright/MODA/kjyxexvr.1ov.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with short black hair, wearing a black blazer over a white top, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://moda.gov.tw/copyright/MODA/svmmmnd0.1dd.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman uses her phone against a bright yellow gradient background with promotional text about an online cash claim system.
+- Keywords: bright, soft, light on subject, rule of third, point of view shot, centered composition, gradient, blurred, bright colors, two tone, analogous colors, portrait, staged, candid, graphic design, text heavy, typography, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://moda.gov.tw/copyright/MODA/ift3pst1.nmc.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating the data philanthropy ecosystem with stakeholders, processes, and applications in a circular flow.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, illustration, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://moda.gov.tw/copyright/MODA/u1zzxpm1.d2y.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map illustration showing the New Cross Pacific Cable (NCP) with planned maintenance details, routes, and alternative paths.
+- Keywords: bright, soft, light on subject, bird eye view, panorama view, centered composition, transparent, solid, light, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www-mailbox.moda.gov.tw/assets/img/mailbox/mailbox_index.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of a computer setup with data visuals, a lightbulb, and the word 'moda' on screen, symbolizing digital innovation and creativity.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, altered perspective, solid, transparent, bright colors, pastel colors, analogous colors, still-life, abstract, product, illustration, graphic design, typography, fully focused subject, multiple focal points, isolated focal point, artificial shadow, asymmetry, negative space
+

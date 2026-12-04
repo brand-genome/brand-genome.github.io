@@ -164,3 +164,88 @@ visual_term_image_urls: {}
 - Логотип игры «Гослото 6 из 45» состоит из двух частей — изображения лототронных шаров и надписи Гослото. Есть три базовые устойчивые версии логотипа, в которых расположение и размер этих элементов зафиксированы.
 - Соотношение шаров и надписи для использования выбирается, исходя из конкретной ситуации и задачи. Если надо сделать акцент на игре, следует использовать одну из двух версий с крупными шарами. В случаях, когда требуется подчеркнуть принадлежность игры лотерее «Гослото», подойдет вариант логотипа с большой и хорошо заметной надписью.
 - Шары допускается использовать без надписи Гослото. На диске, приложенном к руководству, есть два файла — в высоком и низком разрешении. Вариант для работы следует выбирать в зависимости от задачи: у изображения в высоком разрешении, разумеется, лучше качество, но тяжелый файл заметно замедляет работу, поэтому для небольших форматов вполне достаточно облегченной версии. Шары нужно брать в соответствующей подпапке внутри папки TIFFs.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.stoloto.ru/f/media/promo/stake-subscribe/pic2.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showing a lottery ticket with selected numbers highlighted in green on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, product, still-life, abstract, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://nalog.stoloto.ru/images/otherPrize/car.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright purple vintage-style car shown in side profile against a clean white background with soft shadows.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, monotone, two tone, product, still-life, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high saturation
+
+#### Image 3
+
+<img src="https://static.stoloto.ru/static/892/f/media/promo/smart/old_woman.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling blonde woman in a colorful paisley blouse with arms crossed, isolated on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, transparent, solid, bright colors, aquatic colors, complementary colors, portrait, staged, fashion, photorealism, wave pattern, incomplete art, fully focused subject, isolated focal point, mid shot, cut-out, negative space, high contrast
+
+#### Image 4
+
+<img src="https://museum.stoloto.ru/images/barrel-360/img-1.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden barrel-shaped object with a circular cutout revealing a clock face, set against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, monotone, analogous colors, product, still-life, staged, incomplete art, graphic design, photorealism, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.stoloto.ru/media/images/original/original1156870469.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Russian Lotto featuring a man, cars, houses, and money, with bold text and bright colors.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, vertical composition, gradient, solid, bright colors, complementary colors, analogous colors, staged, product, portrait, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 6
+
+<img src="https://museum.stoloto.ru/images/know/faq/11-6.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, glossy 3D 'X' shape with a rainbow gradient, set against a clean white background.
+- Keywords: bright, colored, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, sunset colors, galaxy colors, abstract, product, still-life, graphic design, illustration, typography, fully focused subject, close up shot, isolated focal point, high saturation, artificial shadow, symmetric
+
+#### Image 7
+
+<img src="https://museum.stoloto.ru/images/charity/intro/childrens.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children with face paint and red hats, wearing blue shirts, posing closely together in a heart-shaped frame.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, transparent, blurred, solid, bright colors, complementary colors, analogous colors, group, candid, portrait, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, cut-out, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://charity.stoloto.ru/images/direction/preview-3.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black dress stands beside yellow Столото lottery displays in a bright, modern indoor setting.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, solid, light, bright colors, two tone, analogous colors, staged, portrait, product, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://museum.stoloto.ru/images/cyber/rules/star.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A shiny, metallic four-pointed star with a smooth, reflective surface against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, monotone, grayscale, aquatic colors, product, still-life, abstract, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://museum.stoloto.ru/images/winners/intro/item-3.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a black hoodie points at a document he holds, set against a bright yellow circular background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, colored, bright colors, two tone, analogous colors, portrait, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+

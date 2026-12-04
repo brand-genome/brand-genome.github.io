@@ -323,6 +323,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.capgemini.com/es-es/wp-content/uploads/sites/16/2026/06/WWR-2026_Capcom-Banner-2880x1800px.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand painting with red paint on a textured canvas, using a brush, with a blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, vertical composition, rule of third, blurred, textured, gradient, bright colors, complementary colors, sunset colors, abstract, still-life, candid, incomplete art, illustration, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.capgemini.com/wp-content/uploads/2023/07/Generative-AI-Lab.jpg?w=500&amp;quality=70" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D spiral maze in pastel teal and white, viewed from a high angle, with soft lighting and negative space on the left.
+- Keywords: soft, studio, light on subject, corner shot, high angle photo, altered perspective, solid, light, gradient, pastel colors, analogous colors, aquatic colors, abstract, still-life, product, graphic design, illustration, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://www.capgemini.com/wp-content/uploads/2022/02/Capgemini-Engineering_Experienced-Professionals.jpg?w=500&amp;quality=70" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals in a lab examine equipment, with a shallow depth of field emphasizing their focused interaction.
+- Keywords: natural, soft, light on subject, point of view shot, framed image, rule of third, blurred, bright, textured, monotone, analogous colors, bright colors, candid, portrait, interior, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.capgemini.com/wp-content/uploads/2024/07/Your-Consumer-Responsibility-mockup.png?w=1024&amp;quality=70" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant product mockup of a brochure titled 'The New Rules of Engagement' with bold typography and gradient colors.
+- Keywords: bright, studio, soft, centered composition, vertical composition, audience perspective, solid, gradient, bright colors, complementary colors, sunset colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 5
+
+<img src="https://www.capgemini.com/wp-content/uploads/2022/02/Capgemini_Sustainability_Monitor-and-report-e1644234403109.jpg?w=500&amp;quality=70" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit rides an electric scooter outdoors, framed by green foliage with a modern building in the background under a bright sky.
+- Keywords: natural, bright, light on subject, low angle photo, framed image, rule of third, blurred, textured, background as frame, bright colors, analogous colors, complementary colors, candid, architectural, street, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://www.capgemini.com/wp-content/uploads/2025/07/Public-Administration_Industry-dotcom_2880x1800px_20250624_04.jpg?w=500&amp;quality=70" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of people walking on curved glass walkways inside a modern architectural structure with a cityscape view through the transparent framework.
+- Keywords: dark, natural, colored, high angle photo, centered composition, framed image, transparent, pattern, monotone, aquatic colors, two tone, architectural, candid, interior, photorealism, silhouette, abstract, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.capgemini.com/wp-content/uploads/2026/04/Capture-decran-2026-04-22-103354.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract radial blur image with blue to golden gradient, resembling light streaks from a central point.
+- Keywords: bright, colored, light glare, vertical composition, centered composition, altered perspective, gradient, blurred, solid, analogous colors, aquatic colors, monotone, abstract, sky, landscape, wave pattern, graphic design, radial blur, motion blur, unfocused subject, long exposure, high contrast
+
+#### Image 8
+
+<img src="https://www.capgemini.com/wp-content/uploads/2022/03/Capgemini_Intelligent-operations.jpg?w=500&amp;quality=70" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silhouette of a person standing on a cliff at dusk, overlooking a cityscape illuminated by lights below, with a gradient sky above.
+- Keywords: natural, dark, light on subject, bird eye view, high angle photo, rule of third, gradient, blurred, sunset colors, analogous colors, two tone, landscape, sky, candid, photorealism, silhouette, incomplete art, wide angle shot, fully focused subject, multiple focal points, long exposure, negative space
+
+#### Image 9
+
+<img src="https://www.capgemini.com/wp-content/uploads/2021/01/careers-invent-1-d.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young professionals casually interacting in a modern, glass-walled office space with natural light.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, blurred, transparent, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.capgemini.com/cn-zh/wp-content/uploads/sites/13/2023/09/Capgemini_Business-Integrity_duty-of-care.webp?w=500&amp;quality=70" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a maroon top stands confidently in a café with blurred background patrons and warm lighting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, wood, bright colors, analogous colors, complementary colors, portrait, candid, interior, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

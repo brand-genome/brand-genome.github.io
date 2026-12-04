@@ -313,6 +313,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nevers.fr/sites/default/files/2023-02/51238444903_0c0bee3a5d_c.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior of a modern municipal building with blue and white signage, glass entrance, and a pedestrian walking by on a sunny day.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, audience perspective, textured, solid, bright colors, two tone, complementary colors, architectural, street, candid, text heavy, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 2
+
+<img src="https://www.nevers.fr/sites/default/files/2025-10/VDN_marches3.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bustling outdoor market scene with people walking near a stone archway and white tents under an overcast sky.
+- Keywords: natural, soft, moderate, centered composition, audience perspective, rule of third, textured, solid, light, monotone, analogous colors, pastel colors, street, architectural, candid, photorealism, vintage, historical, wide angle shot, multiple focal points, fully focused subject, asymmetry, vanishing point, low contrast
+
+#### Image 3
+
+<img src="https://www.nevers.fr/sites/default/files/2026-04/site-vdn_1920x1240-80.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful graphic illustration celebrating the 100th anniversary of the Conservatoire de Nevers with musical and architectural elements.
+- Keywords: bright, colored, light on subject, centered composition, corner shot, altered perspective, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, illustration, abstract, typography, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.nevers.fr/sites/default/files/2018-06/Espace_famille.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of a family of four gathered around a computer, smiling, on a white background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, solid, transparent, bright colors, pastel colors, complementary colors, group, staged, portrait, illustration, cartoon, graphic design, fully focused subject, multiple focal points, isolated focal point, cut-out, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://www.nevers.fr/sites/default/files/2026-05/site-vdn_1920x1240-80_1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant promotional poster for 'Les Olympiades de Nevers' featuring diverse people in athletic poses against a gradient orange background with bold text.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, gradient, pattern, bright colors, complementary colors, sunset colors, staged, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, cut-out, high contrast, high saturation
+
+#### Image 6
+
+<img src="https://www.nevers.fr/sites/default/files/2024-06/Peau_et_sante_58.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautician in white gloves uses a handheld device on a client's shoulder in a bright, clinical setting.
+- Keywords: bright, soft, light on subject, point of view shot, high angle photo, vertical composition, blurred, solid, light, monotone, two tone, bright colors, beauty, staged, portrait, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.nevers.fr/sites/default/files/2025-03/v2_WEB_RECRTEMENT-VILLE.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold graphic design with yellow background and blue-white text announcing 'La Ville de Nevers Recrute' with social media links.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, bright colors, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.nevers.fr/sites/default/files/Fichiers/Associations/salle_des_montots_nevers.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern building with a large mural of a woman's face on its side, set against a clear blue sky and green lawn.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, textured, bright colors, analogous colors, two tone, architectural, landscape, still-life, illustration, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.nevers.fr/sites/default/files/2019-02/CHAM_CMAD_0.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children holding musical instruments pose together indoors, smiling and engaging with the camera in a bright, casual setting.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, group, solid, light, textured, bright colors, analogous colors, autumnal colors, candid, amateur, photorealism, staged, illustration, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.nevers.fr/sites/default/files/2024-09/Biodivercite2024.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic poster promoting a biodiversity event in Nevers, featuring illustrated hands holding a sun with plants and city silhouettes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, bright colors, analogous colors, autumnal colors, illustration, graphic design, botanical, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

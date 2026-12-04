@@ -173,3 +173,88 @@ visual_term_image_urls: {}
 - Logo blanc sur fond noir
 - Logo orange sur fond noir
 - Logo blanc sur fond gris foncé (supérieur à 50% de noir)
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://flammang.lu/wp-content/uploads/2025/02/AdobeStock_49494611-scaled.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene sunrise over Mount Kilimanjaro with acacia trees in the foreground and clouds below the peak.
+- Keywords: natural, soft, colored, centered composition, panorama view, rule of third, blurred, gradient, textured, sunset colors, analogous colors, autumnal colors, landscape, sky, botanical, photorealism, vintage, illustration, wide angle shot, multiple focal points, partly focused subject, high contrast, silhouette, negative space
+
+#### Image 2
+
+<img src="https://flammang.lu/wp-content/uploads/2025/03/AdobeStock_324878701-scaled.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A longtail boat glides through turquoise waters surrounded by lush, towering limestone karsts under a bright blue sky.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, sky, botanical, photorealism, natural scene, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://flammang.lu/wp-content/uploads/2025/11/voyages-flammang-ouganda-masindi-768x512.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouetted acacia trees against a golden sunset in a savanna landscape.
+- Keywords: natural, bright, light glare, centered composition, rule of third, horizontal composition, gradient, solid, dark, sunset colors, analogous colors, monotone, landscape, sky, botanical, photorealism, silhouette, natural scene, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space
+
+#### Image 4
+
+<img src="https://flammang.lu/wp-content/uploads/2025/08/AdobeStock_427529055-1-1536x1024.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene sunset over a rocky beach with moss-covered stones and gentle waves, captured with long exposure for smooth water effects.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, high angle photo, blurred, gradient, textured, sunset colors, bright colors, analogous colors, landscape, sky, still-life, photorealism, wave pattern, incomplete art, long exposure, motion blur, multiple focal points, neutral density filter, motion capture
+
+#### Image 5
+
+<img src="https://flammang.lu/wp-content/uploads/2025/07/AdobeStock_64898000-scaled.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elephant stands in a marshy field with white birds, snow-capped mountain in the background under a clear blue sky.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, gradient, bright colors, analogous colors, natural colors, landscape, wildlife, candid, photorealism, natural scene, wildlife photography, wide angle shot, fully focused subject, multiple focal points, high contrast, natural lighting, negative space
+
+#### Image 6
+
+<img src="https://flammang.lu/wp-content/uploads/2024/10/AdobeStock_177108892-scaled.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of snowmobilers rides across a snowy landscape under a clear blue sky, surrounded by frost-covered trees.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, audience perspective, textured, gradient, bright colors, complementary colors, analogous colors, landscape, action, candid, photorealism, staged, live stage, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 7
+
+<img src="https://flammang.lu/wp-content/uploads/2025/10/voyages-flammang-cambodge-angkor-wat-1024x682.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of Angkor Wat temple with palm trees, tourists, and a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, textured, solid, bright colors, complementary colors, analogous colors, architectural, historical, landscape, photorealism, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://flammang.lu/wp-content/uploads/2025/09/voyages-flammang-chine.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style street scene with wooden buildings, red lanterns, and stone stairs leading uphill, evoking historical Chinese architecture.
+- Keywords: natural, soft, moderate, rule of third, centered composition, vertical composition, textured, wood, dark, monotone, two tone, low saturation, architectural, street, historical, vintage, text heavy, photorealism, wide angle shot, multiple focal points, fully focused subject, asymmetry, vanishing point
+
+#### Image 9
+
+<img src="https://flammang.lu/wp-content/uploads/2025/05/AdobeStock_313770822-300x200.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful fishing boats on a sandy beach with turquoise ocean and coastal buildings under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, candid, street, photorealism, text heavy, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://flammang.lu/wp-content/uploads/2025/10/jacqueline-o-gara-g3FPY82T6S0-unsplash.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grand cathedral with golden and green domes under a bright blue sky, surrounded by a spacious paved plaza.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, textured, gradient, bright colors, analogous colors, complementary colors, architectural, historical, landscape, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+

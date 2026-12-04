@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 - [https://social.csu.edu.au/connect](https://social.csu.edu.au/connect)
 - [http://csu.edu.au](http://csu.edu.au)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://insight.study.csu.edu.au/wp-content/uploads/2025/03/double-degree_dropdown-example-300x145.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertically aligned list of course-related sections with checkmarks, presented in a clean, text-heavy, monochromatic design.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, solid, light, transparent, monotone, two tone, pastel colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://insight.study.csu.edu.au/wp-content/uploads/2025/07/mentoring-photo-in-article-2-300x157.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men conversing outdoors, one holding a coffee cup, with autumn trees blurred in the background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, autumnal colors, analogous colors, bright colors, candid, portrait, street, photorealism, illustration, shallow depth of field, bokeh effect, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://insight.study.csu.edu.au/wp-content/uploads/2021/02/C1702_teacher-career-change_banner-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teacher engages with students in a classroom setting, seated around a table with laptops and notebooks, in a bright, modern environment.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, rule of third, solid, blurred, light, bright colors, pastel colors, analogous colors, candid, group, interior, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://insight.study.csu.edu.au/wp-content/uploads/2019/12/People-300x169.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman interacts with two children at a table, one playing with toys, in a warmly lit indoor setting with blurred background.
+- Keywords: soft, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://library-blog.csu.edu.au/wp-content/uploads/sites/7/2026/02/Secrets-carousel-picture.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Multiple copies of a book cover titled 'Secrets' by Judi Morison, arranged in a centered, symmetrical pattern with floral and silhouette design.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, pattern, textured, solid, bright colors, pastel colors, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, negative space
+
+#### Image 6
+
+<img src="https://insight.study.csu.edu.au/wp-content/uploads/2019/04/charles-sturt-university-where-we-live-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five smiling young adults taking a selfie outdoors, with a blurred natural background and bright, cheerful expressions.
+- Keywords: natural, bright, light on subject, point of view shot, low angle photo, centered composition, blurred, textured, bright colors, analogous colors, complementary colors, selfie, group, candid, photorealism, amateur, staged, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://insight.study.csu.edu.au/wp-content/uploads/2024/06/image-1-300x300.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a chunky mustard knit cardigan poses against a bright blue background, wearing yellow earrings and bold eye makeup.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, complementary colors, autumnal colors, portrait, fashion, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://insight.study.csu.edu.au/wp-content/uploads/2025/09/INSIGHT-PHOTO_IMAGE-3-6-300x157.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in red shirt and green waders poses playfully by a flooded area with others nearby, under bright natural light.
+- Keywords: natural, bright, light on subject, point of view shot, low angle photo, altered perspective, textured, blurred, bright colors, complementary colors, two tone, candid, action, amateur, photorealism, incomplete art, asymmetry, fully focused subject, wide angle shot, multiple focal points, high contrast
+
+#### Image 9
+
+<img src="https://insight.study.csu.edu.au/wp-content/uploads/2025/09/INSIGHT-PHOTO_IMAGE-1-5-768x402.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green shirt writes while looking at a laptop in a bright, plant-filled workspace.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, bright, textured, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high saturation
+
+#### Image 10
+
+<img src="https://insight.study.csu.edu.au/wp-content/uploads/2025/08/INSIGHT-PHOTO_IMAGE-4-1-300x157.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women collaborating at a computer, one pointing at the screen, in a bright office setting.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, blurred, solid, bright colors, analogous colors, two tone, candid, portrait, group, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

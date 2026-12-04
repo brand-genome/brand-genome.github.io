@@ -269,3 +269,88 @@ visual_term_image_urls: {}
 
 - Unless otherwise instructed by Aras in writing at any moment in time, any Aras OEM partner authorized in writing shall use the phrase “powered by Aras” with the first occurrence of the partner product name in all instances, including but not limited to all packaging, internet content, press releases, product presentations, training materials, videos, webinars, advertising, initial splash screen and related marketing material regarding the partner product, and in the accompanying documentation.
 - Please contact trademarks@aras.com for further information regarding the use of the powered by Aras label.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://play.vidyard.com/3z5T3LHTmhRuY8eWvjPanp.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman working on a laptop with red geometric lines and the word 'INNOVATORS' overlaid on a blurred grayscale background.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, rule of third, blurred, gradient, dark, grayscale, two tone, monotone, portrait, candid, staged, typography, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, low saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://aras.com/wp-content/uploads/2026/03/event-featured_gpdis-300x169.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image featuring a blue world map and bold text for the Global Product Data Interoperability Summit on a blue gradient background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, gradient, solid, pattern, two tone, aquatic colors, monotone, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://play.vidyard.com/rdfeLpq1Vbu9a1N7rh2ezF.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large audience seated in a modern auditorium with wooden walls, attending a conference or seminar.
+- Keywords: moderate, soft, light on subject, audience perspective, high angle photo, rule of third, wood, textured, solid, monotone, analogous colors, bright colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, neutral density filter
+
+#### Image 4
+
+<img src="https://assets.swoogo.com/uploads/medium/6610809-69a7598450ff5.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist typographic design featuring the words 'TRACE SPACE' in bold black letters with a small purple dot, on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, two tone, grayscale, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://assets.swoogo.com/uploads/medium/3476610-65b3d69b78c04.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white typographic design featuring the word 'fulvisd' in a stylized, geometric font on a plain white background.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, grayscale, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://play.vidyard.com/78PrFAoS135NL3fhAo5hyL.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white cartoon illustration showing Bob's and Jane's offices divided by a dashed line, with people working at desks.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, grayscale, monotone, two tone, interior, illustration, staged, cartoon, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://aras.com/wp-content/uploads/2024/03/aras-headquarters-office-300x169.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern office space with round tables, blue chairs, and a bold red abstract design on a white wall, illuminated by natural light.
+- Keywords: natural, bright, soft, centered composition, audience perspective, rule of third, solid, light, two tone, complementary colors, bright colors, interior, architectural, staged, graphic design, typography, incomplete art, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://aras.com/wp-content/uploads/2019/09/0703-WP-Blurring_featured-300x169.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vibrant abstract swirl of colorful lines against a dark background, creating a dynamic wave-like motion effect.
+- Keywords: bright, colored, light on subject, altered perspective, corner shot, vertical composition, solid, dark, pattern, bright colors, complementary colors, analogous colors, abstract, wave pattern, graphic design, illustration, radial blur, motion blur, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://aras.com/wp-content/uploads/2024/04/WBR-20230316-control-complexity-300x169.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant abstract image with glowing bokeh lights, fiery orange and blue hues, and intricate branching patterns resembling neural or cosmic networks.
+- Keywords: bright, colored, light glare, centered composition, altered perspective, vertical composition, blurred, gradient, textured, bright colors, complementary colors, sunset colors, abstract, still-life, artistic, illustration, graphic design, bokeh effect, shallow depth of field, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://community.aras.com/t5/s/cxmbd94658/m_assets/components/Featured_Resources_for_Build/assets/sidebar-square_documentation.jpg?time=1753817832000&amp;time=1753817832000" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist illustration of documents with a magnifying glass on a gradient background, labeled 'Documentation'.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, framed image, gradient, solid, light, pastel colors, monotone, analogous colors, graphic design, still-life, abstract, illustration, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+

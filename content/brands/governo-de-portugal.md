@@ -314,6 +314,91 @@ visual_term_image_urls: {}
 - 10.2 Sinalética exterior
 - 10.3 Sinalética interior
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/galeria-fotos/presidencia/2026-mp-lusa-jmc-gmp.webp?h=853&amp;iar=0&amp;w=1280" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits speak at a press event in front of a LUSA news agency screen, with microphones and a clear podium in the foreground.
+- Keywords: bright, soft, light on subject, rule of third, centered composition, audience perspective, solid, blurred, bright colors, analogous colors, two tone, staged, portrait, group, photorealism, text heavy, typography, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/galeria-fotos/reforma-do-estado/0608-mare-mih-passe-ferroviario-verde-govpt.png?h=1000&amp;iar=0&amp;w=1500" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying the digital wallet with a green train pass, set against a blue gradient background with gov.pt branding.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, bright colors, complementary colors, analogous colors, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/20260604-mai-cmeu-ai-migracoes-brunner-ees.jpeg?h=1152&amp;iar=0&amp;w=1536" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits pose for a formal portrait in a modern hallway with flags and glass walls in the background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, transparent, textured, pattern, analogous colors, bright colors, two tone, portrait, group, staged, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, neutral density filter
+
+#### Image 4
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/galeria-fotos/presidencia/20260605_cm-3-junho.png?h=1000&amp;iar=0&amp;w=1500" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two officials at podiums during a press event, flanked by Portuguese and EU flags, under a blue backdrop with government insignia.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, vertical composition, solid, blurred, dark, monotone, analogous colors, bright colors, staged, group, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/20260602-mect-ar-ue-competitividade-antonio-cotrim-lusa.jpg?h=853&amp;iar=0&amp;w=1280" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits converse in a formal room with EU and Portuguese flags, wooden paneling, and official chairs.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, wood, textured, dark, analogous colors, two tone, monotone, candid, historical, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/20260605-mp-migracoes-iberoamericana-jmc.jpg?h=853&amp;iar=0&amp;w=1280" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of officials at a formal meeting with flags and nameplates, captured from an audience perspective with shallow depth of field.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, group, candid, portrait, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/galeria-fotos/primeiro-ministro/20260602-PM-.jpeg?h=5431&amp;iar=0&amp;w=8150" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium during a conference, with colorful background and text banners promoting democracy, development, and future.
+- Keywords: light on subject, colored, studio, rule of third, vertical composition, centered composition, gradient, solid, blurred, complementary colors, bright colors, two tone, portrait, live stage, staged, text heavy, graphic design, typography, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/galeria-fotos/primeiro-ministro/20260608-pm-10-junho.png?h=1000&amp;iar=0&amp;w=1500" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Primeiro-Ministro Luís Montenegro speaking at a podium during a formal event on June 10, 2026.
+- Keywords: light on subject, soft, moderate, rule of third, vertical composition, audience perspective, gradient, blurred, solid, monotone, analogous colors, two tone, portrait, staged, live stage, typography, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/galeria-fotos/primeiro-ministro/20260603_pm_onu.png?h=1000&amp;iar=0&amp;w=1500" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium flanked by Portuguese and EU flags, in a formal setting with dark curtains and a blue carpet.
+- Keywords: bright, light on subject, soft, centered composition, framed image, audience perspective, solid, dark, textured, complementary colors, two tone, bright colors, staged, portrait, live stage, photorealism, symmetric, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, negative space
+
+#### Image 10
+
+<img src="https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/galeria-fotos/agricultura-e-mar/20260606_maen-magrim-fna.png?h=1000&amp;iar=0&amp;w=1500" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of formally dressed individuals pose together at an event with a colorful striped backdrop and visible signage.
+- Keywords: bright, light on subject, soft, corner shot, point of view shot, centered composition, pattern, textured, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

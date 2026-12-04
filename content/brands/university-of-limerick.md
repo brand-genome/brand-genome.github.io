@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ul.ie/sites/default/files/styles/featured_tile_default/public/scieng/70318990_2462032214026331_1731282827183390720_o.jpg.webp?h=e5aec6c8&amp;itok=umWKu1dt" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people stand in front of a white building, holding a framed certificate, in a formal group portrait setting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, solid, textured, monotone, bright colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.ul.ie/sites/default/files/styles/featured_tile_default/public/sustainability/leadership.jpeg.webp?h=def3cf70&amp;itok=xF1WcUdh" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women collaborating at a desk in a modern office, focused on a laptop screen with natural lighting and blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, wood, textured, monotone, analogous colors, dark, candid, interior, group, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.ul.ie/sites/default/files/styles/featured_tile_default/public/2024-07/athena-swan-award.jpeg.webp?h=b2f662cd&amp;itok=KLaVcZ_W" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glass teardrop sculpture with flowers sits in front of a stone monument under bright sunlight, with a blurred building in the background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, framed image, blurred, textured, dark, bright colors, autumnal colors, complementary colors, still-life, architectural, street, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.ul.ie/sites/default/files/styles/banner_wide/public/2023-02/DSC02063.jpg.webp?h=790be497&amp;itok=kJk_uC_0" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling at each other in front of a vibrant, geometrically patterned mural.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, pattern, textured, bright colors, complementary colors, analogous colors, street, candid, portrait, graphic design, illustration, wave pattern, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.ul.ie/sites/default/files/styles/banner_wide/public/2022-06/DUkGdKhXkAENIuL-2_0.jpg.webp?h=6eb229a4&amp;itok=q0_xGFN2" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern building surrounded by green lawns, pathways, and autumn-colored trees in a landscaped park.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, solid, bright colors, analogous colors, autumnal colors, architectural, landscape, botanical, photorealism, abstract, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 6
+
+<img src="https://www.ul.ie/sites/default/files/styles/banner_wide/public/2022-12/800e71b4-a2cf-44db-a235-5c5b731bea26.jpeg.webp?h=5dc9785f&amp;itok=uLliOPbZ" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern pedestrian bridge over a river, surrounded by lush green trees, with people walking and cycling.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, dark, bright colors, analogous colors, architectural, landscape, street, photorealism, asymmetry, vanishing point, wide angle shot, multiple focal points, fully focused subject, high contrast
+
+#### Image 7
+
+<img src="https://www.ul.ie/sites/default/files/styles/featured_tile_default/public/scieng/neonbrand-1-aA2Fadydc-unsplash.jpg.webp?h=e5aec6c8&amp;itok=VPayye2h" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A presenter speaks to an audience in a dimly lit conference room with a projector screen and arched windows in the background.
+- Keywords: moderate, natural, light on subject, audience perspective, rule of third, centered composition, textured, blurred, dark, monotone, pastel colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, shallow depth of field, asymmetry, low saturation, high contrast
+
+#### Image 8
+
+<img src="https://www.ul.ie/sites/default/files/styles/featured_tile_default/public/2023-01/itd_hardware_0.jpg.webp?h=c34dc2a0&amp;itok=STs02NZM" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A desk setup with a monitor, keyboard, mouse, and printer on a wooden surface, viewed from a high angle.
+- Keywords: moderate, natural, light on subject, corner shot, high angle photo, audience perspective, wood, textured, solid, monotone, two tone, grayscale, still-life, interior, amateur, text heavy, photorealism, incomplete art, fully focused subject, multiple focal points, shallow depth of field, asymmetry, negative space, low contrast
+
+#### Image 9
+
+<img src="https://www.ul.ie/sites/default/files/styles/banner_wide/public/scieng/checkerwall.jpg.webp?h=bea83343&amp;itok=WO7bp11Y" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A long checkered wall with gray and white tiles, set against trees and sky, viewed from a low angle.
+- Keywords: natural, moderate, light on subject, panorama view, low angle photo, centered composition, pattern, textured, solid, two tone, grayscale, monotone, architectural, landscape, street, photorealism, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 10
+
+<img src="https://www.ul.ie/sites/default/files/styles/banner_wide/public/2025-10/Page3-min.jpg.webp?h=3a261a6d&amp;itok=rbLfX_4Y" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern campus with green lawns, pathways, and brick buildings surrounded by trees and open fields.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, bright colors, analogous colors, complementary colors, architectural, landscape, botanical, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

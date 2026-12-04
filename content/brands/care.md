@@ -151,3 +151,88 @@ visual_term_image_urls: {}
 - The full logo should be used when its it can sit top left and hang off the edge of the asset.
 - The icon logo should be used when space is limited and where displaying the full name is not crucial.
 - The logotype can be used when the logo cannot hang off the top edge, or if the 'u' has been used elsewhere as a device.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.care.com/about/wp-content/uploads/sites/4/2024/11/today-300x200.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman with a walker is supported by a younger woman in a bright living room, with a child sitting on a red sofa in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, wood, bright colors, analogous colors, autumnal colors, candid, portrait, interior, photorealism, vintage, illustration, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.careuk.com/CareUK/media/Images/video-panel/Care-assistant-role-video.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in purple scrubs talks to an elderly woman in a wheelchair outdoors, with a garden and bench in the background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, wood, bright colors, analogous colors, pastel colors, candid, portrait, amateur, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.careuk.com/CareUK/media/Images/gallery-photos/deewater-grange/home/21-02-2020-11-19-41-lr-enfuse.jpg?ext=.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit, staged bedroom with a bed, armchair, and patio door leading to a garden, featuring neutral tones and natural light.
+- Keywords: natural, soft, light on subject, corner shot, centered composition, audience perspective, solid, textured, light, pastel colors, analogous colors, two tone, interior, staged, architectural, photorealism, fully focused subject, wide angle shot, multiple focal points, asymmetry, neutral density filter, negative space
+
+#### Image 4
+
+<img src="https://www.careuk.com/getattachment/b4c18d6f-de5d-460f-be78-ee2bba40d50d/Lonsdale-Mews-infection-control.jpg?variant=FeaturePanelItemLandscapeImageVariant" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman with a walker laughs with a caregiver cleaning a bedside table in a softly lit bedroom.
+- Keywords: soft, light on subject, moderate, rule of third, centered composition, audience perspective, solid, light, textured, pastel colors, analogous colors, bright colors, candid, interior, portrait, photorealism, staged, illustration, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.care-international.org/sites/default/files/styles/media_block_large/public/2026-04/RS107417_CARE_Equateur_climat_Agriculture-2_hpr.jpg.webp?itok=h5ycFHCL" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in traditional attire holds freshly harvested radishes in a lush field with mountains in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, bright colors, complementary colors, analogous colors, portrait, candid, botanical, photorealism, staged, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.careuk.com/getmedia/2a562bb1-1814-4e1a-bf3e-afe97d1a7a3e/Technology-Screenshot-5.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly couple sits together, looking at a tablet, in a softly lit, cozy home setting.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, rule of third, textured, pattern, blurred, pastel colors, monotone, analogous colors, candid, portrait, interior, photorealism, vintage, incomplete art, fully focused subject, mid shot, multiple focal points, low saturation, low contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.careuk.com/getmedia/bde5beb6-f213-44d5-bf68-e1335690a089/Where-do-I-start-widget.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman walks with a caregiver in a sunny garden, surrounded by greenery and wooden fencing.
+- Keywords: natural, bright, light on subject, rule of third, framed image, audience perspective, textured, wood, bright colors, complementary colors, analogous colors, candid, botanical, portrait, photorealism, staged, illustration, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.careuk.com/getmedia/922d9ac0-582e-4999-a5f8-417638a566e3/Buchanan-Court-garden-1.jpg?width=1000&amp;height=667&amp;ext=.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny courtyard with brick apartment buildings, a wooden gazebo, garden beds, and a greenhouse under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, solid, bright colors, analogous colors, autumnal colors, architectural, botanical, interior, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.careuk.com/getmedia/654367a0-33b8-4348-974f-c1a70534ee48/Friends-in-the-cafe.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two elderly women enjoy tea and cake together in a cozy, well-lit living room setting.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, wood, pattern, textured, pastel colors, analogous colors, bright colors, candid, interior, portrait, photorealism, vintage, illustration, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry
+
+#### Image 10
+
+<img src="https://www.care-international.org/sites/default/files/styles/media_block_large/public/2026-04/RS123434_20250619_130334_lpr.jpg.webp?itok=PPTbfTxG" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a colorful dress holds a yellow jerrycan in a lush green outdoor setting, looking directly at the camera.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, green, bright colors, complementary colors, analogous colors, portrait, candid, street, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+

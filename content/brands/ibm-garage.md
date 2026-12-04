@@ -220,3 +220,88 @@ visual_term_image_urls: {}
 ##### Branded Merchandise
 
 - The scaffolding can act as a physical extension of the IBM Garage identity through branded merchandise as well as environmental design.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--b931bab3-c757-4f8c-aa42-f9919358776c/pem-6-3.png?preferwebp=true&amp;width=1536" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating the architecture of PEM Essentials 6.3.0.0, showing user flow, services, databases, and external integrations.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, monotone, pastel colors, two tone, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--4e8047b1-8086-4280-8141-6a0a42b2220d/novacompbobarch.png?preferwebp=true&amp;width=1152" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating legacy to modernized architecture transformation using AI-first modernization with IBM Bob.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, light, two tone, monotone, pastel colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://ibm-docs-static-content.s3.us.cloud-object-storage.appdomain.cloud/home_page/fd_image5_672.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses sits in a wooden interior, focused on a tablet, captured in soft natural light.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, point of view shot, textured, wood, dark, monotone, analogous colors, portrait, candid, interior, photorealism, incomplete art, vintage, fully focused subject, shallow depth of field, isolated focal point, asymmetry, low saturation, negative space
+
+#### Image 4
+
+<img src="https://www.ibm.com/content/adobe-cms/us/en/consulting/cloud/jcr:content/root/table_of_contents/content_section_50_5_1987033084/block/topLeftBlock/image_dm.coreimg.jpeg/1777931818996/etihad-airways.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of an airplane nose on a tarmac with bold red diagonal lines and a dark shadow, emphasizing geometric composition and industrial design.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, textured, solid, pattern, two tone, bright colors, complementary colors, architectural, abstract, still-life, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.ibm.com/content/adobe-cms/us/en/case-studies/campari-group/jcr:content/root/table_of_contents/content_section_styl/content-section-body/complex_narrative/items/content_group/image.coreimg.jpeg/1772181707585/campari-img2-drupal.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bartender pours bourbon from a glass pitcher into a rocks glass, with a bottle of Wild Turkey 101 in focus in the foreground.
+- Keywords: soft, light on subject, moderate, point of view shot, centered composition, low angle photo, blurred, textured, dark, autumnal colors, analogous colors, warm tones, still-life, product, candid, photorealism, vintage, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--010fec9d-cbb5-4f78-a04d-1d5760967ecc/jenga-r1-1.png?preferwebp=true&amp;width=1584" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An abstract isometric pattern of blue and light blue rectangular blocks arranged in a 3D grid on a light gray background.
+- Keywords: bright, soft, light on subject, bird eye view, altered perspective, centered composition, pattern, solid, light, analogous colors, two tone, pastel colors, abstract, still-life, graphic design, illustration, asymmetry, fully focused subject, multiple focal points, wide angle shot, vanishing point, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--8504a5a1-b5f2-4874-9249-1e0b64fc9ead/tdx-architecture.png?preferwebp=true&amp;width=1536" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Diagram illustrating TDX architecture with VMs, TDs, hypervisor, and hardware platform, showing isolation and protection mechanisms.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, pastel colors, bright colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--2e287865-161b-44b1-b266-63067cad0cd5/usopenapp.png?preferwebp=true&amp;width=1152" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a smartphone displaying the IBM SlamTracker app for the US Open tennis match with live stats and AI-powered insights.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, vertical composition, solid, blurred, light, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--1c4c2c7b-f210-4bbb-bd1f-268cb441e35e/video-thumbnail-session-5-april-2.png?preferwebp=true&amp;width=1584" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in a composite image promoting IBM Technology Summit on Mainframe Modernization with text overlays.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, light, two tone, monotone, analogous colors, portrait, staged, group, graphic design, text heavy, typography, fully focused subject, isolated focal point, mid shot, cut-out, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--2026f45f-f9aa-4902-9b8d-c98b75c7d615/cogniwareui.png?preferwebp=true&amp;width=1536" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dashboard interface displaying surveillance data, including location tracking, call records, a social network graph, and a video feed with object detection overlays.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, transparent, solid, bright colors, two tone, complementary colors, candid, group, interior, graphic design, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+

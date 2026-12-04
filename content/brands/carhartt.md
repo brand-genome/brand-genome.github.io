@@ -78,6 +78,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://reworked.carhartt.com/cdn/shop/files/Left_Image1.png?v=1778271289&amp;width=1420" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in outdoor apparel, one in a hoodie and cap, the other in a hooded jacket, engaged in active outdoor tasks.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, rule of third, blurred, textured, pastel colors, two tone, analogous colors, fashion, action, product, photorealism, staged, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://reworked.carhartt.com/cdn/shop/files/1up_SummerGearUp_Desktop_2x_32bfbbe6-8643-4459-8040-9b741cdd2c94.png?v=1764616297&amp;width=1500" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a Carhartt cap and t-shirt holds a blue puffer vest in a rustic, wood-lined room with stone accents.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, point of view shot, textured, wood, blurred, analogous colors, autumnal colors, two tone, portrait, product, staged, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://reworked.carhartt.com/cdn/shop/files/12_HERO_IMAGE_33.jpg?v=1778271288&amp;width=3840" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flat-lay product display of various men's pants and shorts in earthy tones against a clean white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, analogous colors, autumnal colors, product, fashion, still-life, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, multiple focal points, cut-out, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://reworked.carhartt.com/cdn/shop/files/Image_030c58de-3338-4787-b866-a66f916f59e3.png?v=1774983065&amp;width=1500" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white illustrated hoodie with green arrows floats over a blurred natural river landscape with cacti and greenery.
+- Keywords: natural, moderate, soft, centered composition, framed image, high angle photo, blurred, textured, analogous colors, aquatic colors, monotone, landscape, botanical, product, illustration, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, low saturation, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://reworked.carhartt.com/cdn/shop/files/Right_Image_2.png?v=1778271288&amp;width=275" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in work attire, one with muddy legs near machinery, the other in a cap holding wood, both engaged in manual labor.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, two tone, bright colors, analogous colors, candid, portrait, action, photorealism, incomplete art, staged, fully focused subject, close up shot, mid shot, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

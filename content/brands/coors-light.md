@@ -310,6 +310,83 @@ visual_term_image_urls: {}
 - Our new mountain environment is a driving force behind the refreshed look and feel of our pack. The bright blue skies and white snowdrifts create a lighter and more optimistic impression overall, while the trees in the foreground add realism and make the environment more inviting. The composition of the mountain ranges also work to create a 'bullseye' on pack for our branding.
 - Integrating our can within the mountain range creates a connection between our beer and mountain cold refreshment. We leverage this strategy on our side panels to highlight primary packaging while making our environment feel completely immersive around the pack. The logo extending beyond the can allows us to maximize brand impact, but should only be used on packaging.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://rmkcdn.successfactors.com/e2403c2e/9be9d5e9-6bcc-44ac-86f3-4.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of metallic beer kegs arranged in a grid, viewed from above, creating a repetitive industrial pattern.
+- Keywords: dark, moderate, light on subject, bird eye view, centered composition, vertical composition, pattern, textured, grayscale, monotone, two tone, still-life, product, abstract, photorealism, symmetric, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space
+
+#### Image 2
+
+<img src="https://s27.q4cdn.com/826627388/files/doc_financials/2017/ar/MC201710-K@2x.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document with text and logos, featuring a form for a school event, primarily in black and white with minimal color accents.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://image-processor.pearcommerce.com/OfferImage/2999759509979349.png?width=1152&amp;quality=75&amp;format=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cold Coors Light can and a soccer ball with ice shards, promoting celebrations with bold red text and a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, two tone, aquatic colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://s27.q4cdn.com/826627388/files/doc_financials/2024/ar/Molson-Coors-10-K-2024@2x.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document with text and logos, featuring a formal layout, centered composition, and prominent typography on a light background.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://s27.q4cdn.com/826627388/files/doc_financials/2013/ar/61c36ca1-82ad-4c9a-b685-8a9fdd4b564f@2x.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scanned document with text and logos, featuring a formal letter from the University of Washington to Molson Coors Brewing Company.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://s27.q4cdn.com/826627388/files/doc_financials/2012/ar/55cc84ce-c906-4337-a794-18cf005b26ec@2x.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy document with structured sections, logos, and tables on a light background, resembling a formal report or proposal.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://s27.q4cdn.com/826627388/files/doc_financials/2014/ar/f035ff94-5b50-48a8-a67d-a86d6a833b35@2x.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scanned document with text-heavy content, featuring a formal letter from a university to a company, with clear typography and structured layout.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://s27.q4cdn.com/826627388/files/doc_financials/2022/q4/3f8d3db5-fe73-4032-bacc-10a55c5e10a6@2x.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scanned document with text-heavy content, featuring a formal letterhead and structured layout, likely a historical or official record.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, documentary, historical, still-life, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://s27.q4cdn.com/826627388/files/doc_financials/2018/ar/molson-coors-10K@2x.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scanned document with text and logos, primarily in black and white, featuring a form from the University of Massachusetts Amherst.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, documentary, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

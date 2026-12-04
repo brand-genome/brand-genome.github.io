@@ -150,3 +150,88 @@ visual_term_image_urls: {}
 - The new Metro Brand mark should appear on a white background when possible. In specific instances (ie: hats and uniform jackets) when this is not possible, a white keyline has been added to the circular burst. White type should be substituted when on a dark background.
 - DO NOT let background color show through behind the circular burst. Ensure Metro type is legible.
 - This layout should be used for all bus signage. Adaptations may be necessary depending on size variations, but overall look should remain consistent.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.beta.metro.net/wp-content/uploads/2023/10/21214807/2023-Plan-223x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an orange jacket and beanie uses his phone on public transit, with overlaid text promoting a customer experience plan.
+- Keywords: moderate, light on subject, soft, point of view shot, rule of third, vertical composition, blurred, gradient, dark, bright colors, complementary colors, autumnal colors, street, candid, portrait, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/05/DLine24Feb2026-43-scaled.jpg?resize=1200%2C799&amp;ssl=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a subway train at Wilshire/La Cienega station under blue and purple lighting.
+- Keywords: colored, dark, light on subject, low angle photo, vertical composition, centered composition, textured, pattern, monotone, two tone, aquatic colors, architectural, street, interior, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://i0.wp.com/thesource.metro.net/wp-content/uploads/2024/04/Hybrid-Alternative.png?fit=1200%2C675&amp;ssl=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Presentation slide showing hybrid transit alternative with diagrams and photos of proposed C Line extension and under-crossing at 170th Street.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, gradient, textured, blurred, bright colors, complementary colors, analogous colors, architectural, staged, illustration, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://cdn.beta.metro.net/wp-content/uploads/2023/10/14174444/system-map.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bus and rail system map with an orange header, showing transit routes across a coastal city area.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, textured, light, monotone, two tone, pastel colors, graphic design, illustration, abstract, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://shop.metro.net/cdn/shop/files/gaming-mousepad-email-header.png?v=1773181370&amp;width=3840" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized product layout of gaming accessories on a circuit board background with bold text and vibrant colors.
+- Keywords: bright, colored, light on subject, bird eye view, centered composition, high angle photo, pattern, dark, textured, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/05/app1.jpg?resize=554%2C1200&amp;ssl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A motion-blurred tunnel view with a transit app interface overlay, showing a destination and departure time.
+- Keywords: bright, colored, light glare, centered composition, point of view shot, altered perspective, blurred, gradient, dark, bright colors, sunset colors, galaxy colors, abstract, action, still-life, graphic design, text heavy, wave pattern, radial blur, motion blur, multiple focal points, long exposure, vanishing point, motion capture
+
+#### Image 7
+
+<img src="https://i0.wp.com/thesource.metro.net/wp-content/uploads/2025/10/DSC_4820-Enhanced-NR-2-scaled.jpg?resize=1200%2C799&amp;ssl=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man smiles at the camera in a well-lit indoor setting with a blurred cityscape background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, transparent, analogous colors, two tone, bright colors, portrait, staged, professional, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://cdn.beta.metro.net/wp-content/uploads/2021/05/11100509/feature-fsp-768x322.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white tow truck towing a red car on a highway under a green road sign for Fletcher Parkway.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, gradient, textured, blurred, bright colors, complementary colors, analogous colors, staged, action, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/06/lgbqt-pride-night-flyer-scaled.jpg?resize=743%2C1200&amp;ssl=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant LGBTQ+ Pride Night event poster featuring performers, photos, and schedule details on a colorful textured background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, pattern, textured, gradient, bright colors, complementary colors, galaxy colors, portrait, group, live stage, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 10
+
+<img src="https://cdn.beta.metro.net/wp-content/uploads/2023/12/08131042/WEB_MUEVETE_Landing_Page_Nurse-277x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in blue scrubs dances joyfully on a bus, surrounded by passengers, with yellow handrails and patterned seats in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, pattern, textured, blurred, bright colors, analogous colors, aquatic colors, candid, action, street, photorealism, staged, illustration, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+

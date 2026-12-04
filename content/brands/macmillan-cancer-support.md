@@ -477,6 +477,91 @@ visual_term_image_urls: {}
 - In partnership with Macmillan Cancer Support WE ARE MACMILLAN. CANCER SUPPORT One more time NEVER ALTER THE LOGO.
 - In aid of Macmillan Cancer Support / WE ARE MACMILLAN, CANCER SUPPORT And keep it big CANCER SUPPORT
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://community.macmillan.org.uk/resized-image/__size/500x478/__key/communityserver-blogs-components-weblogfiles/00-00-03-89-19/pastedimage1778847964611v3.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a Macmillan Cancer Support forum page with green buttons and text, highlighting a bookmark option.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, monotone, product, abstract, amateur, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://community.macmillan.org.uk/resized-image/__size/1560x868/__key/communityserver-blogs-components-weblogfiles/00-00-03-89-19/5670.pastedimage1777035391582v1.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a text editor interface with subject and description fields, featuring a clean, minimalist design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://community.macmillan.org.uk/resized-image/__size/640x480/__key/communityserver-blogs-components-weblogfiles/00-00-04-27-95/Remembrance2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden cross with a red poppy and text stands in a grassy area covered with autumn leaves.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, low angle photo, textured, blurred, autumnal colors, analogous colors, bright colors, still-life, historical, amateur, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://community.macmillan.org.uk/resized-image/__size/800x400/__key/articles/5b5a6b2fd93f4cb1ae9b709f27f5ccf2-a-35f7ee48fa17413494bed46cb4e02ac1/0045.pastedimage1676283603232v9.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Macmillan Cancer Support online community homepage with green and white design and navigation elements.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, two tone, bright colors, monotone, graphic design, typography, still-life, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://longestdaygolf.macmillan.org.uk/images/HeroBanner/ImgHeroLg.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four smiling people in white polo shirts with golf challenge logos pose together outdoors near a building with greenery in the background.
+- Keywords: natural, light on subject, soft, centered composition, audience perspective, rule of third, blurred, textured, bright, bright colors, analogous colors, two tone, group, portrait, candid, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://bravetheshave.macmillan.org.uk/media/1288/website-image-bts.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals getting haircuts in different settings, each smiling or reacting to the process, captured in natural lighting with blurred backgrounds.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, wood, bright colors, pastel colors, analogous colors, portrait, candid, staged, photorealism, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://community.macmillan.org.uk/resized-image/__size/572x800/__key/communityserver-blogs-components-weblogfiles/00-00-03-89-19/rosette.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green and white rosette ribbon with a central blank circle, set against a solid green background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, dark, two tone, analogous colors, bright colors, still-life, product, abstract, illustration, graphic design, symmetric, fully focused subject, isolated focal point, artificial shadow, negative space
+
+#### Image 8
+
+<img src="https://longestdaygolf.macmillan.org.uk/images/HowTo/HowToImage2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two golfers walking on a coastal course with the sea and islands in the background, one smiling at the camera.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, textured, blurred, light, bright colors, analogous colors, aquatic colors, candid, landscape, action, photorealism, wave pattern, text heavy, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://bravetheshave.macmillan.org.uk/images/RS29058_M_white.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://longestdaygolf.macmillan.org.uk/images/HowTo/HowToImage1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a prosthetic leg stands on a golf course holding a club, with sand traps and trees in the background under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, rule of third, textured, blurred, bright colors, analogous colors, two tone, portrait, landscape, staged, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

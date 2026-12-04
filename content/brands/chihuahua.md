@@ -333,3 +333,88 @@ visual_term_image_urls: {}
 - Back para prensa
 - Back para eventos
 - Artículos promocionales
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.municipiochihuahua.gob.mx/Imagenes/IMM/Index/v_psicologica.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two overlapping speech bubbles with symbols like exclamation, hash, asterisk, and swirl in a minimalist blue line art style on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://www.municipiochihuahua.gob.mx/Imagenes/DPIG/UMMR/sare.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with bold white text 'SARE' on a blue gradient background, featuring geometric shapes and colored lines.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, corner shot, gradient, solid, dark, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://turismo.chihuahua.gob.mx/wp-content/uploads/2025/02/riva_palacios_-2-300x300.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white colonial church with a bell tower, shown from exterior and interior views under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, solid, textured, monotone, bright colors, analogous colors, architectural, interior, historical, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 4
+
+<img src="https://turismo.chihuahua.gob.mx/wp-content/uploads/2026/04/Mirador-de-La-Bufa-300x199.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic mountain vista at dawn with a green railing and communication towers, overlooking layered hills under a soft, cloudy sky.
+- Keywords: natural, soft, moderate, high angle photo, panorama view, rule of third, blurred, textured, gradient, pastel colors, analogous colors, bright colors, landscape, sky, amateur, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space, vanishing point
+
+#### Image 5
+
+<img src="https://www.municipiochihuahua.gob.mx/Imagenes/Convocatorias/24_2026.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for a municipal call to register instructors for entrepreneurship programs in Chihuahua, featuring blue and white design elements and logos.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, gradient, textured, solid, two tone, analogous colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://turismo.chihuahua.gob.mx/wp-content/uploads/2025/04/riva-canon-maiz-2-768x512.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, natural landscape with agave plants in the foreground and rocky hills under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, textured, gradient, solid, bright colors, complementary colors, analogous colors, landscape, botanical, sky, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 7
+
+<img src="https://www.municipiochihuahua.gob.mx/Imagenes/Convocatorias/9_2026.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful promotional poster for MiBeca Chihuahua 2026, detailing scholarship registration, eligible careers, and requirements.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://turismo.chihuahua.gob.mx/wp-content/uploads/2018/12/GUERRERO-1-176x300.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage showcasing an orange colonial building and its interior museum displays, including pottery, scientific instruments, and historical artifacts.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, textured, bright colors, analogous colors, sunset colors, architectural, interior, historical, photorealism, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 9
+
+<img src="https://turismo.chihuahua.gob.mx/wp-content/uploads/2025/02/rosales_1-300x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of architectural scenes featuring a municipal building, clock tower, and gazebo under bright sunlight.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, textured, solid, bright colors, analogous colors, pastel colors, architectural, historical, street, photorealism, text heavy, vintage, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.municipiochihuahua.gob.mx/Imagenes/Portada/Banners/nogales.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial rendering of a multi-level overpass with vehicles, cityscape, and municipal branding promoting infrastructure development.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, altered perspective, textured, blurred, bright colors, analogous colors, two tone, architectural, staged, illustration, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+

@@ -317,6 +317,91 @@ visual_term_image_urls: {}
 - Entrada del vídeo
 - Salida del vídeo
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gijon.es/sites/default/files/inline-images/Arte%20en%20el%20Barrio%20%282%29.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman plays cello on stage in front of an audience, with framed black-and-white photos on the wall behind her.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, point of view shot, solid, light, textured, grayscale, monotone, two tone, live stage, candid, interior, vintage, photorealism, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.gijon.es/sites/default/files/inline-images/Baner%20web_2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a bicycle with 'Gijón bici' text on a vibrant red and orange gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, bright colors, complementary colors, two tone, graphic design, abstract, product, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://drupal.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-05/IMG-20260521-WA0002.jpg?h=866ca598&amp;itok=iEm5I8wA" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated poster for Festival de los Vencejos de Gijón 2026 featuring a town by the water, birds in flight, and event details.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, corner shot, solid, transparent, two tone, monotone, bright colors, illustration, graphic design, architectural, text heavy, fully focused subject, multiple focal points, isolated focal point, silhouette, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.gijon.es/sites/default/files/inline-images/contratacion.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street cleaning vehicle from EMULSA operates at night on a decorated urban street with festive lights and pedestrians in the background.
+- Keywords: dark, colored, light on subject, low angle photo, corner shot, rule of third, textured, blurred, bright colors, complementary colors, two tone, street, candid, architectural, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.gijon.es/sites/default/files/inline-images/ARQUITECTURA_1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red square with white text reading 'ARQUITECTURA, INTERIORISMO Y CONSTRUCCIÓN' in bold, centered typography.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, monotone, two tone, bright colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://www.gijon.es/sites/default/files/inline-images/1400x319_v1_24-botanico_0.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior view of Jardín Botánico Atlántico at dusk, featuring stone architecture, glass panels, and surrounding trees.
+- Keywords: natural, soft, light on subject, panorama view, centered composition, rule of third, textured, solid, gradient, monotone, analogous colors, sunset colors, architectural, botanical, landscape, typography, text heavy, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://drupal.gijon.es/sites/default/files/styles/imagen_4_3/public/2023-12/Rastro%20Gij%C3%B3n.jpg?h=e51a090a&amp;itok=XLwqGNde" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bustling outdoor market with people browsing stalls under white canopies, set against a hilly backdrop under an overcast sky.
+- Keywords: natural, moderate, soft, audience perspective, rule of third, centered composition, textured, blurred, pattern, pastel colors, bright colors, analogous colors, street, candid, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.gijon.es/sites/default/files/inline-images/PUNTO%20LILA%202026.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman reads a brochure on intervention for women victims of sexist aggression, with red nail polish and a striped shirt, in a softly lit, blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, rule of third, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, portrait, still-life, text heavy, graphic design, photorealism, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.gijon.es/sites/default/files/inline-images/Foto%201%20%281%29.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman presents at a conference on fine particle magnetism, with audience in foreground and a large banner in the background.
+- Keywords: light on subject, moderate, soft, audience perspective, centered composition, point of view shot, solid, textured, blurred, bright colors, aquatic colors, complementary colors, live stage, candid, group, text heavy, graphic design, typography, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://drupal.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-05/foto_travesia_san_pedro_968x644.jpg?h=291da790&amp;itok=FEMW7BjX" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A swimmer near a red buoy in front of a rocky cliff with a concrete structure on top under an overcast sky.
+- Keywords: natural, moderate, soft, rule of third, low angle photo, horizontal composition, textured, solid, dark, aquatic colors, analogous colors, natural colors, landscape, action, amateur, photorealism, incomplete art, natural scene, wide angle shot, multiple focal points, fully focused subject, natural lighting, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

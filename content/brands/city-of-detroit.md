@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/styles/default/public/2023-03/James-Tate_2023.jpg?itok=Y0BReOjR" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit and glasses against a dark background, with soft studio lighting and a focused composition.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, complementary colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/styles/d2_square/public/portraits/2026-04/I-Brock.jpg?h=55541bb6&amp;itok=39At0yAe" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man with glasses, wearing a dark shirt and jacket against a light, solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/styles/default/public/2026-04/D7%20MAP.jpg?itok=xlQ2wqs7" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed map of City Council District 7 showing neighborhoods, boundaries, and public facilities with color-coded zones and a legend.
+- Keywords: bright, moderate, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, pastel colors, two tone, monotone, architectural, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/2026-02/Lisa-Carter.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a woman in a dark blazer over a white shirt, smiling against a soft blue gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, blurred, solid, two tone, monotone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/2026-04/Beverly-J.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a woman in formal attire against a gradient blue background, evenly lit with soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, textured, blurred, monotone, two tone, high contrast, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space
+
+#### Image 6
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/styles/d2_square/public/portraits/2026-05/Amanda-Hill_0.jpg?h=55541bb6&amp;itok=ul8SuYx3" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with braided hair wearing a maroon shirt and black apron, photographed against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, two tone, analogous colors, bright colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/2024-09/Council-Member-Santiago.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a black blazer with a patterned scarf, smiling against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/2024-04/CM-Waters.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair wearing a patterned top, photographed in a studio setting with soft lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, bright colors, autumnal colors, analogous colors, portrait, staged, beauty, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/styles/default/public/2026-02/Lisa-Carter.jpg?itok=D3GLBy6J" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a woman in a dark blazer over a white shirt, smiling against a gradient blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, blurred, solid, two tone, monotone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://detroitmi.gov/sites/detroitmi.localhost/files/styles/medium/public/video_thumbnails/OrOUFnVmaHE.jpg?itok=aAGysSNr" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman with short blonde hair speaks to the camera in an indoor setting, with people and bicycles in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, wood, monotone, two tone, dark, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

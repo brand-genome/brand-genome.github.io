@@ -195,6 +195,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ooredoo.com/uploads/big/algeria_small.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle landscape view of a historic cliffside town under a clear blue sky with distant mountains.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, bright colors, analogous colors, sunset colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, vanishing point
+
+#### Image 2
+
+<img src="https://eshop.ooredoo.qa/assets/easy-sim-banner.CvLMkXAb.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red background ad for Ooredoo's Easy SIM with a cartoon SIM card character and bold white text promoting device connectivity.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, colored, bright colors, two tone, complementary colors, product, staged, graphic design, typography, cartoon, fully focused subject, isolated focal point, close up shot, high contrast, artificial shadow, symmetric
+
+#### Image 3
+
+<img src="https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/careers/images/cultrue-1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional handshake between two individuals in a bright office setting, with colleagues observing in the background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, blurred, monotone, two tone, analogous colors, candid, group, portrait, photorealism, staged, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://cdn.shopify.com/s/files/1/0327/9585/2937/files/sm-s947_galaxys26plus_front_black_251128_s4Nbin7.jpg?v=1773483109&amp;width=450&amp;height=450" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front and back view of a dark gray Samsung smartphone with triple camera setup and abstract S-shaped screen wallpaper.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, analogous colors, sunset colors, product, still-life, staged, photorealism, graphic design, wave pattern, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/675fe1f8d3b5ca6adde979cb/69e9ff80c051f9c270b3bf5f_offers-ar.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An advertisement showcasing an orange iPhone 17 Pro Max with a recharge app interface, set against a blue gradient background with Arabic promotional text.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, dark, two tone, bright colors, complementary colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.ooredoo.qa/web/wp-content/uploads/2023/08/Home-Web-Requirements_TV-CREDITS-VIDEO-320X337PX.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying a mobile data app interface on a bright yellow circular background.
+- Keywords: bright, colored, light on subject, corner shot, centered composition, high angle photo, solid, bright colors, complementary colors, two tone, product, staged, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/data-sim/images/Global/data-sim-img.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 5G-themed suitcase and tablet displayed against a clean white background, emphasizing modern technology and connectivity.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://cdn.shopify.com/s/files/1/0327/9585/2937/files/800_800_059198FA46E194244DE8BF83B4B84709mp.png?v=1780482018&amp;width=450&amp;height=450" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front and back view of a black Huawei smartphone with circular camera module and reflective screen design.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 9
+
+<img src="https://cdn.shopify.com/s/files/1/0327/9585/2937/files/IMG-18078934_m_jpeg_1.jpg?v=1768595054&amp;width=450&amp;height=450" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black smartwatch with a mesh band displayed against a plain white background, showcasing its face and design details.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, corner shot, solid, dark, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cdn.shopify.com/s/files/1/0327/9585/2937/files/Blue_images_1_92c23fdd-fb04-41f5-a6a3-3fe5071bc269.jpg?v=1767606765&amp;width=450&amp;height=450" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light blue wireless earbud case with earbuds partially removed, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, pastel colors, monotone, two tone, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

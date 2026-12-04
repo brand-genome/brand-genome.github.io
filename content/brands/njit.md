@@ -122,6 +122,91 @@ visual_term_image_urls: {}
 - When the signature is placed against a black or dark color background, a solid white reverse version should be used.
 - A web-safe RGB signature is also available. It is to be used for on-screen applications, such as webpages, video and broadcast.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.njit.edu/sites/default/files/styles/16_9_scale_and_crop_x_large/public/20211009132132-CanonEOSR6-2.JPG?itok=pIDAbGBu" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling people posing together outdoors at a public event with a modern building and crowd in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright, bright colors, analogous colors, complementary colors, group, portrait, candid, photorealism, staged, amateur, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.njit.edu/sites/default/files/styles/16_9_scale_and_crop_x_large/public/major_images/cds-business.jpg?itok=bihuSGNP" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a suit and blue bow tie stands confidently with arms crossed in front of a modern campus building on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, rule of third, blurred, textured, bright colors, complementary colors, two tone, portrait, staged, architectural, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.njit.edu/sites/default/files/styles/square/public/major_images/business-information-systems-bs_0.jpg?itok=bhLm7wQq" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses works at a computer with code and data visualizations, viewed from behind in a dimly lit, modern office setting.
+- Keywords: dark, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, transparent, monotone, aquatic colors, analogous colors, candid, portrait, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, motion blur, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.njit.edu/sites/default/files/styles/16_9_scale_and_crop_x_large/public/transfer2.jpg?itok=V0lG1_zC" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students analyze financial data on computer screens in a trading room setting, smiling and engaged.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, corner shot, blurred, dark, textured, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.njit.edu/sites/default/files/styles/large/public/gradcerts-promo.jpg?itok=yl4HDrt5" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young adults gathered closely, looking at a laptop outdoors, engaged in collaborative activity.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, wood, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.njit.edu/sites/default/files/flipcards/graduate-promo_0.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a striped shirt holds a clipboard and pen, standing beside a control panel in a softly lit, blurred industrial setting.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, rule of third, blurred, dark, textured, pastel colors, analogous colors, two tone, portrait, candid, staged, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.njit.edu/sites/default/files/flipcards/online%20stock.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while working at a wooden desk with a laptop, books, and glasses, in a cozy, bookshelf-lined room.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.njit.edu/sites/default/files/styles/16_9_scale_and_crop_x_large/public/2026-01/about-hero-3_0.jpg?itok=WsrRRcvc" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red NJIT sign in front of a brick building with green grass and trees under a clear blue sky.
+- Keywords: bright, natural, light on subject, worm eye view, low angle photo, framed image, blurred, textured, bright colors, complementary colors, two tone, architectural, landscape, still-life, typography, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.njit.edu/sites/default/files/styles/16_9_scale_and_crop_x_large/public/major_images/biology-bs_0.jpg?itok=o5KNZneA" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female scientist in a lab coat and gloves uses a pipette in a well-lit laboratory setting.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, blurred, solid, light, monotone, bright colors, analogous colors, candid, portrait, interior, photorealism, text heavy, illustration, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.njit.edu/sites/default/files/styles/large/public/2026-01/visiting-promo.jpg?itok=9IrpuPNV" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling young women in a crowded outdoor setting, one holding a folder, with blurred background and natural lighting.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

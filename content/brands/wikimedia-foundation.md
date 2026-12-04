@@ -94,6 +94,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://wikimediafoundation.org/wp-content/uploads/2025/09/1024px-Nathillard_Headshot2.jpg?w=206&amp;h=257&amp;crop=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man takes a selfie in front of a dark wall with a circular puzzle piece art featuring symbols and text.
+- Keywords: light on subject, soft, moderate, point of view shot, centered composition, vertical composition, solid, dark, textured, monotone, two tone, selfie, portrait, amateur, typography, text heavy, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://upload.wikimedia.org/wikipedia/meta/timeline/fola5tyr8s2omq1ffjnvfmmusk642mg.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline chart showing membership duration of various individuals over years, with names and colored bars indicating activity periods.
+- Keywords: bright, moderate, light on subject, vertical composition, centered composition, rule of third, solid, pattern, transparent, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://wikimediafoundation.org/fr/wp-content/uploads/sites/23/2025/08/WMF_Communications_Dept_-_2025_67518f.jpg?w=1024" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of friends posing together by a waterfront at sunset, with a cityscape in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright, sunset colors, bright colors, analogous colors, group, portrait, amateur, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://wikimediafoundation.org/wp-content/uploads/2023/05/Emily.jpg?w=1024" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally lit portrait of a smiling woman in a black blazer and polka-dot blouse, with a blurred urban background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, light, two tone, bright colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://wikimediafoundation.org/wp-content/uploads/2024/05/MKaur-WMF_portrait_for_AffCom.jpg?w=400&amp;h=300&amp;crop=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman in a red top against a dark solid background, softly lit with a centered composition.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, dark, blurred, bright colors, analogous colors, two tone, portrait, staged, beauty, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://wikimediafoundation.org/wp-content/uploads/2024/07/1024px-Asaf_Bartov_006_-_Wikimedia_Foundation_Oct11.jpg?w=1024" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man with a beard, wearing a gray shirt, against a blurred light background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, monotone, grayscale, two tone, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, low contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://wikimediafoundation.org/wp-content/uploads/2025/12/1024px-Wikimedia_Summit_2022_Portraits_Michal_Buczynski.jpg?w=400&amp;h=300&amp;crop=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man with glasses and a beard, wearing a striped blazer over a light blue shirt, against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, two tone, high contrast, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, negative space, symmetric
+
+#### Image 8
+
+<img src="https://wikimediafoundation.org/ar/wp-content/uploads/sites/21/2025/08/Veronica_Thamaini.jpg?w=206&amp;h=257&amp;crop=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman wearing a colorful headwrap, captured in a close-up portrait with a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, bright colors, complementary colors, analogous colors, portrait, candid, selfie, photorealism, vintage, graphic design, close up shot, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://wikimediafoundation.org/ar/wp-content/uploads/sites/21/2025/08/Wikimania_2024_fountain.jpg?w=1024" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowd gathers around a circular fountain with illuminated jets, viewed from above near a modern building with red-striped facade.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, solid, bright colors, sunset colors, aquatic colors, candid, street, group, photorealism, wave pattern, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://wikimediafoundation.org/wp-content/uploads/2018/06/Stephen_LaPorte_NYC_2023.jpg?w=1024" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blazer and shirt smiles at the camera in a well-lit indoor setting with a plant and lamp in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, analogous colors, pastel colors, two tone, portrait, interior, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

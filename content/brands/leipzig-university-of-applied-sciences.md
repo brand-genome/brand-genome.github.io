@@ -143,6 +143,91 @@ visual_term_image_urls: {}
 - Der visuelle Auftritt der HTWK Leipzig ist hell und freundlich und zeichnet sich durch viel Weißraum und lebendige Farben aus.
 - Hauptgestaltungselement sind die Tapes, abgeleitet aus dem H des HTWK-Logos. Plakativ in Kontrastfarben einge­setzt, tragen sie maßgeblich zur Wiedererkennbarkeit der Hochschulmedien bei.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.htwk-leipzig.de/fileadmin/_processed_/2/7/csm_hauptcampus-HTWK-Leipzig_cfcc940dd2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a city with red-roofed buildings, wide streets, and modern structures under clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, gradient, textured, bright colors, analogous colors, two tone, architectural, landscape, cityscape, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.htwk-leipzig.de/fileadmin/_processed_/7/4/csm_wiener-bau_reichhold20121020_03_93f0339cbf.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A historic building with autumn foliage in the foreground, cars parked along the street, under natural daylight.
+- Keywords: natural, moderate, light on subject, centered composition, rule of third, audience perspective, textured, solid, bright, autumnal colors, analogous colors, bright colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.htwk-leipzig.de/fileadmin/_processed_/2/8/csm_geutebr%C3%BCck-bau_reichhold20160620_05_ab6ba4a04d.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a grand, arched interior hallway with stone stairs, golden doors, and classical architectural details.
+- Keywords: natural, bright, soft, fish eye view, panorama view, centered composition, solid, textured, light, monotone, two tone, grayscale, architectural, interior, historical, photorealism, vintage, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast
+
+#### Image 4
+
+<img src="https://fb.htwk-leipzig.de/fileadmin/portal/htwk/kooperieren/foerdern_und_stiften/Deutschlandstipendium/BABF00566.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with headphones leans against a bright yellow door with pink accents and the text 'Deine Zeit' above her.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, background as frame, bright colors, complementary colors, two tone, portrait, staged, fashion, typography, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.htwk-leipzig.de/fileadmin/_processed_/4/4/csm_2026_FT_Lageplan_1_276dc9c959.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down campus map showing buildings, streets, and public transport stops with labeled areas and routes.
+- Keywords: bright, moderate, light on subject, bird eye view, vertical composition, centered composition, solid, light, transparent, grayscale, monotone, two tone, architectural, graphic design, illustration, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.htwk-leipzig.de/fileadmin/_processed_/5/d/csm_1_calendar-1231038_1920-webandi-pixabay_2cb76a350f.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a multilingual calendar page showing March 2, with grid layout and text in various languages.
+- Keywords: soft, natural, light on subject, corner shot, high angle photo, vertical composition, solid, blurred, light, grayscale, monotone, two tone, still-life, product, staged, typography, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, low contrast
+
+#### Image 7
+
+<img src="https://www.htwk-leipzig.de/fileadmin/_processed_/a/1/csm_01_Pruefungsvorbereitung_b2dd60968e.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a blue shirt sits at a desk, engaged in conversation, with a notebook and tablet in front of him.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, textured, blurred, solid, analogous colors, bright colors, two tone, portrait, candid, staged, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.htwk-leipzig.de/fileadmin/_processed_/a/f/csm_Forum-Bau-Dummy_22d5933944.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white low-angle view of concrete highway overpasses and support columns, emphasizing geometric lines and urban structure.
+- Keywords: natural, moderate, light on subject, low angle photo, vertical composition, altered perspective, textured, solid, dark, grayscale, monotone, two tone, architectural, abstract, street, photorealism, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 9
+
+<img src="https://fas.htwk-leipzig.de/fileadmin/_processed_/f/5/csm_Slider_Open_Orla_Ausstellung_d699711963.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man examines architectural drawings on display panels in a well-lit exhibition space, with others nearby observing.
+- Keywords: bright, natural, light on subject, rule of third, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, architectural, candid, interior, text heavy, graphic design, illustration, fully focused subject, multiple focal points, mid shot, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.htwk-leipzig.de/fileadmin/_processed_/c/c/csm_P1030546_bearb_cda31d81f5.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in matching blue shirts pose together indoors, smiling for a photo in a well-lit hallway with a TV screen in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, textured, light, bright colors, two tone, analogous colors, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

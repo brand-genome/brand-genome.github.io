@@ -204,3 +204,56 @@ visual_term_image_urls: {}
 - The top row shows examples of text over video content and displays how this text is animated.
 - Rows two and three show different styles of shots and colour tone.
 - Row four shows an example of the logo reveal animation style.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dzpdbgwih7u1r.cloudfront.net/96a71326-0079-408c-81ab-b2520c6a4366/9c951946-8435-41a5-ba40-af37dbbcdb01/9c951946-86ba-49c5-af31-2425f88fb173/w2240h1260-e17965dfd906a905e6530e9fade2a5ea.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style collage celebrating Fletcher Steel's 100-year history with industrial and construction photos alongside bold text and a call-to-action.
+- Keywords: natural, moderate, light on subject, vertical composition, centered composition, framed image, solid, dark, background as frame, grayscale, monotone, two tone, historical, architectural, candid, vintage, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.fletchersteel.co.nz/site_files/16923/custom/545/images/careers1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Workers in a factory wearing high-visibility gear handle metal sheets under overhead cranes and industrial lighting.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, blurred, dark, bright colors, analogous colors, two tone, candid, action, industrial, photorealism, text heavy, graphic design, motion blur, multiple focal points, partly focused subject, long exposure, motion capture, asymmetry
+
+#### Image 3
+
+<img src="https://dzpdbgwih7u1r.cloudfront.net/96a71326-0079-408c-81ab-b2520c6a4366/9c950907-f3f8-47ee-b268-79552c0bd399/9e9d7493-e274-4865-aff8-e1c3ba3d2843/w3250h2258-Certificate_2023086J_Fletcher%20Steel%20Limited_CR_Org%20April2025.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Toitū Carbon Reduce certification document for Fletcher Steel Limited, featuring logos, text, and certification details on a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, pastel colors, two tone, aquatic colors, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.fletchersteel.co.nz/site_files/16923/custom/545/images/work-with-us.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Workers in a factory wearing high-visibility gear operate machinery with metal sheets, under overhead cranes and natural lighting.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, blurred, dark, bright colors, analogous colors, two tone, candid, action, industrial, photorealism, text heavy, incomplete art, motion blur, multiple focal points, partly focused subject, long exposure, motion capture, asymmetry
+
+#### Image 5
+
+<img src="https://www.fletchersteel.co.nz/site_files/16923/custom/545/images/careers2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Office workers at desks with computers, natural light from large windows, construction visible outside.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, rule of third, transparent, blurred, bright colors, analogous colors, complementary colors, candid, interior, amateur, photorealism, text heavy, incomplete art, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.fletchersteel.co.nz/site_files/16923/custom/545/images/careers3.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three workers in safety gear review documents in a well-lit industrial warehouse setting.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, illustration, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry
+

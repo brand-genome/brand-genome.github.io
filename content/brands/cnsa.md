@@ -201,3 +201,88 @@ visual_term_image_urls: {}
 - Espace minimal 10 mm L’espace de respiration du logo délimite une zone dans laquelle aucun élément (typographique ou graphique) ne peut apparaître, sauf lorsque le format ne le permet pas (comme sur les cartes de visite, les marque-pages ou les kakémonos, voir ci-contre). Nous préconisons de respecter cet espace de respiration, notamment dans les documents d’édition.
 - Le logotype peut être placé sur tous les types de fonds. Cependant, il est recommandé d’éviter les fonds trop foncés ainsi que les visuels qui nuisent à la lisibilité du logo. En cas de nécessité, le logo peut figurer en défonce.
 - Le logotype ne doit jamais être anamorphosé et les couleurs ne doivent jamais être utilisées autrement que dans les différents cas exposés en page 7.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cnsa.fr/sites/default/files/styles/visuel_details_publication/public/2024-02/PUB_cnsa_cog_web_access-v2.pdf-p1.png?itok=S8DwQD2k" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster with bold blue, green, and yellow shapes and text promoting the 'Autonomie' branch for 2022-2026.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, dark, bright colors, complementary colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.cnsa.fr/sites/default/files/2024-11/ACTU_reforme-SSIAD.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nurse assists an elderly woman with a blood pressure check in a cozy living room setting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, solid, blurred, bright colors, complementary colors, analogous colors, candid, interior, portrait, photorealism, staged, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.cnsa.fr/sites/default/files/styles/visuel_details_publication/public/2025-05/PUB-CNSA_ESSENTIEL_2025_WEB-accessible.pdf-p1.png?itok=tHUEF_dd" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two elderly women gardening outdoors, one watering plants, with text overlay promoting CNSA 2025 initiative.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.cnsa.fr/sites/default/files/styles/visuel_details_publication/public/2024-04/Capture-1.png?itok=9qgxeDyk" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist cover design with green and white gradient, featuring French text about services for elderly and disabled persons, dated June 2023.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, gradient, light, two tone, pastel colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.cnsa.fr/sites/default/files/styles/visuel_liste_actualite/public/2026-03/ACTU_JNMS_2026.jpg?itok=0tTYhNSm" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live stage event with panelists seated on stage, a speaker presenting, and a large screen displaying text and images behind them.
+- Keywords: light on subject, colored, moderate, audience perspective, centered composition, rule of third, wood, blurred, solid, bright colors, analogous colors, two tone, live stage, group, candid, text heavy, graphic design, typography, multiple focal points, partly focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.cnsa.fr/sites/default/files/styles/cke_media_resize_xl/public/2025-02/PUB_Rapport_VPG-GMP_2024_VF.jpg?itok=gHAKaXYi" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A color-coded map of France and its overseas territories showing VPG 2024 values with a legend and regional data.
+- Keywords: bright, natural, soft, bird eye view, centered composition, vertical composition, solid, transparent, light, pastel colors, analogous colors, two tone, abstract, graphic design, illustration, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.cnsa.fr/sites/default/files/styles/visuel_details_publication/public/2024-03/PUB_cnsa_cahier_pedagogique_web_access-2-HabitatInclusif.pdf-p1.png?itok=6ZRNGXIY" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned graphic design cover with abstract wave shapes and French text about inclusive housing, published in October 2023.
+- Keywords: moderate, soft, colored, vertical composition, centered composition, altered perspective, gradient, solid, dark, monotone, two tone, aquatic colors, abstract, graphic design, typography, wave pattern, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.cnsa.fr/sites/default/files/styles/large/public/2026-05/info-journee-solidarite-2026.jpg?itok=pt-NZzR8" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A donut chart displaying financial allocations with labeled segments in pastel colors and a white center.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, pastel colors, monotone, bright colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.cnsa.fr/sites/default/files/styles/cke_media_resize_large/public/2025-06/ACTU_Journee-soldarites-2025.png?itok=rZqjKZp6" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A donut chart showing projected 2025 revenue sources for the Autonomy branch, with CSG as the largest contributor.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, pastel colors, analogous colors, bright colors, graphic design, illustration, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.cnsa.fr/sites/default/files/2025-10/Pauline.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman split vertically, with French text overlay on the right half, set against a dark green background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, framed image, solid, dark, textured, monotone, two tone, analogous colors, portrait, staged, beauty, typography, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, asymmetry, negative space, cut-out
+

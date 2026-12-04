@@ -180,3 +180,88 @@ visual_term_image_urls: {}
 - For greatest consistency, use HEX codes for web applications and Pantone for print.
 - Branded applications should mostly use our Primary Red, Black, and Parchment colours. Our Salmon, Deep Teal and Lemon colours should be used as highlights.
 - Our colours can be used in incremental tints if more contrast is needed. Stick to tints at 80%, 60%, 40% and 20% to maintain consistency.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.squarespace-cdn.com/content/v1/5cb84b282727be7e29d95b01/830d8438-cbe8-4609-833e-f3f0b2b4efe9/Jordanova+B..jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with short gray hair against a solid blue background, wearing a black cardigan over a patterned top.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, blue, monotone, bright colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/5cb84b282727be7e29d95b01/3d231511-4126-4e11-bd4f-f1c9b5cbde35/1P3A3700.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling boy in a blue school polo shirt sits at a desk, writing with a red pencil in a classroom setting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, pattern, blurred, textured, bright colors, complementary colors, analogous colors, portrait, staged, candid, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/5cb84b282727be7e29d95b01/9c1d088c-2878-4848-bc93-0a552ff50dcd/Grift+M..jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with glasses, wearing a colorful top, against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, blue, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://www.jkcs-oakville.ca/uploaded/photos/Staff/2024-2025/STUBBERT_Kim.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a maroon top holds a yellow measuring tape against a white background with overlaid text 'Creating Kingdom Connections'.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, analogous colors, two tone, portrait, staged, product, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 5
+
+<img src="https://images.squarespace-cdn.com/content/v1/5cb84b282727be7e29d95b01/296bedec-f450-4752-8050-2a8c3b0eb596/Latchman+S..jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly black hair in a patterned top, photographed against a solid blue background in a studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, blue, bright colors, analogous colors, two tone, portrait, staged, beauty, photorealism, graphic design, wave pattern, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 6
+
+<img src="https://images.squarespace-cdn.com/content/v1/5cb84b282727be7e29d95b01/5d5bea19-511f-44e4-8afe-8517a27b6a35/GRACE-WEB.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate holds '2021' balloons in a field with corn, under a bright blue sky.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, portrait, staged, amateur, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://parents.johnknoxbc.org/wp-content/uploads/2024/08/Technology-Laptop-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of a collaborative workspace with laptops, snacks, and office supplies on a wooden table.
+- Keywords: bright, natural, soft, bird eye view, high angle photo, centered composition, wood, textured, solid, bright colors, analogous colors, two tone, candid, still-life, interior, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://images.squarespace-cdn.com/content/v1/5cb84b282727be7e29d95b01/1733857498650-0K20B2WBUR3YUYCDPYNU/465927216_1099044285561429_7085792793510855897_n.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children in a forest using clipboards and pencils, engaged in outdoor learning or nature study.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, wood, blurred, autumnal colors, pastel colors, bright colors, candid, group, amateur, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, shallow depth of field, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://images.squarespace-cdn.com/content/v1/5cb84b282727be7e29d95b01/751b820a-8e89-4c9e-9a52-6fb9d4cbb3ea/Sybersma+J..jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with curly hair, wearing a green cardigan and red scarf, against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, blue, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 10
+
+<img src="https://images.squarespace-cdn.com/content/v1/5cb84b282727be7e29d95b01/bac5b4d9-fa41-4818-9a5a-4da9b19e9a48/Woudstra+A..jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with short blonde hair, wearing a red top and black cardigan, against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, blue, bright colors, complementary colors, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+

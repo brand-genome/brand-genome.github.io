@@ -222,3 +222,88 @@ visual_term_image_urls: {}
 - AFMB ARCHITECTURE ET FONCTION DES MACROMOLECULES BIOLOGIQUES Email afmb secretariat@univ amu fr AFMB -UMR7257 CNRS -Aix-Marseille Universite -Case 932 Tel +33 (0)4 91 82 55 66 163 Avenue de Luminy 13288 Marseille Cedex 09 FRANCE -( Aix>1<Marse1lle universite Socialement engagee 21 cm
 - 29,7 cm
 - Marseille, June 2nd 2021.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://backend-carriere.univ-amu.fr/uploads/xs_webp_AMU_VALEURS_2024_AFFICHE_SITE_4_d50057f713.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged portrait of a smiling woman reading a book in a modern, light-colored interior with text overlays promoting academic excellence.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, monotone, two tone, portrait, staged, interior, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://pliniuscursus.univ-amu.fr/wp-content/uploads/2024/11/image-16.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a man in a collared shirt, framed in a circular border with a light background.
+- Keywords: studio, soft, light on subject, centered composition, framed image, vertical composition, solid, light, background as frame, grayscale, monotone, two tone, portrait, staged, professional, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.univ-amu.fr/system/files/styles/image_header_profilee_xl/private/2024-01/DIGNES--AMPHI--0136%202%282%29.png?itok=bDWG9bZ3" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students focused on laptops in a classroom setting, captured with a blue monochrome filter and shallow depth of field.
+- Keywords: bright, colored, light on subject, audience perspective, rule of third, centered composition, blurred, solid, light, monotone, grayscale, candid, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, low saturation, asymmetry
+
+#### Image 4
+
+<img src="https://backend-carriere.univ-amu.fr/uploads/md_webp_P1045665_Florence_0bc21efd09.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue and white striped shirt with a headband, holding a brown bag, standing outdoors in front of a blurred building.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, solid, bright colors, complementary colors, two tone, portrait, candid, fashion, photorealism, wave pattern, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.univ-amu.fr/system/files/styles/1_1_carre_large/private/media-image/IMG-20251211-WA0002.webp?h=7b2aa19b&amp;itok=puGy8YZR" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A presentation at a UNESCO meeting featuring a speaker at a podium with a large screen displaying a research program on foundational learning in France.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, vertical composition, solid, wood, bright colors, analogous colors, complementary colors, live stage, candid, group, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://pliniuscursus.univ-amu.fr/wp-content/uploads/2024/12/image-300x199.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientific illustration of the Tor system in bacteria, showing gene regulation, protein interactions, and experimental methods.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, light, bright colors, complementary colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://pliniuscursus.univ-amu.fr/wp-content/uploads/2023/01/proteomic-analysis-by-mass-spectrometry-lc-msms.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a precision industrial machine with warning labels and transparent enclosure, set against a light background.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, technical, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://backend-carriere.univ-amu.fr/uploads/md_webp_DSC_01596_Elea_Ropiot_13f800df8a.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women studying together in a sunlit classroom, illuminated by natural light, with a dark background and wooden desks.
+- Keywords: natural, light on subject, hard, vertical composition, rule of third, audience perspective, dark, solid, textured, monotone, analogous colors, two tone, candid, portrait, interior, photorealism, vintage, incomplete art, fully focused subject, isolated focal point, mid shot, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.univ-amu.fr/system/files/styles/image_header_profilee_sides/private/2024-01/AIX--IAE-9796%284%29.png?itok=0KHkMIdG" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in a candid moment, one with curly hair and glasses, engaged in conversation, under a blue-toned filter.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, gradient, light, monotone, colored, aquatic colors, candid, portrait, group, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, low saturation, asymmetry
+
+#### Image 10
+
+<img src="https://www.univ-amu.fr/system/files/styles/3_4_large_x1/private/media-image/DSC00281_Elea_Ropiot.webp?itok=Y0uGWVw0" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people examining scientific equipment by a rocky riverbank under bright sunlight.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, low angle photo, textured, blurred, bright colors, aquatic colors, analogous colors, candid, landscape, amateur, photorealism, incomplete art, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+

@@ -70,6 +70,91 @@ visual_term_image_urls: {}
 - [https://www.pennwest.edu/campuses/clarion/index.php](https://www.pennwest.edu/campuses/clarion/index.php)
 - [http://www.clarion.edu](http://www.clarion.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://online.pennwest.edu/_resources/images/programs/art-therapy-header.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students smiling while drawing in an art class, with sketches visible in the background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, textured, blurred, solid, bright colors, complementary colors, analogous colors, candid, group, amateur, incomplete art, illustration, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://adm-pennwest-edu.cdn.technolutions.net/www/images/Header/header-cal-visit-2025.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a historic brick campus with green trees and hills, overlaid with bold red 'CALIFORNIA' text.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, solid, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://online.pennwest.edu/_resources/images/home/category-communications.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling blonde woman in a black top and striped skirt leans against a glass wall in a bright, modern office setting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, transparent, light, two tone, complementary colors, bright colors, portrait, staged, fashion, photorealism, isolated focal point, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://adm-pennwest-edu.cdn.technolutions.net/www/images/Header/header-boro-visit-2025.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Edinboro campus in autumn, showcasing buildings, trees with fall colors, a pond, and surrounding fields under bright natural light.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, autumnal colors, bright colors, complementary colors, landscape, architectural, botanical, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://online.pennwest.edu/_resources/images/programs/arabic-language-cultures-header.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand writes 'العربية' in white chalk on a blackboard, with books and an apple in the foreground.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, high angle photo, textured, dark, solid, monotone, two tone, bright colors, still-life, staged, product, typography, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://online.pennwest.edu/_resources/images/programs/art-education-header.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teacher guides children in a pottery class, painting clay pots with focus and care in a bright, natural-lit studio.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, transparent, light, pastel colors, analogous colors, bright colors, candid, group, interior, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high saturation, negative space
+
+#### Image 7
+
+<img src="https://cdn.uconnectlabs.com/wp-content/uploads/sites/170/2024/06/First-Page-With-11-Questions-Image-232x300.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, text-heavy career guide infographic with four sections: Explore, Prepare, Experience, Connect.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, gradient, bright colors, complementary colors, analogous colors, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://acalog-clients.s3.amazonaws.com/production/pennwest/img/gateway/mechatronics-classroom2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in a lab setting work with a robotic arm, one holding a tablet, focused on the task.
+- Keywords: bright, light on subject, soft, low angle photo, rule of third, centered composition, blurred, solid, light, monotone, analogous colors, bright colors, staged, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://online.pennwest.edu/_resources/images/programs/library-science-header.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles at the camera while sitting at a desk with a laptop in a library surrounded by bookshelves.
+- Keywords: natural, soft, light on subject, framed image, centered composition, audience perspective, background as frame, textured, blurred, pastel colors, analogous colors, bright colors, portrait, staged, interior, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://online.pennwest.edu/_resources/images/programs/advanced-study-education-header.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits at a desk in a classroom with a world map in the background, smiling softly at the camera.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, pattern, analogous colors, aquatic colors, bright colors, portrait, staged, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -99,6 +99,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.db.com/contentAsset/image/7c61c7f7-04d9-4810-9954-3e14b08ea5c5/fileAsset/filter/Resize,Jpeg/resize_w/1280/c12c6f0c-9276-44c2-9814-1c39caebc8b4l.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a man with glasses, wearing a suit, against a neutral gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.db-finanzberatung.de/dam/dbfinanzberatung/img/RD_Lucienne_Mueller_2021.jpg.transform/db_eccs_common_imageMobile/image.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a black blazer, smiling softly against a blurred light background.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.deutsche-bank.es/dam/spain/es/pbc/docs/PCC-home-pymes.jpg.transform/ipb_eccs_common_imageTablet/image.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of hands flipping through colorful fabric samples on a wooden table, with a blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, close up shot, centered composition, blurred, light, solid, bright colors, analogous colors, pastel colors, still-life, product, candid, photorealism, incomplete art, textured, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://careers.db.com/contentAsset/image/52a8f133-5e30-4430-8d4c-66cff9ba3dfb/fileAsset/filter/Resize,Jpeg/resize_w/1280/f8caa994-d64e-4518-bbf5-0db1c6d1df88l.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouette of a person gazing upward against a vibrant, blurred cityscape at night with colorful bokeh lights.
+- Keywords: dark, colored, light on subject, rule of third, vertical composition, centered composition, blurred, gradient, monotone, aquatic colors, complementary colors, portrait, candid, street, photorealism, silhouette, incomplete art, bokeh effect, shallow depth of field, isolated focal point, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.db.com/contentAsset/image/473cca32-d0ef-4819-8268-d3003ecc82e3/fileAsset/filter/Resize,Jpeg/resize_w/1280/52e778e7-ff40-474d-911e-d35d5f9da7dal.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman wearing glasses and a blue cardigan sits by a window, focused on her smartphone, with a purple graphic overlay on the left.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, pattern, textured, solid, analogous colors, pastel colors, two tone, portrait, candid, interior, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://careers.db.com/contentAsset/image/31a0eabd-23e3-4676-83c2-4ec1f8cad0ac/fileAsset/filter/Resize,Jpeg/resize_w/1280/b730b068-7e6e-41f3-8f03-951e5f0e6e24l.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional woman shakes hands with a colleague in a bright office meeting, with others observing in the background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, transparent, bright, pastel colors, bright colors, analogous colors, staged, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://careers.db.com/contentAsset/image/81489199-9664-4f8a-8625-38abb5afa5f3/fileAsset/filter/Resize,Jpeg/resize_w/1280/2ba31cd8-793b-43b1-810b-5fc4a26e251bl.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a computer screen displaying 'Technology, Data & Innovation' by Deutsche Bank, surrounded by tech items on a blue gradient background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, altered perspective, gradient, solid, light, monotone, analogous colors, aquatic colors, still-life, staged, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://flow.db.com/files/images/2026/case-study/guineas-wealth-creation-manifesto/Karte-Guinea-1920px.jpg?language_id=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A political map of Guinea showing cities, rivers, borders, and neighboring countries with clear labels and geographical features.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, light, transparent, pastel colors, two tone, analogous colors, illustration, graphic design, historical, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.db.com/contentAsset/image/b92577cc-2bf1-48cf-9f13-a421932c5948/fileAsset/filter/Resize,Jpeg/resize_w/640/81e09b03-9f88-488e-bbea-2b59f367fb8d.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man in a suit and glasses against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, two tone, pastel colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://careers.db.com/contentAsset/image/6f76c8ee-deb5-4de6-abd3-b4eab9289f87/fileAsset/filter/Resize,Jpeg/resize_w/1280/5762e010-fd35-40df-896a-611013b19497l.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a woman with blonde hair, glasses, and a black top, against a two-toned white and dark blue background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, light, two tone, monotone, neutral colors, portrait, selfie, candid, photorealism, incomplete art, live stage, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -198,3 +198,88 @@ visual_term_image_urls: {}
 - Don’t place the white version on a light background
 - Don’t place the black version on a dark background
 - Don’t reverse or outline the logo
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/12/Meet-the-Arts-Council-Dublin-February-2024-Large-1-e1734104449394-768x1009.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chalkboard sign on a wooden table under purple lighting, directing to an Arts Council meet and greet event.
+- Keywords: colored, dark, light on subject, low angle photo, rule of third, corner shot, blurred, textured, monotone, analogous colors, still-life, candid, interior, text heavy, typography, graphic design, shallow depth of field, isolated focal point, bokeh effect, high saturation, asymmetry, low contrast
+
+#### Image 2
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/10/wexfordfestivalopera-Maria-de-Rudenz.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dramatic live stage performance with performers in dark, period costumes surrounding a central couple, holding red hearts.
+- Keywords: dark, soft, light on subject, centered composition, low angle photo, audience perspective, solid, blurred, monotone, two tone, live stage, group, staged, photorealism, vintage, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://artscouncil.ie/wp-content/uploads/2025/03/Pavee-point-arts-council202501280068-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks into a microphone at an event, surrounded by attendees in a dimly lit indoor setting with blurred background.
+- Keywords: moderate, light on subject, soft, point of view shot, audience perspective, rule of third, blurred, textured, dark, monotone, two tone, candid, group, live stage, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/12/Project-Arts-Centre-Open-Day_PhotoBySteMurray-1024x683.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people dancing energetically in front of a colorful storefront with visible text and vibrant signage.
+- Keywords: natural, moderate, light on subject, audience perspective, point of view shot, altered perspective, blurred, bright, transparent, bright colors, complementary colors, analogous colors, street, action, candid, text heavy, graphic design, typography, shallow depth of field, partly focused subject, multiple focal points, motion capture, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/12/Arts-Council-Dance-Policy-RHA-2022-Large-1024x683.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two dancers in motion pose in an art gallery, surrounded by colorful abstract paintings on white walls.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, audience perspective, solid, light, bright colors, complementary colors, analogous colors, staged, action, interior, photorealism, graphic design, incomplete art, fully focused subject, mid shot, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://artscouncil.ie/wp-content/uploads/2026/04/Dorothy-Cross-Saoi-Ceremony-February-2026-5-768x512.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white blazer sits thoughtfully by a bright window, hand on her neck, in a minimalist indoor setting.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, solid, transparent, monotone, two tone, bright colors, portrait, candid, interior, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/07/Aine-Phillips_440x280-300x191.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in red clothing lies face-down on an orange corduroy sofa covered in yellow substance, surrounded by scattered containers on a gray floor.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, light, textured, bright colors, complementary colors, analogous colors, staged, still-life, abstract, photorealism, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://artscouncil.ie/wp-content/uploads/2025/01/10-Minute-Dance-Parties-2-Photo-Jed-Niezgoda-Large-768x513.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white robe sings into a microphone under vibrant red and purple stage lights, with laser beams cutting through the air.
+- Keywords: colored, light on subject, light glare, low angle photo, centered composition, vertical composition, gradient, textured, bright, bright colors, complementary colors, sunset colors, live stage, action, candid, photorealism, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, motion capture
+
+#### Image 9
+
+<img src="https://artscouncil.ie/wp-content/uploads/2025/06/Local-Authority-Officers-Meet-Up-1-185x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing on a staircase in a well-lit indoor setting, arranged in rows with smiles, captured from a high angle.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, vertical composition, solid, light, bright colors, pastel colors, analogous colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://artscouncil.ie/wp-content/uploads/2024/12/Willie-Doherty-Dreaming-Derry.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of industrial buildings with a cityscape in the distance, overlaid with bold white text reading 'CLEAR HORIZONS DREAMING'.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, textured, gradient, blurred, monotone, autumnal colors, low saturation, landscape, architectural, street, typography, text heavy, vintage, wide angle shot, multiple focal points, partly focused subject, vignette, negative space
+

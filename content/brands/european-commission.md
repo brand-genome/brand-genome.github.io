@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2024-11/Card.jpg?itok=QRwz2beJ" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Factory workers in orange and purple uniforms operate machinery on a production line, with one smiling at the camera.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, audience perspective, blurred, textured, bright colors, analogous colors, two tone, candid, portrait, action, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/media_avportal_thumbnails/D1YmTmEuuhMb72olBis__MJaY5CQeziNv7NdDGQhKk8.jpg?itok=zfBNoAHo" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant still-life arrangement of fresh fruits, vegetables, herbs, and nuts on a white surface with a blurred green background.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, rule of third, blurred, solid, green, bright colors, complementary colors, analogous colors, still-life, product, botanical, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_small_no_crop/public/2026-04/Card_Speech_PT.jpg?itok=NEIEaXTR" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse people in a public setting with a blue EU-themed graphic overlay promoting free expression and protection of values.
+- Keywords: natural, bright, light on subject, centered composition, framed image, audience perspective, blurred, textured, background as frame, bright colors, pastel colors, analogous colors, group, candid, street, graphic design, typography, text heavy, shallow depth of field, partly focused subject, multiple focal points, high contrast, cut-out, asymmetry
+
+#### Image 4
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_ratio_3_2_medium/public/2024-11/Michael-McGrath_0.jpg?h=d1cb525d&amp;itok=Eb4exz5B" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit standing in front of a European Union flag, with studio lighting and a clean background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, blurred, light, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, cut-out, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 5
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_extra_extra_large_4_1_banner/public/2024-11/SH_banner%201.jpg.webp?h=75f04459&amp;itok=G7Kyl3ET" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of modern glass buildings with blue graphic overlay, showcasing urban architecture and design elements.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, solid, gradient, textured, two tone, analogous colors, bright colors, architectural, landscape, street, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space, vanishing point
+
+#### Image 6
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_small_no_crop/public/2026-04/Card_Speech_PL.jpg?itok=S66YIBgK" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a public setting with a blue EU-themed graphic overlay promoting freedom of speech.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, framed image, blurred, textured, background as frame, bright colors, pastel colors, analogous colors, group, candid, street, text heavy, graphic design, typography, shallow depth of field, partly focused subject, multiple focal points, high contrast, cut-out, asymmetry
+
+#### Image 7
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_ratio_3_2_medium/public/2024-11/Card_3x2.jpg?h=252f27fa&amp;itok=1Iaj8N-8" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal group photo of professionals in suits, posed in front of a modern interior with a European Union flag and staircase.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, wood, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, neutral density filter
+
+#### Image 8
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2026-06/P-064266_00-24_01-ORIGINAL-463359.jpg?itok=W3TBciHM" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of firefighters stands in front of a line of red fire trucks under a clear blue sky with the sea in the background.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, panorama view, gradient, textured, bright colors, complementary colors, analogous colors, group, staged, landscape, photorealism, symmetric, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 9
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2026-04/Previous-EU-actions%201.jpg?itok=DjbRqQP4" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and child embrace in a golden field, gazing at a wind turbine under a clear sky.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, gradient, textured, autumnal colors, analogous colors, candid, portrait, landscape, photorealism, incomplete art, vintage, shallow depth of field, bokeh effect, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://commission.europa.eu/sites/default/files/styles/oe_theme_full_width_banner_4_1_2x/public/2025-04/Priorities_banner-4x1.jpg.webp?h=a6f0d49e&amp;itok=zNFYeatS" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow sweater gazes upward on a rooftop, with colorful apartment buildings and a bright sky in the background.
+- Keywords: natural, bright, light on subject, corner shot, rule of third, panorama view, blurred, textured, bright colors, autumnal colors, complementary colors, portrait, candid, landscape, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

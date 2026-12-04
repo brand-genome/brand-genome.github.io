@@ -394,6 +394,91 @@ visual_term_image_urls: {}
 
 - A standard data protection statement has been prepared for use on all printed items which collect personal information, such as names and addresses. The statement and a corresponding padlock symbol are available on the Intranet under ‘Data Protection’. This is a legal requirement and must be followed.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/regions/wales/places/ty-mawr-wybrnant/library/summer/lithrig-slate-path-at-ty-mawr-wybrnant-conwy-wales-1858546.jpg?auto=webp&amp;width=1440&amp;crop=16:7&amp;dpr=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A moss-covered stone path winds through a lush green forest with ferns and trees, creating a serene natural scene.
+- Keywords: natural, soft, moderate, panorama view, centered composition, framed image, textured, blurred, wood, analogous colors, autumnal colors, bright colors, landscape, botanical, amateur, photorealism, incomplete art, wide angle shot, multiple focal points, partly focused subject, vanishing point, asymmetry, low contrast
+
+#### Image 2
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/regions/lake-district/places/allan-bank-and-grasmere/library/summer/family-picnic-lawn-views-allan-bank-grasmere-cumbria-1820752.jpg?auto=webp&amp;width=1440&amp;crop=16:7&amp;dpr=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family enjoys a sunny day on a grassy hillside with deck chairs, overlooking a scenic lake and rolling green hills.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, blurred, bright colors, analogous colors, pastel colors, landscape, candid, group, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/regions/devon/places/killerton/library/ancient-trees-at-killerton-devon-155273.jpg?auto=webp&amp;width=1440&amp;crop=16:7&amp;dpr=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a large, gnarled tree in a lush green garden with a bright sky and distant trees in the background.
+- Keywords: natural, bright, light on subject, low angle photo, panorama view, rule of third, textured, blurred, bright colors, analogous colors, landscape, botanical, amateur, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/library/commercial/retail/products/ss26-retail-images/retail-ss26-throws-blankets.jpg?auto=webp&amp;width=720&amp;crop=1:1&amp;dpr=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stack of colorful knitted textiles rests on a wooden chair by a bright window with a blurred green garden view.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, wood, bright, analogous colors, pastel colors, aquatic colors, still-life, interior, product, photorealism, staged, textured, fully focused subject, shallow depth of field, isolated focal point, asymmetry, high saturation
+
+#### Image 5
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/regions/oxfordshire-buckinghamshire-berkshire/places/greys-court/library/summer/garden-exhibition-oxford-sculptors-group-greys-court-oxfordshire-1676767.jpg?auto=webp&amp;width=628&amp;dpr=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bronze statue of a seated woman in a garden, surrounded by pink flowers and greenery, under natural daylight.
+- Keywords: natural, soft, light on subject, centered composition, eye level, audience perspective, textured, blurred, bright, bright colors, analogous colors, pastel colors, botanical, still-life, landscape, photorealism, incomplete art, vintage, fully focused subject, shallow depth of field, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/library/support-us/runners-great-north-run-tyne-bridge-newcastle-2-bloomreach-image.jpg?auto=webp&amp;width=671&amp;crop=16:9&amp;dpr=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large crowd of runners participates in the Great North Run on a bridge under a blue banner, captured from a high angle.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, framed image, textured, background as frame, solid, bright colors, complementary colors, analogous colors, action, group, street, photorealism, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 7
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/regions/sussex/places/saddlescombe-farm-and-newtimber-hill/library/summer/child-meadow-butterfly-walk-saddlescombe-west-sussex-1340792.jpg?auto=webp&amp;width=1440&amp;crop=16:7&amp;dpr=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child in a blue hat sits in a grassy meadow, surrounded by wildflowers, viewed from behind in a soft, natural light.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, low angle photo, blurred, textured, bright, pastel colors, analogous colors, bright colors, candid, landscape, botanical, photorealism, amateur, incomplete art, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, low contrast
+
+#### Image 8
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/library/our-cause/plant-survey-pentire-cornwall-1334383.jpg?auto=webp&amp;width=658&amp;crop=16:9&amp;dpr=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two researchers examine tall grass in a field under a bright sky, one taking notes while the other inspects plants closely.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, rule of third, textured, blurred, bright colors, analogous colors, candid, botanical, landscape, photorealism, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/regions/cheshire-greater-manchester/places/dunham-massey/library/autumn/youth-ranger-day-dunham-massey-cheshire-1811558.jpg?auto=webp&amp;width=658&amp;crop=16:9&amp;dpr=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people outdoors in a wooded area, engaging in a tree-planting activity with one person demonstrating to others.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, analogous colors, autumnal colors, candid, group, botanical, photorealism, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://nt.global.ssl.fastly.net/binaries/content/gallery/website/national/regions/dorset/places/studland-bay/library/changing-places-room---website.jpg?auto=webp&amp;width=1440&amp;crop=16:7&amp;dpr=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright outdoor scene showing a modern changing places facility and rustic wooden buildings under a clear blue sky.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, horizontal composition, textured, wood, bright colors, autumnal colors, complementary colors, architectural, landscape, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

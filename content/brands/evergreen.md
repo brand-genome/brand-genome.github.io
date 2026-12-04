@@ -235,3 +235,88 @@ visual_term_image_urls: {}
 - Get close and focus on the subject
 - Show interaction with nature
 - Show unique on-campus events
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://myevergreen.com/cdn/shop/files/Large_f94731d3-65af-4f3d-b321-45adcec57036.jpg?v=1772549868&amp;width=320" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two white mugs with sun and 'You Are My Sunshine' design displayed in a yellow box against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, framed image, vertical composition, solid, transparent, light, bright colors, analogous colors, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://myevergreen.com/cdn/shop/files/Large_d74a4812-4507-41db-9b97-ac81cfa32776.jpg?v=1772549938&amp;width=320" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rectangular doormat with a brown textured surface, featuring a black monogram 'P' in a decorative frame and a geometric pattern background.
+- Keywords: bright, natural, light on subject, centered composition, bird eye view, vertical composition, pattern, textured, solid, monotone, two tone, autumnal colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://myevergreen.com/cdn/shop/files/Large_cbedf05d-31ab-4feb-881c-e92b46973cdf.jpg?v=1775040558&amp;width=900" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product illustration of a 22" x 10" floral bike mat insert with UV protection, durable backing, and interchangeable designs.
+- Keywords: bright, natural, soft, centered composition, vertical composition, rule of third, solid, textured, light, pastel colors, analogous colors, bright colors, product, still-life, botanical, illustration, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://s3.amazonaws.com/emuncloud-staticassets/productImages/evg004/small/SXXNGMSGF425_4.jpg?1.0.81.25165-9e1249663c+evergreen-20250912+evergreen+umbraco+prod+cms+hawksearch=no-cache&amp;m=undefined&amp;=im2026-03-24T05:42:12.8970000Z" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A patriotic garden flag featuring a bald eagle with 'God Bless America' text over a stars and stripes background.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, pattern, textured, background as frame, bright colors, complementary colors, two tone, still-life, product, graphic design, typography, vintage, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://myevergreen.com/cdn/shop/files/Large_03cc755e-e9f9-4cb1-aafd-121c634b6388.jpg?v=1772556610&amp;width=900" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A festive autumn-themed illustration featuring a turkey, sunflowers, pumpkins, and the word 'welcome' on a patterned green background.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, audience perspective, pattern, textured, solid, autumnal colors, bright colors, analogous colors, still-life, product, botanical, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://s3.amazonaws.com/emuncloud-staticassets/productImages/evg004/large/DDBZTBBDD225.jpg?1.0.81.25165-9e1249663c+evergreen-20250912+evergreen+umbraco+prod+cms+hawksearch=no-cache&amp;m=undefined&amp;=im2026-04-28T05:06:34.6900000Z" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful fabric apron designed as a red truck filled with watermelon slices, decorated with patriotic bunting and a USA license plate.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, cut-out
+
+#### Image 7
+
+<img src="https://s3.amazonaws.com/emuncloud-staticassets/productImages/evg004/small/GINZWEGSG.jpg?1.0.81.25165-9e1249663c+evergreen-20250912+evergreen+umbraco+prod+cms+hawksearch=no-cache&amp;m=undefined&amp;=im2026-03-20T06:16:38.7600000Z" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A patriotic yard sign celebrating 250 years of the United States, displayed in a garden with flowers and a wooden fence.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, textured, wood, solid, bright colors, complementary colors, analogous colors, still-life, product, botanical, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.evergreenaction.com/wp-content/uploads/2026/02/michigan-lobbying-day-of-action-1-500x281.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four individuals pose together in front of a large American flag and blue banners promoting President Joe Biden's 'Accelerating America' initiative.
+- Keywords: light on subject, bright, soft, centered composition, audience perspective, vertical composition, textured, wood, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://myevergreen.com/cdn/shop/collections/everlasting-impressions-plp.webp?v=1767735945&amp;width=410" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green garden flag with yellow birds and flowers, displaying 'WELCOME', set against a white wooden wall and purple flowers.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, wood, solid, bright colors, complementary colors, analogous colors, still-life, botanical, product, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://myevergreen.com/cdn/shop/files/Large_49b32e37-8423-4e76-b8d2-6c0e0f3bcfec.jpg?v=1772549821&amp;width=320" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright turquoise sign with 'Welcome Y'all' in black script, decorated with colorful flowers in a mason jar and floral accents.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, light, bright colors, analogous colors, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+

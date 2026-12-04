@@ -237,6 +237,91 @@ visual_term_image_urls: {}
 - The font Zombie Checklist Alpha must not be used for commercial purposes outside of Fashion Revolution, or the font owner may pursue legal action.
 - We appreciate your respectful use of this branding for personal use, digital media, placards and other creative means of promoting the spirit of the movement, and thanks again for being part of Fashion Revolution!
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://greece.fashionrevolution.org/wp-content/uploads/sites/25/2022/11/Dimitris-Georgakopoulos-240x240.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man in a blue checkered shirt against a blurred brick wall background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, textured, blurred, pattern, two tone, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, graphic design, close up shot, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.fashionrevolution.org/wp-content/uploads/2018/04/screenshot_5359-250x141.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy interviews a woman on the street, holding a phone, with a store window in the background.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, centered composition, blurred, transparent, textured, monotone, two tone, dark, street, candid, amateur, text heavy, photorealism, incomplete art, mid shot, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://greece.fashionrevolution.org/wp-content/uploads/sites/25/2023/01/Maria-Stefanouli-edited-scaled.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with dark hair and red lipstick, wearing a black floral-embroidered jacket over a white shirt, standing against a solid teal background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, solid, dark, textured, two tone, analogous colors, portrait, fashion, staged, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.fashionrevolution.org/wp-content/uploads/2025/11/nik-vbFC9BCo95M-unsplash-250x167.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a colorful eco-protest sign reading 'Less is More. It's Eco-Logical!' during a sunny outdoor demonstration.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, point of view shot, blurred, textured, bright colors, complementary colors, analogous colors, street, candid, group, text heavy, typography, graphic design, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.fashionrevolution.org/wp-content/uploads/2016/04/IMG_6885-2-250x152.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women stand under a thatched roof, holding signs that say 'I made your clothes,' showcasing their craftsmanship.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, wood, pattern, bright colors, analogous colors, complementary colors, group, candid, amateur, text heavy, photorealism, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://greece.fashionrevolution.org/wp-content/uploads/sites/25/2023/01/Fashrev_2017_impact_standard102-320x240.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue background with a black water drop outline containing text about water usage in t-shirt production.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, two tone, bright colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.fashionrevolution.org/wp-content/uploads/2020/04/fashion-revolution-berlin-2018-250x224.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people holding 'Fashion Revolution' signs at a protest, smiling under bright daylight with a modern building in the background.
+- Keywords: natural, bright, light on subject, low angle photo, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, autumnal colors, street, group, candid, text heavy, typography, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.fashionrevolution.org/wp-content/uploads/2018/04/2_true-cost-250x130.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with curly hair speaks in a studio setting with overlaid Japanese and English text identifying him as director Andrew Morgan.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, monotone, two tone, high contrast, portrait, staged, live stage, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://denmark.fashionrevolution.org/wp-content/uploads/sites/5/2025/12/About-1-300x61.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gradient blue and teal background with white 'ABOUT' text centered, featuring subtle dotted patterns and a clean, modern design.
+- Keywords: moderate, soft, colored, centered composition, panorama view, vertical composition, gradient, solid, textured, analogous colors, aquatic colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://greece.fashionrevolution.org/wp-content/uploads/sites/25/2022/11/banner-nsl-2-768x390.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant promotional graphic for Fashion Revolution Summer School with text, colorful patterns, and a coastal landscape photo.
+- Keywords: bright, natural, light on subject, corner shot, centered composition, vertical composition, solid, pattern, bright colors, analogous colors, two tone, landscape, graphic design, staged, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

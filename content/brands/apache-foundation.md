@@ -182,6 +182,91 @@ visual_term_image_urls: {}
 - DON'T place other logos, text, or visual elements within the specified "clear space" around the logomark.
 - ✓ DO place other elements far enough from the logomark that they don't enter the necessary "clear space" around the mark.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://seata.apache.org/img/index/TB1EBu.JgHqK1RjSZJnXXbNLpXa-914-1156.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist light blue curved shape on a white background, resembling a partial cylinder or abstract form.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, pastel colors, abstract, still-life, product, graphic design, incomplete art, typography, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, low contrast
+
+#### Image 2
+
+<img src="https://www.apache.org/foundation/images/pineapple_fund.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow background features a centered pineapple illustration with green text 'Pineapple Fund' below it.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, bright colors, analogous colors, two tone, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 3
+
+<img src="https://iggy.apache.org/img/apache-iggy-color-darkbg0.5x.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon dog with a happy expression, tongue out, holding a small object, set against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, audience perspective, solid, transparent, light, grayscale, two tone, bright colors, illustration, cartoon, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, cut-out, negative space
+
+#### Image 4
+
+<img src="https://www.apache.org/images/parallax-4.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white candid shot of two people conversing at a table in front of a textured brick wall.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, textured, pattern, dark, grayscale, monotone, two tone, candid, portrait, street, photorealism, vintage, incomplete art, mid shot, partly focused subject, multiple focal points, high contrast, asymmetry, low saturation
+
+#### Image 5
+
+<img src="https://samza.apache.org/img/latest/learn/documentation/api/samza-arch4.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating Samza's architecture with inputs, deployment options, and outputs for streaming data processing.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, still-life, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://sdap.apache.org/images/CDMS.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic illustrating data sources for oceanographic research, including satellite, field, ship, and surface marine data.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://incubator.apache.org/images/graduation-timeline.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured calendar-style graphic illustrating steps to plan a graduation, with text boxes and color-coded tasks.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, bright colors, two tone, analogous colors, graphic design, still-life, abstract, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://mynewt.apache.org/img/secure_img.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A code snippet displaying image header flags and definitions in a clean, monochrome text format.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="http://seata.apache.org/img/index/TB1evnpJhnaK1RjSZFBXXcW7VXa-702-312.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract composition of light blue gradient shapes on a white background, arranged asymmetrically with negative space.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, pastel colors, monotone, aquatic colors, abstract, still-life, product, graphic design, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high saturation
+
+#### Image 10
+
+<img src="https://www.apache.org/images/welcome-bg/image-10.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two attendees at the Community Code conference smile while holding cupcakes, standing in front of a branded backdrop.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, portrait, group, candid, photorealism, text heavy, typography, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

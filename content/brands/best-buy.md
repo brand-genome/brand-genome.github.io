@@ -170,6 +170,91 @@ visual_term_image_urls: {}
 - The line art rule that defines the logo's outer edge prints at all times regardless of background color or image. The background color or image appears inside the hole within the tag.
 - Existing versions of the logo with a drop shadow should be replaced in all applications going forward. Never use a drop shadow within or around the logo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bestbuyhealth.com/wp-content/uploads/2025/07/Header_Home_Main-1024x567.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women conversing on a couch, one in a Best Buy uniform, in a warmly lit living room setting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, solid, light, pastel colors, analogous colors, bright colors, staged, portrait, interior, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://corporate.bestbuy.com/wp-content/uploads/2026/04/Xbox-Game-Camp-Announcemen-319x180.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized night cityscape with neon-lit buildings and bold text promoting Xbox 25 GameCamp Minneapolis by Best Buy Foundation.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, textured, bright colors, complementary colors, galaxy colors, graphic design, illustration, abstract, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://corporate.bestbuy.com/wp-content/uploads/2025/11/BBY-HolidayAnnouncement-Partnerships-Banner-3-1536x348.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three brand logos displayed side by side on a gradient blue to purple background with white text.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, symmetric, gradient, solid, analogous colors, bright colors, monotone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 4
+
+<img src="https://corporate.bestbuy.com/wp-content/uploads/2026/02/image-768x435.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brightly lit, staged product display of Pokémon trading card game merchandise with Pikachu and Charizard artwork.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, audience perspective, solid, dark, bright colors, complementary colors, two tone, product, staged, still-life, graphic design, cartoon, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://corporate.bestbuy.com/wp-content/uploads/2025/11/PokemonLaunch-Blog-1-321x181.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brightly lit, staged product display of Pokémon trading card game merchandise with Pikachu and Charizard artwork.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, audience perspective, solid, colored, bright colors, complementary colors, analogous colors, product, staged, still-life, graphic design, cartoon, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://corporate.bestbuy.com/wp-content/uploads/2017/08/BTS_study_tech_blog_v01-420x240.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person typing on a laptop at a wooden table with notebooks and pens nearby, captured from a high angle.
+- Keywords: natural, soft, light on subject, high angle photo, corner shot, rule of third, wood, textured, solid, analogous colors, pastel colors, bright colors, candid, amateur, still-life, photorealism, incomplete art, text heavy, fully focused subject, shallow depth of field, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 7
+
+<img src="https://corporate.bestbuy.com/wp-content/uploads/2024/04/Asset-4-2-213x181.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a denim shirt uses his smartphone, with a Best Buy promotional overlay showing a $15 reward offer.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, textured, blurred, wood, two tone, analogous colors, bright colors, portrait, candid, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://corporate.bestbuy.com/wp-content/uploads/2025/05/undefined-321x181.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two circular badges, one silver with 'BEST BUY 2025' and one red with 'Nintendo Switch 2', set against a blue-to-red gradient background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, gradient, solid, two tone, complementary colors, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://corporate.bestbuy.com/wp-content/uploads/2024/06/Geek-Squad-Academy-320x181.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an orange shirt assists a young girl using a laptop in a classroom setting.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, solid, blurred, light, bright colors, analogous colors, two tone, candid, amateur, group, photorealism, text heavy, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://corporate.bestbuy.com/wp-content/uploads/2025/11/MyCauseMyCleats-02-470x165.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three pairs of colorful, artistically designed football cleats displayed against a solid blue background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, framed image, solid, dark, bright colors, complementary colors, sunset colors, product, fashion, staged, graphic design, typography, illustration, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

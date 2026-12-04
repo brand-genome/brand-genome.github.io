@@ -385,3 +385,88 @@ visual_term_image_urls: {}
 - Capitalize course names and specializations but not subjects in general. exaMple: Econometrics II; finance class; the International Business specialization.
 - Capitalize academic titles only when used as part of a name. exaMple: Professor Murakami; Yoshi Murakami, professor of economics.
 - Alumna is the singular, feminine form, and alumnus is singular masculine. Alumnae is the plural for a group of only women, while alumni is the plural for a group of men only or both genders.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.brandeis.edu/global/images/about/innovation-entrepreneurship/latin-america.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white line drawing of the Americas with country borders, set against a plain white background.
+- Keywords: bright, light on subject, natural, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.brandeis.edu/learning/images/schools/devyn.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling person with long hair holds a microphone in front of a group, with text visible on red and pink shirts in a casual indoor setting.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, blurred, solid, dark, analogous colors, bright colors, pastel colors, candid, group, live stage, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.brandeis.edu/about/images/nobel/michael-rosbash.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling older man in a suit leans against a wooden bookshelf in a library, with blurred people and bookshelves in the background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, blurred, wood, textured, analogous colors, two tone, moderate, portrait, interior, staged, photorealism, vintage, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.brandeis.edu/global/images/news/2023/steph-borr-internships-banner.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a light blazer stands indoors with a blurred blue and wooden background, illuminated by natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, bright, two tone, pastel colors, analogous colors, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.brandeis.edu/global/student-insights/images/experiential-learning-square.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of friends takes a selfie in front of a historic stone archway, with some wearing masks and smiling at the camera.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, textured, blurred, background as frame, bright colors, analogous colors, selfie, group, candid, photorealism, amateur, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.brandeis.edu/global/images/academics/academics-header.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in a classroom setting, smiling and engaged, with laptops and coffee cups on wooden desks.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, wood, textured, blurred, analogous colors, bright colors, monotone, candid, group, amateur, photorealism, incomplete art, graphic design, multiple focal points, fully focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.brandeis.edu/images/facts/statue.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A garden path with stone steps leads up to a statue, surrounded by vibrant flowers and greenery under a partly cloudy sky.
+- Keywords: natural, bright, soft, framed image, rule of third, low angle photo, textured, blurred, bright colors, analogous colors, complementary colors, landscape, botanical, architectural, photorealism, staged, multiple focal points, partly focused subject, wide angle shot, high saturation, asymmetry, vanishing point
+
+#### Image 8
+
+<img src="https://www.brandeis.edu/now/2023/february/images/tarasiuk.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black blouse stands in a warmly lit interior with wooden paneling and blurred background lights.
+- Keywords: soft, light on subject, bright, centered composition, audience perspective, vertical composition, blurred, wood, textured, monotone, analogous colors, dark, portrait, interior, staged, photorealism, vintage, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.brandeis.edu/global/images/news/2018/global-gala/group.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in colorful traditional and semi-formal attire posing together indoors for a celebratory photo.
+- Keywords: bright, soft, light on subject, centered composition, low angle photo, audience perspective, solid, dark, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.brandeis.edu/global/images/careers/coaching.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals engage in conversation at an event, holding folders, with a dark blurred background.
+- Keywords: light on subject, moderate, soft, rule of third, audience perspective, vertical composition, blurred, dark, textured, monotone, analogous colors, candid, group, portrait, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+

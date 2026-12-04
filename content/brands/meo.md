@@ -219,3 +219,88 @@ visual_term_image_urls: {}
 - O logo e a assinatura estão relacionados entre si através de um espaço equivalente a duas vezes a altura da haste do "E" (2X), conforme explicitado acima. A assinatura tipo A é composta e definida em dois alinhamentos: vertical e horizontal. A horizontal do "E" (3Y). Foram definidos dois alinhamentos.
 - Elementos adicionais da marca derivam do logo 2D MEO. Têm como objetivo dinamizar as peças de comunicação e ambientes.
 - Elementos adicionais 3D da marca MEO têm como objetivo dinamizar as peças de comunicação e ambientes. As suas formas derivam do logo MEO, e assumem as várias cores da marca.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.meo.pt/PublishingImages/paginas/loja/xiaomi-watch-2-pro-4g-meo-half-reduzido-xl.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black smartwatch with a detailed analog-style face and silicone strap, displayed against a solid blue background.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, point of view shot, solid, colored, monotone, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://bywe1.engagement.coremedia.cloud/custom/meo/2024/images/Sara.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling blonde woman in a white top against a solid dark blue background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, bright colors, portrait, beauty, staged, photorealism, cut-out, incomplete art, close up shot, fully focused subject, isolated focal point, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.meo.pt/PublishingImages/paginas/mudanca-casa/meo-go-multi-premium-xl.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child sits at a breakfast table using a smartphone, viewed from above, with a tablet in the foreground showing a video call.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, point of view shot, textured, wood, bright colors, analogous colors, monotone, interior, staged, candid, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://en.meo.pt/PublishingImages/paginas/app-meo-tv/xiaomi-smart-tv-qled-4k-meo-secundario.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A TV displays a vivid night scene of a mountain with glowing red lava under a starry sky.
+- Keywords: dark, natural, colored, centered composition, low angle photo, vertical composition, textured, solid, complementary colors, bright colors, two tone, landscape, sky, product, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 5
+
+<img src="https://www.meo.pt/PublishingImages/paginas/Localizador_lojas/meo-forum-secundario.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding a tablet displaying a website interface against a dark blue background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, dark, gradient, monotone, two tone, product, staged, abstract, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://en.institutional.meo.pt/PublishingImages/media/comunicados/2026/Abril/FlamAidxMoche%20Detalhe.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized fashion portrait with a monochrome subject against a bold red background, featuring prominent brand text overlay.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, bright, textured, two tone, grayscale, complementary colors, fashion, portrait, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 7
+
+<img src="https://en.institutional.meo.pt/PublishingImages/media/comunicados/2026/Abril/meo_detalhe.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist blue and white graphic design featuring stylized text elements resembling 'MEO' with bold, geometric shapes.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, two tone, dark, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.meo.pt/PublishingImages/paginas/m-iot/casa-inteligente-meo-secundario.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a denim shirt stands in a modern wooden interior, holding a phone, under a row of spherical ceiling lights.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, wood, textured, solid, analogous colors, monotone, pastel colors, interior, portrait, candid, photorealism, staged, illustration, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.meo.pt/PublishingImages/paginas/novidades-campanhas-tv/blog-dia-namorados-meo-secundario.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple embracing warmly in a candlelit living room, surrounded by soft lighting and cozy decor.
+- Keywords: soft, light on subject, colored, centered composition, audience perspective, vertical composition, textured, blurred, dark, autumnal colors, analogous colors, warm tones, candid, portrait, interior, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://en.meo.pt/PublishingImages/paginas/videoclube/estreias-videoclube-meo-secundario.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of movie posters arranged diagonally on a dark background, featuring vibrant colors and prominent text.
+- Keywords: bright, colored, light on subject, altered perspective, corner shot, framed image, solid, dark, transparent, bright colors, complementary colors, aquatic colors, product, staged, graphic design, typography, text heavy, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+

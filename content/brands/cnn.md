@@ -179,3 +179,88 @@ visual_term_image_urls: {}
 ##### Typography
 
 - FONT: CNN SANS REGULAR
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1280,h_720,c_fill,q_auto:eco/cnnarabic/2018/10/09/images/113318.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern beach house at dusk with illuminated windows, wooden walkway, and surrounding dunes.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, gradient, dark, monotone, analogous colors, pastel colors, architectural, interior, landscape, photorealism, symmetric, negative space, wide angle shot, fully focused subject, multiple focal points, vanishing point
+
+#### Image 2
+
+<img src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2235216474-20260605082155525.jpg?c=original&amp;q=w_860,c_fill" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of an older man in a dark suit and tie, standing outdoors with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, dark, monotone, two tone, grayscale, portrait, candid, historical, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://media.cnn.com/api/v1/images/stellar/prod/cnne-1743217-gettyimages-1683977872.jpg?q=w_1110,c_fill" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people with backpacks wade through a river in a lush, green forested area, moving toward the opposite bank.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, aquatic colors, analogous colors, candid, group, street, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://media.cnn.com/api/v1/images/stellar/prod/still-22549693-63309-589-still.jpg?c=16x9&amp;q=h_270,w_480,c_fill" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Sydney Opera House with boats in the foreground under a partly cloudy sky, featuring a tour boat with 'QUESTS WORLD OF WONDER' text.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, textured, blurred, aquatic colors, analogous colors, bright colors, architectural, landscape, candid, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1280,h_720,c_fill,q_auto:eco/cnnarabic/2026/06/03/images/334080.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three performers singing on stage, each in separate panels, with vibrant lighting and focused expressions.
+- Keywords: light on subject, colored, bright, centered composition, vertical composition, audience perspective, blurred, dark, solid, bright colors, analogous colors, complementary colors, live stage, action, portrait, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, cut-out
+
+#### Image 6
+
+<img src="https://media.cnn.com/api/v1/images/stellar/prod/still-22684101-3408200-443-still.jpg?c=16x9&amp;q=h_438,w_780,c_fill" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A seal rests on a sandy beach, basking in bright natural light, with its head raised and shadow cast on the sand.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, horizontal composition, textured, solid, light, monotone, analogous colors, grayscale, wildlife, candid, landscape, photorealism, natural scene, animal subject, fully focused subject, wide angle shot, isolated focal point, high contrast, natural lighting, negative space
+
+#### Image 7
+
+<img src="https://media.cnn.com/api/v1/images/stellar/prod/legisladores-1.jpg?q=w_1110,c_fill" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands at a podium with a U.S. Department of Homeland Security flag in the background.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, audience perspective, blurred, solid, dark, two tone, analogous colors, monotone, portrait, staged, historical, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_4594,h_2584,c_crop/w_1280,h_720,c_fill,q_auto:eco/cnnarabic/2026/05/11/images/331873.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer referee shows a yellow card to players during a match, with stadium crowd in the background.
+- Keywords: bright, light on subject, natural, centered composition, audience perspective, rule of third, blurred, dark, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://media.cnn.com/api/v1/images/stellar/prod/ap26154188830083-20260605030803306.jpg?q=w_1110,c_fill" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: FBI tactical team in armored vehicle on city street, surrounded by police cars and traffic, under bright daylight.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, street, action, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 10
+
+<img src="https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1280,h_720,c_fill,q_auto,g_center/cnnarabic/2026/06/05/images/334338.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A massive explosion erupts over an industrial area, with flames and smoke rising against a clear sky.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, blurred, textured, bright colors, sunset colors, high saturation, action, landscape, historical, photorealism, live stage, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, motion capture, asymmetry
+

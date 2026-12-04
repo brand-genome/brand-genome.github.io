@@ -390,6 +390,91 @@ visual_term_image_urls: {}
 - In profile pictures on social media channels a descriptor may be added to the candle to differentiate between our sections and groups. The construction and clear space around the candle is as shown.
 - The use of our logo in backgrounds or cover photos should be avoided; photography or campaign graphics should be used in its place.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2020/10/IMG_0067-1-1-scaled-e1602481066678-300x208.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven people holding Amnesty International signs pose in front of a yellow banner promoting human rights.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, light, bright colors, two tone, complementary colors, group, portrait, staged, text heavy, typography, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2026/05/Enora-260x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair in a white t-shirt sits at a wooden table in a warmly lit, cozy interior space with decorative shelves and plants.
+- Keywords: natural, soft, light on subject, corner shot, rule of third, low angle photo, solid, textured, light, analogous colors, bright colors, two tone, portrait, candid, interior, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, asymmetry, high saturation
+
+#### Image 3
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2016/07/217083_A_young_refugee_on_the_island_of_Kos-e1474273473362-300x181.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling child in a winter jacket and beanie holds hands with an adult, with blurred figures in the background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, low angle photo, blurred, textured, dark, bright colors, complementary colors, analogous colors, portrait, candid, street, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2021/05/MG_9294.-Vision-2_M-1536x1023.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of people holding signs advocating for justice, equality, and human rights against a white background.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, group, portrait, staged, text heavy, photorealism, typography, fully focused subject, multiple focal points, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2026/05/2.-Tempo-X-1299x2048-1-190x300.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red-tinted graphic featuring a man in a suit above a building labeled 'TEMPO' with bold text criticizing media independence and Soros agenda.
+- Keywords: colored, dark, light on subject, centered composition, vertical composition, altered perspective, blurred, solid, monotone, two tone, grayscale, portrait, architectural, staged, text heavy, graphic design, typography, fully focused subject, multiple focal points, shallow depth of field, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2021/02/MG_9294.-Vision-2_M-e1621342042253-1024x576.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of people holding signs advocating for equality, justice, and human rights, posed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, group, portrait, staged, text heavy, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2026/03/307079-1-300x199.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women, one holding a baby, interact with a migration control officer beside a white pickup truck in a sunny urban setting.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, textured, solid, bright colors, complementary colors, analogous colors, street, candid, group, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2026/05/77085-1536x1024-1-768x512.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a 'Right to Life' sign by Amnesty International during a protest, with police and barriers in the background.
+- Keywords: natural, moderate, light on subject, rule of third, framed image, point of view shot, blurred, textured, dark, monotone, two tone, low saturation, street, candid, amateur, text heavy, typography, graphic design, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, low contrast
+
+#### Image 9
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2025/01/Looky-Looky-cover-1-213x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized poster featuring a bald man in a military-style jacket holding a microphone, set against a yellow circular background with a map and ship, with bold text promoting 'Cooky'.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, textured, two tone, complementary colors, sunset colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.amnesty.org.au/wp-content/uploads/2026/02/Indigenous-Youth-Justice-Poster-3-722x1024.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic poster with text about child detention in Australia, featuring Amnesty International branding and a QR code.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, solid, two tone, pastel colors, monotone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

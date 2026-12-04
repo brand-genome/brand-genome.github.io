@@ -223,6 +223,91 @@ visual_term_image_urls: {}
 
 - Keep them clean and to the point. But don't be afraid to play with words!
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://14515867.fs1.hubspotusercontent-na1.net/hub/14515867/hubfs/PIM/Products/Home/Emit/DynaudioEmit30_Black_02.jpg?width=400&amp;name=DynaudioEmit30_Black_02.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall black floor-standing speaker with three drivers and a stand, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://dynaudio.com/hs-fs/hubfs/Magazines%E2%8E%9CAsk%20the%20expert/Ask-the-expert_thumbnails_1.jpg?width=1200&amp;name=Ask-the-expert_thumbnails_1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a brown shirt stands beside a laptop against a dark background with 'ASK THE EXPERT DYNAUDIO' text in the corner.
+- Keywords: studio, soft, light on subject, rule of third, centered composition, audience perspective, solid, dark, gradient, monotone, two tone, portrait, staged, product, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://dynaudio.cn/hs-fs/hubfs/1200x628px_FB-Post_DynaudioFocus30_Bonde_02-1.jpg?width=1200&amp;height=628&amp;name=1200x628px_FB-Post_DynaudioFocus30_Bonde_02-1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a wooden speaker with a black driver against a dark gradient background, showcasing clean product design.
+- Keywords: soft, light on subject, studio, corner shot, vertical composition, rule of third, solid, dark, gradient, monotone, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, incomplete art, close up shot, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://dynaudio.cn/hs-fs/hubfs/01.%20Dynaudio/Home%20Audio/Confidence/2019/Packshots/Dynaudio-Confidence-60_blonde_wood_front_1200x1200px.png?width=800&amp;name=Dynaudio-Confidence-60_blonde_wood_front_1200x1200px.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall floor-standing speaker with wood and black finish, centered against a dark background, showcasing its design and drivers.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://dynaudio.cn/hs-fs/hubfs/01.%20Dynaudio/Pro%20Audio/M%20series/Packshots/DynaudioAcoustics_MF15_03_landscape.png?width=1126&amp;height=718&amp;name=DynaudioAcoustics_MF15_03_landscape.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black speaker with a sleek design, shown from a high angle against a white background, featuring a visible brand label.
+- Keywords: studio, soft, light on subject, centered composition, corner shot, high angle photo, solid, transparent, dark, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://dynaudio.com/hs-fs/hubfs/Magazines%E2%8E%9CAsk%20the%20expert/Ask-the-expert_thumbnails_4.jpg?width=1200&amp;name=Ask-the-expert_thumbnails_4.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark living room scene with a Dynaudio speaker on a sofa, popcorn and remote on a wooden table, and 'Ask the Expert' text overlay.
+- Keywords: dark, soft, colored, audience perspective, centered composition, horizontal composition, textured, solid, monotone, analogous colors, product, interior, still-life, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, artificial shadow, negative space
+
+#### Image 7
+
+<img src="https://dynaudio.cn/hs-fs/hubfs/Dynaudio%20Build%20%5BMCB%5D/Review/dynaudio_190304_238_c50_smoke.jpeg?width=1200&amp;name=dynaudio_190304_238_c50_smoke.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall, sleek black speaker with four drivers is shown against a light gradient background in a studio product shot.
+- Keywords: studio, soft, light on subject, vertical composition, centered composition, altered perspective, solid, gradient, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://dynaudio.cn/hs-fs/hubfs/Dynaudio/Pro%20Audio/Subwoofers/18S-front-black_1200x1200px.jpg?width=1800&amp;height=1800&amp;name=18S-front-black_1200x1200px.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Dynaudio speaker with a minimalist design, shown front-on against a dark gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, gradient, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://14515867.fs1.hubspotusercontent-na1.net/hub/14515867/hubfs/01.%20Dynaudio/Home%20Audio/Focus/Packshots/DynaudioFocus50_Black_04.png?width=472&amp;name=DynaudioFocus50_Black_04.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black floor-standing speaker with a glossy finish, shown in a studio setting with minimal background.
+- Keywords: studio, light on subject, soft, vertical composition, centered composition, altered perspective, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://14515867.fs1.hubspotusercontent-na1.net/hub/14515867/hubfs/01.%20Dynaudio/Pro%20Audio/Dynaudio%20Delta%20Amplifiers/Packshots/main-db-images/DynaudioAcousticsAmplifiers_Delta80_01-2.png?width=701&amp;name=DynaudioAcousticsAmplifiers_Delta80_01-2.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A front-facing studio shot of a black Dynaudio Acoustics Delta 80 power amplifier with control knobs and indicator lights.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, dark, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

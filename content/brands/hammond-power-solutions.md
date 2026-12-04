@@ -309,3 +309,88 @@ visual_term_image_urls: {}
 - @ The use of proper photography is crucial to a successful ad. There are two main types of ads; literal and abstract. Literal ads always contain imagery with a human element. and clearly communicate what is happening in the photo. For example, two employees collaborating and doing purposeful work, a close-up image of a hand plugging in an electric vehicle, etc. Literal imagery that shows human elements should always be candid, and look authentic. The subjects should never look posed.
 - Abstract ads don't require a human element, and instead express the main message of the ad through abstract imagery. For example, a glowing globe to represent being energized, a winding highway to represent flow, etc.
 - @Images should always be black and white. and have enough contrast between the dark and light areas to visually pop on top of the gradient. Once properly edited and placed in a clipping mask. the image should be set to Soft Light in the Transparency window.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Industries/Mining/Mining-Industry-HPS-Products.png?h=428&amp;w=849&amp;hash=7BA6DFFC9374C9597D922ED6DBAE620B" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated diagram of an industrial mining site showcasing various HPS electrical equipment and transformers in a 3D isometric view.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, altered perspective, textured, solid, bright colors, analogous colors, complementary colors, architectural, product, illustration, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Products/HPS-Titan-N/Images/Encapsulated-Harsh-Environments.png?w=1024&amp;hash=7D759971A437E72E2D9ECBCABFE75B0C" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two gray industrial electrical enclosures, one open showing internal components, against a light gradient background.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, high angle photo, gradient, solid, light, monotone, two tone, pastel colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Products/HPS-Titan/Images/Encapsulated-Harsh-Environments-Legacy.png?w=1024&amp;hash=A4EDA10286FE5E28C085BE8611A648C5" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray industrial electrical transformer with labels, mounted on metal feet, photographed against a light gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, corner shot, gradient, solid, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, negative space, symmetric
+
+#### Image 4
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Resource-Images/PQLab/HPS_PQ_Lab_Remote_Setup.png?h=400&amp;w=599&amp;hash=B7A9AF716E2E88F356FDE57443BF7A9E" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit industrial control room with electrical panels, monitors, and a robotic arm, showcasing a clean, modern interior setup.
+- Keywords: bright, light on subject, soft, corner shot, rule of third, audience perspective, textured, wood, solid, monotone, grayscale, two tone, interior, architectural, staged, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Products/HPS-Fortress/Images/FortressThreeAndSinglePhaseBackground_Web.png?w=1024&amp;hash=BEA384EA39DC3D185879ABFF47A56C89" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two industrial electrical enclosures with labels and warning signs, photographed against a light gradient background.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, vertical composition, gradient, solid, light, monotone, grayscale, two tone, product, still-life, staged, text heavy, graphic design, photorealism, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Products/HPS-Fortress/Images/Fortress_ThreePhase_Legacy_Web.png?w=1024&amp;hash=F85573A8488E6905105B570B717B2570" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray industrial transformer with a label on its side, mounted on metal feet, photographed against a light gradient background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, corner shot, gradient, solid, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Products/DV-DT-Filters/Centurion-D/CenturionD_background.png?h=340&amp;w=512&amp;&amp;hash=C19FF390BA7DF3CF78C2A5437B117408" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Hammond transformer with visible coils and terminals, mounted on a metal base against a light gradient background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, gradient, solid, light, monotone, pastel colors, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Widgets/tech-support-widget.png?h=502&amp;iar=0&amp;w=610&amp;hash=CF10085230EC26471A2EC5E2C81529DF" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a hard hat and safety jacket uses a tablet in a dimly lit industrial setting.
+- Keywords: dark, light on subject, soft, point of view shot, centered composition, vertical composition, blurred, textured, monotone, two tone, portrait, staged, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, low saturation, low contrast, negative space
+
+#### Image 9
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Our-Company/SouthgateSign.png?h=225&amp;w=300&amp;&amp;hash=1B762CC02EBD320D954916CC4B937761" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A commercial sign for 'hermang' with address 595, set against a parking lot and building under a clear blue sky.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, rule of third, textured, solid, blurred, monotone, two tone, bright colors, architectural, landscape, still-life, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Products/HPS-Centurion-S/HPS_Centurion_S_Open_Web.png?w=1024&amp;hash=F29DF5494C8C143846FB5042BF65CBB0" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a three-phase inductor with a cylindrical capacitor, connected by wires, against a light gradient background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, rule of third, gradient, solid, light, monotone, two tone, pastel colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+

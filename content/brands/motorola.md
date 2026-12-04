@@ -83,6 +83,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://p3-ofp.static.pub//fes/cms/2024/08/08/8dqztqw1rg5rny4oyf4h3eptqlxnzn658225.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, wavy American flag with detailed fabric texture, red and white stripes, and blue field with white stars, softly lit.
+- Keywords: soft, natural, light on subject, centered composition, rule of third, point of view shot, blurred, textured, pattern, bright colors, complementary colors, two tone, still-life, abstract, staged, photorealism, wave pattern, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 2
+
+<img src="https://p4-ofp.static.pub//fes/cms/2026/01/09/ajkuw3xjkmj0xb30sqa9s3895rmcrv905099.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a translucent lavender phone case with textured edges, showcasing its design and cutouts against a white background.
+- Keywords: bright, studio, light on subject, vertical composition, corner shot, centered composition, solid, transparent, pastel colors, monotone, bright colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://p1-ofp.static.pub//fes/cms/2026/06/10/0m2lps7ojp05mj9zggojoe6tc341o9049746.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone, smartwatch, and wireless earbuds displayed together against a clean white background, showcasing modern tech devices.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, analogous colors, bright colors, product, still-life, staged, graphic design, wave pattern, photorealism, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://p1-ofp.static.pub//fes/cms/2026/01/07/xanihm9kiyt721ttt8dugiz78lom67692156.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A front-facing view of a smartphone displaying a minimalist abstract wallpaper with time and date, set against a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, solid, blurred, monotone, analogous colors, grayscale, product, staged, abstract, graphic design, wave pattern, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://p1-ofp.static.pub//fes/cms/2026/05/29/uj8ktaqb3epqkqooiez0ev27a88ly0206688.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two gray Motorola Razr phone cases shown side by side against a white background, highlighting design and branding.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, cut-out
+
+#### Image 6
+
+<img src="https://p2-ofp.static.pub//fes/cms/2025/08/29/m30sate2r0s8u67pxmly3ccv0y69b3534160.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of electronic accessories including chargers, a cable, and a phone stand arranged on a dark gradient background with a glowing blue line.
+- Keywords: studio, soft, light on subject, corner shot, altered perspective, rule of third, gradient, dark, solid, monotone, two tone, product, still-life, staged, graphic design, photorealism, asymmetry, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 7
+
+<img src="https://media.motorolanewsco.fiestic.com/2026/06/03115240/Buds-2-plus-Swarovski-768x512.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in profile against a starry purple background, holding a purple earbud case, with soft lighting and a futuristic aesthetic.
+- Keywords: soft, colored, light on subject, vertical composition, rule of third, point of view shot, gradient, dark, solid, monotone, galaxy colors, pastel colors, portrait, product, fashion, photorealism, graphic design, staged, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://p3-ofp.static.pub//fes/cms/2025/05/07/36xusmoacs6xm70f5qiw8yi3c8fm5v263210.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red foldable smartphone displayed open, showing the lock screen with time, date, and battery status against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, analogous colors, sunset colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://p2-ofp.static.pub//fes/cms/2025/08/19/qiibr01wqj4b6qm0f59yy4p6ry2ww2965102.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baby monitor on a wooden table with a plant, glass, and open magazine, set against a textured background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, pattern, textured, blurred, analogous colors, pastel colors, monotone, still-life, product, interior, photorealism, staged, text heavy, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://p4-ofp.static.pub//fes/cms/2025/12/23/pigao5s70g1zehyuroubf600w0p9by751572.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light gray Motorola smartphone with a transparent protective case, featuring a quad-camera setup and brand logos, photographed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, pastel colors, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

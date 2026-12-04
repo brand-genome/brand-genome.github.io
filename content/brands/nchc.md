@@ -191,3 +191,88 @@ visual_term_image_urls: {}
 - To signify that the NCHC is trademarked, the TM should remain in the same position and size as shown here.
 - To maintain the integrity of the logo's appearance, do not reproduce the logo smaller than the .375".
 - The NCHC logo in color works on all backgrounds but when using the black & white logo it is necessary to use the reverse version (_rv) in order for the TM to be visible.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://nchchockey.com/images/2026/4/29/0J0A9611.jpg?width=833&amp;height=468&amp;mode=crop&amp;scale=both&amp;format=jpg&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hockey goalie in white and yellow gear crouches near the net during a game, with blurred players in the background.
+- Keywords: bright, light on subject, soft, low angle photo, corner shot, framed image, blurred, solid, light, two tone, bright colors, analogous colors, action, sports, candid, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.nchcfanshop.com/cdn/shop/files/NCHC-FFEV26-AD.jpg?v=1773771171&amp;width=1946" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray t-shirt with a 'Frozen Faceoff' graphic design featuring team logos and text, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://nchchockey.com/images/2026/4/10/2026040916_29_282985.jpg?width=1440&amp;quality=80%" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hockey goalie in white and green defends the net as red-clad players attempt a shot during an intense game.
+- Keywords: bright, light on subject, hard, low angle photo, centered composition, audience perspective, solid, textured, light, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, motion capture, asymmetry
+
+#### Image 4
+
+<img src="https://www.nchcfanshop.com/cdn/shop/files/DEN--BANNER.jpg?v=1774152528&amp;width=3840" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design celebrating the University of Denver as Frozen Faceoff Champions, set on an icy rink with a trophy in the background.
+- Keywords: bright, light glare, light on subject, centered composition, low angle photo, vertical composition, textured, gradient, dark, two tone, aquatic colors, complementary colors, staged, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.nchcfanshop.com/cdn/shop/files/NCHC-FFEV26-HAT-DEN.jpg?v=1774152450&amp;width=1946" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white baseball cap with red and gray 'Frozen Faceoff Champions' text for University of Denver 2026, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, bright colors, complementary colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://nchchockey.com/s3/nchchockey.com/custompages/gallery/Photos_of_the_Penrose_Cup_Trophy_Tour_mhockey_764970/thumbs/_tiny_3269-8096-Cheer_with_trophy.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of cheerleaders poses with a trophy and pom-poms in a large indoor arena with tiered seating in the background.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, blurred, pattern, textured, bright colors, analogous colors, two tone, group, staged, amateur, photorealism, vintage, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, low saturation
+
+#### Image 7
+
+<img src="https://www.nchcfanshop.com/cdn/shop/files/NCHC-101-AD-GRY.png?v=1696962783&amp;width=246" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray t-shirt with 'Property of NCHC Hockey' printed in blue and red, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://nchchockey.com/images/2026/3/30//UMD_Michigan_Dewkett64.jpg?width=1440&amp;quality=80%" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two ice hockey players in action during a game, one in maroon and one in yellow, battling along the boards with spectators in the background.
+- Keywords: bright, light on subject, hard, low angle photo, rule of third, audience perspective, textured, blurred, transparent, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://www.nchcfanshop.com/cdn/shop/files/PERFORMANCE-HAT-BK.jpg?v=1758638950&amp;width=360" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Back view of a gray baseball cap with adjustable strap, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.nchcfanshop.com/cdn/shop/files/stainless-steel-water-bottle-with-a-straw-lid-white-32-oz-back-68c2b2744bd6a.jpg?v=1757590142&amp;width=493" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white water bottle with red, white, and blue horizontal stripes and a black flip-top lid, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, light, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+

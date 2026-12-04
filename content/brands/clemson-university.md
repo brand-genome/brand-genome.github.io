@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.clemson.edu/admissions/images/apply-undergrad.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young men sitting on a bench outdoors, working on laptops, engaged in conversation under natural daylight.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.clemson.edu/_images/research/student-research/sawvell.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat examines a sample under a microscope, surrounded by lab equipment and notes.
+- Keywords: moderate, light on subject, soft, rule of third, audience perspective, centered composition, solid, textured, light, monotone, analogous colors, bright colors, candid, portrait, interior, photorealism, text heavy, incomplete art, fully focused subject, mid shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.clemson.edu/veterinary-medicine/images/admissions-horizontal.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three veterinary professionals examine a dog with ultrasound in a bright, clinical setting.
+- Keywords: bright, soft, light on subject, rule of third, audience perspective, centered composition, solid, light, blurred, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, staged, incomplete art, mid shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.clemson.edu/admissions/images/graduate-admissions/returning.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of a campus pathway lined with greenery, leading to a modern building under a clear blue sky.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, centered composition, textured, blurred, bright colors, analogous colors, landscape, architectural, botanical, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.clemson.edu/_images/about/military-heritage/scroll-of-honor.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a Clemson University Scroll of Honor Memorial plaque mounted on a red brick wall, with engraved text and a partial quote.
+- Keywords: natural, moderate, light on subject, high angle photo, corner shot, framed image, textured, pattern, solid, two tone, monotone, grayscale, architectural, historical, still-life, text heavy, typography, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://grad360.sites.clemson.edu/images/pd1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a light blue shirt attentively listens in a seminar, surrounded by others in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, vertical composition, blurred, solid, light, pastel colors, bright colors, analogous colors, candid, portrait, group, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 7
+
+<img src="https://www.clemson.edu/admissions/images/undergraduate-admissions/enroll/why-clemson/nc_state_game.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people in orange overalls stand arm-in-arm on a field, facing a large crowd in orange and white, likely at a sports event.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, two tone, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.clemson.edu/_images/academics/home/beard-2.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue top examines tree branches outdoors, surrounded by green foliage and a stone wall under bright natural light.
+- Keywords: natural, bright, light on subject, rule of third, framed image, centered composition, blurred, textured, background as frame, bright colors, analogous colors, pastel colors, portrait, botanical, candid, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry
+
+#### Image 9
+
+<img src="https://www.clemson.edu/_images/home/academics/career_outcomes_4_15.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two nursing students practice administering an injection on a medical mannequin in a clinical training setting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, blurred, bright colors, pastel colors, analogous colors, staged, group, candid, photorealism, text heavy, illustration, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://events.clemson.edu/live/image/scale/3x/gid/305/width/300/height/122/crop/1/1821_summer_saddle_up.rev.1779205460.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An indoor equestrian arena with horses and riders, viewed from a high angle, under bright natural lighting.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, light, monotone, analogous colors, bright colors, architectural, candid, interior, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

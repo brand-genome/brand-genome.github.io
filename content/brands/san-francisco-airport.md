@@ -72,6 +72,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.flysfo.com/sites/default/files/styles/vendor_card_single_desktop_1x/public/SFFD_1180x520.jpg.webp?itok=RNz0QFLm" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Firefighters and police stand on a wet tarmac near a yellow emergency vehicle under bright daylight.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, solid, textured, bright colors, analogous colors, two tone, candid, group, action, photorealism, incomplete art, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2022-08/AirportJobs_561x304.png.webp?itok=yQfPxyz2" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in airline uniforms pose together in an airport terminal with a 'SKY PRIORITY' sign in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, blurred, bright colors, analogous colors, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.flysfo.com/sites/default/files/styles/home_vendor_desktop_1x/public/2022-06/Boarding_F_LadleLeaf_EXTcropped.jpg.webp?itok=frJUWZmP" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit interior shot of a Ladle & Leaf café with pastel green accents, glass display cases, and menu boards.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, rule of third, textured, solid, dark, pastel colors, analogous colors, bright colors, interior, architectural, still-life, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2025-11/Flysfo_Accessible_Parking_11.04.25_v1.jpg.webp?itok=ubylXtjG" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A schematic airport layout map showing terminals, parking, and accessible services with color-coded routes and labels.
+- Keywords: bright, light on subject, natural, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, two tone, bright colors, architectural, graphic design, abstract, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.flysfo.com/sites/default/files/styles/banner_full_mobile_1x/public/Golden_Gate_Bridge_1180x520.jpg.webp?itok=UMer6Ew7" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of the Golden Gate Bridge at sunset, with warm hues and a calm sea, captured from a high vantage point.
+- Keywords: natural, soft, colored, panorama view, rule of third, high angle photo, gradient, textured, blurred, sunset colors, analogous colors, warm tones, landscape, architectural, sky, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, vanishing point, negative space, high saturation
+
+#### Image 6
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2026-04/Sm_AS-HA_Contextual_Lockup_Color_2x_RGB.png.webp?itok=gnGODcQT" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Side-by-side logos of Alaska and Hawaiian airlines, displayed in blue and purple on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, analogous colors, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.flysfo.com/sites/default/files/styles/vendor_card_single_desktop_1x/public/Green_Beans_Coffee_Mask_1180x520.jpg.webp?itok=gby4RbM6" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A customer interacts with a masked barista at a coffee shop counter, with visible equipment and a digital menu in the background.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, centered composition, pattern, textured, blurred, bright colors, analogous colors, two tone, candid, interior, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2026-03/map-economic-impact-700px.jpg.webp?itok=DDSvp0Jh" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of Northern California counties with economic data, highlighted in dark blue and green text on a light blue background.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, gradient, transparent, light, two tone, pastel colors, aquatic colors, abstract, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2025-11/Flysfo_Kiss_and_Fly_11.04.25.jpg.webp?itok=KaluVOru" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A schematic map of San Francisco International Airport showing terminals, parking, rental car center, and AirTrain stations with labeled routes and key locations.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, two tone, monotone, architectural, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://www.flysfo.com/sites/default/files/styles/original_image_webp/public/2024-10/Domestic_Parking_10.08.24.jpg.webp?itok=3AFwq1WX" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram of an airport terminal layout with labeled gates and terminals in a circular, color-coded design.
+- Keywords: bright, light on subject, soft, bird eye view, centered composition, vertical composition, solid, transparent, light, bright colors, complementary colors, analogous colors, architectural, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

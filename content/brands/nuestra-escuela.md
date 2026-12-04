@@ -176,6 +176,75 @@ visual_term_image_urls: {}
 - Distancia de separación y escala en el vínculo con terceras marcas.
 - Estas son las distancias de separación y escalas que deben mantener las marcas puestas en vínculo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cedoc.infd.edu.ar/wp-content/uploads/2020/12/libro-korinfeld-194x300.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated book cover showing figures on a stage-like structure with text about educational institutions and care.
+- Keywords: bright, soft, light on subject, bird eye view, altered perspective, vertical composition, solid, light, transparent, pastel colors, bright colors, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, cut-out
+
+#### Image 2
+
+<img src="https://cedoc.infd.edu.ar/wp-content/uploads/2023/03/portada-resumen-convocatoria2021.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract artwork with swirling colors and text overlay promoting research projects in education.
+- Keywords: soft, moderate, colored, centered composition, vertical composition, altered perspective, textured, pattern, dark, aquatic colors, complementary colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://cedoc.infd.edu.ar/wp-content/uploads/2023/12/portada-investigacion-convocatoria-2021-1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract artwork with overlaid text for a final research report, featuring pastel and vibrant hues in a textured, graphic design style.
+- Keywords: soft, moderate, colored, centered composition, vertical composition, altered perspective, textured, pattern, gradient, pastel colors, bright colors, analogous colors, abstract, graphic design, still-life, text heavy, illustration, fully focused subject, multiple focal points, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cedoc.infd.edu.ar/wp-content/uploads/2020/12/libro-skliar-194x300.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated book cover with two figures reading a tree made of letters, titled 'Lectura y Educación' by Carlos Skliar.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, illustration, graphic design, botanical, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://cedoc.infd.edu.ar/wp-content/uploads/2020/12/libro-southwell-194x300.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of a balance scale with cartoon figures, representing educational equity, with text overlay for a book cover.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, light, transparent, bright colors, two tone, complementary colors, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://cedoc.infd.edu.ar/wp-content/uploads/2020/12/libro-lopez-194x300.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated book cover showing a teacher pointing to a blackboard with students, titled 'Clase y Política' by María Pía López.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, bright colors, pastel colors, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://cedoc.infd.edu.ar/wp-content/uploads/2020/12/libro-abrate-194x300.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract illustration of two stylized heads in profile, one with books for a brain, representing teacher training and knowledge.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, light, transparent, bright colors, complementary colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://cedoc.infd.edu.ar/wp-content/uploads/2020/12/libro-spiegel-194x300.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated book cover showing students with screens in a classroom, emphasizing distance learning and pedagogical challenges.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, light, transparent, pastel colors, bright colors, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -91,6 +91,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.paypalobjects.com/marketing/web23/us/en/brc/adorama-video-case-study/hero-banner.png?quality=75&amp;width=1800&amp;format=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertical banner for Adorama and Scuba.com hangs on a stone building facade with large windows and ornate details.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, high angle photo, textured, solid, dark, two tone, monotone, pastel colors, architectural, street, product, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.paypalobjects.com/marketing/web26/venmo/spend-with-the-venmo-debit-card-img.png?quality=75&amp;width=900&amp;format=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of colorful Venmo debit cards displayed against a light blue background, with the central card in focus.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, light, gradient, bright colors, galaxy colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.paypalobjects.com/marketing/web23/us/merchant/tap-to-pay/mkt-us-page-tap-to-pay-component-hero-size-tablet-up.jpg?quality=50&amp;width=1500&amp;format=webply" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person uses a smartphone to make a contactless payment with a card, shown in a close-up, well-lit outdoor setting.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, high angle photo, blurred, textured, light, bright colors, analogous colors, two tone, staged, product, still-life, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.paypalobjects.com/marketing/web23/us/en/ppe/request-money/updated/hero_size-tablet-up.jpg?quality=75&amp;width=1500&amp;format=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group celebration with a dessert and PayPal payment overlay, showing a social transaction during a party.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, group, still-life, text heavy, graphic design, photorealism, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/ei2tkyb6urb9/76vzDardXxS2ysJbFJMbec/a75980d5a183b9eb88af9705a333cad3/February_Editor-s_Pick_Erin_Condren_Budget_Planning_Bundle.jpg?fm=webp&amp;w=600" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant product display featuring a notebook, sticker book, and markers on a bright orange background with price tag and decorative stars.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, corner shot, solid, gradient, bright colors, pastel colors, galaxy colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.paypalobjects.com/marketing/web23/us/merchant/business-loan/hero_size-tablet-up.jpg?quality=75&amp;width=1500&amp;format=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue jacket and glasses smiles while packing dark bottles into a cardboard box labeled 'FRAGILE' in a bright, wooden workshop.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, wood, textured, blurred, analogous colors, bright colors, two tone, staged, portrait, product, photorealism, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.paypalobjects.com/venmocmsnodeweb/us/tap-to-pay/hero.png?quality=75&amp;width=1500&amp;format=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up shots of hands using smartphones for contactless payments at a cafe, with a drink and wooden table in view.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, high angle photo, blurred, wood, textured, bright colors, complementary colors, two tone, product, staged, still-life, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.paypalobjects.com/venmocmsnodeweb/us/ways-to-get-paid/get-venmo-for-your-business-mobile.png?quality=75&amp;width=300&amp;format=webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mobile app screen showing a beauty service profile with a photo gallery, contact info, and payment option.
+- Keywords: bright, natural, soft, centered composition, vertical composition, audience perspective, blurred, pattern, bright colors, pastel colors, complementary colors, beauty, product, portrait, graphic design, text heavy, photorealism, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.paypalobjects.com/marketing/web23/US/merchant/qr-code/feature-colum-split_size-all.jpg?quality=75&amp;width=300" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two colorful drink jugs with a PayPal QR code card on a vibrant striped blanket outdoors.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.paypalobjects.com/marketing/web/brc/brc-le-machine%20learning-ops-fm-img1-adobe440503462.jpeg?quality=75&amp;width=600&amp;format=webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate at a desk, pointing at a computer screen in a bright, modern office with large windows and greenery.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, blurred, transparent, analogous colors, bright colors, two tone, candid, interior, staged, photorealism, illustration, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

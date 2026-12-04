@@ -309,3 +309,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61dccd6f-1cea-4dd7-ba39-c4976dea338f/original/as/brandg-homepg-hero-mob-port-v05-2x.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair and colorful earrings sits in a blue chair, wearing headphones, with a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, portrait, candid, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.mapsimise.com/wp-content/uploads/2023/12/AdobeStock_603436532-300x168.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial night view of a city with glowing orange lines overlaying buildings and streets, creating a futuristic digital network effect.
+- Keywords: colored, dark, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, sunset colors, analogous colors, two tone, architectural, abstract, landscape, illustration, graphic design, photorealism, wide angle shot, multiple focal points, partly focused subject, long exposure, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://www.mapsimise.com/wp-content/uploads/2024/03/AdobeStock_648908474-scaled.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A businessperson draws a glowing 2024 growth chart over a laptop, symbolizing future success with digital analytics and financial planning.
+- Keywords: soft, colored, light on subject, centered composition, point of view shot, audience perspective, blurred, gradient, dark, aquatic colors, analogous colors, staged, abstract, still-life, graphic design, illustration, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.mapsimise.com/wp-content/uploads/2024/03/AdobeStock_688561348-300x200.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional reviews digital checklists and data on a laptop with holographic overlays in a modern office setting.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, wood, transparent, monotone, grayscale, two tone, staged, still-life, abstract, graphic design, illustration, text heavy, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.mapsimise.com/wp-content/uploads/2024/02/AdobeStock_194864659-300x199.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a key with a green house-shaped keychain in a bright, empty room with wooden floors and blurred background.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, wood, light, bright colors, analogous colors, two tone, interior, staged, product, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.mapsimise.com/wp-content/uploads/2024/03/AdobeStock_648908474-768x380.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A businessperson draws a glowing 2024 growth graph over a laptop, symbolizing future success with digital analytics and data visualization.
+- Keywords: soft, light on subject, colored, centered composition, point of view shot, audience perspective, blurred, gradient, dark, aquatic colors, analogous colors, staged, abstract, still-life, graphic design, illustration, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.mapsimise.com/wp-content/uploads/2023/11/woman-using-laptop-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while using a laptop on a gray sofa in a bright, modern living room with plants and soft lighting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, light, pastel colors, analogous colors, bright colors, portrait, interior, candid, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high saturation
+
+#### Image 8
+
+<img src="https://www.mapsimise.com/wp-content/uploads/2024/02/AdobeStock_710105756-300x168.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful world map drawn with crayons, surrounded by colored pencils on a white background.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, high angle photo, solid, light, bright colors, complementary colors, rainbow colors, still-life, staged, product, illustration, incomplete art, graphic design, fully focused subject, close up shot, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:45848c24-a550-4c9f-908a-9ad60dd8a7a6/as/find-v2-2x.png?width=1200&amp;preferwebp=true" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of LinkedIn Sales Navigator's advanced search filters and persona creation interface with highlighted sections.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, pastel colors, two tone, analogous colors, product, graphic design, still-life, text heavy, typography, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.mapsimise.com/wp-content/uploads/2024/02/AdobeStock_318439028-300x157.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A businessman in a suit views a futuristic cityscape with digital overlays, symbolizing technology and urban innovation at sunset.
+- Keywords: natural, soft, light on subject, point of view shot, high angle photo, centered composition, blurred, gradient, transparent, sunset colors, analogous colors, warm tones, portrait, architectural, abstract, graphic design, illustration, text heavy, shallow depth of field, partly focused subject, multiple focal points, silhouette, high contrast, asymmetry
+

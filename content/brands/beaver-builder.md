@@ -176,3 +176,88 @@ visual_term_image_urls: {}
 - Gaps 20 20 --·-·-·-·-·-·-·-· .-•-.• 1 1_ I0•. ' Dashes 50 1 Dash Ratio: 50 20 1 20
 - The easiest way to represent these lines is to use Affinity Designer. It can add the arrow cap natively.
 - Adobe Illustrator can do the irregular dashed line but the arrow line caps will have to be added manually as vector shapes.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.wpbeaverbuilder.com/wp-content/uploads/2019/04/select-themer-layout-1024x410.png.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the WordPress dashboard with a focus on the Beaver Builder menu and site customization options.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://docs.wpbeaverbuilder.com/assets/images/shortcodes--find-id-slug--1-81fa36b1ec7fdd1e4f768e57f62950a3.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a WordPress admin interface showing screen options and a saved module with highlighted slug field.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, grayscale, two tone, product, staged, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://docs.wpbeaverbuilder.com/assets/images/getting-started--installation--3-67c2329aded0773c3f379b74d7279e34.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the WordPress plugin repository showing search results for 'assistant' with highlighted plugin cards and interface elements.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, bright colors, two tone, analogous colors, product, still-life, staged, graphic design, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://quadmenu.com/wp-content/uploads/2025/01/beaver-theme-quadmenu-300x127.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a web-based menu configuration interface with tabs, settings, and a notification bar.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://docs.wpbeaverbuilder.com/assets/images/troubleshooting-cant-find-bb-menu-in-admin-857b3702587087d80f40080ce7b421d1.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Beaver Builder interface showing a menu with options like Themer Layouts, Templates, and Add New on a dark background.
+- Keywords: dark, moderate, soft, vertical composition, centered composition, point of view shot, solid, gradient, monotone, two tone, grayscale, product, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://lifterlms.com/wp-content/uploads/2023/04/home-video-thumbnail-why-choose-lifterlms-1024x1024.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showcasing a video player with four smiling people and a progress tracker for LifterLMS, set against a clean, modern design with orange accents.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, blurred, bright colors, two tone, complementary colors, portrait, staged, product, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://docs.wpbeaverbuilder.com/assets/images/layouts--reusable-content--component--1-a53d29946ef762790e443761c6d34183.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface dialog box titled 'Save Module' with input fields, set against a vibrant gradient background of red, orange, and purple.
+- Keywords: bright, soft, colored, centered composition, vertical composition, audience perspective, gradient, solid, bright colors, sunset colors, analogous colors, product, graphic design, abstract, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://docs.wpbeaverbuilder.com/assets/images/apps--apps-home--1-9de367b8dab1374ea048d7c79e635646.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a WordPress page builder interface with promotional text and media assets displayed in a clean, modern layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, bright colors, pastel colors, complementary colors, product, staged, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://docs.wpbeaverbuilder.com/assets/images/settings--advanced--3-3954c190f10c2213e37b2352b6347a77.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a 'Global Settings' interface with a gradient background, showing the 'Shapes' tab and options to edit or add SVG shapes.
+- Keywords: bright, soft, colored, centered composition, vertical composition, audience perspective, gradient, solid, sunset colors, analogous colors, bright colors, product, abstract, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://docs.wpbeaverbuilder.com/assets/images/integrations--woocommerce--1-101fa8037987128d81f343ef6ce23aed.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy product description interface with tabs and a blue-bordered text box on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+

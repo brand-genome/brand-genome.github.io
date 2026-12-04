@@ -86,6 +86,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.company.rt.ru/contacts/images/rumyantsevo-office.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern glass and steel building complex under a clear blue sky, surrounded by green lawns and paved roads.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, solid, gradient, monotone, analogous colors, bright colors, architectural, landscape, sky, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.company.rt.ru/upload/iblock/267/Vestnik_Rostelekoma_09_2_2020_1.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic coastal landscape with rocky islands, blue sky, and tree branches in the foreground, featured in a magazine layout with text overlays.
+- Keywords: natural, bright, light on subject, rule of third, framed image, centered composition, blurred, solid, bright colors, aquatic colors, complementary colors, landscape, sky, botanical, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.company.rt.ru/upload/iblock/5db/8ofbhu2cgsn8s0npjcihnskrse8dqtzh/polden_preview.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in a dimly lit indoor space, one reaching into a machine, captured in a candid, slightly blurred moment.
+- Keywords: moderate, light on subject, soft, rule of third, vertical composition, point of view shot, blurred, solid, dark, monotone, two tone, low saturation, candid, group, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, partly focused subject, bokeh effect, negative space
+
+#### Image 4
+
+<img src="https://www.company.rt.ru/projects/uus/ucn_photo300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage showing a telecom tower, a technician with cables, and a mountainous landscape with a town, accompanied by a media gallery banner.
+- Keywords: natural, moderate, light on subject, centered composition, bird eye view, vertical composition, blurred, textured, solid, monotone, two tone, grayscale, landscape, architectural, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.company.rt.ru/upload/iblock/6b3/3mptntl6f8t1egorbescqprzhogbiq1x/Rostelecom-ESG24_title_rus_pic_w444.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic cityscape at night with a central building, roads, and trees, featuring text '2024' and 'отчет об устойчивом развитии'.
+- Keywords: colored, soft, light on subject, bird eye view, centered composition, high angle photo, textured, dark, blurred, aquatic colors, complementary colors, two tone, architectural, staged, abstract, illustration, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, vanishing point
+
+#### Image 6
+
+<img src="https://www.company.rt.ru/upload/iblock/384/8qyt34551k1hw03q1d8eoiik1drkg8is/%D0%9E%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0-min.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital globe with vibrant colors and text overlay, representing global digitalization trends.
+- Keywords: bright, soft, colored, centered composition, vertical composition, altered perspective, gradient, solid, bright colors, complementary colors, galaxy colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.company.rt.ru/projects/ege/mainScheme_ege_rt_clean.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic illustrating the video surveillance system for EGЭ exams, showing monitoring centers, schools, and personnel involved.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, pastel colors, analogous colors, illustration, graphic design, staged, text heavy, fully focused subject, multiple focal points, wide angle shot, cut-out, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.company.rt.ru/upload/iblock/93c/%D0%A3%D1%80%D0%BE%D0%BA%204_1.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based graphic with a robot illustration, featuring Russian text about psychological violence and personal attacks.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, pastel colors, two tone, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://www.company.rt.ru/upload/iblock/095/6_NCIT.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Double exposure of city skyline and human silhouettes with network overlay, symbolizing urban connectivity and technology.
+- Keywords: bright, natural, light on subject, centered composition, altered perspective, vertical composition, gradient, transparent, blurred, two tone, monotone, sunset colors, abstract, architectural, portrait, graphic design, illustration, silhouette, shallow depth of field, partly focused subject, multiple focal points, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.company.rt.ru/upload/iblock/433/RTK_PRO_may2022_title_s.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated poster showing people surfing on waves, representing service model opportunities with text and statistics.
+- Keywords: bright, soft, light on subject, bird eye view, vertical composition, centered composition, gradient, dark, solid, aquatic colors, bright colors, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

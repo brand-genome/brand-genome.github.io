@@ -212,3 +212,88 @@ visual_term_image_urls: {}
 - € CINEPLEX ESCAPE WITH US* Consumer logo with tagline -English: w®Cineplex Entertainment LP or used under license.
 - € CINEPLEX PLACE A L'EVASION" Consumer logo with tagline -French Mct®Cineplex Divertissement LP ou utilisation sous licence.
 - € CINEPLEX ESCAPE WITH US*• PLACE A L'EVASION" Consumer logo with tagline -Bilingual: TMtMc®Cineplex Entertainment LP or used under license/ou utilisation sous licence.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://shop.cineplex.com/cdn/shop/files/StarWarsXRockLoveMaytheForceBracletStockModel1x1.jpg?v=1778852199&amp;width=1946" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a person's wrist wearing a detailed silver bracelet, hand in pocket, against a dark background.
+- Keywords: bright, soft, light on subject, point of view shot, vertical composition, centered composition, solid, dark, blurred, monotone, two tone, product, fashion, staged, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://shop.cineplex.com/cdn/shop/files/The_Devil_Wears_Prada_2_Shop_by_Movie_2_6fd12ecc-2e33-477c-b8b9-53097c7acbe4.jpg?v=1776182422&amp;width=1500" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Movie poster for 'The Devil Wears Prada 2' featuring four women and a man on a grand staircase in elegant attire.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, textured, bright colors, complementary colors, two tone, fashion, portrait, group, typography, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://shop.cineplex.com/cdn/shop/files/SW-MND-PSY-BL-TR-3.jpg?v=1779889676&amp;width=1946" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A navy blue tie with white paisley patterns and a black Star Wars label, displayed vertically in a product-style shot.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, dark, monotone, two tone, product, still-life, fashion, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://shop.cineplex.com/cdn/shop/files/N-1ProductImage-1.jpg?v=1778852199&amp;width=246" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver necklace with a detailed spaceship pendant, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://shop.cineplex.com/cdn/shop/files/02_Bo-KatanRing2.jpg?v=1778852199&amp;width=1946" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver ring with a blue and black inlaid design featuring abstract bird-like patterns, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, illustration, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://shop.cineplex.com/cdn/shop/files/SabineProductImage-2.jpg?v=1778852199&amp;width=1946" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed silver ring designed to resemble a Mandalorian helmet with colorful enameled patterns, displayed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, illustration, cartoon, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://shop.cineplex.com/cdn/shop/collections/Mando_and_Grogu_Desktop.jpg?v=1779481352&amp;width=750" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The Mandalorian and Grogu stand together in a dark, atmospheric scene with bold green text, highlighting their bond in a cinematic Star Wars setting.
+- Keywords: dark, light on subject, soft, centered composition, point of view shot, rule of third, textured, blurred, monotone, two tone, staged, portrait, action, graphic design, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://shop.cineplex.com/cdn/shop/files/unisex-garment-dyed-heavyweight-t-shirt-black-back-699f2452c7cf8.jpg?v=1772038801&amp;width=1946" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plain black t-shirt photographed from the back against a white background, centered and fully in focus.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, grayscale, product, fashion, still-life, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://shop.cineplex.com/cdn/shop/files/SW-MND-LP-2.jpg?v=1779889676&amp;width=1946" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale product shot of a metallic stud and a textured cap with a chain, displayed on a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://shop.cineplex.com/cdn/shop/files/classic-dad-hat-pink-front-699e25a037992.jpg?v=1771972026&amp;width=246" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pink baseball cap with white embroidered text 'SO POPULAR' displayed against a plain background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, pastel colors, monotone, two tone, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, negative space
+

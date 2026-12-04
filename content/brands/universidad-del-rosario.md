@@ -69,6 +69,91 @@ visual_term_image_urls: {}
 - [https://urosario.edu.co](https://urosario.edu.co)
 - [http://www.urosario.edu.co](http://www.urosario.edu.co)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://urosario.edu.co/sites/default/files/2026-03/portada-libelula.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people attending a presentation in a classroom setting with a speaker at the front using visual aids.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, point of view shot, solid, light, blurred, bright colors, analogous colors, pastel colors, candid, group, amateur, text heavy, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://urosario.edu.co/sites/default/files/2023-04/portada-ditic-home2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern classroom with laptops on desks, overlaid with vibrant purple and blue geometric graphics and light streaks.
+- Keywords: colored, moderate, soft, high angle photo, panorama view, altered perspective, gradient, solid, galaxy colors, complementary colors, analogous colors, interior, architectural, abstract, graphic design, typography, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, asymmetry, vanishing point
+
+#### Image 3
+
+<img src="https://urosario.edu.co/sites/default/files/hero/2022-12/Banner-Web_Recursos-Impresos_0.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of hands writing in a notebook against a purple gradient background with circular patterns.
+- Keywords: soft, light on subject, moderate, high angle photo, corner shot, centered composition, pattern, gradient, solid, monotone, pastel colors, two tone, still-life, product, staged, graphic design, text heavy, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://urosario.edu.co/sites/default/files/2022-12/pensioninv-img5.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid street scene of a diverse group of people walking outdoors on a sunny day, with trees and buildings in the background.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, blurred, solid, bright colors, analogous colors, complementary colors, street, candid, group, photorealism, text heavy, incomplete art, multiple focal points, partly focused subject, wide angle shot, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://urosario.edu.co/sites/default/files/styles/program_67_41_md/public/2026-02/medicina-miniatura.jpg?itok=dTidifa4" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four medical students in scrubs pose together in a lab, holding a heart model, with anatomical displays in the background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, transparent, solid, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://urosario.edu.co/sites/default/files/2025-05/maestria_en_salud_publica_0.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a suit with glasses, arms crossed, featuring a surreal overlay of colorful figures on his torso against a gradient background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, light, bright colors, complementary colors, analogous colors, portrait, staged, abstract, graphic design, illustration, photorealism, fully focused subject, isolated focal point, shallow depth of field, cut-out, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://urosario.edu.co/sites/default/files/2024-10/persona-btn-canalwa-casaur.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white shirt stands with arms crossed against a transparent background, captured in a professional studio portrait style.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, transparent, solid, light, monotone, bright colors, two tone, portrait, staged, professional, photorealism, cut-out, incomplete art, fully focused subject, isolated focal point, mid shot, negative space, high contrast
+
+#### Image 8
+
+<img src="https://urosario.edu.co/sites/default/files/2022-12/escuelaestu-img2.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in medical attire with a stethoscope, set against a blue patterned background with a graphic design effect.
+- Keywords: soft, light on subject, colored, centered composition, vertical composition, point of view shot, pattern, gradient, textured, monotone, aquatic colors, two tone, portrait, staged, abstract, graphic design, wave pattern, illustration, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 9
+
+<img src="https://urosario.edu.co/sites/facultad-de-creacion/files/2026-06/caja-musica-reconocimiento-lapiz-acero-01.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern architectural exterior and interior with glass walls, wooden ceilings, and natural surroundings under bright daylight.
+- Keywords: natural, bright, soft, rule of third, vertical composition, centered composition, transparent, textured, wood, monotone, analogous colors, two tone, architectural, interior, landscape, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
+#### Image 10
+
+<img src="https://urosario.edu.co/sites/default/files/2023-11/ur-te-acompana.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design with bold cyan 'UR' and pink 'DESDE EL LUGAR' text on a white background, featuring colorful accents and modern typography.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, complementary colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

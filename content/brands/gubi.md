@@ -175,3 +175,88 @@ visual_term_image_urls: {}
 - In the GUBI Library you can find materials customized for social media, including story posts and small videos for both story and feed post in correct crops. Visit the library and be inspired by using the tag "Digital Activation". This is the only imagery with text across you are allowed to use.
 - When using GUBI imagery on any platform, keep in mind that all general image guidelines apply. In addition, you are not allowed to place any kind of text, figures, icons, etc. on our imagery.
 - We recommend partners only to showcase images of products they have available for customers to buy.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://media.umbraco.io/gubi-com/qmeba1rl/sejeour.jpg?width=1920&amp;format=webp&amp;upscale=false" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern, warmly lit living room with neutral tones, wooden accents, and minimalist furniture arranged in a spacious, open layout.
+- Keywords: soft, natural, light on subject, centered composition, corner shot, audience perspective, solid, wood, light, analogous colors, pastel colors, monotone, interior, staged, architectural, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://cdn.thorcommerce.io/gubi/46970b94916497e7203e378476e41912/10130593_F3Q_Bagdad-Portable-Lamp_International-Orange_Off.png?width=1920&amp;format=webp&amp;upscale=false" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange, geometric, perforated lamp with a glowing interior, photographed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, monotone, bright colors, autumnal colors, product, still-life, staged, photorealism, graphic design, asymmetry, fully focused subject, isolated focal point, close up shot, negative space, high saturation, symmetric
+
+#### Image 3
+
+<img src="https://media.umbraco.io/gubi-com/rwkox0lq/gubi_summer-2025_03.jpg?width=1920&amp;format=webp&amp;upscale=false" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylishly staged living room with a dark sofa, wooden chairs, and decorative lighting, set against patterned screens and neutral tones.
+- Keywords: soft, studio, light on subject, centered composition, audience perspective, rule of third, pattern, textured, dark, analogous colors, monotone, pastel colors, interior, staged, product, photorealism, graphic design, asymmetry, fully focused subject, multiple focal points, wide angle shot, negative space, high contrast
+
+#### Image 4
+
+<img src="https://cdn.thorcommerce.io/gubi/8def6cb2d556e2616c1706abd7a99cd1/10143799_B3Q_F300+Lounge+Chair_Mol%C3%A9_Alpaca+Alto+015.png?width=1920&amp;format=webp&amp;upscale=false" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern chair with dark glossy legs and purple upholstery, viewed from the back against a white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, analogous colors, product, still-life, interior, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://media.umbraco.io/gubi-com/d2ncdi1u/grashoppafloorlamp.jpg?width=1920&amp;format=webp&amp;upscale=false" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, minimalist living room with two plush armchairs, marble tables, and natural light from large windows.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, solid, light, textured, pastel colors, monotone, analogous colors, interior, staged, product, photorealism, fully focused subject, multiple focal points, wide angle shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://media.umbraco.io/gubi-com/u2nhvx2q/grashoppa-tablelamp-concept-fall-22-01.jpg?width=1920&amp;format=webp&amp;upscale=false" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek gold and black desk lamp with a curved arm and conical shade, set against a solid beige background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, bright, two tone, analogous colors, monotone, product, still-life, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://cdn.thorcommerce.io/gubi/9ff1db78ea8b537c95265c6d63281c4b/10148555_F3Q_Beetle+Dining+Chair_Antique+Brass+Base_Tempo%2C+Maharam+006.png?width=1920&amp;format=webp&amp;upscale=false" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A navy blue velvet chair with black metal legs, photographed against a white background in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright, two tone, analogous colors, aquatic colors, product, still-life, interior, photorealism, graphic design, staged, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, high contrast
+
+#### Image 8
+
+<img src="https://media.umbraco.io/gubi-com/551bng2u/01_16-9_beetle.jpg?width=1920&amp;format=webp&amp;upscale=false" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit, elegantly furnished dining room with patterned ceiling, wooden doors, and modern tables and chairs.
+- Keywords: natural, soft, bright, centered composition, audience perspective, vertical composition, pattern, textured, solid, bright colors, analogous colors, autumnal colors, interior, architectural, staged, photorealism, vintage, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://cdn.thorcommerce.io/gubi/89af029995c9640ae765fc22cc7bc1f0/10148247_F3Q_C-Chair-Outdoor-Dining-Chair_French-Cane.png?width=1920&amp;format=webp&amp;upscale=false" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden chair with woven cane seat and back, photographed against a plain white background in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, analogous colors, bright colors, product, still-life, interior, photorealism, staged, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, negative space, symmetric
+
+#### Image 10
+
+<img src="https://cdn.thorcommerce.io/gubi/7aaa0cc7030008b0ab90c44baebd9307/10123468_F3Q_V11+Lounge+Chair_American+Walnut_Smooth+Leather%2C+Cream.png?width=1920&amp;format=webp&amp;upscale=false" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cream-colored wingback armchair with wooden legs, photographed against a plain white background in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, pastel colors, two tone, product, interior, still-life, photorealism, staged, graphic design, fully focused subject, isolated focal point, mid shot, negative space, cut-out, symmetric
+

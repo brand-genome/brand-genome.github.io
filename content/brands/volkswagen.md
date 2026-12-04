@@ -127,6 +127,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.volkswagengroupofamerica.com/assets/images/thumbnail/240-lambo.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden Lamborghini bull emblem on a black shield-shaped background with bold text above.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, solid, dark, transparent, two tone, monotone, high contrast, product, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, close up shot, symmetric, negative space
+
+#### Image 2
+
+<img src="https://cdn.nwi-ms.com/media/my/V/comm/V20230035721/model/side_right.jpg?size=S&amp;background=full" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a blue SUV on a white background, showcasing its sleek design and modern features.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, horizontal composition, solid, transparent, monotone, bright colors, analogous colors, product, staged, automotive, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.volkswagen.com.my/dam/images/70d434f86c51fe7912f0e0a56c82ba43861fb4fc/dca64c471d600bad35cb949a78eef16b/4e5484a9-f390-42e2-9da6-1467e39b4894/crop:SMART/resize:640:360/the-new-golf-gti.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Volkswagen Golf GTI in motion on a road, surrounded by blurred green trees, captured with dynamic lighting and sharp focus on the car.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, two tone, action, product, staged, photorealism, graphic design, text heavy, motion blur, fully focused subject, shallow depth of field, long exposure, motion capture, high contrast
+
+#### Image 4
+
+<img src="https://www.volkswagen.com.my/dam/images/8800b27fbb015d48d49776a50089fbc1aa97cbb5/514bccd73e9643eb0e4946c036e06e54/3fad0d1c-3f2a-42b9-b6f6-1602aa902bc1/crop:90:84:CENTER:10.002016339983259:0.3509434291294643/resize:640:960/vw-recall-mobile-web-carousel-560x700.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand writing on a clipboard with text, in a dimly lit environment, emphasizing focus and detail.
+- Keywords: dark, soft, light on subject, point of view shot, corner shot, low angle photo, blurred, textured, monotone, grayscale, two tone, still-life, candid, staged, text heavy, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://cdn.nwi-ms.com/media/my/V/comm/V20240036757/model/front_zoom.jpg?size=S&amp;background=full" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front corner view of a white SUV with sleek headlights and alloy wheels, showcased in a studio setting.
+- Keywords: studio, bright, light on subject, low angle photo, corner shot, centered composition, solid, transparent, monotone, two tone, bright colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.volkswagen.com.my/dam/images/09fe4b349cbfd0d548d2eb385ecddd153e147906/8321a95099ece26931c57701a68fa166/40d18353-7f54-4fb1-b729-c5060d8ec29a/crop:SMART/resize:640:320/VW23-VAP-HeaderBanner-B-2560x1440.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray Volkswagen SUV with open trunk parked outdoors, showcasing its cargo space and rear design, with text overlay promoting the Assurance Package.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, high angle photo, blurred, textured, dark, monotone, two tone, analogous colors, product, staged, automotive, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.volkswagen.com.my/dam/images/9854496f5bd822918ed1856daa9dbf60da3bdad7/d728ea654ae719a5c489116e24b46cb3/3549e931-6256-4f91-acb5-3d3d9fd4b99a/crop:100:90:CENTER:0:0/resize:640:360/Redrepresentsperformance.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman stands confidently in front of a red Volkswagen ID.4 GTX against a warm gradient background in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, audience perspective, gradient, solid, bright colors, sunset colors, two tone, product, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.volkswagen.com.my/dam/images/527729716f43110740ca1275e1545428a5242f18/d3fdb5b8584c010cdaa2a686b90a8c0d/5d416d09-0442-459f-b0c1-6d584eb48ff2/crop:SMART/resize:640:960/st-1-1-glass-light-visibility.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, low-angle shot of a golden car's front end with illuminated headlights, set against a dark, textured background.
+- Keywords: dark, hard, light on subject, low angle photo, vertical composition, centered composition, solid, textured, bright colors, analogous colors, two tone, product, staged, automotive, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, artificial shadow
+
+#### Image 9
+
+<img src="https://r-media.volkswagen.com/static/6RS/6RS_25.02_A8M_N0J_----_D6MOFA34FrontPC.png?width=864" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue Volkswagen Polo Vivo hatchback showcased in a studio setting with a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, corner shot, rule of third, solid, transparent, bright colors, monotone, analogous colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, cut-out, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.volkswagen.com.my/dam/images/f2ba7ff3eba2ffce51dbb0c45759f8990589ad36/cfeb2153d1221a99dd75dfda21abddbf/b26c05e4-902f-4f56-aa7e-711035a103fc/crop:SMART/resize:640:360/volkswagengolfr.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two blue Volkswagen cars speeding on a runway with snowy mountains in the background, captured from a high angle with motion blur.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, altered perspective, blurred, textured, bright colors, analogous colors, two tone, action, product, staged, photorealism, vintage, graphic design, motion blur, fully focused subject, multiple focal points, motion capture, high contrast, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -231,6 +231,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://lora-alliance.org/wp-content/uploads/2024/03/LoRaWAN_Smart-Industry-Infographic-300x231.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic illustrating LoRaWAN applications in smart industry sectors like oil & gas, manufacturing, and power generation.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, bright colors, pastel colors, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://lora-alliance.org/wp-content/webp-express/webp-images/uploads/2024/03/aboutlorawan-benefits-05-273x300.jpg.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of farmland with glowing blue network arcs overlaying the landscape, symbolizing connectivity.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, transparent, pattern, autumnal colors, analogous colors, bright colors, landscape, abstract, architectural, graphic design, illustration, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://lora-alliance.org/wp-content/webp-express/webp-images/uploads/2023/01/vertical-cities-feature-05-300x200.jpg.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black trash bin on a city sidewalk with blurred cars and buildings in the background, captured with long exposure.
+- Keywords: natural, moderate, light on subject, rule of third, corner shot, audience perspective, blurred, textured, pattern, monotone, grayscale, two tone, street, architectural, candid, photorealism, graphic design, typography, motion blur, partly focused subject, shallow depth of field, long exposure, motion capture, asymmetry
+
+#### Image 4
+
+<img src="https://lora-alliance.org/wp-content/webp-express/webp-images/uploads/2023/01/vertical-industry-feature-04-300x198.jpg.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five tall industrial silos with colored bands stand against a bright blue sky with fluffy white clouds.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, textured, bright colors, two tone, complementary colors, architectural, landscape, sky, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 5
+
+<img src="https://lora-alliance.org/wp-content/webp-express/webp-images/uploads/2023/01/vertical-utilities-feature-03-300x200.jpg.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of three columns of electric meters with digital displays, mounted on a gray panel, each secured with a lock.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, textured, light, grayscale, monotone, two tone, still-life, architectural, product, photorealism, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://lora-alliance.org/wp-content/webp-express/webp-images/uploads/2025/11/Screenshot-2025-11-05-at-9.40.25-AM-768x595.jpg.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant abstract network of glowing nodes and connecting lines in warm and cool tones, with a text overlay labeled 'ARTICLE'.
+- Keywords: bright, colored, light on subject, centered composition, corner shot, altered perspective, blurred, gradient, dark, bright colors, complementary colors, sunset colors, abstract, graphic design, staged, illustration, text heavy, bokeh effect, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://lora-alliance.org/wp-content/webp-express/webp-images/uploads/2025/05/device-maker-journey-devices-300x240.png.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustration of a pressure gauge, motion sensor, and smoke detector on a yellow background, representing smart home or industrial monitoring systems.
+- Keywords: bright, light on subject, soft, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, two tone, analogous colors, still-life, product, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, cut-out, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://lora-alliance.org/wp-content/webp-express/webp-images/uploads/2023/01/vertical-buildings-feature-04-300x200.jpg.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern office interior with large windows, 'THE OFFICE' text on glass, and desks under natural sunlight.
+- Keywords: natural, bright, light glare, corner shot, centered composition, audience perspective, transparent, textured, monotone, two tone, bright colors, architectural, interior, staged, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
+#### Image 9
+
+<img src="https://lora-alliance.org/wp-content/webp-express/webp-images/uploads/2024/03/aboutlorawan-benefits-03-273x300.jpg.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing blue digital padlock on a circuit board, symbolizing cybersecurity, with a blurred tech background.
+- Keywords: colored, light on subject, bright, centered composition, high angle photo, vertical composition, blurred, textured, dark, monotone, aquatic colors, two tone, abstract, still-life, product, graphic design, illustration, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, pixelated image
+
+#### Image 10
+
+<img src="https://lora-alliance.org/wp-content/webp-express/webp-images/uploads/2023/01/vertical-cities-feature-02-300x200.jpg.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a parking lot with cars, trees, and marked spaces under bright natural light.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, solid, dark, analogous colors, bright colors, two tone, architectural, landscape, street, photorealism, abstract, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

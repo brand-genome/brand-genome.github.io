@@ -179,6 +179,91 @@ visual_term_image_urls: {}
 - A healthy, inclusive and resilient world through root and tuber systems.
 - CIP delivers innovative science-based solutions to enhance access to affordable nutritious food, foster inclusive sustainable business and employment growth, and drive climate resilience of root and tuber agri-food systems.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cipotato.org/wp-content/uploads/2021/05/Web-Hugo-Campos-300x300.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man smiling in a portrait shot with a blurred natural background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, dark, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://cipotato.org/wp-content/uploads/2026/04/202604-CIP-Matilde-1024x806.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized product illustration of CIP-MATILDE potatoes with leaves, flowers, and processed forms like chips and fries on a soft gradient background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, gradient, solid, light, pastel colors, bright colors, analogous colors, product, still-life, botanical, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://cipotato.org/wp-content/uploads/2018/07/Volante-2-350x350.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for laboratory rental services, featuring lab equipment and text overlay on a green and white background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, blurred, solid, light, two tone, bright colors, analogous colors, interior, product, staged, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cipotato.org/wp-content/uploads/2021/02/FOTO-ASIA-CIP-WEB-ESP-447x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Farmers harvest potatoes in a field, sorting them into boxes under an overcast sky, with text overlay highlighting CIP's contributions to improved potato and sweet potato varieties.
+- Keywords: natural, moderate, light on subject, high angle photo, rule of third, centered composition, textured, blurred, gradient, bright colors, analogous colors, complementary colors, candid, landscape, botanical, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://cipotato.org/wp-content/uploads/2024/10/202409-Banner-web-Science-goals-urban-food-systems-500x139.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bustling market scene with workers handling sacks of potatoes, under natural lighting and a wide-angle perspective.
+- Keywords: natural, moderate, light on subject, panorama view, rule of third, audience perspective, textured, wood, dark, autumnal colors, analogous colors, bright colors, street, candid, amateur, photorealism, text heavy, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 6
+
+<img src="https://cipotato.org/wp-content/uploads/2022/10/202210-Blog-Launch-Initiatives-CGIAR-382x300.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in traditional hats and sweaters sit together, holding potatoes, against a textured concrete wall.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, solid, dark, bright colors, analogous colors, autumnal colors, group, portrait, candid, photorealism, vintage, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://cipotato.org/wp-content/uploads/2026/04/202604-Anuncio-CIP-Crocante-381x300.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product image of potatoes with a cut half, showcasing crispy fries in a circular inset, against a soft gradient background with bold text.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, gradient, solid, light, pastel colors, analogous colors, sunset colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://cipotato.org/wp-content/uploads/2026/04/202604-Anuncio-CIP-Pollera-381x300.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three potatoes with one cut open, showcasing yellow flesh, alongside a circular inset of fries, on a gradient background with bold text 'CIP-PODEROSA POLLERA'.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, gradient, solid, light, pastel colors, analogous colors, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://cipotato.org/annualreport2017/wp-content/uploads/sites/7/2018/08/CIP-genebank-Luis-Salazar00100.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a lab coat examines plant samples in a greenhouse filled with rows of glass containers under bright lighting.
+- Keywords: bright, light on subject, soft, rule of third, centered composition, audience perspective, textured, blurred, monotone, bright colors, analogous colors, candid, portrait, botanical, photorealism, incomplete art, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://cipotato.org/wp-content/uploads/2025/11/202511-Banner-web-CIP-at-GB11-Side-event-Cryo-Vault-500x139.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in lab gear handles cryogenic materials in a promotional graphic for a regional cryohub event.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, gradient, solid, light, pastel colors, analogous colors, two tone, staged, portrait, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

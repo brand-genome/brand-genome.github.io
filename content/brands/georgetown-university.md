@@ -80,6 +80,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.georgetown.edu/wp-content/uploads/2025/04/DSC_8952-Enhanced-NR-300x200.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black jacket holds two red folders labeled 'NOSES' from Georgetown University, seated at a table with a red bag beside her.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, blurred, two tone, analogous colors, bright colors, portrait, candid, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.georgetown.edu/wp-content/uploads/2025/07/germs.car-11_Original-1-300x225.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Georgetown EMS supervisor vehicle with flashing red lights, parked outdoors with trees in the background.
+- Keywords: colored, light on subject, natural, corner shot, rule of third, point of view shot, blurred, textured, dark, bright colors, complementary colors, two tone, action, candid, street, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://accessibility.georgetown.edu/wp-content/uploads/sites/412/2023/01/88676D64-4D51-4A0D-82AC-FC295162D64B-2-768x622.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people interact at an outdoor event under a tent, with a colorful LEGO display on a table and autumn foliage in the background.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, bright colors, autumnal colors, complementary colors, candid, amateur, group, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.georgetown.edu/wp-content/uploads/2022/02/First-Winter-DC-240x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person stands in a snowy yard, wearing a dark winter coat and beanie, with snow-covered branches and a wooden fence in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, wood, dark, monotone, grayscale, two tone, portrait, candid, amateur, photorealism, vintage, illustration, fully focused subject, mid shot, multiple focal points, low saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.georgetown.edu/wp-content/uploads/2025/06/IMG_0232-300x200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A religious ceremony with clergy in white and gold vestments, one holding a book, in a dimly lit, ornate interior.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, dark, monotone, analogous colors, pastel colors, candid, group, historical, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.georgetown.edu/wp-content/uploads/2025/05/Fieldwork1-e1747667338261.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people wearing wide-brimmed hats under a bright blue sky, captured from a low-angle selfie perspective.
+- Keywords: bright, natural, light on subject, worm eye view, point of view shot, corner shot, solid, gradient, bright colors, analogous colors, two tone, candid, selfie, portrait, photorealism, incomplete art, asymmetry, close up shot, fully focused subject, shallow depth of field, high contrast, negative space
+
+#### Image 7
+
+<img src="https://guq.qatar.georgetown.edu/wp-content/uploads/2026/01/21A4043.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women sit on a couch in a modern lounge, with one using a laptop displaying a document from Georgetown University Qatar.
+- Keywords: soft, moderate, light on subject, point of view shot, audience perspective, low angle photo, blurred, textured, wood, analogous colors, pastel colors, bright colors, candid, group, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.georgetown.edu/wp-content/uploads/2023/09/6K1A6284-209x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a navy cardigan stands outdoors on a brick path, with a blurred background of buildings and greenery.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright, analogous colors, two tone, monotone, portrait, candid, staged, photorealism, vintage, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.georgetown.edu/wp-content/uploads/2025/04/scout-225x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black electronic device with antennas sits on a light wood-patterned floor, viewed from above.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, bird eye view, textured, wood, pattern, monotone, grayscale, two tone, product, still-life, interior, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://campusministry.georgetown.edu/wp-content/uploads/sites/500/2024/01/53279451997_d59bf429c6_k-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people poses on rocky outcrop overlooking a vast green valley under an overcast sky.
+- Keywords: natural, soft, light on subject, high angle photo, rule of third, centered composition, textured, blurred, bright, analogous colors, bright colors, group, landscape, amateur, photorealism, text heavy, staged, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

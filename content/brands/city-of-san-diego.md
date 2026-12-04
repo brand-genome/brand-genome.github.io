@@ -264,3 +264,88 @@ visual_term_image_urls: {}
 ##### Design Samples And Templates
 
 - No data was found in the selected collection for your question. This could be due to a system configuration issue, or there may not be relevant data matching your query. Suggestion: Try rephrasing your question with more specific information, or contact support if you believe this is a technical error.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sandiego.gov/sites/default/files/fjc-kids-room.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children play in a colorful indoor playroom with bookshelves, toys, and ocean-themed wall murals.
+- Keywords: bright, natural, light on subject, corner shot, audience perspective, centered composition, textured, pattern, gradient, bright colors, aquatic colors, complementary colors, interior, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.sandiego.gov/sites/default/files/wsc.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle landscape view of green hills, distant mountains, and a blue sky, framed by a wooden railing in the foreground.
+- Keywords: bright, natural, light on subject, high angle photo, rule of third, framed image, textured, gradient, bright colors, analogous colors, complementary colors, landscape, sky, botanical, photorealism, natural scene, outdoor environment, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.sandiego.gov/sites/default/files/card-california-building-code.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing a disabled access sign and a red cover of the 2016 California Building Code document.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, solid, textured, bright colors, two tone, complementary colors, architectural, product, still-life, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.sandiego.gov/sites/default/files/collage.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four candid scenes: blood pressure check, coffee shop interaction, and two men working on 3D modeling in a workshop.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, pattern, bright colors, analogous colors, complementary colors, candid, portrait, amateur, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.sandiego.gov/sites/default/files/styles/1200_width/public/2025-03/transportation-asphalt-overlay.jpg?itok=T-xi_FCI" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Construction workers paving a road under bright sunlight, with safety gear and equipment visible in an urban setting.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, corner shot, textured, solid, bright colors, complementary colors, analogous colors, street, action, candid, photorealism, incomplete art, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 6
+
+<img src="https://www.sandiego.gov/sites/default/files/styles/card/public/featurecontract.jpg?h=032fe7e1&amp;itok=FPTg-b0c" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a white shirt works with documents, calculator, and charts on a bright desk, suggesting financial or administrative tasks.
+- Keywords: bright, soft, light on subject, high angle photo, centered composition, point of view shot, solid, blurred, light, monotone, pastel colors, two tone, staged, still-life, product, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.sandiego.gov/sites/default/files/2025-07/card-esd-portal-resource.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document cover titled 'ESD Measure B Resource Document' for City of San Diego customers, set against a blurred cityscape background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, corner shot, blurred, gradient, light, two tone, bright colors, aquatic colors, product, landscape, still-life, graphic design, typography, text heavy, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.sandiego.gov/sites/default/files/2024-05/green-bin-truck.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A utility truck with a bucket lift drives down a sunny street lined with cars and trees, viewed from a low angle.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, street, candid, amateur, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 9
+
+<img src="https://www.sandiego.gov/sites/default/files/bp3.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child gazes at a brightly lit equestrian statue at night, with a historic building and flag in the background.
+- Keywords: light on subject, hard, bright, low angle photo, framed image, point of view shot, solid, dark, gradient, monotone, two tone, high contrast, historical, architectural, street, photorealism, incomplete art, fully focused subject, multiple focal points, wide angle shot, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.sandiego.gov/sites/default/files/galecourses-elibrary_0.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands typing on a laptop at a wooden desk with a blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, wood, textured, analogous colors, bright colors, two tone, candid, interior, still-life, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, asymmetry, negative space
+

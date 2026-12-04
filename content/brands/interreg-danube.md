@@ -202,3 +202,88 @@ visual_term_image_urls: {}
 - Moreover, all the visual materials under the Danube Transnational Programme “umbrella” must raise the awareness of the EU funding.
 - The colour scheme was developed to clearly label the thematic priorities axes of the programme. The colours were chosen to create a harmonic system with colours that match each other and provide good contrast to the central brand and colours of Interreg.
 - The colour scheme of the symbol, the 4 colours of the 4 splashes, are determined according to the 4 colours of the priorities covered by the Danube Transnational Programme.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://interreg.eu/media/gyad0na1/omar-masoud_by-bastian-paas_211202_174152_er_9269_2mpix.jpg?cc=0,0.12791666666666668,0,0.4970833333333333&amp;width=1500&amp;height=844&amp;v=1db730186fb2890?format=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a black chef's jacket with red trim, wearing glasses, in a softly lit kitchen environment.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, audience perspective, blurred, solid, light, two tone, analogous colors, bright colors, portrait, candid, interior, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://interreg.eu/media/wffdrazx/bsr-ie-article-uelle-jukk-5.jpg?width=1500&amp;height=844&amp;v=1db99a0e0c0a420?format=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A still-life display of Green Bite snack products with fresh vegetables on a tray, set against a softly blurred background.
+- Keywords: soft, natural, light on subject, centered composition, high angle photo, audience perspective, blurred, pattern, dark, bright colors, analogous colors, autumnal colors, still-life, product, candid, text heavy, graphic design, photorealism, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://interreg.eu/media/knagldya/aza4ice_v8hmgqrv-scaled.jpeg?width=1500&amp;height=844&amp;v=1dcb794dfb7a6b0?format=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an orange shirt crouches by a calm blue lake, holding a long pole, surrounded by green shrubs in bright natural light.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, corner shot, solid, dark, textured, bright colors, complementary colors, aquatic colors, candid, landscape, amateur, photorealism, incomplete art, wave pattern, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://interreg.eu/media/0t5n33lz/new_interreg_web_themes_1200x1200.png?width=650&amp;height=650&amp;v=1db82d50985cc10?format=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of black-and-white photos in colorful outlined frames depicting sustainability, community, and European cooperation themes.
+- Keywords: natural, bright, soft, centered composition, altered perspective, framed image, textured, solid, transparent, grayscale, two tone, analogous colors, group, candid, portrait, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, cut-out, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://interreg.eu/media/ncyppvlf/hu_sl_g2v1.jpg?width=1500&amp;height=844&amp;v=1db7ba1f017bc00?format=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of cyclists riding on a dirt path through a grassy field on a sunny day, wearing helmets and casual gear.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, action, group, candid, photorealism, live stage, amateur, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://interreg.eu/media/curdr4bu/pexels-jill-wellington-1638660-40815.jpg?rxy=0.352,0.044016312754886794&amp;width=1500&amp;height=844&amp;v=1dc5af5eb555e00?format=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of two people jumping joyfully against a vibrant sunset over the ocean.
+- Keywords: natural, bright, light glare, rule of third, centered composition, low angle photo, gradient, textured, sunset colors, analogous colors, bright colors, action, group, candid, photorealism, silhouette, incomplete art, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://interreg-danube.eu/storage/images/d658405a-cd1e-4403-a71b-b91d1666c5e4.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of volunteers in high-visibility vests load large yellow trash bags onto a tractor trailer in an outdoor field.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, gradient, blurred, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://interreg.eu/media/izigstvp/adrinet_thumb_video.png?width=1500&amp;height=844&amp;v=1db78b829ed6160?format=webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a historic castle with red roofs surrounded by lush green trees and fields.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, centered composition, blurred, textured, gradient, bright colors, analogous colors, autumnal colors, architectural, landscape, historical, photorealism, vintage, illustration, motion blur, partly focused subject, shallow depth of field, motion capture, radial blur, high saturation
+
+#### Image 9
+
+<img src="https://interreg.eu/media/tx0d2hn4/pexels-vlada-karpovich-4050291.jpg?width=1500&amp;height=844&amp;v=1db6f47a1614830?format=webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in glasses works on a laptop while sitting on a gray sofa in a cozy, well-lit living room with a mug beside her.
+- Keywords: natural, soft, light on subject, high angle photo, rule of third, centered composition, textured, wood, solid, monotone, analogous colors, pastel colors, interior, portrait, candid, photorealism, staged, illustration, fully focused subject, wide angle shot, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://interreg.eu/media/0llfrics/ultasonologist-marina-frint-dcavini.jpg?rxy=0.34571620998901137,0.14286327538098303&amp;width=1500&amp;height=844&amp;v=1dce451360b5af0?format=webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in black medical attire stands in a clinic next to an ultrasound machine, with anatomical posters on the wall behind her.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, light, textured, monotone, two tone, bright colors, portrait, interior, candid, photorealism, text heavy, illustration, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+

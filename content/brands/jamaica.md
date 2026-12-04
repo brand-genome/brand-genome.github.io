@@ -254,3 +254,88 @@ visual_term_image_urls: {}
 ##### Campaign Texture
 
 - Like our photography style and illustrated icons, another branding element that unites our campaign is the texture shown here. This texture was selected because it allows our photography, type and icons to stand out and be as legible as possible.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_188,q_65,w_640/v1/clients/jamaica/Blue_Mountains_4_6c05c3e2-3c26-4b22-9983-0f283b91415f.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of lush green hills, palm trees, and a river under an overcast sky, showcasing a serene tropical landscape.
+- Keywords: natural, soft, moderate, panorama view, bird eye view, high angle photo, textured, blurred, dark, monotone, analogous colors, low saturation, landscape, botanical, photorealism, vintage, wide angle shot, multiple focal points, partly focused subject, low contrast, asymmetry
+
+#### Image 2
+
+<img src="https://lcms-mysql-server.s3.us-east-2.amazonaws.com/jtbonline.org/wp-content/uploads/20260123174857/Procurement_23012026-768x620.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a coastal road in Jamaica with lush greenery and turquoise waves, overlaid with bold text for a tourist board proposal.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, blurred, bright colors, aquatic colors, complementary colors, landscape, staged, architectural, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://www.mot.gov.jm/sites/default/files/styles/wide/public/2026-06/HM%20JDA.JPG?itok=3HnNB6Ek" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks at a podium during a panel event with three seated attendees, floral arrangements, and nameplates visible.
+- Keywords: bright, light on subject, soft, audience perspective, rule of third, centered composition, textured, solid, pattern, bright colors, complementary colors, analogous colors, candid, group, live stage, photorealism, text heavy, wave pattern, multiple focal points, fully focused subject, mid shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.jtbonline.org/wp-content/uploads/Build-Today-for-Tomorrow.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant tourism poster for Jamaica featuring people, nature, and text promoting sustainable travel and cultural heritage.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, solid, textured, bright colors, complementary colors, analogous colors, landscape, staged, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.mot.gov.jm/sites/default/files/styles/470x320/public/photo_4_devon_house_limited_board.jpg?itok=IlPhFJFf" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of nine people posing together at an event, standing in front of banners with text and logos.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, wood, solid, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://www.mot.gov.jm/sites/default/files/styles/470x320/public/2023-12/DSC_4543.jpg?itok=coDQPGuf" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people, including men and women in business casual attire, stand together outdoors in front of a building with columns and a mural.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, pattern, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_400,q_65,w_600/v1/clients/jamaica/JamaicaHeartbeat_9791_45aea4f6-aae1-4ecf-a860-199db4568459.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively beach party with people dancing and raising hands under string lights, with speakers and a cloudy sky in the background.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, live stage, photorealism, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, motion capture
+
+#### Image 8
+
+<img src="https://media.muckrack.com/pitches/LyUW/images/chta-2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four individuals pose in front of a Caribbean Travel Marketplace banner at an event in Antigua & Barbuda.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, pattern, bright colors, aquatic colors, complementary colors, group, portrait, staged, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_316,q_65,w_320/v1/clients/jamaica/Trench_Town_Culture_Yard_1_7cd419f5-3d3b-4855-bd0d-a1a1b1157fa7.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant street mural celebrating reggae music with portraits of artists and a lion, painted on a yellow building under bright daylight.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, textured, solid, bright colors, analogous colors, complementary colors, street, architectural, historical, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.mot.gov.jm/sites/default/files/styles/470x320/public/dfs_3446.jpg?itok=J2mbB87w" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of formally dressed individuals engaged in conversation at an indoor event with warm lighting and wooden architectural details.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, rule of third, textured, wood, blurred, two tone, analogous colors, bright colors, candid, group, portrait, photorealism, vintage, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, neutral density filter
+

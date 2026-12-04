@@ -307,3 +307,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/Photos-Niger/_1024x9999_fit_center-center_90_none/2025_NIGER_AdpatECODallolBosso_application-compost-4.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in colorful headscarves dig in red soil with hoes in a dry, arid landscape with sparse greenery.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, solid, bright, bright colors, analogous colors, two tone, candid, landscape, amateur, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/_1920x9999_fit_center-center_90_none/Senegal_2019_AndrejIvanov_SIFermeture-43.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful group of diverse women and a man gather closely, smiling and laughing, with hands together and flowers, in a brightly lit indoor event setting.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, light, bright colors, complementary colors, analogous colors, group, candid, portrait, photorealism, text heavy, graphic design, close up shot, multiple focal points, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/Import/_1920x9999_fit_center-center_90_none/kay-fanm-formation-autorites-locales.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women in a meeting, seated around a wooden table with papers and materials, while one woman stands and speaks.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, solid, textured, wood, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, incomplete art, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/_1920x9999_fit_center-center_90_none/Screenshot-2025-06-02-at-11.10.17-AM_2025-06-02-151305_yaso.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five people pose in front of a traditional woven bamboo house under a shaded roof, with greenery and a palm tree nearby.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, rule of third, textured, wood, pattern, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, vintage, fully focused subject, multiple focal points, wide angle shot, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/Import/_1920x9999_fit_center-center_90_none/philippines-2014-dilipchinnakonda-typhoontacloban.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A weathered red rickshaw with number 0731 sits among debris and makeshift shelters under a vibrant sky.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, corner shot, textured, gradient, bright colors, complementary colors, analogous colors, street, historical, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/_1024x9999_fit_center-center_90_none/2010_19-05-16_Guatemala.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in traditional embroidered clothing sits indoors, surrounded by wooden beams and natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, wood, blurred, bright colors, complementary colors, autumnal colors, portrait, candid, interior, photorealism, vintage, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/_750x9999_fit_center-center_90_none/DSC07915bonne-dimension.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women in colorful traditional attire stand under a large tree, raising their hands in celebration.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, low angle photo, textured, background as frame, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/_1024x9999_fit_center-center_90_none/2464_19-05-16_Guatemala.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in traditional attire walk along a dirt path in a rural landscape, one holding a purple umbrella.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, candid, landscape, street, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 9
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/_1024x9999_fit_center-center_90_none/WhatsApp-Image-2025-11-27-at-12.58.11-PM-1.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two boys sort packaged goods into buckets outdoors, surrounded by motorcycles and debris under bright daylight.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, dark, wood, bright colors, analogous colors, candid, street, amateur, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://ceci-ressources.nyc3.cdn.digitaloceanspaces.com/uploads/_1920x9999_fit_center-center_90_none/Nepal_2021_Nikesh-Kakshapati_Makhmali_women_Cooperative-8-1-1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman sits in a lush green field, holding freshly harvested vegetables, with misty mountains in the background.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, portrait, candid, botanical, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+

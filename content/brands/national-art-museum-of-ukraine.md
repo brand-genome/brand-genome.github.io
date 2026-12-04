@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://namu.ua/wp-content/uploads/2025/05/exh_2024_1200x628-1024x536-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for an archaeological exhibition featuring a terracotta artifact, text in Ukrainian, and logos of cultural institutions.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, pattern, transparent, monotone, two tone, analogous colors, still-life, product, historical, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://namu.ua/wp-content/uploads/2025/05/modernizm_bryussel-1200x390.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional poster for 'In the Eye of the Storm' exhibition featuring abstract art and text on a pink background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, abstract, historical, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://namu.ua/wp-content/uploads/2025/05/img_5819-scaled-1-800x1200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman with blonde hair and blue eyes wears a black leather jacket and a beaded choker, standing in front of a wooden door.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, wood, two tone, analogous colors, bright colors, portrait, fashion, beauty, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://namu.ua/wp-content/uploads/2025/05/lektorii_2024_sq-1-3-1200x1200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white portrait of a man pointing, framed by geometric lines, with Ukrainian text promoting a museum lecture on underground Kharkiv.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, pattern, solid, textured, grayscale, two tone, monotone, portrait, historical, candid, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://namu.ua/wp-content/uploads/2025/05/virtualnyj-tur-fejsbuk-800x401.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A virtual tour of an art gallery showcasing paintings and a sculpture with overlaid Ukrainian text promoting the exhibit.
+- Keywords: moderate, soft, light on subject, corner shot, audience perspective, centered composition, dark, solid, textured, monotone, analogous colors, interior, historical, still-life, typography, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://namu.ua/wp-content/uploads/2025/05/kartynka-1200x1200.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design with Ukrainian text, a winged figure illustration, and bold typography on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, pastel colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://namu.ua/wp-content/uploads/2025/08/solomika_owl411-800x533.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gold medal in a red box and a certificate from the National Academy of Arts of Ukraine, displayed on a light background.
+- Keywords: bright, soft, light on subject, corner shot, high angle photo, centered composition, solid, light, transparent, two tone, analogous colors, bright colors, still-life, product, historical, text heavy, graphic design, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://namu.ua/wp-content/uploads/2025/05/03-1200x802.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people seated in an art gallery, attentively listening during an exhibition, with artworks and text panels on the walls.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, solid, wood, textured, bright colors, complementary colors, analogous colors, candid, group, interior, text heavy, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://namu.ua/wp-content/uploads/2025/05/Tyshenko_Igor_0000-1024x767.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a classical building with columns, framed by trees, under natural daylight.
+- Keywords: natural, moderate, light on subject, bird eye view, centered composition, high angle photo, textured, background as frame, dark, monotone, analogous colors, architectural, historical, landscape, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://namu.ua/wp-content/uploads/2025/05/469458109_1005026461660667_5670747631839912935_n-1200x628.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white graphic poster for an exhibition titled 'P.E.P. Istoryia' with dates, artists, logos, and a classical temple illustration.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, architectural, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

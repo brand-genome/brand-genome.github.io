@@ -169,6 +169,91 @@ visual_term_image_urls: {}
 - Please refer to actual PANTONE® color chips to accurately match and reproduce these brand colors on the surface you are using. The CMYK formula should be used as a "starting point." Work with your printer to determine the correct formula for your specific project.
 - The colors reproduced in this guide have not been evaluated by Pantone, Inc. for accuracy and may not match the PANTONE Color Standards.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.carleton.edu/uploads/sites/2/2024/11/Goodbye-Blue-Monday-Coffee-House-Downtown-Northfield_Original-Image_m72888-1.jpg?resize=1024,684&amp;crop=0,0,99,100" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant street scene featuring a coffee shop with red outdoor tables, brick buildings, and greenery in the foreground.
+- Keywords: natural, bright, soft, rule of third, corner shot, audience perspective, textured, solid, bright colors, analogous colors, autumnal colors, street, architectural, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://cdn.carleton.edu/uploads/sites/29/2021/06/Carleton-Arabic-minors-2021-scaled-e1765571647616.jpg?resize=1120,784&amp;crop=0,2,100,95" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing outdoors at a picnic table filled with food, surrounded by greenery and a house in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, high angle photo, textured, blurred, bright, bright colors, autumnal colors, analogous colors, group, candid, amateur, photorealism, vintage, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://cdn.carleton.edu/uploads/sites/471/2023/07/roger_jackson.jpeg?resize=512,384&amp;crop=9,0,77,100" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a checkered shirt gestures while speaking, with a blurred ornate background featuring religious or cultural decor.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, complementary colors, portrait, candid, interior, photorealism, text heavy, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cdn.carleton.edu/uploads/sites/2/2024/09/paul-shambroom.jpg?resize=700,394&amp;crop=0,15,100,70" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A roadside billboard displaying an American flag under a cloudy sky, with snow-dusted mountains and dry grass in the background.
+- Keywords: natural, soft, moderate, centered composition, rule of third, horizontal composition, textured, gradient, two tone, complementary colors, monotone, landscape, street, still-life, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, negative space, asymmetry, low saturation
+
+#### Image 5
+
+<img src="https://cdn.carleton.edu/uploads/sites/2/2024/10/Byerly-Inauguration-Weekend-Day-2-_Original-Image_m44225-scaled.jpg?resize=1024,682&amp;crop=0,0,99,100" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people pose with a marble bust at a podium in a wooden interior with stained glass windows.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, wood, textured, pattern, monotone, analogous colors, dark, group, portrait, staged, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://cdn.carleton.edu/uploads/sites/88/2023/01/IMG_4632.jpg?resize=1120,784&amp;crop=0,24,100,52" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman in formal attire stand together, holding a certificate during an award ceremony indoors.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, audience perspective, solid, textured, dark, monotone, two tone, low saturation, portrait, staged, candid, photorealism, text heavy, incomplete art, fully focused subject, mid shot, isolated focal point, low contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.carleton.edu/images/2026/3/20/NCAA_Champion_-_Nina_Schwab.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Nina Schwab holds her NCAA 1-Meter Diving Championship trophy at the 2026 DIII Swimming & Diving Championships, celebrated with confetti and team branding.
+- Keywords: light on subject, soft, bright, centered composition, framed image, audience perspective, blurred, solid, bright colors, complementary colors, two tone, portrait, staged, candid, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, cut-out
+
+#### Image 8
+
+<img src="https://cdn.carleton.edu/uploads/sites/37/2019/01/Hebrew-204-Poster-Session.jpg?resize=1120,700&amp;crop=0,17,100,83" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people examine a Hebrew informational poster in an indoor setting, with one pointing at the content.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, rule of third, solid, textured, wood, monotone, grayscale, two tone, candid, amateur, interior, text heavy, graphic design, typography, mid shot, fully focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://cdn.carleton.edu/uploads/sites/2/2024/08/Skinner-Chapel-Evening-Fall-drone_aerials_Original-Image_m73714-scaled.jpg?resize=800" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a historic stone church surrounded by autumn trees and campus buildings under warm golden hour light.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, bright, autumnal colors, bright colors, analogous colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 10
+
+<img src="https://cdn.carleton.edu/uploads/sites/43/2022/03/Photo-1-IMG_6451.jpg?resize=1120,784&amp;crop=0,3,100,93" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people socializing outdoors near a brick building, smiling and interacting casually in a sunny, candid setting.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, solid, blurred, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, incomplete art, multiple focal points, partly focused subject, wide angle shot, high saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

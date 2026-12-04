@@ -274,6 +274,91 @@ visual_term_image_urls: {}
 - Purpose Showcasing the year-round attractions of Irish rural life and the work of its residents in the 21st Century.
 - Personality Lively Unexpected Welcoming Forward-looking Optimistic
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.crowdriff.com/in-use/3849a129-00fd-cc2d-43de-6546d0203721/125.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dog stands on its hind legs at a market stall, reaching for treats while its owner and a vendor interact under a green canopy.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, point of view shot, textured, pattern, solid, bright colors, analogous colors, complementary colors, candid, street, amateur, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.limerick.ie/sites/default/files/styles/panel_image/public/media/images/2018-04/ballyhoura%20drive%20bruree%20810x456.jpg?itok=jwawp9W1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A historic stone mill with a waterwheel beside a rushing river, surrounded by greenery and rural buildings under an overcast sky.
+- Keywords: natural, moderate, soft, high angle photo, rule of third, centered composition, textured, blurred, analogous colors, autumnal colors, landscape, architectural, historical, photorealism, vintage, wide angle shot, multiple focal points, fully focused subject, asymmetry, low contrast
+
+#### Image 3
+
+<img src="https://www.limerick.ie/sites/default/files/styles/panel_image/public/media/images/2019-01/bed%20and%20biskits%20540x460.png?itok=5g25ADMP" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon dog peeking from a doghouse with the text 'Bed & Biskits' below, on a white background.
+- Keywords: bright, light on subject, soft, centered composition, framed image, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, product, graphic design, still-life, illustration, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, high saturation, negative space
+
+#### Image 4
+
+<img src="https://www.limerick.ie/sites/default/files/styles/tiled_block_image/public/media/images/2023-01/Galtymore%20150A3995%20550x550.jpg?itok=qoBoi45K" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of hikers examines a map in a misty, grassy landscape with forested hills in the background.
+- Keywords: natural, soft, moderate, rule of third, high angle photo, audience perspective, blurred, textured, dark, analogous colors, autumnal colors, candid, group, landscape, photorealism, incomplete art, multiple focal points, partly focused subject, wide angle shot, asymmetry, low contrast, negative space
+
+#### Image 5
+
+<img src="https://film.limerick.ie/sites/default/files/styles/four_by_three_small/public/images/production_info/River%20Shannon%20Aerial%203000x1996%20%28L.ie%29.jpg?itok=xgLho8lf&amp;c=86b1a6e0cedfa0b68b8f8db1724e3f79" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a cityscape with a river, bridges, and urban buildings under bright natural light.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, blurred, gradient, aquatic colors, analogous colors, bright colors, architectural, landscape, historical, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 6
+
+<img src="https://www.limerick.ie/sites/default/files/styles/panel_image/public/media/images/2023-11/Kilfinane%2C%20Co.%20Limerick_master_Ireland%27s%20Content%20Pool%20550x550.jpg?itok=MyS1jgJY" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, cloudy day on a quiet street lined with colorful houses, parked cars, and trees, viewed from street level.
+- Keywords: natural, bright, moderate, centered composition, rule of third, audience perspective, textured, gradient, bright colors, complementary colors, analogous colors, street, architectural, landscape, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.limerick.ie/sites/default/files/styles/tiled_block_image/public/media/images/2022-04/GEMS%20Graduations%20UL_06%20copy%20550x550.jpg?itok=GgtbXK73" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a phone capturing a group of graduates in caps and gowns, with the real group blurred in the background.
+- Keywords: natural, soft, light on subject, point of view shot, framed image, centered composition, blurred, transparent, light, grayscale, monotone, two tone, candid, group, amateur, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, low saturation, low contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.limerick.ie/sites/default/files/styles/double_image/public/media/images/2017-11/Limerick%20School%20of%20Art%20and%20Design%20403x456.jpg?itok=nCB5dIf2" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass extension adjoins a classical building with a green dome, viewed from a low angle under overcast skies.
+- Keywords: natural, moderate, soft, low angle photo, centered composition, vertical composition, transparent, textured, solid, aquatic colors, pastel colors, monotone, architectural, interior, historical, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.limerick.ie/sites/default/files/styles/panel_image/public/media/images/2017-03/St%20John%27s%20Cathedral%20810%20x%20456.jpg?itok=5r6Gej3d" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a grand cathedral with wooden pews, arched ceilings, and a golden altar illuminated by natural light.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, wood, dark, monotone, analogous colors, architectural, interior, historical, photorealism, vintage, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast
+
+#### Image 10
+
+<img src="https://www.limerick.ie/sites/default/files/styles/tiled_block_image/public/media/images/2023-02/Adare%20Limerick%200054%20810x456.jpg?itok=d7OFCM_e" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A charming thatched-roof cottage with stone and brick walls, white picket fence, and blue accents under a partly cloudy sky.
+- Keywords: natural, moderate, soft, low angle photo, vertical composition, centered composition, textured, wood, solid, autumnal colors, analogous colors, two tone, architectural, historical, landscape, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -381,3 +381,88 @@ visual_term_image_urls: {}
 ##### Working Groups
 
 - Working Groups are also formed of persons nominated by the parties to address specific policy issues and to present policy papers for approval by the Council.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.datocms-assets.com/87481/1769004079-25-04-23-6.jpg?auto=format&amp;fit=crop" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple sits side by side on a snowy rooftop, gazing at a distant town under an overcast sky.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, textured, blurred, light, monotone, two tone, grayscale, portrait, candid, landscape, photorealism, vintage, incomplete art, fully focused subject, mid shot, shallow depth of field, negative space, asymmetry, low saturation
+
+#### Image 2
+
+<img src="https://www.datocms-assets.com/87481/1757159943-image-1.jpeg?auto=format&amp;w=650" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks at a podium with others behind her, in front of a flag, in a formal indoor setting.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, textured, blurred, gradient, analogous colors, bright colors, two tone, group, candid, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.datocms-assets.com/87481/1778246500-group-photo.jpg?auto=format&amp;dpr=0.4&amp;w=2500" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing outdoors on a grassy hill with EU flags and signs, trees and a dome structure in the background.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, bird eye view, textured, blurred, bright, bright colors, analogous colors, complementary colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.datocms-assets.com/87481/1773922956-1773911980241-jesse-klaver.jpg?auto=format&amp;dpr=0.37&amp;w=2736" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks on stage with a cheering crowd in the background, many wearing green scarves with political text.
+- Keywords: light on subject, colored, soft, rule of third, centered composition, audience perspective, blurred, dark, gradient, complementary colors, bright colors, analogous colors, live stage, portrait, group, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.datocms-assets.com/87481/1743593324-imad-alassiry-ojkjeda-vco-unsplash.jpg?auto=format&amp;fit=crop" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Turkish flag waving in front of the blurred Galata Tower under a clear sky.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, blurred, gradient, textured, two tone, bright colors, complementary colors, architectural, landscape, historical, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://www.datocms-assets.com/87481/1738935208-icc-crediticc-website.jpg?auto=format&amp;fit=crop" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue sign for the International Criminal Court in front of a modern glass building on a sunny day.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, audience perspective, solid, textured, two tone, monotone, bright colors, architectural, candid, still-life, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.datocms-assets.com/87481/1762336161-mamdani.jpg?auto=format&amp;fit=crop" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowd at a nighttime rally holds signs for 'Zohran' and affordable housing, illuminated by bright lights with motion blur effects.
+- Keywords: bright, light glare, colored, worm eye view, audience perspective, altered perspective, blurred, dark, textured, bright colors, complementary colors, sunset colors, candid, street, group, text heavy, graphic design, vintage, motion blur, radial blur, multiple focal points, long exposure, motion capture, high contrast
+
+#### Image 8
+
+<img src="https://www.datocms-assets.com/87481/1750319319-american-public-power-association-513dbrmj_5w-unsplash.jpg?auto=format&amp;fit=crop" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of solar panels in a grassy field under a bright blue sky with scattered white clouds.
+- Keywords: natural, bright, light on subject, low angle photo, fish eye view, panorama view, textured, gradient, bright colors, complementary colors, analogous colors, landscape, sky, architectural, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 9
+
+<img src="https://www.datocms-assets.com/87481/1757515183-20250910_ep-189906a_pb9_eg_0034-medium.jpg?auto=format&amp;fit=crop" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a mustard jacket speaks at a blue EU podium with flags and blurred background figures.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, dark, bright colors, complementary colors, analogous colors, portrait, staged, candid, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.datocms-assets.com/87481/1773825319-3dxp0jd-lebanon.jpg?auto=format&amp;fit=crop" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Dense urban cityscape with thick smoke rising from buildings under a clear blue sky.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, gradient, monotone, analogous colors, bright colors, landscape, architectural, action, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+

@@ -250,6 +250,91 @@ visual_term_image_urls: {}
 - Web RGB color preview; sRGB IEC61966-2.1 profile
 - Print CMYK color preview; U.S. Web Coated (SWOP) v2 profile
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.lwv.org/sites/default/files/styles/800_wide/public/51657084806_2d82b017b2_k.jpg?itok=CG77oMjk" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of protesters holding signs advocating for voting rights and DC statehood under a clear blue sky.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, textured, autumnal colors, bright colors, high contrast, candid, group, street, text heavy, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.lwvwa.org/resources/Pictures/legacy.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand gently holding a small green sprout against a blurred natural background, symbolizing growth and care.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, vertical composition, blurred, textured, bright colors, analogous colors, complementary colors, botanical, still-life, staged, photorealism, graphic design, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.lwv.org/sites/default/files/styles/lwv_inline_image/public/NVRD%20Activation%20in%20Wake%20County%2C%201.jpg?itok=DlOqw0xq" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women pose with a 'VOTE 411' sign at a League of Women Voters event, promoting election information.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, wood, bright colors, complementary colors, pastel colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.lwv.org/sites/default/files/styles/lwv_upcoming_list_image_16_9_/public/Blogs%20%287%29_3.png?itok=nfJjspjp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women protest with signs advocating reproductive rights, standing before a stylized courthouse and a ladder, in a pastel-toned illustration.
+- Keywords: soft, colored, light on subject, centered composition, audience perspective, vertical composition, gradient, solid, textured, pastel colors, sunset colors, analogous colors, illustration, group, abstract, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://b2489871.smushcdn.com/2489871/wp-content/uploads/2026/01/League-of-Women-Voters-of-Saratoga-County.jpg?lossy=2&amp;strip=1&amp;webp=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people holding protest signs with constitutional quotes and slogans at an outdoor rally.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright, bright colors, analogous colors, complementary colors, group, candid, street, text heavy, photorealism, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://b2489871.smushcdn.com/2489871/wp-content/uploads/2025/08/DSC03247-1536x1024.jpg?lossy=2&amp;strip=1&amp;webp=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a lecture hall clapping, seated at wooden desks with nameplates, under bright indoor lighting.
+- Keywords: bright, soft, light on subject, audience perspective, point of view shot, rule of third, wood, textured, solid, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://www.lwv.org/themes/custom/primary_bootstrap/img/timeline/1972.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white photo of women marching with signs demanding constitutional equality and women's rights.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, solid, dark, grayscale, monotone, two tone, street, historical, group, text heavy, typography, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://b2489871.smushcdn.com/2489871/wp-content/uploads/2023/08/LWV-CitizenLobbyist_2024_1.jpg?lossy=2&amp;strip=1&amp;webp=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A poster for 'The Citizen Lobbyist' featuring a blue-toned legislative chamber with overlaid text promoting civic engagement.
+- Keywords: moderate, soft, colored, bird eye view, centered composition, vertical composition, gradient, solid, dark, monotone, two tone, grayscale, architectural, interior, historical, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.lwv.org/sites/default/files/52552752091_533d7c3a26_b.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of League of Women Voters supporters gather in front of the Supreme Court, holding signs and banners promoting democracy and voter empowerment.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, audience perspective, textured, solid, light, bright colors, complementary colors, analogous colors, group, candid, historical, text heavy, photorealism, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.lwvwa.org/resources/Pictures/Thank%20You.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An American flag waves against a clear blue sky with overlaid text thanking volunteers for promoting an informed electorate.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, horizontal composition, solid, gradient, bright colors, complementary colors, analogous colors, landscape, sky, staged, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

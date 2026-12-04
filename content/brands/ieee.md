@@ -81,6 +81,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://standards.ieee.org/wp-content/uploads/2026/01/HealthCare-NewsItem-MDDI-DeviceIndustry.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits calmly as a humanoid robot checks her blood pressure in a futuristic, blue-toned medical setting.
+- Keywords: soft, light on subject, colored, point of view shot, centered composition, audience perspective, solid, blurred, light, monotone, aquatic colors, pastel colors, staged, portrait, interior, photorealism, graphic design, illustration, fully focused subject, shallow depth of field, isolated focal point, low saturation, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://site.ieee.org/sb-isi/files/2018/01/sponsorship2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five students collaborate at a table with papers and water, smiling at the camera in a classroom setting.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, solid, light, transparent, bright colors, analogous colors, pastel colors, group, candid, amateur, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, mid shot, high saturation, asymmetry
+
+#### Image 3
+
+<img src="https://iln.ieee.org/CServer/HomepageFeed/10AD9EB63A7348638E794D4AA149D157/E4TP.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop on a wooden desk with digital holograms, bookshelves in the background, and text 'English for Technical Professionals'.
+- Keywords: bright, light on subject, light glare, centered composition, audience perspective, vertical composition, blurred, wood, textured, bright colors, complementary colors, sunset colors, staged, still-life, product, graphic design, typography, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://life.ieee.org/wp-content/uploads/in-memorandum-800x419.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gradient teal background with centered white text 'In Memoriam' in a clean, minimalist design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, gradient, solid, dark, monotone, aquatic colors, analogous colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 5
+
+<img src="https://standards.ieee.org/wp-content/uploads/2026/06/AIEthics-5Things-Blog-1920x1080-1-768x432.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic close-up of a human eye with digital overlays, glowing blue, set against a dark, tech-themed background.
+- Keywords: dark, colored, light on subject, centered composition, point of view shot, altered perspective, blurred, transparent, monotone, aquatic colors, grayscale, portrait, abstract, staged, graphic design, illustration, text heavy, close up shot, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://standards.ieee.org/wp-content/uploads/2025/04/A_Rural-Communications_AdobeStock-318594321-1280x720-1-300x169.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall communication tower stands in silhouette against a gradient blue sky with distant mountains at twilight.
+- Keywords: dark, natural, colored, rule of third, vertical composition, low angle photo, gradient, solid, monotone, aquatic colors, analogous colors, landscape, sky, amateur, photorealism, silhouette, incomplete art, wide angle shot, fully focused subject, multiple focal points, negative space, high contrast
+
+#### Image 7
+
+<img src="https://site.ieee.org/sb-isi/files/2017/10/21616378_1692662860778863_7489026692660087819_n.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing around large blue letters spelling 'IEEE' in a well-lit indoor atrium with decorative elements and balloons.
+- Keywords: natural, bright, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, solid, bright colors, analogous colors, complementary colors, group, candid, amateur, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://standards.ieee.org/wp-content/uploads/import/Sensors-Connectivity-HD-1024x576.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing blue network of connected dots and lines against a dark, blurred background, evoking digital connectivity and technology.
+- Keywords: colored, dark, light on subject, centered composition, horizontal composition, altered perspective, blurred, gradient, monotone, aquatic colors, analogous colors, abstract, still-life, staged, graphic design, illustration, wave pattern, bokeh effect, shallow depth of field, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://standards.ieee.org/wp-content/uploads/2023/05/Blockchain_iStock-892092132-1281x853-757a5e6-150x84.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing blue abstract chain structure with luminous particles, set against a dark background, evoking digital or molecular connectivity.
+- Keywords: colored, light on subject, soft, centered composition, altered perspective, point of view shot, dark, blurred, solid, monotone, aquatic colors, analogous colors, abstract, still-life, product, illustration, graphic design, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://ieeexplore.ieee.org/xploreAssets/images/absImages/00487252.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scanned document page with text-heavy academic content, featuring a title, author, abstract, and sections in a structured layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, amateur, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

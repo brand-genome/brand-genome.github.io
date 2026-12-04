@@ -254,6 +254,91 @@ visual_term_image_urls: {}
 - Never use the full coloured ADEC -Schools Logo on a coloured background. In situations where you cannot avoid placing the logo on images, the Sub-brand logo should not be overpowered by the image, nor should the colours of the image and logo clash with each other.
 - On special applications motif should be in full color, word mark and tagline in silver.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/About-Us/HE-Mubarak-AlMheiri-final.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a man in traditional white attire with a black headband, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, transparent, monotone, two tone, bright colors, portrait, staged, professional, photorealism, cut-out, symmetric, fully focused subject, close up shot, isolated focal point, high contrast
+
+#### Image 2
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Contact/B2B-building-ADEK-office.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern glass buildings with blue and white geometric patterns under a clear blue sky, framed by palm trees in the foreground.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, corner shot, solid, gradient, two tone, bright colors, complementary colors, architectural, landscape, sky, photorealism, graphic design, wave pattern, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Highlights/ADEK-Policies-Website_School-Banner-_Arabic.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized abstract design with black geometric patterns and a white circular element on a solid blue background.
+- Keywords: bright, colored, light on subject, corner shot, vertical composition, asymmetry, solid, monotone, two tone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/doorpages-images/private-schools-2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line of young children in school uniforms sitting side by side, with a focus on the girl in the foreground, against a blue background.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, rule of third, solid, blurred, dark, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/News/News-Thumbnails/NAE---Site-Day-View-final.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern circular architectural complex surrounded by greenery and water, featuring intricate white patterns and pathways.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, monotone, aquatic colors, bright colors, architectural, landscape, abstract, illustration, graphic design, asymmetry, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Promo-with-title/Education-Policies.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract graphic design with blue circular shapes and black wave patterns on a white background.
+- Keywords: bright, light on subject, soft, centered composition, bird eye view, vertical composition, solid, pattern, textured, two tone, bright colors, monotone, abstract, graphic design, typography, wave pattern, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/News/News-Thumbnails/Pre-Departure-Program.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of men in traditional white attire laugh and interact at a table with blue text decor during a lively event.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, rule of third, blurred, solid, light, monotone, bright colors, two tone, candid, group, live stage, typography, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Programmes/School-Camp.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based graphic with Arabic and English text on a soft blue-to-white gradient background, promoting school break camps.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, gradient, solid, light, pastel colors, two tone, monotone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/News/News-Thumbnails/Summer-Break-Camps---Thumb.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three vertical panels showing hands crafting, a basketball player, and a person with headphones, each with distinct lighting and focus.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, point of view shot, blurred, gradient, textured, bright colors, analogous colors, pastel colors, candid, still-life, product, graphic design, typography, text heavy, shallow depth of field, partly focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Promo-with-title/Invest-in-Higher-Education.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Men in traditional attire working on computers in a bright, modern classroom setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, solid, bright, monotone, bright colors, analogous colors, candid, portrait, group, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

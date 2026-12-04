@@ -92,6 +92,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://mkt-europe.global.fujitsu.com/l/995992/2025-06-16/822hs/995992/1750073931DDOPFRSB/momentum_MKTG0650055_Momentum_LP_Banner_FJANC_MAR_27.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hiker stands on a mountain ridge at sunrise, overlooking layered valleys, with a gradient text panel on the left.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, panorama view, gradient, blurred, textured, bright colors, sunset colors, analogous colors, landscape, candid, staged, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://sports.jp.fujitsu.com/sports/wp-content/uploads/2026/02/Season_book_2025-2026_H1-768x1086.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Fujitsu Sports Season Book 2025-2026 cover featuring athletes in action, with a gradient background and prominent branding.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, low angle photo, gradient, blurred, solid, bright colors, analogous colors, two tone, action, group, staged, graphic design, typography, text heavy, multiple focal points, partly focused subject, shallow depth of field, high contrast, asymmetry, motion capture
+
+#### Image 3
+
+<img src="https://sports.jp.fujitsu.com/trackfield/wp-content/uploads/2025/09/R5MA2128-1-1280x853.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three male athletes competing in a hurdle race on a red track, captured mid-action with focused expressions and dynamic movement.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, pattern, textured, blurred, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, motion capture, high contrast, vanishing point
+
+#### Image 4
+
+<img src="https://sports.jp.fujitsu.com/redwave/wp-content/uploads/2026/03/DSC_0676-1280x853.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female basketball player in a white and red uniform dribbling the ball during a game in a gym with blurred spectators in the background.
+- Keywords: bright, light on subject, soft, low angle photo, centered composition, audience perspective, blurred, textured, wood, bright colors, analogous colors, two tone, action, candid, sports, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://sports.jp.fujitsu.com/sports/wp-content/uploads/2023/06/20230528-03-1280x853.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people walking outdoors on a sunny day, including a woman pushing a stroller, in a park-like setting.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, pastel colors, candid, street, group, photorealism, incomplete art, asymmetry, fully focused subject, multiple focal points, wide angle shot, high contrast
+
+#### Image 6
+
+<img src="https://sports.jp.fujitsu.com/sports/wp-content/uploads/2023/06/sdgs_bn-600x188.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A runner in motion on a track with a green graphic overlay promoting Fujitsu Sports SDGs and sustainability through sports.
+- Keywords: bright, natural, light on subject, rule of third, low angle photo, audience perspective, blurred, gradient, solid, bright colors, two tone, complementary colors, action, sports, candid, graphic design, typography, text heavy, motion blur, shallow depth of field, partly focused subject, motion capture, high contrast, negative space
+
+#### Image 7
+
+<img src="https://sports.jp.fujitsu.com/sports/wp-content/uploads/2024/09/DSC_9291-1280x853.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female basketball player in white dribbles the ball during a game, defended by an opponent in red, with spectators in the background.
+- Keywords: bright, light on subject, hard, low angle photo, rule of third, audience perspective, blurred, textured, dark, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://sports.jp.fujitsu.com/frontiers/wp-content/uploads/2022/02/pose-600x77.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon wolf mascot in a red jersey performs various football actions against a plain light background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, rule of third, solid, light, transparent, bright colors, complementary colors, two tone, action, staged, product, cartoon, illustration, graphic design, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high contrast
+
+#### Image 9
+
+<img src="https://status.jp.fujitsu.com/static/img/fj-image.115ab573.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle cityscape at dusk with illuminated skyscrapers, busy highways, and a gradient blue sky.
+- Keywords: natural, moderate, colored, bird eye view, high angle photo, panorama view, gradient, blurred, dark, monotone, analogous colors, aquatic colors, architectural, landscape, cityscape, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, long exposure, high contrast, motion capture
+
+#### Image 10
+
+<img src="https://sports.jp.fujitsu.com/frontiers/wp-content/uploads/2020/08/header-min-768x168.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red football with ribbons lies on a green turf field beside a white yard line, captured in bright natural light.
+- Keywords: natural, bright, light on subject, panorama view, low angle photo, rule of third, textured, solid, bright colors, two tone, complementary colors, still-life, product, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/623b578041aa1f5fc6e3adc2/698a14fe5e54bbaf06061bb9_delta-force-key-vision-p-500.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of armored soldiers in a smoky, fiery battlefield, with intense lighting and futuristic gear, captured in a dynamic, action-packed scene.
+- Keywords: colored, hard, light on subject, point of view shot, centered composition, altered perspective, blurred, dark, textured, sunset colors, analogous colors, high contrast, action, group, staged, photorealism, illustration, graphic design, shallow depth of field, multiple focal points, partly focused subject, asymmetry, motion capture
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/625fe439fb70a9d901e138ab/65bd47a45d4a9bbc56cec69e_04_112023_discord_enforcement_policies_1.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant cartoon illustration of a dog carrying a book, flowers with eyes, and a person's feet in colorful socks, set against a gradient background.
+- Keywords: bright, colored, light on subject, worm eye view, point of view shot, altered perspective, gradient, pattern, bright colors, complementary colors, analogous colors, abstract, still-life, botanical, illustration, cartoon, graphic design, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, artificial shadow
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/676ece60d127d260d88ad181_Frame%201073712903-p-800.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A celebratory pop-up with a futuristic game illustration and text announcing a new decoration, set against a dark, colorful, blurred background.
+- Keywords: dark, colored, light on subject, centered composition, framed image, audience perspective, blurred, gradient, bright colors, galaxy colors, complementary colors, illustration, action, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, high saturation, asymmetry
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/623b578041aa1f5fc6e3adc2/698b03c76010effb72a1cef6_2024_10_DiscordBlog_Safety-5%20(1).png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two cartoon characters interact with toggle switches on a green gradient background, symbolizing choices or settings.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, gradient, solid, bright colors, pastel colors, analogous colors, staged, product, illustration, cartoon, graphic design, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/625fe439fb70a9d901e138ab/6a05915f6489bc12412727ae_Supporting%20Youth%20Mental%20Health%20(1)-p-800.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cheerful blue robot sits in a blue pot surrounded by green plants and floating leaves on a soft yellow background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, audience perspective, solid, light, gradient, pastel colors, bright colors, analogous colors, still-life, botanical, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, mid shot, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/675005dc03927e9683fcaaee_Footer-p-2000.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of stylized cartoon characters in vibrant purple tones, posed against a transparent background, featuring Discord-themed apparel and accessories.
+- Keywords: bright, colored, light on subject, centered composition, rule of third, vertical composition, transparent, solid, bright colors, pastel colors, analogous colors, group, portrait, staged, illustration, cartoon, graphic design, fully focused subject, isolated focal point, multiple focal points, cut-out, high saturation, asymmetry
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/64a5c9b18aeb2461e2b21c85_image2.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cheerful wizard-like character with a staff and scroll interacts with a blue robot in a vibrant, starry purple sky.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, solid, gradient, bright colors, pastel colors, complementary colors, illustration, cartoon, staged, graphic design, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/625fe439fb70a9d901e138ab/68656b1f5e028b1d8bf27fb5_2024_10_DiscordBlog_Safety-5.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style image with two characters and toggle switches on a green gradient background, featuring checkmarks and crosses.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, gradient, solid, bright colors, pastel colors, analogous colors, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/625fe439fb70a9d901e138ab/68d62e0122eaa4509735f6fa_SDK_Comms%20Header.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split-screen graphic showing a Discord chat on the left and an in-game whisper chat with a blurred game scene and controller on the right.
+- Keywords: dark, colored, soft, centered composition, point of view shot, vertical composition, gradient, blurred, pastel colors, analogous colors, two tone, staged, graphic design, abstract, illustration, text heavy, shallow depth of field, partly focused subject, blurred background, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/625fe439fb70a9d901e138ab/68cda06218632832b64c3540_SNAP_DarkKeyArt_5670x315411-p-500.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant illustration of Marvel characters in dynamic poses, surrounded by glowing effects and floating cubes, promoting the game Marvel Snap.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, low angle photo, gradient, dark, blurred, bright colors, complementary colors, galaxy colors, action, group, staged, illustration, graphic design, cartoon, radial blur, multiple focal points, fully focused subject, high contrast, asymmetry, motion capture
+
+
 ## Additional Properties
 
 | Property | Value |

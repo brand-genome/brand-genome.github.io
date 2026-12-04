@@ -205,3 +205,88 @@ visual_term_image_urls: {}
 - En la parte trasera del cuaderno encontramos la parrilla de logos al pie.
 - Se han disenado dos tipos de sobres para el envio de comunicaciones y cartas. Por un lado, el sobre americano (220x110mm) y, por otro, el sobre C4 (229x324mm) para documentos que no se puedan plegar.
 - Documento disponible en Adobe Illustrator.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://capacity4dev.europa.eu/sites/default/files/styles/square_thumbnail/public/images/2023-05/Biodiversity%20%26%20Ecosystem%20services.jpg?itok=Rcv4RK8D" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bee perches on a vibrant purple flower with a soft green blurred background, captured in sharp macro detail.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, vertical composition, blurred, solid, green, bright colors, complementary colors, analogous colors, botanical, still-life, action, photorealism, macro, macro shot, shallow depth of field, isolated focal point, high saturation, high contrast, bokeh effect
+
+#### Image 2
+
+<img src="https://civipol.fr/sites/default/files/styles/large/public/2019-04/2018MINT0668_048_PLR0582.jpg?itok=1Q-llIHc" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand using a touchscreen kiosk to enter data while holding an ID card.
+- Keywords: moderate, soft, light on subject, point of view shot, corner shot, high angle photo, blurred, gradient, solid, monotone, pastel colors, two tone, candid, product, still-life, text heavy, photorealism, graphic design, shallow depth of field, close up shot, partly focused subject, asymmetry, negative space, low contrast
+
+#### Image 3
+
+<img src="https://civipol.fr/sites/default/files/styles/large/public/2024-03/DSC08038.jpg?itok=bZkoAi_U" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speaker at a podium during a conference on EU-LAC justice partnership, with a large screen displaying event details and seated panelists in the background.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, low angle photo, solid, gradient, bright colors, analogous colors, two tone, live stage, group, candid, text heavy, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://civipol.fr/sites/default/files/styles/portrait_organization_chart/public/images/1739.png?itok=WLR9qX8Q" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist line illustration of a person with red hair and a blue tie, centered on a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, solid, transparent, light, two tone, bright colors, complementary colors, portrait, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://civipol.fr/sites/default/files/styles/portrait_organization_chart/public/images/399.JPG?itok=kaO8icz_" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a dark suit with arms crossed, set against a solid black background.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, solid, dark, monotone, two tone, portrait, staged, photorealism, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.fiap.gob.es/wp-content/plugins/it-widgets-elementor.disabled/includes/../images/fiap-en-rne.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, panorama view, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://civipol.fr/sites/default/files/styles/large_wide/public/2022-03/Allocution%20PM_0.jpg?itok=rNvQkHmH" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal meeting in a conference room with officials seated around a table, wearing masks, with screens displaying 'ACT LEBANON' and Lebanese flags.
+- Keywords: bright, soft, light on subject, audience perspective, high angle photo, centered composition, solid, blurred, light, monotone, two tone, high contrast, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://civipol.fr/sites/default/files/styles/large_wide/public/2021-11/6.jpg?itok=WAqPin-E" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional conference in a grand hall with attendees seated at long tables, facing a presentation screen under chandeliers.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, high angle photo, textured, pattern, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://civipol.fr/sites/default/files/styles/large_wide/public/2025-06/BMM-REGIONAL-FORUM-3.jpg?itok=ThsfqxPN" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit conference room with attendees seated at round tables, listening to a speaker at the front stage.
+- Keywords: bright, colored, light on subject, audience perspective, high angle photo, centered composition, pattern, textured, bright colors, analogous colors, sunset colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://civipol.fr/sites/default/files/styles/large_wide/public/2023-12/photo%20COPIL%20Projet%20HAPE%20Pristina%2014122023.JPG?itok=5JEW8NYi" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal conference in an elegant hall with long tables, attendees, and large paintings on the walls.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, textured, solid, light, monotone, analogous colors, pastel colors, interior, group, architectural, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast, negative space
+

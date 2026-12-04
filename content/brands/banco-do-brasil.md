@@ -178,6 +178,59 @@ visual_term_image_urls: {}
 - (para aplicações que envolvam a logomarca do Governo Federal, utilize as regras previstas em manual próprio).
 - Distância mínima entre os elementos
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.bb.com.br/wp-content/uploads/2022/09/unsplash_jgvKWT2iRtw-min-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl kisses her smiling mother on the cheek against a soft pink gradient background.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, audience perspective, gradient, solid, light, pastel colors, bright colors, analogous colors, portrait, candid, staged, photorealism, graphic design, illustration, close up shot, fully focused subject, shallow depth of field, high saturation, cut-out, high contrast
+
+#### Image 2
+
+<img src="https://cdn.bb.com.br/blog/wp-content/uploads/2022/10/image-1-1024x1024.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a smartphone displaying a checklist for goal setting with pastel colors and clear text.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, vertical composition, solid, transparent, pastel colors, bright colors, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://cdn.bb.com.br/wp-content/uploads/2022/09/bloco2-min-1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a beard smiles widely, holding money, against a bright blue background in a staged portrait shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright colors, two tone, analogous colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, cut-out, high contrast
+
+#### Image 4
+
+<img src="https://cdn.bb.com.br/blog/wp-content/uploads/2022/08/1024x277px-ourocard-uni-min-768x208.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling student holding an Ourocard Universitário against a vibrant gradient background with promotional text and geometric shapes.
+- Keywords: bright, light on subject, colored, centered composition, rule of third, audience perspective, gradient, solid, bright colors, complementary colors, analogous colors, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, cut-out
+
+#### Image 5
+
+<img src="https://cdn.bb.com.br/wp-content/uploads/2022/09/slide6-min-min.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white security camera mounted on a bracket against a solid light purple background, captured from a low angle.
+- Keywords: bright, soft, light on subject, low angle photo, centered composition, vertical composition, solid, light, pastel colors, monotone, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://cdn.bb.com.br/blog/wp-content/uploads/2022/10/image.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated infographic showing a person managing finances on a laptop with three columns of financial advice.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, pastel colors, bright colors, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

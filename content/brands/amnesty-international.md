@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://boutique.amnesty.fr/wp-content/uploads/2023/11/Don-de-150-euros_DON_2089_7-2-768x768.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people, including aid workers and refugees, sit under a blue tarp in a camp, with text overlay promoting donations for field investigations.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, centered composition, textured, solid, bright colors, analogous colors, complementary colors, candid, group, amateur, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.amnesty.fr/wp-content/uploads/2025/06/91442c4340c77874b51acde54afbaf37fefe4ff8_capture-1024x423.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A busy street scene in a vibrant African town with people, colorful vehicles, and market activity under natural daylight.
+- Keywords: natural, bright, light on subject, panorama view, high angle photo, rule of third, textured, blurred, bright colors, complementary colors, analogous colors, street, candid, amateur, photorealism, vintage, text heavy, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.amnesty.fr/wp-content/uploads/2025/09/la-chronique-promo-200x66.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a black magazine titled 'La Chronique d'Amnesty International' with red and white graphic elements, partially blurred background.
+- Keywords: dark, soft, light on subject, corner shot, high angle photo, altered perspective, blurred, textured, grayscale, two tone, monotone, still-life, product, abstract, text heavy, graphic design, typography, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.amnesty.org/en/wp-content/uploads/2023/11/294559-1-1536x1024.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy washes his hands in a large basin outdoors, surrounded by modest living conditions and children's toys.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, dark, solid, monotone, two tone, low saturation, candid, street, amateur, photorealism, vintage, incomplete art, fully focused subject, mid shot, shallow depth of field, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://boutique.amnesty.fr/wp-content/uploads/2024/07/Chaussettes-Edition-2024-AIF_FASHION_2516_7-1-480x480.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pair of legs in yellow patterned socks and light pants peeking from behind a white door, viewed from below.
+- Keywords: bright, natural, light on subject, worm eye view, centered composition, vertical composition, solid, light, textured, bright colors, two tone, complementary colors, staged, fashion, product, photorealism, incomplete art, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.amnesty.fr/wp-content/uploads/2025/06/3e6de173b4b04cc71ac8beaf819a12780d167225_capture-300x144.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children gather around a fire in a dimly lit refugee camp at dusk, with prefabricated shelters lining the path.
+- Keywords: dark, natural, light on subject, rule of third, audience perspective, centered composition, textured, blurred, monotone, grayscale, street, candid, historical, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, low saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.amnesty.org/en/wp-content/uploads/2026/05/316569-768x547.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands at a street newspaper stand, browsing papers under a striped umbrella, with a vendor seated behind stacks of newspapers.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, pattern, solid, bright colors, analogous colors, two tone, street, candid, amateur, text heavy, photorealism, vintage, multiple focal points, fully focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.amnesty.fr/wp-content/uploads/2025/06/8b50a212bdc93a5dc1c2c65af55b6c03df62a1c7_capture-300x139.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three children sit closely, holding lit candles, their faces softly illuminated in a dark, intimate setting.
+- Keywords: dark, soft, light on subject, rule of third, centered composition, audience perspective, blurred, solid, sunset colors, analogous colors, warm tones, candid, group, portrait, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, low saturation, asymmetry
+
+#### Image 9
+
+<img src="https://www.amnesty.fr/wp-content/uploads/2025/06/e6a43076fc65b4771879003e894f5f2a903e4bd9_capture-260x135.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people walking in a line across a grassy field with houses and trees in the background on a sunny autumn day.
+- Keywords: natural, bright, light on subject, high angle photo, panorama view, rule of third, textured, blurred, autumnal colors, bright colors, analogous colors, candid, group, street, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.amnesty.fr/wp-content/uploads/2025/06/2e5b45a6-a455-4a2d-a448-68de14ab8ddf_FresqueMigration_Kabubu1-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people point at a colorful map on a wooden table, with flags nearby, in a well-lit indoor setting.
+- Keywords: natural, soft, light on subject, high angle photo, point of view shot, corner shot, wood, solid, light, bright colors, complementary colors, aquatic colors, candid, amateur, still-life, photorealism, graphic design, incomplete art, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

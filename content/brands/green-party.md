@@ -320,3 +320,88 @@ visual_term_image_urls: {}
 - Keep text to a minimum and keep to the brand style. Choose a green sign off with white out text with full Green Party logo. Main text is in Bebas Neue in a large font size and kept to an absolute minimum for a recognisable overall branding style. Use a drop shadow on the main text if you are laying it over an image so that it is legible.
 - Keep sign off band at the bottom 1:7 ratio vertically for square Facebook posts. 1:6 for Twitter and Facebook links.
 - Choose between a short hashtag or Call to Action and full Green Party logo or just The Green Party Logo. In some designs the vertical Green Party Logo can be used to go in with the design as shown with the standing up graphic.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.datocms-assets.com/87481/1683656397-group-910.png?auto=format&amp;w=624" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Climate activists march holding green banners and signs demanding climate action in an autumnal outdoor setting.
+- Keywords: natural, moderate, soft, audience perspective, centered composition, low angle photo, textured, blurred, dark, autumnal colors, bright colors, analogous colors, street, group, candid, text heavy, graphic design, photorealism, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.datocms-assets.com/87481/1773825319-3dxp0jd-lebanon.jpg?auto=format&amp;fit=crop" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Dense urban cityscape with thick smoke rising from buildings under a clear blue sky.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, panorama view, textured, blurred, gradient, monotone, analogous colors, bright colors, landscape, architectural, action, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, motion capture
+
+#### Image 3
+
+<img src="https://www.datocms-assets.com/87481/1780672726-hinuxquxoae5b1h.jpeg?auto=format&amp;dpr=0.25&amp;w=4096" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal meeting in an office with Turkish flags, artwork, and participants seated around a coffee table.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, textured, wood, solid, bright colors, analogous colors, complementary colors, interior, group, candid, photorealism, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, asymmetry
+
+#### Image 4
+
+<img src="https://shop.greenparty.org.uk/cdn/shop/files/RosetteWelshWhite_large.jpg?v=1712584490" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green rosette ribbon with 'Plaid Werdd Green Party' text, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, monotone, bright colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://greenparty.org.uk/app/uploads/2026/05/2026-04-27-Zack-Polanski-in-Ncl_photo-by-Maria-Maza-32-720x1080.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaking into a microphone at a Green Party event, standing in front of green banners with party logos and text.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, pattern, bright colors, analogous colors, two tone, portrait, live stage, staged, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.datocms-assets.com/87481/1780648194-aughinish_alumina-cc.jpg?auto=format&amp;fit=crop" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cloudy day view of an industrial complex across a wide river, with bare branches in the foreground.
+- Keywords: natural, soft, moderate, panorama view, centered composition, audience perspective, blurred, textured, gradient, grayscale, monotone, two tone, landscape, amateur, architectural, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, partly focused subject, low saturation, low contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.datocms-assets.com/87481/1780662759-3ekhx80-antonio-costa.jpg?auto=format&amp;fit=crop" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium with EU and North Macedonia flags in the background.
+- Keywords: light on subject, soft, studio, centered composition, vertical composition, audience perspective, blurred, gradient, solid, complementary colors, two tone, bright colors, portrait, staged, historical, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.datocms-assets.com/87481/1748007846-image1170x530cropped.jpg?auto=format&amp;fit=crop" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children in a refugee camp hold empty pots, with tents and buildings in the background under a clear sky.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, candid, group, street, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://greenparty.org.uk/app/uploads/2025/06/Julian-Cusack.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of an older man with white hair and glasses, wearing a navy blazer over a green sweater, standing against a dark wooden background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, wood, dark, monotone, analogous colors, portrait, staged, professional, photorealism, vintage, illustration, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://greenparty.org.uk/app/uploads/2026/04/A9100709_aldo-1620x1080.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks to a cameraperson outside the Forest Row Community Fridge, a brick building with colorful signage and a notice board.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, audience perspective, textured, solid, blurred, bright colors, complementary colors, analogous colors, candid, street, portrait, photorealism, text heavy, typography, mid shot, fully focused subject, shallow depth of field, asymmetry, high contrast
+

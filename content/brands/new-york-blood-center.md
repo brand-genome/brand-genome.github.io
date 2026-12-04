@@ -308,3 +308,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nybc.org/wp-content/uploads/2023/03/shutterstock_1505411696-642718f72f9cc-300x200.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of volunteers and medical staff review documents at an outdoor blood donation event under a white tent.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, pastel colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.nybc.org/wp-content/uploads/2024/01/0727809a-4ee5-4a08-a792-7c5c6dca5e2e-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman donating blood in a medical chair, surrounded by medical equipment in a clean, bright clinic setting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, blurred, bright colors, analogous colors, monotone, portrait, staged, candid, photorealism, illustration, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.nybc.org/wp-content/uploads/2026/03/aa543fa99a9d5e9202be-300x300.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A navy blue duffel bag and vest with matching logos displayed against a light blue circular background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, analogous colors, aquatic colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.nybc.org/wp-content/uploads/2026/03/60a7877087b6e8b51329-300x168.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring the text 'Loyal Lifesavers' in bold colors against a light blue and dark blue background with a curved division.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, light, gradient, two tone, complementary colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.nybc.org/wp-content/uploads/2023/09/NYBC_IDA_GoLive_Landing-Graphic-800x200.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rainbow-colored blood drop with a pride flag design next to bold text: 'WE ALL BLEED THE SAME.' on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.nybc.org/wp-content/uploads/2026/01/Enterprise_26_CareGuide_webpage-Group-1_DonorCenter_1230x406-1062x351.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A step-by-step illustrated guide showing three post-donation actions: wait 15 minutes, enjoy snacks and drink, keep sleeve rolled up.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, audience perspective, solid, transparent, light, bright colors, pastel colors, complementary colors, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, negative space
+
+#### Image 7
+
+<img src="https://www.nybc.org/wp-content/uploads/2023/03/Christian-6414919153f25-300x300.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young child in a yellow outfit and headband stands in green grass, with text below describing her medical condition.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, framed image, blurred, textured, green, bright colors, analogous colors, complementary colors, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.nybc.org/wp-content/uploads/2026/05/a7682ff20593275e6175-300x75.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design banner with bold text 'Hey, Lifesaver!' and a $20 Universal Lifesaver gift card on a dark blue and red background with stars.
+- Keywords: bright, colored, light on subject, corner shot, centered composition, audience perspective, solid, dark, gradient, bright colors, complementary colors, two tone, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.nybc.org/wp-content/uploads/2023/06/nybc_fda-msm-change_web_card-300x224.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful teardrop-shaped graphic with rainbow and pride flag colors on a blue gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, gradient, light, bright colors, complementary colors, aquatic colors, abstract, still-life, graphic design, illustration, asymmetry, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://embed-ssl.wistia.com/deliveries/805215a52825e2490270394d089366ec.webp?image_crop_resized=640x360" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a hospital gown sits on a blue chair receiving IV treatment, with a plant and window in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, light, blurred, pastel colors, aquatic colors, analogous colors, illustration, staged, interior, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high saturation
+

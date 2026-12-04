@@ -173,6 +173,91 @@ visual_term_image_urls: {}
 
 - The design comprises of two parts, the logo mark on top and centrally aligned text at the bottom. The standard logo should have both the components together.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cce.iith.ac.in/img/events/MLE2025_Flyer.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for a Machine Learning workshop for engineers, featuring a portrait, text, and design elements on a dark gradient background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, gradient, dark, textured, bright colors, complementary colors, high contrast, portrait, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://gpucluster.comp.iith.ac.in/public/Praveen-Tammana.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a plaid shirt smiles at the camera with a blurred urban background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, dark, analogous colors, bright colors, two tone, portrait, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://library.iith.ac.in/assets/images/new_faculty_publn/13589_cover.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Book cover with green gradient background, wavy design, and yellow text for 'Noise and Vibration Control' by M L Munjal and B Venkatesham.
+- Keywords: moderate, soft, colored, centered composition, vertical composition, framed image, gradient, solid, textured, analogous colors, two tone, monotone, product, still-life, graphic design, typography, text heavy, wave pattern, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://cce.iith.ac.in/img/gallery/inauguration-cce-office/inauguration-cce-office-13.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A traditional ceremony with men performing a ritual at a decorated entrance, surrounded by onlookers in a modern building setting.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, blurred, transparent, bright colors, complementary colors, analogous colors, candid, group, architectural, photorealism, staged, live stage, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://iith.ac.in/assets/images/about/VisionMission.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a red and cream striped building corner against a clear blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, corner shot, vertical composition, solid, gradient, two tone, bright colors, analogous colors, architectural, sky, abstract, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space
+
+#### Image 6
+
+<img src="https://cce.iith.ac.in/img/gallery/inauguration-cce-office/inauguration-cce-office-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A decorated office entrance with floral garlands, glass doors, and a tiled wall, reflecting a festive and modern architectural setting.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, framed image, transparent, textured, pattern, bright colors, complementary colors, analogous colors, architectural, interior, still-life, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cce.iith.ac.in/img/gallery/iinventiv/iinventiv_7.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience seated in a conference hall, attentively watching an event, with some recording on phones.
+- Keywords: moderate, soft, light on subject, audience perspective, high angle photo, rule of third, textured, wood, pattern, bright colors, analogous colors, pastel colors, candid, group, live stage, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, neutral density filter
+
+#### Image 8
+
+<img src="https://people.iith.ac.in/cssharma/images/r1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A composite image showing a candle flame, a black disc, a nanomaterial micrograph, and a battery capacity bar chart.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, framed image, solid, dark, blurred, grayscale, monotone, two tone, still-life, product, abstract, graphic design, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://ocs.iith.ac.in/static/media/SupreetShuklaPic.baca376a.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue suit and red tie with glasses, standing outdoors with green foliage in the blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, green, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://scicomm.iith.ac.in/assets/img/2026-02-19-features_student-innovation_img/vivek_lab2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a workshop holds a metal flask, surrounded by tools and mechanical components on a wooden table.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, solid, textured, light, monotone, two tone, analogous colors, portrait, candid, still-life, photorealism, incomplete art, asymmetry, fully focused subject, multiple focal points, mid shot, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

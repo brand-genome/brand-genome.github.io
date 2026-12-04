@@ -136,3 +136,88 @@ visual_term_image_urls: {}
 - A margin of clear space equivalent to “x” is drawn around the word mark with slogan to create a boundary of isolation. In this case, “x” is equal to the height of the word mark with slogan.
 - This master logo is our preferred logo and should be used whenever possible.
 - Akyanpay symbol is the shorthand signifier of the brand. It’s the small ‘a’ with nice eye catching graident color.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://akyanpay.com/wp-content/uploads/2021/08/1-300x263.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying a digital workspace with templates and tools, set against a vibrant orange and white background.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, audience perspective, gradient, solid, two tone, bright colors, complementary colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://akyanpay.com/wp-content/uploads/2024/01/404353355_860511429415027_1452187321866840837_n-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Akyanpay Mini MBA Batch 3 featuring a handshake, text in Burmese and English, and a professional design layout.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, blurred, gradient, solid, bright colors, two tone, complementary colors, staged, portrait, product, graphic design, typography, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://akyanpay.com/wp-content/uploads/2020/10/9-300x251.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three red gears of varying sizes arranged in a cluster on a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, bright colors, two tone, abstract, still-life, product, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://akyanpay.com/wp-content/uploads/2023/12/308663232_650381723103754_4842218207429236457_n-1024x683.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Akyanpay Mini MBA featuring a handshake, text in Burmese and English, and a professional design layout.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, blurred, gradient, textured, bright colors, two tone, complementary colors, staged, portrait, product, graphic design, typography, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://akyanpay.com/wp-content/uploads/2021/08/laptop-300x175.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying a digital dashboard with templates and tools for business and marketing, featuring a clean, modern interface with pink and white accents.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://akyanpay.com/wp-content/uploads/2023/09/342975191_912606473185933_1263942175016783306_n-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Akyanpay Mini MBA Batch 2 featuring a handshake, text in Burmese and English, and a professional design layout.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, blurred, gradient, solid, two tone, bright colors, pastel colors, staged, portrait, product, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://akyanpay.com/wp-content/uploads/2020/10/11-300x251.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magenta silhouette of a person in a crouched starting position, set against a plain white background.
+- Keywords: light on subject, bright, colored, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, bright colors, action, abstract, staged, graphic design, silhouette, illustration, fully focused subject, isolated focal point, close up shot, cut-out, negative space
+
+#### Image 8
+
+<img src="https://akyanpay.com/wp-content/uploads/2024/11/Batch-6-300x169.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Akyanpay Mini MBA Batch 5 featuring a handshake between two professionals, with text overlay and a clean, modern design.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, blurred, pattern, light, bright colors, two tone, complementary colors, staged, portrait, group, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, cut-out
+
+#### Image 9
+
+<img src="https://akyanpay.com/wp-content/uploads/2020/10/10-300x251.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pink rocket launching upward over a rising bar graph, symbolizing growth and progress on a white background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, transparent, monotone, bright colors, high saturation, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, negative space
+
+#### Image 10
+
+<img src="https://akyanpay.com/wp-content/uploads/2020/10/open-door-158x300.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouette of a person standing before a glowing planet under a starry sky, casting a long shadow on a dark floor.
+- Keywords: dark, natural, light on subject, centered composition, vertical composition, framed image, gradient, textured, monotone, galaxy colors, two tone, abstract, portrait, sky, silhouette, graphic design, illustration, fully focused subject, isolated focal point, dark focal point, negative space, high contrast
+

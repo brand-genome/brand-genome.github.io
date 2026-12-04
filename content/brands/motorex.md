@@ -228,6 +228,91 @@ visual_term_image_urls: {}
 - Examples of BIKE LINE outdoor events
 - Examples of FARMER LINE outdoor events
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.motorexusa.com/cdn/shop/products/MotoClean1LsprayCutaway_1800x1800.jpg?v=1660578361" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver spray bottle with a black trigger nozzle, shown against a plain white background in a studio product shot.
+- Keywords: studio, light on subject, soft, vertical composition, centered composition, high angle photo, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.motorexusa.com/cdn/shop/products/Ocean_FS_2T_Bio_540x.png?v=1587045306" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Motorex Ocean FS Bio 2T fully synthetic motor oil bottle with a blue and green label featuring a speedboat.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, aquatic colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.motorexusa.com/cdn/shop/products/TyreMountingFluid_100ml_540x.png?v=1615495445" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a 100ml MotorEx Tyre Mounting Fluid bottle with a black nozzle, set against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.motorexusa.com/cdn/shop/products/FORMULA_4T_10W40_1L_540x.png?v=1615828694" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Motorex 4T motor oil bottle with a green cap, featuring a motorcycle rider image and product details on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.motorexusa.com/cdn/shop/collections/Motorex_apparel_Family_180x.jpg?v=1754321691" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray t-shirt and black hoodie with teal logos displayed flat against a teal gradient background.
+- Keywords: studio, soft, light on subject, bird eye view, centered composition, vertical composition, solid, dark, gradient, two tone, aquatic colors, complementary colors, product, fashion, still-life, graphic design, photorealism, typography, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.motorexusa.com/cdn/shop/products/COPPERSPRAY_300ml_360x.png?v=1615474878" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Motorex Copper Spray can with a reflective surface, centered against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, bright colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.motorexusa.com/cdn/shop/files/451632_Snapback_Baseballcap_ohneHintergrund.28d8710b_540x.png?v=1743606376" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two teal and gray snapback caps with MOTOREX branding displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, bright colors, two tone, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.motorexusa.com/cdn/shop/products/COPPERSPRAY_300ml_540x.png?v=1615474878" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Motorex Copper Spray can with a reflective surface, set against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, bright colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.motorexusa.com/cdn/shop/products/RACING_BIO_LIQUID_POWER_540x.png?v=1595435788" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a silver Motorex Racing Bio Liquid Power motorcycle air filter oil can with a checkered flag design on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://motorex.com/Webdesign/Campaigns/Limited%20Edition/464058/image-thumb__464058__scale_4_3/DU3A1228%20Key%20Visual~-~media--02f57090--query.694df5c5.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two green Motorex motor oil bottles on a barrel with snowy mountains in the blurred background.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, vertical composition, blurred, textured, dark, bright colors, analogous colors, two tone, product, still-life, landscape, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

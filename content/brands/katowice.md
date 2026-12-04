@@ -294,6 +294,91 @@ visual_term_image_urls: {}
 - W przypadku, gdy nie jest możliwe użycie kroju Klavika, dopuszcza się zastąpienie go krojem Trebuchet. Dotyczy to przede wszystkim materiałów elektronicznych.
 - Papeteria skfada si1; z logotypu i elementu graficznego. Typografia: • tekst gf6wny: Trebuchet 10 pkt, interlinia 14 pkt • imie i nazwisko: Trebuchet Bold 11 pkt, interlinia 14 pkt • dane teleadresowe Urz1;du: Trebuchet 9 pkt, interlinia 14 pkt
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://inwestycje.katowice-airport.com/upload/crop/66694bdf0faad20251223132007.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of an airport and industrial area with train tracks, green fields, and forested surroundings under clear skies.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, analogous colors, complementary colors, architectural, landscape, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.katowice-airport.com/upload/content/img/alfa-1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern conference room with large windows, wooden tables, beige chairs, and a view of the cityscape outside.
+- Keywords: bright, natural, soft, centered composition, audience perspective, high angle photo, transparent, textured, wood, monotone, pastel colors, analogous colors, architectural, interior, staged, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.katowice-airport.com/upload/content/img/paszport-tymczasowy.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern temporary passport kiosk with red signage and glass windows inside a bright, spacious indoor facility.
+- Keywords: bright, natural, light on subject, corner shot, audience perspective, centered composition, transparent, solid, light, monotone, two tone, bright colors, architectural, interior, staged, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://inwestycje.katowice-airport.com/upload/crop/68de3a991e34120251007092253.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three construction workers in high-visibility jackets and hard hats stand in front of a construction site under an overcast sky.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, background as frame, bright colors, two tone, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://inwestycje.katowice-airport.com/upload/slider-01.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern airport terminal with glass facade, green roof, and surrounding greenery under a blue sky with an airplane in flight.
+- Keywords: natural, moderate, soft, rule of third, panorama view, audience perspective, textured, transparent, monotone, aquatic colors, analogous colors, architectural, landscape, staged, photorealism, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, low saturation, negative space, vanishing point
+
+#### Image 6
+
+<img src="https://www.katowice-airport.com/upload/content/img/alfa-2.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern conference room with wooden accents, long tables, white chairs, and bright ceiling lighting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, wood, textured, solid, monotone, analogous colors, pastel colors, interior, architectural, staged, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 7
+
+<img src="https://inwestycje.katowice-airport.com/upload/crop/68ca7f191f84920250917112805.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Katowice Airport at dusk with multiple airplanes, illuminated runways, and a vibrant sunset sky.
+- Keywords: natural, moderate, colored, bird eye view, high angle photo, panorama view, gradient, textured, dark, sunset colors, bright colors, complementary colors, architectural, landscape, action, photorealism, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://inwestycje.katowice-airport.com/upload/crop/684032dddeefa20260105114942.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a construction site near an airport with parking lots, roads, and industrial buildings in the background.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, textured, blurred, gradient, monotone, two tone, grayscale, architectural, landscape, amateur, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, low saturation
+
+#### Image 9
+
+<img src="https://www.katowice-airport.com/upload/content/img/delta.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern conference room with a long wooden table, black office chairs, and a large screen on a wood-paneled wall.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, textured, wood, monotone, two tone, analogous colors, architectural, interior, staged, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://inwestycje.katowice-airport.com/upload/crop/670e53f638b4720250314082535.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial night view of an airport and parking lot with illuminated roads, buildings, and parked vehicles.
+- Keywords: bright, hard, light on subject, bird eye view, high angle photo, panorama view, dark, textured, solid, monotone, two tone, bright colors, architectural, landscape, street, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

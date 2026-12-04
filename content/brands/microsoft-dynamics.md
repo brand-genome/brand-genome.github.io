@@ -151,6 +151,91 @@ visual_term_image_urls: {}
 - Do not use the Dynamics 365 mark inline with the name lockup
 - Do not use the Dynamics 365 mark in combination with a Dynamics 365 service name
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://about.ads.microsoft.com/adobe/dynamicmedia/deliver/dm-aid--ee53a7e7-81fb-44ba-97a3-3f7dde547ccc/homepage-blade001-msa-herocomposite-image001-1440x600.jpg?width=1600&amp;preferwebp=true&amp;quality=85" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people smiling and collaborating on a laptop in a bright, modern setting with a gradient overlay on the left.
+- Keywords: natural, soft, light on subject, rule of third, corner shot, audience perspective, gradient, transparent, light, pastel colors, analogous colors, bright colors, candid, group, product, photorealism, graphic design, wave pattern, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high saturation
+
+#### Image 2
+
+<img src="https://learn.microsoft.com/en-us/training/media/products/dynamics/d365-community.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow shirt works on a laptop at a sunlit table with her dog beside her, surrounded by plants and natural light.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, blurred, bright colors, analogous colors, autumnal colors, candid, interior, portrait, photorealism, staged, illustration, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://learn.microsoft.com/en-us/training/media/student-hub/SH-Azure-Quickstarts.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing 3D abstract composition of colorful cubes and pathways on a dark grid background, illuminated with vibrant neon light.
+- Keywords: colored, light on subject, bright, bird eye view, centered composition, high angle photo, dark, gradient, pattern, bright colors, complementary colors, analogous colors, abstract, still-life, product, illustration, graphic design, typography, fully focused subject, isolated focal point, bright focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://learn.microsoft.com/en-us/training/images/microsoft-certifications-round.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blazer sits at a desk with a laptop, surrounded by bookshelves and plants in a warmly lit indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, centered composition, blurred, wood, textured, analogous colors, monotone, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://blogs.microsoft.com/wp-content/uploads/2026/05/OMB-WTI-Hero-4_28_26-960x540.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract network of dots and lines radiating from a central circle, resembling a data visualization or cosmic web.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, symmetric, solid, transparent, gradient, pastel colors, bright colors, complementary colors, abstract, graphic design, still-life, illustration, asymmetry, fully focused subject, multiple focal points, isolated focal point, negative space, high contrast
+
+#### Image 6
+
+<img src="https://unlocked.microsoft.com/wp-content/uploads/2026/02/8080-portrait-256x384.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of colorful books with visible titles and authors, arranged on a wooden shelf against a textured wall.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, high angle photo, textured, wood, solid, pastel colors, bright colors, analogous colors, still-life, product, interior, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://careers.microsoft.com/content/dam/microsoftcareersvnext/en/images/herobanner/fy26/Home_Desktop.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful overlapping semi-circular shapes on a light beige background, creating an abstract, modern graphic design.
+- Keywords: bright, soft, colored, corner shot, rule of third, altered perspective, solid, light, gradient, bright colors, pastel colors, complementary colors, abstract, still-life, graphic design, illustration, wave pattern, fully focused subject, multiple focal points, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 8
+
+<img src="https://learn.microsoft.com/en-us/media/learn/assessments/lens_general.png?branch=main" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tablet and smartphone display a digital assessment report with recommendations and results for workload optimization.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, monotone, two tone, bright colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://learn.microsoft.com/en-us/training/media/career-paths/administrator/Modern%20Desktop%20Administrator.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man wearing glasses and a vest focuses on a computer screen in a softly lit, blurred office environment.
+- Keywords: soft, light on subject, moderate, rule of third, point of view shot, vertical composition, blurred, solid, light, monotone, analogous colors, two tone, portrait, candid, staged, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://learn.microsoft.com/en-us/training/media/educator-center/programs/minecraft-education-ambassador-program.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated Minecraft-style character holding tools, centered in a hexagonal frame against a dark blue patterned background.
+- Keywords: bright, light on subject, soft, centered composition, framed image, vertical composition, pattern, dark, textured, bright colors, complementary colors, aquatic colors, product, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, pixelated image, symmetric, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

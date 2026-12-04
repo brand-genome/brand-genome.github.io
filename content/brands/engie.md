@@ -90,6 +90,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://engieservicesusdevwordpresslinux.azurewebsites.net/wp-content/uploads/imgs/thumbnail_International-Colocation-Data-Centers_Controls.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of black server racks in a data center with metal grating and overhead cabling, viewed from a corner angle.
+- Keywords: bright, light on subject, soft, corner shot, rule of third, centered composition, solid, dark, textured, monotone, grayscale, two tone, architectural, interior, product, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 2
+
+<img src="https://www.engie.com/app/uploads/2026/02/header-article-choc_0.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D rendered industrial machine in a clean, minimalist facility with soft lighting and pastel tones.
+- Keywords: studio, soft, light on subject, bird eye view, high angle photo, centered composition, solid, light, transparent, monotone, pastel colors, aquatic colors, product, architectural, still-life, illustration, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, low saturation
+
+#### Image 3
+
+<img src="https://engieservicesusdevwordpresslinux.azurewebsites.net/wp-content/uploads/imgs/thumbnail_City-of-Arlington_Lighting.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nighttime street scene illuminated by bright streetlights, with bare trees and a dark, foggy background.
+- Keywords: bright, hard, light glare, centered composition, rule of third, audience perspective, dark, blurred, textured, monotone, grayscale, two tone, street, landscape, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, vanishing point, high contrast, silhouette
+
+#### Image 4
+
+<img src="https://www.engie.com/app/uploads/2026/04/eolien-moray-west-mobile.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Offshore wind farm construction with a large crane vessel and turbines under a clear blue sky.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, horizontal composition, gradient, blurred, bright colors, aquatic colors, complementary colors, landscape, architectural, action, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.engie.com/app/uploads/2026/04/infrastructures-engie.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial machinery with silver pipes and tanks against a clear blue sky, captured from a low angle.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, centered composition, solid, gradient, bright colors, analogous colors, two tone, architectural, still-life, sky, photorealism, graphic design, asymmetry, fully focused subject, wide angle shot, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 6
+
+<img src="https://www.engie.com/app/uploads/2026/02/roue-ODD-VF.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular infographic displaying the Sustainable Development Goals with labeled segments and key contributions.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, high contrast
+
+#### Image 7
+
+<img src="https://engie-sem.com/wp-content/uploads/2023/01/Eolienne-21-1536x1025.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wind turbine rises above a sea of mist at sunrise, silhouetted against a soft orange and blue sky over a forested hill.
+- Keywords: natural, soft, colored, high angle photo, centered composition, rule of third, gradient, blurred, dark, sunset colors, analogous colors, pastel colors, landscape, sky, abstract, photorealism, silhouette, negative space, wide angle shot, multiple focal points, partly focused subject, long exposure
+
+#### Image 8
+
+<img src="https://engie-sem.com/wp-content/uploads/2025/09/05cf7f38c6399e9a9fd290628c828569_biljana-300x200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with wavy auburn hair, wearing a navy blazer over a white top, smiling softly against a blurred background.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, bokeh effect, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://engie-sem.com/wp-content/uploads/2025/03/9cdb738bcac456ef31512dfdacd173aa_matthew-henry-yETqkLnhsUI-unsplash-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouetted electricity pylons against a vibrant sunset sky with warm gradient colors and converging power lines.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, rule of third, gradient, textured, dark, sunset colors, analogous colors, bright colors, landscape, sky, architectural, photorealism, silhouette, abstract, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast
+
+#### Image 10
+
+<img src="https://www.engieresources.com/wp-content/uploads/2025/08/Lenny-Tilton.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a smiling man in a suit against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

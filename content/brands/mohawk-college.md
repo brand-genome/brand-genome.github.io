@@ -256,6 +256,91 @@ visual_term_image_urls: {}
 - Occasionally, Mohawk College enters into partnerships with other academic institutions. In joint communications, care must be taken to ensure each institution is properly and fairly represented as partners. In most instances, this means ensuring that their respective logos have equal representation or visual weight in the communications. Use the following as a guide for size and alignment when placing logos side by side or in a stacked presentation.
 - The David Braley Athletic & Recreation Centre is a new facility located on the Fennell Campus. It is managed by the YMCA It is a Mohawk Sub-Brand and as such, requires its own logo. In communication and signage, this logo will often appear with the YMCA logo to signify their partnership. There is only one acceptable way to display both logos together when used in communications. For on-campus signage, it is acceptable to use a secondary version of the sub-brand logo. Refer to the diagram below for size and alignment guides.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/styles/homepage_banner_3/public/Marketing%20and%20Communications/banners/hamilton-day-banner.jpg?itok=zNb6JlEP" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a cityscape with tall buildings, residential areas, and a distant lake under bright daylight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, bright colors, analogous colors, autumnal colors, architectural, landscape, cityscape, photorealism, graphic design, asymmetry, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, vanishing point
+
+#### Image 2
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/styles/homepage_banner_3/public/Pathways/banner-images/TSK-14938_Pathways_Banner_Double.jpg?itok=wRPPa0zz" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with tattoos and dark curly hair stands on a staircase holding a laptop, with greenery and glass railings in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, transparent, monotone, two tone, analogous colors, portrait, candid, fashion, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/styles/hero_small/public/International/Images/international-students-orange-tinted-banner-971x1600.jpg?itok=BfNguqBG" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling people posing together in a warmly lit indoor setting with a sepia-toned filter.
+- Keywords: colored, soft, light on subject, centered composition, audience perspective, rule of third, textured, solid, blurred, monotone, autumnal colors, sunset colors, portrait, group, staged, photorealism, vintage, graphic design, fully focused subject, mid shot, multiple focal points, low saturation, asymmetry
+
+#### Image 4
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/styles/homepage_banner_3/public/Marketing%20and%20Communications/banners/fennell-campus-2.jpg?itok=BsyFunqE" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern building with glass facade, stone steps, and 'SUSTAINABILITY' engraved in stone, under bright daylight.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, textured, solid, monotone, two tone, analogous colors, architectural, landscape, interior, typography, photorealism, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/styles/homepage_banner_3/public/Foundation/images/banners/mohawk-graduates-1580x735.jpg?itok=-9cA63Om" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of graduates in black gowns with red accents pose in front of a large red 'MOHAWK' sign on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, two tone, group, portrait, staged, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/styles/homepage_banner_3/public/Mohawk-College-Mississauga-Campus.jpg?itok=8-YW_igS" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals engaged in a lively conversation in a brightly lit, modern indoor setting with blurred background figures.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, bright, solid, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/styles/homepage_banner_3/public/Athletics%20and%20Recreation/dbarc-gym-1580x735.jpg?itok=_9G6EeeX" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, empty indoor basketball court with yellow and gray bleachers, championship banners, and polished wooden flooring.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, low angle photo, textured, transparent, solid, bright colors, analogous colors, two tone, architectural, interior, still-life, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 8
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/styles/homepage_banner_3/public/Marketing%20and%20Communications/banners/TSK-19897ProgramsWebpageBanner1580x735.jpg?itok=kCdWf6cs" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of diverse professionals in various fields, overlaid with vibrant orange and yellow tones, highlighting modern careers and technology.
+- Keywords: bright, natural, colored, centered composition, rule of third, point of view shot, solid, gradient, textured, monotone, analogous colors, sunset colors, candid, portrait, group, graphic design, photorealism, typography, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/styles/homepage_banner_3/public/Human%20Resources/Careers%20Page/campus-mohawk-fennell-wide-12.jpg?itok=gnXe9y-g" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day at Mohawk College with a modern building, red signage, and paved plaza in the foreground.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, solid, bright colors, complementary colors, analogous colors, architectural, landscape, still-life, typography, photorealism, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.mohawkcollege.ca/sites/default/files/inline-images/current-student-services-and-supports6.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a polka-dot shirt works on a laptop at a wooden desk with a potted plant, in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, wood, textured, analogous colors, two tone, monotone, portrait, interior, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

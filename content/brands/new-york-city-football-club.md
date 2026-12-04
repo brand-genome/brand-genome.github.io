@@ -275,6 +275,91 @@ visual_term_image_urls: {}
 
 - Co-branding 22
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.mlssoccer.com/image/private/t_landscape_tablet/f_auto/mls-nyc/dqi0pqbkknizbfk3lgs2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of a soccer player in a light blue jersey with text overlay thanking him, set against a blue patterned background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, blurred, pastel colors, analogous colors, aquatic colors, portrait, staged, fashion, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://images.mlssoccer.com/image/private/t_photogallery_2x/f_auto/mls-nyc/gru6o1rqfqyxkybdgwcx.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in sports jerseys on a field, clapping and cheering, with a mix of adults and children in a lively outdoor setting.
+- Keywords: natural, soft, moderate, audience perspective, rule of third, low angle photo, solid, blurred, light, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, partly focused subject, negative space
+
+#### Image 3
+
+<img src="https://images.mlssoccer.com/image/private/t_keep-aspect-ratio-e-mobile/f_auto/mls-nyc-prd/kzbkh8f9sofdpuoamt7l.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit buffet line in a commercial kitchen with various dishes, condiments, and serving utensils arranged on a glass and metal counter.
+- Keywords: bright, light on subject, soft, high angle photo, rule of third, corner shot, transparent, textured, solid, bright colors, analogous colors, complementary colors, interior, still-life, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://images.mlssoccer.com/image/private/t_editorial_landscape_8_desktop_mobile/f_auto/mls-nyc/h2qijrj3wwp0lv2shmuu.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles at the camera in a stadium, holding a foam finger with a soccer ball, during a sunny day game.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, complementary colors, candid, portrait, amateur, vintage, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://images.mlssoccer.com/image/private/t_photogallery_2x/f_auto/mls-nyc/ntxse6wuvnburk3jtkui.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young soccer players in training gear actively engage during a practice session on a field with a modern building in the background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, solid, two tone, complementary colors, bright colors, action, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://images.mlssoccer.com/image/private/t_thumb_squared_3x/f_png/mls-nyc/l6qyaepvrmhxwkp8yoii.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio portrait of a young man with dark hair and a light blue sports jersey, set against a transparent background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, transparent, solid, light, pastel colors, bright colors, analogous colors, portrait, staged, fashion, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://images.mlssoccer.com/image/private/t_keep-aspect-ratio-e-mobile/f_auto/mls-nyc-prd/pvhpdbirk7zvpw2pjwdk.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people socializing in a lounge with food, overlaid with bold white text 'PREMIER SUITE PACKAGES' on a dark blue semi-transparent frame.
+- Keywords: moderate, soft, light on subject, centered composition, framed image, audience perspective, blurred, textured, dark, monotone, two tone, candid, group, interior, typography, graphic design, text heavy, shallow depth of field, partly focused subject, multiple focal points, high contrast, low saturation, negative space
+
+#### Image 8
+
+<img src="https://images.mlssoccer.com/image/private/t_photogallery_2x/f_auto/mls-nyc/dfdp3bo7mh25lumyy4hx.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue sports shirt stands in a stadium, holding a phone, with blurred blue seats in the background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, audience perspective, blurred, solid, dark, monotone, analogous colors, portrait, candid, sports, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, high contrast
+
+#### Image 9
+
+<img src="https://images.mlssoccer.com/image/private/t_keep-aspect-ratio-e-mobile/f_auto/mls-nyc/v48wvqekgbdynlvb6u4y.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional wall display for New York City FC featuring portraits of fans with flags and team branding.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, solid, dark, textured, bright colors, complementary colors, analogous colors, portrait, staged, group, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://images.mlssoccer.com/image/private/t_keep-aspect-ratio-e-mobile/f_auto/mls-nyc-prd/h4tptiodaklpf1zvdno0.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black rectangular background with white lowercase letters 'afh' and a green leaf replacing the dot of the 'f'.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, solid, dark, black, monotone, two tone, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

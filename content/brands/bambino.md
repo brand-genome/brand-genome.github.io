@@ -284,3 +284,88 @@ visual_term_image_urls: {}
 - For MAC and PC
 - Please be mindful of the item on which you’re putting our brand. The best items are original and useful in their form and quality. Folks already have multiple water bottles, pens, and mugs; try to think outside of the box.
 - The Bambino-Coral Bambino logo should only be used on white, pale slate, pale sand, and silver backgrounds or materials. The solid white Bambino logo may only be used directly on Bambino Coral, light gray, or black backgrounds, not on any other color.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://bambinositters.com/wp-content/uploads/2022/08/IMG_9785-1200x878-1-1080x790.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child's hand places a leaf on paper with drawn outlines, surrounded by natural objects like twigs and stones on a wooden surface.
+- Keywords: natural, bright, light on subject, bird eye view, centered composition, high angle photo, wood, textured, solid, autumnal colors, analogous colors, bright colors, still-life, botanical, amateur, incomplete art, illustration, graphic design, fully focused subject, close up shot, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://bambinositters.com/wp-content/uploads/2024/12/4-768x512.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Top-down view of two suitcases being packed with clothes, hats, and accessories on a light carpeted floor.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, textured, solid, light, bright colors, analogous colors, pastel colors, still-life, product, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, symmetric, negative space
+
+#### Image 3
+
+<img src="https://bambinositters.com/wp-content/uploads/2025/11/Book-1.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying the Bambino app with babysitting requests, showing accepted bookings and confirmation buttons.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, bright colors, two tone, analogous colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://bambinositters.com/wp-content/uploads/2025/01/Happy-women-phone-768x512.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful woman with curly hair in an orange blazer smiles while holding a phone against a warm solid background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, autumnal colors, analogous colors, bright colors, portrait, fashion, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://bambinositters.com/wp-content/uploads/2023/09/Untitled-design-e1695150749481-768x506.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful group of diverse friends laughing together outdoors, captured in bright natural light with a blurred urban background.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, point of view shot, blurred, textured, bright colors, analogous colors, complementary colors, group, candid, portrait, photorealism, selfie, amateur, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://bambinositters.com/wp-content/uploads/2023/05/Blog-header-save-2.5x-300x169.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of a smiling woman with glasses in a framed card, alongside text announcing her as 'Elite Sitter of the Week' by Bambino.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, pastel colors, two tone, bright colors, portrait, staged, product, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://bambinositters.com/images/heroes/university-place.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern architectural complex surrounded by greenery with a city skyline in the background.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, pastel colors, monotone, bright colors, architectural, landscape, historical, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 8
+
+<img src="https://bambinositters.com/wp-content/uploads/2025/11/Tutoring-1-261x300.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and two children engage in creative activities at a table, with one drawing and another writing, in a bright, home-like setting.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, audience perspective, blurred, textured, light, bright colors, pastel colors, analogous colors, candid, portrait, group, photorealism, graphic design, incomplete art, fully focused subject, shallow depth of field, isolated focal point, negative space, asymmetry, high saturation
+
+#### Image 9
+
+<img src="https://bambinositters.com/wp-content/uploads/2025/01/Women-iPad-1024x682.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white top smiles while using a tablet at a bright, plant-filled indoor setting with natural light.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, bright, textured, bright colors, analogous colors, pastel colors, portrait, candid, interior, photorealism, staged, illustration, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://bambinositters.com/wp-content/uploads/2025/01/Babysitter-1-1024x791.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and two toddlers play with colorful blocks on a carpeted floor in a bright, child-friendly room.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, audience perspective, blurred, textured, pastel colors, bright colors, analogous colors, candid, group, interior, photorealism, staged, illustration, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, negative space
+

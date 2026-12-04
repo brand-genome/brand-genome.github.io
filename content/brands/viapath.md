@@ -307,3 +307,56 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://vptstagingstg.wpengine.com/wp-content/uploads/2022/09/GTL-Headshot-Curt.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a dark suit and white shirt against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://vptstagingstg.wpengine.com/wp-content/uploads/2022/09/Deb_Alderson-Headshot.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with blonde hair, wearing a black blazer over a teal top, against a dark solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, two tone, complementary colors, aquatic colors, portrait, staged, professional, photorealism, graphic design, illustration, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://vptstagingstg.wpengine.com/wp-content/uploads/2022/09/GTL-Headshot-Artz.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with blonde hair, wearing a blue blazer against a dark background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, bright colors, complementary colors, two tone, portrait, staged, professional, photorealism, graphic design, illustration, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://vptstagingstg.wpengine.com/wp-content/uploads/2022/09/GTL-Headshot-Rick.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a bald man in a dark suit and white shirt, smiling against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://vptstagingstg.wpengine.com/wp-content/uploads/2022/09/John-Pitsenburg-Headshot.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man in a suit and tie, with a blurred light background and studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, two tone, analogous colors, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://vptstagingstg.wpengine.com/wp-content/uploads/2022/09/GTL-Headshot-Jon.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a dark suit and light blue shirt against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+

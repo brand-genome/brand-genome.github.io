@@ -347,3 +347,88 @@ visual_term_image_urls: {}
 
 - emaIl sIGnatUre In an effort to simplify, email signatures should include only the following:
 - Font should be set to Sans Serif (normal). You may use one of the following quotes below: “Best theater in America” -Entertainment Weekly “Coolest movie theater in the world” -Wired.com “The best theater ever” -Time Magazine
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img-assets.drafthouse.com/images/events/special-event-the-birdcage-30th-anniversary/THE-BIRDCAGE_portrait.jpg?auto=compress&amp;crop=focalpoint&amp;fit=crop&amp;fp-x=0.5&amp;fp-y=0.5&amp;h=1440&amp;q=80&amp;w=1080" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in colorful, retro outfits sit on a bench outdoors, one holding a bakery bag, under bright sunlight.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, gradient, bright colors, analogous colors, sunset colors, portrait, staged, group, photorealism, vintage, text heavy, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, natural lighting
+
+#### Image 2
+
+<img src="https://img-assets.drafthouse.com/images/shows/godzilla-vs-hedorah/GODZILLA-VS-HEDORAH_portrait-copy.jpg?auto=compress&amp;crop=focalpoint&amp;fit=crop&amp;fp-x=0.5&amp;fp-y=0.5&amp;h=1440&amp;q=80&amp;w=1080" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of Godzilla's head against a red and pink gradient sky, with a dark, textured appearance and dramatic lighting.
+- Keywords: colored, dark, light on subject, low angle photo, centered composition, vertical composition, gradient, solid, sunset colors, monotone, two tone, action, staged, historical, vintage, photorealism, incomplete art, close up shot, fully focused subject, isolated focal point, high contrast, pixelated image, silhouette
+
+#### Image 3
+
+<img src="https://img-assets.drafthouse.com/images/events/movie-party-showgirls/Showgirls_Promos_1920x1080_combo.jpg?auto=compress&amp;fit=clip&amp;q=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Alamo Drafthouse's 'Showgirls' movie party featuring themed keepsakes, photos of attendees, and event highlights.
+- Keywords: bright, light on subject, colored, framed image, centered composition, corner shot, solid, dark, textured, bright colors, pastel colors, complementary colors, group, candid, product, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://giftshop.drafthouse.com/cdn/shop/products/PressRoom_MainShot.png?v=1652815983&amp;width=360" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a colorful puzzle box and assembled puzzle with comic-style panels, displayed on a white background.
+- Keywords: bright, studio, light on subject, corner shot, high angle photo, centered composition, solid, transparent, light, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://img-assets.drafthouse.com/images/shows/toy-story-5/ToyStory5_Menu_Promo_Web_DeluxeShowpage_1920x1080-copy.jpg?auto=compress&amp;fit=clip&amp;q=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant promotional image for Alamo Drafthouse's Toy Story 5 kids meal menu, featuring food items and a free gift, set against a yellow and blue background.
+- Keywords: bright, studio, light on subject, high angle photo, centered composition, corner shot, gradient, solid, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://img-assets.drafthouse.com/images/shows/carlitos-way/CARLITOS-WAY_hero_2026-05-17-192340_xuvc.jpg?auto=compress&amp;crop=focalpoint&amp;fit=crop&amp;fp-x=0.5&amp;fp-y=0.5&amp;h=1080&amp;q=80&amp;w=1920" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a leather jacket holds a metal pan over his head in the rain, looking directly at the camera with a concerned expression.
+- Keywords: dark, soft, light on subject, centered composition, point of view shot, vertical composition, textured, blurred, monotone, analogous colors, portrait, candid, staged, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, low saturation, negative space
+
+#### Image 7
+
+<img src="https://img-assets.drafthouse.com/images/shows/johnny-guitar/JOHNNY-GUITAR_hero-copy.jpg?auto=compress&amp;crop=focalpoint&amp;fit=crop&amp;fp-x=0.5&amp;fp-y=0.5&amp;h=1080&amp;q=80&amp;w=1920" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman in vintage Western attire stand by a wooden fence, gazing into a hazy, mountainous landscape under soft natural light.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, gradient, textured, autumnal colors, complementary colors, analogous colors, staged, portrait, historical, vintage, photorealism, illustration, fully focused subject, mid shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://img-assets.drafthouse.com/images/shows/casualties-of-war/CASUALTIES-OF-WAR_hero-copy.jpg?auto=compress&amp;crop=focalpoint&amp;fit=crop&amp;fp-x=0.5&amp;fp-y=0.5&amp;h=1080&amp;q=80&amp;w=1920" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two soldiers in military uniforms in a jungle setting, looking intently off-camera, with blurred green foliage in the background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, centered composition, blurred, textured, green, analogous colors, two tone, candid, action, historical, photorealism, vintage, staged, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://giftshop.drafthouse.com/cdn/shop/products/07-BillandTed--BLANK.png?v=1719255461&amp;width=360" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White t-shirt with bold black 'WYLD STALLYNS' text on back, displayed flat against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://img-assets.drafthouse.com/images/shows/toy-story-5/TS5BDUS.jpg?auto=compress&amp;crop=focalpoint&amp;fit=crop&amp;fp-x=0.5316&amp;fp-y=0.312&amp;h=1080&amp;q=80&amp;w=1920" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Woody and Buzz Lightyear from Toy Story appear surprised in a brightly lit child's bedroom with green walls and yellow curtains.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, point of view shot, blurred, textured, bright colors, analogous colors, pastel colors, staged, portrait, group, cartoon, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+

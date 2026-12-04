@@ -264,6 +264,91 @@ visual_term_image_urls: {}
 - Do not overlay other elements
 - Do not use the logo as a pattern
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nintendo.co.jp/ir/en/management/img/gov_img.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured diagram illustrating the system of corporate governance with interconnected roles and responsibilities.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.nintendo.co.jp/jobs/keyword/img/detail171/main_pc.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand holding a Nintendo Switch controller with a game screen showing Mario Kart, overlaid with Japanese text about UI/UX design.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, high angle photo, blurred, solid, bright colors, two tone, complementary colors, product, staged, action, graphic design, typography, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.nintendo.co.jp/parents/switch/img/img-top-child.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of a smiling woman and a boy holding a tablet, standing against a light patterned background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, light, bright colors, pastel colors, two tone, portrait, group, staged, illustration, cartoon, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.nintendo.co.jp/jobs/keyword/img/detail152/main_pc.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy graphic design with a blurred background, featuring Japanese text in a centered, circular frame.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, blurred, transparent, light, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, shallow depth of field, isolated focal point, partly focused subject, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.nintendo.co.jp/ir/management/img/gov_img.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A corporate governance structure diagram in Japanese, showing relationships between board, executives, and committees with clear directional arrows and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, grayscale, monotone, two tone, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.nintendo.co.jp/jobs/keyword/img/detail160/main_sp.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red alarm clock with a Mario-themed display sits on a wooden surface, with blurred musical notes in the background and Japanese text above.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, blurred, solid, light, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, artificial shadow
+
+#### Image 7
+
+<img src="https://www.nintendo.co.jp/jobs/keyword/img/detail165/detail165_img01_thumb.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A network diagram showing ISP failover between two internet providers with firewalls and switches connected to an office LAN.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, pastel colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.nintendo.co.jp/jobs/keyword/img/detail168/main_pc.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant cartoon-style game scene with a large barrel, character, and drones, overlaid with Japanese text in a white circle.
+- Keywords: bright, colored, light on subject, centered composition, high angle photo, altered perspective, dark, textured, gradient, bright colors, complementary colors, analogous colors, staged, action, graphic design, cartoon, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.nintendo.co.jp/corporate/release/2026/img_260125/mv.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Mario rides Yoshi in space, gazing at a floating planet with a castle, under a vibrant starry sky.
+- Keywords: bright, colored, light on subject, point of view shot, low angle photo, centered composition, gradient, textured, bright colors, galaxy colors, complementary colors, staged, landscape, sky, illustration, cartoon, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.nintendo.co.jp/jobs/keyword/img/detail151/detail151_img02_thumb.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style green pipe with eyes lies on a blue, sparkly ground with a tree and glowing background.
+- Keywords: bright, colored, light on subject, centered composition, audience perspective, horizontal composition, gradient, textured, bright colors, aquatic colors, analogous colors, illustration, cartoon, still-life, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

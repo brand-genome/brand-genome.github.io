@@ -192,6 +192,91 @@ visual_term_image_urls: {}
 - La signature exprime une vision et une ambition forte pour la formation, ressource incontournable des professionnels pour s’adapter à la transformation permanente de leurs métiers.
 - Le favicon symbolise le site Afdas dans la barre d’adresse, les photos de profil sur les réseaux sociaux, les gifs.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.afdas.com/fileadmin/user_upload/header_rh1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant abstract image with golden and orange bokeh lights, creating a warm, glowing gradient effect across the frame.
+- Keywords: bright, soft, colored, panorama view, centered composition, altered perspective, blurred, gradient, textured, sunset colors, analogous colors, bright colors, abstract, still-life, product, photorealism, graphic design, bokeh effect, shallow depth of field, unfocused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.afdas.com/fileadmin/user_upload/header_legale.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometric pattern of interlocking shapes transitioning from pink to mint green in a smooth gradient, viewed from above.
+- Keywords: soft, moderate, colored, bird eye view, centered composition, altered perspective, gradient, pattern, textured, pastel colors, analogous colors, two tone, abstract, architectural, still-life, graphic design, wave pattern, illustration, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric
+
+#### Image 3
+
+<img src="https://www.afdas.com/fileadmin/user_upload/RA-centre-ressources.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An orange tablet displaying a resource center webpage, set against a pastel gradient background with soft lighting.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, rule of third, solid, gradient, light, pastel colors, two tone, complementary colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.afdas.com/fileadmin/user_upload/01_Headers_Piliers/header_develop_comp.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beach party scene with people clapping under straw umbrellas, captured from behind a woman with braided hair, bathed in warm sunset lighting.
+- Keywords: colored, natural, light on subject, point of view shot, audience perspective, centered composition, blurred, gradient, textured, sunset colors, analogous colors, bright colors, candid, action, group, photorealism, live stage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.afdas.com/fileadmin/user_upload/header_mya.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gradient background with two overlapping circles containing the text 'My' and 'a' in white, creating a minimalist graphic design.
+- Keywords: bright, soft, colored, centered composition, vertical composition, altered perspective, gradient, solid, bright colors, analogous colors, sunset colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, asymmetry, negative space, high saturation
+
+#### Image 6
+
+<img src="https://www.afdas.com/fileadmin/_processed_/a/7/csm_AGEPRO-1100x400-bannie__re-AFDAS_4081820b2f.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic poster with bold text and logos promoting cultural sector mobilization against sexist and sexual violence, featuring contact information and support services.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, solid, dark, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.afdas.com/fileadmin/user_upload/header_presta_distance.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks into a microphone in a home office setup with monitors displaying data and video calls, under warm-toned lighting.
+- Keywords: colored, soft, light on subject, point of view shot, rule of third, corner shot, blurred, solid, light, monotone, sunset colors, analogous colors, staged, portrait, interior, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.afdas.com/fileadmin/_processed_/e/e/csm_tumb_aides26_eff2930946.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman in an orange top takes a selfie, with a blurred outdoor background and promotional text about alternants.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, bright colors, analogous colors, two tone, portrait, selfie, candid, graphic design, text heavy, photorealism, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.afdas.com/fileadmin/user_upload/header_part_acc.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange pair of binoculars rests on a beige surface against a soft green gradient background.
+- Keywords: soft, studio, light on subject, rule of third, corner shot, high angle photo, solid, gradient, light, two tone, pastel colors, bright colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high saturation
+
+#### Image 10
+
+<img src="https://www.afdas.com/fileadmin/user_upload/header_gouv2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up abstract image of glowing fiber optic strands with warm bokeh lights against a dark gradient background.
+- Keywords: dark, colored, light on subject, centered composition, corner shot, altered perspective, gradient, blurred, sunset colors, analogous colors, two tone, abstract, still-life, product, graphic design, vintage, bokeh effect, shallow depth of field, unfocused subject, high contrast, asymmetry, low saturation
+
+
 ## Additional Properties
 
 | Property | Value |

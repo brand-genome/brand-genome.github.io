@@ -269,3 +269,88 @@ visual_term_image_urls: {}
 ##### Merchandise
 
 - This merchandise example includes a lock-up with the Insulin 100 logo, celebrating the 100th anniversary of insulin's discovery at U of T. Medicine Temerty Medicine Temerty in••=•=m•••""'"' UNIVERSITY OF TORONTO The white and Light Blue wordmark is reserved for merchandise only. Please see page 15 for more information on word mark colours.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://meded.temertymedicine.utoronto.ca/sites/default/files/styles/landscape_3_2_400/public/assets/images/OLA_tagline_signature_3x2padding.webp?itok=82U0dqfc" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean graphic design with text 'We're with you' and 'Navigate. Elevate. Advocate.' in blue and yellow, framed by a teal square and circle.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, transparent, light, two tone, bright colors, pastel colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://temertymedicine.utoronto.ca/sites/default/files/styles/landscape_4_3_200/public/assets/images/HH_ScoutBuilding_056_v2_HR_1025w.webp?itok=4j8vBfRo" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, natural-lit urban courtyard with lush greenery, flowers, and modern architecture, featuring pedestrians in the background.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, blurred, bright colors, analogous colors, complementary colors, architectural, botanical, street, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://rhse.temertymedicine.utoronto.ca/sites/default/files/styles/landscape_3_2_200/public/assets/images/filler_square.webp?itok=c9E7StKb" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A still-life arrangement of laboratory glassware illuminated with pink and blue lighting, creating a vibrant, modern scientific aesthetic.
+- Keywords: colored, studio, light on subject, centered composition, low angle photo, vertical composition, gradient, solid, bright, complementary colors, two tone, bright colors, still-life, product, staged, photorealism, graphic design, abstract, fully focused subject, multiple focal points, close up shot, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://rhse.temertymedicine.utoronto.ca/sites/default/files/styles/banner_4_1_420/public/assets/page/banner_img/UofT88230_087A1747.webp?h=38ad4494&amp;itok=-s4Afx8O" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in protective gear examines a sample tray with purple circular samples, captured with shallow depth of field.
+- Keywords: bright, soft, light on subject, point of view shot, high angle photo, centered composition, blurred, solid, light, monotone, pastel colors, two tone, portrait, staged, still-life, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://temertymedicine.utoronto.ca/sites/default/files/styles/landscape_2_1_200/public/web_Harthouse_toronto_crop_0.webp?itok=RPFrwqgu" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A historic stone building covered in ivy under a bright blue sky with scattered clouds, viewed from a low angle.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, textured, gradient, analogous colors, bright colors, two tone, architectural, historical, landscape, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://temertymedicine.utoronto.ca/sites/default/files/styles/masthead_crop_to_right_1600_800_1x/public/assets/layout_page/banner_img/UofT86455_u-of-t-engineering_50091506381_o.webp?h=55dc659f&amp;itok=hd1Tt_Ub" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue University of Toronto banner hangs from a lamppost against a backdrop of green trees and buildings under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, textured, blurred, bright colors, analogous colors, two tone, architectural, street, landscape, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://temertymedicine.utoronto.ca/sites/default/files/styles/masthead_crop_to_right_1600_800_1x/public/assets/layout_page/banner_img/campus_kings_circle.webp?h=41f55a5b&amp;itok=xxJ7-1tZ" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of a campus with a modern sculpture, green lawn, historic stone buildings, and pedestrians under a clear blue sky.
+- Keywords: bright, natural, hard, panorama view, rule of third, centered composition, textured, gradient, monotone, bright colors, analogous colors, architectural, landscape, street, photorealism, abstract, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://temertymedicine.utoronto.ca/sites/default/files/styles/landscape_3_2_200/public/assets/import/image-library/abstract-1963838_stock.webp?itok=J-RCHmpo" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant cosmic scene with a bright nebula at center, surrounded by stars and purple-blue hues, resembling a galaxy.
+- Keywords: bright, natural, colored, centered composition, panorama view, vertical composition, gradient, textured, dark, galaxy colors, analogous colors, bright colors, sky, landscape, abstract, photorealism, illustration, wide angle shot, multiple focal points, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://temertymedicine.utoronto.ca/sites/default/files/styles/banner_4_1_420/public/assets/page/banner_img/7029155_cropped_more.webp?h=32e63f4a&amp;itok=6LxKLHPW" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of physical therapy session with patients and therapists using medical equipment and tools.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, transparent, bright colors, analogous colors, pastel colors, illustration, staged, group, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high saturation
+
+#### Image 10
+
+<img src="https://temertymedicine.utoronto.ca/sites/default/files/styles/landscape_3_2_200/public/assets/images/download_0.webp?itok=u8sveC_t" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A textured, two-tone abstract image with orange and dark blue horizontal stripes and embedded text.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, textured, two tone, complementary colors, high contrast, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space
+

@@ -161,6 +161,91 @@ visual_term_image_urls: {}
 
 - The logo is the primary element of recognition for a company, and represents its unique attributes and values. The three-dimensional version was chosen for this reason, as it is a better representation of New Holland's solidity and substance than the flat version. The logo exists in two versions - color and black & white. The choice of version depends on printing technical specifications.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cnh.com/-/media/Basic/CNHi/Content/Investor-realtions/Main-banner.jpg?h=810&amp;iar=0&amp;w=1440&amp;hash=2171F0AB53A6AB6515DAD4755B3D5162" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Wall Street sign with American flags in front of classical architecture under natural daylight.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, textured, solid, dark, monotone, two tone, complementary colors, architectural, street, historical, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://preview.thenewsmarket.com/Previews/CNHA/StillAssets/1920x1080/710197.JPG" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four red tractors with front loaders lined up in a field under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, horizontal composition, textured, blurred, gradient, bright colors, complementary colors, analogous colors, landscape, product, staged, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.cnh.com/-/media/CNHi/cnhicorporate/Home-Page/media/CNH-BG-01-03.jpg?h=670&amp;iar=0&amp;w=1190&amp;hash=4DAD3EB9332D7BAF3FE74D72CD04FF7A" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic abstract background with glowing particles and the white text 'CNH' centered, evoking technology and digital networks.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, altered perspective, blurred, textured, dark, galaxy colors, aquatic colors, complementary colors, abstract, graphic design, typography, wave pattern, bokeh effect, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://preview.thenewsmarket.com/Previews/CNHA/StillAssets/1920x1080/724191.JPG" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five people posing in front of a large blue New Holland tractor in a bright outdoor setting.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, solid, bright colors, two tone, complementary colors, group, product, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://preview.thenewsmarket.com/Previews/CNHA/StillAssets/960x540/634192_v2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red agricultural seeder attached to a tractor in a golden wheat field under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, textured, blurred, bright colors, analogous colors, autumnal colors, landscape, action, staged, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.cnh.com/-/media/CNHi/cnhicorporate/News-e-stories/CNH-Powering-innovation-through-customer-experience-testing/IMG_0880.JPG?h=3024&amp;iar=0&amp;w=4032&amp;hash=B13BC69C2C89B6D33C2348AA96C83850" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Case IH Magnum tractor with a planting implement, parked outdoors on a sunny day with trees in the background.
+- Keywords: natural, bright, light on subject, low angle photo, point of view shot, rule of third, textured, blurred, bright colors, analogous colors, two tone, product, action, staged, photorealism, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://preview.thenewsmarket.com/Previews/CNHA/StillAssets/960x540/647230.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven people in safety vests and hard hats pose together indoors, smiling for a photo in a brightly lit room with orange walls.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, textured, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://preview.thenewsmarket.com/Previews/CNHA/StillAssets/960x540/674559.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, outdoor shot of a yellow and black Case 580 EV backhoe loader on a construction site under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, textured, solid, bright colors, two tone, complementary colors, product, staged, action, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://preview.thenewsmarket.com/Previews/CNHA/StillAssets/1920x1080/707768.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of nine people on stage celebrating with awards, wearing red vests, in front of a patterned blue backdrop with logos.
+- Keywords: bright, light on subject, studio, centered composition, audience perspective, vertical composition, pattern, textured, bright colors, analogous colors, two tone, group, live stage, staged, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 10
+
+<img src="https://preview.thenewsmarket.com/Previews/CNHA/StillAssets/1920x1080/724184.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men stand in front of a blue tractor on a sunny day, with farm equipment and trees in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, solid, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

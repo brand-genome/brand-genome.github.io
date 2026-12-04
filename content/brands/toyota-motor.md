@@ -219,6 +219,91 @@ visual_term_image_urls: {}
 - [https://toyotalebanon.com](https://toyotalebanon.com)
 - [https://toyotairan.com](https://toyotairan.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://tmna.aemassets.toyota.com/is/image/toyota/toyota/owners/manuals-warranties/additional-helps/additional-help-2.png?fmt=jpeg&amp;fit=crop&amp;wid=384" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a tire in a garage with a white car on a lift, showcasing automotive maintenance in a bright, professional setting.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, low angle photo, blurred, solid, two tone, bright colors, complementary colors, product, staged, portrait, photorealism, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://global.toyota/pages/global_toyota/sustainability/report/sdb_t_w610.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design with white text 'Sustainability Data Book' on a teal and white background, emphasizing typography and clean layout.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, altered perspective, solid, dark, transparent, two tone, monotone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://tmnaassetscs.scene7.com/is/image/tmnaassetscs/vcr/live/vehicle/TOY/2026/priuspluginhybrid/1239/23/a03e2bdfb3c6b325105dbd3a026d264b7e38beb8d6f852c1a135464c8a1f3a7c.png?wid=750&amp;fmt=webp-alpha&amp;cropN=0.1,0.16,0.78,0.8" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek gray sedan photographed in studio lighting with a clean white background, showcasing its modern design and alloy wheels.
+- Keywords: studio, soft, light on subject, centered composition, rule of third, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://global.toyota/pages/global_toyota/mobility/toyota-brand/toyota-design/landcruiserfj/landcruiserfj_kv_w1920.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized sketch of a modern Toyota Land Cruiser SUV, rendered in grayscale with sharp lines and studio lighting.
+- Keywords: bright, studio, light on subject, low angle photo, centered composition, altered perspective, solid, gradient, light, grayscale, monotone, two tone, product, staged, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, mid shot, high contrast, negative space, artificial shadow
+
+#### Image 5
+
+<img src="https://global.toyota/pages/news/images/2025/01/10/toyotatimes_01/20250110_02_t_w610_jp.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic illustration of Morizo's Top 10 News Stories for 2025, featuring a cartoon character and Japanese text on a patterned golden background.
+- Keywords: bright, light on subject, colored, centered composition, framed image, vertical composition, pattern, textured, bright colors, analogous colors, complementary colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, high saturation, symmetric
+
+#### Image 6
+
+<img src="https://images.microcms-assets.io/assets/f20918d28d3b45f2a075a291db24bd0d/1cb95f169b4940a083e003de5ec9a817/human02.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style illustration of a smiling woman with a bun, holding a rolled paper, against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, pastel colors, portrait, staged, illustration, cartoon, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, negative space
+
+#### Image 7
+
+<img src="https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/mirai/mirai/3002/8y7/1.png?fmt=png-alpha&amp;wid=930&amp;hei=328&amp;qlt=90" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue Toyota sedan showcased in a studio setting with a clean white background, emphasizing its sleek design and modern features.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, high angle photo, solid, transparent, bright colors, monotone, analogous colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, cut-out, high saturation, symmetric
+
+#### Image 8
+
+<img src="https://global.toyota/pages/news/images/2023/06/13/0500/20230613_01_t_w610.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful gradient background with white text for Toyota Technical Workshop 2023 and a Japanese slogan about changing the future of cars.
+- Keywords: bright, soft, colored, centered composition, vertical composition, framed image, gradient, solid, transparent, pastel colors, complementary colors, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, gaussian blur, isolated focal point, negative space, symmetric, high saturation
+
+#### Image 9
+
+<img src="https://careers.toyota-europe.com/uploads/_1280x780_fit_center-center_75_none/1459/240521-Toyota-Shoot-BenBrolet-0459.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white blouse and colorful skirt sits with a laptop, engaging in conversation in a modern, brightly lit office space with blurred background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, framed image, blurred, textured, light, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://global.toyota/pages/global_toyota/mobility/disability-support/article/20250901_01_t_w1280.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person uses a driving simulator with three screens while an instructor guides them, set in a bright indoor environment.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, solid, light, textured, bright colors, analogous colors, complementary colors, candid, staged, interior, photorealism, typography, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

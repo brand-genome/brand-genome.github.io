@@ -207,3 +207,56 @@ visual_term_image_urls: {}
 - The image should feature a series of teal or cyan-colored dots arranged in a flowing, curved pattern that gradually tapers off towards the bottom right corner. The dots are evenly spaced with a decreasing size from top left to bottom right, creating a sense of motion and depth. The background is plain white, emphasizing the vibrant color and the dynamic curve formed by the dots. The overall composition suggests an abstract, dynamic movement or energy flow, with the dots arranged in a wave-like or swooping arc shape, starting larger and more spaced out at the top left and becoming smaller and more concentrated towards the bottom right.
 - The picture should feature a three-dimensional hexagonal shape, resembling a cube, with a teal or light green background. Within this cube, bold, white, capitalized letters spell out 'CH' on the top face and 'FA' on the front face, arranged in a way that suggests depth and perspective, with the letters appearing as if stacked or integrated into the cube's faces. The overall aesthetic should be minimalistic, modern, and geometric, emphasizing clean lines and sharp angles to highlight the three-dimensional aspect, with a clear contrast between the teal background and the white letters for visibility and visual impact.
 - The image should feature a series of turquoise dots arranged in a curved, fan-like pattern that extends from the top left corner down toward the bottom right corner of the frame. The dots vary in size, gradually decreasing from larger to smaller as they move outward, creating an effect of depth and perspective. The background is plain white, which emphasizes the contrast and clarity of the dotted pattern. The overall shape resembles a sweeping arc or a stylized, flowing wave emanating from a point outside the visible frame, with the density of dots decreasing as they extend outward.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://contenthiveai.com/wp-content/uploads/2025/06/step1_wider.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person typing on a laptop with a futuristic digital interface, set in a bright, blurred indoor environment.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, corner shot, blurred, bright, transparent, aquatic colors, complementary colors, two tone, staged, abstract, product, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://contenthiveai.com/wp-content/uploads/2025/06/step3_wider.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hands cupped upward with floating digital interface elements and colorful dots against a soft gradient background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, gradient, solid, light, pastel colors, bright colors, aquatic colors, abstract, staged, still-life, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://contenthiveai.com/wp-content/uploads/2025/06/10.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized teal megaphone illustration with black accents and sound lines, set against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, bright colors, two tone, aquatic colors, abstract, product, still-life, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
+#### Image 4
+
+<img src="https://contenthiveai.com/wp-content/uploads/2025/05/1.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three teal speech bubbles with heart, lines, and dots on a white background, representing communication or messaging.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, bright colors, aquatic colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high saturation
+
+#### Image 5
+
+<img src="https://contenthiveai.com/wp-content/uploads/2025/06/step2_wider.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white shirt works at a computer in a dimly lit room with blue ambient lighting, focused on a technical interface.
+- Keywords: colored, light on subject, soft, rule of third, vertical composition, point of view shot, gradient, blurred, light, aquatic colors, monotone, two tone, portrait, staged, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://contenthiveai.com/wp-content/uploads/2025/06/7.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a teal envelope with a white letter inside, set against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, pastel colors, aquatic colors, still-life, product, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+

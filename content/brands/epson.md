@@ -80,6 +80,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://resources.epson.eu/app/uploads/sites/3/2021/09/Image-Hero-home_Mobile.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl in a red shirt cuts red paper at a wooden table outdoors, bathed in warm natural light, with a blurred garden background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, wood, bright colors, analogous colors, sunset colors, candid, portrait, amateur, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://readyprint.epson.com/images/worker.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man wearing headphones and glasses works on a laptop in a softly lit, blurred bookshelf background.
+- Keywords: soft, light on subject, natural, centered composition, framed image, point of view shot, blurred, textured, background as frame, bright colors, analogous colors, two tone, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://resources.epson.eu/app/uploads/sites/3/2021/09/Image-Hero-1770-x-700-2_Mobile.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A father lies on the floor drawing with colored pencils while his smiling child sits on his back in a bright, cozy living room.
+- Keywords: natural, bright, soft, rule of third, low angle photo, corner shot, blurred, textured, pastel colors, bright colors, analogous colors, candid, interior, portrait, photorealism, incomplete art, illustration, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://readyprint.epson.com/images/hero.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of an Epson EcoTank printer with ink bottles and printed architectural images, showcasing product features and vibrant output.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, two tone, product, still-life, architectural, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://readyprint.epson.com/images/device-bg.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist blue gradient background with a clean, abstract design and no visible subjects or text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, light, monotone, two tone, aquatic colors, abstract, still-life, product, graphic design, typography, incomplete art, fully focused subject, wide angle shot, isolated focal point, negative space, symmetric, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

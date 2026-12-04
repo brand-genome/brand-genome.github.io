@@ -165,6 +165,91 @@ visual_term_image_urls: {}
 - Ha de determinarse un área de seguridad que asegurará una perfecta visibilidad con respecto a los textos y símbolos. Esta área asegura la integridad del logosímbolo en todas las expresiones y formatos posibles.
 - El tamaño mínimo al que será reproducido el logotipo será de 20mm.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nordkraft.no/getfile.php/1330101-1764920162/Alle%20bilder/Mennesker/GF1A0681%20kopi%202.jpg%20%28full_width%29.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue blazer and white shirt stands outdoors with blurred green hills and snowy mountains in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, blurred, textured, bright, bright colors, analogous colors, two tone, portrait, staged, landscape, photorealism, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.nordkraft.no/getfile.php/1329257-1760559378/Alle%20bilder/Nyhetsbilder/ON5A0539%20kopi.jpg%20%28full_width%29.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a dark suit and glasses speaks to someone off-camera in an outdoor setting with a blurred natural background.
+- Keywords: natural, light on subject, moderate, point of view shot, rule of third, centered composition, blurred, textured, dark, monotone, two tone, analogous colors, portrait, candid, street, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.nordkraft.no/getfile.php/1319469-1659099395/Alle%20bilder/Nyhetsbilder/IMG_8403.JPG%20%282018_content%29.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people in high-visibility jackets and helmets pose for a selfie in a snowy landscape with mountains in the background.
+- Keywords: natural, moderate, light on subject, point of view shot, centered composition, vertical composition, textured, blurred, light, bright colors, two tone, complementary colors, group, selfie, candid, photorealism, amateur, text heavy, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.nordkraft.no/getfile.php/1328826-1756971779/Alle%20bilder/student/camp%20nordkraft%202025/GF1A5499%20kopi%2023.jpg%20%28full_width%29.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five smiling workers in high-visibility uniforms and helmets pose together inside a metallic industrial space.
+- Keywords: bright, light on subject, soft, worm eye view, low angle photo, centered composition, textured, solid, light, bright colors, two tone, analogous colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.nordkraft.no/getfile.php/1321703-1681910701/Alle%20bilder/Sponsing/IMG_3427.JPG%20%282018_content%29.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young performers in blue leotards holding colorful ribbons pose by a lakeside under bright sunlight.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, audience perspective, textured, blurred, bright colors, analogous colors, aquatic colors, group, staged, amateur, photorealism, wave pattern, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, motion capture
+
+#### Image 6
+
+<img src="https://www.nordkraft.no/getfile.php/1325835-1725631280/Alle%20bilder/Mennesker/Camp%20Nordkraft%202024/GF1A7993-2.jpg%20%282018_content%29.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in glasses and a lanyard holds a mug, standing in front of a blurred screen displaying a map and interface.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, blurred, transparent, bright colors, two tone, analogous colors, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.nordkraft.no/getfile.php/1326389-1730992157/Alle%20bilder/Produksjon/Nyg%C3%A5rd/IMG_9614.JPG%20%28full_width%29.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a cascading waterfall over rocky terrain under an overcast sky, with a concrete dam structure in the foreground.
+- Keywords: natural, moderate, soft, high angle photo, corner shot, framed image, textured, solid, dark, grayscale, monotone, two tone, landscape, action, architectural, photorealism, wave pattern, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.nordkraft.no/getfile.php/1327573-1742218258/Alle%20bilder/Nyhetsbilder/VU%202025/IMG_1424.jpg%20%28full_width%29.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven people in traditional attire stand in the snow, holding framed portraits, in front of a building with visible text 'HOVINGAN'.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, solid, dark, monotone, grayscale, two tone, group, portrait, staged, photorealism, vintage, text heavy, fully focused subject, multiple focal points, wide angle shot, low saturation, low contrast
+
+#### Image 9
+
+<img src="https://www.nordkraft.no/getfile.php/1321690-1681910342/Alle%20bilder/Sponsing/IMG_4711_b.jpg%20%28full_width%29.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Indoor climbing gym with climbers on colorful wall, spectators below, and safety matting on floor.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, altered perspective, solid, textured, light, bright colors, complementary colors, analogous colors, candid, action, interior, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.nordkraft.no/getfile.php/133347-1479194939/Alle%20bilder/_DSC5135%20-%20A.jpg%20%28full_width%29.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial machinery setup with orange and blue equipment in a utility room with visible pipes and control panels.
+- Keywords: moderate, colored, light on subject, centered composition, high angle photo, vertical composition, textured, solid, light, two tone, analogous colors, bright colors, industrial, interior, still-life, photorealism, vintage, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, artificial shadow
+
+
 ## Additional Properties
 
 | Property | Value |

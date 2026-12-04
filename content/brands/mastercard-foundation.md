@@ -588,6 +588,91 @@ visual_term_image_urls: {}
 
 - Here are examples of a business card and letterhead (shown at 50% scale) that adhere to Mastercard Foundation brand guidelines.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://frp.org/sites/default/files/events/triple.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold teal text 'TRIPLELINE' on a white background, centered and typographically styled with clean, modern lettering.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, aquatic colors, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.frp.org/sites/default/files/2024-01/eec5_2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals pose in front of informational posters featuring agricultural scenes and text, in a well-lit indoor setting.
+- Keywords: moderate, natural, light on subject, centered composition, audience perspective, vertical composition, solid, textured, background as frame, bright colors, analogous colors, complementary colors, portrait, group, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://frp.org/sites/default/files/news/Smita%20Panel%203%20AD-1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Panel discussion at 'The Africa Debate – UAE' event on tech and agribusiness, with speakers seated in front of a large screen displaying their portraits and event details.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, panorama view, textured, solid, bright colors, complementary colors, two tone, live stage, group, staged, text heavy, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, pixelated image
+
+#### Image 4
+
+<img src="https://frp.org/sites/default/files/slideshow/slidesh.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals working in a field with tall dried stalks, tending to crops under an overcast sky.
+- Keywords: natural, moderate, light on subject, panorama view, rule of third, framed image, textured, blurred, background as frame, analogous colors, two tone, candid, landscape, botanical, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://1.frp.org/sites/default/files/styles/large_1370_by_390/public/slideshow-images/home-banner.png?itok=frM2EcHX" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of diverse professionals posing together at a conference or event, dressed in business attire, with banners in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, panorama view, solid, blurred, light, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.frp.org/sites/default/files/2024-05/Winfred%20and-Kelly.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling at a conference, standing in front of a banner for the African Climate Action Roundtable in Johannesburg 2024.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, two tone, analogous colors, portrait, group, staged, text heavy, graphic design, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.frp.org/sites/default/files/inline-images/opensession1-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals engaged in discussion at a conference, seated at tables with laptops and refreshments, in a room with a large mural in the background.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, point of view shot, pattern, textured, blurred, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.frp.org/sites/default/files/2024-03/3.%20Sankalp.JPG" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people posing at a Mastercard Foundation event booth under a tent in Nairobi, Kenya, with promotional materials and a red backdrop.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, solid, textured, bright colors, analogous colors, complementary colors, group, candid, amateur, text heavy, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.frp.org/sites/default/files/2024-02/afsi1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panel of six speakers on stage at an 'Investing in Africa' event, with branded backdrop and audience in foreground.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, rule of third, solid, pattern, monotone, bright colors, analogous colors, group, live stage, staged, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.frp.org/sites/default/files/inline-images/Grace.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks into a microphone at an event, standing in front of branded banners with images of young people and text promoting empowerment and prosperity.
+- Keywords: colored, light on subject, soft, centered composition, audience perspective, framed image, blurred, textured, solid, bright colors, complementary colors, analogous colors, live stage, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

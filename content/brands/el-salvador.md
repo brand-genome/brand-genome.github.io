@@ -437,3 +437,88 @@ visual_term_image_urls: {}
 - En esta página se presenta la papelería corporativa de la Marca País El Salvador. Todas las piezas poseen dos versiones que solucionan diferentes necesidades y están dirijidas a audiencias especificas: 1. Versión oficial: se caracterizan por tener una solución más simple y sobria, dirijida al sector político, tales como ministros nacionales e internacionales. 2. Versión pública: caracterizadas por emplear las diferentes explosiones dependiendo el sector al que estén dirijidas, tales como: inversores, sector turístico y cultural.
 - Para lograr mantener unidad entre las firmas, se utilizó la tipografía Arial, esta se encontrará por sistema en cualquier computadora, así se podrán homologar.
 - Al utilizar el logotipo de la Marca País El Salvador en conjunto con el de Proesa, es importante mantener una correcta proporción y acomodo, la Marca País deberá de tener un papel protagónico y central
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2025/08/aereo-300x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people wearing headsets sit in the cockpit of a small airplane, flying above clouds with a clear blue sky visible through the windows.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, high angle photo, transparent, blurred, bright colors, analogous colors, aquatic colors, candid, interior, sky, photorealism, staged, live stage, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2025/03/hotelea-300x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cozy, modern lounge with dark furniture, patterned flooring, and exposed ceiling beams, viewed from a low-angle perspective.
+- Keywords: moderate, soft, light on subject, fish eye view, point of view shot, altered perspective, textured, pattern, wood, analogous colors, two tone, monotone, interior, architectural, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2025/10/Crucero-Seven-Seas-Mariner-11112022-CEPA-9-300x169.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial top-down view of a cruise ship docked at a pier, showcasing its deck layout and surrounding water.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, textured, dark, solid, bright colors, aquatic colors, complementary colors, architectural, landscape, staged, photorealism, symmetric, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point
+
+#### Image 4
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2025/03/tour-operador-300x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of tourists observes ancient stone pyramids with green grass and overcast sky in the background.
+- Keywords: natural, moderate, light on subject, audience perspective, point of view shot, rule of third, textured, solid, dark, bright colors, analogous colors, historical, group, architectural, photorealism, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2026/03/ave-05-300x225.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flock of white and pink wading birds gathers in shallow water near a grassy shoreline.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, rule of third, textured, blurred, dark, monotone, pastel colors, analogous colors, landscape, candid, wildlife, photorealism, natural scene, documentary, wide angle shot, multiple focal points, fully focused subject, natural lighting, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2025/07/surf_city-576x1024.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A surfer rides a wave in vibrant blue ocean, captured from above in a dynamic, illustrated style with text overlay promoting Surf City, El Salvador.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, high angle photo, gradient, textured, bright colors, aquatic colors, complementary colors, action, landscape, staged, illustration, graphic design, wave pattern, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, motion capture
+
+#### Image 7
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2025/03/transporte-300x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people in matching shirts exit a white van, with one stepping out while others look on, set against greenery and flowers.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, dark, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2025/07/eng_descargas.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional banner showcasing AI-generated digital art of El Salvador with a hand holding a phone displaying a sunset wallpaper.
+- Keywords: bright, natural, soft, panorama view, centered composition, point of view shot, solid, textured, bright colors, sunset colors, analogous colors, landscape, architectural, product, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2025/07/fondo15-169x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A surfer in a blue jersey labeled 'SLATER 11' rides a wave in a vibrant, textured painting style with 'Surf City El Salvador' text.
+- Keywords: bright, natural, light on subject, bird eye view, vertical composition, centered composition, textured, gradient, bright colors, aquatic colors, analogous colors, action, landscape, staged, illustration, graphic design, wave pattern, fully focused subject, isolated focal point, wide angle shot, high saturation, high contrast, motion capture
+
+#### Image 10
+
+<img src="https://elsalvador.travel/esp/wp-content/uploads/2025/07/golfo_fonseca-169x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant sunset over the Gulf of Fonseca in El Salvador, with layered mountains and calm waters, rendered in an illustrative, textured style.
+- Keywords: natural, soft, colored, vertical composition, centered composition, high angle photo, gradient, textured, bright, sunset colors, analogous colors, bright colors, landscape, sky, abstract, illustration, graphic design, text heavy, multiple focal points, fully focused subject, wide angle shot, high saturation, high contrast, negative space
+

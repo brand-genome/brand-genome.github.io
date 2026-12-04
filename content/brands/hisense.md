@@ -199,6 +199,91 @@ visual_term_image_urls: {}
 - Clearance Area 50% Minimum Print Always scale in proportion Size 10mm
 - Position from corner of digital asset Minimum Digital Asset Size 50px
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://shop.hisense-usa.com/cdn/shop/files/WBG2.png?v=1759179134&amp;width=300" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek monitor displaying a vibrant abstract wave pattern in blue and pink, with a centered camera above the screen.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, gradient, complementary colors, bright colors, analogous colors, product, abstract, still-life, wave pattern, graphic design, illustration, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.shophisense.com/wp-content/uploads/2025/10/81TWH2KHLgL._AC_SL1500_-300x296.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four views of a modern gray projector with a metallic stand, showcasing front, back, and angled perspectives against a clean white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.shophisense.com/wp-content/uploads/2025/09/HP-100-7C-PARTY-ROCKER-ONE-Hi_098bc479-1024x1024.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black portable speaker with purple circular accents, shown against a clean white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, corner shot, high angle photo, solid, transparent, light, two tone, complementary colors, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.shophisense.com/wp-content/uploads/2025/09/B0FGDVX5J7.PT12-300x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black four-door refrigerator in a modern kitchen with dark cabinetry and minimal decor.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, monotone, two tone, grayscale, product, interior, staged, photorealism, graphic design, symmetric, fully focused subject, multiple focal points, wide angle shot, negative space, high contrast
+
+#### Image 5
+
+<img src="https://shop.hisense-usa.com/cdn/shop/files/M03_11e00a01-a226-4d99-b0e8-c322238ea0e6.png?v=1713356693&amp;width=400" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black laser cinema projector on a white background with cyan text below.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.shophisense.com/wp-content/uploads/2025/09/7S-SERIES-DRYER-Hisense-Middle_3e5071b3-300x300.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A front-facing studio shot of a black Hisense washing machine with a digital display and circular door.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, front view, solid, dark, transparent, monotone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.shophisense.com/wp-content/uploads/2025/12/N70248350V-75E6Q-1024x1024.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 75-inch Hisense UHD 4K TV displaying the FIFA World Cup trophy in a stadium, with features like Dolby Vision and Airplay highlighted.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, panorama view, blurred, textured, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://hisenseme.com/storage/17573/24561197090853db5762d7cbd4a8227-(1).jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hisense TV display at a trade show featuring large screens, vibrant colors, and promotional signage with a staff member in traditional attire.
+- Keywords: bright, colored, light on subject, centered composition, audience perspective, rule of third, textured, blurred, bright colors, complementary colors, aquatic colors, product, staged, architectural, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.shophisense.com/wp-content/uploads/2026/03/1-b-Main-Image-Clean-300x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Hisense air fryer with a digital display, 6.3L capacity, 200°C temperature, and 10 preset menus, shown against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://shop.hisense-usa.com/cdn/shop/files/B0DHLH7VPH.PT05.jpg?v=1771510349&amp;width=3000" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person watches a sci-fi scene on a large screen projected by a home theater projector with IMAX Enhanced branding.
+- Keywords: dark, soft, light on subject, audience perspective, point of view shot, centered composition, blurred, textured, monotone, grayscale, two tone, product, staged, interior, graphic design, typography, photorealism, fully focused subject, multiple focal points, shallow depth of field, high contrast, negative space, artificial shadow
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -319,6 +319,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/22786/Manual-de-Estilo-de-la-AP-1108x740-f50_50.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A maroon book cover with white text and a white border, featuring the AP Stylebook title in Spanish.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, background as frame, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/43285/Financial_Markets_Wall_Street_20070737896332-scaled-2560x1088-f50_50.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a digital stock display showing DJI index data with a blurred hand in the foreground.
+- Keywords: dark, colored, light on subject, corner shot, point of view shot, altered perspective, blurred, gradient, aquatic colors, two tone, complementary colors, still-life, candid, abstract, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/54566/AP362460573940-1024x684-f50_50.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A robot hand shaking a human hand, with a blurred dark background and soft studio lighting.
+- Keywords: studio, soft, light on subject, point of view shot, centered composition, rule of third, blurred, dark, solid, monotone, two tone, pastel colors, staged, product, live stage, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/11426/AP21336827807666-scaled-2560x1088-f50_50.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The U.S. Capitol Building at dusk, illuminated against a moody sky, with a lamppost in the foreground.
+- Keywords: light on subject, natural, soft, low angle photo, centered composition, framed image, gradient, dark, textured, monotone, analogous colors, sunset colors, architectural, historical, landscape, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, silhouette, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/41395/Screenshot-2024-11-01-133703-1273x850-f50_50.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaking at a podium outdoors under a clear blue sky, with microphones and a flag in the background.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, solid, blurred, bright colors, two tone, complementary colors, portrait, candid, live stage, photorealism, text heavy, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/11049/AP24033286434050-scaled-2560x1088-f50_50.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An aerial view of multiple teal and yellow trams parked in parallel rows at a depot, with visible advertisements and overhead wires.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, dark, pastel colors, analogous colors, bright colors, architectural, street, abstract, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 7
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/4267/ap_19293487878162-rt-ss-1440-480x617-f50_50.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A shirtless boy stands with arms outstretched, viewed from above, on a dark textured ground, surrounded by partial figures.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, altered perspective, textured, dark, solid, monotone, grayscale, low saturation, street, candid, portrait, photorealism, incomplete art, vintage, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/9907/AP23034359973082-scaled-1232x904-f50_50.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white poodle sits on a bench in front of a large painting of a man feeding dogs, surrounded by smaller framed artworks in a gallery.
+- Keywords: soft, moderate, light on subject, centered composition, audience perspective, framed image, solid, dark, textured, analogous colors, autumnal colors, interior, still-life, historical, photorealism, vintage, illustration, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/9543/AP20041056115328-e1707925134110-2219x943-f50_50.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person with neon green and black hair, wearing a white coat and lace gloves, sticks out their tongue and displays long black nails at an event.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, pattern, light, bright colors, two tone, complementary colors, portrait, fashion, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.ap.org/wp-content/uploads/bis-images/11031/AP24003544746513-3200x1360-f50_50.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue jacket with a name tag, deep in thought, against a blurred background of colorful bokeh lights.
+- Keywords: colored, light on subject, soft, rule of third, point of view shot, vertical composition, blurred, bright, bright colors, galaxy colors, complementary colors, portrait, candid, abstract, photorealism, text heavy, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

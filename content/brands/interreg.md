@@ -201,3 +201,88 @@ visual_term_image_urls: {}
 - Moreover, all the visual materials under the Danube Transnational Programme “umbrella” must raise the awareness of the EU funding.
 - The colour scheme was developed to clearly label the thematic priorities axes of the programme. The colours were chosen to create a harmonic system with colours that match each other and provide good contrast to the central brand and colours of Interreg.
 - The colour scheme of the symbol, the 4 colours of the 4 splashes, are determined according to the 4 colours of the priorities covered by the Danube Transnational Programme.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.interreg-central.eu/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-08-at-09.27.46-4-1280x960.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gathered outdoors in a wooded area, listening to a speaker near benches and a stone wall, under bright sunlight.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, blurred, bright colors, analogous colors, group, candid, amateur, photorealism, live stage, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.interreg-central.eu/wp-content/uploads/2026/03/Roadmap-7-GLOW-980x715.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist illustration of a tall building with teal windows, centered on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, two tone, monotone, aquatic colors, architectural, abstract, graphic design, illustration, cartoon, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.interreg-central.eu/wp-content/uploads/2025/06/pexels-brett-sayles-5326748-1280x852.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of teal and yellow fiber optic cables connected to a network switch, with a dark background and shallow depth of field.
+- Keywords: dark, light on subject, soft, vertical composition, centered composition, altered perspective, solid, blurred, aquatic colors, two tone, bright colors, still-life, product, abstract, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.interreg-central.eu/wp-content/uploads/2025/04/BG_2-1280x960.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people engaged in a craft activity, creating fabric collages on foam boards at a wooden table.
+- Keywords: natural, bright, light on subject, high angle photo, bird eye view, centered composition, textured, wood, solid, bright colors, analogous colors, pastel colors, candid, group, interior, incomplete art, illustration, graphic design, fully focused subject, multiple focal points, wide angle shot, asymmetry, high saturation
+
+#### Image 5
+
+<img src="https://www.interreg.de/INTERREG2021/DE/Projekte/GuteBeispiele/Bilder/foto-kismet.jpg?__blob=normal&amp;v=2" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing in front of the FOOD Innovation House building on a bright day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, solid, wood, monotone, bright colors, analogous colors, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.interreg-central.eu/wp-content/uploads/2026/06/20260609-1280x720.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic smart agriculture scene with a laptop, drone, robot, and vineyard under a digital overlay of data and connectivity.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, wood, bright colors, complementary colors, aquatic colors, landscape, staged, botanical, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.interreg.de/INTERREG2021/DE/Aktuelles/Bilder/bild-veranst-260629-30-titel.jpg?__blob=poster&amp;v=2" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands tying colorful strings in a group activity, symbolizing connection and collaboration.
+- Keywords: bright, natural, light on subject, point of view shot, low angle photo, audience perspective, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, group, abstract, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.interreg-central.eu/wp-content/uploads/2025/12/LEADER-CE_Standard_medium-1280x543.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image featuring Interreg Central Europe and LEADER-CE logos, co-funded by the European Union, with text and flags on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, analogous colors, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.interreg-central.eu/wp-content/uploads/2025/08/FB_Treffen-EEG-Neudorfl_1_new.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in a formal setting, one handing a certificate to the other, in front of a red curtain and wooden paneling.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, wood, textured, bright colors, analogous colors, two tone, portrait, group, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.interreg-central.eu/wp-content/uploads/2024/05/Output-2.1-980x654.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern building with lush green rooftops, walkways, and trees, showcasing urban green architecture.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, pattern, solid, analogous colors, bright colors, autumnal colors, architectural, landscape, botanical, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+

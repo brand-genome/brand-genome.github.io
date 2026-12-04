@@ -260,6 +260,91 @@ visual_term_image_urls: {}
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ama.org/wp-content/uploads/2022/11/AMA-Patten_Blue-and-Teal-Gradient_1360x550.png?fit=1360%2C551&amp;resize=1360%2C551" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gradient blue-green abstract background with faint overlapping letters and geometric shapes, creating a modern, typographic design.
+- Keywords: soft, colored, moderate, centered composition, altered perspective, vertical composition, gradient, pattern, solid, analogous colors, aquatic colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, shallow depth of field, multiple focal points, asymmetry, low saturation, negative space
+
+#### Image 2
+
+<img src="https://www.ama.org/wp-content/uploads/2024/10/microsoft-365-1MeZCPon3vk-unsplash.jpg?fit=8200%2C5472&amp;resize=8200%2C5472" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people collaborate on a tablet in a modern, industrial-style interior space with natural light and design elements.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, corner shot, blurred, textured, wood, analogous colors, autumnal colors, two tone, interior, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.ama.org/wp-content/uploads/2024/05/DesignLab2.jpg?fit=4000%2C2667&amp;resize=4000%2C2667" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women collaborate on laptops at a conference table, with others working in the blurred background.
+- Keywords: soft, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, solid, pastel colors, analogous colors, bright colors, candid, group, interior, photorealism, graphic design, illustration, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.ama.org/wp-content/uploads/2024/08/AMA-Summer-Academic-Conference-2025-Mark-Campbell-Productions-156.jpg?w=1024&amp;resize=5720%2C3813" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four professionals pose together at an American Marketing Association event, smiling in front of a branded blue backdrop.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.ama.org/wp-content/uploads/2021/05/sales-staff.jpg?fit=1360%2C550&amp;resize=1360%2C550" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman presents data on a whiteboard to a group of professionals in a bright, modern office setting.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, textured, transparent, monotone, analogous colors, bright colors, group, staged, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.ama.org/wp-content/uploads/2022/02/THREE-WAYS-TO-ENGAGE-CONSUMERS-FOR-SUSTAINABLE-CONSUMPTION-edited.png?fit=930%2C928&amp;resize=930%2C928" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Top-down view of green glass bottles arranged in a yellow hexagonal crate, showcasing a repeating geometric pattern.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, pattern, textured, solid, bright colors, analogous colors, two tone, product, still-life, abstract, photorealism, graphic design, symmetric, fully focused subject, close up shot, multiple focal points, high saturation, high contrast
+
+#### Image 7
+
+<img src="https://www.ama.org/wp-content/uploads/2024/03/robin-worrall-FPt10LXK0cg-unsplash.jpg?fit=5184%2C3456&amp;resize=5184%2C3456" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands holding smartphones, with blurred background, capturing a candid moment of digital engagement.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, low angle photo, blurred, textured, dark, monotone, grayscale, two tone, candid, street, amateur, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, asymmetry, low saturation, bokeh effect
+
+#### Image 8
+
+<img src="https://www.ama.org/wp-content/uploads/2024/05/allgo-an-app-for-plus-size-people-SiH3O_24a0M-unsplash.jpg?fit=6720%2C4480&amp;resize=6720%2C4480" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair and glasses works on a laptop at a wooden table in a bright, modern office setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, solid, light, textured, analogous colors, bright colors, pastel colors, candid, interior, portrait, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://www.ama.org/wp-content/uploads/2023/12/jason-goodman-Oalh2MojUuk-unsplash.jpg?fit=3600%2C2400&amp;resize=3600%2C2400" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A team collaborates in a bright office, using sticky notes on a whiteboard during a brainstorming session.
+- Keywords: natural, bright, soft, audience perspective, rule of third, centered composition, solid, blurred, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high saturation, negative space
+
+#### Image 10
+
+<img src="https://www.ama.org/wp-content/uploads/2024/07/teemu-paananen-bzdhc5b3Bxs-unsplash.jpg?fit=3000%2C2143&amp;resize=3000%2C2143" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speaker presents on stage in front of a large screen displaying app interfaces, viewed from the audience perspective in a dimly lit venue.
+- Keywords: dark, light on subject, vignette, audience perspective, centered composition, high angle photo, textured, blurred, monotone, two tone, low saturation, live stage, group, candid, text heavy, graphic design, photorealism, wide angle shot, multiple focal points, partly focused subject, silhouette, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

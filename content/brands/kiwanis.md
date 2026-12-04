@@ -233,6 +233,91 @@ visual_term_image_urls: {}
 - Remember, big photos mean better quality for printing. Set your camera at 2400x3600 pixels. If this is not possible, set it at no less than 1600x1200 pixels. Note: Your camera phone may not be up to the task.
 - Make sure your photo has good composition: put the main subject to one side of the photo or the other, not in the center.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2024/02/16x9-image_1080px-980x552.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two boys intensely focused on a chess game in a classroom setting with other children playing in the background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, bright colors, analogous colors, complementary colors, candid, amateur, portrait, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2023/06/K-Kids-meeting-16x9-1-480x271.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children and an adult in a classroom setting, wearing Kiwanis K-Kids shirts, engaged in a discussion or activity.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2023/06/Meeting-hero-16x9-2-480x270.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man presents service project ideas to an audience in a meeting room with a whiteboard and flowers on the table.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, point of view shot, textured, solid, blurred, bright colors, analogous colors, complementary colors, candid, group, live stage, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2025/09/Cathy-Szymanski-2025-250x250-1-150x150.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with curly hair, wearing a dark blazer and pearl necklace against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, blue, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2023/06/Hero-Kiwanian-w-kid-980x552.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and a boy smile at a playground with colorful equipment under bright sunlight.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, blurred, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, text heavy, wave pattern, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2023/06/Service-hunger-16x9-1-480x270.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A volunteer in a blue Kiwanis shirt organizes canned goods on shelves in a food pantry.
+- Keywords: moderate, natural, light on subject, point of view shot, centered composition, audience perspective, textured, dark, solid, bright colors, analogous colors, complementary colors, candid, amateur, interior, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2023/09/Kiwanis-Meeting_2017_00092_Greg-Whitaker-Photography-1280x854.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men shaking hands while one presents a certificate of appreciation to the other, in front of an applauding audience at a formal event.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, point of view shot, textured, pattern, solid, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2023/06/Hero-girl-China-980x552.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a young girl in a pink floral top, smiling gently with a blurred natural background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, light, pastel colors, bright colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high saturation, negative space
+
+#### Image 9
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2023/10/First-Club-16x9-1-jpg-1-980x552.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal group photograph of men in suits seated at a long dining table in an ornate room, likely from the early 20th century.
+- Keywords: natural, moderate, light on subject, centered composition, high angle photo, audience perspective, textured, pattern, solid, grayscale, monotone, two tone, group, historical, portrait, vintage, photorealism, multiple focal points, fully focused subject, wide angle shot, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://www.kiwanis.org/wp-content/uploads/2024/06/Impact-2-480x480.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young girl in a red hijab receives a blue backpack from an adult in a candid, warmly lit indoor setting.
+- Keywords: natural, light on subject, soft, point of view shot, low angle photo, centered composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

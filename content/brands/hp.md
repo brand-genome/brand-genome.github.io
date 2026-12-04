@@ -953,6 +953,91 @@ visual_term_image_urls: {}
 - Abstract ads don't require a human element, and instead express the main message of the ad through abstract imagery. For example, a glowing globe to represent being energized, a winding highway to represent flow, etc.
 - @Images should always be black and white. and have enough contrast between the dark and light areas to visually pop on top of the gradient. Once properly edited and placed in a clipping mask. the image should be set to Soft Light in the Transparency window.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hp.com/wcsstore/hpusstore/Banners/whp_salesAdvisor_616x444.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair wearing a headset and mustard sweater, seated in a bright office environment.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, centered composition, blurred, solid, bright colors, analogous colors, autumnal colors, portrait, candid, staged, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.hp.com/content/dam/sites/worldwide/partners/adobe-express-premium/mediahero3@2x.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two logos, HP and a colorful abstract 'A', displayed side by side on a white background with a dividing slash.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, bright colors, two tone, complementary colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.hp.com/wcsstore/hpusstore/Banners/240801-Tile0003.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman wearing headphones smiles while using a laptop on a red lap desk in a cozy, color-lit room with a blurred background.
+- Keywords: colored, light on subject, soft, rule of third, point of view shot, centered composition, blurred, gradient, dark, pastel colors, complementary colors, bright colors, staged, portrait, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.hp.com/content/dam/sites/worldwide/homepage/images/banners/middleeast-en-smb-solutions-desktop_2x_v2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man holding an HP laptop in a modern office, with product images of the laptop and headphones displayed below.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, point of view shot, blurred, gradient, transparent, aquatic colors, complementary colors, bright colors, product, staged, portrait, photorealism, graphic design, wave pattern, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://hp.widen.net/content/txlxvax3k5/webp/txlxvax3k5.png?dpi=72&amp;color=ffffff00&amp;w=270" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black gaming keyboard with RGB backlighting, shown at an angle on a plain white background.
+- Keywords: studio, light on subject, moderate, corner shot, centered composition, high angle photo, solid, transparent, light, bright colors, galaxy colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://hp.widen.net/content/ubwolzek7s/webp/ubwolzek7s.png?dpi=72&amp;color=ffffff00&amp;w=270" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Side view of a sleek silver laptop on a plain white background, showcasing its thin profile and ports.
+- Keywords: studio, soft, light on subject, centered composition, horizontal composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://www.hp.com/content/dam/sites/worldwide/homepage/images/banners/2025-omen-max16-intel-desktop-visid.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gaming laptop displays a vibrant, animated character with electric powers, surrounded by dynamic energy effects and colorful lighting.
+- Keywords: bright, colored, light on subject, centered composition, point of view shot, altered perspective, blurred, gradient, dark, bright colors, complementary colors, galaxy colors, product, action, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.hp.com/content/dam/sites/worldwide/homepage/images/banners/VISID-hp-wolf-security-desktop_2x.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white top uses a tablet in a dimly lit urban setting, with blurred background figures and soft lighting.
+- Keywords: dark, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, textured, monotone, two tone, grayscale, portrait, candid, street, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, bokeh effect, negative space, low saturation
+
+#### Image 9
+
+<img src="https://www.hp.com/wcsstore/hpusstore/Treatment/rc2/FY25Q1_hp_edu_store/parents_5.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pastel purple and pink HP backpack with front pocket and zippers, photographed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, pastel colors, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high saturation, negative space
+
+#### Image 10
+
+<img src="https://www.hp.com/content/dam/sites/worldwide/microsoft-copilot-pcs-for-business/most-powerful-windows-security-desktop@3x.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop with a shield overlay on its screen, set against a purple gradient background, symbolizing digital security.
+- Keywords: soft, colored, light on subject, centered composition, framed image, audience perspective, gradient, solid, dark, pastel colors, complementary colors, bright colors, product, staged, abstract, graphic design, illustration, wave pattern, fully focused subject, isolated focal point, shallow depth of field, high saturation, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

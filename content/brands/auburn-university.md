@@ -74,6 +74,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ocm.auburn.edu/research-magazine/2021-fall/_assets/images/article-04-01.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people holding hands on colorful blocks in front of a globe with green leaves, symbolizing teamwork and global unity.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, gradient, solid, light, pastel colors, analogous colors, bright colors, illustration, group, abstract, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://pharmacy.auburn.edu/apply/images/hsop-sunset.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of the James L. Harrison School of Pharmacy at sunset, with illuminated windows and vibrant sky.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, centered composition, gradient, dark, textured, sunset colors, analogous colors, bright colors, architectural, landscape, interior, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, silhouette, high contrast, negative space
+
+#### Image 3
+
+<img src="https://digital.education.auburn.edu/assets/2026/03/au_keystone26-outstanding_alumni-bass_02-980x1470.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally lit portrait of a smiling man in a blue blazer and checkered shirt against a textured blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, textured, gradient, solid, analogous colors, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, neutral density filter
+
+#### Image 4
+
+<img src="https://ocm.auburn.edu/research-magazine/2021-fall/_assets/images/article-03-03.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged interior scene showing a child in a bathroom with a view into a bedroom, featuring wooden doors, patterned curtains, and modern furnishings.
+- Keywords: bright, natural, soft, corner shot, centered composition, audience perspective, textured, wood, pattern, two tone, complementary colors, bright colors, interior, architectural, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="http://ocm.auburn.edu/research-magazine/2021-spring/_assets/images/11-public-infrastructure-01.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses stands with arms crossed in front of a chain-link fence, wearing a brown shirt.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, pattern, textured, blurred, monotone, analogous colors, dark, portrait, staged, amateur, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://alumni.auburn.edu/files/2024/01/SAA-Group-Resized-bf908b077fefa84b.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of students in orange and blue walk together outdoors, holding pom-poms under a tree, suggesting school spirit or a campus event.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, autumnal colors, group, candid, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://ocm.auburn.edu/research-magazine/2021-fall/_assets/images/article-06-02.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man sits at a wooden table writing, with a large projection screen behind him displaying 'BIG DATA' and related diagrams and maps.
+- Keywords: moderate, light on subject, vignette, centered composition, audience perspective, high angle photo, solid, dark, textured, monotone, grayscale, two tone, portrait, staged, interior, text heavy, graphic design, typography, shallow depth of field, partly focused subject, isolated focal point, negative space, high contrast
+
+#### Image 8
+
+<img src="https://ocm.auburn.edu/research-magazine/2021-fall/_assets/images/article-16-02.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands in a classroom with books and a globe, holding an apple mid-air as if levitating.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, wood, textured, background as frame, bright colors, analogous colors, complementary colors, portrait, staged, interior, photorealism, incomplete art, text heavy, fully focused subject, mid shot, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://bulletin.auburn.edu/gallery/2024-25%20Bulletin%20Cover%20-%20Website%20image_FINAL-lg.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A twilight aerial view of a campus with illuminated buildings, trees, and a colorful sky, overlaid with bold white text 'BULLETIN 2025-26'.
+- Keywords: natural, moderate, colored, bird eye view, high angle photo, panorama view, gradient, textured, blurred, sunset colors, analogous colors, bright colors, architectural, landscape, sky, typography, text heavy, photorealism, wide angle shot, multiple focal points, partly focused subject, high contrast, long exposure, negative space
+
+#### Image 10
+
+<img src="http://ocm.auburn.edu/research-magazine/2021-spring/_assets/images/18-stem-diversity-02.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five professionally dressed individuals posing together outdoors in front of trees and a brick wall.
+- Keywords: natural, light on subject, moderate, centered composition, audience perspective, vertical composition, blurred, textured, bright, monotone, analogous colors, bright colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

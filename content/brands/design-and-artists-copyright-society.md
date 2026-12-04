@@ -385,6 +385,91 @@ visual_term_image_urls: {}
 - On social media use 'hashtags' (e,g #Paybackl 6) and 'handles' (e.g. @DACSforArtists) to link your content into wider conversations, target your stakeholders and engage them in your brand and content.
 - dacs.org.uk @DACSforArtists f/DACSforArtists
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.dacs.org.uk/uploads/artwork/_article_xl/310038/towner_eastbourne_main.webp?v=1759427575" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pastel-toned abstract landscape painting of a coastal scene with a pier, greenish sky, and textured brushwork.
+- Keywords: soft, natural, moderate, rule of third, centered composition, audience perspective, gradient, textured, solid, pastel colors, analogous colors, aquatic colors, landscape, abstract, amateur, illustration, incomplete art, vintage, multiple focal points, partly focused subject, wide angle shot, low saturation, low contrast, asymmetry
+
+#### Image 2
+
+<img src="https://cdn.dacs.org.uk/uploads/images/_landscape_xl/845369/Alison-Turnbul-4-3-1.webp?v=1771592753" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of paintbrushes and art tools in a studio, with a shallow depth of field and soft natural lighting.
+- Keywords: soft, natural, light on subject, close up shot, centered composition, low angle photo, blurred, textured, pattern, pastel colors, analogous colors, bright colors, still-life, interior, amateur, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low contrast, soft focus
+
+#### Image 3
+
+<img src="https://cdn.dacs.org.uk/uploads/artwork/_landscape_xl/310020/national_galleries_of_scotland_main.webp?v=1759404606" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized abstract illustration of mechanical and geometric forms against a solid blue background with bold colors and cut-out elements.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, textured, bright colors, complementary colors, analogous colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, multiple focal points, isolated focal point, cut-out, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://cdn.dacs.org.uk/uploads/images/Blog/_article_xl/127663/Christian-Zimmermann.webp?v=1748976005" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man with a beard stands against a textured brick wall with greenery, captured in natural light with a shallow depth of field.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, blurred, pattern, monotone, analogous colors, two tone, portrait, staged, professional, photorealism, vintage, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://cdn.dacs.org.uk/uploads/images/News/Licensing/_landscape_xl/348725/beth-nicholas.webp?v=1749027781" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with curly hair, smiling softly, wearing a colorful top, against a neutral blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, solid, blurred, light, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, close up shot, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://cdn.dacs.org.uk/uploads/images/PolicyPublic-Affairs/_landscape_xl/130119/image.webp?v=1748977803%2C0.5763%2C0.4496" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit and tie speaks in a formal chamber with red leather benches and wooden paneling, surrounded by other individuals.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, textured, wood, pattern, analogous colors, two tone, bright colors, candid, portrait, historical, photorealism, vintage, incomplete art, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://cdn.dacs.org.uk/uploads/artwork/_article_xl/819359/nicolas_schoffer_arts012051_bio.webp?v=1768467489" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant abstract image with glowing pink and yellow hues, metallic structures, and overlaid text, creating a surreal, futuristic atmosphere.
+- Keywords: colored, bright, light glare, centered composition, altered perspective, vertical composition, gradient, transparent, bright colors, analogous colors, pastel colors, abstract, still-life, product, typography, graphic design, text heavy, motion blur, multiple focal points, partly focused subject, long exposure, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://cdn.dacs.org.uk/uploads/images/_article_header_fit_xl/847218/shutterstock_2091442903.webp?v=1774362781" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of people walking outside the Art Basel building with large glass windows and prominent signage.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, transparent, textured, solid, bright colors, aquatic colors, analogous colors, street, architectural, candid, typography, text heavy, photorealism, wide angle shot, multiple focal points, fully focused subject, motion capture, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://cdn.dacs.org.uk/uploads/images/_article_header_fit_xl/850346/mc_dacs_office_015-2-1.webp?v=1779296235" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neatly arranged row of art and photography books on a white shelf with a blurred background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, blurred, solid, light, monotone, grayscale, two tone, still-life, interior, product, text heavy, typography, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://payback.dacs.org.uk/images/PaybackWordmarkBlack.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold black text 'DACS Payback' on a white background, centered and vertically aligned, with high contrast and clean typography.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, abstract, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

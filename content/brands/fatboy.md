@@ -317,3 +317,88 @@ visual_term_image_urls: {}
 - 5. If you have a beanbag in your showroom please try to fluff it up each day, so it looks good and comfy
 - 6. Same goes for the Lamzac, please inflate multiple times a day so it looks good
 - 7. If you have any rechargeable lights, like the edison the petit orTransloetje, make sure they're charged each day, so customers can see how they work
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://fatboycanada.com/cdn/shop/files/TONI_Tablo_Anthracite_Lifestyle_00_TTBL-ANT_1800x1800.jpg?v=1770738973" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow and white striped umbrella shades a black outdoor dining set with yellow-rimmed plates, surrounded by green foliage on a brick patio.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, bright colors, two tone, complementary colors, product, staged, interior, wave pattern, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, high saturation, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://fatboycanada.com/cdn/shop/files/OLOHA_MEDIUM_Sage_Lifestyle02_OLH-MED-SAGE_1800x1800.jpg?v=1768150107" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pastel green bowl with a glowing center sits on an orange surface, next to pink toy blocks and a striped box, under bright studio lighting.
+- Keywords: bright, studio, hard, corner shot, high angle photo, centered composition, solid, gradient, bright colors, complementary colors, pastel colors, product, still-life, staged, graphic design, photorealism, incomplete art, fully focused subject, isolated focal point, close up shot, artificial shadow, high contrast, negative space
+
+#### Image 3
+
+<img src="https://fatboycanada.com/cdn/shop/files/FREDS_TABLE_Mochaccino_Lifestyle_00_8719773064554_1800x1800.jpg?v=1770671077" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunlit outdoor dining setup with a long wooden table, chairs, plates of orange slices, and white lamps, beside a pool and green lawn.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, centered composition, textured, solid, analogous colors, bright colors, two tone, still-life, product, interior, photorealism, staged, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, artificial shadow
+
+#### Image 4
+
+<img src="https://fatboycanada.com/cdn/shop/files/HEADDEMOCK_COVER_00_HDMDLX-COVER_1800x1800.jpg?v=1726520841" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black, folded outdoor tarp or shelter with a red brand tag, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, high angle photo, centered composition, corner shot, solid, transparent, bright, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, cut-out
+
+#### Image 5
+
+<img src="https://fatboycanada.com/cdn/shop/files/fatboy-canada-tb-117-2013_1512x.jpg?v=1699988317" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of rich red fabric with soft folds and subtle texture, illuminated by gentle, diffused light.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, close up shot, solid, textured, blurred, monotone, bright colors, high saturation, still-life, product, abstract, photorealism, wave pattern, partly focused subject, shallow depth of field, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://fatboycanada.com/cdn/shop/files/ROCK_N_ROLL_ORIGINAL_OLEFIN_Seafoam_Lifestyle_00_JKTFLD-RNR-SFM_360x.jpg?v=1773932540" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in denim sits on a mint green cushioned chair, holding a potted plant that obscures their face, in front of a wooden wall with plants.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, wood, textured, solid, pastel colors, analogous colors, bright colors, fashion, staged, portrait, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://fatboycanada.com/cdn/shop/files/THE_BONBARON_MINGLE_Marble_Lifestyle_03_BNBRN-MNG-MRB_360x.jpg?v=1776171025" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in green loungewear reads a magazine on a beanbag in a bright, stylish room with books and decor.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, centered composition, textured, wood, solid, bright colors, analogous colors, pastel colors, interior, staged, fashion, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://fatboycanada.com/cdn/shop/files/Paletti_3_Seater_Sahara_Lifestyle_02_PAL-3P-SAH_1512x.jpg?v=1737055681" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red and white striped dress relaxes on a beige outdoor sofa, sipping a drink under bright sunlight.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, vertical composition, textured, blurred, bright colors, two tone, complementary colors, fashion, staged, portrait, photorealism, wave pattern, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://fatboycanada.com/cdn/shop/files/PRET_A_RACKET_3PCS_Lifestyle_09_8719773031044_1800x1800.jpg?v=1766501623" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three modern outdoor lamps with red cords stand in front of a leafy green wall, softly illuminated in a dark, natural setting.
+- Keywords: soft, dark, light on subject, vertical composition, centered composition, rule of third, textured, pattern, monotone, analogous colors, two tone, botanical, product, still-life, photorealism, staged, graphic design, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://fatboycanada.com/cdn/shop/files/FATBOY_ORIGINAL_ROCK_N_ROLL_Lifestyle_00_360x.jpg?v=1732631440" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in red loungewear reclines on a red inflatable chair with 'FENDI' branding, set against a bright white studio background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, light, monotone, bright colors, analogous colors, fashion, product, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, high contrast
+

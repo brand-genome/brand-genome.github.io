@@ -193,3 +193,88 @@ visual_term_image_urls: {}
 - The "Primary Logo Sticker + Outline Lockup" is specifically tailored for use on a white background. However, it can also be applied against light or bright colors, provided they do not clash with the blue outline.
 - The "Primary Logo Sticker Lockup" serves as the primary representation of the brand and will be prominently featured. This decorative or sticker-like logo lockup offers exceptional visibility and injects additional character. The "Sticker Version" can be enhanced with drop shadows to heighten its appeal further.
 - When applied against a white background, the "Primary Logo Sticker Lockup" will appear as the standard "Primary Logo Lockup." Alternatively, for enhanced character, it's recommended to use the "Primary Logo Sticker+ Outline Lockup" when not against a white background.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://misfitsinc.shop/cdn/shop/files/MISFITSINCCHESTFRONTMFBACK-BEIGE03.jpg?v=1729006957&amp;width=800" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a cream-colored t-shirt with bold black outlined 'MISFITS INC' text printed across the chest.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, textured, monotone, two tone, grayscale, product, still-life, fashion, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://store.misfits.com/cdn/shop/products/19vLa4bg_medium.jpg?v=1629848037" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Misfits official enamel pin featuring a skull design, displayed on a black card with white text and branding.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, textured, monotone, two tone, high contrast, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space
+
+#### Image 3
+
+<img src="https://store.misfits.com/cdn/shop/products/mis-105-both_medium.jpg?v=1681757533" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front and back views of a black t-shirt with graphic design and red text, displayed on mannequin-like figures.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, grayscale, two tone, monotone, product, fashion, staged, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, cut-out, symmetric
+
+#### Image 4
+
+<img src="https://store.misfits.com/cdn/shop/products/111_medium.jpg?v=1629848112" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white Misfits enamel pin on a dark card with bold text and a skull design, presented in a product-style shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, textured, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://themisfitsbrand.com/cdn/shop/products/Dimentiontable-1_71cf63e4-a23d-46bf-8585-ddb1a3277c97.jpg?v=1704503745&amp;width=340" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A size chart for a sweatshirt with measurements and a diagram, presented in a clean, text-heavy, graphic design style.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, grayscale, monotone, two tone, product, fashion, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://misfitsinc.shop/cdn/shop/articles/Full-Card_MF18.jpg?v=1724741068&amp;width=1200" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant boxing event poster featuring multiple fighters, colorful background, and prominent text for a tournament card.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, textured, bright colors, complementary colors, galaxy colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 7
+
+<img src="https://misfitsinc.shop/cdn/shop/files/XSeries017Poster_22abebd9-ecbe-4af2-b0ef-5e5c1d5d83c3.jpg?v=1739802904&amp;width=720" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for a KSI special live concert and boxing event featuring multiple fighters, with green and black color scheme and bold text.
+- Keywords: colored, light on subject, bright, centered composition, vertical composition, framed image, gradient, dark, textured, two tone, complementary colors, high saturation, portrait, group, staged, graphic design, typography, text heavy, multiple focal points, fully focused subject, isolated focal point, high contrast, asymmetry, cut-out
+
+#### Image 8
+
+<img src="https://store.misfits.com/cdn/shop/products/222_medium.jpg?v=1629848220" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Misfits official enamel pin with a colorful skull design, displayed on a black card with white text and branding.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, textured, complementary colors, bright colors, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://store.misfits.com/cdn/shop/products/CliffBurton-Action-1_grande.jpg?v=1645040603" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A packaged Cliff Burton action figure with illustrated artwork, featuring vibrant colors and a lightning-themed background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, textured, dark, bright colors, complementary colors, galaxy colors, product, portrait, still-life, illustration, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, high saturation, symmetric
+
+#### Image 10
+
+<img src="https://store.misfits.com/cdn/shop/files/MisfitsAncientMonsterTikiMug1_medium.jpg?v=1760542376" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glossy golden skull figurine with smaller skulls at its base, photographed against a plain white background.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, frontal view, solid, transparent, light, monotone, analogous colors, autumnal colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+

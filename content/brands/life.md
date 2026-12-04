@@ -222,3 +222,88 @@ visual_term_image_urls: {}
 ##### Filmstrip
 
 - The filmstrip is a graphic element that helps bring our design elements together and creates a unique identifier for our brand. The filmstrip is used to capture moments in time and to tell customer stories. A single picture represents a single moment, while an additional photograph can tell a broader story. The pairing of images creates a unique photographic approach that reinforces our core brand idea of being a trusted partner for our customers. The filmstrip images can feature color overlays to connect to our core brand palette.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://lifeisgood.com/cdn/shop/files/LG1251C2_1.jpg?v=1762542050&amp;width=640" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful Life is Good branded pet toy with a blue spiky ring and a round patch featuring cartoon graphics and text, photographed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, bird eye view, solid, light, transparent, bright colors, complementary colors, aquatic colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://cdn.shopify.com/s/files/1/0689/2647/2508/files/168569_1_fdab0a3d-4e1d-4960-b55e-1b3e33e4e246_640x.jpg?v=1760618764" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A square embroidered patch with a dragonfly and the text 'Do what you love, love what you do' on a light background.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, light, textured, pastel colors, analogous colors, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, negative space
+
+#### Image 3
+
+<img src="https://static.life.com/wp-content/uploads/2025/02/20193436/00097465-1024x675.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple enjoys a picnic by a river with the Washington Monument in the background, captured in black and white.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, audience perspective, textured, blurred, gradient, grayscale, monotone, two tone, candid, portrait, landscape, vintage, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cdn.shopify.com/s/files/1/0689/2647/2508/files/139781_2_640x.jpg?v=1772569647" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman wearing a navy blue hoodie and light blue jeans, shown from the back against a plain white background.
+- Keywords: studio, bright, light on subject, vertical composition, centered composition, audience perspective, solid, light, monotone, two tone, analogous colors, product, fashion, staged, photorealism, graphic design, incomplete art, fully focused subject, mid shot, isolated focal point, negative space, cut-out, high contrast
+
+#### Image 5
+
+<img src="https://lifeisgood.com/cdn/shop/files/162237_2.jpg?v=1745240006&amp;width=640" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a light blue t-shirt with a white graphic design featuring golf-themed text and a silhouette of a golfer.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, solid, textured, light, monotone, two tone, pastel colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://static.life.com/wp-content/uploads/migrated/2016/07/160630-nyc-heat-wave-1953-02-1024x663.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children play in a powerful water spray on a city street, captured in black and white with dynamic motion.
+- Keywords: natural, bright, light on subject, high angle photo, point of view shot, centered composition, blurred, textured, dark, grayscale, street, action, candid, photorealism, vintage, wave pattern, wide angle shot, partly focused subject, multiple focal points, long exposure, motion capture, high contrast
+
+#### Image 7
+
+<img src="https://cdn.shopify.com/s/files/1/0689/2647/2508/files/LG403161TS_1_2ab1068a-3457-4264-bb5f-33c9842b35fa_640x.jpg?v=1741788674" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue long-sleeve shirt with 'LIFE IS GOOD' text and patterned swim shorts, posing against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, aquatic colors, pastel colors, product, fashion, portrait, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 8
+
+<img src="https://cdn.shopify.com/s/files/1/0689/2647/2508/files/155264_1_640x.jpg?v=1769452109" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige and maroon snapback cap with a mountain and sunset patch reading 'Life is Good' on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, pastel colors, two tone, analogous colors, product, fashion, still-life, graphic design, typography, vintage, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://cdn.shopify.com/s/files/1/0689/2647/2508/files/185363_1_640x.jpg?v=1768409300" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue V-neck t-shirt with a floral peace sign design and 'peace & love' text, displayed flat against a white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, pastel colors, analogous colors, product, fashion, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://static.life.com/wp-content/uploads/2025/11/04155711/113246875-1024x680.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Men working on a vintage race car in a workshop, with tools and equipment around, captured in black and white.
+- Keywords: moderate, light on subject, hard, centered composition, low angle photo, audience perspective, textured, dark, blurred, grayscale, historical, candid, interior, vintage, photorealism, incomplete art, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, motion capture
+

@@ -209,6 +209,91 @@ visual_term_image_urls: {}
 - Dans les cas de partenariats, on devra se baser sur les documents d'exécution spécifiques à chaque support développés dans la charte institutionnelle, sur lesquels on intègre le logotype du projet séparé du logotype CNES par un filet d'une épaisseur de 0,5 point pour un format A4.
 - Dans le cas d'un partenariat regroupant le CNES, un projet et un partenaire, les logos du CNES et du projet sont proches et séparés par un filet d'une épaisseur de 0,5 point pour un format A4. Le logotype du partenaire est dissocié du bloc CNES/projet. Il est ferré à droite dans le bandeau en haut et à gauche dans le bandeau en bas. Le filet qui le sépare des autres logotypes est d'une double épaisseur soit un point pour un format A4 (cf. schéma).
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cnes-observatoire.fr/ode-residents/2026-01-06_benoit-pype/benoit-pype_768px.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bald man with a beard sits on a wooden chair outdoors, wearing a black leather jacket, blue scarf, jeans, and black shoes, surrounded by greenery and stone walls.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, wood, monotone, analogous colors, two tone, portrait, fashion, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://cnes-observatoire.fr/ode-assets/images/dossiers_deco_12.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract painting with vibrant colors, dynamic brushstrokes, and overlapping shapes in a panoramic composition.
+- Keywords: bright, colored, light on subject, panorama view, altered perspective, centered composition, textured, pattern, bright colors, complementary colors, analogous colors, abstract, still-life, artistic, illustration, incomplete art, graphic design, multiple focal points, partly focused subject, wide angle shot, high saturation, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://cnes.fr/sites/default/files/styles/16x9_lg/public/2024-06/infographie-qqf-albatros.jpg.webp?h=dcf1cdd9&amp;itok=A19aOOXy" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two seagulls flying in a light blue sky with white clouds, illustrated in a simple cartoon style.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, solid, light, pastel colors, two tone, monotone, sky, landscape, illustration, cartoon, graphic design, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, pixelated image
+
+#### Image 4
+
+<img src="https://centrespatialguyanais.cnes.fr/sites/default/files/styles/webp/public/2025-09/space_summit_2023.jpg.webp?itok=miMgaCCQ" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group photo of attendees at the ESA Space Summit 2023 in Seville, standing before a backdrop featuring Earth and event branding.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, gradient, textured, dark, galaxy colors, analogous colors, group, portrait, staged, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://cnes.fr/sites/default/files/styles/banner_lg/public/2024-05/image-satellite-P67813.jpg.webp?itok=BUI4acbD" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Satellite view of Tillabéri, Niger, showing a braided river system, arid terrain, and agricultural fields on April 4, 2021.
+- Keywords: natural, bright, moderate, bird eye view, high angle photo, centered composition, textured, pattern, solid, analogous colors, aquatic colors, earth tones, landscape, abstract, historical, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://cnes.fr/sites/default/files/styles/16x9_lg/public/2024-10/AsterX-2022-P70835_0.jpg.webp?h=d1cb525d&amp;itok=XJtYMHr9" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Military personnel in camouflage operate computers with global maps in a control room setting.
+- Keywords: moderate, colored, light on subject, point of view shot, audience perspective, rule of third, blurred, solid, dark, aquatic colors, analogous colors, candid, live stage, action, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://cnes.fr/sites/default/files/styles/native_format/public/2026-02/podcast-vacances-systeme-solaire.png?itok=-5b793bj" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful gradient background with white line-drawn planets and text promoting a solar system vacation by CNES.
+- Keywords: colored, soft, moderate, centered composition, vertical composition, bird eye view, gradient, textured, solid, pastel colors, galaxy colors, analogous colors, abstract, graphic design, still-life, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://cnes.fr/sites/default/files/styles/banner_lg/public/2024-06/mission-ceres.jpg.webp?itok=uc8OW1Pw" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three satellites orbiting Earth against a starry background, with solar panels extended and Earth's curvature visible below.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, dark, textured, gradient, bright colors, galaxy colors, aquatic colors, landscape, sky, abstract, illustration, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://centrespatialguyanais.cnes.fr/sites/default/files/styles/webp_original/public/2026-05/Nuit%20musee_001_Paysage.jpg.webp?itok=VUE2JfKI" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful gradient background with text announcing European Museum Night at Guyaspace Experience on May 23, 2026, free for all with activities.
+- Keywords: bright, colored, soft, centered composition, vertical composition, corner shot, gradient, textured, bright colors, sunset colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://centrespatialguyanais.cnes.fr/sites/default/files/styles/webp_original/public/2025-09/1%C3%A8re%20pierre%20ELM.png.webp?itok=Nyjorrne" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing in front of a construction foundation under white tents on a sunny day with palm trees in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, textured, blurred, bright colors, analogous colors, complementary colors, group, staged, architectural, photorealism, text heavy, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

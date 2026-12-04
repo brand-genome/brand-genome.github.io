@@ -220,3 +220,88 @@ visual_term_image_urls: {}
 - Carta Fedrigoni Splndorgel EW da 300 gr/mq
 - Formato 210x297mm.
 - Stampa 1 colore Pantane 300 U
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://coalfire.com/assets/imager/images/111614/AdobeStock_571000017_165059becc3e0edd115b9e109c59d8ec.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, abstract network of glowing nodes and connections on a dark, textured surface with blurred background and vibrant lighting.
+- Keywords: colored, soft, light on subject, low angle photo, centered composition, altered perspective, blurred, textured, dark, bright colors, complementary colors, galaxy colors, abstract, still-life, product, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://coalfire.com/assets/imager/images/117139/AWSReinvent_Coalfire_2025_165059becc3e0edd115b9e109c59d8ec.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant gradient background with white AWS re:Invent text, featuring soft blur and colorful lighting effects.
+- Keywords: colored, soft, bright, centered composition, vertical composition, altered perspective, gradient, blurred, solid, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, gaussian blur, unfocused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://coalfire.com/assets/imager/images/126725/Colby-Thames_44420772493a56de9a2162a8d2499a90.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a smiling man in a suit, with a blurred bright background, centered composition.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, grayscale, portrait, staged, professional, photorealism, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://coalfire.com/assets/imager/images/94224/AdobeStock_941646518-Web-copy_165059becc3e0edd115b9e109c59d8ec.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic medical shield with a glowing cross, placed beside a stethoscope on a digital interface, symbolizing healthcare protection.
+- Keywords: colored, light on subject, soft, centered composition, high angle photo, vertical composition, blurred, gradient, dark, monotone, aquatic colors, analogous colors, still-life, product, abstract, illustration, graphic design, photorealism, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://coalfire.com/assets/imager/images/111670/AISecurityTrustEngineering_1139063179_20554b08dc2d2d547ec3e74bfff6ec15.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital brain glowing in red and blue, surrounded by code and circuitry, with a dark, blurred background.
+- Keywords: dark, colored, light on subject, corner shot, altered perspective, point of view shot, blurred, textured, two tone, complementary colors, analogous colors, abstract, still-life, staged, illustration, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, vanishing point
+
+#### Image 6
+
+<img src="https://coalfire.com/assets/imager/images/98730/AdobeStock_899935124_webOpt_1080p_165059becc3e0edd115b9e109c59d8ec.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person typing on a laptop with a glowing AI hologram and digital data streams in a futuristic, tech-themed environment.
+- Keywords: colored, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, dark, transparent, aquatic colors, complementary colors, two tone, abstract, staged, product, graphic design, illustration, typography, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://coalfire.com/assets/imager/images/10155/AdobeStock_200146313-1_165059becc3e0edd115b9e109c59d8ec.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic server room with glowing blue and yellow lights, symmetrical rows of racks, and a vanishing point perspective.
+- Keywords: bright, colored, light on subject, centered composition, vanishing point, audience perspective, textured, dark, transparent, aquatic colors, complementary colors, bright colors, architectural, interior, abstract, illustration, graphic design, photorealism, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://coalfire.com/assets/imager/images/97212/IMG_2959_4be728a53ab8953813124ff77c2a3e8c.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional presentation slide with speaker headshots, company logos, and text about FedRAMP and ATO technical barriers.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, monotone, two tone, bright colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://coalfire.com/assets/imager/images/107858/Web-Image-Albert-Invent-Landing-Page-Check_165059becc3e0edd115b9e109c59d8ec.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a dimly lit room works at a multi-monitor setup displaying digital data and maps, wearing headphones and focused on the screens.
+- Keywords: dark, colored, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, monotone, aquatic colors, two tone, portrait, staged, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://coalfire.com/assets/imager/images/123751/Publish-mPulse-Case-Study_Assessment-1_165059becc3e0edd115b9e109c59d8ec.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a smartphone displaying a healthcare app interface with a blurred background.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, light, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+

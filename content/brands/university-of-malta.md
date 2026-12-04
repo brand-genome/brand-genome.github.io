@@ -665,6 +665,91 @@ visual_term_image_urls: {}
 - All signage is produced and approved by the Marketing, Communications & Alumni Office. Any alternative signage will not be permitted and will be removed immediately.
 - A wayfinding project for the University's Msida Campus is currently ongoing. Kindly contact info@um.edu.mt to have the signage in your faculty, institute, centre or school updated, or if your office wall plaque needs to be changed.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.um.edu.mt/media/um/images/directorates/itservices/myum600.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person uses a smartphone displaying the University of Malta app in a bright, modern living room setting.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, light, bright colors, analogous colors, two tone, staged, interior, product, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.um.edu.mt/media/um/images/newspoint/2026/noticesandopportunities/cfasswjournal_340.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract textured image with bold red and green geometric shapes, resembling a painted or printed surface with a tactile, layered appearance.
+- Keywords: colored, moderate, soft, corner shot, centered composition, altered perspective, textured, pattern, solid, complementary colors, bright colors, two tone, abstract, still-life, product, graphic design, incomplete art, wave pattern, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.um.edu.mt/media/um/images/research/lab1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technician operates a digital imaging system in a lab, using a computer to control precision equipment.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, audience perspective, solid, light, textured, pastel colors, monotone, analogous colors, candid, product, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.um.edu.mt/media/um/images/academicentities/schools/foundation.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students seated in a lecture hall, attentively listening, with blurred background and natural lighting.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, blurred, wood, dark, monotone, analogous colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low saturation, negative space
+
+#### Image 5
+
+<img src="https://www.um.edu.mt/media/um/images/newspoint/2026/noticesandopportunities/julyhrtraining300x300.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated scene of a presenter teaching a group of four seated attendees in a bright, minimalist room with a whiteboard and grid wall.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, framed image, solid, light, background as frame, pastel colors, analogous colors, bright colors, staged, group, interior, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high saturation
+
+#### Image 6
+
+<img src="https://www.um.edu.mt/media/um/images/directorates/registrar/chaplaincy/chaplaincybanner.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six people posing together outdoors in front of a building with greenery and a colorful mural in the background.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, panorama view, textured, blurred, solid, bright colors, complementary colors, analogous colors, group, portrait, amateur, photorealism, selfie, staged, multiple focal points, fully focused subject, wide angle shot, asymmetry, high saturation
+
+#### Image 7
+
+<img src="https://www.um.edu.mt/media/um/images/newspoint/2026/upcomingevents/loungearound26_300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate on a laptop with digital data overlays in a bright, modern office setting.
+- Keywords: bright, natural, light on subject, high angle photo, rule of third, centered composition, blurred, solid, light, bright colors, analogous colors, two tone, candid, group, staged, graphic design, illustration, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.um.edu.mt/media/um/images/services/adminbldg3.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle architectural shot of a stone building framed by lush green tree branches under natural daylight.
+- Keywords: natural, moderate, light on subject, panorama view, framed image, centered composition, textured, background as frame, solid, analogous colors, two tone, monotone, architectural, botanical, landscape, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.um.edu.mt/media/um/images/about/factsampfigures/02factandfigures.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a library reaches for a bright orange book on a shelf, surrounded by rows of books in a softly lit interior.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, dark, bright colors, analogous colors, two tone, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, vanishing point
+
+#### Image 10
+
+<img src="https://www.um.edu.mt/media/um/images/study/degreeplus/degreeplus_600.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant collage featuring two students reading on a soccer ball surrounded by art, music, and tech elements against a bright orange background.
+- Keywords: bright, light on subject, colored, centered composition, altered perspective, point of view shot, solid, gradient, bright colors, complementary colors, analogous colors, staged, group, still-life, graphic design, illustration, cut-out, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

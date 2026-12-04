@@ -191,3 +191,88 @@ visual_term_image_urls: {}
 - Do not place the logo on the wrong colors. We are trying to brand our company as being comprised of compassionate employees. Color is key to conveying this image. Stick to white, neutral, or lightly colored backgrounds. Do not place the logo on a patterned background that impairs readability.
 - Clean and simple is the most professional and will stand the test of time. Do not add embellishments like drop shadows, embossings, or other trendy styles to the logo.
 - The logo should never be rotated, stretched, cropped, or altered in any way. The text of the logo should never be used without the symbol.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/staff_directory/medium/paula_harty_fab36ac1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with blonde curly hair, wearing a black jacket over a light top, against a neutral textured background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, textured, blurred, pastel colors, two tone, analogous colors, portrait, staged, beauty, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/news/huge/ca9a9c3f.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female therapist assists a male patient with arm movement in a therapy room, with text overlay promoting occupational therapy benefits.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, analogous colors, bright colors, pastel colors, staged, portrait, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/news/huge/39d14268.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant blue and gold graphic celebrating Dove Healthcare as the Best Nursing Home in the Chippewa Valley 2024 reader poll.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, bright colors, two tone, complementary colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/news/huge/EF5B0EA4.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women with glasses, one with an oxygen tube, smiling closely together in a warm indoor setting.
+- Keywords: soft, light on subject, natural, centered composition, point of view shot, vertical composition, solid, blurred, light, analogous colors, monotone, pastel colors, portrait, candid, group, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, asymmetry, low contrast, negative space
+
+#### Image 5
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/staff_directory/medium/ethan_martin_a4af7f9f.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a person in a blue shirt against a neutral textured background, with soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, textured, blurred, monotone, analogous colors, pastel colors, portrait, staged, amateur, photorealism, graphic design, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/news/huge/376db865.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman with a tracheostomy tube is comforted by a nurse in a bright, clinical setting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, blurred, light, pastel colors, bright colors, analogous colors, portrait, staged, candid, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/news/huge/977d301a.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue graphic with white text announcing Dove Healthcare as America's Best Nursing Homes 2026, powered by Statista.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, monotone, bright colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/staff_directory/medium/jennifer_madsen_08fb7704.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with long hair, wearing a collared shirt and blazer, against a blurred textured background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, solid, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/staff_directory/medium/ashley_spaeth_7ebc134d.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with glasses and long blonde hair, wearing a gray sweater against a neutral background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, blurred, monotone, pastel colors, analogous colors, portrait, staged, beauty, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.dovehealthcare.com/webfiles/fnitools/albums/news/huge/445a195c.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and an older man stand at parallel bars in a bright room, smiling, with large windows in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, transparent, blurred, monotone, two tone, dark, portrait, candid, group, photorealism, staged, illustration, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+

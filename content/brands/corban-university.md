@@ -193,6 +193,91 @@ visual_term_image_urls: {}
 - Size imbalance Do not make the logo too large or too small. The logo should be no larger than 25% (width and/or height) of the Too Small page space and no smaller than 1.5" wide for the horizontal logo and I" wide for the stacked logo.
 - When using the shield as a design element, apart from the typeface to complement a layout, it can be made larger or smaller than the specified measurements above. The shield may only be used by itself under special circumstances with permission and approval from the Office of Marketing & Communications.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.corban.edu/wp-content/uploads/2025/05/MediaArts_2023_Students-Walking_INSP0157-300x169.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students walking and talking outdoors, smiling, with backpacks and a camera, in a natural, candid setting.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, dark, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.corban.edu/wp-content/uploads/2025/07/Students_2025_Nadeiah-and-friend_3-2-scaled.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students laughing and studying together outdoors at a table with books and supplies.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, dark, pastel colors, analogous colors, bright colors, candid, group, amateur, photorealism, text heavy, illustration, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.corban.edu/wp-content/uploads/2026/04/IMG_9997-440x306.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young baseball player in uniform stands on a green field, holding a glove, with a fence and netting in the background.
+- Keywords: natural, light on subject, moderate, centered composition, audience perspective, vertical composition, textured, pattern, blurred, analogous colors, monotone, bright colors, candid, amateur, portrait, photorealism, incomplete art, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.corban.edu/wp-content/uploads/2025/06/Visit_Individual-Visit_2023_square-300x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young adults walking outdoors on a sunny day, smiling and carrying backpacks, with a blurred natural background.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, vintage, illustration, shallow depth of field, bokeh effect, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.corban.edu/wp-content/uploads/2025/07/Students_Commencement-2025-819x1024.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate in a blue cap and gown holds a program, surrounded by peers at a sunny outdoor ceremony.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, monotone, analogous colors, bright colors, portrait, candid, group, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.corban.edu/wp-content/uploads/2025/07/Students_2024_INSP8245_square.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women laughing and walking outdoors in a sunny park, dressed casually in jeans and shirts.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, blurred, textured, analogous colors, bright colors, two tone, candid, portrait, group, photorealism, vintage, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.corban.edu/wp-content/uploads/2025/05/Students_2022_Jordyn-300x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in autumnal light on a sidewalk, with blurred background figures and warm, natural tones.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, autumnal colors, analogous colors, portrait, candid, street, photorealism, vintage, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.corban.edu/wp-content/uploads/2025/05/Ministry_Uganda_2025-300x169.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A classroom scene with a teacher instructing students seated at blue desks, surrounded by colorful educational posters and decorations.
+- Keywords: natural, bright, light on subject, audience perspective, point of view shot, rule of third, textured, pattern, solid, bright colors, complementary colors, analogous colors, candid, group, interior, text heavy, graphic design, photorealism, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.corban.edu/wp-content/uploads/2025/07/Warrior-Welcome_Cadmar-Photo-Booth_2024_16-9-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group poses with a mascot in front of a Carban University backdrop with balloons and Nike branding.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, framed image, solid, textured, dark, bright colors, complementary colors, analogous colors, group, candid, amateur, typography, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, high saturation
+
+#### Image 10
+
+<img src="https://www.corban.edu/wp-content/uploads/2026/01/Jerusalen-Cover-Image-440x306.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black coat stands confidently on a staircase in a modern interior with wooden ceiling and glass railings.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, vertical composition, wood, transparent, blurred, monotone, two tone, dark, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

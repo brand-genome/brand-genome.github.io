@@ -413,3 +413,88 @@ visual_term_image_urls: {}
 - EDGE actively participates on five social media channels
 - There is one EDGE feed at the global level for each channel. No country-level or special interest feeds are permitted that either outright carry the EDGE brand or hint at it through name or visual association, whether by IFC staff or external parties.
 - When EDGE Team members with marketing and communications responsibilities are granted permission to post and tweet on EDGE channels, conventions for each channel must be rigorously followed to protect the EDGE brand. For more detailed information on participating on EDGE social media channels, email the EDGE Global Marketing Lead at rmenes@ifc.org.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ifc.shorthandstories.com/ar-financing-change-empowering-iraqs-entrepreneurs-copy/assets/page-templates/y3vLxU3nzB/vHYksrDv4S/stone-2560x1709.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, monochromatic marble texture with subtle gray veining, evenly lit and centered in composition.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, pattern, textured, solid, monotone, grayscale, two tone, abstract, still-life, product, photorealism, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, low contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://ifc.shorthandstories.com/which-firms-create-more-and-better-jobs/assets/zYxi5iGmdY/ampersand-rwanda-5923-2266x1276.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a workshop kneels to work on a red motorcycle's rear wheel, smiling as she uses a tool.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, point of view shot, textured, blurred, solid, bright colors, complementary colors, two tone, candid, action, product, photorealism, staged, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://ifc.shorthandstories.com/copy/assets/8Pe59W8ZGN/113103364-1978-city-and-agricultural-lif.00_00_40_01.still006-750x422.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street vendor interacts with a customer at a toy stall filled with colorful balloons and toys under natural daylight.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, pattern, bright colors, complementary colors, analogous colors, street, candid, amateur, photorealism, incomplete art, text heavy, mid shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://edgebuildings.com/wp-content/uploads/2017/12/from-romania-to-costa-rica-power-of-green-mortgages-photo-02.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses and shoulder-length hair, wearing a beige blazer, seated indoors with a blurred dark background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, dark, monotone, two tone, low saturation, portrait, candid, amateur, photorealism, incomplete art, text heavy, mid shot, fully focused subject, shallow depth of field, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://edgebuildings.com/wp-content/uploads/2022/05/Why-Its-Time-to-Get-Serious-About-Embodied-Energy-Chart-No.-5-300x133.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing embodied energy of various floor slab types, with labels and color-coded bars indicating energy levels in MJ/m².
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, grayscale, monotone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://edgebuildings.com/wp-content/uploads/2018/10/Citra-Towers-Kemayoran-Photo-No.-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle night view of illuminated skyscrapers with city lights and blurred traffic trails below.
+- Keywords: colored, light on subject, moderate, bird eye view, high angle photo, centered composition, blurred, dark, gradient, complementary colors, galaxy colors, two tone, architectural, landscape, sky, photorealism, graphic design, illustration, motion blur, multiple focal points, partly focused subject, long exposure, high contrast, motion capture
+
+#### Image 7
+
+<img src="https://edgebuildings.com/wp-content/uploads/2017/05/The-Case-for-Office-Buildings-With-Windows-That-Open-Chart-300x134.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing annual energy savings from natural ventilation in Asian cities with and without passive design features.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, complementary colors, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/zwKwCQOEGI/data-driven-trendlines-for-smarter-investing-thumbnail-thumbnail.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Pedestrians walk past the World Bank Group building, captured with motion blur against a modern concrete facade.
+- Keywords: natural, moderate, soft, centered composition, low angle photo, audience perspective, textured, solid, light, monotone, grayscale, two tone, architectural, street, candid, typography, text heavy, photorealism, motion blur, partly focused subject, multiple focal points, motion capture, negative space, long exposure
+
+#### Image 9
+
+<img src="https://usgbc.kapost.com/files/633b2dd1359b6c01525721e8/Preliminary%20Certificate.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart illustrating the EDGE certification audit process, from submission to preliminary certificate issuance.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, audience perspective, solid, gradient, transparent, bright colors, complementary colors, two tone, product, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://edgebuildings.com/wp-content/uploads/2019/02/EDGE-App-Desktop-Mobile-Tablet-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged product shot of a responsive web application displayed on a desktop, tablet, and smartphone against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+

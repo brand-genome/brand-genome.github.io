@@ -256,6 +256,91 @@ visual_term_image_urls: {}
 - The animation can be used on marketing materials to house videos and images. The poster allows for both a light and dark mode and will flip between colours at the same time the material inside the U changes.
 - The poster permits for a more editorial positioning allowing text in Brussels Serif and Inter Medium both above and below the U.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://agendabrussels2.imgix.net/03567d7ccd23e628357f6d4bab8fecacba6bab57.jpg?w=654&amp;h=925&amp;fit=clip" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic poster for the Festival of the New European Bauhaus, featuring bold text and blue-yellow abstract shapes.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, solid, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.visit.brussels/content/dam/visitbrussels/images/press/pix/Agenda.png/jcr:content/renditions/cq5dam.zoom.2048.2048.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant illustrated graphic with bold text 'AGENDA', featuring a man with a glass, a flower, and a trumpet player, promoting Visit Brussels.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, rule of third, solid, bright colors, complementary colors, sunset colors, abstract, graphic design, still-life, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://agendabrussels2.imgix.net/aa85a7c86a94130456d7e46663403f3104558d1e.jpg?w=220&amp;h=220&amp;fit=clip" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design with bold yellow text 'CREATIVE SKILLS WEEK 2026' over a blue and green gradient background with wave patterns.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, pattern, textured, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, wave pattern, fully focused subject, isolated focal point, multiple focal points, high contrast, high saturation, symmetric
+
+#### Image 4
+
+<img src="https://www.visit.brussels/content/dam/visitbrussels/images/b2c/what-to-do/whattodo_banner/Hero_WhatToDo_Background.jpg/jcr:content/renditions/cq5dam.zoom.2048.2048.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solid bright green background with no visible subjects or text, presenting a minimalist and abstract visual.
+- Keywords: bright, colored, light on subject, centered composition, panorama view, vertical composition, solid, light, monotone, bright colors, pastel colors, abstract, still-life, product, graphic design, typography, text heavy, fully focused subject, wide angle shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 5
+
+<img src="https://agendabrussels2.imgix.net/ec97bbd93932f67a573c98e75525abad42a6c2bb.jpg?w=1200&amp;h=664&amp;fit=clip" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster with teal text on a dark blue background promoting an event in Brussels, 17–19 Sept 2026, by EABCT.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, solid, dark, gradient, monotone, aquatic colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://agendabrussels2.imgix.net/37cbfb9801beb5a9818d09660c62ae21a1d4206c.png?w=1200&amp;h=664&amp;fit=clip" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowded rooftop terrace overlooking a cityscape at dusk, with people dining and socializing under soft natural light.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, textured, blurred, gradient, pastel colors, sunset colors, analogous colors, architectural, candid, landscape, photorealism, graphic design, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, low saturation
+
+#### Image 7
+
+<img src="https://agendabrussels2.imgix.net/4a83f89f1af818a3891b936563564b0b4c6ae3da.jpg?w=1200&amp;h=664&amp;fit=clip" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a formal banquet in a grand hall with chandeliers, round tables, and guests in evening attire.
+- Keywords: bright, colored, light on subject, bird eye view, high angle photo, centered composition, wood, textured, solid, bright colors, analogous colors, two tone, interior, candid, group, photorealism, graphic design, symmetric, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.visit.brussels/content/dam/visitbrussels/images/b2c/what-to-do/printemps/2025/SERRES_9091_visit.brussels__JeanMichel_Byl.jpg/jcr:content/renditions/large-1920px.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic view of a glass dome greenhouse surrounded by blooming flowers and trees, framed by branches, with a calm pond in the foreground.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, framed image, textured, background as frame, bright colors, analogous colors, complementary colors, landscape, architectural, botanical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://agendabrussels2.imgix.net/d6ce3c4eb451073c569405aa3e58bee98f5953ad.png?w=1200&amp;h=664&amp;fit=clip" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant gradient background with bold white text promoting the EACD Summit 2026, a pan-European event for communicators in Brussels, Belgium.
+- Keywords: bright, soft, colored, centered composition, vertical composition, rule of third, gradient, solid, pastel colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.visit.brussels/content/dam/visitbrussels/images/b2b/film-commission/tournages-%C3%A0-bxl/afbeelding%20(2).jpg/jcr:content/renditions/large-1920px.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in motion is filmed outdoors, with a camera in the foreground and a blurred urban garden background.
+- Keywords: natural, moderate, light on subject, rule of third, framed image, point of view shot, blurred, textured, background as frame, analogous colors, action, street, candid, photorealism, incomplete art, live stage, shallow depth of field, partly focused subject, motion blur, motion capture, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

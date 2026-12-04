@@ -148,6 +148,91 @@ visual_term_image_urls: {}
 - Logo is not visible because contrast ratio between background and the color of the logo is too low, or transparency is used.
 - Logo cannot be placed against a textured background. This applies to full color logo and white logo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://nahrep.org/wp-content/uploads/2023/03/pp-thumb-630x334.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic overlay with '2023 NAHREP National Policy Priorities' text over a photo of the U.S. Capitol building under a blue sky.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, low angle photo, transparent, gradient, blurred, two tone, aquatic colors, monotone, architectural, historical, landscape, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://nahrep.org/top250/images-26/mo/Jose_Alvarez_MO34_V2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a dark suit and red tie, smiling slightly, captured in a studio-style portrait with dark background and focused lighting.
+- Keywords: dark, studio, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, two tone, complementary colors, portrait, staged, professional, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, artificial shadow
+
+#### Image 3
+
+<img src="https://nahrep.org/wp-content/uploads/2026/04/nahrep-votes-thumb-630x334.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract illustration of diverse faces in profile, framed in a circle, with text overlay promoting NAHREPVotes in 2026.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, textured, dark, bright colors, complementary colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://nahrep.org/wp-content/uploads/2021/03/federal-reserve-630x334.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of the Federal Reserve building's marble facade with engraved text, captured from a low angle under natural light.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, textured, solid, light, monotone, grayscale, two tone, architectural, historical, still-life, typography, text heavy, photorealism, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://nahrep.org/wp-content/uploads/2025/01/hh-thumb-630x334.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style image of the U.S. Capitol with overlaid text explaining congressional housing policy committees.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, framed image, textured, gradient, background as frame, pastel colors, two tone, monotone, architectural, historical, staged, graphic design, vintage, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, low saturation
+
+#### Image 6
+
+<img src="https://nahrep.org/wp-content/uploads/2016/07/n10-07-03-300x242.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A miniature house placed on dollar bills, framed by a blue and red border with footprints above, symbolizing home ownership and finance.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, framed image, solid, dark, background as frame, two tone, complementary colors, monotone, still-life, product, staged, graphic design, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, high contrast
+
+#### Image 7
+
+<img src="https://nahrep.org/wp-content/uploads/2026/05/ALS-ep19-768x403.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Episode 19 of 'Architects of Latino Success' featuring Nuria Rivera, with bold text and a vibrant blue-yellow background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, gradient, bright colors, complementary colors, two tone, portrait, staged, fashion, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://nahrep.org/wp-content/uploads/2025/12/2025-Policy-action-alert-630x334.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration of a government building and houses with text calling for fair lending standards protection.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, gradient, light, monotone, two tone, analogous colors, architectural, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://nahrep.org/wp-content/uploads/2026/05/Nahrep-10-Certified-Trainer.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based graphic with 'THE NAHREP 10 CERTIFIED TRAINER' in bold, multi-colored typography on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, two tone, analogous colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://nahrep.org/wp-content/uploads/2021/06/20210617_Filibuster-thumbnail-630x334.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy graphic defining the word 'filibuster' with a light background and minimal design elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, two tone, monotone, pastel colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

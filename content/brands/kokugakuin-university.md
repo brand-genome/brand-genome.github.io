@@ -158,6 +158,91 @@ visual_term_image_urls: {}
 - 各種データの入手方法
 - 入手手順
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img-kokugakuin.com/wp/wp-content/uploads/2026/05/DSC_9347-scaled.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women engage in a hands-on workshop, filling jars with liquid using funnels, while others work in the background in a bright, modern room.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, solid, light, blurred, bright colors, analogous colors, pastel colors, candid, amateur, group, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="http://www.kokugakuin.ac.jp/assets/uploads/2020/04/Shintomi-Yasuhisa_2-220x220.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of an older man with gray hair and beard, wearing a suit, standing in front of a chalkboard with Japanese text.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, solid, textured, dark, monotone, grayscale, two tone, portrait, candid, staged, photorealism, text heavy, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://img-kokugakuin.com/wp/wp-content/uploads/2026/06/cce12873d6f4c993fdb67d93daa1dc38-708x1000.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated poster of a girl in mid-air against a light blue background with silhouetted figures, promoting a university department.
+- Keywords: bright, soft, light on subject, worm eye view, altered perspective, centered composition, solid, light, pattern, pastel colors, bright colors, complementary colors, illustration, staged, abstract, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, cut-out
+
+#### Image 4
+
+<img src="https://img-kokugakuin.com/wp/wp-content/uploads/2026/06/8efb22595871628a0d6cefc5028c9e29-2-704x1000.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design with floral patterns and Japanese text for a university admission brochure.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, rule of third, pattern, solid, textured, pastel colors, analogous colors, monotone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://img-kokugakuin.com/wp/wp-content/uploads/2026/05/6ee50ad6bcf4b2fd616822a1bc1f9a60-1000x667.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly man with glasses sits in profile, hand near mouth, in a softly lit office environment with blurred background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, audience perspective, blurred, solid, light, monotone, analogous colors, pastel colors, portrait, candid, interior, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://img-kokugakuin.com/wp/wp-content/uploads/2025/08/6da65e8988a84e56753d37ef0fad0607-1000x664.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit sits at a desk in a library, surrounded by bookshelves, with a calm and professional atmosphere.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, blurred, dark, monotone, analogous colors, low saturation, portrait, candid, interior, photorealism, text heavy, illustration, fully focused subject, mid shot, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://img-kokugakuin.com/wp/wp-content/uploads/2026/05/HPDSC_7562-scaled.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal meeting in a conference room with attendees in suits, one person speaking, and nameplates on tables.
+- Keywords: bright, moderate, light on subject, audience perspective, point of view shot, centered composition, wood, textured, solid, monotone, two tone, dark, candid, group, interior, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://img-kokugakuin.com/wp/wp-content/uploads/2025/07/82160a4d135fe9298386441224c756ad-1000x664.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a navy jacket sits at a wooden table outdoors, gesturing while speaking, with a stone wall and white pebbles in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, solid, light, monotone, two tone, analogous colors, portrait, candid, interior, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://img-kokugakuin.com/wp/wp-content/uploads/2026/05/e37b9e1eee05255b1e4467a296a2a32f-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman presents in a lecture hall to an audience, with text displayed on screens behind her.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, point of view shot, solid, dark, textured, monotone, analogous colors, pastel colors, candid, interior, group, text heavy, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://img-kokugakuin.com/wp/wp-content/uploads/2026/06/297e7a9ad0f817762802e30411aeccda-scaled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of people in a well-lit room, seated and standing, with some holding gifts and flowers, dressed in formal and casual attire.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, high angle photo, solid, light, monotone, bright colors, complementary colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, neutral density filter
+
+
 ## Additional Properties
 
 | Property | Value |

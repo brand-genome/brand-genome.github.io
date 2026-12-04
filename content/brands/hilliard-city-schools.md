@@ -195,3 +195,88 @@ visual_term_image_urls: {}
 - It is important to keep district marks clear of any other graphic elements. To regulate this, an exclusion zone has been established around the corporate mark. This exclusion zone indicates the closest any other graphic element or message can be positioned in relation to the mark of the symbol itself and our company name—they have a fixed relationship that should never be changed in any way.
 - Whenever you use the logo, it should be surrounded with clear space to ensure its visibility and impact. No graphic elements of any kind should invade this zone.
 - To work out the clear space take the height of the H in the logo symbol (Clear space= Height).
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://hilliardschools.org/wp-content/uploads/2025/12/Jaime_Lennox_Square.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long blonde hair in a floral top and white blazer, standing against a bright blue background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, blurred, bright colors, complementary colors, aquatic colors, portrait, staged, professional, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://hilliardschools.org/wp-content/uploads/2026/04/sport-podcast.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue line art illustration of a microphone with a speech bubble containing a globe, symbolizing global communication or broadcasting.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, bright colors, two tone, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://hilliardschools.org/wp-content/uploads/2025/12/Cori_Kindl_Square.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with blonde hair, wearing a dark blue shirt against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, dark, monotone, analogous colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://hilliardschools.org/wp-content/uploads/2025/12/Molly_Walker-2025.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with shoulder-length blonde hair wearing a dark blue top, photographed indoors with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, monotone, analogous colors, bright colors, portrait, staged, amateur, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://hilliardschools.org/wp-content/uploads/2026/05/BRN42-1536x829.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brick school building with a sign reading 'HELP US NAME OUR SCHOOL' under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, solid, two tone, analogous colors, bright colors, architectural, amateur, still-life, typography, text heavy, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://hilliardschools.org/wp-content/uploads/2026/01/jimsmally.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a blue checkered shirt against a textured gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, textured, solid, dark, two tone, monotone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://hilliardschools.org/wp-content/uploads/2026/05/IMG_7671-1536x1024.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in blue caps and gowns face a stage with a Hilliard City Schools banner during a commencement ceremony.
+- Keywords: moderate, soft, light on subject, point of view shot, centered composition, audience perspective, solid, dark, blurred, monotone, analogous colors, bright colors, group, live stage, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, vanishing point, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://hilliardschools.org/wp-content/uploads/2026/02/Hadestown-Poster.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black poster for 'Hadestown Teen Edition' at Darby Theatre with event dates, times, and a QR code for tickets.
+- Keywords: dark, moderate, light on subject, vertical composition, centered composition, audience perspective, solid, black, two tone, monotone, complementary colors, graphic design, typography, staged, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://hilliardschools.org/wp-content/uploads/2025/12/thumbnail_MKL3-Square.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed woman smiles warmly in an outdoor portrait with a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, solid, monotone, analogous colors, dark, portrait, staged, professional, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://hilliardschools.org/wp-content/uploads/2025/12/Volunteer-Page-scaled1-2048x840.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women shaking hands at a career fair booth, with a third woman observing in the background.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, solid, textured, light, bright colors, complementary colors, analogous colors, candid, amateur, group, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+

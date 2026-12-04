@@ -190,6 +190,91 @@ visual_term_image_urls: {}
 - Do NOT use the old version of the logo -The Green Key.
 - The minimum recommended size for use with text is a width of 25mm. This will ensure the text remains legible. In cases where the logo has to fit into other design requirements, only the logo without the text should be used. There are no restrictions to the maximum size, only those dictated by file size. For larger usage please ensure you use a vector eps version of the logo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.squarespace-cdn.com/content/v1/550aa28ae4b0f34c8f787b74/5c856f2a-5700-4ba5-aead-f7ad3973f011/Sk%C3%A6rmbillede+2024-07-02+121102.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of coastal scenes showing a man exploring tidal pools and rocky shores under bright natural light.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, high angle photo, textured, gradient, solid, aquatic colors, bright colors, analogous colors, landscape, candid, amateur, photorealism, incomplete art, wave pattern, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/550aa28ae4b0f34c8f787b74/eeb5fe5e-7072-4e16-bddd-b832df4f4fb3/2024_UNESCOMasterclass_EcoSchools.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A virtual UNESCO MasterClass on Environmental Education featuring five participants in a grid layout with text overlays.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, light, monotone, portrait, group, amateur, text heavy, graphic design, photorealism, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/550aa28ae4b0f34c8f787b74/1753103534998-PKSBYI3B17SV833J8EUR/outdoor+education+pic.JPG" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people, including children, stand on a log by a riverbank, surrounded by lush greenery under bright natural light.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, blurred, bright colors, analogous colors, natural colors, candid, group, landscape, photorealism, amateur, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://images.squarespace-cdn.com/content/v1/550aa28ae4b0f34c8f787b74/678e893f-9db1-4c16-9215-fe6af00ef6cd/SHA_pexels-keira-burton-6084279.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a pink hijab works on a laptop outdoors, seated at a wooden table with a backpack beside her.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, pastel colors, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://images.squarespace-cdn.com/content/v1/55371f97e4b0fce8c1ee4c69/d8a7cc25-4078-47d3-8bce-b9ee82a8a34c/ONLINE+SUSTAINABILITY+TRAINING+%283%29.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern beachside pavilion at sunset, extending over calm waters with palm trees and a golden sky.
+- Keywords: natural, soft, colored, rule of third, centered composition, audience perspective, gradient, textured, blurred, sunset colors, analogous colors, pastel colors, architectural, landscape, interior, photorealism, illustration, staged, wide angle shot, fully focused subject, multiple focal points, long exposure, negative space, high saturation
+
+#### Image 6
+
+<img src="https://images.squarespace-cdn.com/content/v1/550aa28ae4b0f34c8f787b74/4dc112f3-ef22-415f-85ee-a69a1e1b4216/Lee_Headshot_Final_2024.JPG" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with blonde hair stands in front of a lush green leafy background, wearing a light cardigan over a dark top.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, background as frame, dark, analogous colors, monotone, portrait, botanical, amateur, photorealism, illustration, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://images.squarespace-cdn.com/content/v1/55371f97e4b0fce8c1ee4c69/1512999517566-YIXNPWUVA8KVO18FDUC6/chamomile-1261796_960_720.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunlit field of daisies in soft focus, bathed in golden light, creating a serene and natural landscape.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, horizontal composition, blurred, textured, bright, pastel colors, analogous colors, sunset colors, landscape, botanical, candid, photorealism, vintage, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, natural lighting
+
+#### Image 8
+
+<img src="https://images.squarespace-cdn.com/content/v1/55371f97e4b0fce8c1ee4c69/932a7803-e023-4bb5-9235-ffff8c38aa1c/2025_GreenKey_HongKong_LansonPlace_2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern hotel room with green patterned curtains, a glass desk, and a city view through large windows.
+- Keywords: natural, bright, soft, centered composition, framed image, corner shot, pattern, textured, solid, pastel colors, analogous colors, two tone, interior, architectural, staged, photorealism, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://images.squarespace-cdn.com/content/v1/55371f97e4b0fce8c1ee4c69/1537347591908-SGMJ64PIUR9WKVPEX9JD/Gl-Avern%C3%A6s+meeting.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chef stands in a garden with lavender in front, a greenhouse behind, under bright natural light.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, framed image, transparent, textured, wood, bright colors, analogous colors, complementary colors, portrait, botanical, candid, photorealism, amateur, illustration, multiple focal points, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://images.squarespace-cdn.com/content/v1/550aa28ae4b0f34c8f787b74/9c109d1e-6a24-49ff-9b0e-68bdb0ff75fc/Masaru+Takayama+%281%29.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a white polo shirt with arms crossed, against a light patterned background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, pattern, solid, light, monotone, bright colors, two tone, portrait, staged, professional, photorealism, wave pattern, text heavy, fully focused subject, mid shot, isolated focal point, cut-out, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

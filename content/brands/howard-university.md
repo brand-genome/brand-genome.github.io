@@ -82,6 +82,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://thedig.howard.edu/sites/thedig.howard.edu/files/styles/dig_500_x_333/public/2026-05/C.%20Bratcher%20Hero.jpg?h=c1cdbc5c&amp;itok=ze3QgO6o" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white lab coat stands confidently in front of a brick building with greenery, under bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, low angle photo, textured, solid, background as frame, two tone, bright colors, analogous colors, portrait, staged, professional, photorealism, text heavy, incomplete art, fully focused subject, mid shot, isolated focal point, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://admission.howard.edu/sites/admission.howard.edu/files/styles/hc_carousel_image/public/2020-09/model2018fashionshow_0.png?h=81ef9c6f&amp;itok=dPhmE3OG" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white hijab and floral top stands confidently under blue stage lighting, hands on hips, against a dark background.
+- Keywords: colored, light on subject, studio, vertical composition, centered composition, rule of third, solid, dark, blurred, analogous colors, two tone, portrait, fashion, live stage, photorealism, staged, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://alum.howard.edu/sites/alum.howard.edu/files/styles/hc_carousel_image/public/2018-11/DSC07362.jpg?h=790be497&amp;itok=66VyqNU5" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people walk together on a campus path, holding red cups, with a brick building and trees in the background.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, blurred, bright, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://thedig.howard.edu/sites/thedig.howard.edu/files/styles/dig_500_x_333/public/2026-04/Kyrone%20Davis.jpg?h=fab9a782&amp;itok=ZgDqSByo" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue blazer and red plaid bow tie, outdoors with a blurred green background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, bright colors, complementary colors, analogous colors, portrait, staged, fashion, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://profiles.howard.edu/sites/profiles.howard.edu/files/styles/hc_large_480_480_cropped/public/2025-01/latanya.jpeg?h=dfc3be9e&amp;itok=6g9uuAxo" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with dark hair in a striped top, captured in a softly lit, blurred background portrait.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, two tone, analogous colors, bright colors, portrait, candid, staged, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://dentistry.howard.edu/sites/dentistry.howard.edu/files/styles/large/public/2026-04/IMG_5260.png?itok=LCqi7_fe" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in matching purple shirts poses together outdoors on a sunny day, smiling for the camera.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, textured, blurred, bright colors, analogous colors, monotone, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://auxiliary.howard.edu/sites/auxiliary.howard.edu/files/styles/large/public/2024-08/Howard-Bison_virtual-card-examples.png?itok=NyCNt0Kh" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Howard University Bison ID cards with mascot photo, text, and blue-red-white design, displayed at an angle.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, pattern, transparent, two tone, complementary colors, bright colors, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://biology.howard.edu/sites/biology.howard.edu/files/styles/hc_carousel_image/public/2023-02/TengPhDgraduates.jpg?h=c9a55663&amp;itok=h4m55N1x" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three graduates in academic regalia pose in front of Ernest Everett Just Hall on a sunny day.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, solid, bright, analogous colors, bright colors, two tone, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://law.howard.edu/sites/law.howard.edu/files/styles/hc_carousel_caption_image/public/2026-04/d48ab46c-0bac-4e09-a6f3-5d49165a29c1.jpg?h=c9f93661&amp;itok=uD51_Vjg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panel discussion in a library with attendees seated, listening to a speaker at a table with microphones.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, wood, textured, blurred, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://thedig.howard.edu/sites/thedig.howard.edu/files/styles/dig_500_x_333/public/2024-09/howardforbes3inside%20%281%29.png?h=91b8c1c6&amp;itok=1KN6uozh" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a Howard University jacket stands in front of a brick building with bold text announcing Howard as #1 HBCU in the nation.
+- Keywords: natural, light on subject, moderate, centered composition, vertical composition, audience perspective, textured, blurred, bright, bright colors, complementary colors, two tone, portrait, staged, candid, typography, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

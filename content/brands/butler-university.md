@@ -479,6 +479,91 @@ visual_term_image_urls: {}
 - BUTLER WITH MULTIPLE SPONSORS:
 - Sponsorships with one or more partners should display as follows: Co-presented by: With generous support from:
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.butler.edu/www/sites/5/2024/08/08101600/HeroImageFaculty-1-1024x235.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Athletes and cheerleaders wave Butler flags on a sunny field during a sports event.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, low angle photo, textured, blurred, bright colors, complementary colors, two tone, action, group, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, motion capture
+
+#### Image 2
+
+<img src="https://cdn.butler.edu/www/2026/03/26091206/woman-smiles-laptop-home-300x70.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman sits on a beige couch using a laptop, with a staircase and floral artwork in the background.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, framed image, textured, solid, blurred, pastel colors, analogous colors, bright colors, portrait, interior, candid, photorealism, staged, incomplete art, fully focused subject, mid shot, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://cdn.butler.edu/www/sites/22/2024/04/08104411/20230820_Orientation_073-e1714476748321.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of three poses cheerfully with a bulldog statue in front of a stone building, captured in natural daylight.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, textured, blurred, solid, pastel colors, bright colors, complementary colors, group, candid, portrait, photorealism, incomplete art, graphic design, fully focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cdn.butler.edu/www/sites/31/2024/06/08105154/Header-image-for-dei-site-300x70.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of students posing outdoors on a sunny day, smiling and making hand gestures in front of a modern building.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://cdn.butler.edu/www/sites/4/2025/05/19135129/First-Year-Hero-Bulldog-300x70.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone bulldog statue stands in front of a stone building, framed by tall grass with autumn trees in the background.
+- Keywords: natural, soft, light on subject, framed image, rule of third, centered composition, blurred, textured, background as frame, autumnal colors, monotone, analogous colors, architectural, landscape, still-life, photorealism, historical, incomplete art, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://cdn.butler.edu/www/sites/23/2025/11/21122424/fitness-class-mats-stretching-gardens-768x512.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people doing yoga or stretching exercises on mats in a grassy park during soft daylight.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, rule of third, textured, blurred, pastel colors, analogous colors, group, candid, amateur, photorealism, staged, live stage, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://cdn.butler.edu/www/sites/4/2022/01/08101424/international-1-300x199.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a yellow sweater works on a laptop covered in stickers, with a blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, light, solid, bright colors, analogous colors, pastel colors, candid, still-life, amateur, text heavy, graphic design, photorealism, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high saturation
+
+#### Image 8
+
+<img src="https://cdn.butler.edu/www/2022/01/08092815/currentstudentssog-768x183.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling young women in matching white t-shirts with 'Hinkle & Blue' text, posing closely together outdoors in bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, solid, blurred, bright colors, two tone, analogous colors, group, candid, amateur, text heavy, photorealism, graphic design, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.butler.edu/www/sites/5/2024/08/08101600/20171115_Anatomage_Lab-_080-1024x683.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students gathers around an interactive table displaying a 3D skeletal model, engaging in a collaborative learning activity.
+- Keywords: bright, light on subject, soft, point of view shot, audience perspective, centered composition, solid, textured, light, bright colors, analogous colors, pastel colors, group, candid, interior, photorealism, graphic design, illustration, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://cdn.butler.edu/www/sites/3/2021/11/08093619/pediatricexp0218-037-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A doctor examines a baby with a stethoscope while smiling, held by a caregiver in a clinical setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, low angle photo, blurred, solid, light, pastel colors, analogous colors, bright colors, candid, portrait, amateur, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

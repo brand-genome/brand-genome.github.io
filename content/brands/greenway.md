@@ -374,3 +374,88 @@ visual_term_image_urls: {}
 ##### Print Guidelines
 
 - When choosing paper stock for printed applications, avoid glossy papers and finishes. Instead, opt for rougher looking uncoated or recycled papers.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.tii.ie/media/01cnzzo1/national-road-network-map.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of Ireland's National Road Network showing motorways, dual carriageways, and single carriageways with labeled cities and routes.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, light, gradient, pastel colors, two tone, aquatic colors, illustration, graphic design, abstract, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://lafittegreenway.org/wp-content/uploads/2025/01/065-DZ6_3443-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant live band performs on stage with colorful lights, featuring a central accordion player and guitarists in dynamic poses.
+- Keywords: colored, light on subject, moderate, audience perspective, centered composition, rule of third, dark, blurred, textured, bright colors, complementary colors, analogous colors, live stage, group, action, photorealism, staged, multiple focal points, partly focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://assets.gov.ie/static/images/76e5a7751bb1-09bb01d6-5d97-4b95-9e45-b3d98de649.2e16d0ba.fill-720x480.png.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of two professionals in suits signing a document, hands and pen in focus, blurred background with warm lighting.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, dark, solid, monotone, two tone, staged, portrait, business, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://assets.gov.ie/static/images/553a8b4cb581-02cc5313-c834-4952-8ecd-adb786c912.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue background with a subtle dotted wave pattern and white text reading 'Foundations for the Future' centered in the frame.
+- Keywords: dark, soft, colored, centered composition, vertical composition, symmetric, pattern, textured, monotone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.tii.ie/media/0tpf3uxm/tii_ayia-heritage-week-graphic.jpg?rmode=max&amp;" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image featuring logos and text for TII, National Heritage Week, and AYIA, with contact details and a deadline.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, pastel colors, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://assets.gov.ie/static/images/dd122e60c06c-f00cc143-39eb-4b32-a237-f11252007d.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal military parade with uniformed personnel and flags on a city street, framed by classical architecture under overcast skies.
+- Keywords: natural, moderate, soft, centered composition, audience perspective, rule of third, textured, pattern, solid, monotone, grayscale, two tone, historical, group, street, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 7
+
+<img src="https://assets.gov.ie/static/images/e306d62621cf-733b1cf319cc-register_your_interes.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying a digital wallet app on a dark teal surface, with a clean and modern interface.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, high angle photo, solid, dark, textured, monotone, two tone, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://assets.gov.ie/static/images/0736739212df-l6e54mse.2e16d0ba.fill-2560x840.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a government building with overlaid text and a teal gradient background featuring digital patterns.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, audience perspective, gradient, blurred, textured, aquatic colors, two tone, bright colors, architectural, landscape, historical, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.tii.ie/media/ckwjakgr/trams-depots.png?rmode=max&amp;width=293&amp;height=234" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a tram and depot in blue tones with text 'Trams & Depots' on a light blue background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, corner shot, solid, light, two tone, pastel colors, aquatic colors, graphic design, illustration, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.tii.ie/media/avdpzwtf/capture.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic view of Cork city with a bridge over a river, featuring a red text overlay for Luas Cork public consultation.
+- Keywords: natural, bright, soft, centered composition, rule of third, audience perspective, textured, blurred, sunset colors, bright colors, analogous colors, landscape, architectural, street, graphic design, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+

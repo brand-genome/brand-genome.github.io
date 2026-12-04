@@ -191,3 +191,88 @@ visual_term_image_urls: {}
 - Some documents, such as this branding guide, are likely to be separated into sections or individual pages apart from the whole. In such cases, displaying Hughes in all caps for first use on every page is appropriate.
 - Color Positive Pantone 286 and Black
 - The Hughes logo should never be less than one inch wide.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hughes.com/wp-content/uploads/2026/02/Implementation-guide-hero-new.jpg-300x113.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital menu display on a modern restaurant wall with wood and brick textures, showing salads and wraps.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, wood, solid, monotone, two tone, grayscale, architectural, interior, product, graphic design, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.hughes.com/wp-content/uploads/2026/02/WWA-LEADERSHIP-300x113.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital world map with glowing connections and light nodes, symbolizing global networks against a dark blue background.
+- Keywords: bright, colored, light on subject, bird eye view, panorama view, centered composition, dark, gradient, textured, two tone, complementary colors, aquatic colors, abstract, landscape, still-life, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, bokeh effect, high contrast, symmetric, pixelated image
+
+#### Image 3
+
+<img src="https://www.hughes.com/wp-content/uploads/webp/2026/01/tmsthumbnail-300x158.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female soldier in camouflage, wearing glasses and a headset, works at a computer in a dimly lit, blue-toned control room.
+- Keywords: colored, light on subject, soft, centered composition, point of view shot, audience perspective, blurred, dark, textured, aquatic colors, monotone, analogous colors, portrait, staged, action, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.hughes.com/wp-content/uploads/2026/02/5g-solutions-hero-resized-300x113.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a lab coat and glasses stands in a factory setting, with a blurred industrial background and bright overhead lighting.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, blurred, textured, light, monotone, bright colors, analogous colors, portrait, staged, candid, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.hughes.com/wp-content/uploads/webp/2026/03/CAMPUSVISION_2-300x169.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit sports team locker room with a central digital screen, wooden lockers, and team branding on the walls.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, wood, solid, two tone, analogous colors, bright colors, interior, architectural, staged, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.hughes.com/wp-content/uploads/webp/2026/02/StateGovImage-471x443-1-300x282.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals in business attire review documents together at a wooden table in a modern office setting.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, blurred, wood, textured, monotone, analogous colors, dark, staged, portrait, interior, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.hughesnet.com/sites/default/files/styles/original_image/public/wholehomewifiwhatsnew.webp?itok=rnxVbpcz" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, blue house with a green lawn under a clear sky, captured in natural sunlight with a centered composition.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, rule of third, gradient, textured, bright colors, analogous colors, aquatic colors, architectural, landscape, still-life, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.hughes.com/wp-content/uploads/2026/02/digital-menu-boards-hero.png-300x113.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling barista stands confidently behind a modern coffee shop counter with a menu board above and coffee equipment around.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, pattern, wood, textured, bright colors, analogous colors, two tone, staged, interior, portrait, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.hughesnet.com/sites/default/files/family-on-porch.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of four poses together on wooden porch steps, dressed in cozy, earth-toned clothing, with a dark wood house in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, wood, dark, analogous colors, autumnal colors, monotone, portrait, group, staged, photorealism, vintage, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.hughes.com/wp-content/uploads/2026/02/final-test.jpg-300x169.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technician in blue gown and white gloves inspects a green circuit board inside a machine labeled 'MACHINE SIDE A'.
+- Keywords: bright, light on subject, soft, point of view shot, high angle photo, centered composition, blurred, dark, textured, bright colors, complementary colors, analogous colors, product, still-life, candid, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+

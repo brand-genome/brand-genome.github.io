@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pacific.edu/sites/default/files/styles/2_col_img_style/public/2023-03/RS91976_082720-Library-Fountain-064-lpr-edited.jpg?itok=Ipy0i1WW" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny outdoor scene featuring a rock fountain in front of a brick building with trees and clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, textured, solid, bright colors, analogous colors, autumnal colors, architectural, landscape, still-life, photorealism, text heavy, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.pacific.edu/sites/default/files/styles/contact_image/public/2023-02/SFCampus-1200_0.jpeg?itok=20AVddYa" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern glass and concrete building of University of the Pacific School of Dentistry under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, transparent, bright colors, analogous colors, pastel colors, architectural, landscape, sky, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.pacific.edu/sites/default/files/styles/2_col_img_style/public/2023-12/RS107424_UOP01722-web.jpg?itok=BNPJOrBv" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four students walking together on a college campus path during autumn, surrounded by trees and buildings.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, autumnal colors, bright colors, candid, group, street, photorealism, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.pacific.edu/sites/default/files/styles/wide_large_img_style/public/2024-04/RS66428_20170309-PAProgram-0427_web.jpg?itok=mnDiSmMV" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in an office setting, one smiling at another, with a 'Happy Birthday' bulletin board in the background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, solid, light, monotone, analogous colors, bright colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, neutral density filter
+
+#### Image 5
+
+<img src="https://www.pacific.edu/sites/default/files/styles/2_col_img_style/public/2021-03/RS80228_20180711-Livermore-0221-scr.jpg?itok=7fJtdnpL" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in costume under a tent, laughing and interacting, with a natural outdoor background.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high saturation, asymmetry
+
+#### Image 6
+
+<img src="https://www.pacific.edu/sites/default/files/styles/wide_large_img_style/public/2020-09/HOLI.jpg?itok=LPzO_kyd" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people covered in colorful powder celebrate outdoors, arms raised, in a vibrant and joyful Holi festival scene.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, low angle photo, blurred, textured, bright colors, galaxy colors, complementary colors, group, candid, amateur, photorealism, staged, incomplete art, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.pacific.edu/sites/default/files/styles/header_image_img_style/public/2022-01/RS77729_20180419-LSAwardsCer.0362-lpr.jpg?itok=rYDpULgw" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women interact during a ceremony at University of the Pacific, one adjusting a purple sash labeled 'Legal Scholars' while a speaker stands at a podium in the background.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, audience perspective, textured, wood, blurred, bright colors, pastel colors, complementary colors, candid, portrait, group, photorealism, text heavy, incomplete art, mid shot, fully focused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.pacific.edu/sites/default/files/styles/header_image_img_style/public/2020-09/Accounting-Students.jpg?itok=qPIugRd8" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people collaborating around laptops in a classroom or meeting setting, with one person pointing at a screen displaying a spreadsheet.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, corner shot, blurred, solid, light, pastel colors, analogous colors, bright colors, candid, group, amateur, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, low contrast
+
+#### Image 9
+
+<img src="https://www.pacific.edu/sites/default/files/styles/2_col_img_style/public/2021-07/Zhou-award_0.jpeg?itok=S51UdDb4" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling and interacting in a presentation setting, one holding paper, the other clasping hands, in front of a white screen.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, blurred, two tone, analogous colors, monotone, candid, group, portrait, photorealism, staged, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.pacific.edu/sites/default/files/styles/classic_md_image_style/public/2026-06/Trotter-sm.jpg?itok=V9vdu4z_" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long black hair holding a flute, photographed against a dark background in a studio portrait setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, portrait, staged, beauty, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

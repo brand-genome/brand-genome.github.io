@@ -212,3 +212,88 @@ visual_term_image_urls: {}
 - DO NOT skew or rotate the ONTHEGO icon to any position other than specified.
 - DO NOT apply an drop shadow effect to the ONTHEGO logo.
 - DO NOT apply an drop shadow effect to the ONTHEGO icon.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://onthegosports.com.au/cdn/shop/products/900x1080_Back_MPolo_5.png?v=1628841834&amp;width=535" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man wearing an orange polo shirt with 'JORDAN 08' printed on the back, photographed from behind against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, monotone, product, fashion, staged, typography, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 2
+
+<img src="https://onthegosports.com.au/cdn/shop/products/4.png?v=1628842392&amp;width=1500" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing red, white, and black striped athletic shorts and top, hands on hips, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, mid shot, solid, transparent, bright colors, complementary colors, two tone, product, fashion, staged, photorealism, graphic design, wave pattern, fully focused subject, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://onthegosports.com.au/cdn/shop/files/sizing-chart-banner.jpg?v=1726456480&amp;width=1500" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green gradient background with diagonal stripes and bold white text reading 'SIZING CHART' in the center.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, pattern, gradient, textured, bright colors, analogous colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://onthegosports.com.au/cdn/shop/products/1080x1080_Front_MPolo_80766fb3-befc-4bf3-b608-ed7fb2a951fa.png?v=1628841838&amp;width=360" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a red and black polo shirt with logos and text, standing against a white background, showcasing a product design.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, complementary colors, two tone, product, fashion, portrait, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://onthegosports.com.au/cdn/shop/files/faqs-banner.jpg?v=1726458765&amp;width=1500" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green gradient background with diagonal stripes and bold white 'FAQS' text centered in the image.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, pattern, gradient, textured, analogous colors, bright colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://onthegosports.com.au/cdn/shop/products/1080x1080_Front_FSingletRacer_50724b13-0d6a-4eaa-9c5e-af37125f4543.png?v=1628842082&amp;width=208" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman models a blue-to-yellow gradient tank top with an 'Orca Team' graphic, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, aquatic colors, two tone, product, fashion, portrait, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, cut-out
+
+#### Image 7
+
+<img src="https://onthegosports.com.au/cdn/shop/products/1080x1080_Front_MShirt_87e136d3-e258-48a1-a2b0-3bfc226132b0.png?v=1628842179&amp;width=208" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man wearing a black and yellow graphic t-shirt with tattoos, standing against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, complementary colors, bright colors, product, fashion, portrait, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://onthegosports.com.au/cdn/shop/products/Tees_Side.png?v=1628842439&amp;width=1500" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Side profile of a man in a red t-shirt with graphic design, visible tattoo, against a plain white background.
+- Keywords: bright, studio, light on subject, vertical composition, centered composition, rule of third, solid, transparent, bright colors, two tone, analogous colors, portrait, fashion, product, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 9
+
+<img src="https://onthegosports.com.au/cdn/shop/products/weekenderexample2.png?v=1628842532&amp;width=750" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white shirt with a 'Fish Co Bar & Grill' graphic, wearing sunglasses and striped pants, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, bright colors, aquatic colors, complementary colors, fashion, product, portrait, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://onthegosports.com.au/cdn/shop/products/1080x1080_Front_MLongsleeve_Polo_282b37a0-1571-453a-9822-0d10d80c7029.png?v=1628841884&amp;width=360" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a gray and green long-sleeve polo shirt poses against a plain white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, analogous colors, bright colors, product, portrait, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+

@@ -151,3 +151,88 @@ visual_term_image_urls: {}
 - The Experience Waterloo logo should always be produced at a reasonable size to maintain its legibility.
 - For printed materials the optimal minimum width is 1.25 inches.
 - For digital use, the optimal minimum width is 90 pixels.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://experience-waterloo.imgix.net/images/casino-table-game-large.jpg?auto=compress%2Cformat&amp;bg=%23ffffff&amp;fit=max&amp;fm=jpg&amp;q=80&amp;w=320&amp;s=d61b1f9b9cb4211452bf3a7c06455538" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people at a casino blackjack table with a dealer, surrounded by slot machines and colorful lighting.
+- Keywords: colored, light on subject, moderate, audience perspective, rule of third, centered composition, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, vignette
+
+#### Image 2
+
+<img src="https://experience-waterloo.imgix.net/images/businesses/Rudys_Tacos_HR-1.jpeg?auto=compress%2Cformat&amp;bg=%23ffffff&amp;fit=max&amp;fm=jpg&amp;q=80&amp;w=320&amp;s=aa4f61d8841f06832cd7b4dfc08d4f8a" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of loaded nachos on a blue plate with blurred colorful lights in the background.
+- Keywords: soft, light on subject, colored, low angle photo, centered composition, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, still-life, product, candid, photorealism, staged, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://experience-waterloo.imgix.net/images/Maple-Lanes.jpg?auto=compress%2Cformat&amp;bg=%23ffffff&amp;fit=max&amp;fm=jpg&amp;q=80&amp;w=320&amp;s=99e0e83f495ebc78d7f6e09214623d19" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a sports bar with multiple TV screens, patrons at high-top tables, and a patterned carpet under moderate lighting.
+- Keywords: moderate, light on subject, colored, audience perspective, centered composition, high angle photo, textured, pattern, dark, monotone, analogous colors, interior, candid, architectural, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 4
+
+<img src="https://experience-waterloo.imgix.net/images/Lost-Island/3G1A9714.jpg?auto=compress%2Cformat&amp;bg=%23ffffff&amp;fit=max&amp;fm=jpg&amp;q=80&amp;w=320&amp;s=28a24b0563566f5378799658a0ee923d" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People riding a spinning amusement park ride against a clear blue sky, captured from a low angle.
+- Keywords: natural, bright, light on subject, low angle photo, altered perspective, centered composition, solid, gradient, bright colors, complementary colors, aquatic colors, action, candid, group, photorealism, symmetric, asymmetry, fully focused subject, multiple focal points, wide angle shot, high contrast, motion capture, negative space
+
+#### Image 5
+
+<img src="https://experience-waterloo.imgix.net/images/capella-magna-wide-shot.jpg?auto=compress%2Cformat&amp;bg=%23ffffff&amp;fit=max&amp;fm=jpg&amp;q=80&amp;w=320&amp;s=e3db23e40d8ca5a952d4e4682b7dfb26" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, ornately painted restaurant interior with diners seated along tables under a colorful ceiling mural.
+- Keywords: moderate, soft, colored, centered composition, audience perspective, panorama view, textured, pattern, bright, bright colors, complementary colors, sunset colors, interior, candid, architectural, illustration, vintage, photorealism, wide angle shot, multiple focal points, fully focused subject, vanishing point, high saturation, symmetric
+
+#### Image 6
+
+<img src="https://experience-waterloo.imgix.net/images/blog/Panache-16.jpg?auto=compress%2Cformat&amp;bg=%23ffffff&amp;fit=max&amp;fm=jpg&amp;q=80&amp;w=320&amp;s=3f5a255d91ff309b7a01685fd94271d7" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand reaches for a pastry on a golden tiered tray filled with assorted desserts, set against a softly blurred background.
+- Keywords: soft, natural, light on subject, high angle photo, point of view shot, centered composition, blurred, dark, textured, bright colors, analogous colors, pastel colors, still-life, product, candid, photorealism, vintage, staged, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://experience-waterloo.imgix.net/images/blog/bighead_burger-16.jpg?auto=compress%2Cformat&amp;bg=%23ffffff&amp;fit=max&amp;fm=jpg&amp;q=80&amp;w=320&amp;s=b7a29e07cf298eb030d8d6e1e74d0276" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white t-shirt stands smiling in front of a vibrant blue wall with cartoon food murals.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, textured, solid, bright colors, complementary colors, analogous colors, portrait, candid, interior, cartoon, graphic design, illustration, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://experience-waterloo.imgix.net/images/Morgs-pancake-and-syrup.jpg?auto=compress%2Cformat&amp;bg=%23ffffff&amp;fit=max&amp;fm=jpg&amp;q=80&amp;w=320&amp;s=b96aa9bf68feb5de95de6a7629b44738" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child pours syrup onto pancakes at a breakfast table, with scrambled eggs and a red cup nearby.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, centered composition, blurred, dark, textured, bright colors, analogous colors, autumnal colors, candid, still-life, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space
+
+#### Image 9
+
+<img src="https://experience-waterloo.imgix.net/images/businesses/Best-western-plus-1.jpeg.jpeg?auto=compress%2Cformat&amp;fit=max&amp;q=80&amp;w=320&amp;s=a1299565d89ad6c27f0a92b41e1de8a0" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern interior lobby with large windows, brick columns, and contemporary furniture, featuring natural light and an open layout.
+- Keywords: natural, bright, soft, corner shot, audience perspective, rule of third, transparent, textured, light, monotone, pastel colors, analogous colors, interior, architectural, staged, photorealism, graphic design, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://experiencewaterloo.com/imager/waterloo-ia_s3_amazonaws_com/images/businesses/black_hawks_10.24-48_717c45fb22552fca2af68e4e0b31e740.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy in a red jersey high-fives a mascot through glass at a hockey game, with spectators watching nearby.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, framed image, transparent, blurred, solid, bright colors, complementary colors, analogous colors, candid, group, live stage, photorealism, cartoon, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+

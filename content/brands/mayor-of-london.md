@@ -612,6 +612,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://sadiq.london/wp-content/uploads/2026/05/SuperLoopEalingGreenford_0016PressMedia.-1-300x209.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit sits on a red bench inside a brightly colored Superloop bus, with branding and rainbow patterns in the background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, pattern, bright colors, complementary colors, analogous colors, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://sadiq.london/wp-content/uploads/2026/06/ManospherePanelDiscussion_0025-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speaker addresses a crowd at SXSW London under vibrant pink lighting, with large screens displaying the event branding.
+- Keywords: colored, dark, light on subject, audience perspective, centered composition, point of view shot, textured, blurred, monotone, two tone, live stage, candid, group, text heavy, typography, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, silhouette, asymmetry
+
+#### Image 3
+
+<img src="https://sadiq.london/wp-content/uploads/2026/05/HopperBusKewGardens_0030pressmedia-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue suit stands in front of a colorful double-decker bus with a frog design, near an ornate stone gate.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, framed image, textured, blurred, solid, bright colors, analogous colors, complementary colors, portrait, staged, product, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://sadiq.london/wp-content/uploads/2026/05/ThisIsOxfordStreet_00523pressmedia-300x200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands on a colorful Oxford Street with bold text painted on the road, surrounded by pedestrians and urban scenery.
+- Keywords: natural, bright, light on subject, centered composition, altered perspective, point of view shot, textured, pattern, bright colors, pastel colors, complementary colors, street, candid, architectural, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://sadiq.london/wp-content/uploads/2026/05/GallionsReachHousingVisit_027-300x200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of officials in high-vis vests and hard hats at a construction site, with one placing a brick using a level, cranes in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, architectural, photorealism, text heavy, staged, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://sadiq.london/wp-content/uploads/2026/01/svetozar-cenisev-xtio6I1hlQM-unsplash-1-scaled-1-300x242.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beaver in water, holding green vegetation, surrounded by reeds, captured in natural daylight.
+- Keywords: natural, moderate, light on subject, centered composition, framed image, low angle photo, textured, blurred, background as frame, aquatic colors, analogous colors, wildlife, candid, botanical, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://sadiq.london/wp-content/uploads/2026/05/GallionsReachHousingVisit_027-1-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group in high-vis vests and hard hats at a construction site, with one person laying bricks, cranes and scaffolding in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, architectural, photorealism, text heavy, staged, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://sadiq.london/wp-content/uploads/2026/05/89553328_89553327-300x186.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three young boys in matching plaid shirts pose closely together against a plain light background in a vintage-style portrait.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, blurred, monotone, pastel colors, low saturation, portrait, group, amateur, vintage, photorealism, incomplete art, fully focused subject, close up shot, multiple focal points, low contrast, asymmetry
+
+#### Image 9
+
+<img src="https://sadiq.london/wp-content/uploads/2026/05/webimage-4E12F674-DA3F-4DDD-A43ADA6F8A830484-300x200.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in safety vests and hard hats converse at a construction or outdoor event, with others and wooden structures in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://sadiq.london/wp-content/uploads/2026/05/10yrsMOLpressmedia_-1-scaled-1-1536x1121.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a navy suit stands in front of a blurred city skyline, looking off to the side with a serious expression.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, blurred, transparent, light, monotone, two tone, grayscale, portrait, staged, candid, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, low contrast
+
+
 ## Additional Properties
 
 | Property | Value |

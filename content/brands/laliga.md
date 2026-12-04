@@ -73,6 +73,59 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.laliga.com/assets/2019/12/12/medium/4ee10c212a8b2ebf70aebf215f98f804.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of professionals posing in front of a red and blue locker room wall with names and numbers.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, textured, dark, monotone, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://assets.laliga.com/assets/2025/11/18/medium/02d5ea2d5af9b8fb6f535c016b945583.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Organizational chart of LaLiga Group International showing leadership structure, departments, and key personnel with photos and titles.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, gradient, dark, monotone, two tone, grayscale, graphic design, illustration, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://assets.laliga.com/assets/2020/06/25/medium/b205811e9a55ee0bfd758052fc8bd956.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red-themed graphic design featuring LaLiga's Global Football newsletter with a dotted globe and bold white text.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, pattern, textured, monotone, two tone, bright colors, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://assets.laliga.com/assets/2026/05/23/medium/4608e8d60befd1abfbff051446342fa9.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two soccer players in striped jerseys celebrate on the field, one clapping with a bandaged hand, under stadium lights.
+- Keywords: light on subject, soft, moderate, centered composition, audience perspective, vertical composition, blurred, dark, textured, two tone, complementary colors, bright colors, action, candid, portrait, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://assets.laliga.com/assets/2019/06/18/medium/40e0c098aa29943c00c7dad605547144.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A camera operator with headphones and a large covered camera films a crowded stadium event from behind.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, analogous colors, two tone, live stage, action, candid, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://assets.laliga.com/assets/2023/08/09/medium/4503dd5ebe4200391a66bf49346b6c64.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional image for the LaLiga official app, featuring smartphones displaying match info against a red background with a blurred football player.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, blurred, solid, bright colors, two tone, monotone, product, staged, action, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, high saturation, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

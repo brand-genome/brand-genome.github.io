@@ -216,3 +216,88 @@ visual_term_image_urls: {}
 - Do not redraw or change the logo typeface.
 - Do not place elements in the logo clear space.
 - Do not place in white box when on a dark background.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/647f46f36ce806108e10008d_WA_Lori%20Hairston_A.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman in front of a blue Washington Deca background, wearing a pearl necklace and light cardigan.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, dark, monotone, analogous colors, bright colors, portrait, staged, professional, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/64e51e771e7a997ef4c6e95d_TN_Zach%20Buchanan_01.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a man in a blue suit and orange tie, smiling against a dark textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, textured, gradient, dark, complementary colors, bright colors, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/638a3f7b6ec40460b7791bdc_FL_Jamie%20Benedict.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a bald man with glasses, wearing a pink shirt and tie, smiling against a light solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, pastel colors, monotone, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.shopdeca.org/cdn/shop/products/pencilsharpener_05.jpg?v=1675276906&amp;width=1946" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue pencil, sharpener, and shavings arranged on a clean white background in a minimalist still-life composition.
+- Keywords: bright, studio, light on subject, bird eye view, high angle photo, centered composition, solid, light, monotone, bright colors, analogous colors, still-life, product, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/64e51d7b5df515f7638791f5_IN_Janice%20Brown_03.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a smiling older woman with short gray hair, wearing a dark green top against a textured gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, textured, dark, monotone, analogous colors, portrait, staged, professional, photorealism, vintage, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/649ee63c8e0a703258cf8020_WI_Tim%20Fandek.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a suit and checkered shirt, photographed against a blurred brick wall background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, textured, blurred, solid, bright colors, analogous colors, two tone, portrait, staged, professional, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.shopdeca.org/cdn/shop/files/Lightweight_Jackets.jpg?v=1760469086&amp;width=1200" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hooded jackets in maroon and navy blue displayed side by side against a neutral background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, analogous colors, dark, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.shopdeca.org/cdn/shop/files/Navy-Yeti-02.jpg?v=1749057390&amp;width=1946" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Top-down view of a Yeti tumbler lid with a black flip-top and transparent rim against a light gray background.
+- Keywords: studio, soft, light on subject, bird eye view, centered composition, vertical composition, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/647f4b5aea6a76058ca6d4a4_WA_Kyle%20Barber.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man in a black shirt, standing in front of a leaf-covered wooden trellis, with natural lighting.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, textured, wood, background as frame, monotone, analogous colors, dark, portrait, candid, amateur, photorealism, incomplete art, vintage, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.shopdeca.org/cdn/shop/files/Image_1.jpg?v=1779754304&amp;width=1946" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two tote bags in green and brown with white geometric logos, placed on a light textured surface.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, light, textured, two tone, analogous colors, monotone, product, still-life, staged, graphic design, typography, illustration, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+

@@ -187,3 +187,88 @@ visual_term_image_urls: {}
 - p. non posizionare il logo in posizioni svincolate dal margine superiore o inferiore.
 - q/r. non posizionare il campo in taglio rispetto al margine destro o sinistro.
 - s. non utilizzare il logo senza campo su fondo colore.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://lakecomotravel.com/wp-content/uploads/2024/10/riva-ariston-2.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage boat's wooden dashboard with a view of a lakeside hotel and mountains under a bright sky.
+- Keywords: bright, natural, light on subject, point of view shot, framed image, rule of third, blurred, textured, wood, bright colors, aquatic colors, analogous colors, landscape, interior, staged, vintage, photorealism, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://lagodicomo.com/wp-content/uploads/2018/02/villa_001.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grand white building by a lake with mountains in the background, surrounded by lush greenery under natural daylight.
+- Keywords: natural, moderate, light on subject, centered composition, rule of third, high angle photo, textured, blurred, dark, aquatic colors, analogous colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://lagodicomo.com/it/wp-content/uploads/2019/02/shutterstock_392242654-900x604.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully set outdoor dining table with wine, food, and a scenic blurred background at sunset.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, bright, gradient, sunset colors, bright colors, analogous colors, still-life, staged, interior, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://lagodicomo.com/wp-content/uploads/2018/04/fossili-300x225.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A museum exhibit with glass display cases showcasing fossils and informational panels under bright lighting.
+- Keywords: light on subject, bright, soft, corner shot, centered composition, audience perspective, solid, dark, transparent, monotone, two tone, interior, still-life, historical, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://lakecomotravel.com/wp-content/uploads/2024/11/wine-tasting-menaggio-1-768x576.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people dining outdoors on a terrace overlooking a lake and mountains, surrounded by greenery and flowers.
+- Keywords: natural, soft, moderate, high angle photo, bird eye view, framed image, textured, blurred, background as frame, bright colors, analogous colors, natural colors, candid, group, landscape, photorealism, amateur, wide angle shot, multiple focal points, partly focused subject, asymmetry, natural lighting, high contrast
+
+#### Image 6
+
+<img src="https://lakecomotravel.com/wp-content/uploads/2024/12/hotel-olivedo-varenna-2.webp?x70025" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cozy bedroom with a wooden bed, floral blanket, and open window revealing a scenic sea and mountain view.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, pastel colors, analogous colors, bright colors, interior, architectural, staged, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://lagodicomo.com/wp-content/uploads/2025/10/Romantic-weekend-in-Como-ideas-for-a-couples-getaway-1024x683.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple enjoys a romantic dinner on a lakeside balcony at dusk, with mountains and warm lights in the background.
+- Keywords: soft, natural, light on subject, centered composition, rule of third, audience perspective, blurred, gradient, textured, sunset colors, analogous colors, pastel colors, portrait, staged, landscape, photorealism, vintage, illustration, shallow depth of field, bokeh effect, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://lakecomotravel.com/wp-content/uploads/2024/11/baradello-tour-como-2.webp?x70025" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunlit gravel path winds through lush green trees, creating a serene forest trail under a bright blue sky.
+- Keywords: natural, bright, soft, centered composition, point of view shot, framed image, textured, background as frame, bright colors, analogous colors, landscape, botanical, amateur, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry
+
+#### Image 9
+
+<img src="https://lakecomotravel.com/wp-content/uploads/2024/11/baradello-tour-como-1.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people enjoying drinks on a balcony overlooking a scenic city and lake at sunset.
+- Keywords: natural, soft, light on subject, high angle photo, panorama view, rule of third, blurred, gradient, textured, sunset colors, analogous colors, bright colors, landscape, candid, group, photorealism, vintage, illustration, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 10
+
+<img src="https://lagodicomo.com/wp-content/uploads/2019/02/via_vitani-como-280x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A narrow cobblestone street lined with old stone buildings, with pedestrians walking into the distance under overcast lighting.
+- Keywords: natural, moderate, soft, centered composition, vertical composition, point of view shot, textured, solid, dark, monotone, grayscale, two tone, architectural, street, historical, vintage, photorealism, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, low saturation
+

@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets-us-01.kc-usercontent.com:443/95d47d95-36b6-00af-a24c-b886ecdfc4a2/cbe0e78f-9791-4bee-8e6c-06c946c38b2f/139515_PrivacyPolicy_Size1.jpg?w=1920&amp;q=75&amp;lossless=true&amp;auto=format" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men smiling and talking on a city street, with brick buildings and trees in the background.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, portrait, street, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space
+
+#### Image 2
+
+<img src="https://assets-us-01.kc-usercontent.com:443/95d47d95-36b6-00af-a24c-b886ecdfc4a2/f6ca2201-f3c4-440f-8ccc-c153172f7e0e/71234_Programmes_Size1.jpg?w=1920&amp;q=75&amp;lossless=true&amp;auto=format" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young men smiling while working together on a laptop in a modern setting with a wooden wall and pink seating.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, wood, textured, solid, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.ljmu.ac.uk/-/media/ljmu/sitecore-banners/discover/fees-and-funding-content-banner-1320x290.png?la=en&amp;h=290&amp;w=1320&amp;hash=4E64A7E593F604C49C2C3E20FD78617E" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a credit card with embossed numbers, illuminated by vibrant gradient lighting, emphasizing texture and typography.
+- Keywords: colored, light on subject, soft, corner shot, high angle photo, altered perspective, gradient, textured, galaxy colors, bright colors, complementary colors, product, still-life, abstract, typography, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, high saturation, artificial shadow
+
+#### Image 4
+
+<img src="https://assets-us-01.kc-usercontent.com:443/95d47d95-36b6-00af-a24c-b886ecdfc4a2/f6589516-3285-4582-a4bb-8b1ac2996ea0/91589_studyinuk.jpg?w=1920&amp;q=75&amp;lossless=true&amp;auto=format" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman with green hair sits casually in a bright room, holding a card, with pink chairs and a lamp in the background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright, bright colors, analogous colors, pastel colors, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.ljmu.ac.uk/-/media/ljmu/study/undergraduate-students/applicant-days/applicant-days-webpage.webp?la=en&amp;hash=F0AE5929229F4BD0577E28112CC0AA72" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women examining a brochure against a vibrant gradient background with neon wave patterns.
+- Keywords: bright, colored, light on subject, centered composition, rule of third, audience perspective, gradient, solid, bright colors, complementary colors, aquatic colors, staged, group, portrait, graphic design, wave pattern, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://assets-us-01.kc-usercontent.com:443/95d47d95-36b6-00af-a24c-b886ecdfc4a2/00321610-a8a3-4831-9de4-8e19dca9bb64/LJMU_semester_dates_91607_S1.jpg?w=1920&amp;q=75&amp;lossless=true&amp;auto=format" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman with green-tipped hair leans on a stone railing in a city street, with blurred brick buildings in the background.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, blurred, textured, background as frame, analogous colors, two tone, portrait, street, candid, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.ljmu.ac.uk/-/media/ljmu/news-and-events-files-images/imagesroot/may-2026/clearingstorysebastian.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a mustache stands confidently with arms crossed against a white brick wall, wearing a layered jacket and green shirt.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, solid, analogous colors, autumnal colors, two tone, portrait, staged, fashion, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://assets-us-01.kc-usercontent.com:443/95d47d95-36b6-00af-a24c-b886ecdfc4a2/db4f3f4d-8ef9-4550-a0f8-d1f023278029/71211_AbouttheUni_Size1.jpg?w=1920&amp;q=75&amp;lossless=true&amp;auto=format" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling young men walking and talking on a modern glass staircase in a bright indoor setting.
+- Keywords: natural, bright, light on subject, rule of third, high angle photo, framed image, transparent, textured, bright colors, analogous colors, complementary colors, candid, group, architectural, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://assets-us-01.kc-usercontent.com:443/95d47d95-36b6-00af-a24c-b886ecdfc4a2/5a27eac8-d198-4975-b98b-a6df53f2710a/LJMU_how_to_apply_39991_S1.jpg?w=1920&amp;q=75&amp;lossless=true&amp;auto=format" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman with long dark hair stands beside a computer monitor in a softly lit indoor setting with a blurred background.
+- Keywords: soft, light on subject, natural, rule of third, audience perspective, centered composition, blurred, solid, light, analogous colors, pastel colors, two tone, portrait, candid, staged, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://assets-us-01.kc-usercontent.com:443/95d47d95-36b6-00af-a24c-b886ecdfc4a2/9bb3fbe3-b603-4645-8af5-131c4646ae66/76767_PSE_Size1_2.jpg?w=1920&amp;q=75&amp;lossless=true&amp;auto=format" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with glasses smiles outdoors, framed by a blurred railing, under bright natural light.
+- Keywords: natural, bright, light on subject, rule of third, framed image, audience perspective, blurred, solid, light, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, bokeh effect, isolated focal point, negative space, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -131,6 +131,91 @@ visual_term_image_urls: {}
 - The colors shown on this page are not intended to match the PANTONE Color Standards. For the PANTONE Color Standards, refer to current editions of the PANTONE Color Publications. PANTONE@ is a registered trademark of Pantone, Inc.
 - MECHANICAL/ART For use as reproduction art. Keyline does not print.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/cowboys/nycuuor1bz4vyckxfvug.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale image with indistinct shapes, possibly an abstract street scene or urban environment.
+- Keywords: dark, soft, moderate, point of view shot, low angle photo, centered composition, blurred, textured, grayscale, monotone, two tone, abstract, street, candid, text heavy, incomplete art, gaussian blur, unfocused subject, shallow depth of field, low contrast, negative space
+
+#### Image 2
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/cowboys/h0nnligcyq3aegvobhgc.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale abstract image with indistinct shapes and no clear subject or text.
+- Keywords: dark, soft, moderate, centered composition, altered perspective, high angle photo, blurred, textured, grayscale, monotone, two tone, abstract, still-life, amateur, incomplete art, text heavy, gaussian blur, unfocused subject, shallow depth of field, low contrast, low saturation
+
+#### Image 3
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/cowboys/k9ufqp99xlhczi8ivu81.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale image with indistinct shapes and text, appearing abstract and out of focus.
+- Keywords: dark, moderate, soft, centered composition, altered perspective, point of view shot, blurred, solid, grayscale, monotone, two tone, abstract, candid, still-life, typography, text heavy, incomplete art, gaussian blur, unfocused subject, shallow depth of field, pixelated image, low contrast, low saturation
+
+#### Image 4
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/f_auto/cowboys/tcbh8uh8bzehmmjti5sv.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Dallas Cowboys player in practice gear, wearing jersey number 3, adjusts his gloves on a cloudy day with blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, solid, two tone, monotone, analogous colors, candid, action, sports, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, low contrast
+
+#### Image 5
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/t_lazy/f_auto/cowboys/ccsq6cljm6pb4g9mnpbs.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a Dallas Cowboys blue outfit waves, wearing a visor and watch, with a blurred stadium background.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, blurred, dark, solid, monotone, analogous colors, bright colors, portrait, candid, action, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, bokeh effect, negative space
+
+#### Image 6
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/cowboys/qowq9zavbv0j8vu6tvkn.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale image with indistinct shapes, possibly figures, in a dark, soft-lit environment.
+- Keywords: dark, soft, moderate, centered composition, point of view shot, audience perspective, blurred, solid, grayscale, monotone, two tone, abstract, candid, amateur, incomplete art, blurred image, gaussian blur, unfocused subject, shallow depth of field, low contrast, low saturation
+
+#### Image 7
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/f_auto/cowboys/zrttfpmhpsiunawp1eq7.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in Dallas Cowboys gear gestures during a sunny outdoor practice, with blurred teammates and a modern building in the background.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, transparent, monotone, analogous colors, bright colors, candid, portrait, action, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/cowboys/tigjcwodeoedceq9d2nr.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale image with a central figure and patterned background, possibly text-heavy or abstract in nature.
+- Keywords: dark, moderate, soft, centered composition, high angle photo, vertical composition, pattern, blurred, grayscale, monotone, two tone, portrait, staged, abstract, typography, text heavy, incomplete art, gaussian blur, unfocused subject, shallow depth of field, pixelated image, low contrast
+
+#### Image 9
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/cowboys/kfxfehhahgcvbmkcsbvy.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurry grayscale image with indistinct shapes, possibly text or figures, lacking clear focus or definition.
+- Keywords: dark, soft, moderate, centered composition, altered perspective, high angle photo, blurred, solid, grayscale, monotone, two tone, abstract, candid, amateur, incomplete art, text heavy, gaussian blur, unfocused subject, shallow depth of field, pixelated image, low contrast
+
+#### Image 10
+
+<img src="https://static.clubs.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/cowboys/oblwsordylxqduololji.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale image with indistinct text and shapes, appearing abstract and out of focus.
+- Keywords: dark, moderate, soft, centered composition, altered perspective, framed image, blurred, solid, grayscale, monotone, two tone, abstract, still-life, amateur, typography, text heavy, incomplete art, gaussian blur, unfocused subject, shallow depth of field, pixelated image, low contrast, low saturation
+
+
 ## Additional Properties
 
 | Property | Value |

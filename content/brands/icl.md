@@ -146,3 +146,88 @@ visual_term_image_urls: {}
 
 - A/ Centred brand block version The "Partners, unlimited" brand block is always: - centred, - in English, - in the Univia Pro Bold font, - in white, - in lower case, - precisely located, (equivalent to 6 squares, see diagram).
 - B/ Right-hand brand block version The "Partners, unlimited" brand block is always: - on the right side of the logotype, - in English, - in the Univia Pro Bold font, - in white, - in lower case, - precisely located, (equivalent to 8 squares, see diagram).
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.icl-group.com/wp-content/uploads/2025/03/hm_1-300x238.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A corner-view landscape of a lush green field at sunset with soft natural lighting and a distant horizon.
+- Keywords: natural, soft, light on subject, corner shot, low angle photo, rule of third, gradient, blurred, transparent, analogous colors, sunset colors, bright colors, landscape, botanical, amateur, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.icl-group.com/wp-content/uploads/2025/12/shutterstock_2684209231-1-1536x651.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic 2026 text in blue wireframe with a glowing globe and leaves, set against a dark gradient background.
+- Keywords: colored, light on subject, bright, centered composition, altered perspective, vertical composition, gradient, dark, solid, monotone, aquatic colors, complementary colors, abstract, typography, graphic design, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.icl-group.com/wp-content/uploads/2025/11/shutterstock_2425259871-1-300x127.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of food waste including apples, vegetables, and herbs in a trash bag and on a cutting board.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, rule of third, solid, blurred, light, bright colors, analogous colors, complementary colors, still-life, product, botanical, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.icl-group.com/wp-content/uploads/2021/03/Big-desk-Textiles-cleaning-finishing-tanning-and-dyeing-1-300x202.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of water droplets on a dark textured fabric, highlighting surface details and moisture resistance.
+- Keywords: dark, soft, light on subject, close up shot, centered composition, vertical composition, blurred, textured, monotone, aquatic colors, analogous colors, product, still-life, abstract, photorealism, macro shot, textured surface, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.icl-group.com/wp-content/uploads/2021/03/Big-desk-H2Flo-2-300x202.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of young green shoots growing in tilled soil, captured from a low angle with shallow depth of field.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, rule of third, textured, blurred, solid, monotone, two tone, analogous colors, botanical, landscape, amateur, photorealism, incomplete art, shallow depth of field, partly focused subject, isolated focal point, vanishing point, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.icl-group.com/wp-content/uploads/2025/03/Group-1000001865-5-1-271x300.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in a podcast studio with microphones, under pendant lights, with a blue-tinted overlay and 'ELVOICE' branding in the background.
+- Keywords: soft, light on subject, colored, centered composition, altered perspective, audience perspective, textured, blurred, gradient, monotone, aquatic colors, two tone, interior, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, cut-out, asymmetry, low saturation
+
+#### Image 7
+
+<img src="https://www.icl-group.com/wp-content/uploads/2023/01/shutterstock_1770140735-1-300x140.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A farmer uses a tablet in a vast green field under a bright blue sky, displaying agricultural data.
+- Keywords: bright, natural, light on subject, point of view shot, panorama view, rule of third, textured, gradient, bright colors, analogous colors, complementary colors, landscape, staged, botanical, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.icl-group.com/wp-content/uploads/2023/03/Womens-month-campaign-LUCIANE-1-300x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Luciane Balzan, agronomist engineer and product manager at ICL, celebrating women in science and innovation.
+- Keywords: studio, soft, light on subject, centered composition, framed image, vertical composition, gradient, solid, dark, bright colors, aquatic colors, complementary colors, portrait, staged, professional, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 9
+
+<img src="https://www.icl-group.com/wp-content/uploads/2025/03/Group-1000001865-2-1-271x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a beard and cap holding a fishing rod, smiling, against a blurred outdoor background with a teal gradient overlay.
+- Keywords: natural, soft, light on subject, corner shot, vertical composition, centered composition, gradient, blurred, transparent, monotone, aquatic colors, two tone, action, candid, portrait, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, low saturation, negative space
+
+#### Image 10
+
+<img src="https://www.icl-group.com/wp-content/uploads/2024/06/Group-117.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist pastel-colored illustration of a globe with soft lighting and transparent background.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, transparent, solid, light, pastel colors, monotone, aquatic colors, abstract, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, isolated focal point, low contrast, symmetric, negative space
+

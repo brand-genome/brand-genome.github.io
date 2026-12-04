@@ -267,3 +267,88 @@ visual_term_image_urls: {}
 ##### Signage Guidelines
 
 - S’ha desenvolupat un conjunt d’icones específiques per a À Punt. Les formes es construeixen a partir del llenguatge visual del punt i la línia.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.apuntmedia.es/clip/b2725f9d-b8ef-4d53-9f37-9253ca570350_1-1-aspect-ratio_default_0.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white close-up portrait of an older man with glasses and a cap, set against a bold black-and-white striped background with red text overlay.
+- Keywords: hard, light on subject, moderate, corner shot, altered perspective, vertical composition, pattern, textured, dark, grayscale, two tone, monotone, portrait, staged, abstract, graphic design, typography, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://static.apuntmedia.es/clip/ccaef1dd-0999-4fd0-8ca8-daa74e913d61_16-9-aspect-ratio_1600w_0.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hosts on a TV set discussing 80s music, with bright studio lighting and a colorful gradient background.
+- Keywords: studio, bright, light on subject, centered composition, audience perspective, rule of third, gradient, solid, bright colors, complementary colors, analogous colors, staged, live stage, group, typography, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://static.apuntmedia.es/clip/6934469c-7b23-4cc6-a906-ad847a753e9d_16-9-aspect-ratio_1600w_0.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold text overlay 'SUCESSOS | TRIBUNALS' on a vibrant orange-to-yellow gradient background with a textured appearance.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, gradient, textured, bright colors, sunset colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, high saturation, symmetric
+
+#### Image 4
+
+<img src="https://static.apuntmedia.es/clip/32e568b3-b020-48d5-abcb-a284fd99f18a_source-aspect-ratio_1600w_0.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Weather map of Valencia region showing predicted temperatures for Wednesday, with cities labeled and color-coded temperature data.
+- Keywords: bright, natural, soft, bird eye view, centered composition, vertical composition, gradient, solid, light, pastel colors, two tone, aquatic colors, abstract, graphic design, illustration, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://static.apuntmedia.es/clip/3370f30f-577b-4404-b5be-781c4b6f5cb7_16-9-aspect-ratio_1600w_0.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two presenters on a live outdoor stage with a blurred audience background, wearing microphones and branded mugs.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, live stage, candid, group, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://static.apuntmedia.es/clip/1c494236-d622-4972-8d24-77b55992b646_16-9-aspect-ratio_1600w_0.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully arranged still-life of calamari and sobrassada in a terracotta dish, with rustic bread and herbs, set against a softly blurred background.
+- Keywords: soft, natural, light on subject, centered composition, high angle photo, audience perspective, blurred, textured, light, pastel colors, analogous colors, bright colors, still-life, product, staged, typography, text heavy, photorealism, shallow depth of field, isolated focal point, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://static.apuntmedia.es/clip/e5b36666-8b50-474f-8beb-dd987ef32bef_16-9-aspect-ratio_96w_0.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair in a white fringed top stands outdoors, framed by a vibrant yellow-orange gradient background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, framed image, gradient, blurred, bright colors, two tone, complementary colors, portrait, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://static.apuntmedia.es/clip/00b8b9a5-276b-4553-9315-9830ae0349b7_16-9-aspect-ratio_1600w_0.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bride and groom stand in a doorway, framed by wooden doors, with bright natural light behind them.
+- Keywords: natural, bright, light on subject, centered composition, framed image, audience perspective, wood, background as frame, two tone, monotone, bright colors, bridal, portrait, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://static.apuntmedia.es/clip/ce636309-3509-4a29-b377-9a3d1ee767eb_16-9-aspect-ratio_416w_0.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist grayscale image featuring a stylized lowercase 'a' within a circular frame on a light background.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, symmetric, solid, light, transparent, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, low contrast
+
+#### Image 10
+
+<img src="https://static.apuntmedia.es/clip/2ba43d09-d8eb-46df-8111-df3888d9da4f_16-9-aspect-ratio_1600w_0.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully arranged still-life of a traditional Catalan dish, Espardenya d'Anec, with ingredients and text overlay.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, audience perspective, blurred, wood, textured, bright colors, autumnal colors, complementary colors, still-life, product, staged, typography, text heavy, photorealism, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+

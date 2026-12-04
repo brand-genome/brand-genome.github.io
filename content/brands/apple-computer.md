@@ -436,6 +436,91 @@ visual_term_image_urls: {}
 - This demonstration of the Apple logo is printed with six match colors and black.
 - Minimum size is 7 mm.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.apple.com/v/mac-studio/m/images/overview/hero/static_front__fmvxob6uyxiu_large.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a silver electronic device with a mesh grille, indicator light, and ports, against a plain background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://developer.apple.com/games-app/images/lockup-hero_2x.png?1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three Apple devices displaying the same game interface with Marvel Snap featured prominently on screen.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, corner shot, gradient, blurred, solid, bright colors, complementary colors, sunset colors, product, staged, still-life, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://support.apple.com/content/dam/edam/applecare/images/en_US/psp/psp_content/tile-feature-round-todayatapple.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people, including an Apple employee, interact with smartphones in a bright, modern indoor setting.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, centered composition, wood, blurred, solid, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, staged, graphic design, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.apple.com/v/apple-arcade/q/images/overview/hero_startframe__b2bqnq4fhab6_large.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon monkey grills sausages on a wooden table in a lush green forest setting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, textured, gradient, green, bright colors, analogous colors, complementary colors, still-life, illustration, cartoon, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry, cut-out
+
+#### Image 5
+
+<img src="https://www.apple.com/v/iphone-17-pro/f/images/overview/welcome/hero__bsveixlwbms2_xlarge.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of an orange iPhone 17 Pro with triple cameras, bold text overlay, and a dark background.
+- Keywords: studio, light on subject, soft, centered composition, high angle photo, vertical composition, solid, dark, transparent, monotone, sunset colors, analogous colors, product, staged, still-life, typography, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://developer.apple.com/click/images/mcfly/2025-02-hello-developer-vision-pro-stage-hero_2x.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks on a dimly lit stage in front of an attentive audience, captured from the audience's perspective.
+- Keywords: dark, light on subject, colored, audience perspective, rule of third, centered composition, blurred, solid, monotone, analogous colors, live stage, candid, group, photorealism, staged, multiple focal points, partly focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://developer.apple.com/download/images/overview/dc-design_2x.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tablet and smartphone displaying iOS interfaces with vibrant gradients, widgets, and control center, set against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, altered perspective, corner shot, solid, gradient, bright colors, complementary colors, aquatic colors, product, staged, still-life, graphic design, wave pattern, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, negative space
+
+#### Image 8
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/2a/85/e3/2a85e3b4-5503-29fa-ca4d-f6afd9a98f1c/Job14d62ca2-3fc9-4292-a4f8-54dbb0859c94-108238143-PreviewImage_PreviewImageIntermediate_preview_image_nonvideo-Time1607894324638.png/400x400cc.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design with bold text blocks in pink, black, yellow, and blue on a red background, featuring Apple Music branding.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, bright colors, complementary colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/5c/4e/6d/5c4e6d9f-ca2a-0bd1-2560-81054868f169/U0RTLU1TLVdXLU5NRC1BREFNX0lEPTEwNTMxNjU4NTcucG5n.png/200x200bb.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant gradient background with bold white text 'NMD New Music Daily' centered in a clean, modern typography design.
+- Keywords: colored, bright, light on subject, centered composition, vertical composition, symmetric, gradient, solid, galaxy colors, complementary colors, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, high saturation
+
+#### Image 10
+
+<img src="https://www.apple.com/v/iphone-17e/b/images/overview/welcome/hero_endframe__eafizd06t6qa_large.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smartphones stacked, one pink and one black, showcasing design and screen with a glowing effect between them.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, dark, transparent, two tone, pastel colors, complementary colors, product, still-life, staged, photorealism, graphic design, wave pattern, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

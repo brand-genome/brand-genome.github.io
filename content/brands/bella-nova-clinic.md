@@ -254,3 +254,88 @@ visual_term_image_urls: {}
 
 - Firstname Lastname Designation +968 XXXX XXXX PO Box 2894, PC 112, xxxx@bellanova.com 6th Avenue, Hamriya,Oman CLINIC www.bellanova.com
 - Firstname Lastname Designation +968 XXXX XXXX PO Box 2894, PC xxxx@bellanova.com 6th Avenue, Hamriy CLINIC www.bellanova.com
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/03/D25F8C5C-BAF1-473B-91D3-0DBE94FEC23A-e1746874146769-297x300.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair points to her face, showcasing skin texture in a studio beauty portrait with soft lighting and neutral background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, analogous colors, bright colors, portrait, beauty, fashion, photorealism, staged, incomplete art, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/03/c41c9ad5c121324dfc9c5bbadbe9af1d_800_80-1-300x300.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman receiving a facial injection with gloved hands, captured in a close-up studio portrait with soft lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, light, monotone, pastel colors, analogous colors, beauty, portrait, staged, photorealism, illustration, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/03/pexels-photo-9927899-1.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a teal shirt holds his stomach, highlighting abdominal fat, against a blurred light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, pastel colors, monotone, bright colors, staged, portrait, candid, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/03/mental-health-and-counseling-1-768x512.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman lies on a couch during a therapy session, gesturing while speaking to a therapist holding a clipboard.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, wood, monotone, analogous colors, pastel colors, candid, interior, portrait, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/03/HLwMCI-Event-3-photo-1-300x300.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a dark shirt holds a red heart-shaped object near their chest against a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, two tone, complementary colors, bright colors, portrait, still-life, staged, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high saturation, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/03/small-close-up-of-acne-on-the-skin-acne-on-the-face-caused-by-hormone-300x212.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a person's face showing acne and skin texture, with soft natural lighting and a plain light background.
+- Keywords: soft, natural, light on subject, close up shot, vertical composition, corner shot, solid, light, blurred, monotone, pastel colors, analogous colors, portrait, beauty, candid, photorealism, incomplete art, asymmetry, fully focused subject, shallow depth of field, negative space
+
+#### Image 7
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/05/Rectangle-2990-300x300.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up selfie of a man with wavy hair, glasses, and a beard, wearing a gray shirt, against a plain light background.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, vertical composition, solid, blurred, light, monotone, analogous colors, grayscale, portrait, selfie, candid, photorealism, illustration, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/03/role-of-palliative-medicine-doctor-1024x585-1-768x439.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling doctor shows a tablet to an elderly patient in a bright, modern clinic setting.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, portrait, staged, interior, photorealism, illustration, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/05/Rectangle-2993-300x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses and wavy hair, captured in a close-up portrait with a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, dark, monotone, analogous colors, portrait, candid, beauty, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://bellanovahealthandwellness.com/wp-content/uploads/2025/05/Rectangle-2992-300x300.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up selfie of a man with glasses and a beard, wearing a dark shirt, against a plain light background.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, vertical composition, solid, light, blurred, monotone, two tone, portrait, selfie, amateur, photorealism, incomplete art, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+

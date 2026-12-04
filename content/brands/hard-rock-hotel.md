@@ -180,3 +180,88 @@ visual_term_image_urls: {}
 - PRESS KIT FOLDER
 - INSIDE
 - PRESS KIT ENVELOPE & LABEL
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://casino.hardrock.com/immokalee/-/media/project/shrss/sga/casinos/seminole/immokalee/entertainment/hc-imm-entertainment-banner-2026-3840x1080.jpg?rev=02bcbce7606646dc9d97179bb4ba2b8c" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of four musicians and bands in various settings, showcasing diverse genres and vibrant, stylized photography.
+- Keywords: studio, colored, light on subject, centered composition, altered perspective, framed image, solid, wood, textured, bright colors, complementary colors, analogous colors, portrait, group, live stage, graphic design, photorealism, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 2
+
+<img src="https://casino.hardrock.com/rockford/-/media/project/shrss/hri/casinos/hard-rock/rockford/promotions/let-freedom-ride-giveaway/let_freedom_ride_7_3840x1340-3.jpg?rev=b484c10d29794d2590d1ef5865e526af" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three off-road vehicles on a beach at dusk with fireworks, a lighthouse, and a dock in the background.
+- Keywords: natural, colored, light on subject, panorama view, rule of third, audience perspective, gradient, textured, blurred, sunset colors, bright colors, complementary colors, staged, landscape, product, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://casino.hardrock.com/brighton/-/media/project/shrss/sga/casinos/seminole/brighton/entertainment/hc-bri-events-hero-3840x1340.jpg?rev=84202016daa84fd5834777ef77ff2db0" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively concert scene with a band performing on stage under colorful lights, viewed from the audience with raised hands and phones.
+- Keywords: colored, light on subject, bright, audience perspective, panorama view, point of view shot, blurred, dark, gradient, bright colors, complementary colors, analogous colors, live stage, candid, action, photorealism, shallow depth of field, bokeh effect, partly focused subject, high contrast, silhouette, motion capture
+
+#### Image 4
+
+<img src="https://hotel.hardrock.com/punta-cana/files/6136/15475655_ImageMediumWidth.avif" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A luxurious indoor spa with a glowing pool, lanterns, and elegant decor under a sky-like ceiling.
+- Keywords: soft, colored, light on subject, centered composition, high angle photo, audience perspective, textured, gradient, solid, aquatic colors, analogous colors, two tone, interior, architectural, staged, photorealism, wave pattern, symmetric, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 5
+
+<img src="http://www.hardrock.com/adobe/dynamicmedia/deliver/dm-aid--92c2c40f-fd07-4a9b-ac04-8221f7243980/crp-accessibility-hero-guitar-pillow-bed-update-2000x800.jpg?quality=85&amp;width=1440&amp;preferwebp=true" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a red electric guitar in a softly lit bedroom with a blurred bed and amplifier in the background.
+- Keywords: bright, soft, light on subject, low angle photo, rule of third, vertical composition, blurred, textured, light, bright colors, two tone, complementary colors, product, still-life, interior, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://casino.hardrock.com/cincinnati/-/media/project/shrss/hri/casinos/hard-rock/cincinnati/events/21/entertainment-1920x540.jpg?rev=11dcd66542b14983b7cf1ddb1296ce4d" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live concert with a large audience, colorful stage lighting, and two large screens displaying performers.
+- Keywords: colored, light on subject, bright, audience perspective, panorama view, centered composition, dark, blurred, gradient, bright colors, complementary colors, two tone, live stage, candid, group, photorealism, symmetric, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast
+
+#### Image 7
+
+<img src="https://casino.hardrock.com/atlantic-city/-/media/project/shrss/hri/casinos/hard-rock/atlantic-city/more/q2/beach-3840.png?rev=7e5c58af02ae4c74aa27538f3c1adf20" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of the Hard Rock hotel tower under a clear blue sky, with bold gold lettering on a purple sign.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, panorama view, solid, gradient, two tone, complementary colors, bright colors, architectural, sky, landscape, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.hardrock.com/adobe/dynamicmedia/deliver/dm-aid--0c9768a2-e601-4569-baef-909da2a3cd9e/23354554-imagelargewidth.jpg?quality=85&amp;width=2560&amp;preferwebp=true" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red carpeted entrance with gold stanchions and ropes, featuring a glittery floor with text, under colorful lighting.
+- Keywords: colored, bright, light on subject, low angle photo, corner shot, altered perspective, textured, pattern, transparent, bright colors, two tone, analogous colors, interior, staged, product, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 9
+
+<img src="https://entertainment.hardrock.com/-/media/project/shrss/hri/entertainment/entertainment-lob/destinations/northern-indiana-3840x1340.jpg?rev=90b9bce3a63e4810a945bc9f67f38b7b" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live concert scene with a crowd in silhouette, blue stage lighting, and large screens showing the drummer.
+- Keywords: colored, dark, light glare, audience perspective, panorama view, centered composition, blurred, textured, monotone, aquatic colors, live stage, action, candid, photorealism, symmetric, wide angle shot, multiple focal points, partly focused subject, silhouette, high contrast
+
+#### Image 10
+
+<img src="https://casino.hardrock.com/atlantic-city/-/media/project/shrss/hri/casinos/hard-rock/atlantic-city/entertainment/hard-rock-live/2026/darius/darius_3840.jpg?rev=ead23debeac74bad9eed944178db643d" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for Darius Rucker's 2026 tour, featuring him playing guitar against a vibrant sunset gradient background with bold text.
+- Keywords: bright, colored, light on subject, low angle photo, centered composition, rule of third, gradient, solid, sunset colors, analogous colors, bright colors, live stage, action, portrait, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, high saturation, negative space
+

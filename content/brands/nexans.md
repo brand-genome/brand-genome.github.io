@@ -361,6 +361,91 @@ visual_term_image_urls: {}
 - Foundation: common shared values E3 operating model linked to values as inspiring insights to structure our sales, marketing and communication argumentation.
 - ENVIRONMENT ECONOMIC ENGAGEMENT Pioneer to innovate Dedicated to impact United to care
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nexans.com/app/uploads/2025/01/nexans-workers-halden-plant-mobile.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four workers in blue hard hats and yellow safety vests discuss in an industrial setting, holding documents and wearing company-branded gear.
+- Keywords: bright, light on subject, natural, rule of third, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, staged, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.nexans.com/app/uploads/2025/04/nexans-changenow-event-slider4-mobile.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An audience attends a presentation in a grand, green-arched hall with screens and speakers on stage.
+- Keywords: natural, bright, soft, audience perspective, centered composition, rule of third, solid, textured, pastel colors, analogous colors, bright colors, candid, group, architectural, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.nexans.com/app/uploads/2025/07/thumbnail-data-centers-mobile.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A symmetrical, red-tinted server room corridor with glowing lights and transparent server racks extending into the distance.
+- Keywords: colored, bright, light on subject, centered composition, point of view shot, altered perspective, solid, transparent, light, monotone, pastel colors, analogous colors, architectural, interior, abstract, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://www.nexans.com/app/uploads/2024/02/banner-mobile-montparnasse.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a train station with modern buildings, tracks, and overhead lines under a partly cloudy sky.
+- Keywords: natural, moderate, soft, high angle photo, vertical composition, rule of third, textured, gradient, blurred, monotone, two tone, pastel colors, architectural, street, landscape, photorealism, vintage, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, low saturation
+
+#### Image 5
+
+<img src="https://www.nexans.com/app/uploads/2024/01/banner-mob-activities.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four workers in blue hard hats and yellow safety vests discuss in an industrial setting with machinery in the background.
+- Keywords: bright, light on subject, natural, rule of third, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, staged, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.nexans.com/app/uploads/2024/02/banner-mobile-chicago.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An outdoor industrial electrical setup with large cables and a central metallic structure under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, low angle photo, textured, gradient, monotone, two tone, bright colors, architectural, product, still-life, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.nexans.com/app/uploads/2024/01/banner-mob-solar-farm.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two workers in safety gear inspect solar panels in a field, viewed through a foreground frame.
+- Keywords: natural, bright, light on subject, framed image, centered composition, point of view shot, background as frame, textured, blurred, bright colors, complementary colors, two tone, candid, landscape, staged, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.nexans.com/app/uploads/2024/01/banner-mob-market.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two engineers in safety gear inspect a wind turbine platform under a clear sky with multiple turbines in the background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, corner shot, solid, light, bright colors, complementary colors, analogous colors, candid, landscape, sky, photorealism, staged, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.nexans.com/app/uploads/2024/01/banner-mob-construction-products-regulation.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of colorful spools on a machine, with purple hubs and orange, green filaments, in a blurred industrial setting.
+- Keywords: bright, light on subject, soft, rule of third, altered perspective, corner shot, blurred, textured, dark, bright colors, complementary colors, analogous colors, product, still-life, abstract, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.nexans.com/app/uploads/2024/01/banner-mob-power-transmission.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide ocean scene with a large red ship, orange buoys forming a line, and small boats under a clear sky.
+- Keywords: natural, bright, light on subject, panorama view, rule of third, centered composition, solid, gradient, textured, aquatic colors, bright colors, two tone, landscape, amateur, candid, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.diw.de/fm/diw_01.a.457.de/metamed_teaserbild/Screenshot_2_Abteilungsvideo_UM.662464.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white shirt and glasses sits in a chair, gesturing while speaking, in a modern office setting with purple and yellow lighting.
+- Keywords: soft, light on subject, colored, centered composition, audience perspective, vertical composition, solid, gradient, blurred, complementary colors, two tone, analogous colors, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.diw.de/sixcms/media.php/diw_1.a.71.de/bild_contentbereich_450b/HBuslei.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling middle-aged man in a dark t-shirt and jacket, photographed against a plain white background in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, two tone, grayscale, portrait, staged, amateur, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.diw.de/sixcms/media.php/diw_1.a.71.de/bild_buehne_dunkler/Brown_Bag_Teaser.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blurred close-up of colorful objects stacked on wooden blocks against a dark background.
+- Keywords: dark, soft, vignette, corner shot, low angle photo, altered perspective, solid, blurred, bright colors, complementary colors, two tone, still-life, product, abstract, incomplete art, graphic design, gaussian blur, unfocused subject, shallow depth of field, negative space, low saturation
+
+#### Image 4
+
+<img src="https://www.diw.de/sixcms/media.php/diw_1.a.71.de/bild_contentbereich_450b/KTrautmann_X.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with wavy blonde hair, wearing a light blazer over a white top against a plain light background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, pastel colors, two tone, monotone, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.diw.de/sixcms/media.php/diw_1.a.71.de/bild_contentbereich_450b/SdSantos_X.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a dark brown shirt against a neutral gray background, captured in a professional studio portrait style.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, monotone, analogous colors, dark, portrait, staged, fashion, photorealism, graphic design, symmetric, fully focused subject, mid shot, isolated focal point, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.diw.de/sixcms/media.php/diw_01.a.503.de/bild_contentbereich_700b/WR10-2026-SOME-Ban-Infografik-highres.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic showing public opinion on social media risks, opportunities, and regulatory measures, with data from a 2025 survey.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.diw.de/sixcms/media.php/diw_1.a.71.de/bild_contentbereich_450b/SBehr_X.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long blonde hair wearing a purple top and necklace, photographed against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, blurred, analogous colors, bright colors, two tone, portrait, staged, beauty, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.diw.de/sixcms/media.php/diw_1.a.71.de/bild_contentbereich_450b/AKritikos_2024.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a man in a navy blazer and light blue shirt against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.diw.de/sixcms/media.php/diw_01.a.503.de/bild_contentbereich_galleria/WR11-2026-Konjunkturprognose-Infografik.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing Germany's GDP growth components from 2020 to 2027, with forecasted data and color-coded contributions.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, bright colors, complementary colors, analogous colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.diw.de/sixcms/media.php/diw_1.a.71.de/bild_buehne_dunkler/AdobeStock_Crime_Cyber.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hooded figure sits at a desk with digital overlays of binary code, world map, and financial charts in a dark, cyber-themed environment.
+- Keywords: dark, colored, light glare, centered composition, point of view shot, audience perspective, pattern, transparent, aquatic colors, complementary colors, two tone, abstract, staged, portrait, graphic design, pixelated image, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, silhouette
+
+
 ## Additional Properties
 
 | Property | Value |

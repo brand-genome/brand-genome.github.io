@@ -260,6 +260,91 @@ visual_term_image_urls: {}
 - Ne pas mettre le logotype sur un fond confus
 - Ne pas mettre le logotype couleurs sur un fond foncé.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.klepierre.com/assets/w810-q85-ac/4ee10b41/04.jpg.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women seated at a table, one signing a document while the other observes, in a well-lit indoor setting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, light, blurred, bright colors, complementary colors, two tone, candid, portrait, group, photorealism, text heavy, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.klepierre.com/assets/w810-q85-ac/52f07cff/klp_panneaux_solaires.jpg.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rooftop covered with solar panels under a cloudy sky, with urban buildings in the background.
+- Keywords: natural, moderate, light glare, high angle photo, bird eye view, centered composition, textured, pattern, solid, monotone, analogous colors, grayscale, architectural, landscape, still-life, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.klepierre.com/assets/w810-q85-ac/29978e03/2.png.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist text-based image with navy blue typography on a white background, centered and clean, presenting a business review title.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.klepierre.com/assets/w810-q85-ac/9b39f7ae/website_format.png.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage showcasing the modern interior and exterior of Gran Reno mall with bright lighting, glass ceilings, and visible brand signage.
+- Keywords: bright, natural, soft, bird eye view, high angle photo, centered composition, transparent, textured, monotone, bright colors, pastel colors, architectural, interior, candid, typography, text heavy, wave pattern, wide angle shot, fully focused subject, multiple focal points, symmetric, vanishing point, high contrast
+
+#### Image 5
+
+<img src="https://www.klepierre.com/assets/w810-q85-ac/ac1f1a31/242148873_932307190705310_943962153098637816_n.jpg.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a smartphone displaying a digital interface, with colorful patterned fabric blurred in the background.
+- Keywords: natural, soft, light on subject, point of view shot, high angle photo, rule of third, blurred, pattern, textured, bright colors, analogous colors, complementary colors, candid, product, still-life, typography, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.klepierre.com/assets/w810-q85-ac/19525b34/maremagnum_timeout_01.jpg.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern indoor bar with glass walls, wooden ceiling, and visible 'TimeOut BAR' signage, featuring people and greenery.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, transparent, textured, bright colors, analogous colors, architectural, interior, candid, typography, text heavy, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.klepierre.com/assets/w810-q85-ac/0013e7fd/le_prado.jpg.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant night view of a modern shopping complex with illuminated purple canopy and visible storefronts like PRADO and PITAYA.
+- Keywords: colored, bright, light on subject, low angle photo, corner shot, altered perspective, pattern, textured, dark, bright colors, complementary colors, galaxy colors, architectural, street, interior, photorealism, text heavy, wave pattern, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, symmetric
+
+#### Image 8
+
+<img src="https://www.klepierre.com/assets/w810-q85-ac/de5e16d0/01.jpg.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of solar panels arranged in rows on a curved rooftop under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, monotone, bright colors, analogous colors, architectural, landscape, still-life, photorealism, symmetric, vanishing point, wide angle shot, fully focused subject, multiple focal points, high contrast
+
+#### Image 9
+
+<img src="https://www.klepierre.com/assets/f1920x1080-q85/5d8b5d42/banner.jpg.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gathered around a woman using VR goggles, with a camera operator and others observing in a brightly lit indoor setting.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, rule of third, blurred, solid, bright colors, pastel colors, complementary colors, candid, group, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, partly focused subject, multiple focal points, high contrast
+
+#### Image 10
+
+<img src="https://www.klepierre.com/assets/w810-q85-ac/46005096/2024_hy_2024_earning_en_bd.jpg.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern interior space with wooden ceilings and greenery, overlaid with white text announcing Klépierre's first-half 2024 earnings.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, audience perspective, wood, transparent, bright colors, analogous colors, autumnal colors, architectural, interior, candid, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

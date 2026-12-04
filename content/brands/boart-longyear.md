@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://boartlongyearproducts.com/wp-content/uploads/2023/10/BLDP_2026_white-1024x309.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://boartlongyearproducts.com/wp-content/uploads/2026/03/overburden_catalog_p025_img1-199x300.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a metallic drill bit with diamond-tipped cutting edges against a blurred stone background.
+- Keywords: bright, light on subject, hard, close up shot, centered composition, vertical composition, textured, blurred, dark, monotone, grayscale, two tone, product, still-life, staged, photorealism, incomplete art, graphic design, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://boartlongyearproducts.com/wp-content/uploads/2026/02/800-3-212x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of metallic coring rods with orange text overlay and Boart Longyear branding on a dark, textured background.
+- Keywords: hard, light glare, light on subject, close up shot, centered composition, vertical composition, dark, blurred, textured, grayscale, monotone, two tone, product, still-life, abstract, photorealism, graphic design, text heavy, partly focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://boartlongyearproducts.com/wp-content/uploads/2026/02/Executive-Leadership-03-768x768.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a suit and tie, framed in a circular cut-out against a white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, close up shot, symmetric, negative space
+
+#### Image 5
+
+<img src="https://boartlongyearproducts.com/wp-content/uploads/2026/06/Screenshot-2026-06-02-at-2.04.07-PM-300x194.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bilingual safety warning poster with text-heavy content, featuring bold headings and safety instructions for equipment operation.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://boartlongyearproducts.com/wp-content/uploads/2026/02/IMG_9660-e1771356875968-300x182.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, blurred view of a textured, dark rock surface with patches of orange and gray, appearing abstract and natural.
+- Keywords: dark, natural, soft, close up shot, centered composition, vertical composition, textured, blurred, grayscale, monotone, two tone, abstract, still-life, amateur, photorealism, incomplete art, shallow depth of field, partly focused subject, unfocused subject, low saturation, low contrast
+
+#### Image 7
+
+<img src="https://www.boartlongyear.com/wp-content/uploads/water-services-horizontal-2-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in an orange jacket and hard hat operates machinery on a drilling rig under a cloudy sky.
+- Keywords: natural, moderate, light on subject, low angle photo, point of view shot, framed image, textured, solid, light, two tone, analogous colors, bright colors, candid, action, portrait, photorealism, incomplete art, vintage, wide angle shot, fully focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://boartlongyearproducts.com/wp-content/uploads/2026/02/stingray_a.2134.Camera-13-300x169.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a textured metallic surface with circular indentations and holes, rendered in grayscale with soft lighting and shallow depth of field.
+- Keywords: dark, soft, light on subject, worm eye view, corner shot, altered perspective, solid, textured, grayscale, monotone, two tone, still-life, abstract, product, photorealism, incomplete art, close up shot, partly focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://boartlongyearproducts.com/wp-content/uploads/2026/01/800-1-212x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, outdoor shot of a surface drilling rig on rocky terrain with clear sky, overlaid with technical description text and branding.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, textured, solid, bright colors, two tone, complementary colors, product, staged, landscape, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://boartlongyearproducts.com/wp-content/uploads/2026/02/Indonesia-Bahasa-BOART-COC.jan_.2025_FINAL-pdf-1-1-791x1024.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of workers in safety gear gathers around a laptop, smiling, with company branding and ethical code text overlaid.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, point of view shot, blurred, solid, light, bright colors, complementary colors, analogous colors, group, candid, staged, graphic design, text heavy, photorealism, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

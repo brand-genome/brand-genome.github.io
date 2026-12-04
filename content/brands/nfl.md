@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.www.nfl.com/image/upload/t_editorial_landscape_3_4_desktop_3x/f_auto/league/a1m6l3alsisfqmpm5msl.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks on camera in a news segment with a breaking news banner about a football trade, set against a blurred outdoor background.
+- Keywords: natural, light on subject, bright, centered composition, point of view shot, vertical composition, textured, wood, blurred, bright colors, analogous colors, two tone, portrait, candid, live stage, text heavy, graphic design, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://static.www.nfl.com/image/private/t_editorial_landscape_3_4_desktop_2x/f_auto/league/g6glzk5e6dw9lsplpzlb.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black background with white text stating 'NFL PROUDLY SUPPORTS THE TREVOR PROJECT' in a centered, bold, sans-serif font.
+- Keywords: dark, light on subject, moderate, centered composition, vertical composition, high angle photo, solid, black, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://static.www.nfl.com/image/upload/t_editorial_landscape_mobile/f_auto/league/nfjxdwhvuzijk6horz7w.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A football player in a white and gold uniform holding a football, captured mid-action during a practice session.
+- Keywords: natural, light on subject, moderate, centered composition, vertical composition, point of view shot, blurred, solid, light, two tone, analogous colors, bright colors, action, portrait, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://static.www.nfl.com/image/upload/t_editorial_landscape_mobile/f_auto/league/l5aafyzerknjfr3fgcq1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blurred group photo with multiple people, colorful clothing, and indistinct background, likely taken during a live event or performance.
+- Keywords: moderate, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, dark, bright colors, complementary colors, analogous colors, group, candid, live stage, photorealism, incomplete art, text heavy, gaussian blur, unfocused subject, shallow depth of field, high saturation, high contrast, motion blur
+
+#### Image 5
+
+<img src="https://static.www.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/league/u2sbf8aixy2uejaokxsy.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blurred image of a person in motion, possibly performing, against a dark background with a blue vertical element on the right.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, monotone, two tone, action, candid, live stage, photorealism, incomplete art, graphic design, gaussian blur, unfocused subject, shallow depth of field, low contrast, negative space
+
+#### Image 6
+
+<img src="https://static.www.nfl.com/image/upload/t_editorial_landscape_mobile/f_auto/league/uuyuu4lgayh0tujey7t1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred portrait of a person in a dark, indistinct setting with no clear text or details visible.
+- Keywords: moderate, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, dark, solid, monotone, grayscale, portrait, candid, amateur, incomplete art, text heavy, gaussian blur, unfocused subject, shallow depth of field, low contrast, low saturation
+
+#### Image 7
+
+<img src="https://static.www.nfl.com/image/upload/t_editorial_landscape_mobile/t_lazy/f_auto/league/hrtqbtxmuawgjeuvbjsj.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blurred group photo with bright, pastel colors and indistinct figures, likely taken during a live event or stage performance.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, solid, bright colors, pastel colors, analogous colors, group, candid, live stage, photorealism, incomplete art, text heavy, gaussian blur, unfocused subject, shallow depth of field, pixelated image, low contrast, high saturation
+
+#### Image 8
+
+<img src="https://static.www.nfl.com/image/upload/t_editorial_landscape_mobile/f_auto/league/ywftwxnnmkgwrfhwdr9o.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side profile of a man wearing a headset and hoodie, standing on a sports field with a blurred red background.
+- Keywords: natural, moderate, light on subject, rule of third, vertical composition, centered composition, blurred, dark, solid, monotone, two tone, portrait, candid, action, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://static.www.nfl.com/image/upload/t_editorial_landscape_3_4_desktop_2x/f_auto/league/uj7ffhnpg9mry1y3tkqi.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Safety Tony Jefferson appears on a sports talk show set with NFL branding and a screen showing a football player in the background.
+- Keywords: studio, light on subject, moderate, centered composition, audience perspective, framed image, blurred, textured, dark, monotone, two tone, portrait, live stage, staged, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://static.www.nfl.com/image/upload/t_editorial_landscape_mobile/f_auto/league/rtp8fgmshgsqewvsiofh.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a Seattle Seahawks Super Bowl ring with text details, set against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, framed image, solid, transparent, two tone, bright colors, monotone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

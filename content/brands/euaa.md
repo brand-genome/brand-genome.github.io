@@ -326,6 +326,91 @@ visual_term_image_urls: {}
 - The EUAA visibility logo is designed to be well-suited for branded material.
 - The images portray options as to how the logo can be placed on various branded products.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.euaa.europa.eu/themes/custom/euaa/images/book-read.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue illustrated open book with lines on pages, set against a transparent grid background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, pattern, transparent, solid, monotone, two tone, bright colors, still-life, product, abstract, illustration, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://euaa.europa.eu/sites/default/files/styles/full_width_column/public/inline-images/P1277446.jpg?itok=6ocJ6NO2" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional workshop in progress with participants seated at tables, a presenter speaking, and a whiteboard and projector screen visible.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, solid, light, blurred, bright colors, analogous colors, two tone, candid, group, interior, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://euaa.europa.eu/sites/default/files/styles/full_width_column/public/inline-images/20170727-IMG_4883IntProtectTr.jpg?itok=MTVlCWR9" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women engaged in a workshop or meeting, seated at tables in a bright, modern classroom setting.
+- Keywords: bright, natural, light on subject, high angle photo, rule of third, audience perspective, solid, light, textured, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://euaa.europa.eu/sites/default/files/styles/260x260/public/2023-06/cortis_0.png?itok=o-2-Qq3v" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a smiling woman with long brown hair, wearing a dark purple top against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, transparent, monotone, analogous colors, bright colors, portrait, staged, beauty, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 5
+
+<img src="https://euaa.europa.eu/sites/default/files/styles/full_width_column/public/2021-11/elearning.png?itok=u1tO3peP" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person works at a desk with a computer displaying a website, surrounded by office tools and colorful graphic elements.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, high angle photo, solid, blurred, bright colors, two tone, complementary colors, staged, interior, product, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://euaa.europa.eu/sites/default/files/styles/full_width_column/public/2025-07/36135-2025_fro_annual_report_en.png?itok=U4iksUs0" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cover of the EUAA Fundamental Rights Officer Annual Report 2025 with illustrated diverse faces and text on a light gradient background.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, solid, gradient, light, two tone, analogous colors, bright colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://euaa.europa.eu/sites/default/files/styles/width_600px/public/newsandevents/GettyImages-982742164.jpg?itok=FXb3AlyX" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a wooden pier extending into dark green water, with sunlight reflecting on the surface.
+- Keywords: natural, moderate, light on subject, bird eye view, vertical composition, centered composition, textured, dark, gradient, aquatic colors, monotone, analogous colors, landscape, architectural, abstract, photorealism, incomplete art, wave pattern, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space, symmetric
+
+#### Image 8
+
+<img src="https://euaa.europa.eu/sites/default/files/styles/full_width_column/public/2021-11/training_bl.jpg?itok=PCt1GcJo" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five women collaborate around a laptop at a table, engaged in discussion, with natural light and casual office setting.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, solid, bright colors, analogous colors, pastel colors, group, candid, amateur, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, shallow depth of field, high saturation, asymmetry
+
+#### Image 9
+
+<img src="https://euaa.europa.eu/sites/default/files/styles/260x260/public/2024-05/Mikael%20_Ribbenvik_Cassar_0.jpg?itok=yDECK1Ll" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man in a suit with a neutral expression against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, neutral density filter, high contrast
+
+#### Image 10
+
+<img src="https://euaa.europa.eu/sites/default/files/styles/full_width_column/public/2021-12/training_class.jpg?itok=EWrWcZ0A" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women seated at a table during a meeting, engaged in discussion with notebooks and water bottles in front of them.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, solid, blurred, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

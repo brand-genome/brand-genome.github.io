@@ -730,3 +730,88 @@ visual_term_image_urls: {}
 - Out of home advertising is our ultimate upper-funnel opportunity. So make sure to focus on high level branding and feature vibrant, impactful imagery.
 - Frequently, we'll use the Come Seek lockup in place of a headline.
 - The corporate logo should measure no less than one third the scale of the Come Seek lockup in horizontal layouts and one half the scale of the lockup in vertical layouts.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/content/dam/royal/data/activity/arcade/boardwalk-arcade-game-skee-ball-activity.jpg?$295x295$" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of vintage arcade skee-ball machines with illuminated score displays and numbered scoring zones.
+- Keywords: dark, colored, light on subject, low angle photo, centered composition, vertical composition, textured, blurred, monotone, still-life, product, interior, vintage, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, low saturation
+
+#### Image 2
+
+<img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/content/dam/royal/onboard/food-and-beverage/port-side-bbq/oasis-of-the-seas-portside-bbq-chicken-sandwich-fries.jpg?$277x208$" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand pours sauce onto a burger with fries and coleslaw on a tray, set on a wooden table with condiments in the background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, wood, textured, blurred, bright colors, analogous colors, autumnal colors, still-life, product, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/royal/content/destinations/caribbean/image/caribbean-st-lucia-mountains.jpg?$1440x600$" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of lush green mountains rising from a calm blue sea, framed by vibrant foliage and pink flowers under a partly cloudy sky.
+- Keywords: bright, natural, light on subject, panorama view, framed image, rule of third, textured, blurred, background as frame, bright colors, aquatic colors, complementary colors, landscape, sky, botanical, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast
+
+#### Image 4
+
+<img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/royal/data/ports/roatan-honduras/honduras-roatan-suspended-bridge-mother-daughter-jungle-shore-excursion.jpg?$1440x600$" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and child walk hand-in-hand across a wooden suspension bridge surrounded by lush tropical greenery.
+- Keywords: natural, bright, light on subject, centered composition, framed image, audience perspective, textured, blurred, background as frame, bright colors, analogous colors, candid, portrait, landscape, photorealism, staged, amateur, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/content/dam/royal/data/dining/park-cafe/Park-Cafe-Dining-Kummelweck-sandwich-food.JPG?$277x208$" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gourmet roast beef sandwich with fries, pickles, and condiments, artfully arranged on a white platter with soft lighting.
+- Keywords: soft, natural, light on subject, high angle photo, centered composition, rule of third, blurred, solid, light, bright colors, analogous colors, complementary colors, still-life, product, staged, photorealism, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/royal/data/activity/rock-climbing-wall/odyssey-of-the-seas-rock-climbing-wall-girl-activity.jpg?$1440x600$" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people climbing an indoor rock wall overlooking a vibrant tropical resort with turquoise waters and colorful attractions.
+- Keywords: bright, natural, light on subject, panorama view, high angle photo, rule of third, blurred, textured, bright colors, aquatic colors, complementary colors, action, landscape, staged, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/content/dam/royal/ports-and-destinations/ports/ensenada-mexico/overview/ensenada-mexico-la-bufadora-ensenada-baja-california.jpg?$1920x800$" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic coastal landscape with rocky shores, turquoise waters, and a hillside village under bright natural light.
+- Keywords: natural, bright, light on subject, panorama view, high angle photo, bird eye view, textured, gradient, solid, aquatic colors, bright colors, analogous colors, landscape, amateur, architectural, photorealism, wave pattern, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/royal/countries/BRA/classe_oasis.jpg?$1440x360$" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three large cruise ships sailing on calm blue waters with a distant city skyline under a clear sky.
+- Keywords: bright, natural, light on subject, panorama view, high angle photo, altered perspective, solid, blurred, bright colors, aquatic colors, complementary colors, landscape, architectural, staged, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.royalcaribbean.com/content/dam/royal/resources/editorial-writers/writer-royal-caribbean-hayley-simpson.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses in a floral dress stands with arms crossed, leaning against a wall near a window.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, blurred, autumnal colors, two tone, analogous colors, portrait, staged, fashion, photorealism, graphic design, vintage, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/royal/data/ports/cape-liberty-new-jersey/new-york-city-skyline.jpg?$469x292$" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of New York City skyline at sunset, showcasing skyscrapers and urban density under warm golden light.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, blurred, textured, sunset colors, bright colors, analogous colors, architectural, landscape, sky, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+

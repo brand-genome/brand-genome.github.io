@@ -251,3 +251,88 @@ visual_term_image_urls: {}
 - The Grizzlies mascot will be applied to a variety of promotional items, especially apparel.
 - Reproductions may occur on a variety of surfaces, such as cotton, vinyl, leather, ceramic or canvas, and the usual printing methods are often not applicable. Alternative reproduction methods such as silkscreen, foil-stamping and embroidery require specifically formatted artwork.
 - Shown is one example of the mascot application. The full-color version is preferred. A two-and one-color version are also permitted. Color specifications are on page 16.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2026/01/St-Johns-articulation-agreement-banner-768x219.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals at a table signing documents in front of a red St. John's University backdrop.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, solid, pattern, bright colors, complementary colors, analogous colors, staged, group, portrait, text heavy, graphic design, typography, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2023/04/Untitled-design-6-800x600.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Side-by-side portraits of two men, one with afro hair and black shirt, the other in a cap and checkered shirt, both looking at the camera.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, wood, monotone, two tone, dark, portrait, selfie, candid, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2024/05/HectorHeadshot-200x300.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a brown hat and jacket stands outdoors, with a blurred urban background and natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, dark, monotone, analogous colors, autumnal colors, portrait, fashion, staged, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2025/06/2025-06-18-Commencement-Selects-008-1024x683.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black robe speaks at a podium outdoors, framed by blue panels with a blurred green background.
+- Keywords: natural, soft, light on subject, framed image, rule of third, vertical composition, blurred, solid, background as frame, two tone, analogous colors, bright colors, portrait, live stage, candid, photorealism, text heavy, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2025/06/Dr.-Johnson-Signature.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white cursive signature reading 'Larry Fith' on a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2025/06/DSC01988-1024x683.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four men in suits sit at a blue table during a panel discussion, with water bottles and papers, in front of a projected background.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, blurred, transparent, solid, bright colors, analogous colors, complementary colors, group, candid, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2025/05/C0474.00_00_46_07.Still001-2-800x548.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A corner view of the New York Public Library building with red banners, under bright natural light.
+- Keywords: natural, bright, light on subject, corner shot, low angle photo, centered composition, textured, solid, light, monotone, two tone, bright colors, architectural, street, historical, text heavy, photorealism, typography, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2023/07/Guttman-Stands-with-Immigrants-1024x768.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A banner with colorful butterfly cutouts and text stating 'Guttman Stands With Immigrants' displayed on a wall.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, bright colors, complementary colors, analogous colors, interior, still-life, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, symmetric, negative space
+
+#### Image 9
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2026/05/DC-banner-photo-768x219.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five people posing together on steps in front of a large classical building on an overcast day.
+- Keywords: natural, soft, light on subject, panorama view, centered composition, audience perspective, textured, solid, bright, monotone, pastel colors, analogous colors, group, portrait, amateur, photorealism, incomplete art, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://guttman.cuny.edu/wp-content/uploads/2024/10/Karla-Fuller.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with braided hair wearing a black and white patterned blouse, photographed in a softly lit indoor setting with a blurred background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, point of view shot, blurred, solid, light, two tone, monotone, bright colors, portrait, staged, beauty, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+

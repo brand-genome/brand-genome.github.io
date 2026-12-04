@@ -317,6 +317,91 @@ visual_term_image_urls: {}
 - Avoid using red and green combinations, as their pairing's assocation with Christmas can be distracting.
 - Use these color choices with restraint. Make sure there is enough contrast between the background and foreground, as well as between adjacent colors.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mbta.com/sites/default/files/styles/max_2600x2600/public/media/2018-12/Subway-Wordless-for-homepage-revised-2018-12-11.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and white abstract wave pattern with repeating curved lines on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, light, pattern, monotone, two tone, high contrast, abstract, graphic design, still-life, wave pattern, typography, fully focused subject, multiple focal points, isolated focal point, negative space
+
+#### Image 2
+
+<img src="https://cdn.mbta.com/images/stops/south_station.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass subway entrance in front of a historic stone building with a clock tower, under bright daylight.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, pattern, solid, monotone, two tone, analogous colors, architectural, street, historical, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 3
+
+<img src="https://www.mbta.com/sites/default/files/styles/max_2600x2600/public/media/2018-12/Guides-Bus-Singleword-revised-2018-12-11.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring bold white numbers on colorful diagonal blocks with the word 'Bus' in orange on a light background.
+- Keywords: bright, colored, light on subject, corner shot, altered perspective, centered composition, solid, gradient, light, bright colors, analogous colors, sunset colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cdn.mbta.com/images/stops/downtown_crossing.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street view of Downtown Crossing with American flags, a T sign, and city buildings in the background.
+- Keywords: natural, moderate, light on subject, low angle photo, rule of third, corner shot, textured, blurred, bright, bright colors, complementary colors, analogous colors, street, architectural, candid, photorealism, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.mbta.com/sites/default/files/styles/max_2600x2600/public/media/2018-11/Guides-General-HomepageWordless.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A layered green circular design with concentric rings, featuring a light green center and darker green outer bands on a neutral background.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, vertical composition, solid, gradient, background as frame, analogous colors, pastel colors, aquatic colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://cdn.mbta.com/images/stops/ruggles.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle architectural shot of a modern building with flags, trees, and a clear sky in the background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, solid, gradient, light, monotone, bright colors, analogous colors, architectural, landscape, street, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://cdn.mbta.com/images/stops/back_bay.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, symmetrical interior view of Back Bay Station with orange signage, turnstiles, and arched ceilings.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, audience perspective, textured, solid, bright colors, two tone, analogous colors, architectural, interior, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, vanishing point, high contrast
+
+#### Image 8
+
+<img src="https://cdn.mbta.com/images/stops/state_street.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit subway station platform with blue and white tiled walls, metallic columns, and signage for State and Congress Street.
+- Keywords: bright, light on subject, soft, centered composition, low angle photo, audience perspective, textured, pattern, solid, two tone, analogous colors, monotone, architectural, interior, street, text heavy, photorealism, typography, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://cdn.mbta.com/images/stops/government_center.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass building with a Government Center entrance, featuring reflective surfaces and urban architecture under bright natural light.
+- Keywords: natural, bright, soft, corner shot, rule of third, vertical composition, transparent, textured, solid, monotone, grayscale, two tone, architectural, street, interior, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, negative space, asymmetry, vanishing point
+
+#### Image 10
+
+<img src="https://cdn.mbta.com/images/stops/north_station.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A subway train arrives at a station platform with passengers waiting, illuminated by overhead lights and digital signage.
+- Keywords: bright, light on subject, moderate, audience perspective, centered composition, rule of third, textured, blurred, transparent, bright colors, analogous colors, two tone, street, architectural, candid, photorealism, text heavy, graphic design, motion blur, multiple focal points, partly focused subject, long exposure, motion capture, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

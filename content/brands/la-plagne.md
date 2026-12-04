@@ -313,3 +313,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://en.la-plagne.com/sites/default/files/styles/slide_1600x900/public/medias/images/Riders_day_by_Tess_Ledeux2023-OTGP%20%283%29.jpg.webp?itok=R3H58Yiq" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Skiers in colorful gear interact on a snowy slope with ski lifts in the background under bright sunlight.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, group, action, candid, photorealism, staged, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, asymmetry
+
+#### Image 2
+
+<img src="https://www.la-plagne.com/sites/default/files/styles/sit_teaser/public/sit/images/7090372/33338063.jpg.webp?itok=BpCX3rMD" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Snow-covered stone and wood building with balcony railing, showcasing alpine architectural style in a winter setting.
+- Keywords: natural, moderate, soft, corner shot, centered composition, vertical composition, textured, wood, solid, monotone, two tone, analogous colors, architectural, interior, landscape, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://en.la-plagne.com/sites/default/files/styles/sit_teaser/public/sit/images/7848126/41607048.jpg.webp?itok=vNCcLh0h" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands clinking glasses with drinks at a social gathering, with blurred background and warm lighting.
+- Keywords: soft, moderate, light on subject, point of view shot, low angle photo, centered composition, blurred, dark, textured, autumnal colors, analogous colors, warm tones, candid, still-life, group, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://en.la-plagne.com/sites/default/files/styles/sit_teaser/public/sit/images/92648/27588515.jpg.webp?itok=aez4qbG6" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An outdoor market in a mountain village with stalls, people browsing, and a stone bell tower under a bright sky.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, blurred, bright colors, analogous colors, street, candid, landscape, photorealism, vintage, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://en.la-plagne.com/sites/default/files/styles/slide_1920x1080/public/medias/images/DJI_0868.jpg.webp?itok=2-0tRG64" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a mountain village surrounded by lush green hills and snow-capped peaks under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, high angle photo, textured, gradient, bright colors, analogous colors, complementary colors, landscape, architectural, sky, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://en.la-plagne.com/sites/default/files/styles/sit_teaser/public/sit/images/6864048/33363534.jpg.webp?itok=WTPLznwY" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street view showing a disabled parking space, a shop named 'la planche', and a wooden planter with plants, under bright natural light.
+- Keywords: natural, bright, light on subject, high angle photo, corner shot, rule of third, textured, wood, solid, monotone, two tone, bright colors, street, architectural, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://en.la-plagne.com/sites/default/files/styles/slide_1600x900/public/medias/images/Plagne%20Centre.jpg.webp?itok=AsRregAe" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A starry night over a snow-covered mountain village with glowing lights and a purple-hued sky.
+- Keywords: natural, colored, soft, bird eye view, panorama view, high angle photo, gradient, textured, dark, galaxy colors, pastel colors, complementary colors, landscape, sky, architectural, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, high saturation
+
+#### Image 8
+
+<img src="https://en.la-plagne.com/sites/default/files/styles/sit_teaser/public/sit/images/7610441/36740551.jpg.webp?itok=lYyNoFSt" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snow-covered alpine chalet with wooden balconies under a bright blue sky, surrounded by evergreen trees and snowy slopes.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, textured, solid, bright colors, analogous colors, two tone, architectural, landscape, interior, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://en.la-plagne.com/sites/default/files/styles/sit_teaser/public/sit/images/151687/38265493.jpg.webp?itok=92kLzlMG" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hikers gather outside a wooden mountain hut under a clear blue sky with snow-capped peaks in the background.
+- Keywords: bright, natural, light on subject, rule of third, low angle photo, audience perspective, textured, wood, bright colors, analogous colors, complementary colors, landscape, candid, group, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 10
+
+<img src="https://en.la-plagne.com/sites/default/files/styles/sit_teaser/public/sit/images/6883542/32758142.jpg.webp?itok=psvBk9qL" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior of a historic stone church with wooden flooring, arched ceilings, and modern exhibits under natural lighting.
+- Keywords: natural, moderate, soft, centered composition, audience perspective, low angle photo, textured, wood, dark, monotone, grayscale, two tone, architectural, interior, historical, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, negative space
+

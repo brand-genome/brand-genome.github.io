@@ -81,6 +81,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d9hhrg4mnvzow.cloudfront.net/join.nyuad.nyu.edu/bab1d362-group-9_100000001s01e000000028.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple line-art illustration of a graduation cap on a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, bright colors, analogous colors, product, abstract, graphic design, illustration, typography, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, cut-out
+
+#### Image 2
+
+<img src="https://nyuad.nyu.edu/content/nyuad/en/home/apply/undergraduate/apply/key-dates-and-deadlines/jcr:content/mainparsys/columncontol/columnpar3_2/phototext/image.adaptive.m1599684505246/394.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people walk past large white '#myNYUAD' letters in a palm-lined plaza with modern buildings in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, blurred, monotone, bright colors, two tone, street, architectural, candid, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://nyuad.nyu.edu/content/nyuad/en/home/about/strategic-philanthropy-initiative/jcr:content/mainparsys/columncontol_630769094/columnpar3_1/phototext/image.adaptive.m1756481236005/394.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of diverse human and environmental images overlaid with purple geometric shapes and text about strategic philanthropy in MENA.
+- Keywords: natural, soft, light on subject, corner shot, centered composition, altered perspective, gradient, solid, textured, monotone, two tone, complementary colors, candid, portrait, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://nyuad.nyu.edu/content/nyuad/en/home/academics/graduate-and-phd/msc-interdisciplinary-data-science-and-artificial-intelligence/jcr:content/pagebottom/columncontol_1242597536/columnpar3_4/people_copy/image.adaptive.m1516614241643/394.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a gray blazer over a black shirt, smiling against a light patterned background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, pattern, textured, light, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, textured background, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://nyuad.nyu.edu/content/nyuad/en/home/research/jcr:content/mainparsys/container_1589563201/parsyscontainer/columncontol/columnpar6_1/image_copy/image.adaptive.m1728910222199/708.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in formal attire hold certificates at a branded event backdrop with floral arrangement and flags.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, bright colors, two tone, analogous colors, staged, portrait, group, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://nyuad.nyu.edu/content/nyuad/en/home/academics/executive-education/events/jcr:content/mainparsys/columncontol/columnpar5_1/phototext/image.adaptive.m1541780410647/603.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern architectural courtyard with people walking, featuring a wooden pergola and large glass windows under clear skies.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, solid, textured, monotone, analogous colors, bright colors, architectural, candid, street, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
+#### Image 7
+
+<img src="https://nyuad.nyu.edu/content/nyuad/en/home/academics/graduate-and-phd/phd-programs/global-phd-student-fellowship-in-chemical-engineering/jcr:content/mainparsys/columncontol_1028241/columnpar3_2/phototext/image.adaptive.m1672918657238/394.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, abstract illustration of a hexagonal molecular structure in soft blue tones with a blurred background.
+- Keywords: soft, light on subject, colored, centered composition, high angle photo, vertical composition, gradient, blurred, light, monotone, pastel colors, aquatic colors, abstract, still-life, product, illustration, graphic design, incomplete art, shallow depth of field, partly focused subject, isolated focal point, symmetric, negative space, high saturation
+
+#### Image 8
+
+<img src="https://nyuad.nyu.edu/content/publicprograms/en/home/jcr:content/mainparsys/eventhighlights/phototext/phototextgeneric/image.adaptive.m1573130179317/394.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern architectural installation with alternating black and white vertical panels in an outdoor plaza with palm trees and building lights in the background.
+- Keywords: moderate, light on subject, soft, centered composition, rule of third, altered perspective, textured, pattern, bright, monotone, two tone, grayscale, architectural, abstract, interior, graphic design, wave pattern, asymmetry, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space
+
+#### Image 9
+
+<img src="https://nyuad.nyu.edu/content/nyuad/en/home/academics/undergraduate/visiting-students/jcr:content/mainparsys/columncontol_215777757/columnpar3_1/phototext_1337211367/image.adaptive.m1761769689721/394.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six women posing with a camel in a desert at sunset, under warm natural light.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, gradient, textured, light, sunset colors, pastel colors, analogous colors, group, candid, landscape, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://nyuad.nyu.edu/content/nyuad/ar/home/research/center-for-genomics-and-systems-biology/jcr:content/mainparsys/image_copy/image.adaptive.m1752867047028/1021.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together outdoors in front of a large hashtag sign, with a modern building and informational banner in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, pattern, solid, bright colors, analogous colors, complementary colors, group, staged, portrait, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

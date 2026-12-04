@@ -168,3 +168,88 @@ visual_term_image_urls: {}
 - Do not use multiple Hello Kitty's poses on one design except on patterns or graphics provided by Sanrio.
 - Always keep the character's size in proportion.
 - Do not mix art from different style guides.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sanrio.com/cdn/shop/files/imgi_11_zz-2510279561_US_--2_small.jpg?v=1761340918" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful plush toy with bunny ears, a pink bow, and a flower, set against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright colors, pastel colors, complementary colors, product, still-life, staged, cartoon, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.sanrio.com/cdn/shop/files/HKT1238_Hello-Kitty-4-Plush-Keychains_OPF_150x.jpg?v=1773685802" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Hello Kitty plush keychain dressed in a graduation gown and cap, with a red bow and tassel, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, two tone, complementary colors, product, still-life, staged, cartoon, graphic design, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.sanrio.co.jp/staffrecruit/images/img-index-faq.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a pink uniform poses thoughtfully in a store with plush toys, surrounded by speech bubbles and a cat-shaped frame.
+- Keywords: bright, soft, light on subject, centered composition, framed image, audience perspective, blurred, background as frame, bright colors, pastel colors, complementary colors, portrait, staged, product, graphic design, text heavy, illustration, shallow depth of field, fully focused subject, isolated focal point, cut-out, high saturation, asymmetry
+
+#### Image 4
+
+<img src="https://corporate.sanrio.co.jp/assets/home_business.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of Sanrio characters in various settings including Puroland, plush displays, and an animated concert scene.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, rule of third, solid, textured, bright colors, pastel colors, complementary colors, staged, product, group, cartoon, illustration, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.sanrio.com/cdn/shop/files/HKBlueBaseball-02_small.jpg?v=1773159236" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue pinstripe baseball jersey featuring Hello Kitty holding a bat, with 'HELLO KITTY JAPAN.LA' text on the back.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, bright colors, product, staged, fashion, graphic design, cartoon, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.sanrio.com/cdn/shop/files/CNBB-02_small.jpg?v=1773792266" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white pinstripe baseball jersey with a Cinnamoroll character and text, displayed flat against a clean background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, pastel colors, bright colors, product, still-life, staged, graphic design, cartoon, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.sanrio.com/cdn/shop/files/imgi_20_Q4Omnichannelshoot4235_small.jpg?v=1764634740" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a black vest with a Hello Kitty design on the back, wearing pink sleeves, against a dark purple background.
+- Keywords: studio, soft, light on subject, vertical composition, centered composition, rule of third, solid, dark, gradient, pastel colors, two tone, complementary colors, fashion, portrait, staged, cartoon, graphic design, illustration, fully focused subject, mid shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.sanrio.co.jp/wp-content/uploads/2022/06/sub-badtzmaru-pandapa-1.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon blue bird wearing a top hat with '777' and a suit, standing with arms crossed against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, two tone, complementary colors, illustration, cartoon, staged, graphic design, fully focused subject, isolated focal point, close up shot, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://shop.fromjp.sanrio.co.jp/cdn/shop/files/characterimage_runabouts.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cheerful cartoon dump truck with a smiling face, set against a solid light blue circular background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, light, bright colors, pastel colors, complementary colors, product, still-life, illustration, cartoon, graphic design, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, cut-out
+
+#### Image 10
+
+<img src="https://shop.baby.sanrio.co.jp/cdn/shop/files/slide_04_pc_202511.png?ver=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling baby in a light blue hooded robe with bunny ears stands near a white door, holding onto it, in a bright, softly lit room.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, light, pastel colors, monotone, bright colors, portrait, candid, interior, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+

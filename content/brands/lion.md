@@ -368,3 +368,88 @@ visual_term_image_urls: {}
 - If you are intending to set up an online environment using the Lion brand – including both internal sites such as intranets and external sites or tools – please ask External Affairs for a copy of the Online Brand Guidelines.
 - These Guidelines translate the standard Brand Guidelines into a web environment, and ensure our visual identity is represented consistently online, in a format best suited to the web environment.
 - For assistance, please contact External Affairs.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/cyc3_cd67ce00-2a9a-43f9-86be-770d81f376ec_800x.jpg?v=1649395288" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a textured, neutral-toned knitted fabric with a consistent, repeating stitch pattern.
+- Keywords: moderate, soft, light on subject, centered composition, panorama view, vertical composition, textured, pattern, solid, monotone, grayscale, analogous colors, still-life, product, abstract, photorealism, fully focused subject, close up shot, macro shot, low saturation, low contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/cyc3_8e0941c4-6dae-447b-a880-0fba26f198c5_x600.jpg?v=1775483551" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a knitted fabric with pastel gradient colors, showcasing a textured, wave-like pattern.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, panorama view, gradient, textured, solid, pastel colors, analogous colors, two tone, still-life, product, abstract, wave pattern, incomplete art, fully focused subject, close up shot, macro shot, low contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/needles-1_02d51347-319f-46ce-953f-52a1d21baacf_x600.jpg?v=1637706122" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of knitting needles and yarn skeins on a textured white surface, arranged in a minimalist still-life composition.
+- Keywords: soft, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, light, monotone, pastel colors, analogous colors, still-life, product, staged, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, low contrast
+
+#### Image 4
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/cyc3_8ffc681b-0a9a-4aa6-ad12-37a5c0f4b899_x600.jpg?v=1649396753" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a knitted fabric with pastel gradient colors, showcasing textured stitches in soft lighting.
+- Keywords: soft, natural, light on subject, centered composition, panorama view, vertical composition, textured, gradient, solid, pastel colors, analogous colors, two tone, still-life, product, abstract, wave pattern, incomplete art, fully focused subject, close up shot, macro shot, low contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/White1-3RT_74f2714f-2b55-4317-a51d-7931285a47af_x600.jpg?v=1649395399" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a textured, beige, shaggy carpet surface with uniform, soft lighting and no visible text or objects.
+- Keywords: soft, natural, moderate, bird eye view, centered composition, panorama view, textured, solid, pattern, monotone, analogous colors, pastel colors, product, still-life, abstract, photorealism, fully focused subject, close up shot, macro shot, high contrast, symmetric, low saturation
+
+#### Image 6
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/knits-n-knots-header_x600.jpg?v=1588003146" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with blonde hair wearing a wide-brimmed hat and knitted cardigan, sitting against a white brick wall.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, solid, light, monotone, pastel colors, analogous colors, portrait, fashion, candid, photorealism, vintage, incomplete art, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/Beauty_-_41_x600.jpg?v=1649395388" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of soft, pastel-colored yarn balls arranged together, showcasing texture and gentle hues.
+- Keywords: soft, natural, light on subject, close up shot, centered composition, high angle photo, textured, blurred, dark, pastel colors, analogous colors, monotone, still-life, product, staged, photorealism, incomplete art, fully focused subject, shallow depth of field, asymmetry, low contrast
+
+#### Image 8
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/Collection_Classic-min-4-8-22_x600.jpg?v=1657809081" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of soft, pastel-colored yarn balls arranged together, showcasing textures and gentle hues.
+- Keywords: soft, natural, light on subject, close up shot, centered composition, high angle photo, textured, blurred, dark, pastel colors, analogous colors, monotone, still-life, product, staged, photorealism, incomplete art, fully focused subject, shallow depth of field, asymmetry, low contrast
+
+#### Image 9
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/b70653c_20_x600.jpg?v=1588002157" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a gray crocheted sweater poses confidently against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, monotone, two tone, pastel colors, portrait, fashion, staged, photorealism, graphic design, illustration, fully focused subject, mid shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.lionbrand.com/cdn/shop/collections/b70652a_11_x600.jpg?v=1588016093" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman models a crocheted pink top against a gray wood-paneled wall with pampas grass to the side.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, textured, wood, solid, pastel colors, two tone, analogous colors, fashion, portrait, staged, photorealism, illustration, graphic design, fully focused subject, mid shot, isolated focal point, asymmetry, negative space, high contrast
+

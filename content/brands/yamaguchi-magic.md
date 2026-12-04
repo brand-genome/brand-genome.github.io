@@ -255,3 +255,88 @@ visual_term_image_urls: {}
 ##### Direct Mailer
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.visit-jy.com/travel_assets/images/find/akiyoshi/img_akiyoshidai_autumn.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene autumn landscape with golden grasses, scattered rocks, and rolling hills under a soft, cloudy sky.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, centered composition, textured, gradient, bright, autumnal colors, analogous colors, bright colors, landscape, botanical, still-life, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://yamaguchi-tourism.jp/lsc/upfile/article/0000/0181/181_1_m.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene Japanese garden with a traditional pagoda, autumn foliage, and a calm pond reflecting vibrant red and green trees under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, blurred, bright colors, autumnal colors, complementary colors, landscape, architectural, botanical, photorealism, historical, staged, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://yamaguchi-magic.jp/wp/images/top/bnr_rakuten_258_64.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic advertisement for Rakuten Travel promoting summer trips with bold Japanese text and vibrant design elements.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://yamaguchi-tourism.jp/lsc/upfile/pamphlet/0000/0011/11_1_m.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large metallic egg sculpture with green moss on grass, set against a white brick wall under a clear blue sky, with Japanese text overlay.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, textured, solid, bright colors, analogous colors, pastel colors, landscape, architectural, still-life, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://yamaguchi-tourism.jp/lsc/upfile/articleDetail/0000/0143/143_1_m.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a glossy, orange-colored food item, possibly a jam or paste, served in a white bowl.
+- Keywords: soft, light on subject, moderate, centered composition, high angle photo, vertical composition, solid, light, textured, autumnal colors, bright colors, analogous colors, still-life, product, staged, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://yamaguchi-tourism.jp/lsc/upfile/articleDetail/0000/0362/362_4_m.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle landscape view of a coastal town with green hills, blue sea, and fluffy white clouds under a clear sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, sky, botanical, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://yamaguchi-tourism.jp/lsc/upfile/info/0000/0327/327_d003_l.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful buttons and cards with 'Yamaguchi Omotenashi rew' text and cute mascot, arranged on a dark textured surface.
+- Keywords: moderate, soft, light on subject, bird eye view, high angle photo, centered composition, solid, dark, textured, bright colors, analogous colors, pastel colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://yamaguchi-tourism.jp/lsc/upfile/spot/0001/9353/19353_1_m.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene balcony view with a tea set on a table, overlooking lush greenery and distant hills under a bright blue sky.
+- Keywords: natural, bright, light on subject, centered composition, framed image, audience perspective, background as frame, wood, transparent, bright colors, analogous colors, complementary colors, interior, landscape, still-life, photorealism, vintage, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.visit-jy.com/travel_assets/images/plan/en/waterways/img_map.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map illustrating ferry routes and travel times between ports in Japan, with labeled connections and durations.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, gradient, light, pastel colors, aquatic colors, bright colors, illustration, graphic design, abstract, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 10
+
+<img src="https://yamaguchi-tourism.jp/lsc/upfile/articleDetail/0000/0978/978_5_m.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nighttime festival parade with large illuminated fish lanterns carried by participants, surrounded by spectators against a mountain backdrop.
+- Keywords: dark, natural, light on subject, audience perspective, centered composition, rule of third, textured, blurred, bright colors, complementary colors, analogous colors, street, candid, group, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, motion capture
+

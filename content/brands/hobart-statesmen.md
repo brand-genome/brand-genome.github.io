@@ -217,6 +217,91 @@ visual_term_image_urls: {}
 - JERSEY: The preferred placement of the Hobart Wordmark is 11" wide on the front of the jersey centered between the sleeve seams. The preferred placement for the Primary Icon is 2.5" high centered on the left sleeve. Pants/Socks: The preferred placement of the Hobart Monogram is 2.5" high on the bottom of the right leg. HELMET: The preferred placement of the Hobart Monogram is 2.5" high on both sides of the Helmet.
 - SHIRT: The preferred placement of the Hobart Wordmark is 11" wide on the front of the shirt centered between the sleeve seams. The preferred placement for the Primary Icon is 2.5" high centered on the back beneath the collar. SHORTS: The preferred placement of the Hobart Monogram is 2" high, on the bottom corner of the left leg.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hws.edu/_resources/images/academics/040618_28.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman presents a gardening lecture with a projector screen displaying colorful flowers, viewed from the audience's perspective.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, point of view shot, solid, light, blurred, bright colors, analogous colors, complementary colors, candid, interior, amateur, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.hws.edu/images/admissions/bekauri-giorgi.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with a beard wearing a blue striped shirt, photographed indoors with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, monotone, analogous colors, bright colors, portrait, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.hws.edu/images/studentlife/activities/h-folk-fest-mobile.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two musicians perform on stage in a park, surrounded by a large audience under bright daylight.
+- Keywords: natural, bright, light on subject, audience perspective, high angle photo, rule of third, textured, blurred, bright colors, analogous colors, complementary colors, live stage, candid, group, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, asymmetry
+
+#### Image 4
+
+<img src="https://www.hws.edu/_resources/images/community/2022/STEM-House-Zoom-Lesson-AFarid-0023.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four masked individuals stand around a table with cups and bottles, one demonstrating an experiment with a camera on a tripod.
+- Keywords: moderate, natural, light on subject, audience perspective, centered composition, rule of third, solid, textured, dark, analogous colors, monotone, pastel colors, candid, group, amateur, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.hws.edu/images/offices/h-personal-empowerment.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students gather on a sunny campus lawn for an outdoor discussion, surrounded by green trees and vibrant pink flowers.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, framed image, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, landscape, photorealism, live stage, amateur, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.hws.edu/images/alum/carroll-natalee.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with shoulder-length brown hair smiles softly in a natural outdoor setting with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, monotone, analogous colors, low saturation, portrait, candid, staged, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, negative space, asymmetry, low contrast
+
+#### Image 7
+
+<img src="https://www.hws.edu/images/news/2023/Morgan%20Aidan.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit smiles at the camera inside an arena with Capitals banners and a scoreboard in the background.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, blurred, textured, dark, bright colors, complementary colors, analogous colors, portrait, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.hws.edu/academics/art-history/art-history-photos/art-history-courses1-sized-1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students gathers around a sculptor in a workshop, observing a detailed statue on a stand.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, wood, blurred, analogous colors, bright colors, monotone, group, candid, interior, photorealism, incomplete art, staged, multiple focal points, partly focused subject, wide angle shot, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://www.hws.edu/images/academics/comp/computer-science-header-mobile.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professor teaches a class in a bright classroom, with students in the foreground and a chalkboard and projector screen in the background.
+- Keywords: bright, light on subject, soft, audience perspective, point of view shot, rule of third, solid, light, blurred, bright colors, analogous colors, pastel colors, candid, live stage, amateur, text heavy, photorealism, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.hws.edu/_resources/images/news/Untitled.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue book titled 'Dream School' by Jeffrey Selingo is displayed against a bright yellow background with release date and website text.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, colored, two tone, bright colors, complementary colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

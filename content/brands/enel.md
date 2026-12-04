@@ -199,6 +199,91 @@ visual_term_image_urls: {}
 - Minimum logo size = 20 mm = 55 pixels
 - Exclusion zone = two cursors ≥ 20 mm Standard-version logo Minimum size
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://corporate.enel.it/content/dam/enel-corporate/video/thumb_video_recap_volontariato_2024.jpg.resize.588.330.center.center.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue gradient background with white text reading '365 GIORNI DI VOLONTARIATO ENEL' and subtle sparkling effects.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, gradient, solid, monotone, aquatic colors, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, high saturation, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.enelamericas.com/content/enel-americas/en/megamenu/investors/archive/2020/07/sustainability-report-2019/_jcr_content/carousel/items/image.img.png/1596215051227.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of six green-tinted images showing cityscape, child, office, dam, tech products, and control room.
+- Keywords: colored, natural, moderate, bird eye view, high angle photo, centered composition, textured, blurred, solid, monotone, grayscale, aquatic colors, architectural, landscape, product, photorealism, graphic design, staged, fully focused subject, multiple focal points, wide angle shot, low saturation, asymmetry
+
+#### Image 3
+
+<img src="https://www.enelnorthamerica.com/content/dam/enel-na/newsroom/Enel_WHM%20Web%20Story_Card_v2_INK.png.resize.348.300.center.center.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with pastel gradient background, silhouetted female profiles, and centered text 'Champion Women in Energy'.
+- Keywords: soft, bright, colored, centered composition, vertical composition, altered perspective, gradient, textured, light, pastel colors, two tone, analogous colors, abstract, graphic design, typography, wave pattern, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.enelgreenpower.com/content/dam/enel-egp/immagini/articoli/news/documentario-bbc/documentario-bbc-5_2400x1160.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow helmet and safety gear works on a wind turbine high above a hilly landscape.
+- Keywords: natural, bright, light on subject, point of view shot, high angle photo, rule of third, blurred, textured, gradient, bright colors, two tone, analogous colors, action, candid, portrait, photorealism, incomplete art, silhouette, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.enel.com/content/dam/enel-com/immagini/media-gallery/media-gallery-article_1584x960/brasile/centro-controllo-sistema-elettrico-san-paolo_1584x960.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A control room with operators monitoring a large digital display showing complex system schematics and data.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, panorama view, dark, textured, pattern, monotone, grayscale, two tone, interior, architectural, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.enel.it/content/dam/asset/immagini/offerte-gas/enel-fix-web-gas/eis/maggio/d-1584x772-product-page-image-commodity-fix-web-gas.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration showing a person using a laptop on blue bars with a -30% gas price sign, next to a pot on white bars against a pink and white background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, two tone, bright colors, complementary colors, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.enel.com/content/dam/enel-com/immagini/team-module_564x400/management-team_564x400/francesco-puntillo_team_564x400.jpg.resize.282.200.center.center.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit and tie, centered against a plain light background with studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, high contrast, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric
+
+#### Image 8
+
+<img src="https://corporate.enel.it/content/dam/enel-corporate/transizione-energetica/energie-rinnovabili/rinnovabili_3_.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a large industrial complex with modern buildings, surrounded by open land and other facilities.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, panorama view, textured, solid, dark, monotone, two tone, analogous colors, architectural, landscape, interior, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 9
+
+<img src="https://www.enel.it/content/dam/asset/immagini/blog/guide/pagamenti-digitali/d-1176x420-banner-compact-pagamenti-digitali-supporto.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a black credit card while typing on a laptop, showcasing online shopping or payment.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, centered composition, blurred, solid, light, pastel colors, analogous colors, two tone, staged, product, still-life, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://corporate.enel.it/content/dam/enel-corporate/media/news/stop-for-safety-2026/stop-for-safety-article-media.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white hand outline with 'STOP FOR SAFETY' text on a solid orange background, emphasizing safety awareness.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, two tone, bright colors, monotone, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

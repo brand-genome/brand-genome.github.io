@@ -352,3 +352,88 @@ visual_term_image_urls: {}
 - Our corporate headquarters' address, written in the USPS preferred format, is embedded in the footer. Please standardize as shown below. 60 E Rio Salado Pkwy STE 1000 Tempe, AZ 85281 • Always use STE for Suite number • Always abbreviate Pkwy for Parkway • Always use E for East with no period
 - Where appropriate for regions, Legal Entity name changes are in progress and will be incorporated into guidance and assets as soon as available.
 - Use CBU Central to download the Letterhead Template.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://newsroom.gendigital.com/image/GenImage1.5426.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses works on a laptop in a modern office, with a blurred background and soft lighting.
+- Keywords: soft, light on subject, natural, rule of third, point of view shot, audience perspective, blurred, dark, textured, monotone, analogous colors, portrait, candid, interior, photorealism, staged, illustration, shallow depth of field, bokeh effect, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.gendigital.com/blog/sites/default/files/styles/blogs_hero_wide/public/2026-03/NortonRevamp-Blog-image-1200x628.jpg.webp?h=2240b8e9&amp;itok=UotOwzmT" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a mustard shirt smiles while using a laptop, with social media engagement metrics overlaid on a bright, blurred background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, bright, transparent, bright colors, analogous colors, autumnal colors, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.gendigital.com/media/crnhjxll/gen_photobybrucedamonte_21.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern office interior with illuminated 'POWERING DIGITAL FREEDOM' sign, wooden accents, and people walking in hallway.
+- Keywords: colored, bright, light on subject, centered composition, rule of third, audience perspective, textured, wood, dark, bright colors, complementary colors, aquatic colors, architectural, interior, candid, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://newsroom.gendigital.com/image/You+Earned+5+crop.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair looks at her phone in a warmly lit cafe, with a cashback notification overlay.
+- Keywords: soft, light on subject, natural, centered composition, point of view shot, vertical composition, blurred, textured, wood, bright colors, analogous colors, warm tones, portrait, candid, staged, graphic design, text heavy, photorealism, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.gendigital.com/media/s5ecrhzj/nora-m-denzel-bod-headshot.png?width=600&amp;height=800&amp;v=1dc10a16bcdc9e0" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with shoulder-length brown hair, wearing a dark blue top and a delicate necklace, against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, blurred, dark, monotone, analogous colors, portrait, staged, professional, photorealism, illustration, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.gendigital.com/blog/sites/default/files/styles/blogs_hero_wide/public/2026-04/Picture1.jpg.webp?h=b654553a&amp;itok=MxaROmI_" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A transparent cube with electric energy inside, illuminated by blue and red light, set on a dark reflective surface.
+- Keywords: dark, colored, light on subject, centered composition, framed image, audience perspective, blurred, solid, monotone, two tone, complementary colors, product, still-life, abstract, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.gendigital.com/blog/sites/default/files/styles/blogs_hero_teaser_medium/public/2024-10/GettyImages-1256311279.jpg.webp?h=f2fcf546&amp;itok=HntTJlya" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman works on her laptop at home with her dog on the couch, surrounded by natural light and cozy decor.
+- Keywords: natural, soft, light on subject, rule of third, framed image, point of view shot, blurred, textured, light, pastel colors, analogous colors, bright colors, interior, candid, portrait, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.gendigital.com/media/mg0iwuzn/image.png?quality=85&amp;format=webp&amp;width=840&amp;height=1120&amp;v=1d9d402005788a0" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men collaborating at computers in a bright, modern office with large windows and indoor plants.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, vertical composition, blurred, wood, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, staged, graphic design, shallow depth of field, partly focused subject, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.gendigital.com/media/3fspxoib/group-26314-2.jpg?width=1920&amp;quality=85&amp;format=webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair and glasses smiles while using her phone on a mustard yellow couch in a bright, modern living room.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright, bright colors, analogous colors, pastel colors, portrait, interior, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.gendigital.com/media/4rxpvhim/katrina-lane-headshot.png?width=600&amp;height=800&amp;v=1dcb1b1b43fa570" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with dark curly hair, wearing a black top, smiling softly against a light, blurred background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, rule of third, solid, blurred, light, monotone, two tone, portrait, staged, beauty, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, negative space
+

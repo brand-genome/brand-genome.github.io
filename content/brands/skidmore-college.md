@@ -71,6 +71,91 @@ visual_term_image_urls: {}
 - [https://skidmoreathletics.com](https://skidmoreathletics.com)
 - [http://www.instagram.com/lifeatskidmore](http://www.instagram.com/lifeatskidmore)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.skidmore.edu/ctm/images/CTM-CTW-Class-M-980.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals engage in a discussion over a colorful board game in a bright, modern lab setting.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, solid, wood, light, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.skidmore.edu/admissions/student-stories/2024/moses-featured.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a navy t-shirt stands smiling in a modern, well-lit hallway with brick walls and large windows in the background.
+- Keywords: natural, bright, light on subject, centered composition, framed image, audience perspective, textured, blurred, monotone, analogous colors, bright colors, portrait, interior, architectural, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, vanishing point, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.skidmore.edu/news/2026/images/0430-ivy-asamoah-on-campus.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people pose together indoors, holding cans of Mott's, in front of informational posters and a green sign.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, textured, light, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.skidmore.edu/idealab/images/IdeaLab-2025-2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people collaborate on a tech project at a wooden table in a bright, modern workshop with laptops and electronics.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, interior, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.skidmore.edu/neuroscience/images/neuroscience-index-btcis.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A springtime view of the Billie Tisch Center for Integrated Sciences, framed by blooming white flowers and green grass.
+- Keywords: natural, soft, moderate, framed image, centered composition, audience perspective, textured, blurred, solid, analogous colors, monotone, two tone, architectural, botanical, landscape, photorealism, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://www.skidmore.edu/dof-vpaa/images/reflectionsheaderimage.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene autumn landscape with a reflective pond, vibrant trees, and a distant building under bright natural light.
+- Keywords: natural, bright, soft, panorama view, rule of third, centered composition, textured, blurred, autumnal colors, bright colors, analogous colors, landscape, botanical, architectural, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.skidmore.edu/about/images/About-Lucy-Scribner-desk-copy.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white portrait of a woman in formal attire writing at a desk in a well-lit, plant-filled room.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, textured, pattern, wood, grayscale, monotone, two tone, portrait, historical, interior, vintage, photorealism, illustration, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.skidmore.edu/news/2024/images/1204-dunn-nsf-grant-feature.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in an office holding smartphones, smiling at the camera, with bookshelves and framed certificates in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, textured, light, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 9
+
+<img src="https://www.skidmore.edu/news/2026/images/0430-ivy-asamoah-thumbnail.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a coral blazer holds two colorful beverage cans against a light blue gradient background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, bright colors, complementary colors, analogous colors, portrait, product, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.skidmore.edu/admissions/images/Adm-visit-card-skids-virtual.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horse mascot in a green jersey sits at a desk, typing on a computer in a well-lit office environment.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, wood, textured, bright colors, analogous colors, complementary colors, staged, portrait, interior, photorealism, cartoon, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

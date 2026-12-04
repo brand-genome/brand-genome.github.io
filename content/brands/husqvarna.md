@@ -304,3 +304,88 @@ visual_term_image_urls: {}
 
 - The first real customer contact takes place at the dealer. Therefore, it is absolutely essential to create a uniform worldwide appearance here as well.
 - Guidelines for shop design can be found in the Husqvarna Shop Manual.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/zero-turn-mowers/photos/action/h350-0718.webp?v=9204ce4de9cc1198&amp;format=WEBP_PORTRAIT_COVER_LG" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a safety vest operates an orange riding lawnmower in a grassy outdoor area with trees in the background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, low angle photo, blurred, textured, bright colors, complementary colors, analogous colors, candid, action, amateur, photorealism, incomplete art, text heavy, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/brushcutters/photos/action/h250-0625.webp?v=b80fd511e9cc1198&amp;format=WEBP_PORTRAIT_COVER_LG" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in orange gear trims overgrown greenery with a brush cutter, creating a spray of debris under natural light.
+- Keywords: natural, moderate, light on subject, low angle photo, vertical composition, rule of third, blurred, textured, dark, bright colors, analogous colors, complementary colors, action, candid, street, photorealism, staged, fully focused subject, shallow depth of field, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/walk-behind-mowers/photos/action/kj-258770.webp?v=ab0aa7988427f33c&amp;format=WEBP_LANDSCAPE_COVER_XXL" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman mows a lush green lawn with a Husqvarna electric mower in a modern outdoor patio setting.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, textured, blurred, wood, bright colors, analogous colors, product, staged, botanical, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/robotic-mowers/photos/action/j/jk/jk-809600.webp?v=f3933abccd55de91&amp;format=WEBP_PORTRAIT_COVER_XL" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A robotic lawn mower on a green lawn in front of a red brick building with people in the background.
+- Keywords: natural, soft, moderate, vertical composition, high angle photo, rule of third, textured, solid, bright, bright colors, analogous colors, two tone, landscape, architectural, botanical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/commercial-walks/photos/studio/gd-272712.webp?v=1cf9a85e9cc1198&amp;format=WEBP_PORTRAIT_COVER_LG" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An orange lawnmower on a lush green lawn with blue umbrellas and garden plants in the background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, product, landscape, botanical, photorealism, staged, illustration, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/robotic-mowers/photos/people-and-lifestyle/ch-635665.webp?v=f7900a1bcd55de91&amp;format=WEBP_PORTRAIT_COVER_XL" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and a girl in soccer gear pose with a robotic lawn mower on a sunny, green lawn surrounded by trees and a house.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, staged, product, group, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/blowers/photos/action/ct-978574.jpg?v=53143e6a2f8f9fdf&amp;format=JPG_LANDSCAPE_COVER_LG" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man using a leaf blower in a grassy yard with falling leaves, framed by trees and a white fence in the background.
+- Keywords: natural, bright, light on subject, rule of third, framed image, audience perspective, blurred, textured, dark, autumnal colors, bright colors, analogous colors, action, candid, landscape, photorealism, incomplete art, live stage, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/brushcutters/photos/action/un-548059.webp?v=2abd9dbd328983ba&amp;format=WEBP_PORTRAIT_COVER_SM" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in high-visibility gear trims grass with a battery-powered string trimmer outdoors near a tree and building.
+- Keywords: natural, bright, light on subject, vertical composition, rule of third, low angle photo, blurred, textured, background as frame, bright colors, complementary colors, analogous colors, action, candid, botanical, photorealism, incomplete art, illustration, shallow depth of field, bokeh effect, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/chainsaws/photos/action/h/hl/hl-376371.webp?v=77aa6f0a84203711&amp;format=WEBP_LANDSCAPE_COVER_XL" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A logger in orange safety gear cuts a tree with a chainsaw in a forest, wood chips flying.
+- Keywords: natural, moderate, light on subject, rule of third, low angle photo, centered composition, blurred, textured, dark, bright colors, complementary colors, analogous colors, action, candid, staged, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, motion capture, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www-static-nw.husqvarna.com/-/images/aprimo/husqvarna/grass-trimmers/photos/studio/kf-602175.webp?v=373ede8ee00e823d&amp;format=WEBP_LANDSCAPE_CONTAIN_MD" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange and silver string trimmer isolated on a white background, shown in a vertical studio product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, high contrast
+

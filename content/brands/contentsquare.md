@@ -563,6 +563,91 @@ visual_term_image_urls: {}
 - Reuse elements: Mix and match elements. Try playing lego with heads, legs, arms etc to make a totally different person or scene.
 - Play with details: adding or deleting anchor points can also help (ex: pants can become a skirt, a shirt can become a tshirt, a boy can become a girl, make people less or more tall, etc).
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/5l4auiJ8tgBKWFOqJUkYbz/0ef9ad53e90a51b995dff92b818875d2/AdobeStock_248831473.png?w=3840&amp;q=100&amp;fit=fill&amp;fm=avif" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a cafe holds a phone and coffee cup, with a pastry on the table, bathed in natural light from a large window.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, vintage, illustration, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/7siofsGLsRNS1v2uzHKemD/e98a2f9be45c8e456a8be0380934c8c0/AdobeStock_435575897.jpeg?w=3840&amp;q=100&amp;fit=fill&amp;fm=avif" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow hoodie sits on a gray sofa, using a red phone and holding a credit card, in a bright, modern living room.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, wood, bright colors, analogous colors, autumnal colors, candid, portrait, interior, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/6gbZBjXVFzEx2MoXUuGFgR/c5bd03de5d27f62ef4aab2b491955b3b/Photo_AP.jpg?w=3840&amp;q=100&amp;fit=fill&amp;fm=avif" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a man in a light shirt, arms crossed, standing against a diagonally patterned dark background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, high angle photo, pattern, textured, dark, grayscale, monotone, portrait, staged, professional, photorealism, illustration, fully focused subject, mid shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/5wpuCiQ2DbXESrpwLkPKM4/fb1467f08ead1312faca74f5585b9673/Frame_1948759855__1_.png?w=3840&amp;q=85&amp;fit=fill&amp;fm=avif" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a product analytics dashboard showing a live data feed with event logs, filters, and navigation menu.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, pastel colors, product, abstract, still-life, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/5us5fIhWAi6ZQU9CtV3QO4/4ff1740f559d0c2de86db2129ff37910/Frame_1948761467.jpg?w=1920&amp;q=85&amp;fit=fill&amp;fm=avif" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital heatmap overlay on a webpage showing three property images with price tags and click data, colored in pastel gradients.
+- Keywords: bright, natural, soft, centered composition, rule of third, vertical composition, blurred, gradient, textured, bright colors, complementary colors, pastel colors, landscape, interior, architectural, graphic design, typography, text heavy, fully focused subject, multiple focal points, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/1n427EZLueA6YFwgDM285R/bf312c4560d85d7560f8428090469e60/Visual_merchandising.png?w=1920&amp;q=85&amp;fit=fill&amp;fm=avif" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product performance dashboard featuring a woman in a pink sports bra with analytics data displayed on a light purple background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, pastel colors, two tone, monotone, product, fashion, portrait, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, mid shot, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/73y5FF5PP9iwbMQ7wqhYEN/e3fe23a8f8f83e3593e0cc9de2cdf00a/Loris_cover.jpg?w=3840&amp;q=100&amp;fit=fill&amp;fm=avif" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman wearing glasses and a headset works at a laptop in a bright, minimalist office setting.
+- Keywords: soft, light on subject, natural, centered composition, audience perspective, rule of third, solid, blurred, light, monotone, pastel colors, two tone, portrait, staged, interior, photorealism, incomplete art, illustration, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/2rkGm0XqF2971lPIa2dIXL/699b4b8ff946438773996ca09e304d34/AdobeStock_920265101.png?w=3840&amp;q=100&amp;fit=fill&amp;fm=avif" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a green-cased smartphone, smiling softly, with a blurred indoor background and natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, light, pastel colors, analogous colors, bright colors, candid, portrait, product, photorealism, incomplete art, staged, shallow depth of field, isolated focal point, bokeh effect, asymmetry, high saturation, negative space
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/6tq4o9cE7iyZbFKIoXwJgL/4b33df39858aebb1d8e62be0b41a748a/AB-Testing-Visual.png?w=1920&amp;q=85&amp;fit=fill&amp;fm=avif" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two website design options for payment solutions, one with a woman working outdoors, the other with a dashboard interface.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, bright, two tone, bright colors, analogous colors, portrait, product, candid, graphic design, text heavy, photorealism, shallow depth of field, partly focused subject, bokeh effect, negative space, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/gwbpo1m641r7/1imMBmw2Yqa8TorxuKJ2x4/3532d68c7ccc98530fd938f94053bddb/rMAxyRieLngRr7PbdTeb__1_.webp?w=3840&amp;q=85&amp;fit=fill&amp;fm=avif" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair and glasses works on a laptop in a red chair near a window, with a plant in the foreground.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, light, bright colors, analogous colors, autumnal colors, portrait, candid, interior, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high saturation, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

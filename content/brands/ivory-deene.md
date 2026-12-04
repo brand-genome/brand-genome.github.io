@@ -266,3 +266,88 @@ visual_term_image_urls: {}
 - When designing ads for Pinterest, it's important to use wider, room-based shots that showcase the full potential of a space. Pinterest users are seeking inspiration and ideas for their own environments, and expansive imagery helps them visualise our products in a real-world context.
 - All imagery and photography representative of our brand should be bright and well exposed. Our products should remain the hero of any imagery used.
 - Cold, moody and dark photography should be avoided.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.shopify.com/s/files/1/0167/6864/files/IMG_0528.jpg?v=1774396467&amp;width=200&amp;height=200&amp;crop=center" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern pendant light with a white and gold shade hangs in a bright, minimalist kitchen with wooden cabinetry.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, high angle photo, blurred, wood, solid, two tone, analogous colors, monotone, interior, product, architectural, photorealism, staged, graphic design, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://cdn.shopify.com/s/files/1/0167/6864/files/abbey-wall-light-chrome-glass-lifestyle.jpg?v=1780586567&amp;width=400&amp;height=400&amp;crop=center" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit, elegant hallway with white wainscoting, a wall sconce, framed art, and a wooden console table near a front door.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, audience perspective, solid, textured, light, monotone, pastel colors, analogous colors, interior, architectural, staged, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://cdn.sanity.io/images/ndtx1m0k/production/291413140fe464b2eb8f745e1a30497a7f6bce1c-3500x2333.jpg?w=1920&amp;fm=webp&amp;q=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling couple stands together in a bright, minimalist interior with soft lighting and neutral tones.
+- Keywords: bright, natural, soft, centered composition, audience perspective, vertical composition, solid, light, textured, pastel colors, monotone, analogous colors, portrait, interior, group, photorealism, illustration, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cdn.sanity.io/images/ndtx1m0k/production/89f5f450f75e5f6279223534640cc604dbc9a2e4-2000x2000.jpg?w=1920&amp;fm=webp&amp;q=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neatly made bed with white linens and a green accent, styled in a modern bedroom with a copper pendant light and wooden side table.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, two tone, monotone, analogous colors, interior, product, staged, photorealism, fully focused subject, multiple focal points, mid shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://cdn.shopify.com/s/files/1/0167/6864/products/bean-bag-liner-white.jpg?v=1755151228&amp;width=400&amp;height=400&amp;crop=center" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white bean bag chair sits centered on a light wooden floor against a plain white wall, captured in bright, even lighting.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, wood, light, monotone, grayscale, two tone, product, still-life, interior, photorealism, staged, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://cdn.shopify.com/s/files/1/0167/6864/products/french_provincial_music_menu_book_stand-2.jpg?v=1755151122&amp;width=1000&amp;height=1000&amp;crop=center" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An open cookbook on a white metal stand displays a Victoria sponge cake recipe with a photo of the cake and fresh strawberries.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, blurred, solid, light, pastel colors, bright colors, analogous colors, still-life, interior, product, photorealism, text heavy, vintage, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://cdn.shopify.com/s/files/1/0167/6864/products/IVD340-solar-lamp-post-1-web.jpg?v=1738027432&amp;width=400&amp;height=400&amp;crop=center" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black lamppost stands on a gravel path beside a paved road, surrounded by lush green shrubs and trees in a garden setting.
+- Keywords: natural, soft, moderate, centered composition, vertical composition, rule of third, textured, blurred, analogous colors, monotone, landscape, botanical, architectural, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, negative space, asymmetry, low contrast
+
+#### Image 8
+
+<img src="https://cdn.shopify.com/s/files/1/0167/6864/files/luxury-bamboo-pillowcases-black.jpg?v=1779241269&amp;width=400&amp;height=400&amp;crop=center" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black satin pillowcase draped over a pillow, photographed against a plain white background with soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, grayscale, dark, product, still-life, staged, photorealism, incomplete art, graphic design, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.shopify.com/s/files/1/0167/6864/files/gabrielle-pendant-light-detail-1.jpg?v=1780596608&amp;width=200&amp;height=200&amp;crop=center" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a modern lampshade with vertical ribbing and a gold pull chain against a neutral background.
+- Keywords: soft, light on subject, studio, vertical composition, centered composition, high angle photo, solid, light, blurred, monotone, two tone, pastel colors, product, interior, still-life, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://cdn.shopify.com/s/files/1/0167/6864/files/RENO-NKL-DBL-TWL-1.jpg?v=1778517293&amp;width=400&amp;height=400&amp;crop=center" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stainless steel double towel bar mounted on a light beige tiled wall, shown in a clean, minimalist bathroom setting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, textured, light, monotone, grayscale, two tone, product, interior, still-life, photorealism, staged, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+

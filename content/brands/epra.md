@@ -181,3 +181,88 @@ visual_term_image_urls: {}
 
 - EPRA believes the European listed real estate sector is entering an era of sustained expansion because the industry’s investment characteristics are well matched to some of the greatest social and economic challenges of our time.
 - We believe in a future of development, trust and collective benefits, where listed real estate companies are the guardians of many of the highest quality assets in our cities from office complexes, retailers, residential property and shopping centers to student houses and healthcare and retirement facilities.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.epra.com/application/files/8515/7069/9788/BPR_awards_report.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals in suits shaking hands over a table with a tablet and documents, symbolizing a business agreement.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, dark, monotone, two tone, grayscale, staged, portrait, business, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.epra.com/application/files/8716/9746/0846/100_-_TBA00426.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional group portrait of six individuals in business attire standing in a modern office lobby with plants and stone furniture.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, analogous colors, two tone, bright colors, group, portrait, staged, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.epra.com/application/files/8015/0358/6095/EPRA-Office-V03_-_small_header.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a modern office meeting, overlaid with financial data and growth graphs on transparent walls.
+- Keywords: bright, natural, soft, panorama view, audience perspective, centered composition, transparent, gradient, monotone, two tone, bright colors, group, staged, interior, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.epra.com/application/files/4815/0457/4231/brussels.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic cityscape at dusk featuring illuminated skyscrapers, railway tracks, and a vibrant sunset sky.
+- Keywords: natural, colored, light on subject, bird eye view, panorama view, high angle photo, gradient, textured, blurred, sunset colors, complementary colors, bright colors, architectural, landscape, sky, photorealism, graphic design, asymmetry, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://www.epra.com/application/files/9917/4040/2471/image-20250224140748-2.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Line graph showing average European rental yield evolution from 2015 to 2024 with a dotted background and blue dashed line.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, rule of third, pattern, solid, textured, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.epra.com/application/files/5017/5800/9719/Magazine_Cover_Homepage.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a vibrant European cityscape with historic buildings, waterways, and modern infrastructure under bright daylight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, bright colors, analogous colors, autumnal colors, architectural, landscape, historical, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 7
+
+<img src="https://www.epra.com/application/files/9117/3824/3029/image-20250130141710-1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line and scatter plot showing ECB rate, cost of debt, and weighted coupon rates from 2019 to 2024 with labeled data points.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.epra.com/application/files/3015/1372/0017/industrial.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker pushes a pallet jack through a warehouse aisle lined with shelves and boxes, with digital overlays suggesting data or logistics tracking.
+- Keywords: natural, moderate, light on subject, centered composition, panorama view, audience perspective, textured, blurred, dark, monotone, two tone, grayscale, candid, architectural, interior, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.epra.com/application/files/1515/0358/7108/research_short_header.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals collaborate at a laptop in a bright office, overlaid with digital data and graphs.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, corner shot, blurred, textured, bright, analogous colors, two tone, bright colors, candid, interior, portrait, graphic design, text heavy, typography, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.epra.com/application/files/2815/5177/4844/Zaugg-Daniel-5-CV_Colour.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a suit and glasses against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, light, monotone, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+

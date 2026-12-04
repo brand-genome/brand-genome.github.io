@@ -216,3 +216,88 @@ visual_term_image_urls: {}
 - The patches are applied to jerseys of the teams participating in each level of ECNL programming.
 - They may be applied in one of three areas: • Left Sleeve • Upper Back • Lower Back
 - Clubs may apply this logo to jerseys only, and to no other apparel.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2026/5/29/RTS09204.jpeg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A youth soccer team poses with medals and a trophy on a sunny day at a sports field.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, textured, blurred, bright colors, analogous colors, two tone, group, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2026/5/12/ECNL_LAUNCHES__PRE-ECNL_NORTHWEST_for_2026-27-Web_Image.jpeg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright outdoor sports event with blurred background and bold white text overlay highlighting ECNL club pathway updates.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, blurred, gradient, bright colors, two tone, aquatic colors, candid, action, amateur, typography, text heavy, graphic design, shallow depth of field, gaussian blur, unfocused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2026/5/28/G10ECNL_EuroTrip_Koi_vsEverton_etorres-1.jpeg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female soccer player in a yellow jersey dribbles the ball while being defended by an opponent in blue on a sunny field.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, motion capture
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2026/5/26/IMG_1277.JPG?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young athletes in sports jerseys compete closely during an outdoor game under bright daylight.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, solid, light, bright colors, complementary colors, two tone, action, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2026/4/27/IMG_0869.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blurred soccer field background with bold white text announcing ECNL's 2026-27 league updates and new clubs.
+- Keywords: natural, moderate, soft, centered composition, audience perspective, horizontal composition, blurred, textured, dark, monotone, two tone, action, sports, staged, typography, text heavy, graphic design, shallow depth of field, blurred background, partly focused subject, high contrast, negative space
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2024/9/26/ECNLTV_x_Hudl_1920x1080.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image featuring two logos, .tv and hudi, on a light, textured background with subtle grid and sparkle effects.
+- Keywords: bright, soft, light glare, centered composition, vertical composition, symmetric, pattern, textured, transparent, two tone, monotone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2026/5/26/Website-G-NC.26.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two ECNL North Carolina event logos with dates and locations, set against a light patterned background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, pattern, textured, light, two tone, aquatic colors, bright colors, graphic design, typography, staged, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, cut-out
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2026/4/21/NAPA_UNITED_TO_JOIN_ECNL_BOYS-WEB_IMAGE.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blurred image of young soccer players in white jerseys on a field with bold white text announcing Napa United's ECNL Boys 2026-27 season.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, two tone, action, group, candid, typography, graphic design, text heavy, shallow depth of field, unfocused subject, gaussian blur, high contrast, motion blur, negative space
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2025/12/30/Website-B-FL.26.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two pink and black ECNL Florida event logos with dates and locations on a patterned gray background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, pattern, textured, light, bright colors, two tone, complementary colors, graphic design, typography, staged, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, cut-out
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ecnlschool.sidearmsports.com/images/2024/10/7/ECNL_x_CV_1920x1080.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image featuring ECNL and The Coaches' Voice logos on a textured, light-patterned background with a clean, professional layout.
+- Keywords: bright, soft, light glare, centered composition, vertical composition, symmetric, pattern, textured, transparent, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+

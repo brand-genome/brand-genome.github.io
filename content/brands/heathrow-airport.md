@@ -964,3 +964,88 @@ visual_term_image_urls: {}
 
 - The diagram to the right shows the stages of the journey through Heathrow for arriving and departing passengers. For each stage, we have suggested a message that would be relevant to the location. = g=x> .. easie, check-ic NOTE: We do not place messages on Fhoardings at customs after baggage reclaim. Open Welcome toolkit [,_::.C, be so fa, ce time • More luggage carousels for a faster grab and go .!!."!!ycomirq soon -improved connections Open Connections toolkit
 - Arriving and departing without the coming and going A forecourt redesign to speed you in and out of the terminal
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dwe885f782/images/hi-res/world-duty-free/6542717detailImage01.png?sw=400&amp;sh=400&amp;sm=fit" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of an Amouage Guidance 46 perfume bottle with a gradient pink-red glass and ornate cap, centered against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, light, sunset colors, analogous colors, bright colors, product, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dw94aefd2e/images/hi-res/world-duty-free/7067353detailImage01.png?sw=400&amp;sh=400&amp;sm=fit" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Elegant product packaging with open and closed boxes, showcasing soap bars in a minimalist, pastel-toned design.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, light, transparent, pastel colors, monotone, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dwe901a760/images/hi-res/world-duty-free/2980780detailImage01.jpg?sw=400&amp;sh=400&amp;sm=fit" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Creed Green Irish Tweed perfume bottle photographed against a white background with soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-retailer_case-luggage-master-catalog/default/dw3ff2e68b/images/hi-res/case-luggage/786140detailImage01.jpg?sw=400&amp;sh=400&amp;sm=fit" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver textured suitcase with black trim and wheels, shown upright against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, textured, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dw878ecc9e/images/hi-res/world-duty-free/6637626detailImage01.png?sw=400&amp;sh=400&amp;sm=fit" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist studio shot of a cream-colored Amouage perfume bottle with a gold label, set against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, pastel colors, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dw35fd9166/images/hi-res/world-duty-free/2500530detailImage01.jpg?sw=400&amp;sh=400&amp;sm=fit" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a green-labeled Island Green whisky bottle against a white background, showcasing its design and branding.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dwe86bdba1/images/hi-res/world-duty-free/1804400detailImage01.jpg?sw=400&amp;sh=400&amp;sm=fit" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two bottles of Johnnie Walker Red Label whisky displayed side by side against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, symmetric, solid, transparent, two tone, analogous colors, bright colors, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 8
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dw7007e2e2/images/hi-res/world-duty-free/5337073detailImage01.jpg?sw=400&amp;sh=400&amp;sm=fit" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clear glass perfume bottle with a gold cap and emblem, labeled 'AMOUAGE HONOUR 43', against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, monotone, two tone, bright colors, product, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dw29fcbc11/images/hi-res/world-duty-free/2980790detailImage01.jpg?sw=400&amp;sh=400&amp;sm=fit" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Creed Viking perfume bottle with a red and gold design, centered against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 10
+
+<img src="https://boutique.heathrow.com/dw/image/v2/BDNX_PRD/on/demandware.static/-/Sites-boutique-master-catalog/default/dw9220735b/images/hi-res/world-duty-free/7227319detailImage01.jpg?sw=400&amp;sh=400&amp;sm=fit" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a red Toblerone chocolate bar wrapper with text and imagery, presented against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, horizontal composition, audience perspective, solid, textured, bright colors, two tone, analogous colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+

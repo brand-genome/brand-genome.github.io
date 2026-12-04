@@ -630,6 +630,91 @@ visual_term_image_urls: {}
 - Never re-space parts of any FAU marks
 - Never use the art in the center of the seal alone
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fausports.com/images/2026/5/8/fau-b2c36242-31e2-4178-ab74-3d396a147358.jpg?width=540&amp;height=304&amp;mode=crop&amp;format=jpg&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baseball game in progress at Florida Atlantic University, viewed from a high angle with players on the field and text on the outfield wall.
+- Keywords: natural, bright, light on subject, high angle photo, bird eye view, centered composition, textured, solid, blurred, bright colors, analogous colors, two tone, action, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.fau.edu/registrar/images/breezeway-lg.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A long covered walkway with red pillars and green hedges, leading toward a modern building under natural lighting.
+- Keywords: natural, moderate, light on subject, centered composition, panorama view, framed image, textured, background as frame, solid, bright colors, complementary colors, analogous colors, architectural, landscape, interior, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.fau.edu/images/marketing/homepage/palm-trees-red-skies-bg.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant red-toned image of palm trees viewed from below, creating a bold, abstract botanical silhouette.
+- Keywords: colored, bright, light on subject, low angle photo, bird eye view, centered composition, solid, monotone, bright colors, high saturation, botanical, landscape, abstract, graphic design, silhouette, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast
+
+#### Image 4
+
+<img src="https://localist-images.azureedge.net/photos/52869571022357/card@2x/6003c26acd3f8d0b07a629ade6db9fa5886d763c.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student walks toward a college building in autumn, framed by text promoting adult transition planning for autism.
+- Keywords: natural, soft, light on subject, point of view shot, framed image, rule of third, blurred, textured, background as frame, autumnal colors, analogous colors, bright colors, portrait, architectural, candid, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, cut-out
+
+#### Image 5
+
+<img src="http://www.fau.edu/images/homepage/location.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial panoramic view of a coastal city with turquoise ocean, sandy beach, and urban development along the shoreline.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, high angle photo, gradient, textured, bright colors, aquatic colors, complementary colors, landscape, architectural, sky, photorealism, wave pattern, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://www.fau.edu/registrar/images/fyp-lg.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of the FAU Student Union interior featuring bold red walls, owl mascot, and welcoming text.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, altered perspective, pattern, textured, bright colors, complementary colors, two tone, architectural, interior, staged, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.fau.edu/engineering/images/index-rotator-1a.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a tech lab with drones, robots, and computers, illuminated by vibrant purple and blue lighting.
+- Keywords: colored, light on subject, studio, centered composition, rule of third, audience perspective, gradient, pattern, blurred, bright colors, complementary colors, galaxy colors, group, staged, portrait, photorealism, graphic design, cut-out, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://www.fau.edu/artsandletters/images/carousel2025-gradient-lg.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of students in a modern classroom setting, with one smiling at the camera and others focused on laptops and papers.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, blurred, gradient, textured, bright colors, analogous colors, complementary colors, staged, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="http://www.fau.edu/admissions/images/nms-academic-op.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man relaxes in a blue hammock suspended between the gnarled branches of a large tree, using his phone.
+- Keywords: natural, bright, light on subject, framed image, rule of third, centered composition, textured, wood, background as frame, two tone, analogous colors, candid, portrait, botanical, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://onestop.fau.edu/images/fau-game-fans.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of excited fans in sports gear cheering behind a chain-link fence at a sunny outdoor event.
+- Keywords: natural, bright, light on subject, audience perspective, framed image, centered composition, textured, blurred, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, high saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -319,6 +319,91 @@ visual_term_image_urls: {}
 - Brackets should be used for quotes, subhead, and to accentuate key information. Double quotes should be used for quotes and highlighting information, and single quotes can be used for larger text including headlines and secondary callouts. Brackets should be used sparingly and not more than 1-2 in a piece.
 - Arrows will be used to highlight content and draw attention to key information.Arrows should look lightweight and the arrow point should match the angle of our other shapes. Arrows should be used sparingly.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/photos/h6.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling alumni walk on campus holding an orange flag, wearing school apparel under a bright sky.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, text heavy, typography, fully focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/news/2023/02/dsc06148.jpg/_jcr_content/renditions/kraken-x-small.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium with a map backdrop, viewed from the audience perspective.
+- Keywords: light on subject, bright, soft, audience perspective, centered composition, low angle photo, pattern, textured, bright colors, analogous colors, two tone, staged, portrait, live stage, text heavy, graphic design, typography, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/landing-pages/images/21/Founders-109-Double-Living-Room.jpeg/_jcr_content/renditions/kraken-x-small.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people casually gather around a coffee table in a brightly lit, modern living room, sharing snacks and drinks.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, pattern, textured, solid, bright colors, analogous colors, complementary colors, candid, interior, group, photorealism, wave pattern, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/news/2024/10/taylor-gaies2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women collaborate at a desk in an office, one using a laptop, the other observing, with a bulletin board and computer monitor in the background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, interior, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/news/2026/January/7c5a7568.jpg/jcr:content/renditions/kraken-medium.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals discuss work at a cafe, each with a laptop, in a bright, naturally lit interior setting.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, wood, transparent, bright colors, complementary colors, analogous colors, candid, portrait, interior, photorealism, staged, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/health-and-wellness/2023/Ben-2023.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a navy suit and orange tie, wearing glasses, against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, bright colors, complementary colors, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/images/lazy-load.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold orange background with white text displaying 'BOWLING GREEN STATE UNIVERSITY' and 'BGSU' in large, centered typography.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, monotone, bright colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/alumni/give/main/feat-0000-EJBG0619.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in orange 'Thompson Scholar' shirts pose with an older man and woman in a bright, staged group portrait.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, blurred, solid, bright colors, analogous colors, monotone, group, portrait, staged, text heavy, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/admissions/images/homepage/jayden-donald.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young man in a gray t-shirt stands outdoors with a blurred building and greenery in the background, bathed in natural sunlight.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, framed image, blurred, textured, analogous colors, bright colors, monotone, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.bgsu.edu/content/dam/BGSU/strategic-plan/nursing-program-male.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling medical student uses a stethoscope on a patient mannequin in a bright, clinical room.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, solid, blurred, light, monotone, analogous colors, bright colors, staged, portrait, interior, photorealism, incomplete art, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

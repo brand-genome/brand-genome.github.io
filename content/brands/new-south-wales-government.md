@@ -178,6 +178,91 @@ visual_term_image_urls: {}
 - For display advertising up to a half page tabloid newspaper, the logo must be a minimum of 15mm in height. For larger scale and outdoor advertisements, agencies should increase the size of the logo appropriately to ensure that it retains prominence. Wherever other logos appear on an advertisement – for instance, partner or sponsor logos – the NSW NOW logo must be in the most prominent position.
 - In classified advertising, where the advertisement is in mono, agencies should use the mono version should of the logo at no less than 10mm in height.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nsw.gov.au/sites/default/files/styles/_medium/public/2022-06/29-women-in-small-business--6-iii810x540.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling barista in an apron stands behind a coffee shop counter with shelves and pastries in the background.
+- Keywords: soft, light on subject, natural, centered composition, audience perspective, rule of third, blurred, wood, textured, analogous colors, bright colors, pastel colors, portrait, candid, interior, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high saturation
+
+#### Image 2
+
+<img src="http://www.onegov.nsw.gov.au/New/persistent/bannerimages/statistics.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D blue pie chart with varying shades, set against a clean white background, showcasing data visualization in a stylized graphic design format.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, analogous colors, aquatic colors, product, still-life, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, artificial shadow, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://onegov.nsw.gov.au/New/persistent/bannerimages/about_gls.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in casual clothes sits on the floor using a laptop against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, pastel colors, monotone, portrait, staged, product, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 4
+
+<img src="https://portal.onegov.nsw.gov.au/ICPDG/App/Publish/img/home/girl.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a smiling woman in a bright, blurred background, showcasing professional and polished aesthetics.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, blurred, solid, bright colors, monotone, analogous colors, portrait, staged, beauty, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, bokeh effect, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.onegov.nsw.gov.au/New/persistent/bannerimages/disclaimer.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fanned stack of white papers with a bright orange bottom edge against a clean white background.
+- Keywords: bright, soft, light on subject, corner shot, vertical composition, centered composition, solid, transparent, two tone, bright colors, complementary colors, still-life, product, abstract, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://www.onegov.nsw.gov.au/new/persistent/bannerimages/terms.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fanned stack of white papers with a bright orange bottom edge against a clean white background.
+- Keywords: bright, soft, light on subject, corner shot, vertical composition, centered composition, solid, transparent, two tone, bright colors, complementary colors, still-life, product, abstract, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="http://www.onegov.nsw.gov.au/New/persistent/content_images/img06.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Service NSW website showing services for agents, brokers, and partner agencies with a clean, text-heavy layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://onegov.nsw.gov.au/New/persistent/bannerimages/sitemap.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue hierarchical diagram with three boxes connected by lines, set against a white background with a subtle reflection.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, pastel colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, cut-out
+
+#### Image 9
+
+<img src="https://onegov.nsw.gov.au/New/persistent/bannerimages/security.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow padlock in front of a blue cloud on a white background, symbolizing cloud security.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, pastel colors, product, still-life, staged, illustration, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="http://www.onegov.nsw.gov.au/New/persistent/content_images/img03.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Service NSW website showing an online application pop-up for licences, permits, and registrations.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, point of view shot, blurred, transparent, solid, bright colors, two tone, complementary colors, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

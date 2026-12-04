@@ -275,3 +275,88 @@ visual_term_image_urls: {}
 - DO NOT distort the logo elements
 - DO NOT change the logo colours
 - DO NOT place a white logo on a pale background
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://argentowine.com/wp-content/uploads/2010/06/map-regions.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated map of Mendoza wine regions showing valleys, rivers, mountains, and vineyards with labeled locations.
+- Keywords: bright, natural, soft, bird eye view, centered composition, panorama view, textured, solid, gradient, monotone, analogous colors, pastel colors, landscape, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://argentowine.com/wp-content/uploads/2014/05/argento-swa2014-300x300.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle of Argento Malbec wine and a glass with awards displayed on a wooden bar, with a blurred background.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, vertical composition, blurred, dark, textured, analogous colors, two tone, still-life, product, staged, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://argentowine.com/wp-content/uploads/2010/06/mendoza1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vineyard in the foreground with snow-capped mountains in the distance under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, framed image, horizontal composition, blurred, gradient, solid, bright colors, analogous colors, complementary colors, landscape, sky, botanical, photorealism, natural scene, outdoor, wide angle shot, partly focused subject, motion blur, motion capture, high contrast, negative space
+
+#### Image 4
+
+<img src="https://argentowine.com/wp-content/uploads/2010/12/trade-argento52.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of clear wine glasses with 'ARGENTO' etched on them, arranged on a wooden surface, captured from a low angle with soft natural lighting.
+- Keywords: natural, soft, light on subject, worm eye view, low angle photo, corner shot, wood, blurred, textured, monotone, grayscale, two tone, product, still-life, staged, photorealism, typography, text heavy, shallow depth of field, isolated focal point, partly focused subject, asymmetry, bokeh effect, low contrast
+
+#### Image 5
+
+<img src="https://argentowine.com/wp-content/uploads/2010/06/about-argento1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle of Argento Malbec and a glass of red wine on a wooden bar, with blurred patrons in the background.
+- Keywords: soft, moderate, light on subject, centered composition, audience perspective, rule of third, blurred, textured, wood, autumnal colors, analogous colors, dark, still-life, product, candid, photorealism, text heavy, vintage, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://argentowine.com/wp-content/uploads/2010/06/mendoza7.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sign reading 'RIO TUNUYAN' stands in front of a rusty bridge with snow-capped mountains in the background under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, low angle photo, blurred, textured, gradient, bright colors, analogous colors, complementary colors, landscape, street, amateur, typography, text heavy, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://argentowine.com/wp-content/uploads/2010/06/about-argento2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a glass decanter with red liquid and the word 'ARGENTO' etched on it, set against a blurred background.
+- Keywords: soft, light on subject, moderate, close up shot, centered composition, low angle photo, blurred, solid, transparent, two tone, complementary colors, bright colors, still-life, product, abstract, typography, text heavy, photorealism, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://argentowine.com/wp-content/uploads/2010/11/gallery_image_51.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Grapes being harvested in a vineyard with snow-capped mountains in the background under a clear blue sky.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, rule of third, solid, gradient, bright colors, analogous colors, complementary colors, candid, landscape, botanical, photorealism, amateur, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://argentowine.com/wp-content/uploads/2010/06/silvia-tasting.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red top sipping white wine from a glass, with a softly blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, dark, solid, analogous colors, autumnal colors, bright colors, candid, portrait, still-life, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://argentowine.com/wp-content/uploads/2010/06/mendoza3.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a vineyard post with red and white tape, green leaves, and blurred mountains in the background under soft natural light.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, corner shot, blurred, gradient, textured, autumnal colors, analogous colors, botanical, landscape, still-life, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+

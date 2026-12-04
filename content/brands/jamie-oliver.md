@@ -479,3 +479,88 @@ visual_term_image_urls: {}
 
 - We ask that you try to use suppliers who use sustainable manufacturing practices and suppliers who value their environmental credentials. Please let your suppliers know how important it is that we reduce our footprint on the planet and ask them to source materials in a sustainable way. If you are specifying a raw material please take into consideration the environmental impact of the production process and where possible evaluate the wider implications of their creation and transportation methods.
 - When available and appropriate ensure that paper and board materials are FSC or PEFC certified and specify materials with recycled content. We aim to use materials that are from a renewable source and are easy to recycle. It is essential that all packaging carries the Mobius Loop logo and information as detailed on page 38, this is to help consumers identify and recycle their packaging.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://jamieoliverprod.s3.amazonaws.com/gsfa/uploads/2026/01/Sam-Holland-e1768313498831-600x600.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a green jacket holds a box with kitchen items, standing by a window with a brick wall background.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, textured, blurred, pattern, bright colors, analogous colors, two tone, portrait, staged, still-life, photorealism, graphic design, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://asset.jamieoliver.com/images/cq7w2e71/production/eb124235a6e128bb716298319371de812b754abb-2611x1742.jpg/eatyourselfhealthyjamie.jpg?rect=699,0,1307,1742&amp;w=450&amp;h=600&amp;fm=webp&amp;q=80&amp;fit=crop&amp;auto=format" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Jamie Oliver holds his cookbook in a kitchen surrounded by fresh vegetables and herbs, with a brick wall and shelves in the background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, textured, wood, pattern, bright colors, analogous colors, complementary colors, portrait, staged, still-life, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://asset.jamieoliver.com/images/cq7w2e71/production/fd008d4b6d7550dd232c9d72ff2c909365775a9c-630x420.jpg/201706bbqjamieoliver630x420.jpg?rect=158,0,315,420&amp;w=450&amp;h=600&amp;fm=webp&amp;q=80&amp;fit=crop&amp;auto=format" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man grilling outdoors in a garden, pouring sauce over food on a charcoal grill surrounded by greenery and rustic wooden furniture.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, audience perspective, blurred, textured, green, bright colors, analogous colors, natural colors, candid, staged, lifestyle, photorealism, live stage, shallow depth of field, fully focused subject, isolated focal point, high saturation, natural lighting, asymmetry
+
+#### Image 4
+
+<img src="https://jamieoliverprod.s3.amazonaws.com/gsfa/uploads/2025/02/MOF_10_Lessons_Chicken_Pesto_Traybake_0012-1-288x300.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baked dish with chicken, vegetables, and pesto in a white tray, with a small bowl of pesto on the side, shot from above on a white background.
+- Keywords: bright, soft, light on subject, bird eye view, corner shot, high angle photo, solid, light, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, incomplete art, graphic design, fully focused subject, isolated focal point, close up shot, negative space, high saturation, asymmetry
+
+#### Image 5
+
+<img src="https://asset.jamieoliver.com/images/cq7w2e71/production/05248e488463167d17341cfd2b373a9f67e184ee-1512x2016.jpg/Jamie%20BBQ%201.jpeg?w=450&amp;h=600&amp;fm=webp&amp;q=80&amp;fit=crop&amp;auto=format" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Jamie Oliver holds his BBQ cookbook in front of a wooden wall, smiling at the camera in a bright, natural light setting.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, wood, textured, solid, bright colors, pastel colors, analogous colors, portrait, staged, product, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://jamieoliverprod.s3.amazonaws.com/gsfa/uploads/2022/12/jamie-oliver-235x235.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a teal sweater sits at a kitchen counter, hands clasped, with shelves of kitchenware in the softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, textured, wood, blurred, analogous colors, pastel colors, bright colors, portrait, interior, still-life, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://jamieoliverprod.s3.amazonaws.com/gsfa/uploads/2025/01/linanielsen-300x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a woman with styled hair, wearing a white textured top, against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, grayscale, monotone, two tone, portrait, fashion, beauty, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://jamieoliverprod.s3.amazonaws.com/gsfa/uploads/2025/02/This-Morning-768x305.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teal-colored typographic design of the words 'this morning' on a white background, with a clean and modern aesthetic.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, monotone, bright colors, aquatic colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://jamieoliverprod.s3.amazonaws.com/gsfa/uploads/2025/02/The_Sun.svg-1024x444.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold red background with white text reading 'THE SUN' in a large, stylized font, emphasizing typography and graphic design.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, two tone, bright colors, high contrast, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space
+
+#### Image 10
+
+<img src="https://jamieoliverprod.s3.amazonaws.com/gsfa/uploads/2025/01/georgewebster-300x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a person with glasses, wearing a plaid shirt, against a dark solid background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, low saturation, portrait, staged, amateur, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+

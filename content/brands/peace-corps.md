@@ -73,6 +73,67 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.peacecorps.gov/static/uswds/img/custom/maps/africa.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale world map with continents in light gray on a white background, showing no text or labels.
+- Keywords: bright, soft, light on subject, panorama view, centered composition, bird eye view, solid, transparent, light, grayscale, monotone, two tone, abstract, landscape, still-life, graphic design, incomplete art, illustration, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.peacecorps.gov/static/uswds/img/custom/maps/asia.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale map of Asia and surrounding regions with no labels or text, presented in a minimalist, abstract style.
+- Keywords: bright, soft, light on subject, panorama view, bird eye view, centered composition, solid, transparent, light, grayscale, monotone, two tone, abstract, landscape, illustration, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.peacecorps.gov/static/uswds/img/custom/maps/north-america.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale map of North and South America with no text or labels, presented in a minimalist, abstract style.
+- Keywords: bright, soft, light on subject, bird eye view, panorama view, centered composition, solid, transparent, light, grayscale, monotone, two tone, abstract, landscape, still-life, illustration, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.peacecorps.gov/static/uswds/img/custom/sector-overview.616ebeedf195.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women walking on a hill at sunset, one carrying a basket on her head, with golden light illuminating the valley below.
+- Keywords: natural, bright, light glare, rule of third, low angle photo, panorama view, blurred, gradient, textured, sunset colors, analogous colors, monotone, landscape, candid, group, photorealism, vintage, silhouette, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.peacecorps.gov/static/uswds/img/custom/maps/south-america.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale map illustration of South America and parts of surrounding continents with minimal detail and negative space.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, landscape, still-life, illustration, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, low contrast
+
+#### Image 6
+
+<img src="https://www.peacecorps.gov/static/uswds/img/custom/maps/europe.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale map illustration of Europe, Africa, and parts of Asia with no text or borders, emphasizing geographical outlines.
+- Keywords: bright, soft, light on subject, bird eye view, panorama view, centered composition, solid, transparent, light, grayscale, monotone, two tone, abstract, historical, landscape, illustration, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://www.peacecorps.gov/static/uswds/img/custom/maps/pacific-islands.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale map of Australia and surrounding islands with no text or labels, presented in a minimalist, abstract style.
+- Keywords: bright, soft, light on subject, bird eye view, panorama view, centered composition, solid, transparent, light, grayscale, monotone, two tone, landscape, abstract, illustration, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

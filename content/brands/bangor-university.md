@@ -326,6 +326,91 @@ visual_term_image_urls: {}
 - Our corporate communications must be dynamic and engaging. Creators must follow the same design guidance and rules as shown in the 'Visual identity' and 'Brand Elements' sections.
 - Our presentations must be extraordinary, learning and growth substitute the typeface with the dynamic and engaging. Creators can be downloaded from the should inform your image following system font and weights: rnust follow the sarne design University website. selection when using stock Arial -Regular (body copy) guidance and rules as shown in photography. Arial -Medium (sub-headings) the 'Visual identity' and 'Brand Contemporary images with a Arial -Bold (Main headings) Elements' sections. strong, modern style are used to Secondary typeface for support the university's vision and presentation usage only key brand messages. The themes If our primary font cannot be used of openness, opportunity, for presentation purposes please PRIFYSGOL BANGOR MAIN TITLE HERE Loremipsumdolorsit amet, consectetur Loremipsumdolorsit amet, consectetur adipiscing elit, sed do elusmod tempor adipiscing elit, sed do elusmod tempor incididunt ut labore et dolore magna aliqua. incididunt utlabore et dolore magna aliqua Ut enim ad minim veniam, quis nostrud Ut enim ad minim veniam, quis nostrud EXTRAORDINARY exercitation ullamco laboris nisi ut aliquip exercitation ullamco laboris nisi ut allquip ex ea commodo consequat ex ea commodo consequat. BANGOR {vE TRANsroRM MAIN TITLE HERE 2reedomtocreate -s A Subtitle here
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/3x2_900w/public/2024-11/KrisHumphreysPhotography%28c%29_-43.jpg?h=9fe24eb1&amp;itok=u6k7gesg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling women walking on a sunny day in front of a historic stone building.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, audience perspective, textured, blurred, pastel colors, bright colors, analogous colors, candid, portrait, street, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/16x9_1920w/public/2026-04/pexels-yaroslav-shuraev-8514587.webp?h=790be497&amp;itok=A7olqxGr" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in white lab coats examine flowers and plants with magnifying glass and test tubes in a bright, botanical setting.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, blurred, textured, background as frame, pastel colors, analogous colors, bright colors, botanical, group, staged, photorealism, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/21x9_1920w/public/2021-04/Screenshot%202021-04-09%20at%209.20.08%20AM.webp?h=6cdbc763&amp;itok=SuBw7oBq" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with curly red hair, wearing a white top and denim overalls, smiling at the camera against a plain light wall.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, monotone, analogous colors, pastel colors, portrait, selfie, amateur, photorealism, incomplete art, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/3x2_300w/public/2023-08/Untitled%20design%20%2810%29.webp?h=37196d23&amp;itok=wKJvtbQH" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women jogging on a forest path, surrounded by greenery, captured in natural daylight.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, blurred, dark, bright colors, analogous colors, action, candid, amateur, photorealism, incomplete art, graphic design, fully focused subject, shallow depth of field, isolated focal point, motion capture, asymmetry
+
+#### Image 5
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/3x2_900w/public/2026-06/Iestyn%20Woolway%20New%20Headshot.jpg?h=5fbac842&amp;itok=mkzjCCKN" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with curly hair and a beard stands by a body of water, with a blurred natural background, in soft natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, monotone, analogous colors, autumnal colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, bokeh effect, negative space, low saturation, asymmetry
+
+#### Image 6
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/3x2_1200w/public/2024-09/Accessible_accomodation.webp?h=1c9b88c9&amp;itok=eP2ejy9U" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women collaborating at a table, one in a wheelchair, using a laptop in a bright, modern indoor setting.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, point of view shot, blurred, textured, pastel colors, analogous colors, bright colors, candid, interior, portrait, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/16x9_1920w/public/2020-05/Bangor-Graduation-21.webp?h=c5e2df34&amp;itok=nPwQBrTz" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three graduates in academic gowns and caps smiling and interacting outdoors in front of a stone building.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, rule of third, textured, blurred, solid, monotone, two tone, complementary colors, portrait, group, candid, photorealism, staged, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/3x2_600w/public/2020-07/shutterstock_1348347071.jpg?h=59f9d53c&amp;itok=2f1ZOD6e" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Business team analyzing financial data on charts and laptop in a bright, modern office setting.
+- Keywords: natural, light glare, light on subject, point of view shot, high angle photo, corner shot, wood, blurred, textured, sunset colors, bright colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, vignette
+
+#### Image 9
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/16x9_1920w/public/2020-05/Bangor_University_D2_S2_Canon_185-%281%29.webp?h=60f9f39d&amp;itok=OiNtactF" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a cleanroom suit examines a vial, with colleagues blurred in the background under bright, clinical lighting.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, light, solid, monotone, bright colors, analogous colors, portrait, staged, candid, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.bangor.ac.uk/sites/default/files/styles/3x2_300w/public/2020-05/1P6A6944.webp?h=f2fcf546&amp;itok=mTymmZ1S" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing with a large Instagram-themed photo frame, including a person in a tiger costume, against a blue wall.
+- Keywords: moderate, natural, light on subject, framed image, centered composition, audience perspective, solid, textured, dark, bright colors, two tone, complementary colors, group, candid, amateur, text heavy, graphic design, typography, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

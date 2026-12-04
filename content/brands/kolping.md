@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://kolpingindia.org/wp-content/uploads/2025/05/story-2-300x201.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people stand in front of a weathered rural house with a corrugated roof, under natural daylight.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, dark, solid, monotone, analogous colors, low saturation, group, amateur, portrait, photorealism, vintage, incomplete art, fully focused subject, mid shot, multiple focal points, asymmetry
+
+#### Image 2
+
+<img src="https://www.kolping.de/fileadmin/_processed_/0/6/csm_eine_welt-_52c4f8a873.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women standing on a cliff overlooking the ocean, one pointing toward the horizon, with dry shrubs in the foreground.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, high angle photo, textured, blurred, gradient, aquatic colors, bright colors, analogous colors, candid, landscape, group, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://kolpingindia.org/wp-content/uploads/2025/01/founder-kolping-india-300x300.jpg.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white portrait of a man in clerical attire, photographed in a studio setting with a plain background.
+- Keywords: studio, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, dark, textured, grayscale, monotone, two tone, portrait, historical, staged, vintage, photorealism, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://kolpingindia.org/wp-content/uploads/2025/06/newsletter-1-e1749149234605-748x1024.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people attending a workshop in a hall, with text-heavy newsletter layout surrounding the photo.
+- Keywords: natural, moderate, light on subject, audience perspective, high angle photo, centered composition, solid, dark, blurred, two tone, monotone, bright colors, candid, group, amateur, text heavy, graphic design, illustration, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.gasthaus-handwerk.de/_files/news/news_406/img_detailmain_detailmain.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic sky with radiant sun, fluffy white clouds, and vivid blue background.
+- Keywords: bright, natural, light glare, panorama view, centered composition, high angle photo, gradient, textured, bright colors, analogous colors, two tone, landscape, sky, still-life, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.kolping.de/fileadmin/_processed_/d/3/csm_header_aktuelles_bnw_tim_mossholder_unsplash_31af88c5d9.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a stack of newspapers with blurred background, emphasizing texture and layered edges.
+- Keywords: soft, natural, light on subject, corner shot, low angle photo, altered perspective, blurred, dark, textured, grayscale, monotone, two tone, still-life, product, amateur, text heavy, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, low saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.kolping-stiftung-schweinfurt.de/_files/site_page/site_page_341/img_main_header.jpg?t=1781105117" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A watercolor-style illustration of multiple faces in a group portrait, rendered with dark and earthy tones against a textured blue background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, audience perspective, textured, gradient, dark, two tone, analogous colors, portrait, group, historical, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, close up shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.kolping.de/fileadmin/_processed_/3/1/csm_header_Erklaerungen_joao-cruz-unsplash_88237f1e5f.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a microphone on a stand with a blurred audience and wooden background, suggesting a live performance or speech.
+- Keywords: soft, light on subject, moderate, audience perspective, centered composition, rule of third, blurred, textured, wood, autumnal colors, analogous colors, monotone, live stage, still-life, candid, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://kolpingindia.org/wp-content/uploads/2025/05/story-1-e1748953627531-156x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green sari sits at a sewing machine in a simple room, with tools and fabric around her.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, solid, dark, bright colors, analogous colors, complementary colors, portrait, candid, amateur, photorealism, vintage, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.kolping.de/fileadmin/_processed_/a/4/csm_Bundesversammlung_2022_Carl_Herrlich_639a6c27cb.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience seated in a large hall facing a speaker at a podium with a projection screen, flags, and ornate architecture in the background.
+- Keywords: moderate, soft, light on subject, audience perspective, centered composition, point of view shot, blurred, textured, bright, monotone, analogous colors, pastel colors, candid, group, live stage, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

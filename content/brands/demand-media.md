@@ -275,6 +275,91 @@ visual_term_image_urls: {}
 - Envelope Digital letterhead template. Filename: DM_letterhead.doc 1333 2ND STREET STE 100 SANTA MONICA CA. 90402 WWW.DEMANDMEDIA.COM P/ 310.123.4567 F/ 310.123.4567 E/ ACCOUNTS@DEMANDMEDIA.COM Mr John Smith Company Title 340 Bryant Street San Francisco CA 94107 USA Date: 03.05.2011 Helvetica Regular 10pt on 13pt linespacing Dear Name, Pudis ea coreper esequia estrunt isitam expliquiam autem rempostinis voluptatur, omnis imus rest, coribus re nis et di si dolentionse verior magnimos int eaturentur sitenti onsequam ut magnihit aut volum aut quiaspe libuscilique none volo optibus exernatis dusam quam fuga. Ita denda nonectem eum volo blatest ibeatibustis elis ra quae magnatur solore ni in corescipsant fugitibus, atur, omnis imil et quaturibus dolectatet moluptaquo bea-tas sed mi, sapid quia nobitis simusae cor aut evel estrum, aute voloreptas quis eturiam hitatur alique coritatur aciis eatiatur seque il ilibus cusam incia quiaectota sectur andigeni dit, ipsam am, oditatemped ullab il ipsapero exerciae sintus derum excestium veni dolest, quia ne ducilitatus duci num ant eum quas abo. Is modipid magnam, sitassincil elliatum que volesed ut fugitiam fugiatem qui restrum, solum et quo quia voluptatem restiunt fugiat andita conescius voluptate cus sum libusdae. Ut voles et perferspero eaquaestium as et moluptiunto evelia de min poreperumquo bea velit intintur, ullam nos nos res am, volendi sero voluptas enectur? Occae porem qui dem. Itas et autam faceat faccab ipiciam endebit atusae incid molupturibus re, occuptatis vitatem quo officiat voloribusam comnimagniam nullam ape simi, quia aut dolore por at quamet omnis magnimi, nem faceri tem arit haria sequianiste am res in core sitatemqui ut il incte nullani mporese quidisquis dun-dantis sim sequae quaerum que sapid unt ipictota dolest adit quia nobis unt quo veratiis et auta earum quo volest, simusapit, ius magnisitas eicabo. Et od eos nist aliqui qui tempeliatum nonse sum ea eaque cone comnimi, nestis et fuga. Iquiatquia sequidelest, alit fugit fugiaes diat. Regards, John Smith Helvetica Regular 10pt on 13pt linespacing
 - Email Signature 5 Demand Media Arial Regular and Bold Peter Luttrell 12px typesize SVP Ad Solutions & Brand Management 14px linespacing Color Rl02 Demand Media GllO 1333 2nd Street Ste 100 B 118 Santa Monica, CA. 90402 www.demandmedia.com peter.luttrell@demandmedia.com 310.917.6438 Horizontal lines: Repeated em-Dash (Option key plus-) Color R209 G211 B212 Horizontal lines should be at a length, depending on the staff name and title (longest line)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.ehow.com/385x289/ehowta/getty/article/64/12/469583525.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden-baked quiche with a slice removed, garnished with parsley, surrounded by fresh vegetables on a wooden surface.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, rule of third, wood, textured, blurred, bright colors, analogous colors, complementary colors, still-life, product, staged, photorealism, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://assets.ehow.com/630x/ehowta/getty%2Fe3297f0c193d4860a5e5eaa9c0dade47.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern living and dining room with gray furniture, yellow accents, plants, and natural light.
+- Keywords: bright, natural, soft, centered composition, rule of third, audience perspective, solid, light, bright colors, analogous colors, complementary colors, interior, staged, architectural, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, negative space, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://assets.ehow.com/375/ehowta/1/4/826421978d604c8a9c21289141a2a904.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A styled still-life of craft supplies including markers, scissors, lip balms, and lettering cards arranged on a patterned surface.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, rule of third, blurred, textured, pattern, bright colors, analogous colors, pastel colors, still-life, product, interior, typography, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://assets.ehow.com/375/ehowta/3/1/be2db6c9a67248f8b3f051b000db71ae.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a white chef's outfit and bandana stands behind a bakery counter, holding a bag, with pastries and a tiled background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, high angle photo, textured, wood, pattern, monotone, two tone, bright colors, candid, portrait, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://assets.ehow.com/375/ehowta/getty/25c18ee3a22246cfa5601bc92025422f.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a glass bowl containing golden liquid with small seeds, set against a bright white background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, light, monotone, bright colors, analogous colors, still-life, product, staged, photorealism, fully focused subject, close up shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 6
+
+<img src="https://assets.ehow.com/385x289/ehowta/getty%2F8876fd981d7e4936bf30a543536a9934.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two mugs of hot chocolate with marshmallows and cinnamon on a wooden surface, surrounded by spices and chocolate pieces.
+- Keywords: soft, natural, light on subject, bird eye view, centered composition, high angle photo, textured, wood, dark, autumnal colors, analogous colors, two tone, still-life, product, staged, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://assets.ehow.com/375/ehowta/2/10/9d4cd6265cc2492c95aac00579d0ea85.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a blue scrub brush under running water from a faucet in a white sink.
+- Keywords: bright, natural, light on subject, point of view shot, high angle photo, centered composition, solid, light, textured, monotone, two tone, bright colors, still-life, interior, candid, photorealism, incomplete art, asymmetry, close up shot, fully focused subject, shallow depth of field, high contrast, negative space
+
+#### Image 8
+
+<img src="https://assets.ehow.com/385x289/ehowta/getty/cache.gettyimages.com/8ba89732d73d43cab0a723aab619e34b.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A festive table setting with roasted ham, apples, pine branches, and golden tableware, arranged for a holiday meal.
+- Keywords: soft, natural, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, light, autumnal colors, analogous colors, warm tones, still-life, staged, interior, photorealism, vintage, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://assets.ehow.com/385x289/ehowta/93/191/fotolia_682224_XS.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of stacked loaves of bread with a cracked crust, arranged vertically, against a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, vertical composition, blurred, textured, dark, monotone, analogous colors, autumnal colors, still-life, product, staged, photorealism, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://assets.ehow.com/375/ehowta/9/21/8fc9184b2d77446bb35a539d070d6fae.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in costume: one as a giant bubblegum pack, the other as a stack of green bowls with a spoon, against solid-colored backgrounds.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, pastel colors, two tone, staged, fashion, product, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, symmetric, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

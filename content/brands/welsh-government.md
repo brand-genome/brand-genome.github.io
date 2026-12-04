@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gov.wales/sites/default/files/styles/file_thumb/public/publication-doc-thumbnails/Doc_3_80.jpg?itok=QsKBmErA" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale document with text-heavy content, featuring a structured layout and clear headings, resembling an academic or professional report.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, documentary, amateur, still-life, text heavy, typography, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.gov.wales/sites/default/files/styles/key_people_thumb/public/key-people/anna-brychan-thumb-new.jpg?itok=rSADMgN1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with glasses, wearing a pink blazer over a black top, against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, pastel colors, two tone, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.gov.wales/sites/default/files/styles/file_thumb/public/publication-doc-thumbnails/Innovate_Trust.jpg?itok=_MoK_NEn" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document with text-heavy content, structured in sections, featuring a clean white background and black text, resembling an official assessment or test form.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, documentary, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.gov.wales/sites/default/files/styles/file_thumb/public/publication-doc-thumbnails/Planning_Policy_Wales_1.jpg?itok=EvGR-AJz" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a river flowing through a town with green fields, bridges, and buildings, under natural daylight.
+- Keywords: natural, moderate, soft, bird eye view, vertical composition, high angle photo, textured, blurred, analogous colors, bright colors, landscape, architectural, historical, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://www.gov.wales/sites/default/files/styles/file_thumb/public/publication-doc-thumbnails/Young_Person___s_Guarantee__highlight_report_March_2025_to_March_2026.jpg?itok=LKpbCiZc" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people engaged in a discussion around a table, framed within a circular design on a report cover.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, framed image, solid, blurred, light, bright colors, pastel colors, complementary colors, group, candid, interior, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.gov.wales/sites/default/files/styles/600x400/public/announcements/2026-05/tuc-thumb.jpg?itok=7eOSKaX5" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium with TUC branding, illuminated by stage lighting against a dark background.
+- Keywords: light on subject, soft, moderate, rule of third, framed image, audience perspective, solid, dark, blurred, monotone, analogous colors, two tone, live stage, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.gov.wales/sites/default/files/styles/file_thumb/public/publication-doc-thumbnails/UFOs.jpg?itok=lQZOQbFJ" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy document with structured bullet points and clear formatting, presented on a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.gov.wales/sites/default/files/styles/file_thumb/public/publication-doc-thumbnails/Climate_Adaptation_Strategy_for_Wales_2024.jpg?itok=_meChff7" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with abstract lines and text on a solid teal background, featuring vertical composition and minimalistic elements.
+- Keywords: moderate, colored, light on subject, vertical composition, centered composition, framed image, solid, dark, textured, monotone, analogous colors, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.gov.wales/sites/default/files/styles/file_thumb/public/publication-doc-thumbnails/Householder_permitted_development_rights__frequently_asked_questions.jpg?itok=f1GyDWnQ" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy document with a white background and black text, featuring a header and bullet points about householders' rights.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.gov.wales/sites/default/files/styles/file_thumb/public/publication-doc-thumbnails/School_Emergency_planning.jpg?itok=9d176SXe" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document with typed text, featuring questions and instructions, presented in a clean, structured format with clear headings and bullet points.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, light, transparent, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

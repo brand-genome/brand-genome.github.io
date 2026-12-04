@@ -233,3 +233,88 @@ visual_term_image_urls: {}
 - The divider should always be the color of the logo or black/white.
 - Don’t alter or misuse the logo. You have better things to do.
 - To keep consistency between all brands and partnerships, we do not allow alterations to the logo. This also applies to the partner logos when next to the INVFED logo.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://robertsspaceindustries.com/i/11c4dccf824516cd0fd1231fc1dc25169ddfb1e2/resize(1820,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResevDjh8NbxfyAnM6defNpFEAzcGPsCoH9x)/source.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three futuristic spacecraft fly above a planet's cloud-covered atmosphere, glowing with purple and red energy trails.
+- Keywords: colored, light on subject, bright, bird eye view, centered composition, high angle photo, gradient, textured, galaxy colors, complementary colors, bright colors, action, sky, abstract, illustration, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://robertsspaceindustries.com/i/16fe312f09358c3b3d30c0669eb7aa3ed87a02a2/resize(3000,1344,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjvbiEWG19Ygs6ovfTkCm2YrEUBBSt5V3L)/85/sc-m80-backup.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic spacecraft glides above dark waters under a starry, purple-hued night sky, reflecting in the calm surface below.
+- Keywords: dark, colored, light on subject, centered composition, panorama view, low angle photo, gradient, textured, galaxy colors, analogous colors, two tone, abstract, product, landscape, illustration, graphic design, asymmetry, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space
+
+#### Image 3
+
+<img src="https://robertsspaceindustries.com/i/3e1d0dff8a2d8e64654778f6a3f63ae6eaca22e8/resize(1820,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResijpLepjLGZkNcuKp2ubnRiZwFsW3wonzS)/source.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic spacecraft with blue accents rests on a dark, textured hangar floor, illuminated by subtle colored lighting.
+- Keywords: dark, colored, light on subject, bird eye view, high angle photo, centered composition, textured, solid, monotone, two tone, grayscale, product, staged, architectural, photorealism, illustration, graphic design, fully focused subject, wide angle shot, isolated focal point, artificial shadow, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://robertsspaceindustries.com/i/7bd22afd5229207069f5a985ffa82fe0381ea25c/resize(1820,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj6972NTEHJ13waHWWiwa59DCCcZxnZ4B8)/source.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek blue and gray futuristic spaceship is parked on a dark, textured hangar floor with focused lighting and visible text markings.
+- Keywords: dark, light on subject, hard, bird eye view, high angle photo, centered composition, textured, solid, monotone, two tone, aquatic colors, product, staged, architectural, photorealism, illustration, graphic design, fully focused subject, wide angle shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 5
+
+<img src="https://robertsspaceindustries.com/i/9678a5663bbcbc5ae0adba7941994e6176f8e167/resize(1920,822,cover,crop(1920,822,129,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskP6VXPLHB1TML7t3S3Rik93EQ1PWnfLs8))/85/star-citizen-481-patchheap-thumbnail.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A space pilot views a Terrapin spaceship navigating through an asteroid field with another ship in the distance.
+- Keywords: colored, light on subject, hard, point of view shot, rule of third, corner shot, textured, dark, gradient, galaxy colors, complementary colors, action, staged, illustration, photorealism, graphic design, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://robertsspaceindustries.com/i/c7899604dd85fe7ec6bf6d538ffa791a4bd22ba3/resize(1820,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjqPd2hXQfLVR1S2bk6g8zKtNvcLoxVNRt)/source.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek, futuristic spaceship is displayed on a dark, textured hangar floor under focused lighting, emphasizing its angular design and RSI branding.
+- Keywords: dark, light on subject, hard, bird eye view, high angle photo, centered composition, textured, solid, grayscale, monotone, two tone, product, staged, architectural, photorealism, illustration, graphic design, fully focused subject, wide angle shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 7
+
+<img src="https://robertsspaceindustries.com/media/mdyw0bfwocjnnr/wallpaper_thumb/18_05_04-Massively-OP.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic gray fighter jet in flight, viewed from below against a cloudy sky with subtle light flares.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, altered perspective, blurred, gradient, light, monotone, grayscale, two tone, action, staged, abstract, illustration, graphic design, photorealism, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://robertsspaceindustries.com/i/5ba7753a47c06ecb991d330f56cb72b6ec1aed71/resize(910,512,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResijvcH5QSzdBBe1SfUg7uqrUyJyXBBrhk2)/source.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two futuristic spacecraft engage in high-speed combat with missile trails against a gradient sky background.
+- Keywords: bright, light on subject, hard, low angle photo, rule of third, altered perspective, gradient, blurred, dark, two tone, complementary colors, action, staged, abstract, illustration, photorealism, graphic design, motion blur, multiple focal points, partly focused subject, high contrast, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://robertsspaceindustries.com/i/4a361725d2466981aab612073ed0e96b0334fe2a/resize(1820,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResiqGb9CdeEmN5qTWzLYLexrU427z18tBQa)/source.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek futuristic spacecraft rests on a dark, industrial hangar deck with gold accents and illuminated details.
+- Keywords: dark, light on subject, colored, bird eye view, high angle photo, centered composition, textured, solid, monotone, two tone, grayscale, product, staged, architectural, photorealism, illustration, graphic design, fully focused subject, wide angle shot, isolated focal point, high contrast, artificial shadow, negative space
+
+#### Image 10
+
+<img src="https://robertsspaceindustries.com/i/483c2f41cf2b76ced0928cdedda903e201c3e038/resize(715,572,cover,crop(715,572,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseeCBCF1yGqTKSvr5LN27DPvZfRoQraCk6))/85/star-citizen-monthly-bundle-june-2026-heap-mini-thumbnail-1920-1080.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic soldier stands beside a massive mech on a dark, alien landscape under a moody blue sky.
+- Keywords: dark, colored, light on subject, low angle photo, centered composition, rule of third, textured, gradient, monotone, two tone, aquatic colors, action, staged, illustration, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+

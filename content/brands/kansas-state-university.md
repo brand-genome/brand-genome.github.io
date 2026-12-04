@@ -341,6 +341,91 @@ visual_term_image_urls: {}
 - PowerPoint templates • Horizontal • Vertical For customized PowerPoint templates that feature unit signatures or assistance with name tags, please contact the Division of Communications and Marketing.
 - Print name tag templates Plastic and metal name tag templates also are available. College/Department Name Title Program College/Department Name Title Program
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://orgcentral.k-state.edu/upload/k-state/2025/r2_image_upload_2465007_Untitled_design_83171035.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people facing a speaker in a room, overlaid with a large black crown graphic and the word 'campus' in bold text.
+- Keywords: natural, moderate, soft, audience perspective, point of view shot, centered composition, blurred, transparent, textured, monotone, autumnal colors, low saturation, candid, group, interior, typography, graphic design, text heavy, shallow depth of field, partly focused subject, blurred background, negative space
+
+#### Image 2
+
+<img src="https://www.k-state.edu/about/images/engage/Olathe-Campus.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chef in a white uniform and hairnet writes notes at a table in a professional kitchen setting.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, high angle photo, blurred, textured, light, monotone, two tone, high contrast, portrait, candid, staged, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.k-state.edu/admissions/images/visit/masthead-visit-k-state.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic view of a historic stone building with arched walkways, surrounded by green lawns and trees under a clear blue sky.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, solid, monotone, analogous colors, bright colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.vet.k-state.edu/images/anatomy-physiology/2026_grads_OYM.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of graduates in caps and gowns pose together, smiling, with one older man in the foreground looking down.
+- Keywords: bright, light on subject, soft, point of view shot, centered composition, low angle photo, solid, light, blurred, two tone, complementary colors, bright colors, group, portrait, candid, photorealism, staged, amateur, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, high saturation
+
+#### Image 5
+
+<img src="https://beach.k-state.edu/images/mastheads/BMA-masthead-Sept2023.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, abstract geometric sculpture made of painted sticks, intricately woven in a lattice pattern against a neutral background.
+- Keywords: bright, soft, light on subject, close up shot, centered composition, altered perspective, solid, light, transparent, bright colors, pastel colors, complementary colors, abstract, still-life, product, incomplete art, graphic design, asymmetry, fully focused subject, multiple focal points, high saturation, negative space
+
+#### Image 6
+
+<img src="https://www.k-state.edu/academic-affairs/images/mastheads/Masthead-AcademicAffairs.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student presents an architectural model to a group of seated professionals in a well-lit classroom setting.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, solid, textured, light, bright colors, analogous colors, complementary colors, architectural, candid, group, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.k-state.edu/news/images/2026/03/student-in-soybean-field-kst.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue shirt sits in a green field, using a laptop, with farm structures blurred in the background under a bright sky.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, bright colors, analogous colors, complementary colors, candid, portrait, botanical, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.k-state.edu/research/images/campus-prarie.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a landscaped garden with winding paths, green lawns, trees, and surrounding buildings.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, solid, bright colors, analogous colors, landscape, architectural, botanical, photorealism, abstract, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 9
+
+<img src="https://assets.rallyhouse.com/image/upload/t_product_thumbnail/f_auto,q_auto/198601964-1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gray t-shirt with purple text logos on the chest, displayed against a plain background in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, two tone, product, fashion, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://apdesign.k-state.edu/arch/student-work/5thyear/Section%20Facing%20Greenwich%203.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Architectural cross-section illustration of a multi-level building with labeled spaces, structural details, and surrounding park and river views.
+- Keywords: soft, natural, moderate, panorama view, centered composition, vertical composition, transparent, blurred, textured, grayscale, monotone, two tone, architectural, interior, illustration, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

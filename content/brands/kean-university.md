@@ -80,6 +80,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.kean.edu/sites/default/files/styles/half_width/public/2024-01/24-online-excellence.png?itok=kxgCjAqX" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses works on a laptop at a wooden table, wearing a light sweater over a collared shirt, in a softly lit indoor setting.
+- Keywords: soft, light on subject, natural, centered composition, audience perspective, vertical composition, blurred, solid, light, pastel colors, analogous colors, monotone, portrait, candid, staged, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.kean.edu/sites/default/files/styles/half_width/public/2019-05/trevor_signorino1.jpg?itok=1gsCPpt1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white studio portrait of a young man in a leather jacket, looking off-camera with soft lighting and a dark gradient background.
+- Keywords: studio, soft, light on subject, vertical composition, centered composition, rule of third, solid, dark, gradient, grayscale, monotone, portrait, fashion, staged, photorealism, vintage, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.kean.edu/sites/default/files/styles/content_width/public/2025-06/NJ%20Devis%20Student.jpg?itok=mu6272SZ" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a black outfit stands in front of a wooden wall with red-framed logos, in a professionally lit studio portrait.
+- Keywords: soft, light on subject, studio, centered composition, framed image, vertical composition, textured, wood, dark, monotone, two tone, complementary colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://alumni.kean.edu/sites/default/files/styles/small_portrait/public/2021-08/Sarah-712x1024.jpg?h=b6a16d7e&amp;itok=oVUC7Ys5" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman in a black blazer and floral scarf, standing in front of a blurred window background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, light, two tone, complementary colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.kean.edu/sites/default/files/styles/content_width/public/2026-01/Puerto_Rico.jpg?itok=hCqCg2mN" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing in front of a banner for 'Mercado en Jayuya' sponsored by Kean University, under bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, solid, background as frame, bright colors, analogous colors, complementary colors, group, staged, portrait, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.kean.edu/sites/default/files/styles/highlight/public/2024-09/DSC_4397.jpg?h=349fb176&amp;itok=cQtiNotx" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling students walk on a campus path in autumn, with a clock tower and colorful trees in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, autumnal colors, bright colors, analogous colors, candid, portrait, group, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 7
+
+<img src="https://www.kean.edu/sites/default/files/styles/content_width/public/2020-02/_1080765-20.jpg?itok=L-FjWTnD" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people practicing yoga outdoors on mats in a park, with trees and buildings in the background.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, rule of third, textured, solid, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, staged, live stage, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.kean.edu/sites/default/files/styles/content_width/public/2026-05/DSC_0760.jpg?itok=kWRsL1kz" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate in a blue cap and gown waves during a commencement ceremony, with others in the blurred background.
+- Keywords: light on subject, bright, soft, centered composition, audience perspective, point of view shot, blurred, dark, solid, bright colors, analogous colors, two tone, portrait, candid, live stage, photorealism, text heavy, typography, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://alumni.kean.edu/sites/default/files/styles/big_square/public/2022-06/Roig_headshot_2017-optimized.jpg?h=31fc3ef8&amp;itok=WY1ddBQQ" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a patterned cap and colorful jacket poses against a neutral background in a studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, bright colors, complementary colors, two tone, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.kean.edu/sites/default/files/styles/content_width/public/2024-04/KO%202024%20Research%20Day%20Brochure_2.png?itok=fZoSZXpt" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional panelist and moderator flyer with headshots, bios, and QR codes on a clean, text-heavy layout.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, bright colors, analogous colors, portrait, staged, amateur, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

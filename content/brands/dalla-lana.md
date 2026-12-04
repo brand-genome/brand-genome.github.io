@@ -176,3 +176,88 @@ visual_term_image_urls: {}
 - The Dalla Lana School of Public Health crest wordmark should never appear smaller than the minumum size for print and digital applications, in order to ensure legibility and visual presence.
 - The size of the buffer zone for the crest version of the word mark is equal to 50% of the height of the crest. The buffer zone is always proportional to the size of the wordmark being used, and must not be altered or adjusted.
 - When using the Dalla Lana School of Public Health wordmark, it should generally be used separately from the University crest. When doing so, please ensure that both wordmark and University crest are sized appropriately in proportion to one another. The wordmark should not be so large that it dominates the University crest, and vice versa. In special situations, for example when space may be limited, the crest wordmark can be used as an alternative.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://defygravitycampaign.utoronto.ca/wp-content/uploads/2026/05/DG-story-singh-top_2048x2048-300x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a brown coat speaks into a microphone at an entrepreneurship event, wearing a name tag and holding a clicker.
+- Keywords: light on subject, soft, bright, centered composition, vertical composition, audience perspective, blurred, textured, solid, monotone, analogous colors, autumnal colors, portrait, live stage, candid, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.utoronto.ca/sites/default/files/2021-11/hart-house-quad.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A symmetrical view of a stone courtyard with a central pathway leading to a gothic-style building under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, textured, solid, dark, monotone, analogous colors, grayscale, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.utoronto.ca/sites/default/files/2026-05/soccer-watch-parties-2026-2.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a city skyline with a campus in the foreground and overlaid text promoting watch parties on Front Campus.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, blurred, textured, bright colors, complementary colors, aquatic colors, architectural, landscape, staged, graphic design, typography, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.utoronto.ca/sites/default/files/styles/focal_750x500/public/2026-05/U%20of%20T%20and%20OVIN%20partnership.jpg?h=81d682ee&amp;itok=i-ljn1-a" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five professionals pose together in front of branded banners at an event, smiling for a group photo.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, bright colors, analogous colors, complementary colors, group, portrait, staged, text heavy, graphic design, photorealism, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.utoronto.ca/sites/default/files/styles/news_block_thumbnail/public/2026-05/ChagaiWeiss_DianaTyszko_6706.jpeg?h=9855f42d&amp;itok=g3UowiCB" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bald man with glasses and a light blue shirt stands in front of a stone column, smiling softly in natural daylight.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, blurred, background as frame, pastel colors, analogous colors, monotone, portrait, candid, architectural, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://defygravitycampaign.utoronto.ca/wp-content/uploads/2021/10/Initiative-15-DSI-2048x1856-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child wearing a VR headset under blue lighting, hands adjusting the device, with a blurred background.
+- Keywords: colored, light on subject, soft, centered composition, point of view shot, vertical composition, blurred, solid, dark, monotone, aquatic colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, low saturation, asymmetry
+
+#### Image 7
+
+<img src="https://alumni.utoronto.ca/sites/default/files/styles/content_scale_width_400px_60/public/inline-images/Alumni_Mentorship_Guide_Cover.png?itok=aZwXEKga" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals engaged in discussion at a table in a well-lit indoor space, with text overlay indicating alumni mentorship at the University of Toronto.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, monotone, analogous colors, two tone, candid, portrait, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.utm.utoronto.ca/sites/files/default/styles/full_width_crop/public/2022-12/dan-gold-unsplash.jpg.webp?itok=hLLkszyR" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract close-up of wooden and dark geometric shapes with warm lighting and shallow focus.
+- Keywords: dark, soft, light on subject, corner shot, altered perspective, high angle photo, textured, wood, two tone, autumnal colors, analogous colors, abstract, still-life, interior, incomplete art, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://defygravitycampaign.utoronto.ca/wp-content/uploads/2021/10/UofTaerial-1200w-768x554.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a university campus with green lawns, historic buildings, and a city skyline in the background.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, textured, blurred, gradient, analogous colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, negative space
+
+#### Image 10
+
+<img src="https://defygravitycampaign.utoronto.ca/wp-content/uploads/2022/07/John-Borrows-Outside_top-300x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a black jacket holds a wooden mallet near a drum and wooden blocks outdoors beside a tree.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, wood, analogous colors, moderate, portrait, candid, still-life, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+

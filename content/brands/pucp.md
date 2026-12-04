@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pucp.edu.pe/expo100/images/1BN1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vintage cover of a 1917 prospectus for the Universidad Católica in Lima, featuring ornate typography and a decorative border.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, textured, solid, background as frame, monotone, grayscale, two tone, historical, still-life, product, vintage, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, low contrast, negative space
+
+#### Image 2
+
+<img src="https://www.pucp.edu.pe/expo100/images/P2MCF11.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white photo of students taking an exam in a classroom, seated at long desks, focused on their papers.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, solid, light, textured, grayscale, monotone, two tone, candid, historical, interior, vintage, photorealism, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://files.pucp.education/homepucp/uploads/2020/04/08175128/modulos.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person uses a printer in a modern, glass-walled space with colorful instructional graphics and text overlays.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, vertical composition, transparent, blurred, textured, bright colors, analogous colors, two tone, candid, interior, architectural, graphic design, typography, text heavy, fully focused subject, shallow depth of field, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.pucp.edu.pe/expo100/images/P1MAF1_1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white portrait of a man in clerical robes holding a book, standing against a plain textured wall.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, solid, textured, dark, grayscale, monotone, two tone, portrait, historical, staged, vintage, photorealism, illustration, fully focused subject, mid shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.pucp.edu.pe/expo100/images/P2MAF3.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photograph of a large group of people seated in a church or hall, with clergy in the front row.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, solid, dark, grayscale, monotone, two tone, group, historical, candid, vintage, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 6
+
+<img src="https://www.pucp.edu.pe/expo100/images/P1MAF15.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white historical photograph of a group of men operating a large machine in a laboratory or workshop setting.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, audience perspective, solid, dark, textured, grayscale, monotone, historical, group, staged, vintage, photorealism, fully focused subject, multiple focal points, mid shot, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.pucp.edu.pe/expo100/images/P2MBF2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white photo of a man being carried by several others in a crowded, dimly lit indoor setting, suggesting a celebratory or significant event.
+- Keywords: dark, light on subject, moderate, centered composition, audience perspective, vertical composition, textured, blurred, grayscale, candid, group, historical, vintage, photorealism, multiple focal points, partly focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.pucp.edu.pe/expo100/images/P1MAF5.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white architectural photograph of a historic building with arched windows and a church spire in the background.
+- Keywords: natural, moderate, light on subject, vertical composition, rule of third, centered composition, solid, textured, dark, grayscale, monotone, two tone, architectural, historical, street, vintage, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 9
+
+<img src="https://www.pucp.edu.pe/expo100/images/P2MCF2.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of an older man with glasses and beard, wearing a suit, standing in front of a shelf with architectural models.
+- Keywords: moderate, natural, light on subject, centered composition, vertical composition, framed image, solid, textured, dark, grayscale, monotone, portrait, historical, staged, photorealism, vintage, illustration, fully focused subject, mid shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.pucp.edu.pe/expo100/images/P1MAF12.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in formal attire sit at a large wooden desk in an office with framed portraits on the wall, suggesting a historical or official setting.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, solid, light, textured, grayscale, monotone, historical, portrait, interior, vintage, photorealism, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

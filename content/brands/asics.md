@@ -316,3 +316,88 @@ visual_term_image_urls: {}
 - Horizontal Lockup Construction
 - Vertical Lockup Construction
 - Note: Sponsor logo size is same as horizontal brand mark lockup
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.asics.com/system/media_libraries/25717/file.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Split image: close-up of glowing skin with 'Get the Glow' text and a tennis player serving on a clay court from above.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, complementary colors, analogous colors, action, portrait, beauty, photorealism, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.asics.co.in/media/catalog/product/1/2/1203b103_100_sl_lt_glb.jpg?optimize=high&amp;bg-color=255%2C255%2C255&amp;fit=cover&amp;height=375&amp;width=500&amp;auto=webp&amp;format=pjpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a white, black, and red Asics Gel-Kayano 12.1 running shoe on a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, bright colors, complementary colors, two tone, product, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 3
+
+<img src="https://assets.asics.com/system/rebrand_media_libraries/6080/file.features.png?20250529113033" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a yellow coat stands outdoors with a blurred urban background, captured in natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, dark, transparent, bright colors, pastel colors, analogous colors, portrait, fashion, candid, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://assets.asics.com/system/rebrand_media_libraries/7895/file.desktop.jpg?20260416055914" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magnifying glass and calculator rest on financial documents with charts and data, emphasizing detailed analysis.
+- Keywords: bright, soft, light on subject, high angle photo, corner shot, centered composition, blurred, textured, light, bright colors, analogous colors, two tone, still-life, product, staged, text heavy, graphic design, photorealism, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://assets.asics.com/system/rebrand_media_libraries/6063/file.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of wooden hangers with engraved 'Onitsuka Tiger' logos, holding colorful garments, captured in bright natural light with a shallow depth of field.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, blurred, transparent, bright colors, analogous colors, autumnal colors, product, fashion, still-life, photorealism, vintage, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.asics.co.in/media/catalog/product/2/2/2203a340_200_fm_ft_glb-1.jpg?optimize=high&amp;bg-color=255%2C255%2C255&amp;fit=cover&amp;height=375&amp;width=500&amp;auto=webp&amp;format=pjpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pair of brown athletic pants with an elastic waistband and drawstring, displayed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, analogous colors, autumnal colors, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, cut-out
+
+#### Image 7
+
+<img src="https://www.asics.co.in/media/catalog/product/2/0/2011d302400_1.jpg?optimize=high&amp;bg-color=255%2C255%2C255&amp;fit=cover&amp;height=375&amp;width=500&amp;auto=webp&amp;format=pjpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man models a navy blue athletic t-shirt with light blue accents against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, analogous colors, pastel colors, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, cut-out
+
+#### Image 8
+
+<img src="https://www.asics.co.in/media/catalog/product/1/0/1011c284_400_sr_lt_glb.jpg?auto=webp&amp;format=pjpg&amp;width=640&amp;height=800&amp;fit=cover" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a colorful Asics running shoe with gradient midsole and 4D Guidance System text, on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, analogous colors, complementary colors, product, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.asics.co.in/media/catalog/product/1/2/1203a388_001_sl_lt_glb-8.jpg?optimize=high&amp;bg-color=255%2C255%2C255&amp;fit=cover&amp;height=375&amp;width=500&amp;auto=webp&amp;format=pjpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a black and blue Asics Gel-Kayano 20 running shoe with visible gel cushioning and mesh upper, on a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, complementary colors, bright colors, two tone, product, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.asics.co.in/media/catalog/product/1/0/1011c051_403_sl_lt_glb-1.jpg?optimize=high&amp;bg-color=255%2C255%2C255&amp;fit=cover&amp;height=375&amp;width=500&amp;auto=webp&amp;format=pjpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a light gray and pink Asics Gel-Kayano 32 running shoe with white sole and branding details.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, pastel colors, analogous colors, two tone, product, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+

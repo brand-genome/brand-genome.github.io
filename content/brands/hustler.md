@@ -139,3 +139,88 @@ visual_term_image_urls: {}
 - Clear space around the vertical logo should be equal to at least one third of the height of the logo.
 - The minimum size of the vertical logo should not be less than 7/16 inch in height for print usage.
 - For Web use, the minimum size of the logo should not be less than 60 pixels in height.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://powerchord.imgix.net/5faae4383f30f60001fe9709/60145b70688fef0001171ae7.jpg?auto=format" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man rides a yellow Hustler lawn mower across a sunlit grassy field with trees in the background.
+- Keywords: natural, bright, light glare, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, action, landscape, photorealism, text heavy, illustration, fully focused subject, shallow depth of field, bokeh effect, high contrast, high saturation, negative space
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/5e0bb01c7436084881f267a0/63c707b21990ee42f956125f_FasTrakSDX_1-p-500.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow and black commercial-duty Hustler Fastrak SDX riding lawn mower photographed in a studio setting with a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/5e0bb01c7436084881f267a0/5fa1ced1c8b0d22405ec01f2_DashXD-p-500.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow and black Husler Dash XD riding lawn mower photographed in a studio setting with a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/5e0bb01c7436084881f267a0/69bc4e90b46ed88ba1f57deb_Raptor_XL-Front-Quarter-p-500.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow and black Husler Raptor XL riding lawn mower with a black seat and large tires, photographed in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, corner shot, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/5e0bb01c7436084881f267a0/69a5a2b716494065729eedd5_WebHeaderRules-p-500.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing Hustler branded merchandise with bold text encouraging a review for a chance to win.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, audience perspective, solid, dark, textured, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/5e0bb01c7436084881f267a0/69bc4d1ab901d13e9b29465c_Raptor-X---front-left-quarter-p-500.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow and black Husler Raptor X riding lawn mower with a black seat and large tires, photographed in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, corner shot, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/5e0bb01c7436084881f267a0/63c6ffd8ec2d77bd3d9bd99e_FasTrak_4-p-500.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow and black Hustler commercial-duty riding lawn mower photographed in a studio setting with a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/5e0bb01c7436084881f267a0/63c71d63cad69e3bc55ab93f_superZ_1-p-500.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow and black Husler Super Z zero-turn lawn mower photographed in a studio setting with a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, rule of third, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/5e0bb01c7436084881f267a0/63c82c080a5c97154c255f3a_DieselZ_1-p-1080.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow Husler diesel riding lawn mower with black accents, shown in a studio setting against a white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, rule of third, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/5e0bb01c7436084881f267a0/63c850fe65513d089c0f2554_SurferPro_front3-4-p-500.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow Hustler lawn mower with black engine and wheels, photographed in a studio setting against a white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+

@@ -379,6 +379,91 @@ visual_term_image_urls: {}
 - The faculty announcement template provides an editable area for a headline and text block. A photo can be included and easily sized using the Photoshop template. A link to more information can also be added atthe bottom of the template.
 - Contact Bob Witchger, Web Communications bob_witchger@ncsu.edu to obtain the Bronto Templates. If you have questions, contact Web Communications at 919.515.9616.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://magazine.ncsu.edu/wp-content/uploads/2026/06/GORE-2-225x300.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red blazer holds papers in an office hallway with neutral walls and ceiling lights.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, bright colors, complementary colors, two tone, portrait, staged, amateur, photorealism, text heavy, illustration, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://admissions.ncsu.edu/wp-content/uploads/sites/30/2021/07/MAH4232-edited-scaled.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling students collaborate on a laptop in a bright, modern study space with blurred background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, light, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://design.ncsu.edu/industrial-design/wp-content/uploads/sites/12/2021/08/DSC00535-1024x576.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wall with the text 'WHAT IS ID?' above colorful sticky notes arranged in a scattered pattern.
+- Keywords: moderate, soft, light on subject, centered composition, high angle photo, vertical composition, solid, light, textured, bright colors, analogous colors, complementary colors, interior, still-life, amateur, typography, text heavy, graphic design, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://chancellor.ncsu.edu/wp-content/uploads/sites/27/2026/04/christina-koch-with-nc-state-students.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse young people and adults gathered closely, engaging in conversation with a woman in a dark polo shirt at the center.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://news.ncsu.edu/wp-content/uploads/2026/03/christina-koch-with-nc-state-students-1024x576.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a dark polo shirt speaks to a group of students in a casual, indoor setting, with focused attention and engaged expressions.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, rule of third, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://research.ncsu.edu/wp-content/blogs.dir/38/files/2026/01/AdobeStock_69069066-scaled.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing network of interconnected nodes and lines in blue tones against a dark background, resembling a digital or neural network.
+- Keywords: dark, colored, light on subject, centered composition, altered perspective, vertical composition, blurred, solid, monotone, aquatic colors, analogous colors, abstract, still-life, product, graphic design, illustration, typography, bokeh effect, shallow depth of field, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://quantum.ncsu.edu/wp-content/uploads/2023/08/image3-768x565-1-edited-300x169.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people attending a Quantum Information Club meeting in a lecture hall, viewed from the audience perspective.
+- Keywords: moderate, soft, light on subject, audience perspective, point of view shot, high angle photo, solid, blurred, light, monotone, analogous colors, bright colors, candid, group, amateur, text heavy, photorealism, graphic design, multiple focal points, partly focused subject, wide angle shot, asymmetry, low contrast, negative space
+
+#### Image 8
+
+<img src="https://cals.ncsu.edu/horticultural-science/wp-content/uploads/sites/32/2017/02/extension-thinkanddo-sweetpotatoes-092716-1200x675.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a red NC State shirt holds sweet potatoes outdoors on a sunny day with a blurred green background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, green, bright colors, analogous colors, two tone, portrait, staged, botanical, text heavy, photorealism, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://studyabroad.ncsu.edu/wp-content/uploads/sites/210/2025/09/Theodore-Nguyen-Cover-1-300x169.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling person takes a selfie in a vibrant, flower-covered room with glowing fishbowls and colorful lighting.
+- Keywords: colored, light on subject, soft, point of view shot, low angle photo, centered composition, textured, dark, pattern, bright colors, complementary colors, aquatic colors, selfie, candid, interior, photorealism, graphic design, botanical, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://dasa.ncsu.edu/wp-content/uploads/sites/76/2022/06/navigate_16x9_2022_2-300x169.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling and looking at a phone in a crowded outdoor plaza, one with a digitally added graduation cap, NC State branding visible.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, street, portrait, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

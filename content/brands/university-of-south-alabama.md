@@ -452,6 +452,91 @@ visual_term_image_urls: {}
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.southalabama.edu/_resources/images/landing/library.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red top stands in a library aisle, framed by bookshelves on both sides under bright, natural lighting.
+- Keywords: bright, natural, light on subject, centered composition, framed image, vertical composition, background as frame, textured, light, bright colors, analogous colors, complementary colors, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, isolated focal point, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.southalabama.edu/departments/alumni/images/anniversaryparty.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing with mascots and large '50' letters at a South Alabama Jaguars celebration event.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, textured, bright colors, complementary colors, analogous colors, group, staged, portrait, typography, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.southalabama.edu/colleges/artsandsci/art/images/art.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman paints on an easel in a bright art studio with other artists working in the blurred background.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, solid, bright colors, analogous colors, pastel colors, portrait, candid, amateur, incomplete art, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.southalabama.edu/org/jagmedia/images/benmorrisheadshot.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man with glasses and a checkered shirt stands outdoors, smiling, with a name tag and greenery in the background.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, textured, blurred, solid, two tone, analogous colors, bright colors, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.southalabama.edu/departments/communityengagement/images/handshake.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.southalabama.edu/departments/studentaffairs/titlenine/images/onlinetraining.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a light blue shirt works at a desk with a laptop, writing notes, in a bright, modern office setting.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, solid, light, pastel colors, analogous colors, monotone, portrait, staged, interior, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.southalabama.edu/colleges/soc/images/infosystemonline.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman in a striped sweater sits outdoors with a laptop, under a tree with autumn leaves, in a natural, candid portrait.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, solid, autumnal colors, analogous colors, two tone, portrait, candid, amateur, photorealism, incomplete art, wave pattern, shallow depth of field, fully focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.southalabama.edu/departments/academicsuccess/images/belongbanner1.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front view of Academic Services Center with greenery, overlaid text 'You belong here.' in bold white font.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, pattern, bright colors, analogous colors, pastel colors, architectural, botanical, interior, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.southalabama.edu/colleges/artsandsci/english/images/2026-haskell.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a middle-aged man with gray hair and beard, wearing a patterned shirt, set against a blurred green foliage background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, green, pastel colors, analogous colors, monotone, portrait, candid, amateur, photorealism, vintage, shallow depth of field, bokeh effect, isolated focal point, high contrast, natural lighting, negative space
+
+#### Image 10
+
+<img src="https://www.southalabama.edu/departments/sga/fyc/images/2025fycchristmasgrouppic.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young people in red shirts pose with a man in a Santa hat at a festive outdoor event, making hand gestures and smiling.
+- Keywords: light on subject, bright, colored, panorama view, centered composition, audience perspective, blurred, dark, textured, bright colors, two tone, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

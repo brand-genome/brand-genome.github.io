@@ -320,3 +320,88 @@ visual_term_image_urls: {}
 - DO NOT RECOLOR
 - Approved HireVue assets are available to enable consistent branding and communication. You MUST be logged into your @hirevue.com email address to access the full suite of assets which include: ## LOGOS ## PRESENTATION DECK ## EMAIL SIGNATURE ## FONTS ## LETTERHEAD ## PRODUCT IMAGERY ## PRODUCT IMAGERY FRAMES ## PHOTOGRAPHY ## ICONS
 - Share the external link with vendors and partners who need access to our logo and brand guide.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hirevue.com/wp-content/uploads/2025/09/09_12_NeurodiversityWebinarRecap_Big-scaled.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in an orange top writes in a notebook while using a laptop in a bright, modern home office.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, solid, bright colors, autumnal colors, analogous colors, portrait, interior, candid, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.hirevue.com/wp-content/uploads/2025/06/Manufacturing-hero_1x.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A composite image showing a warehouse worker and a mobile interface for a job interview scheduling app.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, corner shot, transparent, solid, textured, two tone, bright colors, analogous colors, candid, staged, product, graphic design, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, negative space, cut-out, asymmetry
+
+#### Image 3
+
+<img src="https://www.hirevue.com/wp-content/uploads/2019/02/canidate-taking-digital-interview.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses sits on a couch holding a bottle, with a dining area visible in the softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, wood, analogous colors, pastel colors, two tone, portrait, candid, interior, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.hirevue.com/wp-content/uploads/2025/06/Tech-and-telecom-header_2x.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A composite image showing a coding interface, a puzzle game, and a person working, arranged in a stylized, abstract layout with vibrant colors and geometric shapes.
+- Keywords: bright, soft, light on subject, corner shot, framed image, altered perspective, transparent, blurred, solid, bright colors, complementary colors, two tone, product, abstract, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, asymmetry, negative space, cut-out
+
+#### Image 5
+
+<img src="https://www.hirevue.com/wp-content/uploads/2025/08/swire_thumb.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a floral dress speaks during an interview, seated against a blue-lit curtain backdrop with overlaid text identifying her name and company.
+- Keywords: soft, colored, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, analogous colors, autumnal colors, two tone, portrait, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.hirevue.com/wp-content/uploads/2025/06/Public-sector-header_1x.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A composite image showing a video interview interface, candidate assessment dashboard, and a background of a monument with an American flag.
+- Keywords: bright, natural, light on subject, corner shot, altered perspective, centered composition, transparent, solid, blurred, bright colors, complementary colors, two tone, product, portrait, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, cut-out, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.hirevue.com/wp-content/uploads/2025/06/Industry-Retail-Header_1x.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green apron tending plants in a greenhouse, overlaid with a chat interface and game UI elements.
+- Keywords: natural, bright, light on subject, corner shot, framed image, centered composition, transparent, solid, blurred, bright colors, complementary colors, analogous colors, botanical, staged, portrait, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.hirevue.com/wp-content/uploads/2026/04/London_Website-Resource-Tile.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with bold text on a gradient background promoting a professional event for talent acquisition leaders.
+- Keywords: bright, soft, colored, centered composition, vertical composition, symmetric, gradient, solid, bright colors, complementary colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.hirevue.com/wp-content/uploads/2025/06/2_28_SkillsResume.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman works at a desk with a laptop, writing notes, in a modern office with a hexagonal patterned wall.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, pattern, textured, blurred, analogous colors, pastel colors, two tone, portrait, interior, candid, photorealism, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.hirevue.com/wp-content/uploads/2025/07/image-1-1.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Jane Butler, Talent Leader, seated indoors with a blurred outdoor background, smiling at the camera.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, transparent, bright, monotone, two tone, analogous colors, portrait, staged, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space, asymmetry
+

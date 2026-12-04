@@ -261,6 +261,91 @@ visual_term_image_urls: {}
 - Standard Email Signature Format: NAME Title Department Building and Room #
 - Sample Email Signature: Billy Bronco Official Mascot Department of Strategic Communications 121-5555 CAL POLY POMONA 3801 West Temple Ave. I Pomona CA 91768 T 909.869.xxxx I C xxx.xxx.xxxx I F xxx.xxx.xxxx E xxxxxx@cpp.edu I cpp.edu Follow CPP: Facebook I Twitter I Linkedln CAL POLY POMONA 3801 West Temple Ave. I Pomona CA 91768 T 909-869-5299 I C 909-869-1234 E bbronco@cpp.edu I cpp.edu Follow CPP: Facebook I Twitter I Linkedln
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cpp.edu/news/img/news/2026/01/watson-jalonda8.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a black turtleneck stands by a window with a cityscape background, arms crossed, in a professional portrait shot.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, transparent, dark, monotone, two tone, portrait, staged, fashion, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.cpp.edu/blc/img/fsl.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women posing with a Cal Poly Pomona mascot on a basketball court during a game.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, textured, blurred, bright colors, complementary colors, analogous colors, group, amateur, portrait, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.cpp.edu/aboutcpp/img/los-angeles.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunset cityscape with palm trees in the foreground and skyscrapers in the background, bathed in warm golden light.
+- Keywords: natural, soft, colored, bird eye view, high angle photo, centered composition, blurred, gradient, textured, sunset colors, analogous colors, pastel colors, architectural, landscape, sky, photorealism, vintage, graphic design, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, vanishing point
+
+#### Image 4
+
+<img src="https://www.cpp.edu/student-affairs/img/2025/campus-safety-annual-security-report.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two uniformed officers stand at an information desk labeled 'Information • Rideshare' in a well-lit indoor facility.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, framed image, transparent, solid, light, monotone, bright colors, analogous colors, candid, interior, architectural, text heavy, photorealism, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.cpp.edu/commencement/img/24ag-grad.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling graduates in caps and gowns pose with peace signs, wearing yellow and green stoles, at a sunny outdoor ceremony.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.cpp.edu/student-affairs/img/2025/fsl.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students at an outdoor campus event, engaging with informational displays and brochures on a table.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, blurred, bright, bright colors, complementary colors, analogous colors, candid, group, amateur, text heavy, graphic design, photorealism, wide angle shot, fully focused subject, multiple focal points, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://i0.wp.com/asi.cpp.edu/wp-content/uploads/2021/10/51300204557_686c5baedf_k.jpg?resize=768%2C512&amp;ssl=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige building with a grassy yard, outdoor seating, and a playground under a cloudy sky.
+- Keywords: natural, moderate, soft, corner shot, rule of third, audience perspective, textured, solid, light, monotone, analogous colors, pastel colors, architectural, landscape, amateur, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space, low contrast
+
+#### Image 8
+
+<img src="https://www.cpp.edu/outreach/img/24env-advising5-1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women engaged in conversation at a desk in an office setting with personal photos and plants in the background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, solid, wood, monotone, analogous colors, pastel colors, candid, interior, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.cpp.edu/giving/img/ssb-students1.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people walking under a modern glass and metal structure on a bright day, with architectural elements in the background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, transparent, textured, bright colors, analogous colors, autumnal colors, candid, street, group, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 10
+
+<img src="https://experts.cpp.edu/wp-content/uploads/2024/07/denisse-vasquez-guevara.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with glasses, wearing a black top and layered necklaces, against a plain light background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, analogous colors, soft colors, portrait, staged, beauty, photorealism, graphic design, vintage, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

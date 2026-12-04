@@ -194,6 +194,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.wku.edu/cebs/images/grh_small.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle architectural photo of a red brick building with columns and a cupola, framed by trees under a blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, framed image, textured, background as frame, bright colors, analogous colors, two tone, architectural, historical, landscape, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://www.wku.edu/financialaid/images/headers/cost-info-header.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women sitting outdoors in a park, engaged in conversation, with trees in the background and 'Cost Information' text overlay.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, text heavy, typography, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.wku.edu/adultservices/images/adult-learner_grad_200x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up side view of a graduate wearing a black cap with red tassel, blurred background suggesting a ceremony setting.
+- Keywords: natural, soft, light on subject, point of view shot, vertical composition, audience perspective, blurred, dark, textured, monotone, two tone, portrait, candid, live stage, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://acsapps.wku.edu/prod/wtlgifs/web_transparent.gif" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="http://www.wku.edu/_resources/videos/homepage-hero/campus-spotlight-poster.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a university campus with green lawns, classical buildings, and surrounding trees on an overcast day.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, textured, blurred, analogous colors, bright colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 6
+
+<img src="http://alumni.wku.edu/s/1580/images/expand.gif" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.wku.edu/admissions/images/.hero/bigredherohq.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a red costume runs toward an arched doorway, framed by two onlookers, under natural daylight.
+- Keywords: natural, dark, light on subject, framed image, centered composition, audience perspective, background as frame, textured, transparent, two tone, bright colors, monotone, candid, street, action, photorealism, silhouette, incomplete art, wide angle shot, fully focused subject, multiple focal points, vignette, negative space
+
+#### Image 8
+
+<img src="https://www.wku.edu/business/images/updatedchandlerhall.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling students in a classroom setting, wearing Western Kentucky University apparel, gathered around a laptop with stickers.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.wku.edu/seas/video/seas-video-hero-fallback.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a checkered shirt uses a yellow and black drill on a wooden surface in a dimly lit workshop.
+- Keywords: dark, soft, light on subject, point of view shot, rule of third, low angle photo, blurred, textured, monotone, autumnal colors, analogous colors, candid, still-life, amateur, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, low saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.wku.edu/community/images/cards-community5.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of cyclists in matching jerseys poses with bikes near the Golden Gate Bridge on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, eye level, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, group, candid, landscape, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -166,3 +166,88 @@ visual_term_image_urls: {}
 - Do Not Use as an "E"
 - When using the one-color logo on dark EC color backgrounds, please use the white version of the logo.
 - only use Fleet logo sized for email signatures
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.erskine.edu/wp-content/uploads/2026/06/US_Flag_Backlit-1536x1150.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: American flag waving in the wind against a clear blue sky, captured from a low angle.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, solid, gradient, bright colors, complementary colors, two tone, landscape, sky, still-life, photorealism, wave pattern, incomplete art, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, motion capture
+
+#### Image 2
+
+<img src="https://www.erskine.edu/wp-content/uploads/2023/10/Homecoming-Sims-family-1536x1024.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling people posing together outdoors in front of a brick building, wearing name tags and college apparel.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://451.imgix.net/erskine/public/files/8gkDosavIXs86lVBLRqX/Belk%20Hall.jpg?auto=format%2Ccompress" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front view of Belk Hall, a brick building with white doors, banners, and lampposts, framed in a circular crop with a text overlay.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, background as frame, analogous colors, autumnal colors, bright colors, architectural, historical, amateur, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://451.imgix.net/erskine/public/files/1irKxtJtwHxKkIrBzhsy/SOAR%20-%20group.jpg?w=1200" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students poses outdoors with Erskine College signs and apparel, celebrating their enrollment on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, solid, bright colors, analogous colors, complementary colors, group, candid, amateur, text heavy, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/erskinecollegesports.com/images/2025/11/20/2025-11-20176365809021312_01_30.213_Graphic.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three Erskine Football players recognized as All-Conference Carolinas, displayed in a graphic with team logos and text.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, framed image, pattern, textured, solid, two tone, analogous colors, bright colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://i0.wp.com/seminary.erskine.edu/wp-content/uploads/2022/11/Ministry-Resources-Pic-scaled.jpg?resize=980%2C364&amp;ssl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Holy Bible with glasses rests on a wooden table beside a laptop and notebook, bathed in soft, natural light.
+- Keywords: soft, natural, light on subject, rule of third, corner shot, audience perspective, blurred, wood, textured, monotone, analogous colors, autumnal colors, still-life, staged, interior, vintage, photorealism, text heavy, shallow depth of field, bokeh effect, isolated focal point, low saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://i0.wp.com/alumni.erskine.edu/wp-content/uploads/sites/7/2023/03/ABOUT-ERSKINE-COLLEGE-13.png?resize=800%2C244&amp;ssl=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students walking in a hallway with warm orange walls, one smiling, another looking ahead, with a 'JOB BOARD' text overlay.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, solid, textured, wood, autumnal colors, bright colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/erskinecollegesports.com/images/2026/5/4/2026_FB_Schedule-Website.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 2026 football schedule graphic for Flying Fleet with team logos, dates, and home/away indicators on a textured gray background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, rule of third, textured, pattern, solid, grayscale, two tone, monotone, graphic design, typography, staged, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/erskinecollegesports.com/images/2026/2/18/New_CC_POTW_Graphic.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design portrait of Fantine Cabry, Erskine Women's Golf Golfer of the Week, with maroon and gold background and text overlays.
+- Keywords: studio, soft, light on subject, centered composition, framed image, vertical composition, gradient, textured, solid, two tone, analogous colors, bright colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 10
+
+<img src="https://images.elevate-dxp.com/adobe/assets/urn:aaid:aem:6aeb5ff0-5f19-44e8-ba8f-992531aeac7e/as/bowl-of-cooked-vegetables.webp?width=1170&amp;crop=1.29p" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a white bowl filled with colorful vegetables, mushrooms, and kimchi, showcasing a healthy, vibrant meal.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, pattern, textured, bright colors, complementary colors, autumnal colors, still-life, product, candid, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
