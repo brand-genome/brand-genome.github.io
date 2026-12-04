@@ -202,6 +202,91 @@ visual_term_image_urls: {}
 - Body text should be laid out in two columns.
 - Three columns can also occasionally be used, for example where there are three key points being made, and each point uses a column. The text should be left justified. Never fully justify text.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://gggi.org/wp-content/uploads/2026/05/MAIN-EoI-Submission-Flow-4-1536x864.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured list of eight criteria for project eligibility, presented in a clean, text-heavy format with numbered boxes and blue borders.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://gggi.org/wp-content/uploads/2025/04/NSA_202504-Yeonchul_Yoo.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a suit and glasses against a dark green gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, gradient, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://gggi.org/wp-content/uploads/2025/08/Our-Collective-Journey-Colombia-1024x465.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline and programmatic solutions infographic highlighting environmental and economic policies with text-heavy design and purple accents.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, analogous colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://gggi.org/wp-content/uploads/2025/08/016-1024x683.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of men in suits seated at a conference table with microphones and a green flag, engaged in a formal meeting.
+- Keywords: moderate, natural, light on subject, audience perspective, centered composition, rule of third, blurred, dark, textured, monotone, two tone, analogous colors, candid, group, historical, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://gggi.org/wp-content/uploads/2025/09/GGGI-PART-01-361-300x200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large conference room filled with attendees seated at tables, facing forward, under bright overhead lighting.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, high angle photo, solid, textured, light, monotone, pastel colors, bright colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://gggi.org/wp-content/uploads/2025/09/CIV-Country-Brochure-Cover-724x1024.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of professionals in formal attire, framed within a graphic design layout for Côte d'Ivoire Country Program by GGGI.
+- Keywords: bright, natural, light on subject, centered composition, framed image, vertical composition, blurred, solid, transparent, two tone, bright colors, analogous colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://gggi.org/wp-content/uploads/2025/11/Flag_Gambia-scaled.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flag with horizontal red, white, blue, white, and green stripes, featuring diagonal gradient highlights.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, bright colors, complementary colors, analogous colors, abstract, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://gggi.org/wp-content/uploads/2026/02/SAFE-Jordan-Cover-141x200.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional brochure featuring a cow in a natural setting with text about a sustainable livestock processing facility in Amman, Jordan.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, high angle photo, blurred, solid, bright colors, analogous colors, two tone, portrait, staged, product, graphic design, text heavy, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://gggi.org/wp-content/uploads/2026/03/Jordan-Country-Brochure-141x200.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for GGGI's Jordan Country Program featuring architectural imagery, a speaker, and map elements.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, textured, blurred, gradient, bright colors, complementary colors, two tone, architectural, portrait, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://gggi.org/wp-content/uploads/2026/02/Senegal-Brochure-Cover-142x200.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Senegal's GGGI country program featuring a group photo with solar panels and text overlays.
+- Keywords: natural, bright, light on subject, centered composition, framed image, vertical composition, blurred, solid, textured, bright colors, complementary colors, two tone, group, portrait, candid, graphic design, text heavy, typography, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

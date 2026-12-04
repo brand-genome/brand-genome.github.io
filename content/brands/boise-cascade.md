@@ -273,6 +273,91 @@ visual_term_image_urls: {}
 - Our trade name is Boise Cascade Company, which can be shortened to “Boise Cascade” as the preferred reference.
 - PLEASE DO NOT: • Shorten our name to “Boise” • Use acronyms such as BC or BCC externally • Refer to the company as Boise Cascade Corporation, Boise, Inc., or Boise Cascade, LLC. • Use explanatory phrases (“formerly known as…”) • Refer to “Timber & Wood” as a division – it’s Wood Products • Abbreviate Building Materials Distribution to “BMD” if acronym is not widely familiar to the intended audience (e.g., in a news release or recruitment ad)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bc.com/wp-content/themes/boise-cascade-2020/assets/images/decor/decor-01@2x.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometric abstract design with a white diamond centered on a background split diagonally into green and lime green sections.
+- Keywords: bright, colored, light on subject, centered composition, corner shot, altered perspective, solid, gradient, background as frame, complementary colors, bright colors, two tone, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.bc.com/wp-content/uploads/2023/09/BC-Kettle-Falls-8.11.21-285-1_2000x1125.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a teal shirt and cap stands in front of a blurred wooden log background, with natural lighting and a focused portrait composition.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, framed image, textured, wood, blurred, analogous colors, bright colors, autumnal colors, portrait, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.bc.com/wp-content/themes/boise-cascade-2020/assets/images/decor/shape-02@2x.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagonal green rectangle on a white background, creating a minimalist abstract composition with negative space.
+- Keywords: bright, light on subject, soft, corner shot, centered composition, vertical composition, solid, transparent, light, monotone, two tone, bright colors, abstract, still-life, product, graphic design, typography, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, cut-out
+
+#### Image 4
+
+<img src="https://www.bc.com/wp-content/uploads/2024/07/BC-Careers-F.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in an orange shirt and glasses works on a wooden piece in a workshop, with tools and shelves in the background.
+- Keywords: natural, light on subject, bright, rule of third, point of view shot, centered composition, textured, blurred, pattern, bright colors, analogous colors, complementary colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.bc.com/wp-content/uploads/fly-images/12996/IMG_4606-0x0.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacks of Boise Cascade plywood at a construction site with wooden framing under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, wood, textured, solid, analogous colors, bright colors, two tone, architectural, product, still-life, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.millwork.bc.com/wp-content/uploads/2023/12/Green-Triangle-Wide-Image-300x222.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person views a product customization interface on a computer monitor in a bright, modern office setting.
+- Keywords: bright, natural, light on subject, point of view shot, corner shot, audience perspective, blurred, solid, bright colors, two tone, complementary colors, product, staged, interior, text heavy, graphic design, photorealism, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.bc.com/wp-content/themes/boise-cascade-2020/assets/images/decor/decor-02@2x.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A geometric abstract design with a white diamond centered on a dark and green background, creating a balanced and modern composition.
+- Keywords: bright, light on subject, soft, centered composition, corner shot, altered perspective, solid, dark, background as frame, two tone, complementary colors, analogous colors, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.bc.com/wp-content/uploads/2023/08/P3290398-min-scaled.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Wooden framing of a building under construction against a clear blue sky, with visible text on a beam.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, solid, wood, monotone, bright colors, analogous colors, architectural, sky, amateur, photorealism, text heavy, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 9
+
+<img src="https://www.bc.com/wp-content/uploads/2023/09/Bham29_2001x1125.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A construction worker in an orange shirt and white hard hat smiles while holding wood, with stacked BCI Joist materials in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, pattern, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.bc.com/wp-content/uploads/fly-images/13630/BCHouston083b-w-Sky-0x0.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two white semi-trucks loaded with building materials parked on a paved lot under a clear blue sky.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, solid, bright colors, analogous colors, two tone, product, staged, architectural, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

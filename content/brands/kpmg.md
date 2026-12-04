@@ -84,6 +84,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.werkenbijkpmg.nl/sites/default/files/styles/4x1__sizes_1500/public/usercontent/2305/it_audit.jpg.webp?h=680c2ec9&amp;itok=30tdX7YR" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling women in business attire, one pointing upward, against a blurred purple-toned urban background.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, audience perspective, blurred, gradient, textured, bright colors, pastel colors, analogous colors, portrait, group, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.werkenbijkpmg.nl/sites/default/files/styles/5x2__sizes_1650/public/usercontent/2410/mergers_acquisitions_vacatures_kpmg.jpg.webp?h=0cb39c14&amp;itok=MH_RskmK" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals conversing outdoors near a glass building, under a purple-toned lighting effect.
+- Keywords: colored, soft, light on subject, rule of third, audience perspective, centered composition, blurred, gradient, solid, monotone, analogous colors, candid, group, staged, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://kpmg.com/adobe/dynamicmedia/deliver/dm-aid--741b07b4-b75f-4d3d-81f5-e1f211bae866/finance-function-benchmarking.jpg?quality=82&amp;preferwebp=true" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two bar charts comparing client finance function costs and FTEs against benchmarks, using blue bars and numerical labels.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.werkenbijkpmg.nl/sites/default/files/styles/4x1__sizes_1400/public/usercontent/2207/ciaran_stage_scriptie_optie_a.jpg.webp?h=20e3ee4c&amp;itok=16l3uYnp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a striped shirt sits with a laptop, framed against a purple-blue gradient background with blurred office elements.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, gradient, blurred, solid, complementary colors, bright colors, two tone, portrait, staged, interior, graphic design, photorealism, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 5
+
+<img src="https://www.werkenbijkpmg.nl/sites/default/files/styles/3x2__sizes_600/public/usercontent/2311/thumbnail_audit_vacatures.png.webp?h=9de24e5a&amp;itok=wd6Cc9TB" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people laughing and socializing in a dimly lit, purple-hued bar or lounge setting.
+- Keywords: colored, light on subject, soft, point of view shot, rule of third, audience perspective, blurred, dark, gradient, analogous colors, pastel colors, candid, group, portrait, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, low contrast
+
+#### Image 6
+
+<img src="https://kpmg.com/adobe/dynamicmedia/deliver/dm-aid--2d6d4ff7-e28c-4505-8eee-c164a6729a8b/office-colleagues-discussing-legal.jpg?quality=82&amp;preferwebp=true" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate at a desk with computers against a vibrant purple background.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, audience perspective, solid, colored, bright colors, complementary colors, analogous colors, staged, portrait, group, photorealism, graphic design, cut-out, fully focused subject, multiple focal points, mid shot, high saturation, high contrast
+
+#### Image 7
+
+<img src="https://kpmg.com/adobe/dynamicmedia/deliver/dm-aid--a18a9b1e-10ba-4517-ab24-6283af0fa437/unlocking-governments-tech-future-pdf-thumbnail.png?quality=82&amp;preferwebp=true" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional man in glasses appears in a digital-themed background with KPMG branding and text about government technology transformation.
+- Keywords: colored, light on subject, soft, centered composition, vertical composition, rule of third, gradient, blurred, transparent, complementary colors, aquatic colors, two tone, portrait, staged, abstract, graphic design, text heavy, typography, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.werkenbijkpmg.nl/sites/default/files/styles/4x5__sizes_600/public/usercontent/2402/124839_vierkant.png.webp?h=2a479378&amp;itok=C7bVWLq3" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with shoulder-length hair, wearing a black blazer over a maroon top, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, analogous colors, monotone, portrait, staged, professional, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.werkenbijkpmg.nl/sites/default/files/styles/4x5__sizes_600/public/usercontent/2210/joop_3-2_002.png.webp?h=252f27fa&amp;itok=baxoBuKI" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a navy blazer and white shirt, arms crossed, against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.werkenbijkpmg.nl/sites/default/files/styles/5x2__sizes_1650/public/usercontent/2311/sap_manager_vacature_kpmg.png.webp?h=0cb39c14&amp;itok=cQT6GJJu" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of four people laughing and conversing in a modern office space under purple ambient lighting, holding drinks.
+- Keywords: colored, soft, light on subject, rule of third, audience perspective, centered composition, solid, blurred, dark, monotone, analogous colors, candid, group, interior, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

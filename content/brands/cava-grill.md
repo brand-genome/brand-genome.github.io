@@ -337,6 +337,91 @@ visual_term_image_urls: {}
 
 - We’ve always been guided by the values that grounded us when we founded our very first restaurant – a commitment to doing things the right way. We don’t cut corners, and we hold our brand and our teams to those standards of excellence, trust, and transparency.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/kugm9fp9ib18/1Ecl0xwYE42jFTMJR1ppyw/4ea626ae61db6b03ef5a90d396f79011/app-download_card-carousel_2.jpg?fm=webp&amp;w=479&amp;h=479&amp;fit=fill&amp;q=75" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying a food ordering app with a dish selection and customization options against a soft peach background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, pastel colors, bright colors, analogous colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/kugm9fp9ib18/6sDHnwbD4iBeGVYvT5pL1p/3063b33995a5bd22997ec5356c21b9cb/spindrift-half-tea-half-lemon_20231120_web.webp?w=716&amp;h=716&amp;fit=fill&amp;q=75" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a chilled, open Spindrift sparkling water can with condensation, showcasing its half tea & half lemon flavor against a light background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, pastel colors, analogous colors, two tone, product, still-life, staged, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, negative space, artificial shadow
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/kugm9fp9ib18/7GzOobVU7lLgLdqWGZKMEP/35b5b2aa7aa0cfb39016e6868b94ecfa/Low_Sodium_Spicy_Chicken_and_Avocado_Pita_20260320_web.webp?w=716&amp;h=716&amp;fit=fill&amp;q=75" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful wrap with grilled chicken, avocado, corn, and pickled onions on a white plate, shot in bright studio lighting.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, light, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/kugm9fp9ib18/3wQuGW7tD0FD4CRCHqFyhz/66fd5a522aa9352f8a25f5821b8e29bf/sweet-tea_20231120_web__1_.webp?w=716&amp;h=716&amp;fit=fill&amp;q=75" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clear glass filled with iced tea and ice cubes, condensation on the sides, against a light solid background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, analogous colors, autumnal colors, product, still-life, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/kugm9fp9ib18/1idxlOQGIZrpeeWfgoe8jY/33b6495509b4b4a9148c7cf9aeb53b11/crazy-feta_20240118.webp?w=716&amp;h=716&amp;fit=fill&amp;q=75" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a creamy, textured dip with dark specks in a white bowl against a plain white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, light, monotone, two tone, pastel colors, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, cut-out, high contrast
+
+#### Image 6
+
+<img src="https://shop.cava.com/cdn/shop/files/CAVA_ProductImages_WebstoreMerch_HotLikeHarissaTee-03.png?v=1761573785&amp;width=350" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brown T-shirt with red cursive text 'Hot LIKE HARISSA' and a yellow brand tag, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, analogous colors, monotone, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/kugm9fp9ib18/oNrVGGzhzv3detmauR4C6/8b189610907e6f8794b34c26ce85505d/chocolate-chip-oat-cookie_20231120_web.jpg?fm=webp&amp;w=716&amp;h=716&amp;fit=fill&amp;q=75" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A single chocolate chip cookie with sea salt on a white plate, shot from above against a light background.
+- Keywords: studio, hard, light on subject, bird eye view, centered composition, high angle photo, solid, light, bright, monotone, two tone, pastel colors, product, still-life, staged, photorealism, graphic design, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/kugm9fp9ib18/3E3PW7hA6bjv4E1t02rMzH/9b5ddaadf3a4a4c3b126942c3cf714f6/sparkling-water_20250806_web__1_.webp?w=716&amp;h=716&amp;fit=fill&amp;q=75" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of an Open Water sparkling water bottle with a blue wave design, set against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, aquatic colors, two tone, product, still-life, staged, graphic design, wave pattern, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/kugm9fp9ib18/7nTiQH8O4h4kzYTX6zlR5Y/d2852fedc7c4812d3ba0ae1f52d18344/Low_Sodium_Greek_Chicken_Pita_20260320_web.webp?w=716&amp;h=716&amp;fit=fill&amp;q=75" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wrapped gyro with grilled meat, vegetables, and feta cheese on a white plate against a light background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, light, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, fully focused subject, isolated focal point, close up shot, artificial shadow, high contrast, negative space
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/kugm9fp9ib18/4XHOVvzu1PLl5xHgIvG2dG/cbcd3283f72eebf4326098dfc911f903/byo_grains.webp?w=600&amp;h=600&amp;fit=fill&amp;q=75" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of bowls of rice with herbs, a spoonful lifted, and a 'BUILD YOUR OWN' banner on a tiled kitchen counter.
+- Keywords: bright, studio, light on subject, high angle photo, centered composition, corner shot, solid, light, textured, bright colors, monotone, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, artificial shadow, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

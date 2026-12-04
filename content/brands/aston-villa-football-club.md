@@ -228,6 +228,75 @@ visual_term_image_urls: {}
 - Mono Option (use rarely) There may be a requirement for a mono composite logo. This is based on Option One, but would incorporate the box from Option Two if needed. Only to be used on rare occasions when printing in black and white. Available on request.
 - Stacked Option (Use Rarely) In rare cases, for odd shaped designs, a stacked option may be needed. Available on request.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://astonvilla.shorthandstories.com/a5f4737e-5a53-4f48-8b4a-4f67bd09b9ab/assets/rncPU43dGU/53adba70-8a17-11ef-9efe-e7dda68b3e94-750x500.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Elegantly set dining table with wine glasses, cutlery, and napkins, captured in natural light with a shallow depth of field.
+- Keywords: natural, bright, light on subject, high angle photo, corner shot, centered composition, blurred, textured, wood, monotone, two tone, bright colors, still-life, interior, staged, photorealism, text heavy, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://astonvilla.shorthandstories.com/a8ce3774-8d68-41db-9b90-45d6d96c046a/assets/DaL3ioC3Vh/levy-villapark-food-270326-1007-750x500.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A display of appetizers including sliders, fried chicken, and tacos arranged on trays and bowls, with garnishes and a dark background.
+- Keywords: soft, light on subject, moderate, high angle photo, corner shot, rule of third, dark, blurred, solid, bright colors, autumnal colors, analogous colors, still-life, product, staged, photorealism, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://astonvilla.shorthandstories.com/1e073bef-7591-4d73-bedd-7e18bad77e08/assets/Yf00DEbRv2/26_mar_aston_villa_1-and-2_hr_-138-750x1125.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit, modern restaurant interior with red chairs, wooden booths, and stained glass windows, featuring ambient blue lighting and set tables.
+- Keywords: dark, colored, soft, corner shot, audience perspective, rule of third, textured, pattern, complementary colors, two tone, aquatic colors, interior, architectural, staged, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, vignette
+
+#### Image 4
+
+<img src="https://astonvilla.shorthandstories.com/7f0829a6-e7e9-404f-ad19-88455b76df10/assets/MVyCNN1l5s/b479ee80-8a19-11ef-b215-0b0a92c51dc4-1615x1077.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Elegantly set dining table in a modern stadium lounge with a view of Aston Villa's empty stands through large glass windows.
+- Keywords: moderate, soft, light on subject, centered composition, framed image, audience perspective, transparent, textured, blurred, analogous colors, autumnal colors, two tone, interior, architectural, still-life, photorealism, staged, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://astonvilla.shorthandstories.com/21362ff1-570a-4564-a64d-81b22fd52d2d/assets/dfzpRfrX2E/legends_9x16_v1-1080p-frame-0ms-1080x1920.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit entrance to Legends Lounge with wooden double doors, circular frosted glass, and illuminated signage above.
+- Keywords: dark, light on subject, soft, centered composition, vertical composition, audience perspective, solid, textured, monotone, two tone, architectural, interior, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://images.gc.avfcservices.co.uk/fit-in/1600x900/f505c520-6f69-11ef-a1a1-a3070a4b84e9.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in school uniforms collaborate at a table, writing on papers, with a historical quote visible on the wall behind them.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, rule of third, textured, solid, blurred, monotone, grayscale, two tone, candid, group, amateur, text heavy, photorealism, typography, multiple focal points, fully focused subject, mid shot, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://astonvilla.shorthandstories.com/a5f4737e-5a53-4f48-8b4a-4f67bd09b9ab/assets/mC6xJflo3b/53adba70-8a17-11ef-9efe-e7dda68b3e94-1190x794.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully set dining table with wine glasses, cutlery, and napkins under natural light, showcasing an elegant restaurant ambiance.
+- Keywords: natural, bright, light on subject, high angle photo, corner shot, rule of third, blurred, textured, dark, monotone, two tone, bright colors, still-life, interior, staged, photorealism, vintage, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://astonvilla.shorthandstories.com/a8ce3774-8d68-41db-9b90-45d6d96c046a/assets/u8AcFyAtM2/26_may_villa_v_liverpool__hr_-63-750x1056.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A musician performs live with an acoustic guitar and microphone, captured in black and white from the audience's perspective.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, vertical composition, blurred, textured, dark, grayscale, live stage, candid, portrait, photorealism, vintage, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

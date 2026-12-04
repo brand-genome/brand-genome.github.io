@@ -201,6 +201,91 @@ visual_term_image_urls: {}
 - Formal suit/casual suit
 - Market can choose coats or other dark clothes according to the temperature, and the style of single store should be consistent.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.byd.com/material/byd-site/europe-public/range-calculator/byd-dolphin/dolpnin.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white electric SUV drives on a road with a colorful striped wall in the background, captured in bright natural light.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, pattern, textured, bright colors, complementary colors, analogous colors, product, staged, action, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 2
+
+<img src="https://www.byd.com/material/byd-site/eu/about-byd-new/about-byd-pc.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern glass building complex with green rooftops, surrounded by parking lots and residential buildings against a mountainous backdrop.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, blurred, gradient, textured, bright colors, analogous colors, two tone, architectural, landscape, interior, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://media.byd.com/wp-content/uploads/2026/01/c5beeff2baa0a57a506bc6d950655483-t.png.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D rendered electric vehicle chassis with a blue blade battery, charging station, and warranty upgrade text in a clean studio environment.
+- Keywords: studio, soft, light on subject, high angle photo, centered composition, altered perspective, solid, transparent, light, two tone, bright colors, grayscale, product, staged, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.bydeurope.com/img/pdp-rail-transit-image-4.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic elevated train station with a sleek monorail, greenery, and modern architecture under a clear sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, altered perspective, gradient, textured, blurred, monotone, two tone, bright colors, architectural, staged, product, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://media.byd.com/wp-content/uploads/2025/10/d4903919188653fa236cb04fa85417bc-t.jpg.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a car's center console with white perforated seats, cup holder, and storage compartment in a studio-lit interior.
+- Keywords: studio, soft, light on subject, corner shot, high angle photo, centered composition, dark, textured, solid, monotone, two tone, grayscale, product, interior, staged, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.bydeurope.com/system/article_images/2023/06/721/file.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A BYD electric bus on display at a trade show with branding, attendees, and a modern exhibition setup.
+- Keywords: bright, light on subject, studio, centered composition, audience perspective, rule of third, textured, blurred, bright colors, analogous colors, aquatic colors, product, staged, interior, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.bydeurope.com/system/article_images/2024/10/756/file.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white BYD electric truck on display at an exhibition, featuring green branding and a modern design.
+- Keywords: bright, studio, light on subject, centered composition, low angle photo, audience perspective, solid, textured, monotone, two tone, bright colors, product, staged, architectural, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://media.byd.com/wp-content/uploads/2026/06/74c4ece76505fc25ad1f60bea5ec9e2c-t.jpg.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Ballet dancers in white tutus perform on grand stone stairs adorned with flowers, under blue-lit arches in an opulent theater.
+- Keywords: colored, light on subject, soft, low angle photo, centered composition, fish eye view, textured, dark, background as frame, pastel colors, complementary colors, two tone, staged, fashion, live stage, photorealism, symmetric, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://www.bydeurope.com/img/hero-intro-contact.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two white BYD ebus electric buses displayed in a futuristic, starry night setting with a modern architectural backdrop.
+- Keywords: studio, light on subject, soft, centered composition, low angle photo, altered perspective, gradient, dark, blurred, monotone, two tone, galaxy colors, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.byd.com/material/byd-site/europe-public/range-calculator/byd-seal/seal.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek silver BYD Seal electric sedan showcased in a minimalist studio setting with soft lighting and gradient background.
+- Keywords: studio, soft, light on subject, centered composition, rule of third, high angle photo, gradient, solid, light, monotone, pastel colors, analogous colors, product, staged, abstract, photorealism, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

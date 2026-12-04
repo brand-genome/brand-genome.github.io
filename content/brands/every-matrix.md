@@ -188,3 +188,88 @@ visual_term_image_urls: {}
 - The correct use of the company logo an colors on branded merchandise.
 - Always contact the design team for approval and new designs for future branded merchandise.
 - Here's an example of an incorrect use of our logo and colors on branded merchandise.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://everymatrix.com/wp-content/uploads/2026/05/White-labels-hold-utility-in-era-of-cost-control-2-300x158.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a white shirt with overlaid text promoting white labels in cost control, set against a blurred bright background.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, vertical composition, blurred, transparent, monotone, two tone, bright colors, portrait, staged, professional, typography, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://everymatrix.com/wp-content/uploads/2025/10/Frame-2147224870-300x173.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop and smartphone display a colorful online casino website with various slot games, showcasing vibrant graphics and a user-friendly interface.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, high saturation, complementary colors, product, still-life, staged, graphic design, cartoon, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, cut-out
+
+#### Image 3
+
+<img src="https://everymatrix.com/wp-content/uploads/2026/05/targeting-latam-growth-300x158.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit with text overlay promoting LATAM growth and localized technology.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, monotone, two tone, bright colors, portrait, staged, professional, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://everymatrix.com/wp-content/uploads/2026/02/EveryMatrix-Compliance-with-PCI-DSS.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A compliance certificate for EveryMatrix Software Limited with PCI DSS, issued by Integrity360, featuring red, black, and white design elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, pattern, textured, two tone, complementary colors, high contrast, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space
+
+#### Image 5
+
+<img src="https://everymatrix.com/wp-content/uploads/2026/05/Why-your-gamification-strategy-is-failing2-1-300x158.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man with arms crossed, overlaid with text about gamification gaps, set against a blurred bright background.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, vertical composition, blurred, transparent, monotone, pastel colors, two tone, portrait, staged, professional, text heavy, graphic design, typography, shallow depth of field, bokeh effect, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://everymatrix.com/wp-content/uploads/2025/12/veikkaus-2-1024x591.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop and smartphone display a vibrant 'Catsino Royale' slot game with bright colors, jackpot labels, and animated symbols.
+- Keywords: bright, colored, light on subject, centered composition, framed image, audience perspective, gradient, solid, bright colors, complementary colors, sunset colors, product, still-life, staged, graphic design, illustration, cartoon, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://everymatrix.com/wp-content/uploads/2025/10/Daniel-Clark-Looking-back-so-we-can-look-ahead-1-300x158.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Daniel Clark, Group Commercial Director, in a bright, blurred office setting with overlaid text and branding.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, blurred, transparent, monotone, two tone, bright colors, portrait, staged, interior, typography, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, negative space, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://everymatrix.com/wp-content/uploads/2026/05/Scaling-with-Intent_-What-Comes-After-Growth-1-300x158.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit with overlaid text discussing iGaming leadership challenges, set against a blurred bright background.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, rule of third, blurred, transparent, monotone, two tone, bright colors, portrait, staged, professional, text heavy, graphic design, typography, shallow depth of field, bokeh effect, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://everymatrix.com/wp-content/uploads/2025/10/Frame-2147224870-1-300x173.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop and smartphone displaying a sports betting website interface with dark theme, odds, and live match information.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, dark, transparent, monotone, two tone, product, staged, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://everymatrix.com/wp-content/uploads/2026/05/PR-EM-AGLC-3-300x158.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green background with white logos of EveryMatrix and AGLC, surrounded by 3D green cubes in corners.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, vertical composition, solid, textured, monotone, bright colors, analogous colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

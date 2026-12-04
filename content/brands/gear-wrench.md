@@ -368,3 +368,88 @@ visual_term_image_urls: {}
 - GEARWRENCH Molten Orange Red: 237, Green: 139, Blue: 0
 - GEARWRENCH Gray Red: 188, Green: 188, Blue: 190
 - GEARWRENCH Black Red: 6, Green: 0, Blue: 3
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gearwrench.com/sites/gearwrench/files/styles/product_medium/public/pim_images/GW_GWPTAW8_ANG_01_ANG_01.jpg?itok=lyZvxwSY" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A set of black socket wrenches and a Gearwrench adjustable wrench arranged neatly on a white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.gearwrench.com/sites/gearwrench/files/styles/product_medium/public/pim_images/GW_GWBC100_ENV_03.jpg?itok=XAJT83Pj" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A GearWrench 10A battery charger connected to a car engine, displayed with clear text and vibrant colors in a well-lit garage setting.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, point of view shot, blurred, textured, solid, bright colors, complementary colors, two tone, product, staged, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.gearwrench.com/sites/gearwrench/files/styles/product_medium/public/pim_images/GW_87201_APP_01.jpg?itok=SnH3x-gt" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand using a wrench to tighten a bolt under a vehicle, with a blurred background and focused foreground.
+- Keywords: bright, light on subject, natural, point of view shot, low angle photo, centered composition, blurred, textured, dark, monotone, two tone, staged, product, action, photorealism, incomplete art, close up shot, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.gearwrench.com/sites/gearwrench/files/styles/product_small/public/pim_images/GW_80033H_IMG-ANGLE.jpg?itok=VL_thFyj" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow and black GearWrench screwdriver is displayed against a clean white background, highlighting its design and branding.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.gearwrench.com/sites/gearwrench/files/styles/desktop_255x408/public/2023-12/crs_l1235cme-02_img_ang_01-2-6.png?itok=XwOXJwjj" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two black and yellow GearWrench screwdrivers displayed vertically against a plain white background.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, monotone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.apextoolgroup.com/sites/apextoolgroup/files/styles/medium/public/images/news/Acme%20Tools%20Presentation%20Team.png?itok=EHrUcaV7" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Seven men wearing face masks stand outdoors in front of a building, holding a framed award, under bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, solid, textured, bright colors, analogous colors, complementary colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.gearwrench.com/sites/gearwrench/files/styles/product_medium/public/pim_images/GW_MEGAMOD1024_ECOMM-updated.jpg?itok=Ia7DUIvF" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of orange and black GearWrench tools and workbenches displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.gearwrench.com/sites/gearwrench/files/styles/product_small/public/pim_images/GW_GWBVA8_IMG_MAIN_01.jpg?itok=LdXAyoU-" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange and black bench vise with metallic components, photographed against a clean white background in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, light, bright colors, two tone, analogous colors, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.gearwrench.com/sites/gearwrench/files/styles/product_medium/public/pim_images/GW_MEGAMODPRO_IMG_Main_01.jpg?itok=11NqT9TL" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and orange GearWrench tool chest with drawers open, displaying organized tools against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.gearwrench.com/sites/gearwrench/files/styles/product_small/public/pim_images/GW_83104_IMG-MAIN.jpg?itok=ATFdROd2" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Top-down studio shot of a black and silver metal container with embossed text on a white background.
+- Keywords: studio, bright, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+

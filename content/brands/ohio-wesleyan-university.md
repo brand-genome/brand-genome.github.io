@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.owu.edu/files/news/med_mo-cartnal-3.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman leans on a stone balcony of a historic building, gazing at a scenic town and countryside under a bright blue sky.
+- Keywords: natural, bright, light on subject, high angle photo, framed image, point of view shot, textured, blurred, analogous colors, bright colors, two tone, portrait, landscape, architectural, photorealism, historical, candid, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.owu.edu/files/news/med_hayley-sanders.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a maroon jacket stands on a sandy beach with the ocean and cloudy sky behind her.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, gradient, solid, analogous colors, aquatic colors, two tone, portrait, landscape, amateur, photorealism, wave pattern, incomplete art, fully focused subject, wide angle shot, multiple focal points, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.owu.edu/files/pages/square_sm_finals-week.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of friends posing with toy instruments and novelty glasses in front of a sparkly backdrop, creating a fun and playful photo booth scene.
+- Keywords: bright, light on subject, natural, centered composition, point of view shot, audience perspective, textured, pattern, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.owu.edu/files/pages/square_sm_deshawn-rode-rs131980-c-220713-deshawn-4-highres-s.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a black turtleneck smiles at the camera in an office setting with blurred computer screens in the background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, audience perspective, blurred, solid, light, monotone, two tone, dark, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.owu.edu/files/pages/square_sm_rs97792_summer-symposium-20-lpr.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black shirt stands beside a scientific poster at an indoor event, smiling at the camera.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, wood, textured, solid, bright colors, analogous colors, two tone, portrait, candid, amateur, text heavy, graphic design, illustration, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.owu.edu/files/news/med_selam-weldu-20-right-impact-fellowship-in-new-york.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women working on laptops at a table, one with a marble case and a 'Grace Hopper' sticker, the other with a pink water bottle nearby.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, transparent, pattern, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.owu.edu/files/news/med_armando-polizzi-19-alaska-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person balancing on a log over a rushing stream in a forested, rocky landscape.
+- Keywords: natural, moderate, light on subject, rule of third, point of view shot, centered composition, textured, dark, wood, monotone, aquatic colors, analogous colors, landscape, candid, amateur, photorealism, incomplete art, wave pattern, fully focused subject, wide angle shot, multiple focal points, asymmetry, low saturation
+
+#### Image 8
+
+<img src="https://www.owu.edu/files/news/med_luke-przybys-2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men posing together in front of a MetroHealth branded backdrop at a professional event.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, textured, bright colors, analogous colors, pastel colors, portrait, group, staged, typography, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.owu.edu/files/news/med_image-4-2.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women pose on a hilltop overlooking a lush valley with mountains and clouds in the background.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, dark, monotone, analogous colors, low saturation, landscape, group, amateur, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, low contrast
+
+#### Image 10
+
+<img src="https://www.owu.edu/files/news/med_andy-weisgerber-2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat works at a biosafety cabinet, handling lab equipment with precision in a well-lit laboratory setting.
+- Keywords: bright, light on subject, soft, point of view shot, rule of third, vertical composition, solid, transparent, light, bright colors, analogous colors, two tone, candid, interior, action, photorealism, text heavy, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -198,3 +198,88 @@ visual_term_image_urls: {}
 - M: 042 G: 124
 - Y: 083 B: 055
 - K: 024
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/I0-FX-1AFFAAEN_l_f926188e-6762-4ccc-ae26-365005120df3.jpg?v=1753911837&amp;width=1946" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style tin box with green sticks and matching packaging, arranged neatly on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, corner shot, solid, light, two tone, analogous colors, pastel colors, product, still-life, staged, vintage, typography, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/STAT-06_01_adl_640f5174-2ff6-4128-933b-7d11fcc4798a.jpg?v=1753901740&amp;width=360" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Handwritten notes and a pen rest on a wooden table, with soft natural light highlighting the scene.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, rule of third, wood, blurred, textured, monotone, analogous colors, two tone, still-life, interior, staged, text heavy, photorealism, vintage, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, low contrast
+
+#### Image 3
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/EZ049YE_l_a8b50133-57ac-45d4-8542-9b2ac7c59dd8.jpg?v=1753912032&amp;width=360" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow paper object folded into a standing shape, photographed against a clean white background with soft shadows.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, light, monotone, pastel colors, bright colors, product, still-life, staged, graphic design, photorealism, incomplete art, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/12883006_l_93d1e8b0-9597-490e-ab45-07c5fd735856.jpg?v=1753916012&amp;width=533" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful embroidered floral notebook with Japanese text on an orange band, presented against a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, textured, light, bright colors, pastel colors, analogous colors, product, still-life, botanical, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 5
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/STAT-35_l-2_d021c58b-0f40-43fc-a5f9-0a9c51c8ece6.jpg?v=1753935729&amp;width=1946" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black fountain pen with a gold nib and cap lies beside its cap on a clean white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/I0-JD-1AFFAAAA_l_aaaa8a3f-858a-448c-a7e9-2ab2d2b0e8a1.jpg?v=1753911751&amp;width=1946" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glossy black bear-shaped object photographed against a plain white background in a studio setting.
+- Keywords: studio, light on subject, soft, high angle photo, centered composition, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/2001_01_adl-2_d342bbdf-c74c-409f-abb9-0faab52a9971.jpg?v=1753925488&amp;width=940" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An open notebook with a maroon cover and blank white pages, placed on a dark textured surface.
+- Keywords: soft, moderate, light on subject, bird eye view, centered composition, vertical composition, solid, textured, dark, two tone, monotone, product, still-life, staged, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/TTLB-INK-RE_l-2_4920d5da-6797-4478-8b5c-5b47100c5e29.jpg?v=1753935913&amp;width=360" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style glass ink bottle with a ribbed stopper and black label, set against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, dark, product, still-life, staged, vintage, photorealism, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+
+#### Image 9
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/Y-20W_01_adl-2_5c3ddd4f-87b6-49a9-be13-d36738f5a72f.jpg?v=1753913544&amp;width=1946" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a denim shirt holds a red toolbox against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, two tone, complementary colors, product, staged, portrait, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://araujoesobrinho.pt/cdn/shop/files/TTLB-CLP-32SV_l-2_17e21f66-474b-46f1-a420-d6d56c3f35fd.jpg?v=1753897968&amp;width=360" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a silver binder clip with its black packaging featuring white text and a large number 32.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, grayscale, two tone, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, artificial shadow, negative space
+

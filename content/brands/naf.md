@@ -215,3 +215,88 @@ visual_term_image_urls: {}
 - When sending a document electronically, use the electronic letterhead. Electronic letterhead should only be used for documents sent by email. Do not print on electronic letterhead.
 - All NAF presentations should use the NAF PowerPoint template shown here with Tahoma for the copy. These presentations include all speaking opportunities, professional development, trainings, webinars and new business opportunities. This template was developed to allow for optimal use of space, however text should still be limited. PowerPoints are designed to support the presenter.
 - Keep the information per slide limited. Less is more!
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn11.bigcommerce.com/s-ycs2wd/images/stencil/160w/products/404/1261/AOE-BG410__35397.1770049582.jpg?c=2" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cream-colored tote bag with black handles and logos for 'Academy of Engineering' and 'NAF' displayed prominently on the front.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, two tone, bright colors, monotone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://cdn11.bigcommerce.com/s-ycs2wd/images/stencil/500x659/products/309/967/nameafuture_merch_Tote_Navy_Campaign__17719.1654589597.png?c=2" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A navy blue tote bag with white and yellow text and graphics promoting skills and future success, displayed against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, dark, light, monotone, two tone, aquatic colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://naf.org/wp-content/uploads/2023/11/NAF-students-engineering.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three girls in yellow shirts work on a robot in a classroom setting, smiling and collaborating.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, solid, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, multiple focal points, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://naf.org/wp-content/uploads/2023/10/naf-academy-of-engineering-students-rtx-1-700x635.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and two boys engage in a hands-on STEM activity, building a structure with sticks and string at a table.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, incomplete art, fully focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://cdn11.bigcommerce.com/s-ycs2wd/images/stencil/500x659/products/419/1299/BG637__40899.1775744749.jpg?c=2" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray drawstring bag with a front pocket and logos for 'Academy of Health Sciences' and 'WV' displayed prominently.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://naf.org/wp-content/uploads/AOHS-Blog-Header--700x394.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female healthcare student in scrubs with a stethoscope, standing in a clinic setting, holding a clipboard, with logos overlaid.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, aquatic colors, analogous colors, bright colors, portrait, candid, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://naf.org/wp-content/uploads/NAF-Students-Phelps-ACE-High-School-1-700x396.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women in green shirts and helmets stand near a tree, one using a phone, in a bright outdoor setting.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, wood, solid, bright colors, analogous colors, two tone, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/mb5xi7u8wemi/1uSy9Zdx3e82R2Vxy9rppg/39f1d900cc4fe7cd44a4e92c06700dd1/RTX_Webinar_ASH_Thumbnail__1_.png?w=500" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children in green shirts at a classroom table, celebrating engineers in STEM, with a focus on a young girl in the foreground.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, point of view shot, blurred, wood, textured, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://cdn11.bigcommerce.com/s-ycs2wd/images/stencil/500x659/products/288/979/pullover_gold__25299.1655311837.jpg?c=2" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men modeling a bright yellow hoodie with green text on the back, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, monotone, analogous colors, product, fashion, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, symmetric, high saturation, negative space
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/mb5xi7u8wemi/7s3DQo6403bu6HjqdOEdXW/a7b1381fdba3832ab3c73f1b6308317c/image.png?w=650" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a student certificate download interface with text fields, buttons, and a table listing names, graduation years, and codes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, product, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, asymmetry
+

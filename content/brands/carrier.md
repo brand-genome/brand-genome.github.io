@@ -259,6 +259,91 @@ visual_term_image_urls: {}
 - This architecture requires many market brands to incorporate the new UTC brand bar to solidify the connection to United Technologies.
 - This change applies only to market-facing brands. Product brand identifiers (i.e. CO2OLtec, HybridCO2OL...) are not impacted.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://a.mktgcdn.com/p/nhiruvUggyjfWIXNwVTI7QVrlh4FyKLYe1sQ7LGgbR4/1050x591.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technician in red demonstrates an HVAC unit to a couple outside a light blue house on a sunny day.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, solid, light, pastel colors, bright colors, complementary colors, staged, product, group, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://images.carriercms.com/image/upload/w_auto,c_lfill,f_auto,q_auto/v1736199292/bryant/people/a-bryant-dealer-shows-a-woman-heat-pump-repair-options.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in a modern kitchen reviewing a brochure, one in a red polo shirt, with natural light and kitchen details in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, interior, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://images.carriercms.com/image/upload/w_auto,c_lfill,f_auto,q_auto/v1757958400/bryant/people/a-bryant-dealer-installs-a-properly-sized-air-conditioner.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technician inspects a Bryant air conditioning unit outdoors, using tools while kneeling on grass beside a house.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, solid, wood, analogous colors, monotone, pastel colors, staged, product, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://images.carriercms.com/image/upload/w_auto,h_400,c_lfill,g_center,q_auto,f_auto/v1776773886/carrier/commercial-hvac-europe/banners/N2536A_banniere_site_CDU_pc_carrier_FR.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing Carrier CDU data center solutions with server racks and product units in a blue-toned, studio-lit environment.
+- Keywords: colored, studio, light on subject, centered composition, panorama view, high angle photo, gradient, dark, blurred, monotone, two tone, aquatic colors, product, architectural, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://images.carriercms.com/image/upload/w_auto,ar_2.0,c_lfill,q_auto,f_auto/v1736199296/bryant/people/a-bryant-dealer-shows-a-woman-the-best-air-conditioner-options-for-her-home.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technician in uniform discusses services with a smiling elderly woman in a bright, modern home interior.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, light, textured, analogous colors, neutral colors, monotone, staged, interior, portrait, photorealism, illustration, fully focused subject, mid shot, shallow depth of field, natural lighting, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://images.carriercms.com/image/upload/w_auto,c_lfill,q_auto,f_auto/v1570674987/bryant/products/ductless/vertical-air-handling-indoor-unit-model-40VMV.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray industrial HVAC unit photographed against a plain white background, showcasing its front and side panels with visible ports and vents.
+- Keywords: studio, light on subject, soft, vertical composition, centered composition, corner shot, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, mid shot, cut-out, negative space, symmetric
+
+#### Image 7
+
+<img src="https://images.carriercms.com/image/upload/w_auto,c_lfill,q_auto,f_auto/v1567002943/carrier/carrier-university/people/carrier-first-engineering-class-training-then-and-now.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vintage group portrait of men in suits, arranged in rows, with natural lighting and a textured, blurred background.
+- Keywords: natural, moderate, light on subject, centered composition, panorama view, audience perspective, textured, blurred, dark, grayscale, monotone, two tone, group, portrait, historical, vintage, photorealism, incomplete art, multiple focal points, partly focused subject, wide angle shot, high contrast, asymmetry, low saturation
+
+#### Image 8
+
+<img src="https://images.carriercms.com/image/upload/w_auto,c_lfill,f_auto,q_auto/v1750777451/bryant/people/bryant-dealer-inspects-cold-climate-heat-pump.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technician in a red shirt inspects a Bryant air conditioning unit outdoors, using a tablet.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, blurred, textured, wood, bright colors, complementary colors, two tone, product, staged, portrait, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://images.carriercms.com/image/upload/w_auto,c_lfill,q_auto,f_auto/v1719432774/bryant/products/ventilators/preferred-vertical-energy-recovery-ventilator-ERVXXSV.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Bryant HVAC unit with four duct openings and a digital display, set against a plain white background.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://images.carriercms.com/image/upload/w_auto,c_lfill,f_auto,q_auto/v1743165088/bryant/people/a-woman-is-upset-at-air-conditioner-smell-in-home.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with red hair in a white shirt covers her mouth in shock in a bright kitchen with blurred background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, background as frame, bright colors, analogous colors, monotone, portrait, staged, interior, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

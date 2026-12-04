@@ -175,6 +175,91 @@ visual_term_image_urls: {}
 - シンボルとロゴタイプの組み合わせを「シンボルロゴ」と呼びます。シンボルロゴには全部で5つのタイプがあります。
 - 5タイプのシンボルロゴは、それぞれ十分検討したうえでシンボルとロゴを組み合せてあります。原則として、これ以外のやり方で、シンボルとロゴタイプを組み合わせることはできません。
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.kyushu-u.ac.jp/f/60848/Discover-the-Research1038_758.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view through a glass grid overlooking a cityscape with bold white text 'DISCOVER THE RESEARCH' overlaid.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, framed image, transparent, textured, background as frame, bright colors, aquatic colors, complementary colors, architectural, landscape, interior, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, pixelated image, symmetric
+
+#### Image 2
+
+<img src="https://www.kyushu-u.ac.jp/f/52884/Discovery.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster with diagonal striped patterns and text 'DISCOVERY 2016-2017' from Kyushu University.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, vertical composition, pattern, textured, transparent, analogous colors, pastel colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, vanishing point
+
+#### Image 3
+
+<img src="https://www.kyushu-u.ac.jp/f/46503/sprintars.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful weather map of East Asia showing temperature or precipitation patterns with vivid gradients and country outlines.
+- Keywords: bright, colored, light on subject, bird eye view, panorama view, centered composition, solid, gradient, bright colors, aquatic colors, complementary colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.kyushu-u.ac.jp/img/target/graduate/writing.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a fountain pen on a document with a wooden stamp, evoking vintage legal or formal writing.
+- Keywords: soft, moderate, light on subject, corner shot, low angle photo, rule of third, blurred, dark, textured, monotone, autumnal colors, two tone, still-life, staged, product, vintage, text heavy, photorealism, shallow depth of field, isolated focal point, partly focused subject, high contrast, vignette, negative space
+
+#### Image 5
+
+<img src="https://www.kyushu-u.ac.jp/f/38728/img_flow_new.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated flowchart showing the process of depositing funds to Kyushu University, with buildings and steps labeled in Japanese.
+- Keywords: bright, natural, soft, centered composition, vertical composition, rule of third, solid, transparent, pastel colors, bright colors, two tone, illustration, graphic design, architectural, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.kyushu-u.ac.jp/img/target/student/people-writing.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands writing with pens on paper, showing a group of people in a classroom or meeting setting.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, blurred, solid, dark, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.kyushu-u.ac.jp/f/62661/04_hougaku_p-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage-style graphic for Kyushu University Faculty of Law, featuring campus buildings, blooming flowers, and text in 2026.
+- Keywords: natural, bright, soft, centered composition, vertical composition, corner shot, pattern, textured, solid, pastel colors, two tone, analogous colors, architectural, botanical, landscape, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.kyushu-u.ac.jp/contents_file/contents_files/loader/1/Notice/3093/img/0743c29d156363a19136512fcae89f05a7982213/default/eyecatching.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional poster for a museum renovation opening, featuring natural specimens and bold Japanese text over a collage background.
+- Keywords: bright, natural, light on subject, centered composition, corner shot, altered perspective, textured, pattern, transparent, bright colors, complementary colors, analogous colors, still-life, architectural, historical, graphic design, typography, text heavy, multiple focal points, partly focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.kyushu-u.ac.jp/f/50751/bridging-the-gap.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand draws a bridge between wooden blocks with a stick figure walking across, symbolizing problem-solving or connection.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, altered perspective, solid, light, textured, monotone, pastel colors, two tone, staged, still-life, abstract, illustration, incomplete art, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, artificial shadow
+
+#### Image 10
+
+<img src="http://kouenkai.student.kyushu-u.ac.jp/_src/4310/img20210205133120310472.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people playing baseball on a grassy field under a clear blue sky with mountains in the background.
+- Keywords: natural, bright, light on subject, high angle photo, vertical composition, rule of third, textured, blurred, gradient, bright colors, analogous colors, action, amateur, candid, photorealism, incomplete art, live stage, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, motion capture
+
+
 ## Additional Properties
 
 | Property | Value |

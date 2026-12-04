@@ -75,6 +75,75 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.theconversation.com/files/733881/original/file-20260505-71-im48u5.jpg?ixlib=rb-4.1.0&amp;q=45&amp;auto=format&amp;w=600&amp;h=790&amp;fit=crop&amp;dpr=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of circular rock formations in a desert landscape, showing geological patterns and textures.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, textured, solid, dark, grayscale, monotone, two tone, landscape, abstract, historical, photorealism, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://images.theconversation.com/files/740182/original/file-20260605-57-70lfgi.jpg?ixlib=rb-4.1.0&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blue-lit abstract image of stacked, glowing objects resembling fish or blades arranged vertically on a dark textured surface.
+- Keywords: colored, dark, light on subject, centered composition, vertical composition, high angle photo, textured, wood, monotone, aquatic colors, abstract, still-life, interior, graphic design, incomplete art, fully focused subject, multiple focal points, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://images.theconversation.com/files/736667/original/file-20260519-57-ize2as.jpg?ixlib=rb-4.1.0&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of people watching a large orca in an aquarium tank, illuminated by blue underwater light.
+- Keywords: natural, dark, light on subject, audience perspective, centered composition, framed image, gradient, textured, bright, aquatic colors, monotone, two tone, underwater, candid, group, photorealism, silhouette, incomplete art, shallow depth of field, isolated focal point, dark focal point, high contrast, negative space
+
+#### Image 4
+
+<img src="https://images.theconversation.com/files/738534/original/file-20260528-58-q198qb.jpg?ixlib=rb-4.1.0&amp;q=45&amp;auto=format&amp;w=754&amp;h=503&amp;fit=crop&amp;dpr=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gallery space with the word 'ASHAMED' in large letters, two framed artworks, and reflective flooring under bright studio lighting.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, high angle photo, solid, light, textured, bright colors, two tone, complementary colors, architectural, interior, still-life, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://d329ms1y997xa5.cloudfront.net/sites/900/banner/Libguides_header-2.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic architectural shot of Macquarie University buildings with overlaid text 'Subject and Research Guides' and a magenta graphic element.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, horizontal composition, textured, transparent, blurred, sunset colors, analogous colors, bright colors, architectural, landscape, interior, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://images.theconversation.com/files/738529/original/file-20260528-58-p8pyv2.jpg?ixlib=rb-4.1.0&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Visitors observe a museum exhibit with artifacts displayed on a wall and a long glass case in the foreground.
+- Keywords: moderate, soft, light on subject, audience perspective, centered composition, point of view shot, solid, dark, textured, monotone, analogous colors, interior, candid, still-life, vintage, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://images.theconversation.com/files/738533/original/file-20260528-69-r72jtn.jpg?ixlib=rb-4.1.0&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of vintage ashtrays with Aboriginal-inspired artwork arranged on a dark surface, photographed from above.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, dark, textured, bright colors, analogous colors, autumnal colors, still-life, product, staged, vintage, illustration, graphic design, fully focused subject, multiple focal points, close up shot, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://images.theconversation.com/files/738535/original/file-20260528-57-ntsvzo.jpg?ixlib=rb-4.1.0&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people stand before a large wall text installation in a bright gallery space, discussing the artwork.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, solid, light, monotone, grayscale, two tone, architectural, interior, abstract, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -309,3 +309,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/pedagogic_activities_tablet_webp/9/6/6/8/122378669-1-fre-FR/fb7f381d6e59-CH-2025-Site-internet-1528-x-1528-1-.webp.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child in a nightcap reads a book, surrounded by magical elements like stars, snowflakes, and a whimsical landscape under a dark blue sky.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, dark, pattern, bright colors, complementary colors, analogous colors, illustration, abstract, still-life, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/pedagogic_activities_tablet_webp/5/9/3/7/120257395-1-fre-FR/2e6fea651f7d-cclw16_0332.webp.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular marble room with a central table, stone walls, and a grotto visible through open doors.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, textured, pattern, solid, monotone, two tone, analogous colors, architectural, interior, still-life, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, symmetric, vanishing point, negative space
+
+#### Image 3
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/article_vignette_tablet_webp/5/4/6/0/120590645-1-fre-FR/ec6a9e92687e-Chateau-de-Rambouillet-facade-sur-jardins-vignette-509px.webp.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grand stone chateau with manicured gardens under a clear blue sky, showcasing classical architecture and lush greenery.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, high angle photo, gradient, textured, pastel colors, analogous colors, bright colors, architectural, landscape, botanical, photorealism, historical, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/pedagogic_activities_tablet_webp/1/9/1/4/120664191-2-fre-FR/be5b2295a907-764x764.webp.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in historical costume with peacock feathers addresses a group of children in a museum setting with tapestry and white doors in the background.
+- Keywords: natural, soft, light on subject, audience perspective, low angle photo, point of view shot, textured, pattern, solid, bright colors, complementary colors, analogous colors, historical, group, candid, vintage, photorealism, multiple focal points, partly focused subject, mid shot, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/article_vignette_tablet_webp/6/8/5/3/120583586-1-fre-FR/8b30c3db45c0-Salle-a-manger-des-presidents-vignette-509px.webp.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Elegantly set formal dining room with long table, chandeliers, floral centerpiece, and classic white decor.
+- Keywords: bright, soft, light on subject, centered composition, framed image, audience perspective, solid, textured, light, pastel colors, monotone, bright colors, interior, staged, architectural, photorealism, vintage, illustration, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/pedagogic_activities_tablet_webp/2/2/2/1/122281222-1-fre-FR/214a826548cd-Visuels-format-site-internet-1528x1528px-5-.webp.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two children explore an ornate historic room, one pointing upward toward detailed woodwork and a bright window.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, framed image, textured, wood, pattern, analogous colors, monotone, two tone, interior, candid, historical, photorealism, vintage, incomplete art, multiple focal points, fully focused subject, wide angle shot, asymmetry, high contrast, vanishing point
+
+#### Image 7
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/pedagogic_activities_tablet_webp/1/3/1/3/121613131-1-fre-FR/e6373e89ca79-36.webp.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage tea set with floral patterns and shortbread cookies arranged on a tiered tray, captured in soft natural light.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, framed image, pattern, textured, blurred, pastel colors, analogous colors, bright colors, still-life, product, interior, vintage, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/contact_photo_tablet_webp/7/4/1/0/120050147-1-fre-FR/80624721d101-AN.webp.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair in a black top stands against a textured golden and beige background, smiling at the camera.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, solid, monotone, two tone, dark, portrait, staged, amateur, photorealism, incomplete art, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/pedagogic_activities_tablet_webp/1/3/6/8/121318631-1-fre-FR/efeb840e895f-764x764-couverture-article-.webp.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red-haired child sits on a wooden floor playing a green accordion labeled 'Gaston' in a cozy, cluttered room.
+- Keywords: natural, soft, light on subject, low angle photo, corner shot, centered composition, textured, wood, solid, pastel colors, analogous colors, bright colors, interior, still-life, candid, illustration, cartoon, graphic design, fully focused subject, mid shot, multiple focal points, asymmetry, high saturation
+
+#### Image 10
+
+<img src="https://www.chateau-rambouillet.fr/var/cmn_inter/storage/images/_aliases/pedagogic_activities_tablet_webp/5/5/6/7/121217655-1-fre-FR/81c72c127dc5-764x764-couverture-article-.webp.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a castle silhouette against a purple moon with floating magical objects and an orange sky.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, high angle photo, gradient, solid, bright, pastel colors, two tone, sunset colors, illustration, abstract, architectural, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, silhouette, negative space, high contrast
+

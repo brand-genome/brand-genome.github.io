@@ -372,6 +372,91 @@ visual_term_image_urls: {}
 - Only one job title may be shown on each card. If an individual has multiple job titles, separate cards should be created.
 - A pre-printed, full bleed letterhead template is available. Copy should be typed in the Helvetic Neue Light brand font, 9pt in size with 14pt leading. Margins for the body copy are as follows: Top: 2.25" Bottom: 2.25" Left: 1.5" Right: 1.5"
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www2.acadiau.ca/files/images/Page%20Images/Page%20Images%20-%20Future%20Students/OpenHouseWalk.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three young women walking together on a campus path, smiling and laughing in a sunny outdoor setting.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, vintage, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www2.acadiau.ca/assets/images/2/CitadelHillConstruction-8180b8a8.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of a modern cityscape with a white domed building, green hill, and construction cranes under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, solid, bright colors, analogous colors, complementary colors, architectural, landscape, cityscape, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, symmetric
+
+#### Image 3
+
+<img src="https://www2.acadiau.ca/assets/images/e/Education_Elementary_Classroom-24179025.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teacher and student interact in a classroom, with the teacher holding a book and the student smiling, against a chalkboard with math and notes.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, blurred, dark, bright colors, analogous colors, pastel colors, candid, portrait, amateur, photorealism, text heavy, typography, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www2.acadiau.ca/assets/images/6/CoOpVineyard-8fa101c2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people walking along a dirt path under a large autumn tree in a vineyard landscape.
+- Keywords: natural, bright, light on subject, rule of third, framed image, audience perspective, textured, blurred, autumnal colors, bright colors, analogous colors, landscape, candid, group, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, silhouette, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://www2.acadiau.ca/files/au2017/images/Page%20Images%20-%20Virtual%20Tour/Slide5Gal%20-%20Classroom/pic_slide5_class3.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black shirt speaks on stage with a presentation screen behind him, featuring names and logos.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, blurred, dark, solid, monotone, two tone, live stage, portrait, candid, text heavy, graphic design, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www2.acadiau.ca/assets/images/3/Kinesiology_Assessment-04f458d6.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three medical professionals in red shirts examine a patient lying on a table in a clinical setting.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, solid, textured, light, bright colors, analogous colors, two tone, candid, group, interior, photorealism, staged, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://kcirvingcentre.acadiau.ca/wp-content/uploads/2026/05/IMG_2167-600x800.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in outdoor gear holds a rock in a forest, wearing a hat, glasses, and safety vest, surrounded by greenery and tools.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, textured, blurred, wood, bright colors, analogous colors, portrait, candid, amateur, photorealism, text heavy, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www2.acadiau.ca/assets/images/n/203dd442-feda-4a19-92be-2d6b65b8d50b-p7j73nkfzh5jhm5.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling women in a workshop setting, framed by a red graphic design poster with text about SSHRC grant writing.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, framed image, blurred, solid, textured, grayscale, two tone, monotone, group, candid, interior, graphic design, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www2.acadiau.ca/files/images/Page%20Images/Student%20Services/Advising_LeahRuvimbo.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in conversation, seated on a red couch in a retail or office setting with shelves of merchandise in the background.
+- Keywords: soft, natural, light on subject, rule of third, centered composition, audience perspective, textured, solid, light, monotone, two tone, bright colors, candid, portrait, interior, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www2.acadiau.ca/assets/images/1/Students_Walking_Basin_View-0836d67c.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women walking on a campus path in autumn, framed by trees and buildings with a scenic landscape in the background.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, framed image, textured, blurred, background as frame, autumnal colors, bright colors, complementary colors, candid, group, landscape, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

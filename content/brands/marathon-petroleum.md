@@ -170,6 +170,91 @@ visual_term_image_urls: {}
 - Other than approved signatures, when using type to accompany the logo, there should be enough separation between the logo and the type so they do not appear as one unit (see spacing formula below for determining adequate separation). No type should ever touch or overlap the logo for any reason.
 - Spacing Formula x = minimum space needed y = height of logo X.375 y _ 1.25
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.marathonfuel.com/images/pages/Homepage_Phone_MarathonRewards_06_3_5852.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying the Marathon Rewards app with golden coins beside it, set against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.marathonfuel.com/images/history/1946_1693404283_2974.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photo of a Marathon gas station at night with cars and people at pumps.
+- Keywords: bright, light on subject, hard, centered composition, low angle photo, vertical composition, dark, solid, textured, grayscale, monotone, architectural, street, historical, vintage, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, silhouette, negative space
+
+#### Image 3
+
+<img src="https://www.marathonfuel.com/images/pages/max_01.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digitally rendered bald eagle with outstretched wings, white head, dark body, and bright blue eyes, set against a transparent background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, transparent, solid, bright colors, two tone, complementary colors, portrait, staged, product, illustration, cartoon, photorealism, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.marathonfuel.com/images/pages/hero-Find-a-Station.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a Marathon gas station with multiple cars at pumps under a clear sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, complementary colors, two tone, architectural, candid, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://www.marathonfuel.com/images/pages/square-fireengine-fuel.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A firefighter refueling a fire truck with diesel, wearing a cap and t-shirt, under natural daylight.
+- Keywords: natural, moderate, light on subject, rule of third, vertical composition, point of view shot, textured, blurred, solid, bright colors, analogous colors, two tone, candid, amateur, action, photorealism, text heavy, incomplete art, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.marathonfuel.com/images/news/MarathonFuel_Newsroom_Guardians2_1421875517_4110.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two logos, Marathon and a winged baseball 'G', displayed side by side on a dark blue background with a vertical divider.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, complementary colors, bright colors, two tone, product, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.marathonfuel.com/images/history/1997_1693404283_2665.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold white 'EMRO' text centered on a solid blue background with high contrast and minimal design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, dark, blue, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.marathonfuel.com/images/pages/max_02.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A photorealistic illustration of a bald eagle standing upright against a white background, with detailed feathers and bright eyes.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, two tone, complementary colors, portrait, product, staged, photorealism, illustration, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, artificial shadow, high contrast
+
+#### Image 9
+
+<img src="https://www.marathonfuel.com/images/pages/hero_Endurance_Fuels_270_4379.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Marathon gas station at sunset with cars refueling, illuminated by soft natural light and a colorful sky.
+- Keywords: natural, soft, light on subject, panorama view, rule of third, low angle photo, gradient, textured, blurred, sunset colors, bright colors, complementary colors, architectural, landscape, still-life, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space, vanishing point
+
+#### Image 10
+
+<img src="https://www.marathonfuel.com/images/pages/creditcard_universal_269_5231.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale fuel card with text, logos, and a chip, designed for vehicle fuel purchases, featuring Marathon and WEX branding.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, grayscale, monotone, two tone, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

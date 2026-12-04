@@ -234,3 +234,88 @@ visual_term_image_urls: {}
 - DOF letter templates may vary depending on what region of operation they refer to. Letter templates are of mandatory usage for all communication messages with external destinations.
 - Envelopes layout will vary in some details depending on what region of operation they refer to.
 - Business cards bring the professional info from DOF employees, such as name, e-mail address and phone numbers. DOF business cards generator can be found at MyPortal: the user can generate his/her business card and download it ready for printing. Business cards are available for job positions that require it.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/62985d0dc77f0d11f641b830/654c233c09bf2b7220237057_media-template-p-800.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in orange uniforms inside a vehicle with a blue overlay and large white 'DOF' text in the foreground.
+- Keywords: colored, dark, light on subject, centered composition, point of view shot, audience perspective, blurred, gradient, monotone, aquatic colors, candid, action, staged, typography, text heavy, graphic design, shallow depth of field, partly focused subject, blurred background, low saturation, negative space
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/629f1b36bee3b058907852a0/6363c757a8b71cfc75bb3194_Skandi_Hercules_web02-p-500.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large red research vessel illuminated at night, docked in calm water with reflections, cranes and radar equipment visible.
+- Keywords: bright, light on subject, colored, centered composition, low angle photo, horizontal composition, dark, solid, blurred, two tone, complementary colors, bright colors, architectural, landscape, still-life, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, long exposure, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/629f1b36bee3b058907852a0/629f83ec1627384e6d9f1fa0_news_main-p-500.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Workers in orange safety gear operate machinery on an industrial platform with red structural beams and coiled ropes.
+- Keywords: natural, bright, light on subject, framed image, point of view shot, centered composition, textured, solid, bright colors, analogous colors, two tone, action, candid, industrial, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/629f1b36bee3b058907852a0/67094af3248ade8b171af4f1_DOF-Vessel-Bow-2-p-800.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red ship sails through a calm fjord surrounded by snow-capped mountains under a clear blue sky.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, high angle photo, textured, blurred, gradient, aquatic colors, complementary colors, analogous colors, landscape, action, still-life, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, motion capture, negative space
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/62985d0dc77f0d11f641b830/696748e9a2c07c75e90cead2_Hero%20DEI%20image-p-500.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair and glasses sits in a group setting, engaged in conversation, with blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, transparent, bright, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/629f1b36bee3b058907852a0/629fa1f3bd13e02a93c13ee7_963848cf58e2113b312f86c3bee5859e_4-p-500.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two workers in orange safety gear and hard hats operate machinery on an industrial platform, surrounded by red metal structures and coiled cables.
+- Keywords: natural, bright, light on subject, framed image, point of view shot, corner shot, textured, solid, bright colors, analogous colors, two tone, action, candid, amateur, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/629f1b36bee3b058907852a0/63beb08ec25e19badb5ea965_Cap_Mob-p-500.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large red offshore vessel named 'Skandi Recife' docked in a harbor with yellow cranes and cloudy sky in the background.
+- Keywords: natural, bright, light on subject, low angle photo, panorama view, rule of third, textured, blurred, bright colors, complementary colors, two tone, architectural, landscape, action, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/629f1b36bee3b058907852a0/645129ce06dfbb5d164e1ea8_Constructor%20Wind%20Renewables%202021%2002-p-500.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and white ship near a large offshore wind turbine in the ocean under a cloudy sky.
+- Keywords: natural, moderate, light on subject, vertical composition, centered composition, low angle photo, gradient, textured, blurred, aquatic colors, analogous colors, two tone, landscape, architectural, action, photorealism, asymmetry, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/629f1b36bee3b058907852a0/63c54e6a69e2726dc443a5ae_Caps_Maint-p-500.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two workers in orange safety gear and hard hats operate complex machinery in an industrial setting.
+- Keywords: light on subject, moderate, hard, point of view shot, rule of third, framed image, textured, dark, blurred, bright colors, complementary colors, analogous colors, candid, action, industrial, photorealism, text heavy, illustration, mid shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/629f1b36bee3b058907852a0/629f9f4b8841f120aed3d87d_963848cf58e2113b312f86c3bee5859e_5.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red cargo ship named 'Skandi Vinland' docked at a harbor with white buildings and green hills in the background during twilight.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, rule of third, textured, gradient, blurred, two tone, complementary colors, bright colors, landscape, architectural, still-life, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, asymmetry
+

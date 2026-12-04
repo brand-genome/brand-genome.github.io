@@ -204,6 +204,91 @@ visual_term_image_urls: {}
 - Low Contrast Area (red) keep artwork in this area low contrast and avoid having any important objects or faces here to ensure maximum legibility.
 - Auxiliary Art Area (yellow) fill the entire area with artwork but avoid placing any key elements here. However, peoples' foreheads, hair, etc. can occupy this area.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/image_b49e0743.jpeg?width=320" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful DIY pom-pom wall hanging inspired by Tangled, featuring Rapunzel and vibrant text overlays.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, textured, solid, bright colors, pastel colors, complementary colors, product, staged, interior, graphic design, typography, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/throwbacksthumbnail_49b9958a.png?region=0,0,3840,2160&amp;width=480" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neon-framed graphic with Disney+ and Hulu logos and 'THROWBACKS' text on a dark gradient background.
+- Keywords: colored, bright, light on subject, centered composition, framed image, vertical composition, gradient, dark, solid, bright colors, complementary colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/strangeworld1_52bb3639.jpeg?region=120,0,696,392" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of animated characters and a dog inside a warmly lit, green-toned vehicle cockpit, looking forward with excitement.
+- Keywords: soft, colored, light on subject, centered composition, audience perspective, rule of third, textured, blurred, dark, analogous colors, sunset colors, bright colors, group, staged, interior, cartoon, illustration, graphic design, multiple focal points, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/lightearcrystal_301f134f.jpeg?region=120,0,696,392" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a cartoon character in a blue suit, looking at a glowing blue snowflake on a screen, with a blurred wooden background.
+- Keywords: soft, light on subject, colored, centered composition, point of view shot, framed image, blurred, textured, wood, two tone, complementary colors, aquatic colors, portrait, staged, action, cartoon, illustration, graphic design, close up shot, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="http://perks.disneyplus.com/content/dam/disneyperks/us/summer-campaign/inthulu06052026/T019155_Perks_HuluGetsReal_5.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Hulu Gets Real featuring a product box, stickers, camera, tripod, and bracelet against a gradient background.
+- Keywords: studio, colored, light on subject, centered composition, bird eye view, corner shot, gradient, dark, solid, bright colors, galaxy colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/image_e6d21b2d.jpeg?region=0,0,1600,900" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A character stands before a cascading waterfall in a lush, dark environment with overlaid Disney+ Star Wars Visions text.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, textured, dark, blurred, aquatic colors, analogous colors, monotone, landscape, staged, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/cg_pixar_toy_story_5_postertrailer_sq_desktop_c15c1224.jpeg?region=0,0,800,800&amp;width=480" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style product image featuring a frog-shaped tablet with Toy Story characters in a cozy room setting.
+- Keywords: bright, soft, natural, centered composition, low angle photo, framed image, wood, textured, blurred, bright colors, sunset colors, complementary colors, product, staged, group, cartoon, graphic design, illustration, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/nextondisneyplus_featuredarticleimage_september2025_16x_6ace48b1.jpeg?region=0,0,1920,1080&amp;width=600" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Disney+ featuring Stitch from Lilo & Stitch, with text overlay and a cozy wooden background.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, vertical composition, wood, textured, blurred, bright colors, complementary colors, analogous colors, staged, portrait, graphic design, cartoon, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/image_25932d21.jpeg?width=600" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A central baby elephant with large ears and a golden emblem is surrounded by flying elephants against a vibrant red patterned background.
+- Keywords: colored, light on subject, soft, centered composition, altered perspective, high angle photo, pattern, gradient, textured, sunset colors, complementary colors, bright colors, staged, abstract, group, illustration, cartoon, graphic design, fully focused subject, multiple focal points, isolated focal point, symmetric, high saturation, high contrast
+
+#### Image 10
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/image_b31f3f61.jpeg?region=0,0,1920,1080&amp;width=480" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand points to a sketch of Genie on paper with a sticky note reading 'HOW TO DRAW GENIE!'
+- Keywords: bright, soft, light on subject, high angle photo, corner shot, centered composition, solid, light, wood, grayscale, monotone, two tone, still-life, amateur, product, illustration, cartoon, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

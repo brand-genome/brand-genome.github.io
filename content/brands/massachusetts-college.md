@@ -204,6 +204,91 @@ visual_term_image_urls: {}
 
 - In order to ensure legibility, the logo should never appear smaller than .875" (when used in print materials) or 88 pixels wide (when used on screen; measure pixels using Adobe Photoshop). The size relationship between the logotype and full name of the college is fixed and should never be altered.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://localist-images.azureedge.net/photos/53082196299125/card@2x/085f8e9d623958c4cdac8930e8ec350f52aaa4f1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An abstract, colorful painting of floral and organic forms against a textured blue background with vibrant pink, red, and orange hues.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, vertical composition, textured, gradient, dark, bright colors, complementary colors, aquatic colors, abstract, still-life, botanical, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://maam.massart.edu/sites/default/files/styles/bg_img_promo_1x/public/2020-04/MAAM-Grand-Opening-51%20copy.jpg?itok=qa3ZNFcS" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person views a large, pink-toned artwork with repeating golden patterns and a cityscape, in a gallery setting.
+- Keywords: colored, soft, light on subject, point of view shot, audience perspective, vertical composition, solid, bright, pattern, monotone, pastel colors, candid, interior, abstract, illustration, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 3
+
+<img src="https://e9jn6jeo54q.exactdn.com/app/uploads/2025/05/AmyFink_ArchitectureandCommunicationDesignFinals_Large-14-of-215-300x200.jpg?strip=all" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People viewing architectural exhibition with posters, models, and displays in a bright, modern gallery space.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, vertical composition, textured, wood, monotone, bright colors, analogous colors, architectural, interior, candid, text heavy, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://localist-images.azureedge.net/photos/47161458521012/card@2x/79e3e05ca883447150a3d0f8a3e870b34f85ed05.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black text 'MASSART' centered on a plain white background with high contrast and clean typography.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, symmetric, solid, transparent, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space
+
+#### Image 5
+
+<img src="https://localist-images.azureedge.net/photos/53082274847399/card@2x/61ffc72b08d64cde3d67e4a26a28a960fdce9df3.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black floral shirt poses against a dark background, adjusting his collar with hands near his face.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, bright colors, analogous colors, two tone, portrait, fashion, staged, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://admissions-massart-edu.cdn.technolutions.net/www/images/MassArt_Youth%20Programs_2.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young artist draws a colorful, abstract figure on a yellow board in a studio, surrounded by art supplies and natural light.
+- Keywords: natural, light on subject, moderate, point of view shot, rule of third, vertical composition, textured, blurred, dark, bright colors, analogous colors, complementary colors, candid, portrait, amateur, incomplete art, illustration, cartoon, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://maam.massart.edu/sites/default/files/styles/sidebar_image_1x/public/2019-08/Work_sidebar%402x.png?itok=QKe8kDdv" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people stand facing each other in a warmly lit indoor space with a glowing golden sculpture and wooden floor.
+- Keywords: colored, light on subject, bright, centered composition, vertical composition, audience perspective, solid, textured, wood, monotone, sunset colors, autumnal colors, staged, interior, abstract, photorealism, incomplete art, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, artificial shadow, asymmetry
+
+#### Image 8
+
+<img src="https://localist-images.azureedge.net/photos/53063839645478/card@2x/e113c1c81588efb5f2e4e59652c767c129911721.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women engage in an art activity at a table in a classroom or workshop setting, with others in the background.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, pattern, blurred, bright colors, analogous colors, pastel colors, candid, group, amateur, incomplete art, text heavy, graphic design, mid shot, multiple focal points, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://admissions-massart-edu.cdn.technolutions.net/www/images/_MG_6107.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny day view of the MASSART Design and Media Center with pedestrians walking along the sidewalk and modern buildings in the background.
+- Keywords: bright, natural, hard, rule of third, audience perspective, centered composition, transparent, textured, monotone, bright colors, analogous colors, architectural, street, candid, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://localist-images.azureedge.net/photos/53082422306650/card@2x/9604e13d705ae73f7612f3d2484c1da9f4146949.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated, high-contrast close-up portrait of a person's face with dark and warm tones, emphasizing intense eyes and textured skin.
+- Keywords: dark, light on subject, hard, centered composition, close up shot, vertical composition, solid, textured, monotone, two tone, autumnal colors, portrait, abstract, staged, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, high contrast, pixelated image, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

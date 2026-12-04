@@ -247,6 +247,91 @@ visual_term_image_urls: {}
 - New logotypes or symbols to be used for ESAB products must not be created.
 - Detailed information for manufacturing units can be found in a special brochure "Welding consumables packaging design guide", which can be ordered from Business Area Consumables, ESAB AB, Goteborg -order No. XA 00066120.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://esabcorporation.com/wp-content/uploads/2025/04/Brazil-team-900x675.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six people posing in a modern industrial workshop with robotic arms and technical equipment in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, solid, light, bright colors, analogous colors, complementary colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 2
+
+<img src="https://esabcorporation.com/wp-content/uploads/2025/11/Durham-University-Engineering-close-up-on-manifold-one-source-900x600.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of an industrial gas control panel with pressure gauges and GASARC branded valves, set against a blurred metal background.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, textured, blurred, background as frame, monotone, grayscale, two tone, still-life, product, architectural, photorealism, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://esabcorporation.com/wp-content/uploads/2026/05/Blykalla-announcement-image-1.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A welder in protective gear works with a torch, sparks flying, in a dark industrial setting with blue and orange lighting.
+- Keywords: dark, colored, light on subject, point of view shot, framed image, corner shot, blurred, textured, complementary colors, aquatic colors, two tone, action, candid, still-life, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, bokeh effect, high contrast, motion capture, asymmetry
+
+#### Image 4
+
+<img src="https://esab.com/sites/nam_en/assets/PRODUCTS-SOLUTIONS/ESAB-WeldQAS-Operation.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in a workshop examining a touchscreen interface on a machine, with shelves and equipment in the background.
+- Keywords: moderate, natural, light on subject, point of view shot, rule of third, vertical composition, textured, blurred, dark, monotone, two tone, grayscale, candid, amateur, interior, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, asymmetry, low contrast, negative space
+
+#### Image 5
+
+<img src="https://esabcorporation.com/wp-content/uploads/2023/03/esg-report-commitment-6-750x563.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a warehouse uses a tablet, with a forklift and shelves in the background.
+- Keywords: bright, light on subject, soft, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, portrait, interior, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://esabcorporation.com/wp-content/uploads/2022/11/ESAB-SPARKWEEK-PR.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for SparkWeek by ESAB, featuring silhouetted objects with a glowing sunburst and text on a dark background.
+- Keywords: bright, light glare, colored, centered composition, vertical composition, framed image, solid, dark, gradient, two tone, sunset colors, analogous colors, graphic design, still-life, abstract, typography, text heavy, fully focused subject, isolated focal point, bright focal point, silhouette, high contrast, negative space
+
+#### Image 7
+
+<img src="https://esabcorporation.com/wp-content/uploads/2025/04/The_1895_Podcast_Ep10_Artwork-750x422.jpg.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a suit with a digital graphic overlay and gasworld branding on a dark blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, gradient, dark, solid, monotone, two tone, aquatic colors, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://esab.com/sites/nam_en/assets/1922-image1.jpg?cacheid=0.5377916029896979" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men stand in a doorway of a brick building, one in casual attire and the other in a suit holding a hat, with text identifying them as Shelley M. & Winston E. Stooody.
+- Keywords: natural, moderate, light on subject, centered composition, framed image, audience perspective, textured, dark, background as frame, grayscale, monotone, two tone, portrait, historical, amateur, vintage, photorealism, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://esabcorporation.com/wp-content/uploads/2026/04/ESAB_Ruffian_EMP_270G_EDW_L3QTR_hi-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow and black ESAB RUFFIAN welding machine photographed in a studio setting with a clean white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, rule of third, solid, transparent, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 10
+
+<img src="https://esabcorporation.com/wp-content/uploads/2025/04/Brazil.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People wearing welding helmets work in a workshop with smoke and industrial equipment, capturing an active welding session.
+- Keywords: moderate, light on subject, hard, audience perspective, centered composition, vertical composition, textured, solid, dark, monotone, two tone, bright colors, candid, action, amateur, photorealism, text heavy, incomplete art, mid shot, multiple focal points, partly focused subject, high contrast, asymmetry, motion capture
+
+
 ## Additional Properties
 
 | Property | Value |

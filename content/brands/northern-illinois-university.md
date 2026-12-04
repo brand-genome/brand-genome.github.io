@@ -80,6 +80,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://niu.edu/employee-assistance/images/banner-eap.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful typographic design of the word 'WELL-BENG' with leaf and water drop motifs, set against a white background.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, point of view shot, solid, transparent, bright colors, complementary colors, analogous colors, typography, graphic design, still-life, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, cut-out, high contrast
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/niuhuskies.com/images/2026/5/26/FB26.FinalPromo.Horizontal_1.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional schedule for NIU Football 2026 with event dates, team logos, and themes on a red gradient background.
+- Keywords: dark, colored, vignette, centered composition, audience perspective, vertical composition, gradient, blurred, monotone, two tone, high contrast, graphic design, typography, staged, text heavy, motion blur, partly focused subject, shallow depth of field
+
+#### Image 3
+
+<img src="https://niu.edu/community/images/banner-home.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling women posing together outdoors in bright sunlight with a blurred urban background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, sunset colors, analogous colors, group, portrait, candid, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.niu.edu/images/admissions-aid/graduate-admissions.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people collaborate around a laptop in a modern office setting, with one pointing at the screen and others engaged in discussion.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, solid, light, blurred, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.niu.edu/research-innovation/_images/holly-jones.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue shirt and sunglasses examines plants in a sunny, green meadow under a clear blue sky.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, botanical, candid, landscape, photorealism, illustration, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://eadn-wc02-5527861.nxedge.io/wp-content/uploads/2026/05/Landslide-sized-300x204.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a landslide near a residential area with green hills and vineyards above.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, panorama view, textured, pattern, bright colors, analogous colors, landscape, architectural, historical, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://cdn.shopify.com/s/files/1/0640/1019/1072/collections/niuvictorethreads-collection-image.jpg?v=1779471325&amp;width=1536" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design advertisement for Victor E. Threads featuring a husky mascot, bold typography, and a red and gray color scheme with 'Shop Now' calls to action.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, pattern, textured, solid, two tone, bright colors, complementary colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, high contrast, asymmetry
+
+#### Image 8
+
+<img src="http://www.niu.edu/spotlight/images/shaibu-yahaya.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a light blazer and blue tie stands outdoors with arms crossed, surrounded by green trees in bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, portrait, staged, fashion, photorealism, graphic design, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 9
+
+<img src="https://www.niu.edu/bursar/_images/banners/banner-commercial.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling and interacting at a desk in an office setting with papers, a computer, and office supplies visible.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, solid, textured, light, bright colors, analogous colors, complementary colors, candid, portrait, interior, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://niu.edu/hsc/_images/banners/hsc-books-and-gear-banner.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A retail display of NIU Huskies merchandise including hats, t-shirts, and a football, arranged on shelves and mannequins in a store.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, blurred, textured, wood, bright colors, complementary colors, sunset colors, product, still-life, interior, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

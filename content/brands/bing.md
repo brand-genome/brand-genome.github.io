@@ -189,6 +189,91 @@ visual_term_image_urls: {}
 - Négatif sur image en noir & blanc
 - Blanc pour une utilisation sur une image en niveau de gris, noir & blanc ou couleur.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://th.bing.com/th/id/OHR.BadwaterFlats_EN-US4770719796_1920x1200.jpg?w=312&amp;h=200&amp;c=10&amp;pid=genserp&amp;rm=2" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle landscape shot of cracked salt flats under a dramatic sunset sky with distant mountains.
+- Keywords: natural, soft, colored, low angle photo, rule of third, centered composition, textured, pattern, gradient, sunset colors, analogous colors, two tone, landscape, sky, still-life, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/000800000113_310x216.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant Grubhub advertisement featuring a delivery bag, taco, salad, and drink against a red background with bold white text.
+- Keywords: bright, colored, light on subject, centered composition, corner shot, audience perspective, solid, gradient, bright colors, two tone, complementary colors, still-life, product, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/magzter_310x216.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Digital display of magazine covers on tablet and smartphone, showcasing diverse publications with vibrant designs and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, fashion, text heavy, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/000400000359_310x216.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A heroic male character in a white uniform stands on a balcony, holding a glowing blue gem, with a large ornate shield beside him.
+- Keywords: light on subject, colored, soft, low angle photo, centered composition, framed image, textured, dark, gradient, bright colors, complementary colors, galaxy colors, portrait, staged, fashion, illustration, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/FY26_CraterCommander_PDP_320x216.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style space scene with a bunny in a helmet, blue creatures, and the title 'CRATER Commander' on a dark gradient background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, dark, gradient, textured, bright colors, pastel colors, complementary colors, illustration, cartoon, graphic design, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/medium/000500000319_262x164.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold yellow handwritten text 'STOP AAPI HATE' on a solid black background, conveying a strong anti-hate message.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, dark, two tone, bright colors, high contrast, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, negative space, symmetric
+
+#### Image 7
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/Telegraph_Free4M_320x216.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying a news app with multiple articles, surrounded by various thumbnail images and text overlays.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, rule of third, blurred, solid, transparent, bright colors, complementary colors, sunset colors, candid, portrait, still-life, text heavy, graphic design, photorealism, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/000800098766_310x216.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold black 'hulu' text centered on a solid bright green background, minimalist and graphic in design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, monotone, bright colors, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/PDP_RockYourRewards_320x216.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design promoting Microsoft Rewards' Rock Your Rewards Concert Series with colorful shapes and bold text on a gradient blue background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, pattern, textured, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://rewards.bing.com/rewardscdn/images/rewards/rc/large/000400000410_320x216.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon character with dual swords stands confidently in front of a dark, patterned background with glowing effects and bold text.
+- Keywords: colored, light on subject, vignette, centered composition, framed image, audience perspective, dark, pattern, blurred, bright colors, complementary colors, high saturation, product, staged, graphic design, cartoon, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

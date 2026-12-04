@@ -276,6 +276,91 @@ visual_term_image_urls: {}
 - Logotype in the optimum position
 - IT IS IMPORTANT THAT YOU TAKE CARE AND PAY EXTRA SPECIAL ATTENTION TO HOW YOU POSITION OUR BRAND MARK. IT WORKS BEST WHEN IT NEITHER FLOATS UP AND AWAY OR DROPS DOWN ON AN APPLICATION. POSITION IT SO IT SITS REASSURINGLY STATIC IN APPLICATION.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/prxuf37q3ta2/28BGZrSgL44gTtRMAxOlhH/e3afe9def54cfab5514b74b91cbe1ab8/Sports_Accessories_Content_card_1232x1060.jpg?w=608&amp;fm=webp&amp;q=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in maroon leggings holds a dark blue 'SWEATY BETTY' water bottle against a light background.
+- Keywords: studio, soft, light on subject, vertical composition, centered composition, point of view shot, solid, light, bright, two tone, analogous colors, monotone, product, fashion, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, negative space, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/prxuf37q3ta2/5NKAjR0RmTbmPWfioFnuNN/70c60c4d8a65fc09885c80e019a84a6d/birkenstock_CC.jpg?w=608&amp;fm=webp&amp;q=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pair of Birkenstock sandals on sandy ground with bold white text overlay, captured from a high angle in natural lighting.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, textured, solid, dark, monotone, analogous colors, autumnal colors, product, fashion, still-life, photorealism, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, high contrast, negative space
+
+#### Image 3
+
+<img src="https://assets.digitalcontent.marksandspencer.app/image/upload/906_22042026_CASA_URL_Tile-Starfish-mobile.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A square tile with a white star-shaped center and golden-yellow irregular segments, creating a symmetrical abstract pattern.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, pattern, light, two tone, monotone, analogous colors, abstract, still-life, product, graphic design, incomplete art, symmetric, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/prxuf37q3ta2/E2x1JbxFbiV4g92xyOflk/5648648c79389f7afab2e74811702e7d/BRA_FIT_CONTENT_CARD.jpg?w=608&amp;fm=webp&amp;q=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a woman wearing a black bra, showcasing the garment against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, mid shot, solid, light, transparent, monotone, two tone, dark, fashion, product, beauty, photorealism, staged, incomplete art, fully focused subject, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/prxuf37q3ta2/3Ux40LvJ80NSJCeJCuUmJz/f69e45da673ee7daff0229dfa9c827d1/TOY_STORY_1_1232_X_1060.jpg?w=608&amp;fm=webp&amp;q=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child wears a light blue T-shirt with a Buzz Lightyear toy box graphic from Toy Story, shown from the back against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, pastel colors, bright colors, analogous colors, product, fashion, staged, graphic design, cartoon, illustration, fully focused subject, isolated focal point, mid shot, high saturation, symmetric, negative space
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/prxuf37q3ta2/7ckLQLdBVYflMc8chgJkaw/582d39392143f5b1785392343c8868fe/LG_CONTENT_CARD.jpg?w=608&amp;fm=webp&amp;q=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in white loungewear and black lace bra sits on a cream chaise against a dark teal textured background, looking directly at the camera.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, high angle photo, solid, dark, textured, monotone, two tone, analogous colors, fashion, portrait, beauty, photorealism, staged, vintage, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/prxuf37q3ta2/417IbraUjaif4ssYVYg5vF/a095784cbdd93da70e854e9b4546bf77/PLP_1200X675.jpg?w=1200&amp;fm=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a light gray suit and sunglasses stands confidently beside a classic car in front of a modern house under bright sunlight.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, vertical composition, textured, wood, blurred, pastel colors, analogous colors, bright colors, fashion, portrait, staged, photorealism, vintage, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/prxuf37q3ta2/2iVUZHOtkrNoVcqH9uLEIZ/73eb5bb2c646ae8d8088f1729da0f917/GIRLS_FOOTWEAR_1232_X_1060.jpg?w=608&amp;fm=webp&amp;q=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Child's legs in colorful sandals sitting on a green chair against a light yellow and white background.
+- Keywords: bright, studio, light on subject, centered composition, worm eye view, low angle photo, solid, light, bright colors, pastel colors, complementary colors, product, fashion, staged, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/prxuf37q3ta2/1vCZD6V9FgbYZi8ycHbFCY/203fce1b12291a8e53974de8027edfef/la_dolce_vita__CC.jpg?w=608&amp;fm=webp&amp;q=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a navy blue shirt dress reclines on a mustard yellow sofa, posing with one leg bent and bare feet, in a softly lit indoor setting.
+- Keywords: soft, natural, light on subject, high angle photo, centered composition, corner shot, solid, textured, light, two tone, analogous colors, monotone, fashion, portrait, staged, photorealism, incomplete art, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/prxuf37q3ta2/6GVxyXtTQYnKYhzZC3WXvL/d554a78b1a3154075a0e8a60a883c053/occasionwear_CC.jpg?w=608&amp;fm=webp&amp;q=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a gold satin dress poses with a black woven clutch against a stone wall, showcasing a stylish fashion look.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, textured, solid, light, monotone, analogous colors, autumnal colors, fashion, portrait, staged, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

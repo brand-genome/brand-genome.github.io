@@ -189,6 +189,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ktd.gov.hk/publiccreatives/images/news-clipping-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of newspaper articles and images showcasing the 'Vitality Magnet' design concept for the Kai Tak development area, featuring public facilities, branding, and urban planning.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, textured, pattern, bright colors, analogous colors, two tone, architectural, product, still-life, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.ktd.gov.hk/publiccreatives/images/360views/bins/7.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white cylindrical product with embossed leaf patterns, centered against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, grayscale, product, still-life, staged, graphic design, wave pattern, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.ktd.gov.hk/photo/environmentalmonitoringworks/Odour%20Patrol%20Route.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technical architectural map showing a proposed development layout with labeled zones, roads, and topographical details.
+- Keywords: bright, moderate, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, textured, grayscale, monotone, two tone, architectural, historical, abstract, graphic design, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.ktd.gov.hk/kaitakriver/photo/Over/3.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage showcasing the Pai Hong Runway in Shenzhen, featuring natural waterways, greenery, stone structures, and text overlays.
+- Keywords: natural, bright, soft, centered composition, rule of third, high angle photo, textured, solid, bright colors, analogous colors, landscape, botanical, architectural, graphic design, wave pattern, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry
+
+#### Image 5
+
+<img src="https://www.ktd.gov.hk/publiccreatives/images/inheritance_2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial black-and-white view of a coastal airport under construction with mountains and city in the background.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, textured, solid, dark, grayscale, monotone, two tone, architectural, historical, landscape, vintage, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 6
+
+<img src="https://www.ktd.gov.hk/publiccreatives/images/people_2.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photo of students in an outdoor classroom with a teacher at an easel, set against a hilly, urban background.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, rule of third, textured, blurred, dark, grayscale, monotone, two tone, historical, group, candid, vintage, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 7
+
+<img src="https://www.ktd.gov.hk/publiccreatives/tc/images/public_creative.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating public space creativity with four interconnected categories and their sub-items in a circular layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, gradient, light, pastel colors, monotone, analogous colors, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.ktd.gov.hk/publiccreatives/images/main_features_10.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern green-roofed building with people and vehicles, set against a clear sky and tall skyscraper in the background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, corner shot, textured, gradient, bright colors, analogous colors, complementary colors, architectural, landscape, staged, illustration, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://www.ktd.gov.hk/publiccreatives/sc/images/current_vitality.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized tree with visible roots and labeled parts, set against a clean background with descriptive text on sides.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, analogous colors, two tone, botanical, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, asymmetry
+
+#### Image 10
+
+<img src="https://www.ktd.gov.hk/publiccreatives/en/images/public_creative.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating public creatives with categories like design, art, and events in a circular layout with pastel green tones.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, light, transparent, pastel colors, monotone, two tone, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

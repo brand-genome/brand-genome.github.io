@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mk.gov.cz/doc/cms_library/oto-klempir-21166.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bald man in a navy suit and glasses poses seriously in a studio setting with a blurred light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, monotone, two tone, analogous colors, portrait, staged, fashion, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.mk.gov.cz/doc/cms_library/povinna-publicita-19476.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three logos displayed horizontally: EU NextGenerationEU, National Recovery Plan, and Ministry of Culture, with clear text and colorful symbols.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, rule of third, solid, transparent, bright colors, complementary colors, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.mk.gov.cz/doc/cms_library/pt_roudnicti_studenti_plakat-21807.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style poster featuring black-and-white portraits of students, promoting a guided tour at Terezín's Small Fortress.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, light, bright, monotone, grayscale, pastel colors, portrait, historical, group, vintage, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.mk.gov.cz/doc/cms_library/balet-2-21812.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman pose together in a well-lit indoor space with a projector screen and furniture in the background.
+- Keywords: light on subject, soft, moderate, centered composition, audience perspective, vertical composition, textured, solid, light, two tone, monotone, complementary colors, portrait, group, staged, photorealism, incomplete art, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.mk.gov.cz/doc/cms_library/_mg_6425_foto_jan_kolar_nmvp-21799.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A boy and girl engage in a hands-on activity under a canopy, using wooden tools to manipulate rope, surrounded by greenery and other participants.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, bright colors, analogous colors, pastel colors, candid, amateur, action, photorealism, incomplete art, illustration, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.mk.gov.cz/doc/cms_library/nova-fotka-na-web-17669.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a white mailbox with Czech text, mounted on a green metal gate, set against a cobblestone path and greenery.
+- Keywords: natural, moderate, light on subject, framed image, centered composition, high angle photo, textured, blurred, background as frame, pastel colors, two tone, analogous colors, street, still-life, architectural, text heavy, graphic design, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.mk.gov.cz/doc/obrazek_pravy_sloupec_img/bannery-mkcr4-18.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue background with white text announcing job openings at the Ministry of Culture.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, dark, light, monotone, two tone, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.mk.gov.cz/doc/cms_library/dsc_7936-21792.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in formal attire stand together in an ornate room, one holding flowers and a rolled document, smiling for the camera.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, wood, textured, analogous colors, bright colors, two tone, portrait, staged, group, photorealism, vintage, illustration, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.mk.gov.cz/doc/obrazek_pravy_sloupec_img/bannery-mkcr3-26.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue background with white text 'DOTACE' centered, featuring a light blue rectangle at the bottom.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, dark, light, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.mk.gov.cz/doc/cms_library/dsc_7959-21793.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in formal attire stand in an ornate room; one holds flowers and a scroll, the other stands beside him with hands clasped.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, pattern, wood, textured, bright colors, analogous colors, complementary colors, portrait, staged, group, photorealism, vintage, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

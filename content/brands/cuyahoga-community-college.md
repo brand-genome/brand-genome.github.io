@@ -314,6 +314,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.tri-c.edu/student-resources/child-care/images/child-care-solution-web-pg-slide.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Cuyahoga Community College's child care solutions, showing a teacher and children in a classroom setting.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, point of view shot, blurred, solid, bright colors, complementary colors, analogous colors, candid, group, staged, graphic design, text heavy, photorealism, fully focused subject, mid shot, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.tri-c.edu/transfer/campus-transfer-centers/images/22-0400-transfer-transfer-center-page-web-header-spring-2022-990x270.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logos for Cuyahoga Community College, The Transfer Center, and Connection University displayed side by side with arrows and circular design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.tri-c.edu/arts-and-entertainment/images/200x200-degrees-and-program-certs.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in a classroom setting, one writing, one playing guitar, one observing, with framed artwork on the wall and a text overlay about degrees and certificates.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, audience perspective, textured, dark, blurred, monotone, analogous colors, candid, group, interior, graphic design, text heavy, photorealism, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.tri-c.edu/tutoring/images/brainfuse2.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a dropdown menu from an online learning platform, highlighting 'Brainfuse Online Tutoring' with a pink border.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, product, abstract, still-life, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.tri-c.edu/community/community-services/images/dental-hygiene-clinic.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dental hygienist smiles with a child in a dental chair, promoting professional family dental care in a welcoming clinic environment.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, blurred, light, pastel colors, analogous colors, bright colors, staged, portrait, group, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, negative space, high saturation, asymmetry
+
+#### Image 6
+
+<img src="https://www.tri-c.edu/news-and-events/images/grocerygiveaway.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in blue gloves hands a cardboard box to someone in a car during a drive-through delivery.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, centered composition, blurred, textured, dark, autumnal colors, analogous colors, natural colors, candid, street, amateur, photorealism, incomplete art, live stage, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.tri-c.edu/student-life/campus-dining/images/mobile-ordering-image.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon mascot promotes mobile ordering at Stomp Café with bold text and vibrant colors on a gradient background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, gradient, solid, bright colors, complementary colors, two tone, staged, product, graphic design, cartoon, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, cut-out, symmetric
+
+#### Image 8
+
+<img src="https://www.tri-c.edu/policies-and-procedures/mental-wellness-and-suicide-prevention/images/26-0190-200x200-on-campus-wellness-events.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse people gathered at an on-campus wellness event, with a text overlay promoting the occasion.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, solid, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.tri-c.edu/news-and-events/images/25-0358-WS_Learning-for-Life-Collateral_2025-26-Season_Newsroom-600x500.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for the Personal Health and Well-Being Lecture Series at TRI-C Westshore Campus, 2025-2026 season, featuring text and logos on a gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, pattern, solid, pastel colors, bright colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.tri-c.edu/online-learning/images/student-resources-300.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white graduation cap and open book on a teal gradient background, symbolizing education and learning.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, gradient, two tone, monotone, aquatic colors, still-life, graphic design, abstract, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

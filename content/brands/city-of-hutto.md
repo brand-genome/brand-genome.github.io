@@ -401,3 +401,88 @@ visual_term_image_urls: {}
 - The City of Hutto's visual identity also extends to City of Hutto vehicles, which should be considered rolling billboards. Using the City's logo on City vehicles immediately identifies those vehicles as official City property.
 - Presenting the logo in a consistent style across all media affords the City of Hutto the opportunity to unify its image among a variety of audiences-residents, visitors, our own employees and the world at large. Vehicle decals and permanent signage will use the Primary Logo in the preferred colors Pantone 7621 C & Pantone 7546 C.
 - All vehicle logos and decals will conform to brand guide standards over time.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/7066a191-fb6e-4297-b00a-eecd37386112/Emily+Betros.JPG" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with long brown hair smiles at the camera, wearing a white lace-sleeved top against a dark solid background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, monotone, pastel colors, analogous colors, portrait, staged, amateur, photorealism, graphic design, vintage, fully focused subject, mid shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/6f72c69e-95fd-46be-b20b-68a0c0acb3e2/videoframe_1486.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a laser cutting machine engraving intricate patterns on a dark material, with focused light and sharp details.
+- Keywords: dark, light on subject, hard, low angle photo, centered composition, point of view shot, blurred, solid, monotone, grayscale, two tone, product, still-life, abstract, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/de36b503-b867-49e6-9bf8-610bff1ac077/image.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women socializing at an indoor event with food, drinks, and framed portraits on the wall.
+- Keywords: moderate, soft, light on subject, audience perspective, rule of third, centered composition, textured, solid, blurred, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, mid shot, multiple focal points, partly focused subject, asymmetry, high contrast, neutral density filter
+
+#### Image 4
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/52522db3-fc81-4dd3-bc73-02bac6bbc2b7/BizThrive-14.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panel of five professionals discusses small business financing and taxes at a Hutto BizThrive event, seated at a table with nameplates and a presentation screen in the background.
+- Keywords: moderate, soft, light on subject, audience perspective, rule of third, centered composition, solid, light, blurred, monotone, analogous colors, pastel colors, group, candid, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/f20211cb-49b3-48ce-95ad-49fa30701eb7/HUTTO+MAP.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map showing Hutto, Austin, Samsung, and Tesla with highways, using bold text and minimal design elements.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, framed image, solid, transparent, light, grayscale, two tone, bright colors, graphic design, illustration, abstract, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/ba40f8e8-0773-4aff-b94f-c56ec44ae21e/6-EMQ00264.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy in a firefighter costume sits smiling inside a red fire truck, framed by the open door.
+- Keywords: natural, light on subject, bright, framed image, centered composition, point of view shot, solid, textured, dark, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/e38af05e-14ca-4125-b15c-dce61a840ba3/Jim+Morris_+2025.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling older man with glasses and gray hair wearing a green shirt, standing outdoors with blurred trees in the background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, analogous colors, monotone, bright colors, portrait, staged, amateur, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/251fbdbc-cfba-4271-ae00-14b66567defd/469957969_986600266844528_2450014450528525733_n.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women in festive holiday attire, wearing reindeer antlers and light-up necklaces, pose together at a Christmas-themed event.
+- Keywords: light on subject, moderate, colored, centered composition, audience perspective, vertical composition, textured, blurred, wood, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/b0cbb45d-0281-4e55-a0f0-fc1e982020e4/Screenshot+2025-03-18+at+12.42.35%E2%80%AFPM.png?format=100w" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map highlighting a region in Texas with a red pin, showing roads, cities, and geographical features in a top-down view.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, transparent, light, monotone, two tone, pastel colors, landscape, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://images.squarespace-cdn.com/content/v1/66ec6b5e836a794efac1051f/c6e1eaa3-274d-403a-bbaa-aaaf06ab7ccb/income_2811324.jpg?format=750w" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white line illustration of a money bag with a dollar sign inside a house-shaped frame.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, framed image, solid, transparent, background as frame, grayscale, monotone, two tone, abstract, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+

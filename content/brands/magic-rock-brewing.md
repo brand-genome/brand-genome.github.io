@@ -134,6 +134,91 @@ visual_term_image_urls: {}
 - If you require graphics for your event, please request these by email to: vik@magicrockbrewing.com
 - Please, do not edit our graphics.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://magicrockbrewing.com/cdn/shop/products/RODE-JOOSE-01_698x698_crop_center.png?v=1637068797" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular beer label with bold red, black, and white geometric patterns and text for a pomegranate and cherry fruited gose.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, pattern, solid, dark, bright colors, complementary colors, two tone, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://cld.accentuate.io/268848365767/1725016757764/HWTROPICAL-WEBSHOP.png?v=1725016757764&amp;options=w_329,h_329" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a colorful High Wire Tropical Pale Ale can against a solid orange background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, colored, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://magicrockbrewing.com/cdn/shop/products/B-LADY-MARCH-2020-01-1_698x698_crop_center.png?v=1633336771" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white circular label for Bearded Lady Dessert Edition stout by Magic Rock Brewing, featuring bold text and a gear-like design.
+- Keywords: bright, light on subject, high contrast, centered composition, vertical composition, framed image, solid, dark, textured, monotone, two tone, grayscale, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space
+
+#### Image 4
+
+<img src="https://magicrockbrewing.com/cdn/shop/products/CALIFORNISHIRE-01_698x698_crop_center.png?v=1637068999" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular beer label design with bold text, geometric patterns, and a black, white, and blue color scheme for a West Coast Pale Ale.
+- Keywords: bright, light on subject, high contrast, centered composition, vertical composition, symmetric, pattern, textured, dark, grayscale, two tone, complementary colors, product, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://magicrockbrewing.com/cdn/shop/products/SAIGON-FOG-01_698x698_crop_center.png?v=1637134912" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular beer label design with bold black, white, and blue geometric shapes and text for Saigon Fog Lychee Session IPA.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, framed image, solid, textured, monotone, two tone, complementary colors, product, abstract, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://magicrockbrewing.com/cdn/shop/products/CANNONBALL_8137b3fc-fae2-40a3-9020-99c750056444_698x698_crop_center.png?v=1628331980" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Cannon Ball India Pale Ale can against a solid green background, featuring bold black, white, and green design elements.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, colored, complementary colors, bright colors, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://magicrockbrewing.com/cdn/shop/products/Amanecer-Mexican-Clip_1_698x698_crop_center.png?v=1636987085" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular label design for Amanecer Mexicano beer with bold red, black, and white geometric patterns and text.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, pattern, textured, two tone, complementary colors, high contrast, product, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space
+
+#### Image 8
+
+<img src="https://magicrockbrewing.com/cdn/shop/products/SAUCERY_452x452_crop_center.png?v=1622644996" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and pastel-colored can of Saucery Session India Pale Ale against a solid light teal background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, pastel colors, two tone, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://magicrockbrewing.com/cdn/shop/products/BEARDE_LADY_BFG-01-1_698x698_crop_center.png?v=1635683149" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular grayscale label for Bearded Lady Dessert Edition Imperial Stout by Magic Rock Brewing, featuring stylized patterns and bold text.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, grayscale, monotone, two tone, product, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://magicrockbrewing.com/cdn/shop/products/HOO-DINI-01_698x698_crop_center.png?v=1637133776" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Circular label design for Hoo-Dini 4.8% Kolsch-style beer by Magic Rock Brewing, featuring abstract patterned background and bold text.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, pattern, textured, dark, bright colors, complementary colors, two tone, product, graphic design, abstract, typography, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

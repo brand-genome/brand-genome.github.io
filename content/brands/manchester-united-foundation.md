@@ -223,3 +223,88 @@ visual_term_image_urls: {}
 - Nothing must encroach within the exclusion area.
 - The crest must not sit on multi-coloured images.
 - Partner schools, some Foundation projects, funders and partners have composite logos. The Foundation logo should always appear on the left and the other logo on the right. Composite logos must not be edited or changed in anyway. Only the variations below should be used.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4760696/media_100987446_100594468_compressed.jpg?fmt=webp&amp;f=center&amp;w=1920&amp;h=1280" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three young girls in blue uniforms play with wooden blocks on the floor, focused and engaged in collaborative play.
+- Keywords: bright, soft, light on subject, low angle photo, point of view shot, rule of third, blurred, textured, solid, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, illustration, fully focused subject, multiple focal points, close up shot, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/5094972/media_106717313_106325113.jpg?fmt=webp&amp;f=center&amp;w=1440&amp;h=960" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man sits in red stadium seats with 'STRETFORD END' visible in the background, captured in natural light with shallow depth of field.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, rule of third, blurred, textured, pattern, bright colors, analogous colors, two tone, portrait, staged, candid, photorealism, typography, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, vanishing point
+
+#### Image 3
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4746978/media_100817038_100424057_compressed.jpg?fmt=webp&amp;f=center&amp;w=720&amp;h=480" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people in sports attire walk on a football field, one holding a ball, with trees and goalposts in the background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, blurred, dark, analogous colors, bright colors, two tone, group, candid, amateur, photorealism, staged, graphic design, fully focused subject, mid shot, multiple focal points, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://contentfulproxy.stadion.io/unzgbvss5tuy/1b1b0e99-3fbc-486e-ae8b-14d58f3bd744/1c2a8fa8f47b667540256aff61686b6b/john-oshea-spends-day-with-manchester-united-foundation-in-northern-ireland.jpg?fm=webp&amp;fit=fill&amp;f=face&amp;w=1440&amp;h=1440&amp;q=75" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A coach in a red hoodie instructs young boys with soccer balls on an artificial turf field near a brick building.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, solid, dark, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4760531/media_100985693_100592715_compressed.jpg?fmt=webp&amp;f=center&amp;w=1440&amp;h=960" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of Manchester United players in red jerseys posing on a football pitch with a stadium in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, blurred, textured, bright colors, complementary colors, two tone, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4703399/media_100386406_99993407.jpg?fmt=webp&amp;f=center&amp;w=1440&amp;h=882" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female soccer players compete for the ball during a match, with one in red and the other in white, on a green field.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, blurred, textured, solid, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4703831/media_100394568_100001569.jpg?fmt=webp&amp;f=center&amp;w=1440&amp;h=960" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children playing indoor soccer with a coach, in a gym with wooden floors and stairs, captured in a dynamic, candid moment.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, point of view shot, wood, textured, blurred, bright colors, complementary colors, analogous colors, candid, action, group, photorealism, incomplete art, graphic design, multiple focal points, partly focused subject, motion blur, motion capture, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4759797/media_100968120_100575143.jpg?fmt=webp&amp;f=center&amp;w=1440&amp;h=960" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four athletes in power wheelchairs play indoor powerchair football, with a ball in front and a net in the background.
+- Keywords: bright, light on subject, soft, audience perspective, rule of third, centered composition, textured, blurred, wood, bright colors, complementary colors, analogous colors, action, group, candid, photorealism, staged, live stage, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4759891/media_100969483_100576506_compressed.jpg?fmt=webp&amp;f=center&amp;w=1440&amp;h=960" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a red hoodie poses with four boys in 'Street Reds' bibs on a football field, smiling for the camera.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, solid, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://contentfulproxy.stadion.io/unzgbvss5tuy/4ec45bf1-e70d-4889-aef5-866174a77333/ac0cbb19fb58db20c7d6821605acb5bd/a-special-moment-with-sir-alex-for-mmu-students.jpg?fm=webp&amp;fit=fill&amp;f=face&amp;w=1440&amp;h=1440&amp;q=75" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people posing together in a well-lit indoor setting, dressed formally, with a dark textured background and modern decor.
+- Keywords: light on subject, soft, moderate, centered composition, vertical composition, audience perspective, textured, solid, dark, monotone, grayscale, two tone, group, portrait, staged, photorealism, vintage, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, asymmetry
+

@@ -389,3 +389,88 @@ visual_term_image_urls: {}
 - Enfin, l’accident visuel que représente la signature, “dépasser les frontières”, intégrée dans un sens de lecture différent de celui, naturel, de l’acronyme, démontre la capacité de l’organisation à se détacher des usages courants et sa capacité à aller vers des champs inexplorés propres à l’exercice de ses missions de recherche.
 - L’architecture du logotype se construit autour d’une valeur X (X est égal à la taille totale du logotype).
 - La signature “dépasser les frontières” est écrite dans la typographie HelveticaNeue Condensed et est justifiée au centre du “n”.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cnrs.fr/sites/default/files/styles/resultat_de_recherche/public/image/CNRS041025-79.jpg?h=d6273c70&amp;itok=clvRl80u" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman on stage holds seaweed, standing behind a table with props, under colored stage lighting with text in the foreground.
+- Keywords: colored, light on subject, studio, audience perspective, centered composition, low angle photo, gradient, textured, dark, bright colors, complementary colors, autumnal colors, live stage, candid, staged, text heavy, typography, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://cnrs.edu.lb/wp-content/uploads/2026/05/1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Satellite maps showing burned areas in southern Lebanon due to Israeli attacks, with data from Sentinel S2A images.
+- Keywords: natural, bright, moderate, bird eye view, centered composition, vertical composition, textured, gradient, solid, two tone, analogous colors, bright colors, landscape, historical, abstract, graphic design, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.cnrs.fr/sites/default/files/styles/article/public/image/cnrs_20220078_0015_MD_0.jpg?itok=ufR3g1tT" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional camera on a tripod captures a dimly lit, arched stone corridor with columns receding into the distance.
+- Keywords: dark, soft, light on subject, centered composition, low angle photo, point of view shot, textured, blurred, monotone, grayscale, two tone, architectural, interior, historical, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, symmetric
+
+#### Image 4
+
+<img src="https://cnrs.edu.lb/wp-content/uploads/2025/05/Programme-3R-Liban-Recherche-Reponses-Resilience_1320x1138-scaled-1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for the 3R Liban program by AUF and CNRS, featuring text and logos on a textured white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, pattern, textured, transparent, monotone, two tone, grayscale, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.cnrs.fr/sites/default/files/styles/top_left/public/image/Cnrs_Hotel%20de%20poulpry_13%20Oct%202022-100.jpg?h=f98e925c&amp;itok=ivJSuhkA" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience seated in a conference room watching a presentation on a large screen with a speaker at the front.
+- Keywords: natural, moderate, light on subject, audience perspective, high angle photo, rule of third, blurred, textured, wood, monotone, two tone, analogous colors, candid, group, live stage, text heavy, graphic design, photorealism, multiple focal points, partly focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://cnrs.edu.lb/wp-content/uploads/2025/10/1-11-300x225.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students and adults pose in front of a stone building with Arabic signage and a flag.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, high angle photo, textured, solid, light, monotone, analogous colors, pastel colors, group, amateur, portrait, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://www.cnrs.fr/sites/default/files/styles/person/public/image/PEPR-SPLEEN_web.jpg?h=9013172f&amp;itok=0n7Irz6b" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of an industrial complex at sunset, surrounded by autumn forest, with smoke rising from chimneys.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, rule of third, textured, blurred, gradient, sunset colors, autumnal colors, analogous colors, landscape, architectural, still-life, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, vanishing point
+
+#### Image 8
+
+<img src="https://www.cnrs.fr/sites/default/files/inline-images/cell_id.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful microscopic image of cellular structures with overlaid French text 'Identités et destins cellulaires (Cell-ID)'.
+- Keywords: colored, light on subject, bright, centered composition, vertical composition, altered perspective, solid, dark, textured, bright colors, complementary colors, galaxy colors, abstract, scientific, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://cnrs.edu.lb/wp-content/uploads/2025/10/1-12-300x169.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of formally dressed people stand in a line inside a modern wooden interior, likely during a formal event or ceremony.
+- Keywords: bright, soft, light on subject, audience perspective, rule of third, vertical composition, wood, textured, blurred, monotone, analogous colors, bright colors, group, candid, interior, photorealism, staged, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://cnrs.edu.lb/wp-content/uploads/2025/10/CNRS_L-_-Ambassade-de-France-1320-x-1138--scaled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring logos of French Embassy in Lebanon and CNRS over a faint silhouette of graduates tossing caps.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, solid, transparent, blurred, grayscale, monotone, two tone, staged, group, graphic design, typography, text heavy, fully focused subject, shallow depth of field, partly focused subject, silhouette, low contrast, negative space
+

@@ -350,6 +350,91 @@ visual_term_image_urls: {}
 - • Are the color builds accurate? (pp. 16–17)
 - • Are you using typography in a way that enhances the content through clean, legible hierarchy? (pp. 21–22)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.icertis.com/contentassets/d464e1f62b184b67b31262f8b2e9fda6/financial-services-promo.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair in a colorful patterned top, photographed against a white background in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, solid, transparent, bright colors, complementary colors, analogous colors, portrait, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.icertis.com/globalassets/1.-sections/solutions/industry/public-sector/higher-education/header-inset-higher-ed.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of a woman with gray hair overlaid on a sunlit autumn campus scene with historic buildings and golden leaves.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, point of view shot, blurred, transparent, textured, autumnal colors, sunset colors, analogous colors, portrait, architectural, staged, photorealism, abstract, illustration, shallow depth of field, partly focused subject, isolated focal point, high contrast, vignette, negative space
+
+#### Image 3
+
+<img src="https://www.icertis.com/globalassets/1.-sections/solutions/department/legal/legal-web-header-inset.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in business attire collaborate around a laptop in a modern office setting.
+- Keywords: soft, light on subject, colored, centered composition, rule of third, audience perspective, blurred, gradient, dark, analogous colors, two tone, group, staged, portrait, photorealism, graphic design, illustration, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, low saturation
+
+#### Image 4
+
+<img src="https://www.icertis.com/contentassets/6e5f470988934b96ad04fa9822a8db0a/vera-engage-value-prop-1.png?width=660" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showing a chat between a user and Vera Composer for drafting a contract, with text-heavy UI elements and a dark gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, textured, dark, monotone, two tone, aquatic colors, product, staged, abstract, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.icertis.com/globalassets/1.-sections/solutions/industry/tmt--consulting/technology/header-slanted-desktop-technology.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a circuit-patterned shirt poses against a plain light background in a studio portrait.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, bright colors, complementary colors, aquatic colors, portrait, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 6
+
+<img src="https://www.icertis.com/contentassets/01252fe4401344898363626f7b93bffc/headshot-quote-section_matilde-montanari.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softly lit portrait of a woman with blonde hair wearing a black top against a plain light background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, two tone, low saturation, portrait, staged, beauty, photorealism, incomplete art, vintage, fully focused subject, close up shot, isolated focal point, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.icertis.com/globalassets/1.-sections/information/disclaimer/disclaimer-header-inset.png?width=550" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a suit holds a smartphone with a glowing 'Terms of Use' hologram, against a dark, blurred bokeh background.
+- Keywords: dark, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, monotone, aquatic colors, analogous colors, staged, abstract, product, graphic design, typography, text heavy, bokeh effect, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.icertis.com/contentassets/af0922b8b48248b2bf5ae078d12e6e43/blog-sap-solex-header-inset.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital tunnel with glowing blue and orange lines, featuring bold white text 'SAP Solution Extension' in the center.
+- Keywords: dark, colored, light on subject, centered composition, altered perspective, point of view shot, blurred, textured, two tone, aquatic colors, complementary colors, abstract, staged, graphic design, typography, text heavy, radial blur, motion blur, multiple focal points, vanishing point, motion capture, high contrast
+
+#### Image 9
+
+<img src="https://www.icertis.com/globalassets/1.-sections/research/analyst-reports/clm-trends-mid-year-report/header-full-width-clm-trends-gated.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate in an office, reviewing a tablet together near a window with a blurred city view.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, dark, solid, analogous colors, monotone, aquatic colors, staged, portrait, group, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.icertis.com/globalassets/graphics/sundarheadshot.png?width=360" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a man in a suit and glasses, centered against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, grayscale, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, cut-out, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

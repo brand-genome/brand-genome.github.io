@@ -284,6 +284,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/634735ad1c3cc168fc2117a1/690d3782266095cb7d3d9c63_banner%20by%20bounty%20%26%20sol-min-p-500.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People selecting fresh produce from a mobile market truck under a tent on a sunny day.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, point of view shot, blurred, solid, bright colors, analogous colors, complementary colors, candid, street, amateur, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/634735ad1c3cc168fc2117a1/688a739579844f2f70e83c46_public%20lands%20header-min-p-500.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three climbers ascend a rugged rock formation under a clear blue sky, connected by ropes.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, centered composition, solid, textured, bright colors, analogous colors, two tone, landscape, action, sky, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/634735ad1c3cc168fc2117a1/68c08000ed6bdf816cc98799_QuintFinney-Default-3O5A3299-p-800.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a smiling man with a mustache, wearing a hoodie, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, transparent, grayscale, portrait, staged, amateur, photorealism, vintage, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/634735ad1c3cc168fc2117a1/6977a09dd309bf4106b08eb2_CWP%20banner-p-500.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people in a canoe paddle across a calm lake surrounded by forested hills, wearing life vests and using a yellow paddle.
+- Keywords: natural, moderate, soft, point of view shot, rule of third, centered composition, textured, blurred, dark, aquatic colors, analogous colors, two tone, candid, landscape, action, photorealism, illustration, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/634735ad1c3cc168fc2117a1/69de942e1d509677ed173170_Session%20recap%20banner-p-500.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six people posing together at an indoor event with a banner and wooden background, smiling for the camera.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, wood, textured, dark, monotone, grayscale, two tone, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, low saturation, low contrast, asymmetry
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/6345b143630a009103bb4bdd/6491b841e293f8b37b3a8176_05%20Outdoor-p-500.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman hiking in a desert landscape, wearing a blue top and orange shorts, holding a water bottle with wildflowers in the foreground.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, framed image, blurred, textured, background as frame, bright colors, complementary colors, analogous colors, landscape, candid, action, photorealism, staged, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/6345b143630a009103bb4bdd/69274bb0b35a63d4ab5648b3_two%20penguins-p-500.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three king penguins stand in tall grass, with two in focus and one blurred in the background, under natural sunlight.
+- Keywords: natural, light on subject, bright, centered composition, low angle photo, rule of third, textured, blurred, dark, bright colors, complementary colors, analogous colors, wildlife, candid, landscape, photorealism, natural scene, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, natural lighting, negative space
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/6345b143630a009103bb4bdd/648a0f1c4e983940f8915d04_access%20to%20nature-p-1080.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lone hiker stands on rocky shore facing a frozen lake with snow-covered mountains in the background under a soft, overcast sky.
+- Keywords: natural, soft, moderate, vertical composition, centered composition, rule of third, textured, gradient, solid, monotone, pastel colors, analogous colors, landscape, candid, amateur, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, negative space, low saturation, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/6345b143630a009103bb4bdd/64d3e0381fcb05a5e5b9152f_PIF4ImpactReporting1000px-poster-00001.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A completely black image with no visible subjects, text, or details, presenting a uniform dark tone.
+- Keywords: dark, centered composition, solid, grayscale, monotone, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/6345b143630a009103bb4bdd/649c76c69ba6ca59b73458d3_flexible%20giving%20volunteering-p-500.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people tending to leafy green plants in a garden surrounded by trees under a partly cloudy sky.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, audience perspective, textured, blurred, gradient, bright colors, analogous colors, candid, botanical, amateur, photorealism, wide angle shot, multiple focal points, partly focused subject, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

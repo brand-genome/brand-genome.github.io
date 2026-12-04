@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pittstate.edu/academics/_files/images/academic-programs-e/college-of-technology/auto-tech/trade-schools-mechanics-1280x854.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Multiple disassembled car engines arranged in a workshop, with blurred background and focused foreground details.
+- Keywords: moderate, soft, light on subject, low angle photo, rule of third, corner shot, blurred, textured, dark, monotone, grayscale, two tone, still-life, product, interior, photorealism, incomplete art, staged, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.pittstate.edu/academics/_files/images/academic-programs-e/college-of-technology/auto-tech/automotive-technology-degree-1280x851.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men shaking hands at a professional event with others networking in the background.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, textured, blurred, light, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.pittstate.edu/foundation/_files/images/russ-jewett-champ-plaza-1920x1281.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men unveil a plaque at a university event near a gorilla statue and stadium with 'Welcome to the Jungle' sign.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, solid, bright colors, complementary colors, analogous colors, staged, group, historical, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://localist-images.azureedge.net/photos/52931408717472/square_300@2x/e171fbd9123e15ff11630ef08685acc22fe51445.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cityscape at sunset with a river, bridge, and buildings, overlaid with a red banner promoting the Omaha Area Gorilla Gathering.
+- Keywords: natural, soft, moderate, centered composition, horizontal composition, audience perspective, gradient, textured, blurred, sunset colors, bright colors, analogous colors, landscape, architectural, street, typography, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://degree.pittstate.edu/wp-content/uploads/2019/11/PSU_MBA_JackGusciora-209x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a dark shirt with a neatly styled haircut, captured in a close-up portrait against a dark, blurred background.
+- Keywords: soft, light on subject, moderate, vertical composition, centered composition, point of view shot, dark, solid, blurred, monotone, two tone, portrait, staged, candid, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.pittstate.edu/academics/_files/images/academic-programs-e/college-of-technology/auto-tech/diesel-technician-training-480x480.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bearded man in a cap and glasses works on a metal object outdoors, with blurred background lights and tools visible.
+- Keywords: natural, moderate, light on subject, rule of third, point of view shot, centered composition, blurred, textured, dark, monotone, analogous colors, candid, amateur, portrait, photorealism, incomplete art, vintage, shallow depth of field, bokeh effect, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.pittstate.edu/academics/_files/images/graduating-with-honors-480x320.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduate in cap and gown shakes hands with a faculty member during a commencement ceremony on stage.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, solid, textured, dark, two tone, complementary colors, staged, portrait, live stage, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://localist-images.azureedge.net/photos/49896784360597/square_300@2x/64bd89c35053c0a11de42e729a800778cfcf6028.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball rests on a wooden court with a dark background, illuminated by focused lighting, creating a dramatic still-life composition.
+- Keywords: dark, light on subject, vignette, worm eye view, low angle photo, corner shot, wood, textured, monotone, two tone, autumnal colors, still-life, product, staged, photorealism, vintage, incomplete art, close up shot, fully focused subject, isolated focal point, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.pittstate.edu/international/_files/images/sa-images/sa-website-images/logan.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a striped shirt smiles in front of a scenic view of a historic hilltop fortress under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, cut-out, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast
+
+#### Image 10
+
+<img src="https://localist-images.azureedge.net/photos/52145080800457/square_300@2x/83fd4c9f3f329a803f6a4cb44d1230a7c29c353e.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red and black jacket sings into a microphone during a group event in a conference room with others in the background.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, rule of third, textured, blurred, dark, bright colors, two tone, complementary colors, candid, group, live stage, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, motion capture
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -165,3 +165,88 @@ visual_term_image_urls: {}
 - THE 'BIG HUG' SHAPE SYSTEM FOR PARTNERS VISUALS.
 - Partners are free to choose to follow main template or provide their own visuals, as long as they keep 3 mandatory devices:Big hug visual, #BanggaBuatanlndonesia box tagline, logo.
 - For brand partners visual, the substitution of fonts, colors, and graphic elements are allowed, as long as maintaining the main mandatory graphic device Pase) ,and it is compulsory to keep the mandatory graphic devices as prominent as possible in the visual.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://setkab.go.id/wp-content/uploads/2024/06/Usman-Manor-Analis-Sumber-Sejarah-Kemenko-PMK-768x662.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in traditional attire poses smiling against a richly embroidered red backdrop, showcasing cultural dress and vibrant colors.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, pattern, textured, bright colors, complementary colors, analogous colors, portrait, staged, bridal, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://setkab.go.id/wp-content/uploads/2024/08/PERPRES-83-2024-300x173.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white official document cover of Indonesian Presidential Regulation No. 83/2024 on National Nutrition Agency, featuring emblem and text.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, still-life, historical, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://setkab.go.id/wp-content/uploads/2024/12/Pelantikan-Eselon-1-Setneg_4-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal group ceremony with officials in black suits and traditional hats, one holding a document, in a well-lit indoor hall with a patterned floor.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, pattern, solid, textured, monotone, two tone, dark, group, staged, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://setkab.go.id/wp-content/uploads/2024/02/Faqih-Addien-300x200.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a red patterned shirt and glasses, photographed outdoors with a blurred green background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, green, bright colors, analogous colors, complementary colors, portrait, staged, candid, photorealism, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://setkab.go.id/wp-content/uploads/2025/10/IMG_6542-300x200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of officials and military personnel inspect aluminum scrap stacks in an industrial warehouse setting.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, textured, wood, blurred, monotone, analogous colors, low saturation, group, candid, historical, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://setkab.go.id/wp-content/uploads/2019/08/AKBARTANDJUNG-1-768x1152.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Formal portrait of Ir. Akbar Tandjung, wearing a suit and traditional cap, with Indonesian flag in background, labeled with his title and years of service.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, framed image, solid, blurred, dark, monotone, two tone, portrait, staged, historical, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, neutral density filter
+
+#### Image 7
+
+<img src="https://setkab.go.id/wp-content/uploads/2024/08/KEPPRES-24-2024-600x404.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal document copy of Indonesian Presidential Decree No. 24/2024 regarding national sports event task forces.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, light, transparent, grayscale, monotone, two tone, still-life, historical, documentary, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://setkab.go.id/wp-content/uploads/2023/08/Ronald-240x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit and glasses smiles at the camera, standing indoors with a blurred cityscape visible through a window behind him.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, framed image, transparent, blurred, pattern, monotone, two tone, analogous colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://setkab.go.id/wp-content/uploads/2024/10/UU-2-300x196.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale document copy of Indonesian law with official emblem, text, and 'SALINAN' stamp, centered on a gradient background.
+- Keywords: vignette, dark, moderate, centered composition, vertical composition, framed image, gradient, solid, grayscale, monotone, two tone, historical, still-life, documentary, text heavy, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 10
+
+<img src="https://setkab.go.id/wp-content/uploads/2024/08/KEPPRES-23-2024-300x209.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white official document copy of Indonesian Presidential Decree No. 23/2024 on Village Day, featuring national emblem and formal text layout.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, still-life, historical, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 - [http://www.umanitoba.ca](http://www.umanitoba.ca)
 - [https://umanitoba.ca](https://umanitoba.ca)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://umanitoba.ca/sites/default/files/styles/21x9_800w/public/2020-01/tutoring-1.jpg?itok=6114zrBI" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students smiling while studying together in a library with bookshelves in the background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, bright colors, analogous colors, pastel colors, portrait, candid, group, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.umanitoba.ca/careers/sites/careers/files/styles/3x2_900w/public/2025-07/rob-parker.jpg?itok=XT5MioLL" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses and a red sweater smiles softly in a well-lit indoor setting with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, illustration, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://umanitoba.ca/giving/sites/giving/files/styles/3x2_900w/public/2026-02/research-chemistry-009.jpg?itok=EaGnDr32" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two scientists analyze microscopic images on multiple monitors in a lab with a periodic table in the background.
+- Keywords: bright, soft, light on subject, rule of third, audience perspective, centered composition, solid, textured, grayscale, monotone, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://umanitoba.ca/extended-education/sites/extended-education/files/styles/21x9_800w/public/2021-05/Courses-header_1.jpg?itok=wfT3SHwD" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people attending a presentation in a bright, modern room with a speaker at the front and a projector screen visible.
+- Keywords: natural, bright, soft, audience perspective, point of view shot, centered composition, blurred, transparent, bright colors, pastel colors, analogous colors, candid, group, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, high saturation
+
+#### Image 5
+
+<img src="https://www.umanitoba.ca/research/sites/research/files/styles/3x2_900w/public/2020-06/soren-rysgaard.jpg?itok=JLrSoXBN" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling bearded man in a lab setting, surrounded by equipment, shelves, and a red gas cylinder, with natural lighting.
+- Keywords: natural, light on subject, soft, centered composition, audience perspective, vertical composition, textured, blurred, dark, monotone, analogous colors, portrait, candid, interior, photorealism, text heavy, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.umanitoba.ca/sites/default/files/styles/21x9_800w/public/2020-03/sp_hero_spring2020.jpg?itok=2l5n4clF" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman performs a barbell squat in a bright gym with large windows, while another person uses a treadmill in the background.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, horizontal composition, transparent, textured, bright colors, analogous colors, two tone, action, candid, interior, photorealism, staged, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://umanitoba.ca/asper/sites/asper/files/styles/21x9_800w/public/2025-06/stu-clark-centre-webinar-series.jpg?itok=5JU9sipa" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate at a table with laptops in a bright, modern office space near large windows.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, monotone, analogous colors, pastel colors, candid, interior, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.umanitoba.ca/explore/sites/explore/files/styles/3x2_900w/public/2025-09/25-08-27-viewbook-web.jpg?itok=3fZOjbjf" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful brochure titled 'View Book 2026' from the University of Manitoba, featuring illustrated bison heads in a grid pattern.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, high angle photo, solid, pattern, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, illustration, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://umanitoba.ca/explore/sites/explore/files/styles/3x2_900w/public/2025-09/25-08-27-viewbook-web.jpg?itok=3fZOjbjf" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful brochure titled 'View Book 2026' from the University of Manitoba, featuring illustrated bison heads in a grid pattern.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, high angle photo, solid, pattern, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, illustration, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.umanitoba.ca/sites/default/files/styles/900w/public/2025-11/notetaker-agreement-sas.png?itok=eeIM1_B4" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a University of Manitoba online registration form with highlighted navigation steps and contact information.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

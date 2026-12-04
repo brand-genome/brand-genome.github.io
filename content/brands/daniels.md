@@ -247,3 +247,88 @@ visual_term_image_urls: {}
 - Do not apply drop shadows.
 - Do not flip images vertically or horizontally.
 - In any application using a non-white background, product images with transparent backgrounds must be used.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.danielshealth.com/sites/danielshealth.com/files/Embedded%20Page%20Images/Circle%20Images%20-%20Products/circle-CT64-AP-moving-nurse.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nurse in blue scrubs pushes a yellow and black medical waste cart in a studio setting with a circular frame.
+- Keywords: studio, soft, light on subject, centered composition, framed image, vertical composition, solid, light, background as frame, bright colors, complementary colors, two tone, product, staged, portrait, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.danielshealth.ca/wp-content/uploads/2024/12/Resource-SOP-Pharmasmart-P64-600x587.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Instructional graphic for RX64 Pharmasmart pharmaceutical waste disposal, featuring step-by-step diagrams and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, gradient, light, two tone, bright colors, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.danielshealth.com/sites/danielshealth.com/files/Embedded%20Page%20Images/Michigan-bodyimage-1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lighthouse on a rocky shore at sunset, framed in a circular teal border, with warm sky and autumn trees.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, gradient, textured, background as frame, sunset colors, pastel colors, analogous colors, landscape, architectural, sky, photorealism, graphic design, vintage, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.danielshealth.com/wp-content/uploads/2025/07/HU-Childrens-NavThumbnail-Container-768x512.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical staff attending to a patient in a hospital room with medical waste bins in the foreground.
+- Keywords: dark, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, grayscale, monotone, two tone, staged, product, candid, photorealism, graphic design, text heavy, mid shot, fully focused subject, multiple focal points, low saturation, low contrast, negative space
+
+#### Image 5
+
+<img src="https://www.danielshealth.com/wp-content/uploads/2025/05/Healthcare-Uninterrupted-Thumbnails-09-300x200.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a polo shirt holds cleaning supplies against a dark background with concentric circular patterns.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, vertical composition, solid, dark, gradient, grayscale, monotone, two tone, portrait, staged, product, graphic design, wave pattern, photorealism, fully focused subject, isolated focal point, mid shot, low saturation, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.danielshealth.com/wp-content/uploads/2024/12/BulkMounting-Solution-Page-Thumbnails-Wallsmarts-2-200x122.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands in a storage room filled with stacked containers, holding papers, with a white door and metal walls in the background.
+- Keywords: moderate, natural, light on subject, framed image, rule of third, vertical composition, textured, pattern, solid, grayscale, monotone, two tone, interior, still-life, candid, photorealism, vintage, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, vanishing point, asymmetry
+
+#### Image 7
+
+<img src="https://www.danielshealth.com/sites/danielshealth.com/files/Embedded%20Page%20Images/State%20Page%20Body%20Images/Circle_Mississippi_LR.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular-framed landscape photo of a river with a bridge at sunset, viewed from an elevated position with trees in the foreground.
+- Keywords: natural, soft, bright, centered composition, framed image, high angle photo, gradient, blurred, textured, sunset colors, analogous colors, bright colors, landscape, sky, architectural, photorealism, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.danielshealth.com/wp-content/uploads/2024/09/offset_58487bw-300x200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical team attending to a patient in a hospital setting, captured in black and white with focused intensity.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, audience perspective, blurred, textured, light, grayscale, monotone, two tone, candid, action, group, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.danielshealth.ca/wp-content/uploads/2025/01/Solution-Page-Thumbnails_CHEMOWASTE-300x183.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person lies in bed under a teal-tinted light, holding a paper, with a soft, blurred background and a calm, introspective mood.
+- Keywords: colored, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, dark, monotone, aquatic colors, grayscale, portrait, candid, interior, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, isolated focal point, low saturation, low contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.danielshealth.ca/wp-content/uploads/2024/12/Staff-Research-Thumbnail-300x188.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling female doctor in the foreground with another doctor and patient in the blurred background, all in a teal-tinted medical setting.
+- Keywords: soft, light on subject, colored, centered composition, vertical composition, audience perspective, blurred, light, solid, monotone, grayscale, portrait, staged, candid, photorealism, graphic design, vintage, shallow depth of field, isolated focal point, partly focused subject, low saturation, low contrast
+

@@ -527,3 +527,88 @@ visual_term_image_urls: {}
 - "PEOPLE" magazine is perfect for an article announcing our 125th anniversary. It has a very large target market so must of our buyers and consumers will become aware of the event. The people who read the article in people will not only enjoy the graphics but find the story enriching. People magazine is a magazine that is made for enforming readers about relevant, interesting topics that are both inspiring and informative. Our ad about the anniversary of our company fits perfectly with their brand. The partnership Coca Cola and People sharre will be perfect for the campaign.
 - "ESPN" magazine would be ideal for this portion of the Coca Cola advertising campaign. A product shot revealing the new retro look and feel of the Coke bottles followed by the "back in black" slogan will relate perfectly to the target market of ESPN magazine. This ad fits perfectly in ESPN because the men who look at this spread will see our product and desire it. Men want to see pictures and get to the point so we feel this ad will relate to them best. The style portrayed will fit in with the guidelines of ESPN magazines current ads. Coca Cola is a proud sponsor of various sporting events and brands so our product will be widely accepeted and well suited with ESPN magazine.
 - The kickoff of a series of sustainability initiatives in Kenya, including the launch of a Kenya Red Cross water partnership.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.coca-cola.com/content/dam/onexp/us/en/brands/minute-maid/products/wwe-limited-edition-drinks/1-mm-ww-lemonade-bottle-packshot.png/width1338.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Minute Maid Lemonade bottle with a WWE-themed label, centered against a black background.
+- Keywords: bright, studio, light on subject, centered composition, framed image, vertical composition, solid, dark, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, close up shot, negative space, cut-out, high contrast
+
+#### Image 2
+
+<img src="https://www.coca-cola.com/content/dam/onexp/us/en/brands/smartwater/june25/ja/water-ja-hero-dt.jpg/width1960.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a Smartwater can against a light gray background with bold blue text promoting purity and hydration.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, two tone, aquatic colors, portrait, product, staged, photorealism, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.coca-colacompany.com/content/dam/corporate/us/en/tccc/brands/ayataka-new-picture.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 650ml bottle of Ayataka green tea with a glass cup and teapot, set against a soft, light green background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, analogous colors, pastel colors, bright colors, product, still-life, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, negative space
+
+#### Image 4
+
+<img src="https://www.coca-cola.com/content/dam/onexp/us/en/brands/moxie/en_moxie_prod_12oz_750x750_v1.jpg/width767.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange can of Moxie soda with bold white and blue text and a vintage-style illustration of a man pointing.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.coca-colacompany.com/content/dam/corporate/us/en/tccc/contact-us/contact-us-page.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An overhead shot of various beverage bottles and cans arranged on a light gray background, showcasing diverse brands and packaging.
+- Keywords: bright, studio, soft, bird eye view, high angle photo, centered composition, solid, light, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.coca-cola.com/content/dam/onexp/us/en/brands/aha/AHA-Desktop-BlackberryLemon-750x750.png/width767.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brightly lit, centered product shot of a purple and yellow AHA sparkling water can against a two-tone background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.coca-cola.com/content/dam/onexp/us/en/brands/coca-cola-flavors/desktop-ko-prod-cat-flavors-yotc-hero-standard.jpg/width1960.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three cherry-flavored Coca-Cola cans displayed with fresh cherries on a vibrant red-to-pink gradient background.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, low angle photo, gradient, solid, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, photorealism, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.coca-colacompany.com/content/dam/corporate/us/en/tccc/about-us/leadership/2026/lisa-chang.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red blouse stands in front of a colorful, blurred background in a professional portrait setting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, pattern, textured, bright colors, complementary colors, sunset colors, portrait, staged, professional, photorealism, illustration, graphic design, shallow depth of field, bokeh effect, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.coca-colacompany.com/content/dam/corporate/us/en/tccc/about-us/coca-cola-history/x250/x250-c2.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people embracing and holding a Coca-Cola bottle, with the Statue of Liberty in the blurred background during twilight.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, rule of third, blurred, gradient, solid, bright colors, complementary colors, sunset colors, candid, portrait, landscape, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.coca-colacompany.com/content/dam/corporate/us/en/bios/landing-page/49ee0aeb12ca2f9ed304a8ff0cfd08978412c35f.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling blonde woman in a bright orange top against a dark solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, bright colors, complementary colors, two tone, portrait, staged, beauty, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, negative space
+

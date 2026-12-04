@@ -216,3 +216,88 @@ visual_term_image_urls: {}
 - On letterhead: The archdiocesan logo appears on the top, left hand corner, while the guest logo is placed at the bottom left. The size of the guest logo on letterhead will appear in balance with the archdiocesan logo -it can not appear larger than the archdiocesan coat of arms and workmark.
 - On business cards: Due to space limitations, the guest logo always appears on the back of the business card.
 - Other stationery pieces like fax sheets, memo cards, etc., are flexible in the application of guest logos and do not have to follow the exact rules of the official letterhead and business cards.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.archtoronto.org/siteassets/media/archdiocese-of-toronto-main-site/images/our-faith-alive/banner-images/papal-blessing.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding a circular portrait of Pope Francis against a colorful patterned background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, high angle photo, pattern, textured, light, bright colors, analogous colors, pastel colors, portrait, staged, product, photorealism, graphic design, incomplete art, close up shot, fully focused subject, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.archtoronto.org/siteassets/media/archdiocese-of-toronto-main-site/images/gallery/2026-diaconate-ordinations/0o9a9910.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of clergy and attendees in a church during a religious ceremony, with stained glass windows and ornate vestments.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, point of view shot, textured, blurred, pattern, analogous colors, pastel colors, bright colors, candid, group, interior, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, partly focused subject, asymmetry, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://www.archtoronto.org/siteassets/media/archdiocese-of-toronto-main-site/images/page-banners/mary-banner.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white statue of a crowned figure in prayer stands before a blue-tiled wall with a textured, artistic effect.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, pattern, blurred, textured, monotone, two tone, pastel colors, still-life, architectural, abstract, photorealism, illustration, wave pattern, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, blurred background
+
+#### Image 4
+
+<img src="https://www.archtoronto.org/siteassets/media/cta-pastoral-letter.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant stained glass window depicting Jesus flanked by angels and figures, illuminated by natural light.
+- Keywords: bright, natural, colored, centered composition, vertical composition, framed image, pattern, textured, transparent, bright colors, complementary colors, analogous colors, architectural, interior, historical, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.archtoronto.org/siteassets/media/archdiocese-of-toronto-main-site/images/our-community/bishop-kasun.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a bishop in red vestments, seated against a dark gradient background, wearing glasses and a pectoral cross.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, textured, dark, bright colors, analogous colors, two tone, portrait, staged, historical, photorealism, vintage, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.archtoronto.org/globalassets/media/archdiocesan-parish-cascadeshared/donations/images/thumbnails/turkiye-syria-relief.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunset view of a city skyline from a rooftop, featuring domed structures in the foreground and a warm, golden sky.
+- Keywords: natural, soft, colored, high angle photo, rule of third, framed image, blurred, gradient, textured, sunset colors, analogous colors, warm tones, architectural, landscape, historical, photorealism, vintage, shallow depth of field, partly focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 7
+
+<img src="https://www.archtoronto.org/siteassets/media/offices--ministries/pastoral-ministries/catechesis-of-the-good-shepherd/images-presently-used-3/screen-shot-2021-02-12-at-4.37.36-pm.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand arranges wooden sheep figures on a green circular base with rope fencing, resembling a farm or playset.
+- Keywords: moderate, soft, light on subject, high angle photo, centered composition, bird eye view, solid, dark, textured, two tone, analogous colors, bright colors, still-life, product, amateur, incomplete art, illustration, staged, fully focused subject, close up shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.archtoronto.org/globalassets/media/archdiocesan-parish-cascadeshared/our-community/vocations/images/laying-on-of-hands.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a priest's hand, adorned with a gold ring, resting on a person's head during a religious ceremony.
+- Keywords: soft, light on subject, natural, point of view shot, low angle photo, centered composition, blurred, textured, dark, pastel colors, analogous colors, two tone, candid, historical, portrait, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.archtoronto.org/siteassets/media/offices--ministries/pastoral-ministries/office-of-vocations-ov/images/meet-the-team/alison.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue top and patterned skirt smiles at the camera in a well-lit indoor setting.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, two tone, complementary colors, bright colors, portrait, amateur, fashion, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.archtoronto.org/siteassets/media/archdiocese-of-toronto-main-site/files/safe-environment/bishopreportingsystem.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design advertisement for a Canadian reporting system, featuring a laptop, phone, and contact details on a clean, two-tone background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, aquatic colors, complementary colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

@@ -102,6 +102,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.thalesaleniaspace.com/assets/img/secure/secure.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized, teal-toned view of Earth from space, showcasing continents and oceans with a gradient vignette effect.
+- Keywords: natural, moderate, vignette, bird eye view, centered composition, fish eye view, gradient, transparent, dark, aquatic colors, analogous colors, monotone, landscape, sky, abstract, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.thalesaleniaspace.com/assets/img/travel/travel.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular abstract image with dark green aquatic tones, textured wave patterns, and a vignette effect.
+- Keywords: dark, vignette, colored, centered composition, fish eye view, bird eye view, gradient, textured, monotone, aquatic colors, analogous colors, abstract, underwater, still-life, wave pattern, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.thalesaleniaspace.com/assets/img/explore/explore_elem.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed illustration of a satellite with extended solar panels and a glowing engine, set against a plain white background.
+- Keywords: bright, light on subject, hard, centered composition, bird eye view, vertical composition, solid, transparent, two tone, bright colors, analogous colors, product, still-life, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, wide angle shot, cut-out, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.thalesaleniaspace.com/assets/img/observe/observe_elem.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of two blue whales, an adult and a calf, swimming against a transparent background.
+- Keywords: soft, light on subject, colored, centered composition, altered perspective, vertical composition, transparent, solid, light, monotone, aquatic colors, analogous colors, underwater, staged, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, multiple focal points, cut-out, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.thalesaleniaspace.com/assets/img/secure/secure_elem.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A satellite with extended solar panels displaying Earth imagery, set against a white background in a stylized, illustrative composition.
+- Keywords: bright, light on subject, studio, centered composition, altered perspective, corner shot, solid, transparent, bright colors, complementary colors, analogous colors, product, abstract, still-life, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, wide angle shot, symmetric, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.thalesaleniaspace.com/assets/img/travel/travel_elem.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized, top-down view of a wooden structure with glowing elements, set against a plain background with soft lighting effects.
+- Keywords: bright, light on subject, colored, bird eye view, centered composition, altered perspective, solid, transparent, light, two tone, autumnal colors, complementary colors, still-life, product, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, cut-out, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.thalesaleniaspace.com/assets/img/explore/explore.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fiery, cracked celestial body with glowing orange and red fissures against a transparent background.
+- Keywords: bright, colored, light on subject, centered composition, fish eye view, altered perspective, transparent, solid, dark, sunset colors, analogous colors, autumnal colors, abstract, landscape, still-life, illustration, graphic design, photorealism, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.thalesaleniaspace.com/assets/img/connect/connect_elem.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D illustration of a satellite with extended solar panels and antennas, set against a plain white background.
+- Keywords: bright, light on subject, natural, centered composition, high angle photo, vertical composition, solid, transparent, monotone, two tone, bright colors, product, still-life, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.thalesaleniaspace.com/assets/img/connect/connect.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Nighttime view of Earth from space, showing illuminated continents against dark oceans and space.
+- Keywords: dark, natural, light on subject, bird eye view, centered composition, fish eye view, transparent, gradient, two tone, aquatic colors, landscape, sky, abstract, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, long exposure
+
+#### Image 10
+
+<img src="https://www.thalesaleniaspace.com/assets/img/observe/observe.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular blue gradient with soft lighting and a smooth, abstract design, resembling a stylized sphere or orb.
+- Keywords: soft, colored, light on subject, centered composition, vertical composition, symmetric, gradient, transparent, solid, monotone, aquatic colors, analogous colors, abstract, still-life, product, graphic design, illustration, wave pattern, fully focused subject, isolated focal point, radial blur, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

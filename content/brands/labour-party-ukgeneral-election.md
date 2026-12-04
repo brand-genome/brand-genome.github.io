@@ -160,3 +160,88 @@ visual_term_image_urls: {}
 - Do not separate the rose from the logo
 - The minimum size for print is 38mm
 - The minimum size for digital is 200px
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://labour.org.uk/wp-content/uploads/2025/10/54875159858_07dacb5ec3_b-2560x1280-c-center.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in dark suits gather in a well-lit indoor space, engaged in a discussion.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, light, wood, monotone, analogous colors, two tone, group, candid, interior, photorealism, incomplete art, staged, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://labour.org.uk/wp-content/uploads/2024/06/KS_05_1324_RGB_CUTOUT-814x1024.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white portrait of a man in a shirt and tie, hands in pockets, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, portrait, staged, fashion, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, high contrast, negative space
+
+#### Image 3
+
+<img src="https://learn.labour.org.uk/wp-content/uploads/2025/11/App-Splash-Horizontal-Small-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a smartphone displaying an app interface, surrounded by colorful abstract lines against a light background.
+- Keywords: bright, soft, light on subject, point of view shot, high angle photo, centered composition, solid, light, transparent, bright colors, pastel colors, complementary colors, product, staged, abstract, graphic design, illustration, incomplete art, fully focused subject, close up shot, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://labour.org.uk/wp-content/uploads/2026/06/Andy-Burnham-300x300.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black jacket and glasses stands on a residential street under a partly cloudy sky, looking off to the side.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, solid, monotone, two tone, dark, portrait, street, candid, photorealism, vintage, incomplete art, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://labour.org.uk/wp-content/uploads/2024/06/OPP-DSC02893-1-2560x0-c-default.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals address a group of students in a classroom setting, with natural light and a whiteboard in the background.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, point of view shot, solid, blurred, light, analogous colors, bright colors, two tone, candid, group, interior, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high saturation, negative space
+
+#### Image 6
+
+<img src="https://labour.org.uk/wp-content/uploads/2026/04/SCR-20260416-jbmt-scaled-2560x1280-c-center.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a dark suit and glasses stands centered between two British flags against a dark backdrop.
+- Keywords: studio, soft, light on subject, centered composition, framed image, vertical composition, solid, dark, blurred, monotone, analogous colors, portrait, staged, historical, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://labour.org.uk/wp-content/uploads/2023/09/Meet-Keir-628x345-c-center.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit smiles on a football field, viewed from behind another person holding a soccer ball.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, textured, dark, analogous colors, two tone, monotone, portrait, candid, staged, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://labour.org.uk/wp-content/uploads/2024/06/2KE5D0K-scaled-2560x0-c-default.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands in front of wind turbines under a cloudy sky, captured in a natural, softly lit portrait with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, gradient, textured, monotone, analogous colors, pastel colors, portrait, landscape, staged, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, low saturation
+
+#### Image 9
+
+<img src="https://learn.labour.org.uk/wp-content/uploads/2025/12/Screenshot-2025-12-03-1027111-e1764762210586-300x197.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a teal blazer holds a red briefcase, standing before a dark door, captured in natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, solid, dark, textured, two tone, complementary colors, bright colors, portrait, candid, staged, photorealism, illustration, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://hub.labour.org.uk/build/assets/splash-CA8pnIL5.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a smartphone displaying the Labour Hub app with membership details, against a blurred red background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, vertical composition, blurred, solid, bright colors, complementary colors, two tone, product, staged, still-life, graphic design, text heavy, photorealism, shallow depth of field, isolated focal point, fully focused subject, high contrast, cut-out, negative space
+

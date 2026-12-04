@@ -207,3 +207,88 @@ visual_term_image_urls: {}
 - Dealers are responsible for all Web site content, including any advertising space sold to third parties. All provisions of the Dealer Agreement with respect to use of the Company's trademarks are in full force and effect on the Internet. The Company's guidelines (regulating proportions, spacing, colors, type styles, etc.) are in full force and effect on the Internet. All trademarks owned by the Company should be appropri­ately marked with® or TM. A list of trademarks and their proper markings is available on h-dnet.com and should be passed on to the Web site administrator.
 - Advertising or promotion of products and services on deal­er/distributor Web sites displaying Harley-Davidson Motor Company trademarks is limited to products and services marketed by the Company and may not include competitive brands or references to competitive-brand Web sites.
 - Harley-Davidson dealers participating in a Web-based promotion (or any other promotion) should follow the guide­lines as stated in the Authorized Dealer Rights and outlined below: • Dealers participating with a regional or a national brand, company, or organization must clearly identify their deal­ership name and location. • A Harley-Davidson Motor Company disclaimer must be included in related content on the promotional Web site. This disclaimer should read, "This promotion I campaign / sweepstakes / other is not sponsored by Harley-Davidson Motor Company."
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.harley-davidson.cn/dam/content/dam/h-d/images/content-images/media-card/woman-riding-iron-media-card.jpg?impolicy=myresize&amp;rw=800" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two motorcyclists riding a red touring bike on a sunlit road surrounded by greenery, captured in motion with natural lighting.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, point of view shot, blurred, textured, bright colors, analogous colors, sunset colors, action, candid, staged, photorealism, vintage, illustration, motion blur, fully focused subject, shallow depth of field, motion capture, high contrast, high saturation
+
+#### Image 2
+
+<img src="https://www.harley-davidson.cn/dam/content/dam/h-d/images/product-images/bikes/motorcycle/2025/2025-cvo-road-glide-st/2025-cvo-road-glide-st-m34b/2025-cvo-road-glide-st-m34b-motorcycle.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Harley-Davidson CVO 1ST motorcycle with black accents, shown in profile against a white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, horizontal composition, solid, transparent, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/4Gt36V79s6sEYz8BvkVqBa/bc247d984e9b0058badb9317916755c8/98189-26LB_F.jpg?impolicy=myresize&amp;rw=160" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A children's two-piece outfit featuring a white and orange raglan t-shirt with a Harley-Davidson eagle graphic and gray shorts.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, two tone, autumnal colors, product, fashion, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.harley-davidson.cn/dam/content/dam/h-d/images/product-images/bikes/motorcycle/2026/2026-nightster/story/2026-nightster-beauty-ls-1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Harley-Davidson motorcycle is showcased in a dimly lit garage with tools and red workbenches in the background.
+- Keywords: dark, soft, light on subject, low angle photo, centered composition, rule of third, textured, wood, monotone, two tone, product, staged, interior, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.harley-davidson.cn/dam/content/dam/h-d/images/content-images/calendar-listing/hd-museum-events-demorides-calendar-listing.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A motorcyclist in black leather rides a Harley-Davidson in front of a crowd, with a building and signage in the background.
+- Keywords: natural, light on subject, bright, low angle photo, rule of third, point of view shot, textured, blurred, dark, monotone, two tone, high contrast, action, street, staged, photorealism, text heavy, vintage, fully focused subject, shallow depth of field, isolated focal point, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/24tCuomHVhxItIrI8Ncvmb/08836a09eba3952b0968a31d2c24bbd7/2026-cruiser-group-beauty-shd-1.jpg?impolicy=myresize&amp;rw=1920" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six colorful motorcycles are lined up in a shipping yard with containers and cranes in the background under a bright sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, panorama view, textured, blurred, solid, bright colors, complementary colors, analogous colors, product, staged, group, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 7
+
+<img src="https://www.harley-davidson.cn/dam/content/dam/h-d/images/product-images/bikes/motorcycle/2025/2025-heritage-classic/story/2025-heritage-classic-kf3-slc-2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a motorcycle handlebar with control buttons, textured grip, and dark studio background.
+- Keywords: studio, dark, light on subject, point of view shot, corner shot, centered composition, solid, blurred, monotone, grayscale, two tone, product, staged, still-life, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.harley-davidson.com/ctfasset/5vy1mse9fkav/5vt4WVDl4ROBGBwpEbTXq2/6ca312f737088bbd421aa954c5058105/98187-26LB_F.jpg?impolicy=myresize&amp;rw=160" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A navy blue Harley-Davidson baby onesie and bib with orange trim and motorcycle graphic, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, sunset colors, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 9
+
+<img src="https://www.harley-davidson.cn/dam/content/dam/h-d/images/product-images/bikes/motorcycle/2024/2024-nightster-special/2024-nightster-special-m08b/360/2024-nightster-special-m08b-motorcycle-11.jpg?impolicy=myresize&amp;rw=1600" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and black Harley-Davidson motorcycle is displayed in a studio setting with a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, high angle photo, solid, transparent, two tone, analogous colors, bright colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, cut-out
+
+#### Image 10
+
+<img src="https://www.harley-davidson.cn/dam/content/dam/h-d/images/product-images/bikes/motorcycle/2024/2024-low-rider-s/2024-low-rider-s-m10b/360/2024-low-rider-s-m10b-motorcycle-05.jpg?impolicy=myresize&amp;rw=1600" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front view of a sleek blue motorcycle with chrome accents, isolated on a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, two tone, pastel colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, symmetric, negative space, cut-out
+

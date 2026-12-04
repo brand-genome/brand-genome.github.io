@@ -337,3 +337,88 @@ visual_term_image_urls: {}
 - We're paving the way for something that stands the test of time. "For her"
 - Or gender descriptors of any kind. Everyone is welcome.
 - Inspired by Real life Look around you. Real life isn't straight lines and a monotone aesthetic. It is chaos and colour -loud, unapologetic. There is power in feeling different. In finding beauty outside of norms and conformation. Beauty is not the way you look, it's in the way you feel. Go be free.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/SKINSPLASH-ALT-4_0e8a9901-cf19-4f65-8987-666e73da17d0.jpg?v=1704339647&amp;width=600" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two blue ANOMA Skinsplash product boxes with green text, set against a solid blue background in a studio-style product shot.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, altered perspective, solid, bright, gradient, two tone, complementary colors, bright colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/SS-ALL.png?v=1704344359&amp;width=720" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four ANOMA Skinsplash bottles in varying shades of yellow and orange arranged on a dark blue background, showcasing product labels and benefits.
+- Keywords: studio, soft, light on subject, bird eye view, centered composition, altered perspective, solid, dark, analogous colors, bright colors, autumnal colors, product, still-life, beauty, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/SKINSPLASH_SOOTHE.jpg?v=1704339699&amp;width=493" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist product shot of a frosted amber bottle with white text, labeled 'ANOMA SOOTHE SKINSPLASH', against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, monotone, autumnal colors, two tone, product, still-life, beauty, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/gps_generated.png?v=1720848883&amp;width=493" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A frosted bottle of ANOMA DEFEND Skinsplash on a textured surface with blurred green foliage in the background.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, solid, monotone, pastel colors, analogous colors, product, still-life, beauty, photorealism, typography, text heavy, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, low contrast
+
+#### Image 5
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/SKINSPLASH_ABUNDANCE.jpg?v=1704339463&amp;width=493" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist product shot of a frosted green bottle with white text, labeled 'ANOMA Abundance Skinsplash', against a clean white background.
+- Keywords: bright, studio, soft, centered composition, vertical composition, solid, light, monotone, pastel colors, analogous colors, product, still-life, beauty, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/SS-SPRAY.png?v=1704348901&amp;width=360" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a spray bottle releasing a fine mist, captured in warm, soft lighting with a blurred dark background.
+- Keywords: soft, natural, light on subject, close up shot, corner shot, point of view shot, blurred, dark, textured, monotone, sunset colors, pastel colors, product, still-life, abstract, photorealism, incomplete art, shallow depth of field, partly focused subject, motion capture, low saturation, asymmetry
+
+#### Image 7
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/SOOTHE-2A.png?v=1703569274&amp;width=533" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of ANOMA Skinsplash on a green background with a cotton pad and a marbled tool.
+- Keywords: studio, soft, light on subject, bird eye view, corner shot, rule of third, solid, dark, textured, two tone, complementary colors, analogous colors, product, still-life, beauty, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, asymmetry, negative space, artificial shadow
+
+#### Image 8
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/SKINSPLASH-ALT-1_6ed4d94e-12a7-4741-987d-09e5aacbb07a.jpg?v=1704346036&amp;width=1646" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand sprays a skincare product in front of a glowing circular light, with a blurred reflection in the background.
+- Keywords: soft, light on subject, light glare, point of view shot, centered composition, vertical composition, solid, dark, textured, monotone, autumnal colors, two tone, product, beauty, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, silhouette, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/e21d6ad57c8088f53fb0668307161078.jpg?v=1703441037" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of golden liquid with bubbles, showcasing intricate bubble formations and soft lighting.
+- Keywords: bright, soft, light on subject, close up shot, centered composition, vertical composition, solid, light, transparent, monotone, analogous colors, autumnal colors, still-life, abstract, product, photorealism, incomplete art, macro shot, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.anomabeauty.com/cdn/shop/files/SKINSPLASH_DEFEND-min.png?v=1720848814&amp;width=1646" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist product shot of a frosted glass bottle with white text, labeled 'ANOMA DEFEND SKINSPLASH', against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, pastel colors, analogous colors, product, still-life, beauty, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+

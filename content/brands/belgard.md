@@ -259,3 +259,88 @@ visual_term_image_urls: {}
 - SYMBOL / DIGITAL .5 in .25 in 35 px 15 px
 - WORDMARK / DIGITAL .125 in 10 px
 - Use the PMS colors whenever possible in print applications. The CMYK colors can be used as an alternative to the PMS color in print. RGB values are for use in digital applications.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.belgard.com/wp-content/uploads/sites/2/KR_2_B_2-300x169.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: 3D rendering of an outdoor kitchen with stone counter, bar stools, and planter, set on a tiled patio.
+- Keywords: bright, studio, light on subject, bird eye view, high angle photo, corner shot, solid, light, textured, monotone, pastel colors, analogous colors, architectural, product, interior, illustration, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, artificial shadow, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.belgard.com/wp-content/uploads/sites/2/Belgard-Artforms-Video-Cover-300x169.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern outdoor patio with a concrete fire pit, white sofa with striped pillows, and wooden fencing in the background.
+- Keywords: natural, soft, moderate, corner shot, rule of third, high angle photo, textured, wood, solid, monotone, pastel colors, two tone, architectural, interior, staged, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://preview.belgard.com/wp-content/uploads/sites/2/YardAI-lockup-REV.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white outline of a magic wand and the text 'YardAI' on a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, transparent, solid, light, grayscale, monotone, two tone, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, cut-out, high contrast
+
+#### Image 4
+
+<img src="https://www.belgard.com/wp-content/uploads/sites/2/SUPERLITE_BEL_MAY2020_RES_Travertino_012_preview-web-1536x1030-1-768x515.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern outdoor patio with a fire pit, bar area, and scenic desert view at dusk.
+- Keywords: natural, soft, moderate, high angle photo, centered composition, rule of third, textured, gradient, blurred, analogous colors, monotone, pastel colors, architectural, landscape, interior, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.belgard.com/wp-content/uploads/sites/2/01d6b7c0feb56ed7d3bac75480894938f70c54cf-300x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cozy outdoor patio with a stone fire pit, red cushioned chairs, and textured pavers under natural lighting.
+- Keywords: natural, moderate, soft, low angle photo, corner shot, audience perspective, textured, pattern, solid, autumnal colors, analogous colors, monotone, architectural, staged, interior, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.belgard.com/wp-content/uploads/sites/2/Belgard_ASHGROVE_JUNE2022_RES_Mirage_Turin_Rift_Unico_01-275x300.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern poolside patio with a white house, blue pool, lounge chairs, and lush green trees under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, textured, solid, bright colors, aquatic colors, complementary colors, architectural, staged, landscape, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.belgard.com/wp-content/uploads/sites/2/BEL24-278650-Contractors-Corner-Fire-Feature-Installation-300x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A round stone fire pit with burning flames on a patio, surrounded by a green lawn and houses in the background.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, audience perspective, textured, gradient, bright colors, autumnal colors, complementary colors, product, still-life, landscape, photorealism, staged, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.belgard.com/wp-content/uploads/sites/2/5f038a5959e2df07570adb0fb0ee1890fcc8cc27-300x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone-paved patio with a black metal railing and stone pillar, leading toward a brick building under natural sunlight.
+- Keywords: natural, bright, light on subject, corner shot, low angle photo, rule of third, textured, pattern, dark, monotone, grayscale, analogous colors, architectural, interior, still-life, photorealism, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, vanishing point, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.belgard.com/wp-content/uploads/sites/2/Image-2025-08-21T124540.621-1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D-rendered outdoor patio with a pergola, stone walls, wicker furniture, and a hanging orange swing chair on a grassy area.
+- Keywords: bright, studio, soft, bird eye view, high angle photo, corner shot, solid, light, transparent, analogous colors, pastel colors, two tone, architectural, interior, staged, illustration, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.belgard.com/wp-content/uploads/sites/2/SUPERLITE_OCT2020_BelgardSolutionsCenter_003D-300x247.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern outdoor kitchen display with stone countertops, stainless steel appliances, and two men discussing designs in a showroom setting.
+- Keywords: bright, soft, light on subject, corner shot, rule of third, audience perspective, textured, pattern, solid, monotone, grayscale, two tone, architectural, interior, product, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+

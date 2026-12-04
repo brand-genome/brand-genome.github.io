@@ -73,6 +73,91 @@ visual_term_image_urls: {}
 - [https://www.hw.ac.uk/malaysia](https://www.hw.ac.uk/malaysia)
 - [https://www.hw.ac.uk/students/manage-your-studies/enrolment/heriot-watt-online](https://www.hw.ac.uk/students/manage-your-studies/enrolment/heriot-watt-online)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hw.ac.uk/image-library/programmeBanners/hwu-6993.xf552b548.jpg?w=240&amp;h=240&amp;fit=crop&amp;q=75&amp;f=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up low-angle shot of a speaker in a room with acoustic foam panels, emphasizing texture and depth.
+- Keywords: moderate, light on subject, soft, low angle photo, altered perspective, centered composition, pattern, textured, dark, monotone, two tone, product, still-life, interior, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, vanishing point
+
+#### Image 2
+
+<img src="https://www.hw.ac.uk/image-library/cta-gb-sports-scholarships-big.x6cc8d7f7.jpg?w=960&amp;h=800&amp;fit=crop&amp;q=75&amp;f=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three athletes perform strength exercises with dumbbells in a well-lit gym, with others and equipment visible in the background.
+- Keywords: bright, light on subject, soft, centered composition, rule of third, audience perspective, solid, textured, bright colors, analogous colors, two tone, action, group, candid, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.hw.ac.uk/image-library/ci-christy.x994c4b3d.jpg?w=640&amp;h=480&amp;fit=crop&amp;q=75&amp;f=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long brown hair in a light sweater against a green gradient background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, light, monotone, pastel colors, analogous colors, portrait, staged, beauty, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.hw.ac.uk/image-library/news-articles/be-celestia-case-study.x271d5c63.jpg?w=1024&amp;h=384&amp;fit=crop&amp;q=75&amp;f=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands beside a green machine with blue foam in a soundproof room, smiling at the camera.
+- Keywords: studio, light on subject, soft, centered composition, audience perspective, rule of third, pattern, textured, dark, analogous colors, two tone, bright colors, portrait, staged, product, photorealism, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.hw.ac.uk/image-library/programmeBanners/bi-business-finance.x61df3a18.jpg?w=240&amp;h=240&amp;fit=crop&amp;q=75&amp;f=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A businessman points at financial charts with glowing data overlays, symbolizing analytics and growth in a modern business setting.
+- Keywords: bright, colored, light on subject, high angle photo, centered composition, point of view shot, gradient, blurred, dark, aquatic colors, complementary colors, two tone, staged, abstract, still-life, graphic design, illustration, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.hw.ac.uk/image-library/HWO-Scholarships.x9b043ac1.png?w=640&amp;h=480&amp;fit=crop&amp;q=75&amp;f=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate in cap and gown holds a diploma, leaning against a tree in a sunlit outdoor setting.
+- Keywords: natural, bright, light on subject, rule of third, framed image, vertical composition, textured, wood, blurred, bright colors, analogous colors, complementary colors, portrait, candid, staged, photorealism, text heavy, typography, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.hw.ac.uk/image-library/travel-times1.x32f2121e.jpg?w=720&amp;h=720&amp;crop=480,720,120,0&amp;w=640&amp;format=webp&amp;quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of the UK showing travel times from Edinburgh to major cities via train and plane.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, dark, light, two tone, analogous colors, bright colors, graphic design, illustration, abstract, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.hw.ac.uk/image-library/malaysia-student-group-1600x480.x61c0243e.jpg?w=640&amp;h=360&amp;fit=crop&amp;q=75&amp;f=webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six young adults posing together outdoors on steps, smiling, with natural lighting and casual attire.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, solid, blurred, bright colors, analogous colors, complementary colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.hw.ac.uk/image-library/news-articles/picture-12.x7ba1befc.JPG?w=960&amp;format=webp&amp;quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five professionals pose in front of a presentation screen at the Heriot-Watt University Sustainability Symposium in Dubai.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, group, staged, portrait, text heavy, graphic design, typography, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.hw.ac.uk/image-library/news-articles/hwu-shield.x543cf9c5.jpg?w=640&amp;h=360&amp;fit=crop&amp;q=75&amp;f=webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned shield emblem with a tree and book, set against a blurred gradient background, evoking a formal or academic theme.
+- Keywords: colored, light on subject, soft, corner shot, centered composition, vertical composition, blurred, gradient, dark, monotone, analogous colors, aquatic colors, abstract, still-life, graphic design, illustration, typography, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

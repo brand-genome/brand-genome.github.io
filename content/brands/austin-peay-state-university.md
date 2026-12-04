@@ -316,6 +316,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.apsu.edu/pr-marketing/images/faculty-profile-example1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Portrait of Emily Hanna Crane, Associate Professor of Music, with violin, in a professional studio setting.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, grayscale, portrait, staged, beauty, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.apsu.edu/about-apsu/images/be-a-gov-hero-1920.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large 'BE A GOV!' sign with a cartoon governor mascot in front of a brick university building on a sunny day.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, corner shot, textured, blurred, bright colors, complementary colors, two tone, architectural, landscape, still-life, graphic design, typography, cartoon, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.apsu.edu/osri/images/balloon-launch-hero-1920.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in an orange vest and sunglasses works on a robotic device outdoors under bright sunlight.
+- Keywords: bright, natural, light on subject, low angle photo, point of view shot, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.apsu.edu/rotc/images/Kirtschen-2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a bald military officer in uniform, smiling, with American and other flags in the background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, textured, pattern, background as frame, two tone, complementary colors, bright colors, portrait, staged, historical, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.apsu.edu/_resources/images/request-info-cta.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student smiles during a group study session in a bright, modern campus setting with laptops and books on the table.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, light, bright colors, analogous colors, autumnal colors, candid, interior, group, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.apsu.edu/strategic-plan/images/4_OurMission.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold red text 'Our Mission' on a white background with a red underline, minimalist and graphic design style.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.apsu.edu/grad-studies/images/cob-mba-cta.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman stands confidently with arms crossed in front of a modern, text-based art installation featuring #BeABusinessGov.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, pattern, monotone, two tone, pastel colors, portrait, staged, fashion, typography, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.apsu.edu/mva/apfc/images/20190416-Autumn-Library-Shoot-00423.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits cross-legged in a library aisle surrounded by books, smiling at the camera with stacks of books around her.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, framed image, textured, solid, background as frame, bright colors, complementary colors, analogous colors, portrait, staged, interior, photorealism, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.apsu.edu/international/images/meet-in-your-country-cta.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse young adults posing together in front of a modern glass building with large numbers visible on the facade.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, transparent, blurred, dark, bright colors, analogous colors, complementary colors, group, amateur, portrait, photorealism, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/apsugovernors.com/images/2026/2/18/New_Staff_-_Website.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of Emilee Furrow in a red Austin Peay Volleyball jacket, with text announcing her as a graduate assistant.
+- Keywords: studio, soft, light on subject, centered composition, framed image, vertical composition, pattern, textured, blurred, bright colors, two tone, grayscale, portrait, staged, amateur, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

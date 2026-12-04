@@ -140,3 +140,88 @@ visual_term_image_urls: {}
 
 - Your brand has been designed to reflect your all-around standard of excellence in academics, athletics and all other programs valued by your school. It will also serve to reinforce the core essence of your school pride, accomplishment and spirit.
 - The Bishop Fenwick High School brand has been designed to reflect your all-around standard of excellence in academics, athletics and all other programs valued by the school. It will also serve to reinforce the core essence of your school pride, accomplishment and spirit.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn11.bigcommerce.com/s-masekvlzds/images/stencil/500x659/products/255/977/black__73981.1740760620.png?c=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Under Armour hoodie with a 'Crusaders Fenwick LAX' graphic featuring crossed lacrosse sticks and a knight helmet.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, monotone, two tone, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://cdn11.bigcommerce.com/s-masekvlzds/images/stencil/640w/products/201/770/white__69882.1728483078.png?c=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing a white t-shirt with 'FENWICK BAND' printed in bold yellow and black text, photographed against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, bright colors, monotone, product, fashion, staged, typography, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://cdn11.bigcommerce.com/s-masekvlzds/images/stencil/500x659/products/321/1252/front__08490.1768412814.png?c=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black sweatshirt with a small embroidered crest and text 'FENWICK' on the left chest, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, monotone, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cdn11.bigcommerce.com/s-masekvlzds/images/stencil/500x659/products/138/474/black__86960.1724948609.png?c=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black hooded sweatshirt with white text reading 'FENWICK CROSS COUNTRY' displayed against a plain background.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, two tone, product, staged, fashion, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://cdn11.bigcommerce.com/s-masekvlzds/images/stencil/160w/products/207/790/1727888377.1280.1280__45147.1728485327.png?c=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman models a black hoodie with white 'NAME' text on the sleeve, against a plain white background.
+- Keywords: studio, soft, light on subject, vertical composition, centered composition, point of view shot, solid, transparent, light, monotone, two tone, dark, product, fashion, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, cut-out, negative space, high contrast
+
+#### Image 6
+
+<img src="https://cdn11.bigcommerce.com/s-masekvlzds/images/stencil/160w/products/223/862/blackwhite__18200.1729714032.png?c=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white trucker cap with 'FENWICK CRUSADERS' in bold yellow and white text, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, bright colors, monotone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://cdn11.bigcommerce.com/s-masekvlzds/images/stencil/500x659/products/155/613/white__27954.1725564536.png?c=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing a white hoodie with 'FENWICK VOLLEYBALL' text in yellow and black, photographed against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, product, fashion, staged, typography, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://cdn11.bigcommerce.com/s-masekvlzds/images/stencil/500x659/products/296/1170/beige__07473.1755016654.png?c=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige baseball cap with 'FENWICK ALUMNI' embroidered in yellow and black, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://cdn11.bigcommerce.com/s-masekvlzds/images/stencil/160w/products/179/645/FRONT__09837.1726581913.png?c=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person models a black full-zip jacket with embroidered logos, standing against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, dark, transparent, monotone, two tone, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.prepconnectmobile.com//Uploads/Bishop_Fenwick_03102021_resized_boys_volelyball.jpg?width=625&amp;height=350&amp;mode=crop" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six young men in red and black sports uniforms pose together in a gym with 'THIS IS FALCON COUNTY' text on the wall behind them.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, textured, light, bright colors, analogous colors, two tone, group, portrait, staged, typography, text heavy, photorealism, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+

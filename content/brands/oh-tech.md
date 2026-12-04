@@ -188,6 +188,91 @@ visual_term_image_urls: {}
 - These icons are uniformly spaced and in black with a consistent line style. The background of the image features diagonal lines running from the top left to the bottom right, creating a striped pattern with light and dark shades of gray, filling the entire space below the icon row. The overall layout is clean and minimalistic, with the icons separated from the striped background, which provides a subtle textured appearance.
 - Along the bottom edge of the rectangle, there is a horizontal row of 15 icons enclosed in circular buttons with a black background and white symbols. These icons include a plus sign, a document/page symbol, a message bubble, a folder, a magnifying glass, a globe, a gear, a smartphone, a calendar, a speech bubble with ellipses, an arrow pointing right, an information symbol, a check mark, a user profile, and a question mark, repeated in the sequence. The icons are evenly spaced, creating a uniform strip that contrasts with the diagonally hatched background, and are presented clearly, with recognizable symbols and consistent size.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ohtech.co.uk/wp-content/uploads/2026/02/1715198950052-300x300.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in formal attire holds an award at a Skoda-branded event, standing against a patterned backdrop with soft studio lighting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, pattern, gradient, solid, monotone, analogous colors, pastel colors, portrait, staged, product, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.ohtech.co.uk/wp-content/uploads/2026/04/Small-Business-Office-300x300.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses works on a laptop in a bright office, with a colleague and whiteboard in the blurred background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, textured, light, pastel colors, bright colors, analogous colors, candid, portrait, interior, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.oh-tech.org/sites/default/files/imce/Screenshot%202025-02-24%20at%2010.34.11%E2%80%AFAM.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Panel discussion on cybersecurity strategies with four speakers at a conference, displayed on a large screen with nameplates and audience in view.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, rule of third, solid, dark, blurred, monotone, two tone, complementary colors, group, live stage, candid, text heavy, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.ohtech.co.uk/wp-content/uploads/2025/09/ce-plus-clipboard-1024x1024.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magnifying glass over a checklist with green ticks, symbolizing inspection or verification, on a clean, minimal background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, grayscale, still-life, product, abstract, illustration, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.oh-tech.org/sites/oh-tech.org/files/img_4387.JPG" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gathered in an indoor exhibition space, viewing posters and digital displays on walls.
+- Keywords: moderate, light on subject, soft, audience perspective, corner shot, rule of third, textured, solid, dark, monotone, two tone, analogous colors, candid, group, interior, text heavy, graphic design, photorealism, wide angle shot, multiple focal points, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.ohtech.co.uk/wp-content/uploads/2025/06/careindythumb-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of Ian Jones, Managing Director of Care & Independence, set against a green gradient background with company branding.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, gradient, bright colors, pastel colors, analogous colors, portrait, staged, professional, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.ohtech.co.uk/wp-content/uploads/2025/06/exampleAudit-826x1024.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A business audit summary infographic with color-coded performance indicators, financial data, and an audit score.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, bright colors, complementary colors, two tone, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.ohtech.co.uk/wp-content/uploads/2025/12/Breeze-System-300x300.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person using a tablet with a colorful interface, held in hand, with a blurred car interior in the background.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, high angle photo, blurred, dark, textured, bright colors, complementary colors, analogous colors, product, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.oh-tech.org/sites/default/files/PankajShah.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit and glasses, with a patterned gray background, taken in studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, blurred, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, textured background, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, neutral density filter
+
+#### Image 10
+
+<img src="https://www.ohtech.co.uk/wp-content/uploads/2026/02/Ian-Jones-Care-Independence-300x225.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a light blue shirt and dark tie, photographed against a plain light background in a professional portrait style.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, solid, light, bright, two tone, pastel colors, monotone, portrait, staged, amateur, photorealism, incomplete art, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, low contrast
+
+
 ## Additional Properties
 
 | Property | Value |

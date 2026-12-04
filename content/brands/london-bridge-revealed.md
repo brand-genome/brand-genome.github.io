@@ -344,3 +344,88 @@ visual_term_image_urls: {}
 - When creating a document which contains both the Team London Bridge and the London Bridge Revealed identities; follow these guides.
 - Version A: London Bridge Revealed is the lead identity The following suggestions can improve hierarchy of the logos; • The lead logo should use full colour and the secondary in single colour if possible • Retain all positioning and clearance guidelines from page 9 • If the Team London Bridge and London Bridge Revealed logos are used together and London Bridge Revealed is the lead, then the Team London Bridge logo must appear on the bottom or on another page of the document to support it.
 - Version B: London Bridge Revealed and Team London Bridge identities are equal importance The following suggestions can improve balance between the two logos; • The two logos should be equal in size The logos should only appear once on a single sheet. This helps to maintain the integrity of the identity and ensures its strength is not diluted by duplication. Partnership logos (2 or more) should always be displayed along the bottom of a page if they have equal billing.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.teamlondonbridge.co.uk/wp-content/uploads/2025/03/2022-05-04-1635-Mickey-LF-Lee-MX306906-scaled-e1742489564968.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern office interior with colorful wall art, wooden flooring, and plants, viewed through a framed doorway.
+- Keywords: bright, natural, soft, framed image, rule of third, audience perspective, wood, pattern, textured, bright colors, pastel colors, analogous colors, interior, architectural, staged, typography, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, vanishing point, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.teamlondonbridge.co.uk/wp-content/uploads/2025/07/Big-Butterfly-Count.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant garden scene with purple sage, yellow flowers, and a butterfly, captured in bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, textured, blurred, bright colors, complementary colors, analogous colors, botanical, still-life, landscape, photorealism, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.teamlondonbridge.co.uk/wp-content/uploads/2025/06/IMG_6974-scaled.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street view of Gibbon's Rents in Southwark, featuring rusted metal screens, greenery, and brickwork with clear signage.
+- Keywords: natural, bright, light on subject, corner shot, centered composition, vertical composition, textured, pattern, solid, analogous colors, two tone, monotone, architectural, street, botanical, typography, text heavy, wave pattern, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.teamlondonbridge.co.uk/wp-content/uploads/2019/12/23545635.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street-level view of Alan's Gents Hairdressers storefront with red and black signage, tiled facade, and a quiet sidewalk.
+- Keywords: natural, moderate, light on subject, corner shot, audience perspective, rule of third, textured, solid, dark, monotone, two tone, grayscale, street, architectural, amateur, text heavy, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, asymmetry, low saturation, high contrast
+
+#### Image 5
+
+<img src="https://images.squarespace-cdn.com/content/v1/58d15ded6a49638c26e0888c/1589470098208-XY5V3WHDXRHM1KV7KLEJ/counting+house.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A corner view of a historic brick building with arched windows and ground-level shops, under natural daylight.
+- Keywords: natural, moderate, light on subject, corner shot, low angle photo, rule of third, textured, solid, light, monotone, analogous colors, neutral, architectural, street, historical, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.teamlondonbridge.co.uk/wp-content/uploads/2025/03/Good-Gym-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing outdoors near a raised garden bed in front of a brick apartment building, some wearing branded athletic apparel.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, rule of third, textured, blurred, wood, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.teamlondonbridge.co.uk/wp-content/uploads/2025/02/IMG_7059.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker on a blue scissor lift performs maintenance on a tall brick building under an overcast sky.
+- Keywords: natural, moderate, light on subject, low angle photo, vertical composition, centered composition, textured, solid, dark, monotone, analogous colors, two tone, architectural, street, candid, photorealism, incomplete art, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.teamlondonbridge.co.uk/wp-content/uploads/2025/02/AdobeStock_359862744-300x169.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic twilight view of London skyline featuring Tower Bridge, The Shard, and illuminated cityscape along the River Thames.
+- Keywords: natural, moderate, colored, bird eye view, panorama view, high angle photo, blurred, textured, gradient, sunset colors, analogous colors, aquatic colors, architectural, landscape, sky, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.teamlondonbridge.co.uk/wp-content/uploads/2025/05/d062cd3a-a63e-4c0a-a816-d33c9b4d13c9.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in green vests push a cargo bike with supplies on a sunny city sidewalk, promoting a greener London Bridge.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, transparent, solid, bright colors, analogous colors, complementary colors, street, candid, group, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.teamlondonbridge.co.uk/wp-content/uploads/2025/02/Santo-Remedio0163-scaled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand cuts into a chocolate cake with a fork, accompanied by a pink cocktail on a wooden table with a blurred tropical background.
+- Keywords: soft, colored, light on subject, point of view shot, corner shot, high angle photo, blurred, textured, wood, analogous colors, autumnal colors, bright colors, still-life, product, staged, photorealism, vintage, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+

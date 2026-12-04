@@ -269,6 +269,91 @@ visual_term_image_urls: {}
 - For additional swag items that have space constraints or challenges (mugs, pens, USB drives, etc.), legibility should be your primary concern. Always try using an approved lockup first (like on the USB drive).
 - Use the following examples as guidance if an approved lockup does not make the best use of the space. This applies for the logo with the tagline and the logo with the University name.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www1.cuny.edu/mu/cunyverse/files/2026/05/aaliyah-amigon-discounts-1200-x-1200-px-6-582x582.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster with a halftone wallet, yellow stars, and bold white text announcing discounts from May 18 to May 25 on a bright green background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, textured, bright colors, two tone, complementary colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, cut-out
+
+#### Image 2
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/schools/borough-of-manhattan-community-college/Campus_DSC0448_hor-768x402.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright urban cityscape featuring modern skyscrapers, autumn trees, and a blue bus under a clear blue sky.
+- Keywords: bright, natural, light glare, low angle photo, rule of third, panorama view, gradient, textured, bright colors, autumnal colors, analogous colors, architectural, street, landscape, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 3
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/about/trustees/the-board-of-trustees/Sandra-Wilkin-273x327.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with short blonde hair, wearing a dark top with subtle embellishments, against a blurred background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, blurred, solid, dark, monotone, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/home-preview/financial-aid/student-eligibility/JohnJay_Student_1107-273x273.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a black and white graphic sweater makes a peace sign, standing in a modern, blurred indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, transparent, light, two tone, monotone, high contrast, portrait, fashion, candid, typography, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/financial-aid/bmc_studentads_4799_sq-768x768.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a white t-shirt sits outdoors with a laptop, against a blurred modern building background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, gradient, bright colors, monotone, analogous colors, portrait, candid, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/home-preview/know-your-rights/understanding-status/Krissia-Bonilla.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with a braided hairstyle wearing a white t-shirt with bold text, standing outdoors with a blurred green background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, green, bright colors, two tone, analogous colors, portrait, candid, amateur, photorealism, text heavy, typography, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space
+
+#### Image 7
+
+<img src="https://tv.cuny.edu/homepage/wp-content/uploads/2025/06/CUNY40_white-1536x387.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, panorama view, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, wide angle shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://s29068.pcdn.co/wp-content/uploads/hunter-student-classroom-sq-300x300.jpg.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in a classroom, attentively listening and taking notes, captured in a candid, natural light setting.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, point of view shot, blurred, solid, light, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high saturation
+
+#### Image 9
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/home-preview/support-student-conviction-records/Terrence-582x582.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling man in a suit and tie against a dark solid background.
+- Keywords: light on subject, soft, studio, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, high contrast, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/home-preview/office-of-library-services/GF1S3423_library_services_header.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students in CUNY sweatshirts pose in a library with bookshelves and wooden stairs in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, wood, solid, analogous colors, monotone, bright colors, portrait, group, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

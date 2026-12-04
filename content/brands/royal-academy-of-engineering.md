@@ -213,6 +213,91 @@ visual_term_image_urls: {}
 
 - All external signs must be clearly visible from a distance.The entrance sign and flag on this page illustrate the simple, elegant use of the logo at the Academy's London headquarters.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://raeng.org.uk/media/pxzf1qkx/alex-kendall-2025-princess-royal-silver-medal-winner.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a dark jacket against a solid, textured background with soft studio lighting.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, solid, textured, dark, monotone, two tone, portrait, staged, professional, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://raeng.org.uk/media/3hjmaflx/robotics-engineer-in-lab.jpg?width=1000&amp;height=1000&amp;v=1dad461b65bb2b0" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with pink nails and a magnifying glass works on electronics, focused on a circuit board under warm, colored lighting.
+- Keywords: colored, light on subject, soft, point of view shot, low angle photo, centered composition, blurred, dark, textured, bright colors, complementary colors, analogous colors, portrait, candid, still-life, photorealism, staged, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://raeng.org.uk/media/n2jfzfdi/princephilipdinner-group-2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal event with guests in evening wear shaking hands, set in a richly decorated room with red walls and gold accents.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, rule of third, pattern, textured, solid, complementary colors, bright colors, analogous colors, candid, group, portrait, photorealism, vintage, text heavy, mid shot, multiple focal points, fully focused subject, high contrast, asymmetry, neutral density filter
+
+#### Image 4
+
+<img src="https://raeng.org.uk/media/fv5p15ve/people-2.jpg?rxy=0.4475803383377146,0.1538365839186939&amp;width=730&amp;height=380&amp;v=1d9bc18a5ed4e50" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white candid shot of a diverse group of people in close proximity, some raising hands, suggesting participation or discussion.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, close up shot, blurred, solid, light, grayscale, monotone, two tone, candid, group, street, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, low saturation
+
+#### Image 5
+
+<img src="https://raeng.org.uk/media/ocol0lcd/lloyd-paul.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a light blue uniform with a flag in the background, taken in studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, background as frame, two tone, pastel colors, complementary colors, portrait, staged, professional, photorealism, cut-out, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 6
+
+<img src="https://raeng.org.uk/media/yopncru5/ridler-nicholas.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling older man with glasses, wearing a suit, against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, gradient, monotone, bright colors, complementary colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, cut-out, symmetric
+
+#### Image 7
+
+<img src="https://raeng.org.uk/media/cawbvfes/belfast-waterfront-hall-at-night-belfast-co-antrim_ti7527.jpg?width=250&amp;height=200&amp;v=1dcbdf64a8c85c0" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern architectural building at dusk with illuminated glass facade and structured plaza foreground.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, gradient, dark, textured, monotone, analogous colors, architectural, landscape, interior, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 8
+
+<img src="https://raeng.org.uk/media/obzibsth/building-accessibility-fire-safety.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map view showing a route through Carlton Gardens with labeled landmarks and a red dashed path.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, light, transparent, grayscale, monotone, two tone, architectural, abstract, historical, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://raeng.org.uk/media/xvkpypf1/data-centric-engineering.jpg?width=250&amp;height=200&amp;v=1dce7ac724025b0" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person views a colorful 3D geological model on a computer screen, pointing at the display with a stylus.
+- Keywords: moderate, soft, light on subject, point of view shot, audience perspective, corner shot, blurred, dark, textured, bright colors, complementary colors, analogous colors, candid, abstract, interior, graphic design, illustration, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://raeng.org.uk/media/vfhl4hsi/50314766798_e3f90d92a6_k.jpg?width=1000&amp;height=1000&amp;v=1dad461b57aefa0" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a floral top stands in focus with a group of people blurred behind her in an urban setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright, bright colors, pastel colors, analogous colors, portrait, group, candid, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

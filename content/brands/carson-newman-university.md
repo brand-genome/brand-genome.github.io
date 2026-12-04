@@ -201,6 +201,91 @@ visual_term_image_urls: {}
 - Visit: www.cn.edu/designrequest
 - For more information or assistance with your project, contact: Marketing and Communications design@cn.edu 865.471.3204
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cn.edu/wp-content/uploads/2026/03/TVStudioClass33125SM-22-1250x834.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A film crew works in a studio with cameras, lights, and headphones, capturing a live stage production.
+- Keywords: studio, hard, light on subject, rule of third, centered composition, audience perspective, dark, textured, solid, monotone, analogous colors, candid, live stage, amateur, photorealism, incomplete art, asymmetry, multiple focal points, fully focused subject, wide angle shot, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.cn.edu/wp-content/uploads/2023/01/IMG_4881-2500x1667.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students collaborate at a table with laptops and notebooks in a classroom setting.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, solid, light, blurred, analogous colors, bright colors, monotone, candid, group, amateur, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.cn.edu/wp-content/uploads/2023/01/DJI_0072-2500x1405.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a college campus surrounded by trees in autumn, with distant hills and a lake under a clear blue sky.
+- Keywords: bright, natural, hard, bird eye view, high angle photo, panorama view, textured, gradient, autumnal colors, bright colors, analogous colors, landscape, architectural, historical, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, vanishing point
+
+#### Image 4
+
+<img src="https://www.cn.edu/wp-content/uploads/2026/05/DSC_9664-1250x828.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A naval officer speaks at a Carson-Newman University graduation ceremony, with faculty and banners displaying 'Truth, Beauty, Goodness' in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, low angle photo, textured, blurred, solid, bright colors, analogous colors, two tone, live stage, group, staged, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.cn.edu/wp-content/uploads/2023/01/LY4A1740-2500x1667.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students study together outdoors at a table with laptops and notebooks, surrounded by greenery and a brick building.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, centered composition, textured, blurred, solid, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.cn.edu/wp-content/uploads/2022/12/Jordan-Watkins-STORE-1024x576.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling person in a purple hoodie packs bags near a wooden door with windows, outdoors visible in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, wood, textured, transparent, pastel colors, bright colors, analogous colors, candid, interior, amateur, photorealism, incomplete art, vintage, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.cn.edu/wp-content/uploads/2026/04/Student-Pastors-web-2500x1421.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of nine young men in suits posing outdoors in front of columns and a brick building on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, framed image, textured, background as frame, blurred, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.cn.edu/wp-content/uploads/2022/04/NursingBanner-1250x412.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling nursing student in blue scrubs holds a stethoscope while interacting with another person in a clinical setting.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, centered composition, blurred, pattern, textured, bright colors, analogous colors, two tone, candid, portrait, staged, photorealism, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.cn.edu/wp-content/uploads/2022/04/555-main-1750x685.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front view of the Fite Administration Building, a red brick structure with white columns and a triangular pediment under bright natural light.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, panorama view, textured, solid, analogous colors, bright colors, two tone, architectural, historical, still-life, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high saturation, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.cn.edu/wp-content/uploads/2023/07/Eagle-Club-Header-1-1250x418.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Carson-Newman University's Eagle Club featuring athletes, cheerleaders, and mascot with bold text overlay.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, group, blurred, transparent, light, bright colors, complementary colors, two tone, staged, portrait, typography, graphic design, text heavy, shallow depth of field, partly focused subject, multiple focal points, low saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

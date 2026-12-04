@@ -234,3 +234,64 @@ visual_term_image_urls: {}
 - Do not substitute the font for another.
 - Do not use any copy that has not been approved for use by the Boston Redevelopment Authority and the Downtown Crossing Partnership.
 - Do not stretch and/or squish brand elements.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.boston.gov/sites/default/files/img/library/photos/2021/01/city-skyline.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of Boston's skyline with historic houses in the foreground and autumn trees, under soft natural light.
+- Keywords: natural, soft, bright, high angle photo, panorama view, rule of third, blurred, textured, gradient, autumnal colors, analogous colors, bright colors, architectural, landscape, street, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 2
+
+<img src="https://www.boston.gov/sites/default/files/styles/person_photo_profile_large_360x360_/public/img/library/photos/2026/02/worrell-headshot.png?itok=6WO4Ed_c" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a suit against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blue, monotone, complementary colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.boston.gov/sites/default/files/styles/person_photo_profile_large_360x360_/public/img/library/photos/2026/02/coletta-headshot.png?itok=8Oi5UvOH" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a smiling woman in a black blazer and white top against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, two tone, complementary colors, bright colors, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.boston.gov/sites/default/files/styles/person_photo_profile_large_360x360_/public/img/library/photos/2026/02/fitzgerald-headshot.png?itok=9ZIn4cES" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a man in a suit and tie against a solid blue background, smiling directly at the camera.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, blue, monotone, complementary colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.boston.gov/sites/default/files/styles/person_photo_profile_large_360x360_/public/img/library/photos/2026/02/durkan-headshot.png?itok=okBEv8ps" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman in a pink blazer against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, light, pastel colors, bright colors, complementary colors, portrait, staged, beauty, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://www.boston.gov/sites/default/files/styles/person_photo_profile_large_360x360_/public/img/library/photos/2026/02/murphy-headshot.png?itok=-o8zeYww" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with blonde hair, wearing a light blue top against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, light, pastel colors, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.boston.gov/sites/default/files/img/library/photos/2022/09/Screensho001a.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mobile app interface for reporting city issues, showing recent user-submitted reports with photos and status updates.
+- Keywords: natural, moderate, bright, point of view shot, framed image, centered composition, blurred, textured, background as frame, bright colors, analogous colors, two tone, street, candid, amateur, text heavy, graphic design, photorealism, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+

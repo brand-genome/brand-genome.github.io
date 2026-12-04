@@ -220,3 +220,88 @@ visual_term_image_urls: {}
 - The World Scout Bureau may consult additional member countries that share the same language in order to achieve a consensus for the final translation.
 - In order to retain consistency and quality, the World Scout Bureau produces and issues the final artwork of all approved language versions of the Messengers of Peace Logo and badges. There is no charge made to the NSOs for providing this service.
 - All language versions are subject to the same general license terms for non­commercial or commercial use, as described on page 4.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dam.media.un.org/Assets/V2/ChFORVdTNTAwMDAwMDAwMDAwMhIEQ01TMhoiXENNUzJcMTZcOThcNTRcMzFcMGZcVU43MTA4ODgzLmpwZyIECAEQD0gBUAFiCVVONzEwODg4Mw--~/CmPhM3XLamYe138t/CmPhM3XLamYe138t/UN7108883.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A UN peacekeeper in camouflage and blue beret stands in formation, with blurred soldiers in the background under a hazy sky.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, gradient, solid, two tone, analogous colors, monotone, portrait, group, staged, photorealism, text heavy, illustration, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.scout.org/sites/default/files/styles/squared_medium/public/2026-05/screenshot-2026-05-07-at-11.48.17-pm.png.webp?itok=GfrfT5b6" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized purple dove holding a green olive branch with a fleur-de-lis emblem, labeled 'Messengers of Peace' in green text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, two tone, complementary colors, bright colors, graphic design, still-life, abstract, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.scout.org/sites/default/files/styles/hero_extra_large/public/2022-01/el_wsj_20190726_03098.jpg.webp?itok=xHCZk9_n" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling scouts in colorful uniforms at a large outdoor event, with a blurred crowd in the background.
+- Keywords: natural, light on subject, moderate, audience perspective, rule of third, centered composition, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, group, live stage, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.scout.org/sites/default/files/styles/squared_medium/public/2022-01/1ke2038.jpeg.webp?itok=ZSeSlOzs" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of children's hands raised in a gesture, wearing school uniforms, with a blurred outdoor background.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, close up shot, blurred, textured, dark, analogous colors, two tone, monotone, candid, street, group, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low saturation, negative space
+
+#### Image 5
+
+<img src="https://media.un.org/avlibrary/sites/default/files/2024-03/AVL-Series-Images-DateLine-UN-good-optiz.JPG" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white image of a glass building with 'DATELINE: UNITED NATIONS' text overlaid, featuring a flagpole in the foreground.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, high angle photo, pattern, textured, dark, grayscale, monotone, two tone, architectural, historical, still-life, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.scout.org/sites/default/files/styles/hero_full/public/2022-04/44030095941_524c54a4a7_o.jpeg.webp?itok=fS8Mqmea" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of scouts participates in an outdoor obstacle course activity on a grassy hillside with trees and mountains in the background.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, group, candid, action, photorealism, staged, live stage, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.scout.org/sites/default/files/styles/squared_medium/public/2023-03/el_wnfef_20191211_710.jpeg.webp?itok=jgjAv2DF" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women laughing together at an event, wearing lanyards, with a colorful patterned background.
+- Keywords: bright, soft, light on subject, rule of third, vertical composition, centered composition, blurred, pattern, bright colors, complementary colors, analogous colors, portrait, candid, group, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.scout.org/sites/default/files/styles/hero_extra_large/public/2022-01/el_wnfef_20191211_644.png.webp?itok=6szjtSgg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four speakers on stage at a forum event, holding microphones and tablets, with colorful backdrops and a live feed screen.
+- Keywords: bright, light on subject, studio, audience perspective, centered composition, rule of third, wood, pattern, textured, bright colors, complementary colors, analogous colors, live stage, group, staged, wave pattern, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.scout.org/sites/default/files/styles/hero_full/public/2022-01/_jpp9498.jpg.webp?itok=O6IGZsbD" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden pendant with black cord, featuring two carved pieces connected by a knot, displayed against a white background.
+- Keywords: studio, soft, light on subject, corner shot, vertical composition, centered composition, solid, bright, transparent, two tone, monotone, analogous colors, product, still-life, staged, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.scout.org/sites/default/files/styles/hero_full/public/2025-03/el_arabjamboree20231216_03353_1.jpg.webp?itok=G952VwD8" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young female scouts in uniform clapping and cheering outdoors under bright sunlight.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, solid, bright colors, analogous colors, pastel colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+

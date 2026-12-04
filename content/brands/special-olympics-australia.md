@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.specialolympics.com.au/imager/main/Pages/Programs/55325/Programs_banner_weekly-training_fffc2537181ffe4bc754b2ba7af34066.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Young basketball players in black and blue jerseys high-five during a game in a gymnasium with wooden floors and blue walls.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, blurred, solid, wood, bright colors, complementary colors, analogous colors, candid, action, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.specialolympics.com.au/imager/main/News/112793/Web-Team-Joy-Cheer_fffc2537181ffe4bc754b2ba7af34066.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young athletes in blue and yellow jerseys celebrate with raised arms and medals, expressing joy in a bright indoor setting.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, point of view shot, solid, blurred, bright colors, complementary colors, analogous colors, group, candid, action, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.specialolympics.com.au/imager/main/117791/Support-Us-Header_fffc2537181ffe4bc754b2ba7af34066.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men, two in red shirts and one shirtless with goggles, pose together in a swimming pool setting, smiling at the camera.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, blurred, solid, light, bright colors, two tone, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.specialolympics.com.au/imager/main/Pages/Athletes/Wintersport/110702/SO_wintersport_tile_4_b8a7d9426d44becbfab22c3e3256f6d7.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling skier in a blue and black jacket with arms raised, standing on a snowy slope with a ski lift and mountain in the background.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, textured, blurred, bright colors, complementary colors, aquatic colors, portrait, selfie, candid, photorealism, staged, amateur, fully focused subject, wide angle shot, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 5
+
+<img src="https://www.specialolympics.com.au/imager/main/115888/Coaching-Infographic-2_b8a7d9426d44becbfab22c3e3256f6d7.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red-themed infographic outlining Special Olympics Australia's international coaching requirements with text boxes and symbols.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, rule of third, textured, gradient, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.specialolympics.com.au/imager/main/Home/38820/homepage_block-officials_a96b8cd6f50610bd91d8561dc0f017fd.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in black and white striped jerseys pose with a basketball, smiling at the camera in an indoor sports setting.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, blurred, bright colors, two tone, complementary colors, portrait, group, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.specialolympics.com.au/imager/main/Pages/Programs/55327/Programs_banner_inclusive-sport-academy_fffc2537181ffe4bc754b2ba7af34066.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white polo shirt interacts with a child holding a red ball, with other children and adults in the background near a pink banner.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, blurred, solid, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.specialolympics.com.au/imager/main/News/89166/NWG24_40_days_to_go_fffc2537181ffe4bc754b2ba7af34066.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people in ski gear give thumbs up on a snowy mountain, smiling with snow-covered hills in the background.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, gradient, bright colors, complementary colors, two tone, group, landscape, candid, photorealism, staged, amateur, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.specialolympics.com.au/imager/main/118329/26-NGvollaunch-web_fffc2537181ffe4bc754b2ba7af34066.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six people in red shirts pose on a running track, holding relay batons, smiling at the camera on a sunny day.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, two tone, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.specialolympics.com.au/imager/main/Pages/Programs/55324/Programs_banner_competition_fffc2537181ffe4bc754b2ba7af34066.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of Team Australia athletes in blue and green uniforms, proudly displaying their medals in a bright, studio-lit setting.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, light, bright colors, complementary colors, two tone, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

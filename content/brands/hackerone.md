@@ -236,6 +236,91 @@ visual_term_image_urls: {}
 - and the background should be clean and nondescript so that hackers are the focal point of photographs. For photographs of people and architecture where the diagonal is in the background. the diagonal must be white and displayed at 40% transparency. When used as a standalone graphic element. the diagonal must be pink (Hex #EC1075) and displayed at 100°/o transparency. Please do not be place the pink diagonal over imagery.
 - Cityscapes and geometric shapes are strong visual elements to use when selecting photography that does not feature hackers. When using this approach. seek images that contain "found"/naturally occurring 31° angles.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hackerone.com/sites/default/files/styles/max_1000x1000/public/2024-06/NIST%20CSF%202.0%20header%402x_2.png.webp?itok=d56Wboxh" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic neon landscape with glowing roads and towering structures under a dark, vibrant sky.
+- Keywords: colored, dark, light on subject, altered perspective, panorama view, point of view shot, gradient, textured, bright colors, complementary colors, aquatic colors, abstract, landscape, staged, illustration, wave pattern, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://downloads.intercomcdn.com/i/o/858089162/c7f3376af1fec6e7ac41723b/Screenshot+2023-10-20+at+9.00.38%E2%80%AFAM.png?expires=1780986600&amp;signature=11404a395a74728fcf7f7e711d187e09f0a9562e13f7d286e6d3786f7221b5d7&amp;req=fCUvFsF3nIddFb4f3HP0gJy2mjn%2BOEsUXRy0ZMToXl9n0vwtqDQDgoEL26hx%0ADINpUcXkc5yBw1r8Iw%3D%3D%0A" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a web form for submitting a vulnerability report with fields for title, description, and supporting material.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.hackerone.com/sites/default/files/styles/max_2600x2600/public/2025-02/hero-brand-gradient-dark.png.webp?itok=T66rbEAd" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract gradient background with vibrant pink and blue hues blending into dark space, creating a modern, colorful, and dynamic visual effect.
+- Keywords: colored, soft, dark, corner shot, asymmetry, rule of third, gradient, solid, complementary colors, bright colors, two tone, abstract, still-life, graphic design, wave pattern, incomplete art, gaussian blur, unfocused subject, shallow depth of field, negative space, high saturation
+
+#### Image 4
+
+<img src="https://embed-ssl.wistia.com/deliveries/73ef837587b2da19bda2bbabccc17e3a98d7a498.webp?image_crop_resized=960x540" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed digital interface displaying a security vulnerability remediation summary with highlighted text and status indicators.
+- Keywords: dark, light on subject, vignette, centered composition, altered perspective, framed image, solid, transparent, monotone, two tone, high contrast, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space
+
+#### Image 5
+
+<img src="https://www.hackerone.com/sites/default/files/styles/max_650x650/public/2026-04/More-Images-Claude-Mythos_0.png.webp?itok=4wEVFMH0" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic abstract composition with glowing blue and pink wave patterns, digital dots, and a timer overlay on a dark background.
+- Keywords: colored, dark, light on subject, centered composition, altered perspective, vertical composition, blurred, gradient, complementary colors, two tone, bright colors, abstract, graphic design, still-life, wave pattern, typography, motion blur, shallow depth of field, partly focused subject, high contrast, asymmetry, motion capture
+
+#### Image 6
+
+<img src="https://downloads.intercomcdn.com/i/o/zlmaz2pu/2168646291/baf818ba49db64eb0fbe09f18cde/image%2B-2816-29.png?expires=1780985700&amp;signature=91918ad7e12ed4f1c4afd1e6cf35a51fff69cbd75d6bb573feed9b97c6254634&amp;req=diEhHs96m4NWWPMW1HO4zVJ0gdGGIPSKO61U6I5LNWULhoiriwmI4QYE0Cg2%0AbGhUxZXZw6eQHzINm4k%3D%0A" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line graph showing median bounty rewarded from Q2 2022 to Q2 2023 with three data series and a clean, minimalistic design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, pastel colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.hackerone.com/sites/default/files/styles/max_700x700/public/2026-04/More-Images-Claude-Mythos_1.png.webp?itok=E1rQhos9" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital abstract composition with glowing blue and pink wave patterns, overlaid with a timer and text on a dark background.
+- Keywords: colored, dark, light on subject, centered composition, altered perspective, vertical composition, gradient, blurred, complementary colors, two tone, bright colors, abstract, graphic design, still-life, wave pattern, typography, shallow depth of field, partly focused subject, motion blur, high contrast, asymmetry, motion capture
+
+#### Image 8
+
+<img src="https://downloads.intercomcdn.com/i/o/zlmaz2pu/1356492714/abbdbd584f60b97054fb808529f8/image.png?expires=1780986600&amp;signature=3ba40495cf9a2d3eb8ac639af64879ca9a0676b42a6418ef36039f8dc5d5d04a&amp;req=dSMiEM13n4ZeXfMW1HO4zWb%2FSAF9x%2BoMQyWDyvo3wvlXpxKupoFzp1jW%2F0UE%0AE%2BNy%0A" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy UI interface showing an 'Opportunities page listing' option with a checkbox and descriptive text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, pastel colors, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.hackerone.com/sites/default/files/styles/max_1400x1400/public/2025-02/triage-hero.jpg.webp?itok=DM9EPss5" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of people stand before a glowing, colorful digital display in a dark, futuristic environment with reflections on the floor.
+- Keywords: dark, colored, light on subject, corner shot, rule of third, framed image, transparent, gradient, complementary colors, galaxy colors, bright colors, abstract, staged, group, graphic design, silhouette, incomplete art, shallow depth of field, partly focused subject, isolated focal point, negative space, high contrast
+
+#### Image 10
+
+<img src="https://downloads.intercomcdn.com/i/o/859746763/ee3695e84106fe3934f4ed60/invitation-csv-download.png?expires=1780985700&amp;signature=167756f555cdc78852156ded4983da2256de5df7cf95346d5f84258f8be8624b&amp;req=fCUuEc14modcFb4f3HP0gPA4JSiFyLdn%2Bhf2czyplRJ%2FxGyDxlG5%2Fpf8MD6K%0AwZ6UPvOSY3vim36eCg%3D%3D%0A" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, text-heavy interface displaying program invite statistics with counts for sent, accepted, declined, and pending invites.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, grayscale, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

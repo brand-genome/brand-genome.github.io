@@ -311,6 +311,91 @@ visual_term_image_urls: {}
 - Brand email communications are subject to copy, artwork and brand approval by Harrods
 - The email template can be downloaded from: http://www.harrods-media.com/crm username: creative password: letmeincreative
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//c8792e9e578fbe82c0995fd5f780d119.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of La Prairie Skin Caviar Luxe Cream Sheer in a blue jar with a silver lid, against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, two tone, bright colors, aquatic colors, product, beauty, still-life, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//9e21b4910bbd1da63e6e8d5ea22e86df.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light blue and navy plaid scarf with fringed edges, displayed against a white background, featuring a Burberry label.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, light, transparent, pastel colors, analogous colors, two tone, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//46caf6f365db286db826c5a2443afe99.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plain dark teal t-shirt with a round neck and short sleeves, displayed against a white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, aquatic colors, analogous colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//b6c25f9ad8f665006f2c7b9e5066b896.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Dior lip gloss bottle with its applicator and product swatches, showcasing a glossy pink shade against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, pastel colors, two tone, bright colors, product, beauty, still-life, photorealism, graphic design, typography, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//eb6514d36c6032bff6f093d9d8d8d034.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a colorful eyeshadow palette with various shades and finishes on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, bright colors, pastel colors, complementary colors, product, beauty, still-life, photorealism, graphic design, asymmetry, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//d69584e235737372d7ef7c97a5d1e749.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black pleated fabric piece displayed against a white background, symmetrically arranged in a V-shape.
+- Keywords: studio, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, fashion, still-life, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//a6564ddfc1500017700fa8bbaf5ea3e8.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and teal tube of Ultra Violette SPF 50+ sunscreen against a white background, featuring clear product text and branding.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, two tone, aquatic colors, bright colors, product, still-life, text heavy, graphic design, typography, fully focused subject, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//4e0ec39b03832c2583c36dd500e53845.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a turquoise Elemis Pro-Collagen Energising Marine Cleanser bottle against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, light, pastel colors, aquatic colors, monotone, product, beauty, still-life, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 9
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//6c725939057936fec8919a6e48f0a108.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Pink patterned flared pants displayed against a plain white background in a studio product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, two tone, monotone, product, fashion, staged, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, mid shot, cut-out, negative space
+
+#### Image 10
+
+<img src="https://hrd-live.cdn.scayle.cloud/images//ae7a904ec31a4a5b85f3dc289438f5a3.jpg?brightness=1&amp;width=960&amp;height=1280&amp;quality=75&amp;bg=ffffff" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue jacket with a tan corduroy collar and silver buttons, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, bright colors, two tone, complementary colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

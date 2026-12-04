@@ -203,6 +203,91 @@ visual_term_image_urls: {}
 
 - Take care when placing the logo over an image. It should never obscure the focus of the picture.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/styles/large/s3/2023-11/72dpi_Formula%201%20Bahrain.jpg?itok=N_YVY6n7" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six professionally dressed individuals pose confidently in a vibrant red studio with geometric white patterns on walls and floor.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, bright colors, monotone, complementary colors, group, portrait, staged, graphic design, wave pattern, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/06/healey-web-thumb-1-1536x864.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A composite image featuring two men in suits overlaid on a blurred background of military personnel in red and gray tones.
+- Keywords: light on subject, moderate, soft, centered composition, altered perspective, framed image, blurred, pattern, textured, two tone, grayscale, high contrast, portrait, staged, abstract, graphic design, photorealism, text heavy, fully focused subject, shallow depth of field, isolated focal point, cut-out, asymmetry
+
+#### Image 3
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/styles/square/s3/2022-03/72406_1_S1_Ep1_Who%20Made%20Britain%20Fat_0.jpg?itok=IRC9iR2G" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit sits at a fast food counter with safety tape and menu boards visible in the background.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, textured, transparent, blurred, bright colors, analogous colors, two tone, portrait, candid, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/styles/large/s3/2022-08/we%20bought%20a%20village%20-%20take%20part%202022%20-%20500px.jpg?itok=EHCaQ3oD" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men stand smiling in front of a rustic stone building on a quiet village road under a clear sky.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, solid, dark, autumnal colors, analogous colors, two tone, portrait, group, amateur, photorealism, vintage, historical, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/styles/large/s3/2024-02/Location%20Location%20Location%20take%20part%202024_0.jpeg?itok=JxHFLyhV" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man and woman pose together against a light blue background in a professional studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, pastel colors, bright colors, complementary colors, portrait, group, staged, photorealism, symmetric, illustration, fully focused subject, mid shot, isolated focal point, high saturation, negative space
+
+#### Image 6
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/styles/square/s3/2026-06/Frankie.jpg?itok=2c49VtLm" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a young woman with long brown hair, looking directly at the camera in a softly lit indoor setting.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, light, analogous colors, pastel colors, two tone, portrait, candid, amateur, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/styles/large/s3/2026-04/What%20not%20to%20eat%202026.jpg?itok=FMH3vw4M" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman and man pose together in a modern kitchen with dark cabinetry and stainless steel appliances.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, audience perspective, solid, dark, blurred, bright colors, complementary colors, analogous colors, portrait, group, interior, photorealism, staged, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://ic.c4assets.com/vps/taskmaster/8C22950C-D396-4E3C-A799244F23DFAE68.jpg?imformat=chrome&amp;resize=1920px:*" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant group of seven people posing in front of a neon-lit diner with retro cars and colorful lighting, holding food and drinks.
+- Keywords: colored, bright, light on subject, centered composition, audience perspective, altered perspective, textured, pattern, bright colors, complementary colors, galaxy colors, group, staged, portrait, photorealism, graphic design, vintage, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://ic.c4assets.com/vps/suits-yr-1---errors-and-omissions/30BF4640-B228-482D-B0A4C3C8B828D0F6.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a light blue shirt and tie sits at a cluttered office desk, eating a snack with papers and boxes in the background.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, rule of third, textured, blurred, dark, monotone, analogous colors, pastel colors, candid, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/styles/square/s3/2024-08/77182_TheFADisabilityCup_Brand_3000x3000.jpg?itok=JXc-Vz7A" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four athletes in blue jerseys and red socks, using crutches, celebrate together on a green field.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, solid, blurred, light, bright colors, complementary colors, analogous colors, candid, group, action, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

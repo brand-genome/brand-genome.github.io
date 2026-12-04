@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/about/trustees/Trustees_background_spring2-768x283.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students studying outdoors under blooming cherry trees on a sunny day, engaged in conversation with open books.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.brooklyn.edu/wp-content/uploads/MAG-12.1-Kid-from-Queens-Luiz-Cazares-Featured-1200x960-1-300x240.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a maroon sweater stands in front of a large metallic globe sculpture in an open plaza on an overcast day.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, background as frame, analogous colors, two tone, moderate, portrait, staged, amateur, photorealism, incomplete art, graphic design, fully focused subject, shallow depth of field, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/news/cuny-welcomes-240000-students-for-fall-2025-with-new-initiatives-to-support-students/Queens_College_Kpop_Club-768x402.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six women posing together outdoors by a water feature, holding hands, smiling under a bright blue sky.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, bright colors, complementary colors, aquatic colors, group, portrait, candid, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/home-preview/history/the-move-uptown-and-new-colleges-in-the-boroughs/1905_brc_midwood-768x402.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photo of a farmhouse with cows grazing, surrounded by fences and fields, under a clear sky.
+- Keywords: natural, soft, moderate, centered composition, high angle photo, framed image, textured, blurred, gradient, grayscale, monotone, two tone, historical, landscape, architectural, vintage, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://www.brooklyn.edu/wp-content/uploads/MAG-in-Memoriam-Featured-300x240.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone sundial with floral carvings and Roman numerals, mounted on a pedestal in a garden with brick path and greenery.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, vertical composition, textured, pattern, solid, monotone, grayscale, two tone, still-life, architectural, botanical, typography, text heavy, vintage, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, natural shadow
+
+#### Image 6
+
+<img src="https://www.kbcc.cuny.edu/eotm/images/Karimah-Ellis-Wilson-360x548.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red turban and 'MERRY' sweater holds an orange object, standing against a light background with a fruit painting behind her.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, blurred, bright colors, complementary colors, two tone, portrait, staged, fashion, text heavy, photorealism, typography, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="http://www.bcc.cuny.edu/wp-content/uploads/2026/06/revised-postcommencement-desktop.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in caps and gowns at a 2026 ceremony, with text overlay promoting celebration moments.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, blurred, textured, dark, monotone, two tone, colored, group, candid, live stage, typography, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, low saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/research/electronic-research-administration/Cayuse-Timeline-1200-x-628-px-768x402.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline infographic for CUNY eRA showing six phases from 2023 to 2026 with colored circles and text labels.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.cuny.edu/wp-content/uploads/sites/4/page-assets/admissions/learnmore/ADegreeForEveryDream-25_Web-2048x879.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow cursive word 'Dream' with sparkles on a transparent background, styled as graphic typography.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, pastel colors, bright colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, high saturation, asymmetry
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/brooklyncollegeathletics.com/images/2026/3/26/Podias.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for 2025 BCANY Hall of Fame featuring Steve Podias, with inset photo of him speaking at a podium.
+- Keywords: bright, light on subject, soft, centered composition, framed image, vertical composition, gradient, textured, solid, bright colors, complementary colors, two tone, portrait, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

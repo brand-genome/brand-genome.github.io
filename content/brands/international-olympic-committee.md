@@ -107,6 +107,91 @@ visual_term_image_urls: {}
 
 *Category values not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://oscnewsletter.olympics.com/_assets/media/article/755ace5c-db2c-42dd-b9e3-8212b9861e57.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean graphic design featuring the text 'On The Pulse' and 'The Olympic Studies Centre' with Olympic rings, on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, bright colors, two tone, complementary colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://edge.sitecorecloud.io/internation4edf-athlete3651000-prod9c07-9739/media/PHO149357752_JPEG-High.jpg?h=3744&amp;iar=0&amp;w=5616" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes in blue uniforms embrace joyfully on a track at the Paris 2024 Olympics, with spectators and Olympic branding in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, solid, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 3
+
+<img src="https://oscnewsletter.olympics.com/_assets/media/article/261_largethumb.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lacrosse player in action on a field, featured in a promotional poster for an Olympic case study competition.
+- Keywords: natural, bright, light on subject, rule of third, corner shot, audience perspective, blurred, solid, bright colors, complementary colors, two tone, action, candid, sports, graphic design, text heavy, photorealism, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://oscnewsletter.olympics.com/_assets/media/article/267_largethumb.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a circular architectural complex surrounded by green hills, trees, and farmland under bright natural light.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, bright colors, analogous colors, landscape, architectural, botanical, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://oscnewsletter.olympics.com/_assets/media/article/264_largethumb.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people collaborate at a table with a laptop displaying the Olympic Studies Centre website and books nearby.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright, bright colors, analogous colors, complementary colors, candid, staged, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://oscnewsletter.olympics.com/_assets/media/article/266_largethumb.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people browse Olympic-themed books in a library with shelves filled with colorful, labeled volumes.
+- Keywords: natural, bright, soft, rule of third, framed image, audience perspective, textured, solid, background as frame, bright colors, analogous colors, two tone, candid, interior, historical, photorealism, vintage, text heavy, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://oscnewsletter.olympics.com/_assets/media/article/263_largethumb.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful group of people in colorful Olympic Day shirts poses outdoors on a grassy field with lush greenery and houses in the background.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://oscnewsletter.olympics.com/_assets/media/article/265_largethumb.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of blue and green design elements, paint, fabric, and typography related to an Olympic event, showcasing artistic and industrial processes.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, pattern, textured, aquatic colors, analogous colors, bright colors, still-life, product, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, close up shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://oscnewsletter.olympics.com/_assets/media/article/262_largethumb.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a microphone in a studio setting with Olympic branding and YouTube overlay graphics.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, audience perspective, gradient, blurred, solid, bright colors, two tone, complementary colors, portrait, staged, live stage, graphic design, text heavy, typography, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://oscnewsletter.olympics.com/_assets/media/article/260_largethumb.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people posing cheerfully in front of the Olympic rings at a modern building on a sunny day.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, panorama view, solid, textured, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

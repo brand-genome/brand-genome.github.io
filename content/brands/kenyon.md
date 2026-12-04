@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.kenyon.edu/files/pages/square-sml-2024-kenyonfall-0025-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people relax in a cozy, art-filled bedroom with posters, a bed, and a guitar case, captured in a candid, natural light setting.
+- Keywords: natural, bright, soft, point of view shot, low angle photo, rule of third, textured, pattern, wood, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, asymmetry, high saturation
+
+#### Image 2
+
+<img src="https://www.kenyon.edu/files/pages/square-sml-political-science-2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man and woman engage in conversation in a cozy room with a bookshelf and artwork in the background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, textured, wood, solid, bright colors, analogous colors, pastel colors, candid, portrait, interior, photorealism, vintage, text heavy, mid shot, fully focused subject, multiple focal points, high saturation, asymmetry
+
+#### Image 3
+
+<img src="https://www.kenyon.edu/files/news/wide-xxsml-movein2024-wadud-017.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six diverse young adults in matching black shirts pose cheerfully at an outdoor event table under colorful paper fans.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, pattern, solid, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.kenyon.edu/files/pages/square-sml-kenyonspring2024-0111-web.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students relax on a grassy lawn in front of a historic stone building on a sunny day, framed by trees.
+- Keywords: natural, bright, soft, rule of third, framed image, centered composition, textured, background as frame, solid, analogous colors, bright colors, candid, architectural, landscape, photorealism, vintage, historical, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.kenyon.us/cdn/shop/products/400DS_5000x.jpg?v=1494126404" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pair of light olive green men's boxer briefs with a front pouch, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, pastel colors, product, fashion, photorealism, staged, fully focused subject, isolated focal point, cut-out, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.kenyon.edu/files/news/wide-xxsml-this-is-water.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of the book 'This Is Water' by David Foster Wallace, resting on a light surface with soft lighting and minimal background.
+- Keywords: bright, soft, light on subject, corner shot, high angle photo, rule of third, solid, blurred, light, monotone, two tone, autumnal colors, still-life, product, staged, typography, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, low contrast
+
+#### Image 7
+
+<img src="https://www.kenyon.edu/files/news/wide-xsml-manning1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cozy, warmly lit bedroom with string lights, shelves, artwork, and personal items creating a lived-in, artistic atmosphere.
+- Keywords: soft, natural, light on subject, corner shot, centered composition, audience perspective, textured, solid, light, pastel colors, analogous colors, bright colors, interior, amateur, still-life, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, asymmetry, high saturation
+
+#### Image 8
+
+<img src="https://www.kenyoninternational.com/media/rdlhkbxq/services-disaster-human-services-family-assistance-centres-section.jpg?rmode=max&amp;width=365&amp;height=243" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A therapist takes notes while a young person sits on a chair during a counseling session in a softly lit room.
+- Keywords: soft, natural, light on subject, point of view shot, rule of third, corner shot, blurred, textured, light, pastel colors, analogous colors, two tone, candid, portrait, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.kenyon.edu/files/tour/wide-xsml-kenyon-06.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone building framed by lush green trees, with a pathway leading toward it under natural, soft lighting.
+- Keywords: natural, soft, moderate, framed image, rule of third, centered composition, textured, background as frame, dark, analogous colors, monotone, architectural, landscape, historical, photorealism, vintage, wide angle shot, multiple focal points, fully focused subject, negative space, asymmetry, vanishing point
+
+#### Image 10
+
+<img src="https://www.kenyon.us/cdn/shop/products/547TN_1200x.png?v=1618238590" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plain olive green t-shirt displayed on a mannequin against a white background, photographed in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, analogous colors, pastel colors, product, fashion, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, mid shot, cut-out, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

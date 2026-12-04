@@ -82,6 +82,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://subnautica.com/static/images/platforms/epic.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="http://subnautica.com/static/images/platforms/steam.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and neutral visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="http://subnautica.com/static/images/platforms/xbox.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="http://subnautica.com/static/images/platforms/switch.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white background with no visible subjects or text, appearing blank and uniform.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="http://subnautica.com/static/images/platforms/playstation.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

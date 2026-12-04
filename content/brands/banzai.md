@@ -245,3 +245,88 @@ visual_term_image_urls: {}
 - The Outline variant (top-right) can be used on Banzai Blue backgrounds.
 - The Fill variant (bottom-left and bottom-right) uses the white outline and a black shadow. Because it's so high-contrast, it's the safest bet for most cases if the logo is appearing on dark or busy backgrounds.
 - Remember: the outline should always be white, and the shadow should always be dark.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/5a9ef77a2c7d3a7549516510/images/67649cb1030cdd2d6f47c711/file-H9H9k1Br87.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for free workbooks with colorful booklet images and text on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, bright colors, two tone, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://storage.ghost.io/c/e4/94/e49451c4-86d8-405b-8ef8-f1f1fa926d06/content/images/size/w300/2026/04/course-article-hero-teen-thumb--1-.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated scene showing three students navigating educational and financial pathways using cardboard structures and symbolic objects.
+- Keywords: soft, bright, light on subject, altered perspective, bird eye view, corner shot, solid, light, gradient, pastel colors, analogous colors, bright colors, illustration, staged, abstract, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, vanishing point
+
+#### Image 3
+
+<img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/5a9ef77a2c7d3a7549516510/images/675c981d4707903d988fd36c/file-iYPGOXXAja.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface screen for entering a class code with a blue border, white background, and text fields for input.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, two tone, bright colors, monotone, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/5a9ef77a2c7d3a7549516510/images/6760f02bfc6c62485b69b533/file-JX37HEkcQ4.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a class settings interface with text fields and buttons for editing curriculum and saving changes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://storage.ghost.io/c/e4/94/e49451c4-86d8-405b-8ef8-f1f1fa926d06/content/images/size/w1200/2025/06/Ilustracion15.psd--1-.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style illustration of a smiling person in an orange hoodie and green cap, waving with a 'Hey!' speech bubble against a green grid background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, pattern, textured, solid, bright colors, complementary colors, analogous colors, portrait, staged, illustration, cartoon, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 6
+
+<img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/5a9ef77a2c7d3a7549516510/images/5b3649e30428630abc0b8f6e/file-UZJws2dERk.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a lemonade stand game interface with text overlays and a cartoon character behind the stand.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, vertical composition, solid, dark, blurred, monotone, grayscale, two tone, illustration, graphic design, still-life, text heavy, fully focused subject, shallow depth of field, isolated focal point, low saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/5a9ef77a2c7d3a7549516510/images/692df8f2050c116095d01dfa/file-UQFLvM18Nl.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a website interface showing a language selection dropdown menu over a dark-themed background with text and buttons.
+- Keywords: dark, moderate, soft, vertical composition, centered composition, audience perspective, solid, transparent, monotone, two tone, product, graphic design, still-life, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/5a9ef77a2c7d3a7549516510/images/6760f012fc6c62485b69b532/file-PWlu3dsAib.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface displaying a list of classes with course names, student counts, and options, in a clean, structured layout.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, pattern, two tone, bright colors, monotone, product, graphic design, still-life, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/5a9ef77a2c7d3a7549516510/images/5b2d21c62c7d3a0fa9a35753/file-fsON0HnZKs.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface screen showing a credit report with financial details, scores, and account summaries in a clean, modern design.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, bright colors, two tone, analogous colors, product, graphic design, still-life, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://storage.ghost.io/c/e4/94/e49451c4-86d8-405b-8ef8-f1f1fa926d06/content/images/size/w2000/2025/04/course-elem-internet-safety-spot10.psd.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child stands before three screen-like portals showing fantasy scenes, in a colorful, illustrated landscape under a bright sky.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, textured, gradient, bright colors, pastel colors, complementary colors, illustration, abstract, staged, cartoon, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space
+

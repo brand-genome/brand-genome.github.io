@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://admision.uandes.cl/images/default-source/imagenes-carreras/imagenes-area-salud/imagenes-medicina/medicina_banner.jpg?sfvrsn=bcf18e28_2" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three medical students in white coats examine a mannequin patient in a clinical training setting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, transparent, blurred, light, monotone, pastel colors, bright colors, staged, group, candid, photorealism, illustration, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://admision.uandes.cl/images/default-source/imagenes-carreras/imagenes-area-educacion/imagenes-pedagogia-basica-bilingue/bilingua_banner.jpg?sfvrsn=d6a82780_2" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman reads a book titled 'JOBS' to three boys in a cozy indoor setting, with natural lighting and a warm atmosphere.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, rule of third, textured, wood, solid, bright colors, analogous colors, two tone, candid, group, amateur, text heavy, typography, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://aspirantes.uniandes.edu.co/sites/default/files/imagenes/4%20internacionales/internacionales_recorrido_virtual1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white aerial view of a dense urban cityscape with modern and traditional buildings, trees, and streets.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, rule of third, textured, pattern, solid, grayscale, monotone, two tone, architectural, landscape, street, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 4
+
+<img src="https://admision.uandes.cl/images/default-source/imagenes-carreras/imagenes-area-educacion/imagenes-pedagogia-basica/pedagogia-basica-con-menciones-uandes.jpg?sfvrsn=7edfb6c8_0" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman reads a book to two smiling girls sitting on a play mat with toys and fruits around them.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, rule of third, solid, wood, textured, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, illustration, fully focused subject, multiple focal points, mid shot, high saturation, asymmetry
+
+#### Image 5
+
+<img src="https://aspirantes.uniandes.edu.co/sites/default/files/imagenes/pregrado/pregrado_transferencia_externa1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in a classroom setting, focused on writing, captured in black and white with natural lighting.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, textured, blurred, solid, grayscale, monotone, two tone, candid, portrait, interior, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://admision.uandes.cl/images/default-source/imagenes-carreras/imagenes-area-salud/imagenes-odontologia/odontologia-uandes.png?sfvrsn=5c03b59c_0" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two medical students in white coats and masks work together in a dental lab, practicing procedures on a model under bright lighting.
+- Keywords: bright, light on subject, soft, rule of third, centered composition, audience perspective, blurred, textured, light, monotone, bright colors, analogous colors, candid, staged, interior, photorealism, incomplete art, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://ghdo.uniandes.edu.co/wp-content/themes/yootheme/assets/leaflet/leaflet/dist/images/marker-shadow.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred grayscale abstract shape on a light background with soft lighting and shallow depth of field.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, corner shot, solid, blurred, light, grayscale, monotone, two tone, abstract, still-life, product, incomplete art, graphic design, gaussian blur, unfocused subject, shallow depth of field, negative space, low contrast
+
+#### Image 8
+
+<img src="https://admision.uandes.cl/images/default-source/carreras-2026/marketing-publicidad/foto4.png?sfvrsn=bcfdbbde_1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of international flags waving in the wind against a clear blue sky, captured from a low angle.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, still-life, candid, amateur, photorealism, graphic design, incomplete art, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://admision.uandes.cl/images/default-source/carreras-2026/dfi.jpg?sfvrsn=637d7c57_3" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit reads a book in a library, with a woman in the background also reading, surrounded by bookshelves.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, two tone, analogous colors, bright colors, portrait, candid, interior, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://mibanner.uniandes.edu.co/wtlgifs/web_transparent.gif" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -585,6 +585,91 @@ visual_term_image_urls: {}
 - Defenders Characterization of every person involved with our organization: Bigs, Littles, guardians, volunteers, donors and staff. Capitalize.
 - Littles Title for mentees, always capitalized. “Littles” can feel too young for older age groups, so use cautiously.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bbbs.org/wp-content/uploads/2025/11/2000x1100_bbbsa-male-match-basketball-silhouette.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men playing basketball indoors, silhouetted against large windows with city view and American flag above.
+- Keywords: natural, dark, light on subject, rule of third, centered composition, audience perspective, transparent, bright, textured, monotone, grayscale, two tone, action, candid, interior, photorealism, silhouette, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.bbbs.org/wp-content/uploads/2026/05/Jeff-Ellis500x500.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a plaid blazer and white shirt, standing against a blurred textured background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, solid, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://bbbsli.org/wp-content/uploads/2022/11/8F9A7429-scaled-650x433.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of Big Brothers Big Sisters of Long Island participants and staff posing in front of a branded backdrop at an event.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, wood, solid, bright colors, analogous colors, complementary colors, group, portrait, staged, text heavy, typography, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://www.bbbs.org/wp-content/uploads/2025/11/Travis-Gibson_2025.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a man in a black suit with a green tie, smiling against a dark gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, dark, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.bbbs.org/wp-content/uploads/2025/10/Big-Mark-Little-Adriel_900x700.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling teen with glasses holds a drone controller while talking to an adult in a sunny park.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, complementary colors, candid, portrait, amateur, photorealism, incomplete art, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.bbbs.org/wp-content/uploads/2026/04/1777291286370-1024x683.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaking on stage at TEDxWakeForest, illuminated by stage lights against a dark curtain backdrop.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, rule of third, dark, solid, textured, monotone, two tone, live stage, candid, portrait, typography, text heavy, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://bbbsli.org/wp-content/uploads/2020/11/Homepage-GI-Donate-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person folding red plaid shirts into a cardboard box on a wooden table, with jeans and other clothes visible.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, audience perspective, wood, textured, solid, bright colors, complementary colors, analogous colors, still-life, staged, product, photorealism, incomplete art, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.bbbs.org/wp-content/uploads/2025/10/Sting-card-x2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio portrait of a man with short gray hair, wearing a mesh jacket over a dark shirt, against a dark background with dramatic lighting.
+- Keywords: studio, hard, light on subject, centered composition, vertical composition, audience perspective, solid, dark, background as frame, monotone, two tone, grayscale, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, artificial shadow
+
+#### Image 9
+
+<img src="https://bbbsli.org/wp-content/uploads/2016/08/Swim-2016-Collage-3-768x768.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four scenes of children learning to swim with instructors in a bright blue pool, using floatation aids and receiving guidance.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, rule of third, solid, textured, bright colors, aquatic colors, analogous colors, candid, action, amateur, photorealism, incomplete art, wave pattern, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, motion capture
+
+#### Image 10
+
+<img src="https://bbbsli.org/wp-content/uploads/2023/08/NANCY-FOSTER_HEADSHOT_2023-scaled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a smiling woman in front of a 'Big Brothers Big Sisters Long Island' backdrop.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, solid, dark, textured, grayscale, monotone, two tone, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, neutral density filter
+
+
 ## Additional Properties
 
 | Property | Value |

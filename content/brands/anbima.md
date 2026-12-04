@@ -239,3 +239,88 @@ visual_term_image_urls: {}
 - Selo Fundo de Investimento - ABVCAP | ANBIMA Uso obrigatório em Compromisso de Investimento de FIP/FIEE.
 - A ANBIMA também tem Selos de Regulamentação e Melhores Práticas em conjunto com entidades parceiras. A principal diferença nestes selos é o não uso do grafismo. Os critérios de aplicação permanecem os mesmos.
 - No ícone de download está disponível todas as versões dos selos.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://framerusercontent.com/images/kc31FTEHKqWjz04GojKotYgIvkQ.jpeg?width=800&amp;height=533" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals seated on a stage set with modern lighting, engaging in a discussion or interview.
+- Keywords: studio, light on subject, soft, centered composition, audience perspective, rule of third, dark, blurred, pattern, pastel colors, complementary colors, bright colors, live stage, group, staged, photorealism, graphic design, textured, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://framerusercontent.com/images/Utwc4jaisTRpt6Y0LUDqtEddHM.jpeg?scale-down-to=2048&amp;width=5244&amp;height=2860" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of ESG with diverse people, wind turbines, recycling, and financial symbols in a bright, colorful, flat design style.
+- Keywords: bright, natural, light on subject, centered composition, panorama view, audience perspective, solid, transparent, bright colors, pastel colors, analogous colors, illustration, graphic design, staged, typography, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://framerusercontent.com/images/YQ2H2IUWNuQ71EQOKfJjIaVRe8.jpg?scale-down-to=512&amp;width=2048&amp;height=1365" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience views a Climate Week NYC stage with large screen displaying 'Together we don't just imagine the future' over an aerial cityscape.
+- Keywords: moderate, colored, light on subject, audience perspective, centered composition, high angle photo, gradient, textured, blurred, sunset colors, bright colors, complementary colors, live stage, group, staged, typography, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.anbima.com.br/data/files/E1/F2/6F/B6/519085106351AF7569A80AC2/Relatoriode%20Iniciativas.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional man works at a desk with a laptop, overlaid with green graphic elements and Portuguese text promoting an initiative report.
+- Keywords: natural, bright, light on subject, rule of third, corner shot, point of view shot, blurred, gradient, transparent, bright colors, complementary colors, two tone, staged, portrait, interior, graphic design, text heavy, typography, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://framerusercontent.com/images/Im5i7vW50VXbYe1kc2JSUVl1HU.jpeg?scale-down-to=512&amp;width=4032&amp;height=3024" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals pose in front of a branded backdrop at the 50th IOSCO Annual Meeting in Qatar 2025.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, monotone, analogous colors, bright colors, group, portrait, staged, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://framerusercontent.com/images/KDDlwRvktijc5xG60Ri0NhnqXs.jpeg?width=1309&amp;height=684" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals in a panel discussion, seated side by side in a modern auditorium with warm lighting and wooden background.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, rule of third, textured, wood, blurred, monotone, analogous colors, low saturation, candid, group, live stage, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, asymmetry, low contrast, negative space
+
+#### Image 7
+
+<img src="https://www.anbima.com.br/data/files/E2/91/81/CD/2AE5A910518DB5A9BA2BA2A8/Boletim.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing net fund inflows in Brazilian reais, categorized by investment type and time period.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, complementary colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.anbima.com.br/data/files/D5/60/20/40/3A5FC51025F92DC5A8A80AC2/Destaque-Home-350x250-1.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals poses together in front of a blue textured background with 'Prêmio ANBIMA de Mercado de Capitais' text above.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, textured, dark, bright colors, complementary colors, analogous colors, group, portrait, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://framerusercontent.com/images/J3Pl1ALZJlDncmqrRfgj7wQtMY.jpeg?scale-down-to=2048&amp;width=4505&amp;height=3000" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital globe with pixelated continents floats in an office setting, surrounded by computer monitors and soft lighting.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, altered perspective, blurred, transparent, light, bright colors, aquatic colors, analogous colors, abstract, staged, product, graphic design, illustration, typography, shallow depth of field, isolated focal point, partly focused subject, pixelated image, high saturation, asymmetry
+
+#### Image 10
+
+<img src="https://www.anbima.com.br/data/files/D8/80/7C/3B/C41775106582A275862C16A8/representar.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green megaphone with a blue handle and yellow sound rays on a white background, illustrated in a simple, flat design style.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, complementary colors, two tone, abstract, graphic design, still-life, illustration, cartoon, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+

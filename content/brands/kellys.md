@@ -185,3 +185,88 @@ visual_term_image_urls: {}
 ##### Brand Values
 
 - The basic shape of the KELLYS logotype is made up of a circle that symbolizes a wheel and represents motion and dynamics. The inner part of the circle contains a typographic abbreviation of the initial letter "K" in the KELLYS brand name. At the same time, the hidden visual meaning expressed by the arms of the letter "K" represents the perspective view of a road leading to a curve ahead. A road is a symbol of motion, just like a wheel. A winding road symbolizes dynamic motion; a curve means a change of direction and experiencing something new.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://kellysbike.com/images/blog/im/img-8964-edit_2510160930.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a Panasonic E-Bike Systems shirt and helmet stands with his e-bike in a forested outdoor setting, smiling at the camera.
+- Keywords: natural, light on subject, moderate, centered composition, rule of third, audience perspective, blurred, textured, dark, monotone, analogous colors, portrait, candid, action, photorealism, text heavy, staged, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://kellysbike.com/image/list/26836.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black cycling glove displayed against a white background, featuring textured fabric and brand text on the side.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://kellysbike.com/images/blog/tw/twiceme-announcement-kellys_2511170400.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mountain biker in full gear rides through a forest, with brand logos displayed below.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, point of view shot, blurred, textured, dark, monotone, two tone, action, staged, portrait, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://kellysbike.com/assets/lawless-capture-XKvXTRi_13g-unsplash.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a dark, textured carbon fiber surface with a diagonal weave pattern and soft lighting.
+- Keywords: dark, vignette, soft, centered composition, vertical composition, altered perspective, pattern, textured, grayscale, monotone, two tone, abstract, still-life, product, photorealism, wave pattern, fully focused subject, close up shot, shallow depth of field, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://b2b.kellysbike.com/themes/default/media/bg/0.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mountain biker navigates a curved dirt trail in a forest at sunset, with golden light illuminating the path and surrounding trees.
+- Keywords: natural, light on subject, soft, fish eye view, low angle photo, altered perspective, textured, dark, blurred, sunset colors, analogous colors, high saturation, action, landscape, candid, photorealism, staged, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vignette
+
+#### Image 6
+
+<img src="https://kellysbike.com/images/blog/ea/ea0a5207-3_2504081234.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a teal KLS bicycle helmet with visible ventilation and branding, shown on a person and in detail against a blurred natural background.
+- Keywords: natural, soft, light on subject, close up shot, point of view shot, centered composition, blurred, textured, solid, monotone, analogous colors, aquatic colors, product, portrait, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://kellysbike.com/images/blog/ke/kellys-tayen-rs50_2509101210.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two KELLYS TAYEN RS50 e-bikes in pastel pink and beige, displayed side-by-side against gradient backgrounds with bold text overlays.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, rule of third, gradient, solid, textured, pastel colors, two tone, analogous colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://kellysbike.com/images/blog/im/img-9338_2510160930.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a Panasonic e-bike display showing speed, battery, and range on handlebars with a blurred dark background.
+- Keywords: moderate, soft, light on subject, point of view shot, corner shot, rule of third, blurred, dark, solid, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://kellysbike.com/images/blog/ea/ea0a5207-2504081231_2511170415.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a person wearing a purple KLS helmet with visible vents and branding, set against a blurred natural background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, textured, wood, pastel colors, two tone, analogous colors, product, staged, portrait, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, asymmetry, low saturation, bokeh effect
+
+#### Image 10
+
+<img src="https://kellysbike.com/assets/Phone_APP_02.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smartphones displaying Panasonic e-bike data and a QR code, with logos of komoot, wahoo, and Bluetooth, against a dark background.
+- Keywords: dark, vignette, light on subject, centered composition, vertical composition, framed image, solid, blurred, monotone, two tone, high contrast, product, action, staged, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, shallow depth of field, negative space
+

@@ -266,6 +266,91 @@ visual_term_image_urls: {}
 - Title slide
 - Alternate Title slide
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://greatermankato.com/wp-content/uploads/2026/04/Mark-J-Lindquist-219x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black suit sings into a microphone with a joyful expression on stage against a dark background.
+- Keywords: light on subject, soft, bright, centered composition, vertical composition, low angle photo, solid, dark, blurred, monotone, two tone, live stage, portrait, candid, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://greatermankato.com/wp-content/uploads/2026/06/Web-image-235x300.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage promoting Greater Mankato Growth and Chamber of Commerce, featuring cityscapes, events, and community activities with text overlays.
+- Keywords: natural, bright, moderate, centered composition, vertical composition, audience perspective, blurred, gradient, dark, sunset colors, bright colors, analogous colors, landscape, group, candid, typography, graphic design, text heavy, multiple focal points, fully focused subject, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://greatermankato.com/wp-content/uploads/2023/01/AdobeStock_461329664-Mankato-Aerial-scaled.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a city at sunset with autumn trees, river, and historic buildings under warm golden light.
+- Keywords: natural, soft, colored, bird eye view, high angle photo, panorama view, gradient, textured, blurred, sunset colors, autumnal colors, analogous colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 4
+
+<img src="https://greatermankato.com/wp-content/uploads/2026/05/Tremendous-Brewing-570x570.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior of Tremendous Brewing Company brick building under a bright blue sky with green grass and a stone structure in front.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, audience perspective, textured, solid, bright colors, analogous colors, two tone, architectural, street, amateur, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://greatermankato.com/wp-content/uploads/2026/04/Marathon-New-Course-Tease-300x200.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for Mankato Marathon featuring bold text, scenic route map, and Mayo Clinic Health System branding.
+- Keywords: bright, natural, soft, centered composition, vertical composition, audience perspective, blurred, gradient, solid, bright colors, aquatic colors, two tone, graphic design, typography, abstract, text heavy, shallow depth of field, partly focused subject, gaussian blur, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://greatermankato.com/wp-content/uploads/2025/08/Student-1-232x300.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional infographic for manufacturing careers in South Central Minnesota, featuring two smiling workers in a factory setting.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, gradient, textured, dark, analogous colors, two tone, bright colors, portrait, group, staged, graphic design, typography, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://greatermankato.com/wp-content/uploads/2022/03/Circles_600x600_3-300x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three wine glasses with red wine on a wooden table, arranged in a holder with a sign, in a softly lit, blurred background setting.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, high angle photo, blurred, textured, wood, analogous colors, autumnal colors, warm tones, still-life, product, interior, photorealism, text heavy, vintage, shallow depth of field, bokeh effect, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://greatermankato.com/wp-content/uploads/2026/02/20260226_081711-scaled.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit presents to a seated audience in a conference room with tables, chairs, and overhead lighting.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, solid, textured, dark, monotone, analogous colors, grayscale, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="http://descy.50megs.com/cgi-bin/sitestats.gif?t=1783694593490;b=;s=;c=;j=1.4;o=240;p=http%3A//city-mankato.us/subdays.html;r=;" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://greatermankato.com/wp-content/uploads/2022/11/Adams-St-Extension-Map-300x232.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial map of Adams St Extension showing labeled land parcels, roads, and surrounding infrastructure in grayscale.
+- Keywords: natural, moderate, bright, bird eye view, high angle photo, centered composition, textured, solid, dark, grayscale, monotone, two tone, architectural, landscape, historical, graphic design, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -381,6 +381,75 @@ visual_term_image_urls: {}
 - In accordance with 2 CFR 700.16(c)(1), USAID-funded public communications must incorporate the following language: “This study/report/audio/visual/other information/media product (specify) is made possible by the generous support of the American people through the United States Agency for International Development (USAID).The contents are the responsibility of [insert recipient name] and do not necessarily reflect the views of USAID or the United States Government.”
 - However, at the discretion of the implementer and the AOR, public communications funded through Feed the Future may use this alternate language: “This study/report/audio/visual/other information/media product (specify) is made possible by the generous support of the American people through the United States Agency for International Development (USAID) under the Feed the Future initiative.The contents are the responsibility of [insert recipient name] and do not necessarily reflect the views of USAID or the United States Government.”
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://oig.usaid.gov/sites/default/files/styles/hero_image/public/2025-05/USAID%20OIG%20Spring%20Sarc.jpg?itok=SL7zSgia" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman in traditional attire roasts grains over an open flame in a rural outdoor setting.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, candid, street, botanical, photorealism, vintage, historical, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://oig.usaid.gov/sites/default/files/inline-images/global_health_slide.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical personnel in protective gear prepare inside a tent, with supplies and equipment visible on tables.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, rule of third, textured, transparent, light, pastel colors, analogous colors, bright colors, candid, group, interior, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://oig.usaid.gov/sites/default/files/default-bio-image.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale silhouette of a person standing beside an American flag, with soft lighting and minimal background detail.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, solid, gradient, light, grayscale, monotone, two tone, portrait, staged, abstract, silhouette, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out
+
+#### Image 4
+
+<img src="https://oig.usaid.gov/sites/default/files/inline-images/2.28.2020%20PA%20Process%20for%20Website%20%28003%29.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart diagram showing eight sequential steps in an audit or review process, with blue arrows connecting rounded rectangles.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, high contrast, graphic design, abstract, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space
+
+#### Image 5
+
+<img src="https://oig.usaid.gov/sites/default/files/inline-images/Org%20Chart%20March%202026%20web.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Organizational chart showing hierarchy from Inspector General to various offices and roles.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, two tone, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space
+
+#### Image 6
+
+<img src="https://oig.usaid.gov/sites/default/files/styles/hero_image/public/2025-04/US%20Flag%20and%20Globe.jpg?itok=PvJRCb4O" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glass globe with etched continents rests on a draped American flag, illuminated by dramatic lighting.
+- Keywords: hard, light on subject, vignette, centered composition, high angle photo, vertical composition, pattern, textured, dark, bright colors, complementary colors, analogous colors, still-life, staged, product, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, artificial shadow, negative space
+
+#### Image 7
+
+<img src="https://oig.usaid.gov/sites/default/files/styles/hero_image/public/2025-04/image_2396869103a.jpg?itok=W8wzMVlE" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a magnifying glass over the text 'UNRWA' against a solid blue background, emphasizing scrutiny or investigation.
+- Keywords: bright, studio, light on subject, point of view shot, centered composition, rule of third, solid, light, monotone, bright colors, aquatic colors, still-life, staged, product, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://oig.usaid.gov/sites/default/files/styles/hero_image/public/2025-06/World%20Map%20on%20US%20Flag.jpg?itok=KkCX4S5V" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing digital world map overlays a blurred American flag, symbolizing global connectivity and U.S. influence.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, framed image, blurred, gradient, transparent, aquatic colors, complementary colors, two tone, abstract, staged, graphic design, illustration, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, motion blur
+
+
 ## Additional Properties
 
 | Property | Value |

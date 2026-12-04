@@ -228,3 +228,88 @@ visual_term_image_urls: {}
 - Letterheads and A4 documents incorporate the logo square in the top-right corner (40mm square). Ali text should be set in the secondary font: Helvetica.
 - Affiliate logos and the web address should be placed at the bottom.
 - Posters should carry a large statement placed over a neutral part of the image i.e the water of the lake or the sky. The statement should always be designed in the main brand font -Hermes Sans. All branding, additional information and affliate logos should then appear in a black panel on the right hand side. The size and shape of the overall poster can change depending on the space being displayed or the image.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2025/11/Helicopter-pick-up-300x228.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and blue helicopter hovers over a mountain valley as a person waves, with backpacks and rocky terrain in the foreground.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, textured, blurred, bright colors, complementary colors, analogous colors, action, landscape, candid, photorealism, incomplete art, text heavy, wide angle shot, partly focused subject, motion blur, high saturation, high contrast, motion capture
+
+#### Image 2
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2024/09/Tea-with-a-view-Pooh-Hill-1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man sits at a table with a mountain view, enjoying tea in a bright, scenic setting.
+- Keywords: natural, bright, light on subject, rule of third, framed image, audience perspective, transparent, blurred, textured, bright colors, complementary colors, analogous colors, portrait, landscape, candid, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2016/04/Trekking-Equipment-Changing-Boots-Himachal-Mantalai-Parvati-valley-SQUARE-300x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man sits on a rock in a snowy mountain valley, wearing hiking gear, with snow-covered peaks in the background under a clear blue sky.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, textured, gradient, monotone, analogous colors, bright colors, portrait, landscape, candid, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2019/11/Luc-Profile-300x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a beard and sunglasses takes a selfie in front of a turquoise alpine lake with rocky mountains in the background.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, vertical composition, textured, blurred, aquatic colors, analogous colors, bright colors, selfie, portrait, landscape, photorealism, incomplete art, amateur, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2019/10/Kumaon-20110429_0687-Robert-Rosenbaum-768x499.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hiker crosses a rushing river using logs as a makeshift bridge, surrounded by large rocks and flowing water.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, textured, blurred, dark, aquatic colors, analogous colors, action, candid, landscape, photorealism, wave pattern, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, motion capture
+
+#### Image 6
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2021/03/Impact-of-your-trek-Making-Dhal-Bhat.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman cooks over an open fire in a rustic kitchen with stone walls and traditional utensils.
+- Keywords: dark, natural, light on subject, rule of third, audience perspective, vertical composition, textured, solid, autumnal colors, analogous colors, candid, interior, historical, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2020/01/GHT-Nepal-Map-Set-2026-copy-1024x1024.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of travel brochures showcasing scenic mountain landscapes, cultural sites, and adventure activities in Nepal.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, high angle photo, textured, blurred, bright colors, complementary colors, analogous colors, landscape, action, historical, graphic design, text heavy, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2019/09/2018-Anna-at-Lumba-Samba-with-view-to-Makalu-and-Everest-300x195.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in outdoor gear sits on a rocky peak above a sea of clouds with snow-capped mountains in the distance at sunrise.
+- Keywords: natural, soft, light on subject, rule of third, high angle photo, centered composition, blurred, textured, gradient, sunset colors, analogous colors, bright colors, portrait, landscape, candid, photorealism, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2026/02/No-3-Camping-in-the-winter-snow-often-meant-temperatures-as-low-as-20C-1-600x799.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue tent set up on a snowy slope under a clear blue sky, with a rocky mountain peak in the background.
+- Keywords: natural, bright, light on subject, vertical composition, rule of third, centered composition, gradient, solid, textured, two tone, complementary colors, bright colors, landscape, sky, amateur, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.greathimalayatrail.com/wp-content/uploads/2025/11/Which-Style-of-Trek-Annapurna-300x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hiker in a pink hooded jacket spins prayer wheels at a stone monastery with snow-capped mountains in the background.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, point of view shot, textured, solid, bright colors, complementary colors, analogous colors, landscape, candid, architectural, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+

@@ -136,3 +136,88 @@ visual_term_image_urls: {}
 - 24 17 16 0 428C
 - Navy blue and gold are the official state colors of Oregon. The legislature adopted navy blue and gold as the state colors in 1959.
 - The use of blue in the tradition of heraldic colors over the centuries usually depicted piety and sincerity. Gold denotes honor and loyalty.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2024/03/WUFC-February-POTM-500x383@2x.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: February Players of the Month graphic featuring Enrique Araujo and Zoe Hirai with bold text and a gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, textured, two tone, analogous colors, monotone, staged, portrait, graphic design, typography, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2026/05/Summer-Camps-2026-1200x-400x185.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six young boys pose together on a soccer field for a summer camp promotional photo with text overlay.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, bright colors, complementary colors, analogous colors, group, candid, amateur, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2023/06/Cassandra-Wedin-2023-Roger-Hepburn-Winner-240x300.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long red hair sits in a golden field during sunset, wearing a white top and green pants.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, vertical composition, blurred, textured, bright, sunset colors, autumnal colors, analogous colors, portrait, candid, fashion, photorealism, vintage, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2025/02/Camp-Cedar-Ridge-Aerial-view-.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a recreational area with basketball courts, a red building, a grassy hill, and a blue water slide.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, altered perspective, textured, bright colors, analogous colors, landscape, architectural, amateur, photorealism, illustration, incomplete art, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2022/05/Kelly-200x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a blue plaid shirt and jeans leans on a wooden bridge railing, smiling, with a blurred green forest and stream in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, wood, analogous colors, aquatic colors, two tone, portrait, staged, amateur, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2021/05/Sarah-200x280.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green dress and black boots sits on a wooden bench in a sunlit forest, smiling at the camera.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, high angle photo, blurred, textured, wood, analogous colors, autumnal colors, portrait, fashion, staged, photorealism, vintage, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2024/12/FA-Banner.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young girls in soccer uniforms pose with their coach on a sunny day at a sports field.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, background as frame, bright colors, analogous colors, autumnal colors, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2020/05/Scholarship-Banner.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Announcement of 2020 WUFC College Scholarship recipients with photos of Camryn Pittinger-Willey and Sydney Carskadon.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, vertical composition, solid, light, blurred, monotone, analogous colors, pastel colors, portrait, action, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2024/09/SoccerFest-Website-Banner.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic design poster for a soccer festival with illustrations of a soccer ball, ticket, drink, and prize wheel.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, pattern, bright colors, complementary colors, analogous colors, graphic design, still-life, illustration, typography, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://willametteunitedfc.com/wp-content/uploads/2024/08/Jalissabeth-Moreno-Picture-200x285.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a coral crop top and white pants poses by a waterfront with a city skyline in the blurred background under bright natural light.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, blurred, textured, bright colors, analogous colors, sunset colors, portrait, fashion, staged, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+

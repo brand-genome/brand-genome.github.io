@@ -202,6 +202,91 @@ visual_term_image_urls: {}
 - When the Expedia Group logo is scaled down, the legibility of the wordmark decreases. For that reason, the logo should be used at sizes above 48px (0.67 inches) in height. If the logo needs to be smaller than 48px, use the logo icon by itself only.
 - NEVER use the logo in blue or black on a white background.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://partner.expediagroup.com/content/dam/unified/partner/images/photography/stock/tourists-looking-tokyo-cityscape-2x.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of people viewing Tokyo skyline from a high-rise window, with Tokyo Tower visible in the distance under clear blue sky.
+- Keywords: natural, dark, light on subject, bird eye view, panorama view, centered composition, gradient, transparent, bright, monotone, two tone, analogous colors, landscape, candid, architectural, photorealism, silhouette, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space
+
+#### Image 2
+
+<img src="https://partner.expediagroup.com/content/dam/unified/partner/images/photography/stock/solutions-hero.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hotel reception area with a pixelated mural, a staff member at the counter, and wooden architectural details.
+- Keywords: natural, moderate, light on subject, centered composition, framed image, audience perspective, pattern, textured, wood, bright colors, complementary colors, autumnal colors, interior, candid, architectural, graphic design, pixelated image, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.expediagroup.com/content/dam/unified/partner/images/photography/stock/traveler-learning-traditional-loom-weaving-workshop-2x.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman weaves colorful fabric on a loom while a man sits nearby, surrounded by textiles in a warmly lit, patterned interior.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, pattern, textured, wood, bright colors, analogous colors, pastel colors, candid, portrait, interior, photorealism, wave pattern, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.expediagroup.com/content/dam/unified/partner/images/photography/stock/local-farmer-harvesting-2x.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly man smiles while harvesting a green vegetable in a lush, tropical garden surrounded by banana leaves and greenery.
+- Keywords: natural, soft, light on subject, framed image, rule of third, centered composition, textured, blurred, background as frame, analogous colors, bright colors, candid, portrait, botanical, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://partner.expediagroup.com/content/dam/unified/partner/images/photography/owned/join-rapid-banner@2x.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women walk along a stone path beside a vine-covered wall with a mountain backdrop during golden hour.
+- Keywords: natural, soft, light on subject, panorama view, rule of third, audience perspective, textured, blurred, dark, sunset colors, analogous colors, bright colors, landscape, candid, architectural, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://partner.expediagroup.com/content/dam/unified/partner/images/photography/stock/hotels-partner-banner@2x.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver service bell on a marble countertop with a blurred wooden background, captured in soft, muted lighting.
+- Keywords: soft, moderate, light on subject, rule of third, low angle photo, centered composition, blurred, textured, wood, monotone, grayscale, two tone, still-life, product, interior, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, low saturation, negative space
+
+#### Image 7
+
+<img src="https://partner.expediagroup.com/content/dam/unified/partner/images/photography/owned/partnership-page-hero-update_en-us@2x.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two climbers stand on a snowy peak, gazing at a vast mountain range under a soft, cloudy sky.
+- Keywords: natural, soft, light on subject, panorama view, rule of third, high angle photo, textured, blurred, gradient, pastel colors, analogous colors, monotone, landscape, action, candid, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, negative space, asymmetry, low saturation
+
+#### Image 8
+
+<img src="https://partner.expediagroup.com/content/dam/unified/partner/images/photography/owned/join-cars-banner@2x.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A view from inside a vehicle shows a rocky coastline with a natural arch and deep blue ocean under a clear sky.
+- Keywords: natural, bright, light on subject, point of view shot, framed image, corner shot, textured, background as frame, solid, aquatic colors, analogous colors, bright colors, landscape, candid, amateur, photorealism, incomplete art, silhouette, wide angle shot, multiple focal points, partly focused subject, negative space, high contrast
+
+#### Image 9
+
+<img src="https://partner.expediagroup.com/content/dam/unified/partner/images/photography/owned/distribute-inventory-case-study-lucio-cocchietto-2x.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two wooden chairs with orange mugs face a serene lake, framed by trees and grass under bright natural light.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, centered composition, textured, background as frame, bright colors, analogous colors, aquatic colors, landscape, still-life, candid, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://partner.expediagroup.com/content/dam/unified/partner/images/photography/stock/evolve-case-study-hero@2x.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling couple outdoors, packing a suitcase, surrounded by greenery and patio furniture, suggesting travel or a getaway.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, blurred, textured, dark, autumnal colors, analogous colors, bright colors, candid, portrait, group, photorealism, incomplete art, wave pattern, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

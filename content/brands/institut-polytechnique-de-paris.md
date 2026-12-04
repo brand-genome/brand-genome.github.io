@@ -74,6 +74,91 @@ visual_term_image_urls: {}
 - [http://www.ip-paris.fr](http://www.ip-paris.fr)
 - [https://www.ip-paris.fr](https://www.ip-paris.fr)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.polytechnique.edu/sites/default/files/styles/contenu_detail/public/content/pages/images/2022-02/48858852397_c0340155b5_k.jpg?h=7a616aca&amp;itok=LIoxAPQz" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of formally dressed people stand behind a patterned glass, with event posters visible in the background.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, altered perspective, pattern, transparent, textured, monotone, two tone, autumnal colors, candid, group, abstract, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, pixelated image, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.ensae.fr/sites/default/files/styles/actualite_liste/public/menus/images/menu%20principal/Etudiants_amphi_20220325-4.jpg?h=4e52ac1c&amp;itok=hbxXDWXY" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit with glasses sits thoughtfully in an audience, hand on chin, with blurred attendees in the background.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, blurred, pattern, textured, monotone, analogous colors, dark, candid, portrait, group, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.ip-paris.fr/sites/default/files/styles/actualite_full/public/actualites/images/2026-04/IMG_0865.JPG?itok=j_XtGki0" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lecture in progress with audience viewing a presentation on drone swarm competition objectives displayed on dual screens.
+- Keywords: bright, natural, light on subject, audience perspective, point of view shot, centered composition, solid, light, textured, monotone, bright colors, analogous colors, candid, interior, live stage, text heavy, photorealism, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.ensae.fr/sites/default/files/styles/actualite_full/public/pages/images/2022-06/amphiENSAE.jpg?itok=ysDzImJW" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students in a lecture hall with desks in rows, some standing and talking, others seated, with a chalkboard in the background.
+- Keywords: natural, moderate, light on subject, audience perspective, framed image, rule of third, blurred, textured, solid, monotone, grayscale, two tone, candid, interior, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space, vanishing point
+
+#### Image 5
+
+<img src="https://www.polytechnique.edu/sites/default/files/styles/contenu_remontee/public/default_images/Web%201920%20%E2%80%93%201_0.jpg?itok=GOfZvw9P" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist grayscale image featuring the logos of École Polytechnique and Institut Polytechnique de Paris on a light background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, grayscale, monotone, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, low contrast
+
+#### Image 6
+
+<img src="https://www.polytechnique.edu/sites/default/files/styles/contenu_remontee/public/content/actualites/images/2026-04/Canicule_Europe_2003-.jpg?h=f4cbaae8&amp;itok=SQIOGQTd" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A temperature anomaly map of Europe and surrounding regions, showing warm and cool deviations with a color scale.
+- Keywords: moderate, natural, light on subject, bird eye view, centered composition, panorama view, solid, gradient, textured, autumnal colors, analogous colors, two tone, abstract, landscape, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.polytechnique.edu/sites/default/files/content/FX-Conseil_3.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up abstract shot of metallic strings and mechanical parts with overlaid text for Ecole Polytechnique and IP Paris.
+- Keywords: dark, hard, light on subject, centered composition, vertical composition, altered perspective, textured, pattern, monotone, grayscale, two tone, abstract, still-life, product, typography, graphic design, text heavy, close up shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.ip-paris.fr/sites/default/files/styles/actualite_full/public/pages/images/2023-07/photo%20principale.png?itok=Xpk8gV34" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: White hands forming a heart shape on a solid blue background, symbolizing unity and care.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, light, two tone, bright colors, monotone, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, cut-out
+
+#### Image 9
+
+<img src="https://www.ip-paris.fr/sites/default/files/styles/presse_full/public/presse/images/2025-07/52376709320_04c6b930a6_k.jpg?itok=ltYjrOfh" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people seated in a lecture hall, attentively watching a presentation, with red seats and soft lighting.
+- Keywords: moderate, soft, light on subject, audience perspective, rule of third, centered composition, blurred, textured, dark, analogous colors, monotone, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.ip-paris.fr/sites/default/files/styles/actualite_liste/public/pages/images/2024-10/52196863550_bf42095ed6_o.jpg?h=98f2fa26&amp;itok=UfvH0OCb" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people taking a selfie in front of a large colorful 'VIVID' sign at an indoor event.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, gradient, textured, bright colors, complementary colors, sunset colors, group, selfie, candid, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -931,6 +931,91 @@ visual_term_image_urls: {}
 - Flexible Search: Cell text Font: Tahoma regular, Title Case Size: 11px Background: RGB 255, 255, 255; HEX #FFFFFF
 - Flexible Search: Cell highlight Background: RGB 255, 204, 51; HEX #FFCC33
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cruises.delta.com/images_unique/promo/thumbnails/cruise-grid/cruiseline/600x202/cid_34_600x202.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children joyfully playing in water, splashing and laughing, captured in a bright, candid outdoor moment.
+- Keywords: bright, natural, light on subject, rule of third, horizontal composition, audience perspective, blurred, textured, bright colors, aquatic colors, complementary colors, candid, action, group, photorealism, wave pattern, incomplete art, shallow depth of field, partly focused subject, bokeh effect, motion capture, high saturation, high contrast
+
+#### Image 2
+
+<img src="https://www.delta.com/content/dam/delta-applications/flight-status/static/assets/images/new-map-mobile.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned world map illustration with continents in solid color against a white background, presented in a panoramic, centered view.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, bird eye view, solid, transparent, light, monotone, two tone, aquatic colors, landscape, abstract, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://forever.travel-assets.com/flex/flexmanager/images/2026/02/05/Delta-en_US-GiftCardOffer-HP_928x398.jpg?impolicy=fcrop&amp;w=1400&amp;h=600&amp;q=mediumHigh" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a blue suitcase walks through a modern hotel lobby, smiling, with a reception desk in the background.
+- Keywords: moderate, vignette, light on subject, centered composition, audience perspective, framed image, textured, dark, wood, analogous colors, aquatic colors, two tone, candid, interior, staged, photorealism, incomplete art, fully focused subject, mid shot, isolated focal point, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.delta.com/content/dam/delta-com/products/mobile-app/fd-hero-mobile.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Multiple smartphones displaying a travel app interface with vibrant screens, arranged diagonally on a dark surface.
+- Keywords: bright, studio, light on subject, bird eye view, corner shot, high angle photo, solid, dark, blurred, bright colors, complementary colors, analogous colors, product, staged, still-life, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://pro.delta.com/content/dam/deltapro/globe/bridge-img.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brightly lit suspension bridge at night with vibrant purple and orange hues, showcasing urban architecture and city lights.
+- Keywords: colored, bright, light on subject, low angle photo, centered composition, vertical composition, gradient, blurred, dark, sunset colors, bright colors, complementary colors, architectural, landscape, sky, photorealism, graphic design, illustration, fully focused subject, multiple focal points, wide angle shot, long exposure, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.delta.com/content/dam/delta-com/products/wifi/dswf-coverage-map-oct-2025.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A world map showing Wi-Fi coverage in green and no coverage in gray, with a dark background and text labels.
+- Keywords: dark, moderate, soft, bird eye view, panorama view, centered composition, solid, gradient, two tone, monotone, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.delta.com/content/dam/delta-com/aboutdelta/community-engagement/ce-planting-mangrove-900x700.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red shirt and blue gloves plants a tree outdoors under a bright blue sky, with others volunteering in the background.
+- Keywords: bright, natural, light on subject, worm eye view, low angle photo, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, portrait, botanical, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://s2.q4cdn.com/181345880/files/design/DAL_UNIFORM_ATL_CREW-1182.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling military officer interacts with a young girl and a female officer in a warmly lit, blurred indoor setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, textured, bright, bright colors, analogous colors, complementary colors, candid, portrait, group, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://s2.q4cdn.com/181345880/files/images/whyinvest/new/People-and-Culture.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue dress interacts with a young girl wearing a backpack in a bright, modern indoor setting.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, framed image, blurred, background as frame, bright colors, complementary colors, analogous colors, candid, portrait, staged, photorealism, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://de.delta.com/content/dam/delta-tnt/homepage/hero/2026/summer-refresh/wf-4488023-gold-1600x624.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person lounges by a pool overlooking a scenic hillside and distant water under bright natural light.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, centered composition, blurred, textured, gradient, bright colors, aquatic colors, analogous colors, landscape, architectural, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

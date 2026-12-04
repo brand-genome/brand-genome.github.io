@@ -358,3 +358,88 @@ visual_term_image_urls: {}
 - Style Guide continued microbial Not “microbacterial.” microfinance Don’t hyphenate. microorganism Don’t hyphenate. might vs. may In informal copy, use “might.” miles per gallon (mpg) Use “miles per gallon” on first reference, “mpg” thereafter. miles per hour (mph) Just use “mph.” names In general, refer to people by their full name on first reference. Only use middle initials by request, or if someone commonly uses it. Use Mr./Ms. in formal writing, but first names are generally sufficient for charity: water materials. nondenominational Don’t hyphenate. non-governmental organization (NGO) Use “NGO” (no periods) unless writing formally to someone unfamiliar with the term. nonprofit Don’t hyphenate. numbers Write out numbers one through nine. Use numerals for 10 or more: I stole four apples off Robin’s desk. Lane stole 13 apples. When a number comes at the beginning of a sentence, always spell it out, even if it’s more than 10: Forty people helped at Volunteer Night. Spell out first through ninth. Use numerals with “nd,” “rd,” or “th” after that: This is Mike’s first year at charity: water, his 26th year of life. For millions and billions, write out numbers one through nine and use numerals for 10 or more: We want to serve 10 million people. Let’s start by serving three million. When describing length of time, use an en dash instead of “to.” When writing dates, don’t use “nd,” “rd,” or “th”; just write the date.
 - Style Guide continued quotation marks (“”) Start a new paragraph if quoting a new person: “I hate coffee,” said Bill. “I love it,” said Vik. Periods and commas always go inside quotation marks: “Get out of here,” said Erica. “Just go.” Dashes, semicolons, question marks and exclamation points go inside quotation marks when they’re a part of the quoted material, outside when they apply to the whole sentence: Tyler asked me, “Have you tried the Waterwalk?” Tyler asked me, had I “walked for water”? Use single quote marks within quotes: “Our partners said, ‘We love working with you,’” Scott told us at the meeting. ranges When describing length of time, use a dash instead of “to”: You’ll receive information about your well in the next 12-18 months. rig Use “drilling rig” on first reference and just “rig” thereafter. RSVP, RSVP’d Uppercase, no periods. Saint (St.) Use “St.” in most cases (including country names: St. Lucia). seasons Lowercase spring, summer, fall, and winter unless part of a formal name. socioeconomic Don’t hyphenate. SoHo Capitalize only the S and the H. SOS Distress call (literally means “save our ship”); use without periods. staff positions Generally capitalize staff titles: Robin Jones, Senior Accountant states Spell out names in text when they appear alone: We love our donors in California. Abbreviate with conjunction with a city, town, village, county or military base: Buffalo, NY.; Mecosta County, Mich. Sudan Not “the Sudan.” SUV Never use “sport utility vehicle,” just SUV. tax-deductible Hyphenate. tax-exempt Hyphenate. tax receipt Our 501(c)(3) certificate cannot be used by donors as a tax receipt; we send them a tax receipt after they donate directly to us. Offline donors receive a formal tax receipt within four weeks of making a donation. Online donors get a tax receipt within 12 hours of making a donation.
 - Style Guide continued technologies Another word for water projects. charity: water funds BioSand filters, drilled wells, hand-dug wells, manually drilled wells, piped water systems, rainwater harvestings, spring protections and water purification systems. time Use figures except for noon and midnight, always use a.m. or p.m. (not o’clock). Separate hours from minutes with a colon: 2:30 a.m. toward Not “towards.” toilets When talking about projects we’ve funded, use “latrines.” Use “toilets” when telling a specific story or captioning a photo of a specific toilet. URLs Omit “http://www.” when referring to a website in copy: Visit charitywater.org for more information. If a link is longer or more complicated than just charitywater.org/blah, use an embedded link instead of writing it out. volumes Use ounces, cups, quarts, and gallons when possible; abbreviate ounce to “oz.” and spell out other terms. 1 fluid oz. = about 30 milliliters 1 cup = 8 fluid oz. = .2366 liters 1 quart = 4 cups = 29.57 milliliters 1 gallon = 16 cups = 4 quarts = 3.785 liters water crisis Use “the water crisis,” “the world water crisis” or “the global water crisis”; not “the world’s water crisis.” weights use ounces, pounds, and tons if possible; abbreviate ounce to “oz.” and spell out other terms. 1 oz. = about 28 grams 1 pound = 16 oz. = about .45 kilograms 1 ton = 2,000 pounds = about 907 kilograms = about .91 metric tons which vs. that Use “that” only where it’s essential to the meaning of the sentence (essential clauses); use without commas: I remember the time that Paull said “Hunky dorey,” on national news. Use “which” where the pronoun is less necessary (nonessential clauses) and include commas: The show, which was on a Thursday, was really awesome. TIP: if you can drop the clause and not lose the meaning of the sentence, you need to use “which;” otherwise, use “that.”
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.charitywater.org/vite/assets/Christy_Scazzero_Liberia_2010_01_moscarpelli-BFP3bEBD.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with a backpack interacts with a group of people in a forested outdoor setting, including children and adults.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, audience perspective, textured, wood, blurred, bright colors, analogous colors, candid, group, street, photorealism, vintage, incomplete art, mid shot, multiple focal points, partly focused subject, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/2w85ks0ylymt/1JkdLC6ENeRllFtltCOlbx/8b02cf5e03690007dd23b2c5eb73ad12/1_QlTXFea_C-fGM_5y2ZGqQA.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling people in colorful attire wave joyfully around a water pump in a rural outdoor setting under a bright sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, panorama view, textured, blurred, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/2w85ks0ylymt/5yQLDMFYuhYVDRFV1G9kq7/6aacab393539745d8868ccd82005bb0b/nora_2_crop__1_.png?fm=png&amp;w=1120" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling girl in an orange shirt holds a photo of herself outdoors in a sunlit yard with a blurred house background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, sunset colors, portrait, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://store.charitywater.org/cdn/shop/products/cw_GiftGuide_Thirst_750x750_crop_center.jpg?v=1645562748" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flat lay of 'Thirst' books by Scott Harrison with yellow and red stationery and wrapping supplies on a bright white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, light, bright colors, analogous colors, two tone, still-life, product, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/2w85ks0ylymt/6KeuA7kUXQgFifdYpi31wy/f372e0c670d989ea7a35dbf9aaa0bff9/1_yk4kPgaJZisY1Jw6W29UVA.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in vibrant green traditional attire rests peacefully in a wooden hammock outside a rustic thatched hut.
+- Keywords: natural, soft, light on subject, rule of third, framed image, centered composition, blurred, textured, wood, bright colors, analogous colors, complementary colors, portrait, candid, historical, photorealism, vintage, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.charitywater.org/vite/assets/15-15-Cib_LqOu.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A drilling rig operates in a rugged landscape with a worker nearby, under a cloudy sky, overlaid with large '15 for 15' text.
+- Keywords: natural, moderate, vignette, rule of third, centered composition, audience perspective, textured, blurred, dark, two tone, complementary colors, high contrast, landscape, candid, action, typography, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/2w85ks0ylymt/2H3xgwt1iveJMfcHBlXUxP/4c5676ba1945137f83f0e32fef869bc5/noa_1.jpg?w=480" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling girl in a red top sits barefoot on a white bench outdoors, surrounded by potted plants against a white wooden wall.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, wood, bright colors, complementary colors, analogous colors, portrait, candid, staged, photorealism, vintage, illustration, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/2w85ks0ylymt/34tOsC4KRCQ7TM6uGpiQNH/c58688111dc762c6286a7759fdaee8ed/Screen_Shot_2022-04-06_at_5.49.26_PM.png?fm=png&amp;w=1200" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of runners crosses a suspension bridge on a sunny day, with autumn foliage in the background.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, bird eye view, blurred, background as frame, bright colors, autumnal colors, complementary colors, action, group, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.charitywater.org/vite/assets/story-shramik-l_4Fh8xM.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling schoolchildren in uniforms hold a glass of water, with one child in focus in the foreground.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, textured, blurred, solid, analogous colors, bright colors, two tone, group, candid, portrait, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://sites.mygiftlegacy.org/charitywater/wp-content/uploads/sites/85/2024/11/Blended-Gifts-Photo-2-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group observes a drilling operation in a dry grassland under a partly cloudy sky, with workers and equipment in the background.
+- Keywords: natural, bright, light on subject, audience perspective, point of view shot, rule of third, textured, blurred, bright colors, analogous colors, complementary colors, candid, group, landscape, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, wide angle shot, high saturation, high contrast, asymmetry
+

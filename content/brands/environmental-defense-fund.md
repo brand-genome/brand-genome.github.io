@@ -278,6 +278,91 @@ visual_term_image_urls: {}
 - Attention to diversity in context of industries, intriguing angles, natural lighting (avoid flat). Singular focus in portraiture, i.e. short depth of field so eye goes to subject. Optimistic, inviting, inspirational, compelling.
 - Critter imagery also shot in interesting vantage points, leaning on rich bold colors, refreshing compositions, patterns, texture. Engaging, active, energetic, movement.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.edf.org/sites/default/files/experts/My%20project%20%281%29.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman in a green blazer against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, analogous colors, two tone, portrait, staged, professional, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://business.edf.org/app/uploads/2025/11/Row-crops-300x158.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of a green cornfield with neat rows stretching into the distance under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, high angle photo, textured, gradient, bright colors, analogous colors, two tone, landscape, botanical, amateur, photorealism, incomplete art, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.edf.org/sites/default/files/styles/2_1_732_366_focal_point/public/2023-09/RebeccaWeston.jpg?h=87f2ac05&amp;itok=2tOxakQu" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with glasses and hoop earrings, smiling gently with hand on chin, against a blurred green background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, bright, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://blogs.edf.org/energyexchange/wp-content/blogs.dir/38/files//Osaka_Dotonbori_Ebisu_Bridge-1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant night scene of a canal in a bustling city with illuminated billboards, a crowded bridge, and a tour boat filled with people.
+- Keywords: bright, colored, light on subject, high angle photo, rule of third, centered composition, textured, pattern, bright colors, complementary colors, analogous colors, street, architectural, candid, text heavy, graphic design, typography, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, long exposure
+
+#### Image 5
+
+<img src="https://www.edf.org/sites/default/files/styles/4_3_335_251_focal_point/public/2023-10/usgs-NhORwuiTg_U-unsplash.jpg?h=97102f31&amp;itok=LYCNDuGv" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a coastal region with green landmasses, waterways, and urban areas, rendered in bright, stylized colors.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, solid, bright colors, aquatic colors, complementary colors, landscape, abstract, architectural, illustration, graphic design, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 6
+
+<img src="https://www.edf.org/sites/default/files/experts/Peter-Zalzal-287x377.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a light blue shirt against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, pastel colors, two tone, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.edf.org/sites/default/files/images/methane_timeline/science_and_tech_banner.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man wearing headphones works on a laptop inside an aircraft cabin, with a bright window and equipment visible.
+- Keywords: natural, light on subject, bright, point of view shot, rule of third, centered composition, textured, pattern, solid, analogous colors, monotone, bright colors, candid, interior, portrait, photorealism, text heavy, illustration, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.edf.org/sites/default/files/styles/mid_tier_interior_page_hero_1400_350_focal_point/public/2022-12/China%20mountains%201.webp?h=9f5b3392&amp;itok=CZXG7PyJ" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of misty karst mountains with a winding river and small villages under a clear blue sky.
+- Keywords: natural, bright, soft, panorama view, bird eye view, high angle photo, gradient, blurred, textured, monotone, analogous colors, aquatic colors, landscape, sky, botanical, photorealism, illustration, graphic design, wide angle shot, multiple focal points, partly focused subject, vanishing point, negative space, low saturation
+
+#### Image 9
+
+<img src="https://www.edf.org/sites/default/files/styles/4_3_365_276_focal_point/public/2026-03/berlin-reuse-image2_5.jpg?h=56d0ca2e&amp;itok=s24tMiNn" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A display of reusable cups and packaging on a counter with a blurred background and visible text 'Jetzt auch'.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, audience perspective, blurred, transparent, light, pastel colors, analogous colors, bright colors, still-life, product, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high saturation
+
+#### Image 10
+
+<img src="https://www.edf.org/sites/default/files/styles/800_wide_scaled/public/2025-12/IMPACT%20Report%202025%20PhotosOnly%20COVER%20B%20large.webp?itok=0WJPoZuQ" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of four scenes: solar panel inspection, dairy farm, field research, and fishing boat with fresh catch.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, point of view shot, blurred, textured, bright colors, complementary colors, analogous colors, candid, landscape, action, photorealism, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, high saturation, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

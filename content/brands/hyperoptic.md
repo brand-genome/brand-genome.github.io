@@ -191,6 +191,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hyperoptic.com/wp-content/uploads/2023/09/fibre-magic-desktop.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated infographic showing fibre cable installation process for retrofit and new build apartments and homes.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, panorama view, solid, light, transparent, two tone, bright colors, analogous colors, architectural, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://careers.hyperoptic.com/jobs/custom/Hyperoptic_01/resources/images/headers/register_image.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling and working together on a laptop on a balcony with a scenic green background.
+- Keywords: natural, soft, light on subject, rule of third, framed image, centered composition, blurred, textured, background as frame, bright colors, analogous colors, two tone, candid, portrait, group, photorealism, staged, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.hyperoptic.com/wp-content/uploads/2022/02/BBU2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a white Hyperbolic Mini UPS device with indicator lights and branding, set against a plain background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, blurred, monotone, pastel colors, grayscale, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, low contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.hyperoptic.com/wp-content/uploads/2024/06/full-fibre-broadband-desktop.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated diagram showing full fibre broadband connection from exchange to building using fibre cable.
+- Keywords: bright, colored, light on subject, centered composition, bird eye view, altered perspective, gradient, solid, bright colors, analogous colors, aquatic colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.hyperoptic.com/wp-content/uploads/2022/09/talktalk-1.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product image of a landline phone with package details displayed in a clean, text-heavy layout on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.hyperoptic.com/wp-content/uploads/2024/06/zte-h3600-v1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Hyperoptic router with a vertical panel of ports, displayed against a plain background in a studio-style product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.hyperoptic.com/wp-content/uploads/2023/09/screenshot-bill-myaccount.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital bill from Hyperoptic with text-heavy layout, blue and white color scheme, and a section explaining changes to the bill.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, monotone, bright colors, product, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.hyperoptic.com/wp-content/uploads/2024/07/soGEA-illustration-desktop.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two side-by-side diagrams comparing SoGEA and Full Fibre broadband connections using blue and white illustrations.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, gradient, light, bright colors, two tone, aquatic colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.hyperoptic.com/wp-content/uploads/2022/02/new-BBU.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white rectangular electronic device with text on top, photographed against a plain white background.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, monotone, pastel colors, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.hyperoptic.com/wp-content/uploads/2024/06/Tiglin-v1.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Hyperoptic router with illuminated green LEDs and a textured lower half, photographed from a high angle.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, textured, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

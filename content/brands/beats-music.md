@@ -130,6 +130,91 @@ visual_term_image_urls: {}
 - The image features a sleek, minimalist design with the word 'beats' written in lowercase, black, thin sans-serif font positioned on the left side. To the right of 'beats', the word 'MUSIC' is displayed in uppercase, bold, black font, creating a strong visual contrast. The background is plain white, enhancing the clarity and modern aesthetic of the design. The overall composition emphasizes simplicity and boldness, representing a brand or logo related to music, likely associated with Beats by Dre or similar music/audio products.
 - The image features a large, solid black circle with a white segment at the top left, creating a crescent shape on the circle's perimeter. Inside this circle, at the center, there is a smaller, white circle that contains a black, right-pointing triangle (play icon) in the middle. The design is minimalist, utilizing contrasting black and white colors to emphasize the play button symbol. The overall shape strongly resembles a traditional media play button icon, suggesting media control or multimedia content, with a focus on simplicity and clarity.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.beatsbydre.com/content/dam/beats/web/product/headphones/solo4-wireless/pdp/solo4-pdp-p01.jpg.large.2x.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exploded view of a disassembled headphone in pastel tones against a soft pink background, showcasing internal components.
+- Keywords: soft, studio, light on subject, centered composition, altered perspective, high angle photo, solid, light, bright, pastel colors, monotone, two tone, product, still-life, abstract, illustration, incomplete art, graphic design, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, artificial shadow
+
+#### Image 2
+
+<img src="https://www.beatsbydre.com/content/dam/beats-support/global/images/featured-section/share-audio-with-powerbeats.jpg.large.2x.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying 'Share Audio' with Beats headphones nearby, arranged on a light textured surface in a studio-style product shot.
+- Keywords: soft, studio, light on subject, bird eye view, high angle photo, corner shot, solid, textured, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, artificial shadow, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.beatsbydre.com/content/dam/beats/web/product/accessories/phone-cases/iphone-16/pdp/product-carousel/iphone-16/midnight-black/pc-iphone-16-midnight-black-05.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Beats phone case with a light green inner lining, shown at an angle against a white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, corner shot, solid, transparent, light, two tone, monotone, pastel colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.beatsbydre.com/content/dam/beats/web/product/earbuds/powerbeats-fit/pdp/pbfit-android-compatibility.jpg.large.2x.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black weight plate with 'ANDROID' text in white, resting on a tiled floor against a dark background, lit dramatically from the side.
+- Keywords: dark, studio, light on subject, low angle photo, centered composition, vertical composition, solid, textured, monotone, two tone, grayscale, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, negative space, artificial shadow
+
+#### Image 5
+
+<img src="https://www.beatsbydre.com/content/dam/beats-support/global/images/featured-topics/lost-bfp.jpg.large.2x.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand placing a gray Beats earbud case into a brown pocket, with warm lighting and a dark blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, close up shot, centered composition, dark, blurred, solid, monotone, analogous colors, autumnal colors, product, staged, fashion, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, high contrast, negative space, artificial shadow
+
+#### Image 6
+
+<img src="https://www.beatsbydre.com/content/dam/beats/web/product/earbuds/studio-buds-plus/global/video/unboxing/studiobudsplus-unboxing-thumbnail.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person unboxing a pair of wireless earbuds with a knife, hands in focus on a light surface.
+- Keywords: bright, soft, light on subject, high angle photo, centered composition, point of view shot, solid, light, textured, monotone, two tone, pastel colors, product, still-life, staged, photorealism, incomplete art, text heavy, close up shot, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.beatsbydre.com/content/dam/beats/web/mobileapp/download/appdl-beatsapp-br-p01.jpg.large.2x.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displays the Beats Studio Buds app, with the earbuds and case visible in a staged product shot with soft lighting and blurred background.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, high angle photo, blurred, dark, textured, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.beatsbydre.com/content/dam/beats/web/drops/2025/kiko-beatspill-collabpage.jpg.large.2x.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black patterned speaker rests atop a red brick-patterned cylinder against a light blue background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, high angle photo, solid, blurred, light, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, illustration, textured, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.beatsbydre.com/content/dam/beats/web/article/2022/05/black-future-2022-beats-black-creators-program/bbd.articlessset.hbcu.01.jpg.large.2x.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair holds a camera, softly lit, in a close-up portrait with a blurred background and warm tones.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, point of view shot, solid, blurred, dark, sunset colors, analogous colors, warm tones, portrait, fashion, beauty, vintage, photorealism, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.beatsbydre.com/content/dam/beats/web/product/accessories/phone-cases/iphone-16/pdp/product-carousel/iphone-16-pro/midnight-black/pc-iphone-16-pro-midnight-black-01.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black iPhone case with a MagSafe circle and camera cutout, shown against a clean white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

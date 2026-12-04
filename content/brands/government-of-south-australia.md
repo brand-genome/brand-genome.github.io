@@ -247,6 +247,91 @@ visual_term_image_urls: {}
 - Envelopes: E 58mm E Ln ------------------------------------------------ 10mm I Government of South Australia Department of the Premier and Cabinet GPO Box 0000, Adelaide SA 5001
 - Note: These specifications apply to all envelope sizes.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_3000xAUTO_crop_center-center_none/Adelaide-SEO-image.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic view of a city skyline reflected in a calm river under a blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, high angle photo, textured, gradient, bright colors, complementary colors, aquatic colors, landscape, architectural, sky, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_2121xAUTO_crop_center-center_none/Construction-worker.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A construction worker in a yellow helmet works on a concrete structure under a crane on a bright, clear day.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, vertical composition, textured, blurred, bright colors, analogous colors, complementary colors, candid, action, architectural, photorealism, incomplete art, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_864xAUTO_crop_center-center_none/SAD2.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logos of SA Dental and Government of South Australia displayed on a white background with a red border.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, two tone, bright colors, complementary colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_1253xAUTO_crop_center-center_none/Walking-to-work.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a beige shirt and brown pants walks confidently in a modern urban plaza with glass buildings and trees, bathed in warm sunlight.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, textured, blurred, sunset colors, analogous colors, bright colors, portrait, street, fashion, photorealism, staged, illustration, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_1254xAUTO_crop_center-center_none/Manufacturing.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two workers in yellow vests operate machinery in a workshop, one focused on a drill press, the other blurred in the foreground.
+- Keywords: moderate, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, dark, two tone, analogous colors, bright colors, candid, action, amateur, photorealism, incomplete art, illustration, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_1411xAUTO_crop_center-center_none/Manufacturing-2.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two engineers discuss robotics in a modern industrial facility with yellow robotic arms in the background.
+- Keywords: moderate, soft, light on subject, framed image, rule of third, point of view shot, blurred, solid, light, analogous colors, two tone, bright colors, staged, portrait, interior, photorealism, illustration, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_3000xAUTO_crop_center-center_none/1076045-167.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family with a dog runs along a sandy beach at sunset, leaving footprints in the sand as the sun glows on the horizon.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, point of view shot, textured, gradient, bright, sunset colors, analogous colors, warm tones, candid, action, group, photorealism, silhouette, motion capture, wide angle shot, fully focused subject, multiple focal points, negative space
+
+#### Image 8
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_2121xAUTO_crop_center-center_none/Healthcare.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nurse checks a patient's blood pressure in a bright, clinical setting with natural lighting and a calm, professional atmosphere.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, solid, light, blurred, bright colors, analogous colors, two tone, candid, portrait, staged, photorealism, illustration, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_1024xAUTO_crop_center-center_none/UK-Migrant-Clarette-Goodhead.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long blonde hair wearing a green floral top, photographed against a solid light blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, bright colors, analogous colors, pastel colors, portrait, staged, beauty, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cms.business.sa.gov.au/assets/uploads/content/migration/_1600xAUTO_crop_center-center_none/FR_Bunyeroo-Valley-Flinders-Ranges-2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic high-angle view of red rock mountains at sunset with a winding road through arid terrain.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, rule of third, gradient, textured, bright, sunset colors, analogous colors, bright colors, landscape, sky, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

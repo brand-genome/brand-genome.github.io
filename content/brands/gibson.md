@@ -318,6 +318,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.shopify.com/s/files/1/0659/3966/9171/files/ES356007WNH1_1_Body.png?v=1771607033&amp;width=720" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a dark brown electric guitar with a glossy finish, white pickguard, and chrome hardware, isolated on a white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, analogous colors, autumnal colors, product, still-life, staged, photorealism, vintage, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://cdn.shopify.com/s/files/1/0659/3966/9171/files/DSXS25TBGH3_1_Body.png?v=1773332024&amp;width=720" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a sunburst electric guitar with a white pickguard and gold hardware, isolated on a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, autumnal colors, analogous colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.gibson.com/cdn/shop/files/J-45_Artist_AMRSMPHCS.jpg?v=1749589114&amp;width=500" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunburst-finished acoustic guitar with floral inlays, photographed in studio lighting against a neutral background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright, autumnal colors, analogous colors, bright colors, product, still-life, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.gibson.com/cdn/shop/files/SquareShoulder_Modern_MCSSHRECRB.jpg?v=1749589505&amp;width=500" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a sunburst acoustic guitar with floral inlay, set against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright, sunset colors, analogous colors, autumnal colors, product, still-life, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.gibson.com/cdn/shop/files/KPDKRGNF1_1_Body.png?v=1758751563&amp;width=360" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cream-colored electric guitar with a black pickguard, shown in a studio setting against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, pastel colors, monotone, product, still-life, staged, photorealism, graphic design, vintage, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.gibson.com/cdn/shop/files/2_gibson_garage_landing_hero_desktop_2.jpg?v=1738616600&amp;width=1900" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A display of electric guitars in a store with wooden paneling and a central showcase featuring a prominent guitar.
+- Keywords: moderate, light on subject, soft, centered composition, framed image, vertical composition, wood, pattern, textured, autumnal colors, analogous colors, bright colors, product, interior, still-life, photorealism, vintage, graphic design, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.gibson.com/cdn/shop/files/Hero_desktop_20260331_Gibson_Epiphone_Futura_SG_Custom_1136.jpg?v=1778596905&amp;width=1920" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A musician plays a vibrant red and gold electric guitar under dramatic red lighting, with motion blur and a dark background.
+- Keywords: colored, dark, light on subject, centered composition, low angle photo, altered perspective, solid, blurred, two tone, complementary colors, sunset colors, action, staged, product, photorealism, incomplete art, graphic design, motion blur, partly focused subject, shallow depth of field, long exposure, motion capture, high contrast
+
+#### Image 8
+
+<img src="https://cdn.shopify.com/s/files/1/0659/3966/9171/files/LPXSPSL22866_CS503242_1_Body.png?v=1761764788&amp;width=720" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow electric guitar with a flame maple top, chrome hardware, and a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, analogous colors, autumnal colors, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, high saturation, high contrast
+
+#### Image 9
+
+<img src="https://www.gibson.com/cdn/shop/files/Hero_banner_desktop_100Years_GIBSON_ACOUSTICS_FAMILY_0979.jpg?v=1776350489&amp;width=1920" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three acoustic guitars displayed on hay against a rustic wooden barn wall, illuminated by natural sunlight.
+- Keywords: natural, light on subject, light glare, centered composition, vertical composition, framed image, wood, textured, background as frame, autumnal colors, analogous colors, warm tones, product, still-life, staged, photorealism, vintage, graphic design, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, natural lighting
+
+#### Image 10
+
+<img src="https://www.gibson.com/cdn/shop/files/1.FL502.V34.G18.Pbpu_1_Front.png?v=1779827861&amp;width=360" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a vintage-style Boogie amplifier with a dark textured exterior and control knobs, set against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, textured, monotone, two tone, product, still-life, staged, photorealism, vintage, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

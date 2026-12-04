@@ -209,3 +209,88 @@ visual_term_image_urls: {}
 - Tous les logos partenaires sont centrés en hauteur sur le même axe virtuel
 - Bandeau blanc de la hauteur habituelle
 - Pour calculer la hauteur du bandeau, ii suffit de partager, a partir du mot INRA, la largeur du document en parts egales 1 /5 de la largeur ici
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.inrae.fr/sites/default/files/styles/actu/public/png/viva_technology_20261706.webp?itok=h_2diu47" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful gradient background with bold text announcing Viva Technology 2026 in Paris, featuring vibrant typography and event details.
+- Keywords: bright, colored, soft, centered composition, vertical composition, gradient, solid, bright colors, pastel colors, sunset colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.inrae.fr/sites/default/files/styles/hero_large_tablet/public/jpg/La-recherche-scientifique-elle-menacee-baisse-credits_0_1400_954.webp?itok=dDCfQFx7" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab wearing gloves works with test tubes and equipment under bright, colored lighting.
+- Keywords: bright, colored, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright colors, analogous colors, aquatic colors, candid, still-life, interior, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://jobs.inrae.fr/sites/jobs/files/styles/richtext_xlarge/public/png/concours%20interne%202000x500_0.webp?itok=dG9XOJrt" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized rocket launches through a teal sky with clouds, next to a circular text graphic reading 'AGISSEZ DANS LE SENS DES AIGUILLES DU MONDE'.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, horizontal composition, gradient, solid, pastel colors, analogous colors, aquatic colors, illustration, graphic design, abstract, typography, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.inrae.fr/sites/default/files/styles/richtext_small/public/jpg/IMG_6095.webp?itok=hSo_K8Fw" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six people pose with certificates in front of a window with the Eiffel Tower visible in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, framed image, blurred, background as frame, bright colors, analogous colors, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://jobs.inrae.fr/sites/jobs/files/PNG/Corps%20-%20grades.PNG" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated infographic showing INRAE civil servant roles, corps, grades, and echelons with two cartoon characters and text boxes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, complementary colors, illustration, graphic design, staged, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.inrae.fr/sites/default/files/styles/hero_default_tablet/public/jpg/20200518_140307.webp?itok=sqer2fVU" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a smartphone in a garden with yellow flowers, green grass, and shrubs under bright natural sunlight.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, vertical composition, textured, blurred, bright colors, analogous colors, complementary colors, botanical, candid, amateur, photorealism, incomplete art, mid shot, partly focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://jobs.inrae.fr/sites/jobs/files/styles/actu/public/jpg/1600x500px_Foret_1.webp?itok=-pNJHePG" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teal-tinted image with a man and nature scenes, overlaid with bold text and flowers, promoting environmental action.
+- Keywords: colored, soft, light on subject, centered composition, altered perspective, point of view shot, blurred, transparent, gradient, aquatic colors, two tone, complementary colors, portrait, candid, botanical, typography, graphic design, text heavy, shallow depth of field, partly focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.inrae.fr/sites/default/files/styles/original/public/jpg/ress7-p49.jpg?itok=oqnfo03h" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful cartoon illustration of people examining plants and lab equipment in a vibrant, nature-filled environment.
+- Keywords: bright, natural, light on subject, worm eye view, low angle photo, centered composition, textured, pattern, bright colors, complementary colors, analogous colors, botanical, staged, group, illustration, cartoon, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.inrae.fr/sites/default/files/styles/actu/public/jpg/Sciencesparticip800400.webp?itok=qlnvGOe_" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful cartoon illustration of a town with labeled groups like consumers, farmers, and teachers, set against a vibrant landscape.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, gradient, textured, bright colors, pastel colors, analogous colors, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://jobs.inrae.fr/sites/jobs/files/styles/actu/public/jpg/105109187_calendrier_M.webp?itok=rFF85yKX" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red pen circles the date 15 on a calendar, emphasizing a scheduled event or deadline.
+- Keywords: bright, soft, light on subject, corner shot, high angle photo, centered composition, solid, light, blurred, two tone, bright colors, monotone, still-life, product, staged, graphic design, typography, illustration, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+

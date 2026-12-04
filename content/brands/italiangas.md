@@ -182,3 +182,88 @@ visual_term_image_urls: {}
 - È l'area che indica lo spazio minimo necessario che deve intercorrere tra il marchio e gli altri elementi, come il testo, le immagini, i margini, nonchè lo spazio (X) entro il quale non devono entrare e interferire altri oggetti. Il rispetto di proporzione di questa area è da considerare parte integrante del marchio stesso.
 - Deformare o distorcere il logo e/o le scritte, modicandone le proporzioni. Modicare i caratteri tipograci e la loro posizione.
 - Modicare i colori istituzionali. Utilizzare il marchio all'interno di riquadri bianchi sovrapposti a fondi colorati.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.italiangas.it/wp-content/themes/yootheme/cache/93/italiangas-academy-thumb-932066eb.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a yellow shirt holds a lightbulb with a graduation cap, set against a bright, graphic background with text and shapes.
+- Keywords: bright, studio, light on subject, centered composition, framed image, point of view shot, solid, transparent, bright colors, two tone, analogous colors, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 2
+
+<img src="http://www.italiangas.it/wp-content/themes/yootheme/cache/39/valori-italiangas-391a31e4.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of three relaxes together on a couch in a cozy living room, bathed in warm, soft light.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, framed image, blurred, textured, dark, monotone, analogous colors, pastel colors, candid, portrait, interior, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.italiangas.it/wp-content/themes/yootheme/cache/02/offerta-prezzo-variabile-luce-condominio-desktop-thumbnail-025f1f5f.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized lightbulb shaped like a yellow house with orange roof, surrounded by a tree, bench, and swing on a green patch against an orange background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, altered perspective, solid, colored, bright colors, analogous colors, autumnal colors, still-life, product, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, wide angle shot, artificial shadow, high saturation, symmetric
+
+#### Image 4
+
+<img src="https://www.italiangas.it/wp-content/themes/yootheme/cache/10/italiangas-sponsor-festival-altamarea-1017fc04.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nighttime outdoor event with a man and woman on stage, audience in background, and festival text overlay.
+- Keywords: colored, light on subject, soft, audience perspective, rule of third, centered composition, blurred, dark, textured, pastel colors, sunset colors, analogous colors, live stage, candid, street, typography, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.italiangas.it/wp-content/themes/yootheme/cache/60/thumbnail-energia-green-italiangas-60859344.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue tree growing from a light bulb with an orange background, symbolizing innovation and creativity.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, two tone, bright colors, complementary colors, abstract, still-life, product, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, cut-out, high saturation, negative space
+
+#### Image 6
+
+<img src="http://www.italiangas.it/wp-content/themes/yootheme/cache/56/impianto-fotovoltaico-su-misura-56dfa4de.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow sweater holds a solar panel model, smiling, in a bright, modern indoor setting with plants and natural light.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, blurred, solid, bright colors, analogous colors, autumnal colors, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.italiangas.it/wp-content/themes/yootheme/cache/a7/offerta-prezzo-fisso-gas-casa-desktop-a75bfa4e.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized orange flame-shaped padlock with a yellow door and steps, set against a solid yellow background.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, vertical composition, solid, light, bright colors, analogous colors, two tone, product, still-life, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, high saturation, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.italiangas.it/wp-content/themes/yootheme/cache/14/offerta-prezzo-variabile-luce-business-desktop-14d0d9f9.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple alarm clock and a blue house-shaped lightbulb on a solid blue background, symbolizing time and home innovation.
+- Keywords: bright, soft, light on subject, rule of third, corner shot, audience perspective, solid, light, bright colors, analogous colors, monotone, still-life, product, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high saturation
+
+#### Image 9
+
+<img src="https://www.italiangas.it/wp-content/themes/yootheme/cache/7d/italiangas-azienda-7dad0dd8.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five smiling people in branded t-shirts holding symbolic objects against a clean white background with company logos and text.
+- Keywords: bright, studio, light on subject, centered composition, panorama view, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, high saturation, symmetric
+
+#### Image 10
+
+<img src="https://www.italiangas.it/wp-content/themes/yootheme/cache/bc/italiangas-per-i-bambini-delle-fate-bcab18de.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men, one younger with curly hair and one older with gray hair, smiling and embracing in a bright, natural setting with greenery in the background.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, transparent, bright, analogous colors, two tone, portrait, candid, group, photorealism, staged, illustration, shallow depth of field, bokeh effect, fully focused subject, high contrast, asymmetry, negative space
+

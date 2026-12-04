@@ -190,3 +190,88 @@ visual_term_image_urls: {}
 - do noT dIsPlAy ThE BrAnd MArKs In Any oF ThE FolloWInG ForMs: • Outlined • On textured or patterned backgrounds • With drop shadows • In headlines or text • As a screen or tint • As part of another brand mark or illustration • As a decorative device
 - The Multi Brand examples below illustrate specific size requirements to ensure the optimal reproduction of the brand marks. Adhering to these rules is mandatory
 - CJDRFM 3D Horz I0-14mm Use this version for the reproduction including the FIAT brand mark with a diameter of I Omm -14mm CHRYSLER Jeep Ra■ M□PAR. 10mm-14mm (without background lines) CJDRFM 3D Herz 15-19mm Use this version for the reproduction including the FIAT brand mark with a diameter of 15mm -19mm CHRYSLER Jeep RA M□PAR. 15mm-19mm CJDRFM 3D Horz 20-1000mm Use this version for the reproduction including the FIAT brand mark with a diameter of 20mm -l 000mm CHRYSLER Jeep RA■ M□PAR. 20mm-1000mm
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.fiawec.com/umbrella_media/vo-mail-graphic-3-68ff439f7d331548477927.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage celebrating FIA volunteers and officials in motor sport, featuring diverse team members in action and uniform.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, point of view shot, blurred, solid, bright colors, complementary colors, analogous colors, candid, group, portrait, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, high saturation, cut-out
+
+#### Image 2
+
+<img src="https://www.fiawec.com/media/cache/resolve/news_card/umbrella_media/wec026-022511031201981nd-69cb8030e9faa643752096.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black and orange racing car with 'GENESIS' branding and number 17, photographed in a studio with dramatic lighting.
+- Keywords: studio, light on subject, hard, centered composition, low angle photo, rule of third, solid, dark, blurred, monotone, two tone, product, staged, action, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.fiawec.com/uploads/2025-wec-007-aston-martin-valkyrie-droite-6067f5-68f0a64a3c825602781859.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek green racing car with sponsor logos and the number 007, shown in a side profile against a white background.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, side view, solid, transparent, light, analogous colors, bright colors, two tone, product, staged, action, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.fia.org/sites/default/files/styles/content_grid_large/public/2025-11/Koh_HOF%202025%20Inductees_560x4606.jpg?itok=omq_XuFD" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally framed headshot of Agnes Koh with a circular yellow border and her name below, set against a light solid background.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, light, background as frame, pastel colors, bright colors, analogous colors, portrait, staged, professional, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.fia.org/sites/default/files/styles/content_grid_medium/public/2026-04/StoneX_560x460_1.png?itok=8C0zEDNS" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black text 'StoneX' centered on a plain white background with no additional elements.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, grayscale, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.fiawec.com/umbrella_media/dppiproduction-00004583-0017-6a25ea47e9630951467654.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Ferrari race car with number 54 leads on a track, followed by other cars, with blue and yellow curbs and green bollards visible.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, blurred, textured, pattern, bright colors, complementary colors, analogous colors, action, sports, staged, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 7
+
+<img src="https://www.fiawec.com/umbrella_media/dppiproduction-00003214-0626-68123d7fb5b33249194450.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue Alpine racing car speeds on a track, captured in motion with a blurred background and sharp focus on the vehicle.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, audience perspective, blurred, textured, solid, bright colors, complementary colors, analogous colors, action, sports, amateur, photorealism, text heavy, graphic design, motion blur, fully focused subject, isolated focal point, long exposure, motion capture, high contrast
+
+#### Image 8
+
+<img src="https://www.fia.com/sites/default/files/styles/image_33__wide/public/geneva.png?itok=0NGPsSVo" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle architectural photo of a modern glass building with flags and a clear blue sky background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, gradient, solid, monotone, bright colors, analogous colors, architectural, still-life, interior, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 9
+
+<img src="https://www.fia.org/sites/default/files/2024-11/Siraj_Online.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally framed portrait of a smiling man in glasses and a suit, with a blurred green and blue background.
+- Keywords: natural, bright, light on subject, centered composition, framed image, vertical composition, blurred, gradient, background as frame, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.fia.org/sites/default/files/styles/small/public/2025-11/Anti-Money%20Laundering_0.png?itok=6RHczOBs" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a dollar bill with circular arrows, set against a solid blue background, symbolizing money circulation.
+- Keywords: bright, light on subject, colored, centered composition, framed image, vertical composition, solid, light, bright colors, two tone, analogous colors, abstract, still-life, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+

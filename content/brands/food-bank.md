@@ -287,3 +287,88 @@ visual_term_image_urls: {}
 - To protect the integrity of our logo a minimum area around our logo should be kept clear of text or graphic devices. The minimum clear space is defined by the width of the 'O'.
 - To maintain the legibility of our logo a minimum size of 15mm has been determined.
 - There are also mono and reversed versions of the logo which can be used when there are colour limitations.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.foodbank.org.au/wp-content/uploads/More-like-this-Working-with-Manufactures--250x182.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A factory worker in a high-vis jacket holds a jar of sauce on a production line, smiling at the camera.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, solid, bright colors, analogous colors, complementary colors, portrait, candid, product, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://reports.foodbank.org.au/wp-content/uploads/2022/10/foodbank-hunger-report-2022-figure-12@2x.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing frequency of food insecurity, with percentages and color-coded categories, based on Foodbank Hunger Report 2022 research.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, pastel colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://reports.foodbank.org.au/wp-content/uploads/2024/10/Section-2-stat-3.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration showing 93% couldn't afford balanced meals, with a plate, fork, and spoon on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, pastel colors, monotone, still-life, graphic design, abstract, typography, illustration, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://reports.foodbank.org.au/wp-content/uploads/2021/10/Foodbank-HungerReport2021-Professional-Couples.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with glasses sits on a couch holding a baby while using a laptop, in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, solid, pastel colors, analogous colors, two tone, candid, portrait, interior, photorealism, incomplete art, graphic design, fully focused subject, shallow depth of field, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.foodbank.org.au/wp-content/uploads/Screenshot-2024-10-08-161604-250x140.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy graphic design slide about the National Food Donation Tax Incentive with purple and green text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, analogous colors, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.foodbank.org.au/wp-content/uploads/Website-670-x-400-px-1-250x149.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of cows in a grassy field, including brown and white, black, and mixed-colored cattle, standing close together in natural daylight.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, textured, blurred, green, bright colors, analogous colors, natural colors, candid, group, landscape, photorealism, realistic, fully focused subject, multiple focal points, wide angle shot, natural lighting, high saturation, asymmetry
+
+#### Image 7
+
+<img src="https://reports.foodbank.org.au/wp-content/uploads/2024/03/child-with-dog.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy hugs a golden retriever affectionately on a couch, both appearing content and relaxed.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, solid, dark, pastel colors, analogous colors, bright colors, candid, portrait, amateur, photorealism, illustration, vintage, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://reports.foodbank.org.au/wp-content/uploads/2022/10/7-united-boardteam.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five volunteers in orange vests stand in front of a purple food bank truck, smiling for the camera.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, textured, dark, bright colors, complementary colors, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.foodbank.org.au/wp-content/uploads/The-Grain-Program-Infographic_RBG-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple-themed infographic illustrating the process of grain donation, consolidation, manufacturing, and distribution to help communities in need.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, audience perspective, solid, transparent, light, monotone, pastel colors, two tone, illustration, graphic design, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.foodbank.org.au/wp-content/uploads/1-6.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of an older man in a dimly lit room with overlaid text about food insecurity in Australia.
+- Keywords: soft, light on subject, vignette, rule of third, vertical composition, point of view shot, blurred, dark, textured, monotone, grayscale, two tone, portrait, candid, staged, text heavy, graphic design, photorealism, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast
+

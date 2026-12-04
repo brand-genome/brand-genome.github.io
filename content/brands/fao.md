@@ -368,6 +368,91 @@ visual_term_image_urls: {}
 - Primary Typeface: Roboto Light - Primarily bodycopy font - Can be used as sub-head font; often used in ALL-CAPS case - Can be used in most all situations
 - Secondary Typeface: Calibri regular & Calibri Light (used sparingly) - Not to be used as replacement for primary typefaces. - Can be used for items such as subtitles or in "fine print". - Used only for web implementation of body copy. - Never used in headlines titles or as a primary font.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.fao.org/media/images/childlabourinagriculturelibraries/default-album/35_g-y-e-emp.jpg?sfvrsn=256c9cbc_7&amp;Status=Master" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children gather closely around a table, drawing on paper with markers, focused and engaged in a collaborative activity.
+- Keywords: natural, moderate, light on subject, high angle photo, audience perspective, centered composition, blurred, textured, dark, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, incomplete art, graphic design, close up shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.fao.org/images/transparencyportallibraries/default-album/monthly-funding-figures-cut.jpg?sfvrsn=737f4c4d_1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two elderly men inspecting dried crops under a cloudy sky, captured in a candid, natural light portrait.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, framed image, blurred, textured, cloudy sky, monotone, autumnal colors, analogous colors, candid, portrait, street, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://fao.org/images/faofooterlibraries/default-album/south-sudan.jpg?sfvrsn=3f04ca76_11" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A FAO worker in a blue shirt faces a group of people in a rural, dry landscape under bright daylight.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, bright colors, analogous colors, two tone, candid, group, street, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.fao.org/typo3temp/pics/47124f8546.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gloved hand holds petri dishes with colorful samples against a geometric red, blue, and white patterned background.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, high angle photo, pattern, blurred, background as frame, bright colors, complementary colors, aquatic colors, still-life, product, staged, graphic design, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.fao.org/images/dpplibraries/covers/cd6465en-pdf.jpg?sfvrsn=5ab7ca0f_1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document cover with FAO and UNDP logos, featuring text on empowering women in Egypt's livestock and dairy sectors.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, pattern, light, monotone, two tone, pastel colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.fao.org/images/biodiversitylibraries/cop-16-web-thum/cd2661en-pdf.jpg?sfvrsn=fba96a89_3" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands holding a bundle of fresh, golden-yellow root vegetables against a patterned background.
+- Keywords: natural, soft, light on subject, worm eye view, centered composition, vertical composition, pattern, textured, blurred, autumnal colors, analogous colors, still-life, botanical, candid, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.fao.org/typo3temp/pics/a880e53a58.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of hands holding a fish with a boat above, promoting the International Day for the Fight against IUU Fishing on 5 June.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, light, monotone, two tone, aquatic colors, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.fao.org/images/faoraflibraries/default-album/benefitsofirangelandspastoralists-1080x1080-en.jpg?sfvrsn=966f0020_1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document cover with a green background and a photo of a person plowing with oxen in a rural African landscape.
+- Keywords: natural, moderate, light on subject, rule of third, vertical composition, centered composition, solid, textured, blurred, two tone, analogous colors, monotone, landscape, candid, amateur, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://www.fao.org/images/newsroomlibraries/stories-images/fao-gef-1.tmb-th600x400.jpg?Culture=en&amp;sfvrsn=cbb96585_7" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An aerial view of people sorting oranges into baskets and crates in an outdoor setting surrounded by greenery.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, solid, dark, bright colors, analogous colors, autumnal colors, candid, street, botanical, photorealism, incomplete art, asymmetry, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.fao.org/fileadmin/user_upload/IYPH2020/mystory-images/large_IYPH_Angelo_slider.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly man in a pinstripe suit stands in a greenhouse, surrounded by green plants, with bright natural light behind him.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, transparent, textured, monotone, two tone, grayscale, portrait, botanical, staged, photorealism, vintage, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -170,6 +170,91 @@ visual_term_image_urls: {}
 - The ITV Studios logo should always be positioned at the top, below the 'A Co-Production of' message.
 - The second and third logos should have a similar visual impact with the ITV Studios logo. Their size should be determined by their shape: vertical (tall) or squared-aspect logos should have the same width as the ITV Studios logo, 4 grid units (3 grid units for very 'blocky' logos, as shown in the lower example); long, horizontal logos should span across 6 grid units.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/65b289a41cea6e729db223d6/69981be7cafb8e61e92d207e_itv-sport-desktop.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, blurred studio scene with silhouetted figures and prominent 'ITV SPORT' text in the center.
+- Keywords: dark, vignette, soft, centered composition, audience perspective, framed image, blurred, solid, grayscale, monotone, two tone, staged, abstract, live stage, typography, text heavy, graphic design, shallow depth of field, unfocused subject, bokeh effect, silhouette, negative space
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/65b289a41cea6e729db223d6/666958abf897b5cdab68b49a_Windlight-p-500.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, textured background with a camera lens in shadow and bold text 'WINDLIGHT' overlaid in the center.
+- Keywords: dark, vignette, soft, centered composition, point of view shot, framed image, solid, textured, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, low saturation, high contrast
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/65b289a41cea6e729db223d6/66508e4bd843ef6c7b833846_313A1342-edit.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of four poses in front of a glass-paned structure with greenery, overlaid with the word 'Platonique' in stylized text.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, transparent, blurred, textured, bright colors, analogous colors, pastel colors, group, portrait, staged, typography, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/65b289a41cea6e729db223d6/685000049b90fb8eb3cb72ff_netherlands-p-500.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a Dutch canal with autumn trees, boats, and buildings, overlaid with bold pink 'NETHERLANDS' text.
+- Keywords: natural, bright, moderate, bird eye view, high angle photo, centered composition, textured, dark, pattern, autumnal colors, bright colors, high saturation, landscape, architectural, street, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/pjshm78m9jt4/7IIGL0KgWbqCHstXno1PAj/e043a21d6ecf8bf929ab23ac00b97a79/ARTAN_POSTER_IMAGE.jpg?w=764&amp;q=80&amp;fm=jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer referee in a bright blue shirt signals with his arm during a match, with a blurred background and a player in yellow nearby.
+- Keywords: light on subject, natural, moderate, rule of third, centered composition, audience perspective, blurred, dark, solid, bright colors, complementary colors, aquatic colors, action, candid, sports, photorealism, incomplete art, live stage, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://careers.itv.com/uploads/jd-inline-images/_3840w/jd-inline-media.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional video production setup with a presenter, camera operators, and studio lighting in a modern office environment.
+- Keywords: studio, bright, light on subject, point of view shot, centered composition, rule of third, blurred, solid, two tone, analogous colors, bright colors, staged, portrait, live stage, photorealism, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/65b289a41cea6e729db223d6/679a1db2682e558fd5ac273a_Moontrip-desktop.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, blurred studio scene with overlaid text 'MOONTRIP' in bold, warm-toned font, suggesting a fashion or artistic concept.
+- Keywords: dark, soft, vignette, centered composition, point of view shot, audience perspective, blurred, solid, grayscale, monotone, two tone, staged, fashion, portrait, typography, text heavy, graphic design, shallow depth of field, unfocused subject, bokeh effect, low saturation, high contrast
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/65b289a41cea6e729db223d6/66695793948b4edc818d3b8c_So%20Televisi-p-500.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, blurred studio scene with overlaid text 'SO TELEVISION' in bold, beige font, suggesting a fashion or media production setting.
+- Keywords: dark, studio, soft, centered composition, point of view shot, audience perspective, blurred, textured, grayscale, monotone, two tone, staged, fashion, portrait, typography, text heavy, graphic design, shallow depth of field, unfocused subject, bokeh effect, low saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/65b289a41cea6e729db223d6/6a10254259218f8ff3f71df6_cattleya-producer-banner-p-800.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a dark suit against a gradient gray background with pink 'SPOTLIGHT SERIES' text.
+- Keywords: studio, soft, light on subject, centered composition, rule of third, vertical composition, gradient, solid, dark, monotone, two tone, pastel colors, portrait, staged, fashion, photorealism, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/65b289a41cea6e729db223d6/6650821031f677189563d217_Archie%2B-%2BLayered%2BFiles-edit-p-500.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man sits on a director's chair labeled 'Archie Leach' beside an empty chair labeled 'Cary Grant' against a light blue gradient background with bold text above.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, rule of third, gradient, solid, light, pastel colors, two tone, analogous colors, staged, portrait, historical, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

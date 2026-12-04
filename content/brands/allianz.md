@@ -293,6 +293,91 @@ visual_term_image_urls: {}
 - All of our diagrams and tables are two-dimensional. Our simplest graphics feature defined shades of the primary colors blue and gray. There are three different options: Blue graphics, gray graphics and gray graphics with blue accents. The different shades of color should run from dark to light in each diagram. Our corporate color blue can be used to emphasize special information or important figures.
 - Secondary colors can be used in diagrams and tables to identify specific information or call attention to key figures. Only one secondary color may be used in each medium. The different shades of color should run from dark to light in each diagram. The defined tones of an accent color are used to highlight important information.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.allianz.it/le-soluzioni-per-te/impresa/_jcr_content/root/parsys_1856343309/wrapper_copy/wrapper/teaser_copy_copy_cop/image.img.100.3360.png/1745823836005/ill-impresa-rc.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a person leaping past a bookshelf and potted plant, rendered in blue tones with clean lines and minimal detail.
+- Keywords: bright, light on subject, soft, centered composition, altered perspective, vertical composition, solid, transparent, light, monotone, two tone, aquatic colors, illustration, abstract, still-life, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, cut-out, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.allianzlife.com/-/media/Feature/Hero/Allianz-Life/hero-azl-lia-328.jpg?w=1409&amp;hash=64C2CB53BAF104407EF37541EA2C70BC" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in glasses sits at a laptop, hand on forehead, in a bright office with blurred background, appearing stressed or focused.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, light, monotone, pastel colors, analogous colors, portrait, staged, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://www.allianz.com/en/investor_relations/results-reports/results/_jcr_content/root/parsys/wrapper_1713387381_c_123819436/wrapper/grid_2_columnlayout_/grid-1-par/image_copy_copy.img.82.3360.jpeg/1549531334101/smartphone-ir-app-495.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a smartphone displaying a video of a speaker, with a blurred background and soft lighting.
+- Keywords: soft, natural, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, light, monotone, two tone, grayscale, candid, product, live stage, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.allianz-partners.com/en_global/products/home-and-living/_jcr_content/root/parsys/wrapper_copy/wrapper/carousel_copy_copy_c/column-layout/carousel_tile_copy_c_1055523198/image.img.82.640.jpeg/1727366324798/allianz-partners-home-and-living-claims.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand writing on a document with a pen, set against a blurred office background with natural light.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, transparent, monotone, bright colors, analogous colors, still-life, staged, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.allianz.cz/cs_CZ/pro-firmy/allianz-commercial/_jcr_content/root/stage/stageimage.img.82.3360.png/1724667814389/az-commercial-banner-desktop.1x.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate at a computer in a modern office setting, engaged in focused discussion.
+- Keywords: soft, light on subject, natural, rule of third, audience perspective, framed image, blurred, transparent, textured, analogous colors, pastel colors, two tone, candid, portrait, staged, photorealism, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, motion blur, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.allianz-partners.com/en_AU/sustainability/_jcr_content/root/parsys/wrapper_1800535215/wrapper/multi_column_grid/grid-1-par/image.img.82.3360.jpeg/1762377290544/adobestock-479879656-resized.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a pristine beach with turquoise water meeting red rock cliffs under bright natural light.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, bright colors, complementary colors, aquatic colors, landscape, abstract, photorealism, wave pattern, asymmetry, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.allianz.it/i-nostri-servizi/cosa-fare/cosa-fare-mobilita/_jcr_content/root/parsys_1856343309/wrapper/wrapper/tabs/tabpar_2831_0/grid_2_columnlayout/grid-0-par/image.img.100.640.jpeg/1744880240589/segnalazione.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands holding a smartphone displaying an emergency call screen, with a blurred outdoor background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, light, monotone, two tone, dark, candid, product, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.allianz-partners.com/en_IN/_jcr_content/root/parsys/wrapper_copy/wrapper/multi_column_grid/grid-0-par/image.img.82.320.png/1705406415415/microsoftteams-image-(17).png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouetted hands reaching toward a glowing network of lights above a cityscape at sunset.
+- Keywords: natural, bright, light glare, centered composition, point of view shot, high angle photo, blurred, gradient, transparent, sunset colors, analogous colors, bright colors, abstract, landscape, sky, illustration, graphic design, incomplete art, shallow depth of field, bokeh effect, partly focused subject, silhouette, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.allianz.com/en/about-us/strategy-values/strategy/_jcr_content/root/parsys/wrapper_690561765_co/wrapper/multi_column_grid/grid-0-par/image.img.82.3360.png/1748197091119/oliver-baete-quote.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a suit and glasses smiles at the camera against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, high contrast, portrait, staged, professional, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, negative space
+
+#### Image 10
+
+<img src="https://www.allianz.it/i-nostri-servizi/cosa-fare/_jcr_content/root/parsys_1856343309/wrapper_626030871_co/wrapper/teaser/image.img.100.640.jpeg/1744874667948/t-808x396-liquidazione-2.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands holding papers and pen, working on a laptop, with blurred background and soft natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, solid, light, monotone, analogous colors, pastel colors, candid, still-life, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, low contrast
+
+
 ## Additional Properties
 
 | Property | Value |

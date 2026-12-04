@@ -219,6 +219,91 @@ visual_term_image_urls: {}
 - Новый корпоративный стиль Московского Политеха символизирует движение, энергию и постоянное обновление. Круговое движение – универсально, оно встречается в природе в форме цветка, формы глаза и многом другом. А мир человеческих изобретений невозможно представить без колеса.
 - Московский Политех – динамичный, быстроразвивающийся и адаптирующийся к современным технологиям университет. Эти качества позволяет выделить фирменная графика.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://mospolytech.ru/upload/iblock/632/donor4.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman donating blood in a clinic, wearing a hairnet, with others in the background, captured in a candid, natural light setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, vertical composition, blurred, textured, light, analogous colors, aquatic colors, two tone, candid, portrait, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://mospolytech.ru/upload/iblock/933/Meeting%20at%20Ministry%20of%20Education%20and%20Training%20%28Vietnam%29.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals poses for a photo in a formal meeting room at the Ministry of Education and Training.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, wood, textured, solid, monotone, pastel colors, bright colors, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, neutral density filter
+
+#### Image 3
+
+<img src="https://mospolytech.ru/upload/iblock/d7e/Library-2_3.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softly lit library shelf filled with books, featuring a large white circular overlay and blurred background.
+- Keywords: soft, natural, moderate, centered composition, vertical composition, altered perspective, blurred, textured, transparent, pastel colors, bright colors, analogous colors, interior, still-life, architectural, typography, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, low contrast
+
+#### Image 4
+
+<img src="https://mospolytech.ru/upload/medialibrary/25c/wkhvlnvzg9x0d49kj0nc5qvwggx601v6/preapplication-2026.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional image for Moscow Polytech with students, discount offers, and city skyline in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, gradient, blurred, solid, two tone, complementary colors, bright colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, cut-out
+
+#### Image 5
+
+<img src="https://mospolytech.ru/upload/iblock/4b7/volonteer5.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in matching red shirts posing together outdoors in front of a brown industrial building.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, low angle photo, textured, solid, dark, bright colors, monotone, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 6
+
+<img src="https://mospolytech.ru/upload/iblock/a45/liupmy7a1qdw92on0ro5swq6ws0dtpih/Banner_novogo_PISH3.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a racing car with red, blue, and black livery on a track, featuring sponsor text and a driver in a helmet.
+- Keywords: dark, natural, soft, bird eye view, high angle photo, centered composition, textured, solid, complementary colors, bright colors, analogous colors, action, staged, product, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, isolated focal point, high contrast, asymmetry, vanishing point
+
+#### Image 7
+
+<img src="https://mospolytech.ru/upload/medialibrary/c59/vokal-ansambl-2.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Young women in floral dresses singing on stage with microphones under colorful stage lighting.
+- Keywords: colored, light on subject, soft, rule of third, audience perspective, vertical composition, blurred, dark, solid, pastel colors, bright colors, complementary colors, live stage, group, portrait, photorealism, staged, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://mospolytech.ru/upload/iblock/389/37a47587aa689f18ee3e1227d2420bfa[1].jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic robotic arm with a metallic finish is showcased against a vibrant purple background, emphasizing its sleek design and mechanical precision.
+- Keywords: studio, soft, light on subject, corner shot, altered perspective, high angle photo, solid, bright, colored, two tone, bright colors, complementary colors, product, staged, abstract, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://mospolytech.ru/upload/resize_cache/iblock/66e/fupiir4mbrz96khhfhx748z4a2ga11g4/550_660_0/Tokat%20Gazi.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern building complex surrounded by greenery, hills, and a sports field under bright daylight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, analogous colors, two tone, architectural, landscape, interior, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 10
+
+<img src="https://mospolytech.ru/upload/medialibrary/294/history20.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An older man explains a mechanical engine to a group of young men in a workshop setting.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, transparent, textured, blurred, bright colors, analogous colors, two tone, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

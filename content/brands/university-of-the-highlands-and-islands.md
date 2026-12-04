@@ -70,6 +70,67 @@ visual_term_image_urls: {}
 - [https://www.uhi.ac.uk/en](https://www.uhi.ac.uk/en)
 - [http://www.uhi.ac.uk](http://www.uhi.ac.uk)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.uhi.ac.uk/en/t4-media/one-web/university/courses/quote-images/fraser-stephen-adventure-tourism-management.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing sunglasses and a cap takes a selfie on a snowy mountain with peaks in the background under a bright sky.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, vertical composition, textured, blurred, bright colors, complementary colors, analogous colors, selfie, landscape, amateur, photorealism, incomplete art, vintage, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.uhi.ac.uk/en/t4-media/one-web/moray/home/archive/Plus-Signs-Graphic.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black plus-shaped figures arranged in a pattern on a white background, creating an abstract geometric composition.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, grayscale, two tone, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Scots_lang-en.svg/250px-Scots_lang-en.svg.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pastel-colored map of ancient Scotland showing regions and ethnic groups with labeled text.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, pastel colors, aquatic colors, analogous colors, historical, abstract, graphic design, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.orkney.uhi.ac.uk/t4-media/one-web/university/admin-assets/partners/orkney/4655_UHI_Orkney_English_RGB_Primary.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white background with no visible subjects or text, appearing blank and uniform.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, vertical composition, solid, transparent, grayscale, monotone, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.uhi.ac.uk/en/t4-media/one-web/university/about-uhi/UHI-Gaelic-Campus_map_RGB_24-2413x2990.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of Scotland showing UHI campuses and health centers with labels in Gaelic, marked with black crosses and dotted lines.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, two tone, aquatic colors, illustration, graphic design, abstract, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.uhi.ac.uk/en/t4-media/one-web/university/courses/quote-images/uv300-quote-01.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit sits on a stone ledge by the sea, with a blurred coastal landscape in the background.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, vertical composition, blurred, textured, light, monotone, aquatic colors, analogous colors, portrait, landscape, staged, photorealism, text heavy, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.uhi.ac.uk/en/t4-media/one-web/university/courses/quote-images/Matthew-Dunthrone-hnc-accounting.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a black jacket smiles at the camera in a well-lit office with a window view and computer equipment in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, monotone, two tone, analogous colors, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, asymmetry, low contrast
+
+
 ## Additional Properties
 
 | Property | Value |

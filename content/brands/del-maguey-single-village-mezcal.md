@@ -365,3 +365,88 @@ visual_term_image_urls: {}
 ##### Awards
 
 - A complete multi-page document with more award details is available for download at: htt s: delma ue .com assets
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/hero_desktop_2880x1234_/public/2023-02/1.geral_aboutus.jpg.jpg?h=2e111cc1&amp;itok=PyNEMFEb" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Pernod Ricard Brasil industrial complex with buildings, trucks, parking, and green landscaping.
+- Keywords: natural, bright, moderate, bird eye view, high angle photo, centered composition, textured, solid, two tone, analogous colors, bright colors, architectural, landscape, amateur, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/brand_tile_3_in_row_desktop_958x1048_/public/2023-02/previewlarge-mumm_ss22_mcr_adventure_product5_final_1x1_.jpg.jpg?h=995134da&amp;itok=Je3mtGSv" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle of G.H. Mumm Champagne with two filled glasses on a wooden tray, set against a blurred outdoor backdrop with warm lighting.
+- Keywords: natural, soft, light on subject, centered composition, framed image, high angle photo, blurred, textured, wood, autumnal colors, complementary colors, bright colors, product, still-life, staged, photorealism, vintage, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/people_profile_desktop_820x820_/public/people/Virginie%20Fauvel%2019%201.jpeg.jpg?h=71a56c45&amp;itok=HP7hhLjw" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a light blue blazer and white shirt, smiling softly against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, pastel colors, two tone, analogous colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/brand_tile_3_in_row_desktop_958x1048_/public/2021-06/brand-malibu-passion-fruit-lifestyle-original.jpeg.jpg?h=e458ced2&amp;itok=-gxzZBmn" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two passion fruit mojitos with mint and Malibu Passion Fruit rum on a purple towel, set against a blurred green grass background.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/brand_tile_3_in_row_desktop_958x1048_/public/2021-05/jp-wiser.jpg.jpg?h=7dab4bb3&amp;itok=_RhjCgKv" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A styled still-life of whiskey cocktails, playing cards, and chips on a wooden table, with hands holding drinks and cards.
+- Keywords: bright, natural, light on subject, bird eye view, point of view shot, centered composition, textured, wood, solid, bright colors, analogous colors, autumnal colors, still-life, product, staged, photorealism, text heavy, vintage, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/brand_tile_3_in_row_desktop_958x1048_/public/2021-06/brand-altos-anejo-lifestyle-original.jpg.jpg?h=06ac0d8c&amp;itok=CKs9pPpy" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man pours whiskey into glasses at a bar with a rustic brick wall background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, pattern, solid, pastel colors, analogous colors, bright colors, staged, portrait, still-life, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/people_profile_desktop_820x820_/public/people/Anne-Marie%20POLIQUIN0008%201.jpeg.jpg?h=bcc0b7c3&amp;itok=egWcoIN7" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with blonde hair, wearing a black cardigan over a white blouse, stands against a dark blue background with arms crossed.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, two tone, complementary colors, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/hero_desktop_2880x1234_/public/2023-08/bandeau-collaborateurs.jpg.jpg?h=44f825d0&amp;itok=clg59G_U" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid of studio portraits featuring diverse individuals posing against solid pastel backgrounds with bright, even lighting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright colors, pastel colors, analogous colors, portrait, staged, group, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, cut-out, high saturation
+
+#### Image 9
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/packshot_desktop_and_mobile_640_height_/public/2022-05/Martel%20bottle%20png.png.jpg?itok=dH9KAZsG" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Martell Cordon Bleu cognac bottle against a white background, showcasing its label and amber liquid.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, analogous colors, sunset colors, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/brand_tile_3_in_row_desktop_958x1048_/public/2021-06/brand-augier-lesingulier-lifestyle-original.jpg.jpg?h=8a7fc05e&amp;itok=JB6_tcZm" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle of Augier Cognac, a glass, and dessert bars arranged on a wooden table with dappled sunlight and greenery in the background.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, rule of third, wood, textured, blurred, autumnal colors, analogous colors, warm tones, still-life, product, staged, photorealism, vintage, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, natural lighting, asymmetry
+

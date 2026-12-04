@@ -341,6 +341,91 @@ visual_term_image_urls: {}
 - DO NOT combine the elements
 - DO NOT place over complex photos, textures or unapproved colors
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.csudh.edu/Assets/csudh-sites/future-students/images/tiles/25fa-explore-assets-go-further.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold, maroon-colored 'GO FURTHER' text on a white background with a clean, graphic design style.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, monotone, two tone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://news.csudh.edu/wp-content/uploads/2023/02/mend-edsource-campus-1140x640-1-300x168.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students walking on a sunny campus pathway lined with trees and banners, viewed from behind.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, centered composition, textured, blurred, bright colors, analogous colors, complementary colors, candid, street, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.csudh.edu/Assets/csudh-sites/about/images/landing-page/21fa-welcome-center-feature-1200x720.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of red banners with text and images outside James L. Welch Hall, surrounded by palm trees and greenery under bright daylight.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, two tone, architectural, candid, group, text heavy, graphic design, typography, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.csudh.edu/Assets/csudh-sites/-test/aimee-arreygue-images/Slide1.JPG" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic guide showing steps to access the Academic Requirements Report on a university portal with screenshots and instructions.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, pattern, bright colors, complementary colors, analogous colors, product, staged, graphic design, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.csudh.edu/Assets/csudh-sites/future-students/images/26sp-Campaign-Congrats-email-banner-1920x847.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A celebratory graphic featuring three smiling students with confetti, bold text, and a purple-gold background promoting CSUDH.
+- Keywords: bright, soft, light on subject, centered composition, framed image, audience perspective, pattern, textured, dark, bright colors, complementary colors, two tone, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 6
+
+<img src="https://www.csudh.edu/Assets/csudh-sites/president/images/strategic-planning/2022/thriving-students.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling in front of a wall covered in handwritten messages, bathed in red and purple tones.
+- Keywords: colored, light on subject, moderate, centered composition, audience perspective, vertical composition, textured, pattern, dark, monotone, two tone, sunset colors, portrait, candid, group, text heavy, typography, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.csudh.edu/Assets/csudh-sites/hr/images/career-opportunities/tiles/faculty.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern classroom with curved desks, students engaged, and a teacher presenting under bright lighting.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, textured, solid, bright colors, complementary colors, two tone, interior, architectural, candid, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast
+
+#### Image 8
+
+<img src="https://www.csudh.edu/Assets/csudh-sites/class-schedule/images/Fall%202026%20Class%20Schedule%20Cover%20page.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of CSUDH campus in Fall 2026 with students walking, surrounded by trees and buildings under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, complementary colors, two tone, architectural, landscape, candid, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 9
+
+<img src="https://www.csudh.edu/Assets/csudh-sites/hr/images/tiles/career.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mascot in a red 'Toros Cal State Dominguez Hills' shirt waves cheerfully in a modern, well-lit indoor space with glass railings and stairs.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, blurred, transparent, bright colors, analogous colors, two tone, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.csudh.edu/Assets/csudh-sites/ot/parent-family-programs/images/pfp-hero.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of three poses together outdoors at a campus event, wearing CSUDH apparel, with a lively background of people and buildings.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, portrait, group, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

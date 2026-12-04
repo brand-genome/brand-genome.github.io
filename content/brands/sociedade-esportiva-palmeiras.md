@@ -313,6 +313,75 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.palmeiras.com.br/wp-content/themes/foursys-palmeiras/assets/images/trofeu-jogador.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden trophy with two handles, shown in a centered, well-lit close-up against a plain background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, bright colors, analogous colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high saturation, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.palmeiras.com.br/wp-content/themes/foursys-palmeiras/assets/images/bg-24-9.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.palmeiras.com.br/wp-content/uploads/2019/05/bg-16-9.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.palmeiras.com.br/wp-content/themes/foursys-palmeiras/no-topo-do-mundo/posts/1-jair_rosa_pinto_selecao_50.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black-and-white portrait of a man in a vintage sports jersey with CBD emblem, captured in a candid, historical style.
+- Keywords: natural, moderate, light on subject, centered composition, point of view shot, vertical composition, blurred, textured, solid, grayscale, monotone, two tone, portrait, historical, candid, vintage, photorealism, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, low saturation, asymmetry
+
+#### Image 5
+
+<img src="https://www.palmeiras.com.br/wp-content/uploads/2019/05/CampeaoDesde1920-sem-borda.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vintage black-and-white group photo of a football team in uniform, standing in a row on a grassy field.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, solid, grayscale, monotone, two tone, group, historical, portrait, vintage, photorealism, text heavy, fully focused subject, multiple focal points, mid shot, low saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.palmeiras.com.br/wp-content/themes/foursys-palmeiras/assets/images/jogadores/bg-box-vendas_03.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A monochromatic, textured emblem with a shield and letter 'P' above the word 'PALMERAS' in bold, stylized typography.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, framed image, solid, textured, light, monotone, pastel colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, low contrast
+
+#### Image 7
+
+<img src="https://www.palmeiras.com.br/wp-content/themes/foursys-palmeiras/no-topo-do-mundo/posts/2-segundo_gol_uruguai_final_copa50.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white action shot of a soccer goal from behind the net, showing players and a ball in motion.
+- Keywords: natural, moderate, light on subject, framed image, audience perspective, centered composition, blurred, textured, background as frame, grayscale, monotone, two tone, action, historical, candid, vintage, photorealism, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://www.palmeiras.com.br/wp-content/themes/foursys-palmeiras/assets/images/bg-16-9.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

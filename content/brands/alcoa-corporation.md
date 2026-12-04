@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 - [https://www.alcoa.com/global/en/home](https://www.alcoa.com/global/en/home)
 - [http://www.alcoa.com](http://www.alcoa.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.alcoa.com/global/en/what-we-do/bauxite/images/bauxite-hero.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling Alcoa worker in safety gear holds a red ore rock at a mining site with heavy machinery in the blurred background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, analogous colors, autumnal colors, portrait, staged, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.alcoa.com/careers/en/images/evp-banner--spain.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling industrial worker in safety gear stands in a factory setting, framed by images of industrial sites and blue geometric shapes.
+- Keywords: light on subject, bright, colored, centered composition, framed image, altered perspective, blurred, background as frame, transparent, bright colors, complementary colors, analogous colors, portrait, staged, architectural, graphic design, photorealism, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, cut-out
+
+#### Image 3
+
+<img src="https://www.alcoa.com/products/sustana/images/chart-ecosource.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing EcoSource and World average with green and gray bars on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, two tone, monotone, grayscale, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.alcoa.com/careers/en/images/monitoring-progress.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two industrial workers in safety gear smiling while leaning on a railing in a factory setting.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, audience perspective, blurred, textured, pattern, bright colors, analogous colors, complementary colors, candid, portrait, group, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.alcoa.com/global/en/what-we-do/alumina/images/electric-calcination.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial steel structure with yellow railings at sunset, featuring multiple levels and machinery.
+- Keywords: natural, colored, light on subject, vertical composition, high angle photo, centered composition, gradient, dark, textured, sunset colors, two tone, analogous colors, architectural, industrial, interior, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 6
+
+<img src="https://s29.q4cdn.com/844074237/files/images/media-center/portal-images.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two workers in Alcoa protective gear pose in an industrial setting with safety helmets and masks.
+- Keywords: bright, light on subject, natural, centered composition, point of view shot, audience perspective, textured, solid, dark, two tone, bright colors, analogous colors, portrait, group, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.alcoa.com/global/en/images/contact-us-hero-banner.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling female worker in Alcoa safety gear stands confidently in front of industrial structures, arms crossed.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, framed image, textured, blurred, background as frame, bright colors, complementary colors, two tone, portrait, staged, professional, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 8
+
+<img src="https://www.alcoa.com/foundation/en/images/Alcoa-Earbus-renewed-partnership.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman pose together inside a modern vehicle interior, smiling at the camera.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, bright colors, two tone, complementary colors, portrait, group, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.alcoa.com/products/elysis/images/partnerships-carousel-slide-three.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gloved hand holds two metallic discs, with a blurred industrial background, emphasizing texture and material.
+- Keywords: soft, light on subject, moderate, point of view shot, centered composition, high angle photo, blurred, dark, textured, grayscale, monotone, two tone, still-life, product, candid, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.alcoa.com/stories/images/case-study-strategic-planning-to-avoid-biodiversity.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, natural landscape photograph of a dense forest with tall trees and green underbrush under a clear blue sky.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, rule of third, textured, wood, analogous colors, bright colors, landscape, botanical, amateur, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

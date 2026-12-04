@@ -562,6 +562,91 @@ visual_term_image_urls: {}
 - G. Do not outline the symbol on a dark background.
 - H. Do not use the symbol on complicated patterns or images, which may reduce the visibility of the symbol.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://update.hyundai.com/TR/TR/assets/images/navigation/hyundai/nav_updater/TR/TR/pic_updateStep_06.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Hyundai Navigation Updater software showing a download progress bar and instructions in Turkish.
+- Keywords: bright, moderate, light on subject, centered composition, point of view shot, audience perspective, solid, dark, transparent, monotone, two tone, grayscale, product, staged, abstract, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://update.hyundai.com/AU/EN/assets/images/navigation/hyundai/nav_updater/AU/EN/pic_updateStep_06.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Hyundai Navigation Updater software showing a download progress bar and instructions for updating vehicle navigation.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, two tone, grayscale, product, still-life, abstract, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://update.hyundai.com/RU/RU/assets/images/navigation/hyundai/nav_updater/RU/RU/pic_avn1_05.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed digital interface with Russian text warning about database update for Eastern European countries, featuring buttons and a gradient background.
+- Keywords: dark, soft, vignette, centered composition, vertical composition, audience perspective, gradient, solid, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space
+
+#### Image 4
+
+<img src="https://update.hyundai.com/s3/assets/KR/KO/6cc423b5/static/dsp_B03_05.Cr3Xmx9z.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A software update prompt on a vehicle's infotainment screen with dark background and highlighted buttons.
+- Keywords: dark, moderate, light on subject, centered composition, point of view shot, audience perspective, solid, gradient, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://update.hyundai.com/TR/TR/assets/images/navigation/hyundai/nav_updater/TR/TR/pic_downloadStep_02.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A software installation window for Navigation Updater showing installation path, disk space, and navigation buttons.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, product, still-life, abstract, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://update.hyundai.com/JP/JA/assets/images/navigation/hyundai/nav_updater/JP/JA/pic_updateStep_06.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Hyundai Navigation Updater software showing a download progress bar at 1% with Japanese text and interface elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, product, still-life, abstract, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://update.hyundai.com/JP/JA/assets/images/navigation/hyundai/nav_updater/JP/JA/pic_MacdownloadStep_04.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A macOS dialog box warning about unverified software, with Japanese text and buttons, displayed against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://update.hyundai.com/NZ/EN/assets/images/navigation/hyundai/nav_updater/NZ/EN/pic_updateStep_03.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Hyundai Navigation Updater interface showing vehicle selection, storage options, and navigation screen previews.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://update.hyundai.com/CA/EN/assets/images/navigation/hyundai/nav_updater/CA/EN/Nav_Std5W-8_03.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a digital device's settings menu with text-heavy interface, dark background, and highlighted options.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, low saturation, asymmetry
+
+#### Image 10
+
+<img src="https://update.hyundai.com/RU/RU/assets/images/navigation/hyundai/nav_updater/RU/RU/pic_downloadStep_05.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale 3D cityscape with a winding road and checkered flag, overlaid with text for a navigation updater program.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, centered composition, solid, light, blurred, grayscale, monotone, two tone, architectural, abstract, staged, illustration, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, low contrast
+
+
 ## Additional Properties
 
 | Property | Value |

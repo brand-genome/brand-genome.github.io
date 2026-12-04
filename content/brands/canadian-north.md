@@ -183,6 +183,91 @@ visual_term_image_urls: {}
 - For all official public communications and tools, wheter printed or presented on a screen, Ranelte must be used for titles, subtitles and body text. It exists in 8 weights and 3 variants (Normal, Condensed and Extended), all with matching italics.
 - For internal communications and documents, Arial should be used for compatibility reasons. It is included with most operating systems and no additional license needs to be purchased.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://store.canadiannorth.com/ssc/i/decorated_product_listing_image_quality/15984338/500/500/FFFFFF/1/0/product.jpg?1778523510" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and red Canadian North airplane model on a stand, displayed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, light, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 2
+
+<img src="https://store.canadiannorth.com/pcimages/11777366/238056211/1/1/FFFFFF/prod.jpg?b=14583113&amp;v=1768794272&amp;lm=1766070271&amp;v=1780568418385" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Back view of a dark gray hooded puffer jacket against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, grayscale, product, fashion, staged, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, symmetric, negative space
+
+#### Image 3
+
+<img src="https://store.canadiannorth.com/ssc/i/decorated_product_listing_image_quality/24853216/400/400/FFFFFF/1/0/product.jpg?1778524636" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Canadian North airplane model displayed on a stand with its packaging below, set against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, light, transparent, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://store.canadiannorth.com/pcimages/6418188/149235312/1/1/FFFFFF/prod.jpg?b=14583113&amp;v=1768794272&amp;lm=1753293172&amp;v=1780568361605" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plain white baby onesie photographed from above against a clean white background, showcasing its simple design.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, grayscale, bright colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://store.canadiannorth.com/cpimages_n/24853216/12002386/241453001/1/1/0/prod.jpg?b=14583113&amp;v=1768794272&amp;lv=1&amp;v=1780568428518" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Canadian North airplane model displayed on a stand with its packaging below, set against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, light, transparent, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 6
+
+<img src="https://store.canadiannorth.com/pcimages/11865916/239363896/1/1/FFFFFF/prod.jpg?b=14583113&amp;v=1768794272&amp;lm=1757337619&amp;v=1780568393278" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Back view of a red hooded sweatshirt with raglan sleeves, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, bright colors, analogous colors, product, fashion, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, mid shot, high saturation, symmetric, negative space
+
+#### Image 7
+
+<img src="https://store.canadiannorth.com/ssc/i/decorated_product_listing_image_quality/24428891/400/400/FFFFFF/1/0/product.jpg?1778524405" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gray hooded puffer jacket with white logos on chest and sleeve, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, front view, solid, light, transparent, monotone, grayscale, two tone, product, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://store.canadiannorth.com/pcimages/6418188/149235427/1/1/FFFFFF/prod.jpg?b=14583113&amp;v=1768794272&amp;lm=1753293172&amp;v=1780568369728" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black baby onesie shown from the back, laid flat against a white background, with no visible text or graphics.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, dark, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://store.canadiannorth.com/pcimages/11865916/239363906/1/1/FFFFFF/prod.jpg?b=14583113&amp;v=1768794272&amp;lm=1757337619&amp;v=1780568401273" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Back view of a gray heather hoodie on a plain white background, photographed in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, grayscale, two tone, product, fashion, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, mid shot, negative space, symmetric, low contrast
+
+#### Image 10
+
+<img src="https://store.canadiannorth.com/pcimages/11687856/168327278/1/1/FFFFFF/prod.jpg?b=14583113&amp;v=1768794272&amp;lm=1769700696&amp;v=1780568309933" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black beanie hat with a folded cuff, photographed against a plain white background in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, dark, product, still-life, fashion, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

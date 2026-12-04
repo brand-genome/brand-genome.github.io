@@ -80,6 +80,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://financialaid.dartmouth.edu/sites/financialaid/files/styles/3_2_xl/public/2024-03/20220331_admissions_signs_eb_020.jpg.webp?h=f7d9296c&amp;itok=aJ_19AhI" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a gold-lettered sign for Dartmouth College Undergraduate Admissions and Financial Aid on a white wall, illuminated by focused lighting.
+- Keywords: light on subject, hard, vignette, corner shot, low angle photo, vertical composition, solid, textured, dark, monotone, two tone, high contrast, architectural, interior, still-life, typography, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, artificial shadow, negative space
+
+#### Image 2
+
+<img src="https://home.dartmouth.edu/sites/home/files/styles/max_width_1440px/public/2026-06/ai_doc_hero.jpg.jpg.webp?itok=29s-HT4y" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An open sketchbook on a wooden table with hand-drawn text 'What is AI?' over orange watercolor, viewed from above.
+- Keywords: natural, moderate, light on subject, bird eye view, centered composition, high angle photo, wood, textured, dark, autumnal colors, bright colors, analogous colors, still-life, amateur, abstract, typography, illustration, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://ascl.dartmouth.edu/sites/ascl/files/styles/16_9_xl/public/asian_societies_cultures_languages/images/20170926_campus_aerials_eb_069.jpg.webp?h=45f30cf2&amp;itok=R0WM2BAh" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a college campus surrounded by autumn forests, featuring historic buildings and a central green lawn.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, textured, gradient, blurred, autumnal colors, analogous colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://home.dartmouth.edu/sites/home/files/styles/3_2_xl/public/2026-06/20231110-Veterans-Day-Breakfast-ks-103.jpg.webp?h=c6980913&amp;itok=U4n7_vAa" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks at a podium in front of flags, viewed from the audience's perspective in a well-lit indoor setting.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, point of view shot, solid, blurred, light, bright colors, analogous colors, complementary colors, candid, live stage, group, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://home.dartmouth.edu/sites/home/files/styles/max_width_1440px/public/2023-09/Participation%20bias.jpg.webp?itok=rVPbX31Q" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professional headshots of individuals, each with a neutral expression, arranged side by side in a triptych format.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, framed image, blurred, solid, dark, monotone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://home.dartmouth.edu/sites/home/files/styles/16_9_xl/public/2025-06/Commencement-Highlights-Thumbnail.jpg.webp?h=d1cb525d&amp;itok=2EbWV4z0" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate in cap and gown holds an American flag, leading a procession of graduates on a campus pathway.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://home.dartmouth.edu/sites/home/files/styles/max_width_1440px/public/news/images/goldwater-panel.jpg.webp?itok=ypCrQ2yZ" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two side-by-side portraits of a smiling young woman outdoors and a young man with arms crossed in front of a building.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, portrait, staged, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://home.dartmouth.edu/sites/home/files/styles/max_width_2880px/public/news/images/guarini_810.jpg.webp?itok=MbCvZ6Bq" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a smiling man in a suit, with an American flag in the background against a solid orange backdrop.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, textured, dark, analogous colors, two tone, autumnal colors, portrait, staged, historical, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://home.dartmouth.edu/sites/home/files/styles/cta_1x_410x260/public/2023-04/20210607-commencement-rg-257.jpg.webp?h=c6980913&amp;itok=SCB3pGda" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a rolled diploma tied with a green ribbon, viewed from behind with a blurred outdoor background.
+- Keywords: natural, soft, light on subject, point of view shot, vertical composition, rule of third, blurred, dark, gradient, analogous colors, two tone, monotone, portrait, candid, still-life, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, bokeh effect, negative space, asymmetry, low saturation
+
+#### Image 10
+
+<img src="https://home.dartmouth.edu/sites/home/files/styles/cta_1x_410x260/public/2024-07/20240624-Around-Campus-RG-076.jpg.webp?h=c6980913&amp;itok=f7LACBVu" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person riding a red bicycle in a park, wearing a backpack, with blurred green background and motion effect.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, horizontal composition, blurred, textured, green, bright colors, natural colors, analogous colors, candid, action, street, photorealism, incomplete art, motion capture, shallow depth of field, motion blur, partly focused subject, natural lighting, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

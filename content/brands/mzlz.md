@@ -319,3 +319,88 @@ visual_term_image_urls: {}
 
 - Krovni logotip je uvijek smjesten u zaglavlje. Bez obzira na dimenzije bannera odnosi se baziraju na 1/4, 1/8 i 1/16 visine ili sirine. Na taj nacin se sistematicno prenosi vizualni identitet tvrtke.
 - Umbrella logo is always placed in the header. Regardless of the dimensions of the banner it refers based on 1/4, 1/8 and 1/16 of the height or width. In this way it is systematically transmited visual identity of the company.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.zagreb-airport.hr/img/passenger-block-pic.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of travelers walking through a modern airport terminal with a geometric glass roof and bright sky in the background.
+- Keywords: natural, dark, light on subject, centered composition, audience perspective, rule of third, pattern, transparent, bright, monotone, grayscale, two tone, candid, architectural, street, photorealism, silhouette, incomplete art, motion blur, multiple focal points, partly focused subject, motion capture, high contrast
+
+#### Image 2
+
+<img src="https://www.zagreb-airport.hr/UserDocsImages//kategorije/outdoors-hr.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed airport layout map showing parking, terminals, rental cars, taxis, and electric vehicle charging stations with clear labels and symbols.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, light, transparent, bright colors, analogous colors, two tone, architectural, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.zagreb-airport.hr/img/business-block-pic.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spacious, modern architectural interior with a white geometric lattice ceiling and clean, minimalist design.
+- Keywords: bright, natural, soft, centered composition, altered perspective, point of view shot, pattern, textured, transparent, monotone, grayscale, two tone, architectural, interior, abstract, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://www.zagreb-airport.hr/UserDocsImages//galerije/6G7A2937.JPG?preset=slika" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spacious modern interior with large digital displays showing scenic landscapes and architectural images, with people walking below.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, light, bright colors, analogous colors, complementary colors, architectural, interior, landscape, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.zagreb-airport.hr/UserDocsImages//slike/6G7A7288.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of taxis lined up on a city street with blurred background storefronts and yellow taxi signs visible.
+- Keywords: natural, moderate, soft, point of view shot, audience perspective, centered composition, blurred, textured, dark, monotone, analogous colors, street, candid, amateur, photorealism, text heavy, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, vanishing point
+
+#### Image 6
+
+<img src="https://www.zagreb-airport.hr/UserDocsImages//podstranice/960x580_0000_3Naslovnica.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women, one in a black dress and one in a uniform, exit a black van with luggage at an airport setting.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, pattern, bright colors, complementary colors, analogous colors, staged, fashion, portrait, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.zagreb-airport.hr/UserDocsImages//kategorije/outdoors.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed airport terminal map showing parking, taxi, car rental, and public transport zones with clear labels and symbols.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, light, bright colors, pastel colors, analogous colors, architectural, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.zagreb-airport.hr/UserDocsImages//kategorije/arrivals-baggage.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spacious, modern airport baggage claim area with curved conveyor belts and bright, even lighting.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, corner shot, solid, textured, monotone, grayscale, two tone, architectural, interior, still-life, photorealism, asymmetry, vanishing point, wide angle shot, fully focused subject, multiple focal points, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.zagreb-airport.hr/UserDocsImages//kategorije/vip-services.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, symmetrical interior of a modern airport terminal with a geometric dome ceiling and directional signage.
+- Keywords: bright, natural, soft, centered composition, high angle photo, symmetric, pattern, textured, monotone, grayscale, two tone, architectural, interior, abstract, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://www.zagreb-airport.hr/UserDocsImages//kategorije/Medicinska_pomoc.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of two black first aid signs with yellow and green symbols and bilingual text mounted on a gray wall.
+- Keywords: moderate, natural, light on subject, corner shot, centered composition, vertical composition, solid, dark, textured, two tone, complementary colors, high contrast, architectural, interior, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, asymmetry, negative space
+

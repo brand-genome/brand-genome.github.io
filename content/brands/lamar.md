@@ -248,3 +248,88 @@ visual_term_image_urls: {}
 ##### City Badges
 
 - City badges represent the many communities that Lamar is privileged to operate in. "It's good to see you, no matter where you are" --from Salem, Oregon to Providence, Rhode Island --and everywhere in between. Customized city badges will be available from the Marketing Department.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://lamar.com/content/dam/lamar/website/meet-the-design-team/headshots/LeanneGayle-headshot.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up selfie of a smiling woman with long brown hair and green eyes, wearing a brown top, against a light wooden background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, solid, light, textured, analogous colors, bright colors, monotone, selfie, portrait, candid, photorealism, amateur, incomplete art, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://lamar.com/content/dam/lamar/website/offices/northeast-indiana---454/NortheastIndiana_landscape.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a lush green park with lakes, fountains, and residential areas, with a city skyline in the background.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, bright colors, aquatic colors, analogous colors, landscape, architectural, botanical, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://lamar.com/content/dam/lamar/website/offices/denver---225/denver_landscape.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic city skyline at dusk with illuminated buildings, a curved bridge, and light trails from traffic on highways.
+- Keywords: natural, colored, moderate, panorama view, centered composition, high angle photo, gradient, textured, blurred, sunset colors, analogous colors, pastel colors, architectural, landscape, street, photorealism, text heavy, illustration, wide angle shot, multiple focal points, motion blur, long exposure, motion capture, high contrast
+
+#### Image 4
+
+<img src="https://lamar.com/content/dam/lamar/website/offices/palm-beach---609/PalmBeach_landscape.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant panoramic view of a city skyline with modern buildings, a bridge, and a river under a cloudy blue sky.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, rule of third, textured, gradient, bright colors, complementary colors, analogous colors, architectural, landscape, sky, photorealism, wave pattern, symmetric, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast
+
+#### Image 5
+
+<img src="https://lamar.com/content/dam/lamar/website/offices/atlanta---224/Atlanta_landscape.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic city skyline at sunset with golden light reflecting off skyscrapers and a vibrant sky.
+- Keywords: natural, bright, light on subject, panorama view, bird eye view, high angle photo, gradient, textured, sunset colors, bright colors, analogous colors, architectural, landscape, sky, photorealism, graphic design, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://lamar.com/content/dam/lamar/website/offices/connecticut-western-massachusetts---272/Connecticut-Western%20Massachusetts_landscape.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant city skyline at sunset with illuminated buildings, trees in the foreground, and light trails from traffic on a bridge.
+- Keywords: natural, colored, light on subject, panorama view, centered composition, high angle photo, gradient, textured, bright, sunset colors, bright colors, analogous colors, architectural, landscape, sky, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, long exposure, high saturation, high contrast
+
+#### Image 7
+
+<img src="https://lamar.com/content/dam/lamar/website/offices/pensacola-fort-walton-destin---070/Pensacola,%20Florida_Landscape_Updated.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a vibrant waterfront city with modern buildings, red-roofed homes, and blue water under bright sunlight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, solid, bright colors, aquatic colors, complementary colors, architectural, landscape, urban, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://lamar.com/content/dam/lamar/website/offices/quad-cities---246a/Quad%20Cities_Landscape_Updated.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic city skyline at dusk with illuminated buildings, a river in the foreground, and warm ambient lighting reflecting on the water.
+- Keywords: colored, natural, light on subject, panorama view, centered composition, rule of third, gradient, blurred, dark, sunset colors, analogous colors, bright colors, architectural, landscape, sky, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://lamar.com/content/dam/lamar/website/offices/boise---236/Boise_landscape%20(1).jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial panoramic view of a city skyline with a prominent capitol building, surrounded by greenery and modern architecture under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, bird eye view, panorama view, high angle photo, textured, gradient, blurred, bright colors, analogous colors, sunset colors, architectural, landscape, historical, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 10
+
+<img src="https://lamar.com/content/dam/lamar/website/offices/evansville---248/Evansville_Landscape_Updated.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic cityscape at sunset with buildings along a waterfront, featuring warm lighting and a calm blue river in the foreground.
+- Keywords: natural, soft, light on subject, panorama view, centered composition, horizontal composition, gradient, textured, blurred, sunset colors, analogous colors, pastel colors, architectural, landscape, cityscape, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+

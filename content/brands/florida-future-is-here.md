@@ -195,3 +195,88 @@ visual_term_image_urls: {}
 ##### Brand Partnerships
 
 - BEST TO HAVE A CHECKLIST. THEN YOU KNOW THAT YOU HAVE DONE EVERYTHING RIGHT. The Checklist... 05 Design Be sure to provide these guidelines to third parties or collaborating partners.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.flchamber.com/wp-content/uploads/2026/06/699560085_1015655630792034_8620963948473273629_n-300x225.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People cleaning a rocky shoreline under a clear blue sky, with a boat and industrial buildings in the distance.
+- Keywords: bright, natural, light on subject, rule of third, high angle photo, corner shot, textured, gradient, solid, bright colors, aquatic colors, analogous colors, candid, landscape, amateur, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.flchamber.com/wp-content/uploads/2018/04/Quote__Ananth_Prasad_1024_405-1-300x119.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks into a microphone with a flag in the background and a quote overlay on the right.
+- Keywords: light on subject, soft, studio, centered composition, audience perspective, vertical composition, dark, solid, blurred, two tone, complementary colors, monotone, portrait, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.flchamber.com/wp-content/uploads/2021/08/2030_TargetsandStrategies_600-Cover-Image-300x232.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Florida 2030 featuring key targets, strategies, and images of technology, education, and space launch.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, gradient, pattern, dark, two tone, complementary colors, aquatic colors, landscape, group, candid, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.flchamber.com/wp-content/uploads/2025/04/Screenshot-2025-04-07-155300-300x296.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a smiling man in a suit and red tie against a dark blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, gradient, monotone, two tone, complementary colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.flchamber.com/wp-content/uploads/2022/04/advocacy-team3-01-300x162.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals seated on stage during a panel discussion, with a large screen and 'Our Team' text overlay.
+- Keywords: studio, light on subject, moderate, audience perspective, centered composition, rule of third, blurred, dark, solid, monotone, two tone, live stage, group, staged, typography, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.flchamber.com/wp-content/uploads/2025/12/2026-EPSS-Main-Graphic-scaled.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant illustration of a fish leaping from turquoise waters at sunset, promoting the 40th Annual Environmental Permitting Summer School in Florida.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, horizontal composition, gradient, textured, aquatic colors, sunset colors, analogous colors, landscape, underwater, staged, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.flchamber.com/wp-content/uploads/2024/12/Capitol-bldg-300x155.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of the U.S. Capitol Building under a clear blue sky, with manicured lawns and symmetrical composition.
+- Keywords: bright, natural, light on subject, centered composition, panorama view, high angle photo, solid, textured, bright colors, analogous colors, two tone, architectural, landscape, historical, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.flchamber.com/wp-content/uploads/2020/02/Career-Pathways_Healthcare-300x227.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic on finance and professional services career paths in Florida, highlighting job growth and education requirements.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.flchamber.com/wp-content/uploads/2025/09/Heather-Cogar-Headshot.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with blonde hair, wearing a black blazer against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, two tone, bright colors, portrait, staged, beauty, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.flchamber.com/wp-content/uploads/2025/01/Kristina-Donohue-Headshot-e1737594624870.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with long brown hair, wearing a dark top, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, analogous colors, bright colors, two tone, portrait, staged, beauty, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+

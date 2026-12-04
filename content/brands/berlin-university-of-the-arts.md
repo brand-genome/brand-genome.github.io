@@ -193,6 +193,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.udk-berlin.de/public/_processed_/0/e/csm_fk4-wunderland_db_2014__125__5e6d82831e.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of performers in a dimly lit, grid-like structure, illuminated by warm yellow light, creating dramatic silhouettes and a theatrical atmosphere.
+- Keywords: dark, colored, light on subject, framed image, centered composition, audience perspective, pattern, textured, monotone, sunset colors, analogous colors, live stage, staged, group, photorealism, graphic design, vintage, multiple focal points, partly focused subject, shallow depth of field, silhouette, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.udk-berlin.de/fileadmin/_processed_/3/3/csm_KKB2019_Top60__c_sh-2099_3de89bee9a.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people on stage leaning forward in a line, laughing or shouting, under colored stage lighting with a dark background.
+- Keywords: colored, light on subject, dark, audience perspective, rule of third, horizontal composition, solid, blurred, bright colors, pastel colors, live stage, group, candid, photorealism, fully focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.udk-berlin.de/public/_processed_/4/e/csm_tsp_job_brassworkshop_jb_2010-_5__bearbeitet_12246fda6d.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An empty auditorium with a band performing on stage, viewed from the audience seating area under dim, focused lighting.
+- Keywords: dark, light on subject, hard, audience perspective, centered composition, high angle photo, textured, solid, monotone, two tone, live stage, interior, group, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.udk-berlin.de/public/_processed_/8/5/csm_wb_ziw_fest_2012_mh__7__c4bf172ada.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person interacts with a tablet on a stand in a softly lit, blurred indoor setting, focusing on the hand and device.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, wood, analogous colors, bright colors, two tone, candid, product, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.udk-berlin.de/fileadmin/_processed_/e/4/csm_Kachel_01_55e4000548.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, gradient-toned abstract image with soft lighting and centered composition, featuring no discernible subject or text.
+- Keywords: soft, vignette, dark, centered composition, panorama view, vertical composition, gradient, solid, monotone, grayscale, abstract, still-life, interior, graphic design, incomplete art, fully focused subject, wide angle shot, isolated focal point, low contrast, low saturation
+
+#### Image 6
+
+<img src="https://www.udk-berlin.de/public/_processed_/3/5/csm_fk3_arbeitssituation_mh_2005__22__1084494e25.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a violin's scroll and tuning pegs held by a person, with warm, soft lighting and a blurred background.
+- Keywords: soft, natural, light on subject, point of view shot, low angle photo, close up shot, blurred, solid, light, autumnal colors, monotone, analogous colors, candid, portrait, still-life, vintage, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, low saturation, asymmetry, bokeh effect
+
+#### Image 7
+
+<img src="https://www.udk-berlin.de/fileadmin/_processed_/4/a/csm_240720_RG24_Hardenbergstrasse-Party_Nikolaus_Brade_Web__124__1a9d9f7fff.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A disco ball hangs from tree branches at night, illuminated with purple light, surrounded by green foliage.
+- Keywords: colored, light on subject, dark, low angle photo, centered composition, framed image, textured, blurred, monotone, still-life, botanical, abstract, photorealism, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.udk-berlin.de/fileadmin/_processed_/f/3/csm_PhotoWerK_Harnoncourt_HiRes_001_END_mittig_7cc993db01.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A conductor sits on a director's chair on stage, gesturing, with text overlay 'Musik ist eine Sprache' and 'crescendo'.
+- Keywords: moderate, light on subject, soft, rule of third, audience perspective, point of view shot, textured, dark, solid, monotone, two tone, grayscale, live stage, staged, portrait, typography, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.udk-berlin.de/fileadmin/_processed_/6/9/csm__QT23568_6f4967d7fc.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a modern concert hall with circular ceiling lights, wooden floors, and rows of empty chairs.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, textured, wood, monotone, analogous colors, bright colors, architectural, interior, staged, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast
+
+#### Image 10
+
+<img src="https://www.udk-berlin.de/fileadmin/_processed_/9/d/csm_BG1_f3c54c205e.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized graphic of red number 8s arranged in a repeating pattern on a light gray background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, light, transparent, two tone, bright colors, monotone, abstract, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

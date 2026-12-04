@@ -311,6 +311,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/65e9a4ab790159ac09c234ac/6719ee519b4d2c8142d93b70_stadium-hero-visualization-p-500.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An isometric map of a soccer stadium with seating, amenities, and pathways labeled, updated from CMS.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, transparent, solid, light, bright colors, analogous colors, two tone, architectural, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/65e9a4ab790159ac09c234ac/666ffba81476c7eb9e0912be_CleanShot%202024-06-17%20at%2011.02.14-p-800.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, top-down illustrated floor plan of an office space with labeled rooms, elevators, restrooms, and meeting areas.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, centered composition, solid, transparent, light, bright colors, pastel colors, analogous colors, architectural, interior, abstract, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://blog.mapspeople.com/hs-fs/hubfs/Design%20uden%20navn%20(97).png?width=1600&amp;name=Design%20uden%20navn%20(97).png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, blue-themed exhibition space with people interacting with digital displays and a central cityscape model.
+- Keywords: bright, colored, light on subject, panorama view, centered composition, audience perspective, solid, transparent, monotone, aquatic colors, bright colors, candid, interior, architectural, graphic design, text heavy, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://f.hubspotusercontent20.net/hubfs/4209721/Design%20uden%20navn%20%2833%29.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: First-person view from a car driving on a mountain road with snow-capped peaks and autumn foliage.
+- Keywords: natural, soft, moderate, point of view shot, centered composition, audience perspective, blurred, textured, dark, monotone, autumnal colors, analogous colors, landscape, candid, action, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, vanishing point, low saturation, asymmetry
+
+#### Image 5
+
+<img src="https://blog.mapspeople.com/hs-fs/hubfs/Frame_515_2.max-1000x1000.png?width=524&amp;name=Frame_515_2.max-1000x1000.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smartphones displaying a business profile and transit information with highlighted text and interactive elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, bright colors, two tone, product, staged, abstract, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://4209721.fs1.hubspotusercontent-na1.net/hubfs/4209721/why%20workplace%20solutions%20need%20an%20indoor%20map.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a person in a white shirt using a smartphone, focusing on hand and device interaction.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, rule of third, solid, blurred, light, monotone, two tone, bright colors, staged, product, candid, photorealism, incomplete art, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/65e9a4ab790159ac09c234ac/67efbdbac0143efed8f37cd7_Screenshot%202025-04-04%20at%2013.06.14-p-500.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand interacts with a digital display showing meeting booking options, with colorful interface elements and ambient lighting.
+- Keywords: colored, light on subject, moderate, point of view shot, centered composition, vertical composition, solid, blurred, dark, bright colors, complementary colors, galaxy colors, product, candid, interior, graphic design, text heavy, typography, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://cdn2.hubspot.net/hubfs/4209721/Local%20guides%20blog.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bustling coffee shop interior with patrons and baristas, warm lighting, and visible text on a chalkboard menu.
+- Keywords: moderate, soft, light on subject, audience perspective, panorama view, rule of third, textured, blurred, dark, autumnal colors, analogous colors, two tone, candid, interior, street, photorealism, text heavy, vintage, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, low saturation
+
+#### Image 9
+
+<img src="https://f.hubspotusercontent20.net/hubfs/4209721/bl_hd_delivery_112020-2.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person hands over a cardboard box to another, with a focus on the box and hands, blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, dark, two tone, analogous colors, pastel colors, candid, still-life, product, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, low contrast
+
+#### Image 10
+
+<img src="https://blog.mapspeople.com/hs-fs/hubfs/EmplementationGuide.png?width=945&amp;height=267&amp;name=EmplementationGuide.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration showing four options for map integration with varying levels of effort and customization.
+- Keywords: bright, soft, colored, centered composition, vertical composition, audience perspective, gradient, solid, pastel colors, bright colors, complementary colors, graphic design, abstract, product, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

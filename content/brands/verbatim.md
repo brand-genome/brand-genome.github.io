@@ -81,6 +81,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.verbatim-europe.com/files/products/dvdplusr-dl-8x-matt-silver/43541-global-3d.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a Verbatim 8x DVD+R DL 5-pack box with purple and blue design, highlighting storage and speed specifications.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, vertical composition, solid, gradient, two tone, analogous colors, bright colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.verbatim-europe.com/files/products/3in1-apple-watch-and-dual-iphone-charging-stand/49557-front-left-angled-with-devices-3.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A multi-device wireless charging station with a smartwatch, smartphone, and earbuds charging, displayed against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, corner shot, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.verbatim-europe.com/files/products/bdr-xl-100gb-4x-wide-inkjet-printable/bd-r-xl-100gb-4x-unprinted.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white circular disc with a central hole, resembling a CD or DVD, on a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, still-life, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, symmetric, negative space, low contrast
+
+#### Image 4
+
+<img src="https://www.verbatim-europe.com/files/products/nano-usb-drive-with-micro-usb-otg-adapter/49822-global-no-packaging-flat-side.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black USB connector with a metallic tip, photographed against a clean white background in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.verbatim-europe.com/files/products/verbatim-abs-filament/55029-175mm-blue-angled.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spool of blue filament on a white reel, photographed against a clean white background with studio lighting.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, two tone, bright colors, analogous colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.verbatim-europe.com/files/products/v200-metal-usb-flash-drive/30212-pack-flat.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Verbatim V200 Metal 128GB USB 3.2 Gen1 drive in its retail packaging, featuring a black metal design and clear product details.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, transparent, monotone, two tone, bright colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://www.verbatim-europe.com/files/products/charge-n-go-magnetic-wireless-power-bank-with-two-cables-and-display-10000mah/32273-1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Verbatim wireless charging power bank with USB-C cables, shown against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://www.verbatim-europe.com/files/products/sync-charge-usb-c-to-usb-c-100w-cable/31846-packaging-3d.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a Verbatim USB-C to USB-C sync and charge cable in its packaging, highlighting features like 100W power and 480Mbps speed.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.verbatim-europe.com/files/products/cdrw-12x/verbatim-lifestyle-pictures-share-your-moments-with-verbatim-43148-ab.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits on a blanket outdoors, holding a CD labeled 'Malaga 2022' and a marker, with a laptop and sandals nearby.
+- Keywords: natural, soft, light on subject, point of view shot, high angle photo, corner shot, textured, pattern, blurred, analogous colors, candid, portrait, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, low saturation
+
+#### Image 10
+
+<img src="https://www.verbatim-europe.com/files/common-parts/support/support-2.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a blue polo shirt wearing a headset smiles while working at a computer in a modern office setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, dark, solid, bright colors, aquatic colors, analogous colors, portrait, candid, staged, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

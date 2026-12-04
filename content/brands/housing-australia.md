@@ -227,3 +227,88 @@ visual_term_image_urls: {}
 - Be mindful of how visual elements may clash or distract
 - Avoid poor colour combinations – for example, white text on light blue background, or red and green graphs
 - Avoid font sizes smaller than 9pt for body copy, or 8pt for captions and footnotes
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://nhfic.gov.au/sites/default/files/styles/responsive_image_xl3_1500px_/public/2022-11/adobestock_138807217.webp?itok=FS-8OkIk" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A construction site at sunset with wooden framing and steel beams, showcasing early stages of building development.
+- Keywords: natural, bright, light on subject, low angle photo, corner shot, rule of third, textured, gradient, sunset colors, bright colors, analogous colors, architectural, landscape, still-life, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 2
+
+<img src="https://nhfic.gov.au/sites/default/files/inline-images/image.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a suit and glasses against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.housingaustralia.gov.au/sites/default/files/styles/responsive_image_xl3_1500px_/public/2024-10/achl_bedford_park_elders_view_b_from_north_east_large.webp?itok=evgLvO7q" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rendered architectural visualization of a modern, low-rise building complex surrounded by greenery under a bright sky.
+- Keywords: natural, bright, soft, high angle photo, bird eye view, rule of third, blurred, textured, transparent, analogous colors, pastel colors, bright colors, architectural, landscape, botanical, illustration, photorealism, graphic design, wide angle shot, multiple focal points, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.housingaustralia.gov.au/sites/default/files/2026-04/james_case_study_0.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a white t-shirt sits on a gray couch, using a laptop with natural light from a window behind him.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, wood, pastel colors, analogous colors, monotone, portrait, interior, candid, photorealism, staged, vintage, shallow depth of field, fully focused subject, isolated focal point, low saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://nhfic.gov.au/sites/default/files/inline-images/Housing%20Australia%27s%20partners%20.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular diagram centered on 'Housing Australia' with eight connected entities, using blue and white colors on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, two tone, bright colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.housingaustralia.gov.au/sites/default/files/styles/responsive_image_xl3_1500px_/public/2025-11/sbr_banner.webp?itok=aUHNZ6tI" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman and child hold a small plant with soil, framed by blue geometric shapes on a white background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, framed image, solid, blurred, transparent, bright colors, two tone, analogous colors, candid, portrait, group, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, cut-out, asymmetry
+
+#### Image 7
+
+<img src="https://www.housingaustralia.gov.au/sites/default/files/styles/responsive_image_xl3_1500px_/public/2025-09/homes_nsw_cooma.webp?itok=s8TUnoTX" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a large construction site with heavy machinery, dirt piles, and surrounding rural landscape.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, rule of third, textured, solid, dark, monotone, analogous colors, autumnal colors, landscape, architectural, action, photorealism, incomplete art, abstract, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 8
+
+<img src="https://nhfic.gov.au/sites/default/files/styles/responsive_image_xl3_1500px_/public/2026-06/img_7501_cropped.webp?itok=eK1-jZxd" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white shirt and dark pants sits on a black couch in a living room with a staircase and wooden table nearby.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, high angle photo, solid, dark, textured, monotone, two tone, analogous colors, portrait, candid, interior, photorealism, vintage, incomplete art, fully focused subject, mid shot, multiple focal points, asymmetry, low contrast, negative space
+
+#### Image 9
+
+<img src="https://www.housingaustralia.gov.au/sites/default/files/styles/responsive_image_xl3_1500px_/public/2026-04/stock_image_-_gail_case_study_image.webp?itok=E2_PO-rN" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple embraces from behind, gazing at a modern house with a dark door and light exterior walls.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, solid, analogous colors, pastel colors, two tone, candid, portrait, architectural, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://nhfic.gov.au/sites/default/files/inline-images/large%2026%25%20INCREASE%20-%20purple.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized blue line illustration of buildings, a house, and a dollar sign, representing financial or real estate concepts.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, light, transparent, monotone, two tone, pastel colors, architectural, abstract, graphic design, illustration, cartoon, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+

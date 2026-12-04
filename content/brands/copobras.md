@@ -259,3 +259,88 @@ visual_term_image_urls: {}
 ##### Brand Architecture
 
 - GRUPO COPOBRAS Copobras S.A. COPOBRAS INCOPLAST descartáveis Linhas Varejo Embalagens Tecnologias exclusivas Todo dia Balada lncobox® Premium lncoslider® Outros... Outros... Linhas Indústria Embalagens Especiais Tecnologias exclusivas Bandejas Copos impressos lncosafe® Potes impressos
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2021/02/KBT-032-fechada-300x167.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clear plastic dome lid with ribbed sides, shown against a plain white background in a studio product shot.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2020/12/Frozen-Copo-1-1-3-300x194.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white disposable cup with gold text featuring words like 'Família', 'Amizade', and 'Esperança' against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2021/01/CCT-600-173x300.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white styrofoam cup photographed against a plain background with even lighting and no visible text or branding.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2021/01/PT-090-F-fechada-768x272.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white plastic food container with a lid, shown in a clean, isolated studio-style shot against a white background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, corner shot, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-04-22-at-08.16.13-3-1024x819.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four professionals pose at a Grupo Copobras trade show booth displaying pet food products and branding.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, textured, wood, bright colors, complementary colors, two tone, group, product, staged, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2022/01/CFB-200-300x297.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A transparent biodegradable plastic cup with embossed text and leaf patterns, photographed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, pastel colors, grayscale, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2021/05/PP-3502-300x284.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white plastic cup photographed against a plain background with even studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2021/02/CF-200-PS.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white disposable plastic cup with ribbed texture, photographed against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, cut-out, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2021/02/201347-300x281.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white plastic cup photographed against a plain white background, centered and well-lit for product display.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://www.grupocopobras.com.br/wp-content/uploads/2025/05/nova-imagem-incoplast-768x407.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product display of IncoPlast pet food and snack packages arranged against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, multiple focal points, cut-out, negative space, high contrast
+

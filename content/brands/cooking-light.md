@@ -234,3 +234,88 @@ visual_term_image_urls: {}
 - If you would like to have your product considered as the primary image in the advertising and promotional campaigns, we ask that you take a few additional photographs during the packaging photo shoot Promotional elements include print and digital advertising, eblasts and blog posts.
 - The same light and airy photographic styling of the packaging is incorporated into all promotional elements. Though the light wood grain background remains the foundation for the images; the following props may be added to give the dish a "served at home" feeling • White or neutral cloth napkins • Plain silver utensils • Minimal accompaniments (e.g. bread, seasoning or garnish, a glass, etc.) NOTE: The images should be shot overhead or 3/4 view
 - Although additional props are featured in many of the promotional elements, we ask that you layer them in to the photographs to provide the most flexibility. The layering usually results in 3-4 different photographs per item: 1. The addition of just a napkin 2. The addition of the napkin and utensil 3. The addition of the napkin, utensil and other prop, if used
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://pocketmags.imgix.net/plusbanner_blank2.png?w=496&amp;q=30&amp;auto=format" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of colorful magazine covers arranged diagonally, featuring diverse subjects and bold typography.
+- Keywords: bright, light on subject, studio, bird eye view, corner shot, altered perspective, pattern, textured, bright colors, complementary colors, analogous colors, product, still-life, fashion, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://files.coverscdn.com/covers/295735/extralow/0000.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magazine cover featuring two men in front of a van with speech bubbles, under a bold headline about a by-election.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, complementary colors, two tone, staged, portrait, group, graphic design, text heavy, typography, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://files.magzter.com/resize/magazine/1452681460/1522821252/view/3.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magazine cover featuring a charred spring onion and baby artichoke pizza with text overlays promoting healthy eating and vegetable recipes.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, light, textured, bright colors, analogous colors, complementary colors, still-life, product, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://files.magzter.com/resize/magazine/1480331324/1480357284/view/3.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book cover with hanging green herbs, a white fork, and layered green text reading 'food for friends' by Jordan Lohan.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, framed image, solid, textured, light, analogous colors, monotone, pastel colors, still-life, botanical, product, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://files.magzter.com/resize/magazine/1583591992/1780550298/thumb/1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Newspaper front page showing wreckage of a navy helicopter in a field with bold headlines and promotional ads.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, bright colors, two tone, landscape, news, historical, text heavy, graphic design, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://files.magzter.com/resize/magazine/1422869466/1780577471/thumb/1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle photo of a summer dessert table with mango cakes, floral arrangements, and elegant tableware, evoking a feel-good, relaxed atmosphere.
+- Keywords: natural, bright, soft, high angle photo, centered composition, bird eye view, blurred, textured, bright colors, pastel colors, analogous colors, still-life, product, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://files.magzter.com/resize/magazine/1452681460/1725531519/view/3.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magazine cover featuring slow cooker tacos with vibrant toppings, overlaid with bold text promoting new recipes and meal prep ideas.
+- Keywords: bright, natural, soft, bird eye view, centered composition, high angle photo, textured, solid, light, bright colors, complementary colors, analogous colors, still-life, product, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, close up shot, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://cdn.magazines.com/crt/store/covers/magazines/mdp/CHQ_s_3.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magazine cover featuring vintage vases with pink flowers on a wooden shelf, surrounded by floral wallpaper and text overlays.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, wood, pattern, textured, bright colors, pastel colors, complementary colors, interior, still-life, product, vintage, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://files.magzter.com/resize/magazine/1405971575/2/view/3.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A copper pot filled with steamed mussels garnished with herbs, set on a wooden surface with text overlay for a Seattle dining guide.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, vertical composition, wood, textured, solid, bright colors, autumnal colors, complementary colors, still-life, product, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://business.magzter.com/images/corporate_images/Corporate_All_Sec_1/Corporate_All_Sec_1_1x.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of business and lifestyle magazine covers arranged in a dynamic, overlapping layout on a clean white background.
+- Keywords: bright, studio, light on subject, corner shot, altered perspective, centered composition, solid, transparent, light, bright colors, two tone, grayscale, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, high contrast
+

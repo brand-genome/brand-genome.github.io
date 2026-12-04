@@ -388,6 +388,91 @@ visual_term_image_urls: {}
 - Spesielt i løpende tekst er det viktig å ha stor nok luft mellom linjene. Apercu sin autofunksjon gjelder også her, og denne brukes på både brødtekst men også større budskap med større fonter som går over flere linjer.
 - På webside er det dedikert plass for noen illustrasjoner som en del av bakgrunnen. Vi bruker dem ikke for mye da det kan bli for rotete og forstyrrende. Vi kan være lekne men ikke for barnslige.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.handelensmiljofond.no/fotballensmiljofond/images/winter-football-field.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a snow-covered urban area with a green football field at the center, surrounded by buildings and trees.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, textured, dark, solid, two tone, analogous colors, monotone, landscape, architectural, action, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://cdn.sanity.io/images/9x2dgo6t/production/41642be8e7e8dc4995f6f4ad2c58e5ba1f5b09bb-1420x1076.jpg?auto=format&amp;fit=crop&amp;q=80&amp;w=900&amp;h=675" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person secures a plastic trash bag to a black trash can with a red tie in a kitchen setting.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, high angle photo, textured, blurred, solid, monotone, two tone, analogous colors, candid, still-life, interior, photorealism, incomplete art, staged, close up shot, fully focused subject, shallow depth of field, asymmetry, low saturation, negative space
+
+#### Image 3
+
+<img src="https://www.handelensmiljofond.no/fotballensmiljofond/hmf-nff-white.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://cdn.sanity.io/images/9x2dgo6t/production/32c6b8f16e6bd03e2369f466e2480724be3dc3ae-1920x1080.jpg?auto=format&amp;fit=crop&amp;q=80&amp;w=900&amp;h=675" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white plastic bag on a bright yellow background with pink text asking 'Hvorfor øker kontingenten?'
+- Keywords: bright, light on subject, soft, centered composition, rule of third, vertical composition, solid, light, bright colors, two tone, complementary colors, still-life, product, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.handelensmiljofond.no/fotballensmiljofond/images/design-mode/DSC02160.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up view through a green soccer net with blurred players in blue jerseys in the background on a grass field.
+- Keywords: natural, moderate, soft, framed image, point of view shot, audience perspective, blurred, textured, background as frame, bright colors, complementary colors, aquatic colors, action, candid, sports, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.handelensmiljofond.no/fotballensmiljofond/images/organic-infill-texture.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of wood chips piled on green grass, with a shallow depth of field and natural lighting.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, worm eye view, blurred, textured, green, analogous colors, bright colors, two tone, still-life, botanical, product, photorealism, staged, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.handelensmiljofond.no/fotballensmiljofond/images/DSC02090.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of vibrant green grass meeting dark asphalt, with shallow depth of field emphasizing the edge between nature and pavement.
+- Keywords: natural, soft, moderate, worm eye view, low angle photo, point of view shot, blurred, textured, solid, two tone, analogous colors, botanical, street, still-life, photorealism, abstract, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, low contrast
+
+#### Image 8
+
+<img src="https://www.handelensmiljofond.no/fotballensmiljofond/images/DSC02372-brand.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a red and white soccer cleat on artificial turf, positioned near a white field line.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, corner shot, textured, pattern, solid, bright colors, complementary colors, two tone, action, still-life, product, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.handelensmiljofond.no/fotballensmiljofond/images/design-mode/DSC02102(1).jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a white line on a green grass field, with shallow depth of field and a vanishing point effect.
+- Keywords: natural, soft, light on subject, worm eye view, centered composition, vertical composition, blurred, textured, solid, two tone, monotone, analogous colors, botanical, still-life, abstract, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, vanishing point, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.handelensmiljofond.no/fotballensmiljofond/images/DSC02236-brand.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a soccer player's legs in red uniform kicking on a green field with a blurred goal in the background.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, point of view shot, blurred, textured, green, bright colors, complementary colors, two tone, action, sports, candid, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, motion capture, high saturation, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

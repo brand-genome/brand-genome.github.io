@@ -76,6 +76,83 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://at.umsystem.edu/sites/default/files/styles/card_image_small_2x/public/2024-12/whats_new_article.jpeg?h=1fc54d43&amp;itok=zxsmZmci" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A styled still-life with a letterboard reading 'WHAT'S NEW', a coffee cup, pencils, and a potted plant on a wooden surface.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, vertical composition, textured, wood, solid, pastel colors, analogous colors, two tone, still-life, product, interior, typography, text heavy, graphic design, fully focused subject, multiple focal points, close up shot, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.umsystem.edu/sites/default/files/styles/large_callout_sm/public/media/images/2026-03/20260312_um-system_capitol-001.webp?itok=_io4YCx2" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of a grand neoclassical capitol building under a clear blue sky with American flag and statues in foreground.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, monotone, bright colors, analogous colors, architectural, historical, landscape, photorealism, text heavy, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://at.umsystem.edu/sites/default/files/styles/card_image_small_2x/public/2021-07/pexels-jopwell-2422293.jpg?h=1de888fa&amp;itok=3iAbaar8" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals working together in an office, smiling and focused on laptops, with a modern, collaborative atmosphere.
+- Keywords: soft, light on subject, moderate, point of view shot, rule of third, audience perspective, blurred, dark, solid, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.umsystem.edu/sites/default/files/styles/profile_image/public/media/images/staff/sheryl-feutz-harter.jpg.webp?h=b6170fea&amp;itok=fScprmVx" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with short curly hair wearing a red and black patterned top, photographed in a studio setting with soft lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, gradient, bright colors, complementary colors, analogous colors, portrait, staged, beauty, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, pixelated image, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.umsystem.edu/sites/default/files/media/images/2026-03/umpresident_laws.gif" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white portrait of a bearded man in formal attire, centered and framed with soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, background as frame, grayscale, monotone, two tone, portrait, historical, staged, vintage, photorealism, text heavy, fully focused subject, close up shot, isolated focal point, vignette, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://at.umsystem.edu/sites/default/files/styles/page_hero_medium_1x/public/2022-11/course-design-resources-hero-image.jpg?h=1fc54d43&amp;itok=zWzqxd0E" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding a hand-drawn UI sketch over a table covered with colorful wireframes and design mockups.
+- Keywords: bright, natural, light on subject, point of view shot, high angle photo, centered composition, textured, solid, light, bright colors, analogous colors, complementary colors, still-life, staged, product, illustration, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.umsystem.edu/sites/default/files/styles/wysiwyg_natural/public/media/images/president/Nov%25202025%2520Highlights/UMSL.jpg.webp?itok=_03fV9OF" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A father sits with his two children on a hillside, surrounded by trees, in a natural, softly lit outdoor portrait.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, analogous colors, autumnal colors, moderate, portrait, group, staged, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://roogroups.umkc.edu/upload/umkc/2025/e3_image_upload_2390181_MSA_Office_Hours_RooGroups_1_624123625.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for a student office with photos of students studying and socializing, featuring bold text and a blue background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, solid, blurred, bright colors, complementary colors, two tone, candid, group, amateur, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.umsystem.edu/sites/default/files/styles/wysiwyg_natural/public/media/images/2026-04/curators-graves-photo_1.jpg.webp?itok=M2KFnoN-" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium in front of a backdrop with university logos.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, portrait, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

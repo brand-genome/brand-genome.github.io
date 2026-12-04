@@ -180,6 +180,91 @@ visual_term_image_urls: {}
 
 - Tarrakalvoissa oranssi on Scotchal 100-14ja sininen Scotchal 100-635. Tarrakalvoja käytetään muun muassa opasteiden teksteissä ja ajoneuvomerkinnöissä.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.helen.fi/contentassets/2f33219850ef401f986a20f5872ad86c/isa-ja-poika-hero.jpg?format=webp&amp;width=1056&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man lifts a child in a warm embrace on a porch, surrounded by a bright, cozy home and green garden.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, framed image, textured, bright, background as frame, bright colors, analogous colors, pastel colors, candid, portrait, interior, photorealism, vintage, illustration, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.helen.fi/contentassets/e081b8f73d284a59a570488a8d48226e/tekoaly-800x450.jpg?format=webp&amp;width=358&amp;height=201&amp;quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern arched bridge at sunset with city skyline in the background, captured from a central perspective.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, gradient, blurred, bright, sunset colors, analogous colors, bright colors, architectural, landscape, street, photorealism, symmetric, vanishing point, fully focused subject, wide angle shot, multiple focal points, negative space
+
+#### Image 3
+
+<img src="https://www.helen.fi/globalassets/asiakaspalvelu/ajankohtaista/artikkelien-kuvat/ihminen_17.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style illustration of a woman riding a blue bicycle with a yellow horn, wearing a helmet and colorful outfit.
+- Keywords: bright, light on subject, colored, point of view shot, centered composition, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, action, staged, illustration, cartoon, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high saturation, asymmetry
+
+#### Image 4
+
+<img src="https://www.helen.fi/contentassets/fd7ae1614fc34353b7d871a626f1e62c/helen_puhdas_joustavuus.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated infographic showing a clean energy ecosystem with wind, solar, batteries, hydrogen, and smart grid components.
+- Keywords: bright, natural, soft, bird eye view, high angle photo, altered perspective, gradient, solid, bright colors, pastel colors, complementary colors, illustration, graphic design, abstract, text heavy, wide angle shot, fully focused subject, multiple focal points, artificial shadow, high saturation, asymmetry
+
+#### Image 5
+
+<img src="https://www.helen.fi/globalassets/lampo/taloyhti%C3%B6t/kaukolampo-taloyhtioille-ota-yhteytta_781x414px.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an orange jacket smiles while using his smartphone outdoors, with a blurred building and greenery in the background.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, bright colors, analogous colors, autumnal colors, candid, portrait, street, photorealism, illustration, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.helen.fi/globalassets/hero/leve%C3%A4/kaukolampo-hero.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple embracing warmly inside a sunlit room, viewed through a window with visible interior decor and greenery outside.
+- Keywords: natural, soft, light on subject, framed image, centered composition, audience perspective, transparent, blurred, textured, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.helen.fi/contentassets/6f5d3a837023477eba4fb066b1cec0aa/organisaatiokaaviot_2024_sv.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An organizational chart with a central director and departments, using blue text and dotted lines on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, two tone, high contrast, graphic design, abstract, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.helen.fi/contentassets/7b3f6e57ae114d6e82e8676b74e1189a/kasien_kosketus_781.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hands reaching toward each other, fingertips nearly touching, in a warm, intimate, softly lit setting.
+- Keywords: soft, colored, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, dark, sunset colors, analogous colors, two tone, candid, portrait, still-life, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.helen.fi/globalassets/lampo/kodit/nykyisen-liittyman-muutos_800x450px.jpg?format=webp&amp;width=551&amp;height=310&amp;quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black jacket views data charts on a tablet by a calm lake, with a blurred natural background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, dark, monotone, aquatic colors, analogous colors, portrait, staged, landscape, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.helen.fi/globalassets/aurinko/aurinkosahko/nainen-keitt%C3%B6ss%C3%A4-500.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles in a bright kitchen, holding a mug, with a yellow bowl and modern appliances in the foreground.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, solid, textured, bright colors, analogous colors, pastel colors, candid, interior, still-life, photorealism, staged, amateur, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

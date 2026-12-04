@@ -242,3 +242,88 @@ visual_term_image_urls: {}
 - Each image should covey the subject's personal passion and purpose for living such as music, children, health, exercise, career, etc.
 - The backgrounds and settings are rich, complicated and full of life.
 - Please avoid stock images that are too posed, contrived and fake.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/shutterstock_2436085011.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling friends posing together outdoors by a lake, with a blurred natural background and warm lighting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, autumnal colors, complementary colors, group, portrait, candid, photorealism, staged, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/shutterstock_2349249489.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four smiling friends reaching toward the camera from a low angle against a bright blue sky.
+- Keywords: bright, natural, light on subject, worm eye view, low angle photo, point of view shot, solid, blurred, bright colors, pastel colors, complementary colors, group, candid, portrait, photorealism, staged, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/shutterstock_2360444633.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men shaking hands in a cornfield, one holding corn and a tablet, under soft natural light.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, autumnal colors, analogous colors, candid, portrait, staged, photorealism, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space
+
+#### Image 4
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/5.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line art illustration of a clipboard with a medical cross and a shield with a checkmark, symbolizing healthcare protection.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, transparent, solid, light, monotone, grayscale, two tone, graphic design, still-life, product, illustration, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/New_Project_25.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with blonde hair against a dark textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, monotone, analogous colors, pastel colors, portrait, staged, beauty, photorealism, vintage, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/group-of-people-smiling.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of people sitting in a circle, clapping and smiling in a bright, modern room during a group therapy or workshop session.
+- Keywords: natural, bright, soft, audience perspective, centered composition, rule of third, blurred, textured, bright colors, analogous colors, pastel colors, group, candid, interior, photorealism, staged, graphic design, mid shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/pagebanner_2_zJmN6on.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a doctor's hands signing a medical document with a stethoscope nearby on a clipboard.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, high angle photo, blurred, solid, light, monotone, two tone, pastel colors, still-life, staged, product, text heavy, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/shutterstock_1792502137.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue shirt extends her hand forward against a plain light background.
+- Keywords: soft, light on subject, studio, centered composition, point of view shot, vertical composition, solid, light, blurred, monotone, analogous colors, bright colors, portrait, staged, candid, photorealism, illustration, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/shutterstock_2352466085-1.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling female doctor in a white coat consults with a patient in a bright, professional medical setting.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, pastel colors, analogous colors, bright colors, portrait, staged, candid, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://storage.googleapis.com/treatspace-prod-media/pracimg/u-2548/shutterstock_2460702995.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a white shirt and brown t-shirt stands in a grassy field with blurred buildings in the background under natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright, bright colors, analogous colors, sunset colors, portrait, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+

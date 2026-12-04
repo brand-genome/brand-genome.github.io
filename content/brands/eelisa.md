@@ -368,6 +368,91 @@ visual_term_image_urls: {}
 
 - Document Template Layouts - The image consists of four vertically oriented sections arranged in a row. Each section contains a blank or mostly blank page template, with minimal markings. The top portion of each section displays a header aligned to the left that reads 'CELISA' in uppercase, stylized font. To the right of each header, there is a small rectangular box, likely representing a barcode or a label area. The middle portion of all sections is blank, with no visible content or markings. The bottom part of each section contains a footer with small icons and text labels in a horizontal row, indicating sections for additional information or functions, with diverse symbols such as a magnifying glass, a house, and a gear, along with accompanying text. The background of the image appears plain, and the sections are separated by thin, vertical black lines, giving the appearance of four separate pages or panels. Overall, the image suggests a layout or template design for documents or forms, with specified headers and footers and ample space in the center.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://eelisa.eu/wp-content/uploads/2023/10/Captura-de-Pantalla-2023-10-11-a-las-17.20.43-300x225.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people working at laptops in front of a presentation screen displaying 'Open Team Work' and FAU branding.
+- Keywords: moderate, natural, light on subject, point of view shot, audience perspective, centered composition, wood, solid, blurred, bright colors, analogous colors, complementary colors, candid, live stage, group, typography, graphic design, text heavy, multiple focal points, fully focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://eelisa.upb.ro/wp-content/uploads/2025/02/Egalitarian-Societies-Community-1568x1045-1-900x900.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hands reaching toward each other against a bright, blurred sky background, symbolizing connection or support.
+- Keywords: natural, bright, light on subject, low angle photo, point of view shot, rule of third, blurred, gradient, bright colors, analogous colors, pastel colors, candid, portrait, sky, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, negative space, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://eelisa.itu.edu.tr/wp-content/uploads/2024/10/activelearning.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses and beard stands by a large indoor water tank, arms crossed, observing the scene with others in the background.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, framed image, textured, blurred, dark, aquatic colors, analogous colors, monotone, candid, portrait, architectural, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://eelisa.eu/wp-content/uploads/2026/05/Ottoman-Empire-Narrators-5-scaled-1250x834.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A presenter points at a map on a screen during a lecture, with audience members seated in front and three others standing beside him.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, rule of third, wood, textured, solid, monotone, analogous colors, aquatic colors, candid, group, live stage, text heavy, graphic design, illustration, multiple focal points, fully focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://eelisa.itu.edu.tr/wp-content/uploads/2025/03/eelisa-topluluklari-1-300x229.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eleven people posing together in a conference room with a decorative wall and text in the background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, monotone, pastel colors, analogous colors, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, neutral density filter
+
+#### Image 6
+
+<img src="https://eelisa.eu/wp-content/uploads/2025/06/Archaeology-and-Architecture-Seasonal-School-Agrigento-2025-300x169.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Ancient stone temple ruins under a clear blue sky, with columns and foundations in warm golden tones.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, solid, textured, monotone, analogous colors, bright colors, architectural, historical, landscape, photorealism, incomplete art, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 7
+
+<img src="https://eelisa.eu/wp-content/uploads/2024/05/53043143899_29f24bdab9_o-scaled-e1745247396388.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals posing for a formal photo on stone steps in front of a classic building with large windows.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, solid, background as frame, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://eelisa.itu.edu.tr/wp-content/uploads/2025/03/eelisa-girisim-basari-6-300x200.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group photo of professionals at EELISA Next Level event, posing in front of a branded backdrop in a well-lit indoor space.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, textured, monotone, two tone, high contrast, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, symmetric, neutral density filter
+
+#### Image 9
+
+<img src="https://eelisa.itu.edu.tr/wp-content/uploads/2025/03/itu_communities-infodayf176-300x167.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person viewed from behind in an urban setting with overlaid text and white line illustrations, promoting an event at ITU.
+- Keywords: natural, soft, moderate, centered composition, point of view shot, audience perspective, blurred, gradient, dark, grayscale, monotone, two tone, portrait, street, abstract, graphic design, text heavy, illustration, shallow depth of field, partly focused subject, bokeh effect, silhouette, negative space, low saturation
+
+#### Image 10
+
+<img src="https://eelisa.itu.edu.tr/wp-content/uploads/2025/03/alumniday-screenshot9224-200x112.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screen capture of a presentation slide showing a network of European universities connected to a central maze-like design.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, still-life, text heavy, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

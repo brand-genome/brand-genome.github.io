@@ -190,3 +190,48 @@ visual_term_image_urls: {}
 ##### Stationery
 
 - the a.r.t. letterset includes the following: business Cards 6” x 9” Envelopes 10” x 13” Envelopes business reply Envelopes Monarch Envelopes #10 Envelopes #10 Envelopes for the a.r.t./MXat Institute #10 return Envelopes ticket Envelopes Fax Cover Sheet digital Letterhead for Letter Monarch Letterhead regular (8½” x 11”) Letterhead regular (8½” x 11”) for the a.r.t./MXat Institute 4” x 3 ⅓” Mailing Label 9 ¼” x 3 ⅞” Landscape notecard 9” x 12” Pocket Folder Please contact the Communications Manager to order or access these materials.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://american-rep-assets.s3.amazonaws.com/wp-content/uploads/2018/03/Ticketing-SeatingCharts-2526-Farkas-web2.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale seating chart diagram for a theater with rows labeled A to N, exits to lobby and hallways, and accessible seating marked.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, architectural, interior, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://american-rep-assets.s3.us-east-1.amazonaws.com/wp-content/uploads/2024/11/PerfEVT-063_APrioriPhotography-web.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people collaborating at a table with papers and pencils, engaged in a discussion in a classroom setting.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, solid, blurred, light, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, incomplete art, text heavy, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://american-rep-assets.s3.us-east-1.amazonaws.com/wp-content/uploads/2024/11/WorkshopEVT-074_APrioriPhotography-web.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women collaborate on a project using colorful sticky notes on a wooden table in a dimly lit indoor setting.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, dark, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, incomplete art, graphic design, mid shot, multiple focal points, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://american-rep-assets.s3.us-east-1.amazonaws.com/wp-content/uploads/2024/11/LearningLabWelcome_BAM-213_LaurenMiller-web.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women on stage holding microphones and papers, illuminated by spotlights against a dark background.
+- Keywords: dark, light on subject, hard, audience perspective, rule of third, centered composition, solid, blurred, monotone, two tone, live stage, candid, group, photorealism, text heavy, incomplete art, mid shot, fully focused subject, isolated focal point, high contrast, negative space, silhouette
+
+#### Image 5
+
+<img src="https://american-rep-assets.s3.us-east-1.amazonaws.com/wp-content/uploads/2024/11/PLC_RJWorkshopsEVT-220_APrioriPhotography-web.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman gestures while speaking at a table during a casual meeting, with others in the background in a bright, modern indoor setting.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, transparent, bright colors, analogous colors, candid, group, interior, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast
+

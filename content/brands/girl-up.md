@@ -241,6 +241,91 @@ visual_term_image_urls: {}
 - YES: Girl Up is hosted by the United Nations Foundation, working within a larger community that supports our efforts for gender equality worldwide.
 - NO: The United Nations Foundation's Girl Up initiative.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://girl-up.imgix.net/2025/10/Luisa-Blog-Header.png?auto=format&amp;fit=crop&amp;h=250&amp;ixlib=php-3.3.1&amp;w=500&amp;wpsize=card" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of Luisa Castro with a world map background and bold text highlighting her feminist leadership in Mexico.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, gradient, dark, two tone, grayscale, monotone, portrait, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, cut-out, negative space
+
+#### Image 2
+
+<img src="https://girl-up.imgix.net/2024/06/DSC2767-1-scaled.jpg?auto=format&amp;fit=scale&amp;h=167&amp;ixlib=php-3.3.1&amp;w=250&amp;wpsize=small" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks at a podium in a lecture hall with a presentation titled 'TechHER Revolution' displayed behind her.
+- Keywords: light on subject, moderate, soft, audience perspective, centered composition, vertical composition, wood, textured, dark, pastel colors, bright colors, two tone, live stage, candid, amateur, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://girl-up.imgix.net/2023/09/WomenDeliverBlog_HERO-1.png?auto=format&amp;fit=crop&amp;h=250&amp;ixlib=php-3.3.1&amp;w=500&amp;wpsize=card" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women posing together against a teal checkered background, wearing colorful outfits with one wearing a 'girl up' shirt.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, bright colors, pastel colors, complementary colors, portrait, group, staged, graphic design, typography, text heavy, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, cut-out
+
+#### Image 4
+
+<img src="https://girl-up.imgix.net/2025/11/Fundraising-Header-1.png?auto=format&amp;crop=right&amp;fit=crop&amp;h=650&amp;ixlib=php-3.3.1&amp;w=2000&amp;wpsize=heroine-short" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a 'girl up' t-shirt stands between large boxes labeled 'ABSORVENTES HIGIÊNICOS', gesturing joyfully.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, bright colors, complementary colors, two tone, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://girl-up.imgix.net/2023/11/dentsu-x-girl-up-partnership-presentation.png?auto=format&amp;fit=scale&amp;h=334&amp;ixlib=php-3.3.1&amp;w=500&amp;wpsize=half-width" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speaker addresses an audience at the Girl Up UK Leadership Summit, with vibrant pink and yellow branding on screens behind her.
+- Keywords: light on subject, moderate, colored, audience perspective, centered composition, point of view shot, solid, dark, blurred, bright colors, pastel colors, complementary colors, live stage, group, candid, text heavy, graphic design, typography, multiple focal points, partly focused subject, wide angle shot, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://girl-up.imgix.net/2023/02/azKChzJT-pexels-cliff-booth-4058219-scaled.jpeg?auto=format&amp;crop=right&amp;fit=crop&amp;h=1000&amp;ixlib=php-3.3.1&amp;w=2000&amp;wpsize=heroine" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with Down syndrome sits in a bright room, using a laptop with earbuds, surrounded by natural light and wooden furniture.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, pastel colors, analogous colors, monotone, candid, interior, portrait, photorealism, staged, illustration, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://girl-up.imgix.net/2023/01/os77wXrt-Statement-on-Bodily-Autonomy-Blog_HERO.png?auto=format&amp;fit=crop&amp;h=250&amp;ixlib=php-3.3.1&amp;w=500&amp;wpsize=card" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women holding protest signs at a rally, overlaid with a pink and blue gradient and text about bodily autonomy.
+- Keywords: colored, soft, light on subject, centered composition, audience perspective, rule of third, blurred, gradient, textured, pastel colors, two tone, complementary colors, group, candid, street, text heavy, graphic design, typography, shallow depth of field, partly focused subject, multiple focal points, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://girl-up.imgix.net/2025/11/Transition-Press-Release-Blog-Header.png?fit=fit&amp;fm=jpg&amp;h=auto&amp;ixlib=php-3.3.1&amp;w=1000" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant purple background with a white network pattern and bold yellow text announcing Girl Up's partnership with the Global Fund for Children.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, pattern, solid, bright colors, two tone, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://girl-up.imgix.net/2023/09/Alumni-Meet-Meg_2.png?auto=format&amp;ixlib=php-3.3.1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a forested mountain landscape, framed in a circle with text pointing to her.
+- Keywords: natural, light on subject, bright, centered composition, point of view shot, framed image, blurred, textured, bright colors, analogous colors, sunset colors, portrait, landscape, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space, cut-out
+
+#### Image 10
+
+<img src="https://girl-up.imgix.net/2024/12/TA-Apps-Blogs.png?fit=fit&amp;fm=jpg&amp;h=auto&amp;ixlib=php-3.3.1&amp;w=1000" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman clapping in an audience, surrounded by others, in a well-lit indoor event setting.
+- Keywords: soft, light on subject, moderate, audience perspective, rule of third, centered composition, blurred, textured, dark, bright colors, analogous colors, pastel colors, candid, group, live stage, photorealism, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, bokeh effect
+
+
 ## Additional Properties
 
 | Property | Value |

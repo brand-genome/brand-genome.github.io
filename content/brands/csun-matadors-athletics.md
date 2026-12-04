@@ -157,3 +157,88 @@ visual_term_image_urls: {}
 - The image should feature a stylized, dynamic depiction of a female figure dressed as a matador, positioned against a black background. The matador figure is shown in a dramatic, exaggerated stance with a wide, flowing red cape billowing to one side, creating a sense of motion and flair. The attire includes a traditional matador jacket with ornate detailing, presumably in red and black, that emphasizes the figure's torso and arms. The head of the matador is covered with a black montera hat, with a red band or accents, and the face is not visible, focusing more on the silhouette and costume. Below the figure, the word 'CSUN' is prominently displayed in large, bold, uppercase letters with a red fill and black outline, and beneath that, the word 'MATADORS' appears in smaller, red uppercase letters, with a clear, bold font that matches the tone of the overall image. The entire composition uses a strong contrast of red, black, and white, with outlines and shading to give a sharp, graphic, and energetic appearance suitable for a sports or team mascot logo.
 - NOTE: Color rotation on black backgrounds
 - On black backgrounds type and TM reverse to white
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.wixstatic.com/media/null_5d2d9172c722437c9b39564023cbed36~mv2.jpeg/v1/fill/w_544,h_535,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/original.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of loaded fries with sauce and herbs on parchment paper, placed on a wooden surface with a drink in the background.
+- Keywords: natural, soft, light on subject, high angle photo, corner shot, centered composition, textured, wood, dark, autumnal colors, bright colors, analogous colors, still-life, product, food, photorealism, staged, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/_HYxb0g5Zzo/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLDjyoY_vtIH-0wf-VZpJ_eHGFjvQw" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman in athletic wear on a gym court with 'Home of the Matadors' banner, engaging in a sports activity.
+- Keywords: bright, light on subject, natural, centered composition, audience perspective, rule of third, solid, textured, dark, bright colors, complementary colors, analogous colors, action, staged, candid, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://d1w7312wesee68.cloudfront.net/l3bILJfS6qmeGCU5BTNKyyXR-2bCK3BjDy8pe77Z9ng/ext:webp/quality:85/plain/s3://toast-sites-resources-prod/restaurantImages/bb76ccf8-cd0e-4144-b403-6417887f06c8/acaibowlimage.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a chocolate soft-serve dessert topped with fruits and granola in a clear cup on a wooden surface.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, high angle photo, blurred, wood, dark, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.midvalleydentalcare.com/wp-content/uploads/2022/11/featured-2-300x131.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three dental professionals in white coats pose in front of a branded banner for CSUN Athletics Dental Care.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, blurred, light, pastel colors, bright colors, two tone, group, portrait, staged, text heavy, graphic design, photorealism, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://slicelife.imgix.net/14522/photos/original/unnamed_(4).jpg?crop=focalpoint&amp;fp-x=0.75&amp;fp-y=0.5&amp;auto=compress%2Cformat&amp;fit=crop&amp;w=400&amp;h=185" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a cheesy pizza topped with cilantro and onions, served in a cardboard box.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, corner shot, solid, textured, light, bright colors, analogous colors, two tone, still-life, product, amateur, photorealism, incomplete art, graphic design, close up shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://live-csu-northridge.pantheonsite.io/sites/default/files/2023-10/Calendar%20900X900.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman plays pool with a man watching, in a bright indoor setting with blurred background activity.
+- Keywords: bright, soft, light on subject, low angle photo, rule of third, point of view shot, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, portrait, action, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://thepresscompany.net/cdn/shop/collections/wood-crest-PhiKappaPsiFraternity_200x200.jpg?v=1755728041" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden crest with green, red, and gold colors, featuring a shield, stars, and the text 'PHI KAPPA PSI' on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://truebarbershopinc.com/wp-content/uploads/2020/04/official-truebarbershop-csunmatadors-1024x518.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://sa1s3optim.patientpop.com/640x/filters:format(webp)/assets/production/practices/2012c67ce436a959badaa6789317e7f2fc18522b/images/2736405.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in medical scrubs laugh together on an orange couch against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, vertical composition, solid, dark, textured, bright colors, complementary colors, analogous colors, portrait, group, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://olo-images-live.imgix.net/4f/4ff7ad54d5ab4577a5a45e43be3affa4.jpg?auto=format%2Ccompress&amp;q=60&amp;cs=tinysrgb&amp;w=2560&amp;h=512&amp;fit=fill&amp;fm=png32&amp;bg=transparent&amp;s=3dc221771be98b6ece9f16b62598d5a0" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, top-down view of a partially sliced pizza with sausage and cheese on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, artificial shadow, cut-out, high contrast
+

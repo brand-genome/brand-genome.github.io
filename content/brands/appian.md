@@ -235,3 +235,88 @@ visual_term_image_urls: {}
 
 - Look to the natural horizontal lines that form the bowl of the "a" letterform and use those lines to create the line-spacing around the circular element. The smallest size the seal can be shrunk down to is 45px (.625") to preserve legibility.
 - The certification badges should follow the same usage guidelines as the corporate logo.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--2c919c83-7c95-4735-8d78-b8973437444b/pr-anglian-water-2.png?quality=85&amp;width=768&amp;preferwebp=true" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of an Anglian Water van with 'love every drop' slogan under a bright blue sky, featuring a water droplet graphic.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, altered perspective, blurred, textured, bright colors, aquatic colors, complementary colors, product, still-life, staged, typography, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--399bb2bb-5349-44fc-b208-eac04f4d1d4b/rpa-1.jpg?quality=85&amp;width=768&amp;preferwebp=true" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals collaborates on a whiteboard with sticky notes in a bright, modern office setting.
+- Keywords: natural, bright, light on subject, rule of third, framed image, audience perspective, transparent, blurred, monotone, bright colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--be0a14cc-3491-4366-9eaa-7c626d10f5f8/process-automation-diagram.png?quality=85&amp;width=1200&amp;preferwebp=true" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular diagram illustrating process automation with three stages: Design, Automate, Optimize, accompanied by descriptive text boxes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, pastel colors, complementary colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--cd751a3c-ba70-48f9-954c-0d2e4178b30d/aon-video-thumbnail.png?quality=85&amp;width=768&amp;preferwebp=true" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Bob Olson, CIO at Aon, in a modern office setting with blurred background and overlaid text.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, audience perspective, blurred, textured, wood, monotone, two tone, analogous colors, portrait, staged, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, bokeh effect, negative space, high contrast
+
+#### Image 5
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--2a29783e-75a4-4f77-9c11-a0de8be2608f/appian-2021--white-transparent-field-.png?quality=85&amp;width=768&amp;preferwebp=true" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--282110c1-6f78-4ae0-96f9-572de638e32f/source-selection-2-png.webp?width=1200&amp;preferwebp=true" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a software interface for setting up evaluation factors, with a focus on non-price and price criteria and subfactors.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, two tone, bright colors, product, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--8d750159-f12f-4f79-8466-96a2f9c67025/private-ai-harness-ai-power-with-uncompromised-privacy.png?preferwebp=true&amp;width=768&amp;quality=85" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live stage presentation at Appian World with a large screen displaying a triangle diagram of AI, Data, and Process, and two speakers on stage under colored lighting.
+- Keywords: colored, light on subject, bright, centered composition, audience perspective, framed image, gradient, textured, solid, aquatic colors, complementary colors, monotone, live stage, staged, group, graphic design, typography, wave pattern, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--fe4eb9c7-0e1b-42e4-9351-2c17e9ce8174/improved-customer-experience.png?quality=85&amp;width=2000&amp;preferwebp=true" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed digital dashboard displaying financial customer onboarding process metrics and flow diagrams.
+- Keywords: dark, soft, moderate, centered composition, vertical composition, audience perspective, solid, gradient, monotone, two tone, product, abstract, graphic design, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--9793a1da-c6fd-4b7b-8d53-f1f6260422ac/blog-government-4-jpg.webp?width=768&amp;preferwebp=true" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional woman stands confidently in front of a classical building with columns, arms crossed, under natural lighting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, vertical composition, textured, background as frame, solid, monotone, two tone, grayscale, portrait, staged, architectural, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://appian.com/adobe/dynamicmedia/deliver/dm-aid--6ab9859f-4b27-48a4-9f63-26db02242fa6/blog-process-mining-15.jpg?quality=85&amp;width=1200&amp;preferwebp=true" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand typing on a laptop with a glowing flowchart overlay, set in a dimly lit environment with warm and cool tones.
+- Keywords: dark, colored, light on subject, point of view shot, corner shot, altered perspective, blurred, wood, two tone, analogous colors, sunset colors, staged, abstract, product, graphic design, illustration, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+

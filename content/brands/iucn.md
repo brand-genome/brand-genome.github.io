@@ -87,6 +87,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://iucn.org/sites/default/files/styles/webp_style/public/2022-06/academy-smallshutterstock_660004024-850x500_0.jpg.webp?itok=Y2A_Anhs" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman gives a thumbs-up while using a laptop in a bright, outdoor classroom setting with peers in the background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, centered composition, blurred, textured, bright colors, analogous colors, pastel colors, portrait, staged, group, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://iucnus.org/wp-content/uploads/2025/09/convening-1024x683.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A herd of elephants walks across a dry savanna, with the lead elephant in sharp focus and dust rising behind them.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, gradient, monotone, autumnal colors, analogous colors, landscape, action, candid, photorealism, illustration, fully focused subject, shallow depth of field, multiple focal points, high contrast, motion capture, negative space
+
+#### Image 3
+
+<img src="https://iucn.org/sites/default/files/styles/topic_list/public/2022-11/topic-transboundary-water-governance-shutterstock_1979000711.jpg?itok=UmtVLUVv" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a winding river surrounded by lush green forests and marshlands, showcasing vibrant natural colors and serene landscape.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, bright colors, analogous colors, aquatic colors, landscape, botanical, abstract, photorealism, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://iucn.org/sites/default/files/2022-10/chinese-crested-terns_-inaturalist_allen-lyu_cc-by-nc_reduced.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two terns in flight over rippling gray water, captured in natural light with soft focus on the background.
+- Keywords: natural, soft, moderate, rule of third, centered composition, audience perspective, textured, blurred, dark, monotone, grayscale, aquatic colors, action, landscape, amateur, photorealism, wave pattern, incomplete art, fully focused subject, shallow depth of field, isolated focal point, motion capture, negative space, low saturation
+
+#### Image 5
+
+<img src="https://iucn.org/sites/default/files/styles/article_image/public/2026-06/Cover%20EnvDay.png?itok=2Et76ikf" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of four images: plants, mountains, a lynx, and a red flower, showcasing nature and wildlife in diverse settings.
+- Keywords: natural, moderate, light on subject, centered composition, rule of third, high angle photo, textured, blurred, solid, bright colors, complementary colors, analogous colors, landscape, botanical, wildlife, photorealism, amateur, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://iucn.org/sites/default/files/2024-11/screenshot-2024-11-25-141125.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Portrait of Chief Raoni Metuktire in traditional headdress, featured on IUCN magazine cover celebrating rainforest defenders.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, dark, textured, bright colors, analogous colors, complementary colors, portrait, candid, historical, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://iucnus.org/wp-content/uploads/2026/06/islandplas-launch-of-plastic-collection-centre-pemba_0-800x601.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group gathers around a plastic collection center in Zanzibar, with a speaker addressing attendees and a large bag of collected plastic in view.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, textured, blurred, bright colors, analogous colors, aquatic colors, group, candid, amateur, text heavy, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://iucn.org/sites/default/files/2026-04/panorama-french-cover.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing model forests worldwide with a village nestled in green hills and people engaged in forest activities.
+- Keywords: natural, bright, light on subject, bird eye view, panorama view, centered composition, blurred, textured, bright colors, analogous colors, landscape, candid, group, graphic design, text heavy, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://iucn.org/sites/default/files/styles/project/public/2022-06/whatsapp-image-2022-06-24-at-11.29.36-am.jpeg?itok=wIZbo7yq" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in matching shirts pose with potted plants on a wooden table outside a wooden building.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, wood, textured, pattern, bright colors, analogous colors, two tone, group, amateur, botanical, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://iucn.org/sites/default/files/2026-06/fayl_011.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of delegates at a conference table clapping, with microphones, laptops, and nameplates, under bright lighting with a green patterned backdrop.
+- Keywords: bright, soft, light on subject, audience perspective, rule of third, low angle photo, gradient, textured, blurred, bright colors, aquatic colors, analogous colors, candid, group, live stage, photorealism, text heavy, wave pattern, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

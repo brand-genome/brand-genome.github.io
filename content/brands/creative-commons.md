@@ -227,6 +227,91 @@ visual_term_image_urls: {}
 - E.g. Advocates for net neutrality arrived en masse at Capitol Hill.
 - Do not italicize words written in a different alphabet. Include an italicized transliterated version of the word in parentheses or in a footnote.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://creativecommons.org/wp-content/uploads/2019/10/CC-Brand-Colors-2019-300x203.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A color palette chart displaying eight colors with their hex, RGB, HSL, and CMYK values, arranged in two columns on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, bright colors, analogous colors, autumnal colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://creativecommons.org/faq/CC_License_Compatibility_Chart.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid chart showing compatibility between Creative Commons licenses and Public Domain, marked with checkmarks and crosses.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, corner shot, solid, transparent, two tone, bright colors, monotone, abstract, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://wiki.creativecommons.org/images/9/94/Help_others_attribute_you.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a web interface for adding Creative Commons license metadata, with highlighted text and form fields.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://creativecommons.org/faq/AI_and_CC_Licenses_v5_flowchart.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart diagram illustrating copyright compliance for Creative Commons licenses, with decision nodes and text boxes.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://stateof.creativecommons.org/wp-content/uploads/2018/04/TheKissSunglasses_x2-wpcf_300x200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pair of vintage-style sunglasses with crossed arms, displayed on a dark gradient background with soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, dark, gradient, grayscale, monotone, two tone, product, still-life, fashion, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, high contrast
+
+#### Image 6
+
+<img src="https://stateof.creativecommons.org/wp-content/uploads/2017/03/cc_large_white.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://wiki.creativecommons.org/images/thumb/1/14/Wiki_page_attributing_night_owl.png/400px-Wiki_page_attributing_night_owl.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a webpage with text sections on summary and licensing, featuring a clean, structured layout with minimal design elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, text heavy, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://wiki.creativecommons.org/images/e/e7/Ml_blog_cc0.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a CC0 Waiver form with text fields and legal code, presented in a clean, structured layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://stateof.creativecommons.org/wp-content/uploads/2018/04/cc_Tanzania_cropped-wpcf_459x283.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in orange and black shirts posing together on steps in front of a modern building with large windows.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, transparent, blurred, bright colors, two tone, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://wiki.creativecommons.org/images/thumb/b/b8/8256206923_c77e85319e_n_90fied.jpg/300px-8256206923_c77e85319e_n_90fied.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brightly colored, stylized top-down view of circular objects arranged in a grid on a vibrant green and blue background.
+- Keywords: bright, colored, light on subject, bird eye view, centered composition, high angle photo, solid, gradient, bright colors, inverted colors, complementary colors, still-life, product, abstract, graphic design, cartoon, illustration, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

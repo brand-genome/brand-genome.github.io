@@ -277,6 +277,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.fdp.de/sites/default/files/styles/square_large/public/2025-09/karstedt_matti--1-.jpg.webp?itok=tS6UjNLS" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a navy blazer and white shirt, standing in a modern, softly lit interior space with blurred background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, audience perspective, blurred, textured, light, monotone, two tone, analogous colors, portrait, staged, interior, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, bokeh effect, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.fdp.de/sites/default/files/styles/image_large_webp/public/2021-04/Entwicklung.jpg.webp?itok=Qds-PaGq" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child writes in a notebook with a blue pencil, viewed from above, on a wooden table with soft natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, high angle photo, corner shot, textured, wood, blurred, pastel colors, analogous colors, two tone, candid, portrait, amateur, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, low contrast
+
+#### Image 3
+
+<img src="https://www.fdp.de/sites/default/files/styles/image_large_webp/public/2021-04/Kultur.jpg.webp?itok=xRsdPN_Y" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Crowd at a live concert with hands raised, silhouetted against bright stage lights and colorful beams.
+- Keywords: bright, light glare, colored, audience perspective, low angle photo, centered composition, blurred, gradient, sunset colors, bright colors, analogous colors, live stage, action, candid, photorealism, silhouette, incomplete art, shallow depth of field, bokeh effect, partly focused subject, high contrast, high saturation
+
+#### Image 4
+
+<img src="https://www.fdp.de/sites/default/files/styles/image_large_webp/public/2021-05/Mittelstand_FDP.jpg.webp?itok=e3Ev4MlA" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A construction worker applies mortar to bricks with a trowel, focusing on the hands and building process.
+- Keywords: natural, bright, light on subject, low angle photo, point of view shot, rule of third, blurred, textured, solid, analogous colors, earth tones, bright colors, candid, action, architectural, photorealism, incomplete art, staged, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.fdp.de/sites/default/files/styles/image_large_webp/public/2021-05/Stellenanzeige.jpg.webp?itok=KG_fSzDA" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden desk with a laptop, coffee mug, notebook, pen, and phone, captured in natural light with a high-angle corner shot.
+- Keywords: natural, soft, light on subject, corner shot, high angle photo, rule of third, wood, textured, dark, monotone, two tone, grayscale, still-life, interior, staged, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.fdp.de/sites/default/files/styles/image_top_large_webp/public/2022-04/Djir-Sarai_BPT_22.jpg.webp?itok=3w0R3HoO" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A political debate stage with candidates at podiums, a cameraman filming, and a bold yellow and pink background with large text.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, rule of third, solid, colored, bright colors, complementary colors, two tone, staged, group, live stage, typography, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.fdp.de/sites/default/files/styles/square_person_large/public/2021-12/Portr%C3%A4tbild-Michael-Link.png?itok=pnkpA3qQ" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a man in a dark suit and striped tie against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, gradient, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.fdp.de/sites/default/files/styles/image_large_webp/public/2021-07/Bundeswehr.jpg.webp?itok=BQ7oAPnz" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a German military uniform sleeve with flag patch, set against a blurred green grass background.
+- Keywords: natural, moderate, light on subject, rule of third, vertical composition, point of view shot, blurred, textured, solid, analogous colors, two tone, monotone, candid, historical, action, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://www.fdp.de/sites/default/files/styles/square_large/public/2025-08/mahwera_marie-florence.jpg.webp?itok=iETFCHON" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with braided hair in a bright patterned top, standing in front of a blurred bookshelf background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, portrait, staged, beauty, photorealism, graphic design, wave pattern, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.fdp.de/sites/default/files/styles/image_large_webp/public/2021-05/Mobilitaet.jpg.webp?itok=waj1ClQa" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a blue sleeve holds a smartphone near a row of black firearms, with a blurred background emphasizing the hands and device.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, low angle photo, blurred, textured, dark, two tone, analogous colors, monotone, product, candid, still-life, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -69,6 +69,91 @@ visual_term_image_urls: {}
 - [https://www.browardcollegefoundation.org](https://www.browardcollegefoundation.org)
 - [http://www.broward.edu](http://www.broward.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://news.broward.edu/images/2026/05/jetengine-3.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two large jet engines displayed on stands in a well-lit industrial workshop or maintenance facility.
+- Keywords: bright, light on subject, studio, centered composition, high angle photo, vertical composition, solid, light, textured, monotone, grayscale, two tone, product, still-life, industrial, photorealism, incomplete art, staged, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.broward.edu/_global/gallery-mashup/nursing-student-mashup.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate in a navy cap and white dress, posing outdoors with blurred greenery in the background.
+- Keywords: light on subject, soft, natural, centered composition, vertical composition, point of view shot, blurred, textured, dark, bright colors, complementary colors, analogous colors, portrait, staged, beauty, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.broward.edu/international/students/_docs/isso-new-banner.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing students studying and two graduates posing, highlighting academic life and achievement.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, solid, blurred, textured, bright colors, complementary colors, analogous colors, portrait, group, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 4
+
+<img src="https://www.browardcollegefoundation.org/wp-content/uploads/2023/06/0V9A2776-scaled.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group photo of people posing with a large check from Advance Auto Parts Foundation for Broward College Foundation.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, textured, solid, pattern, bright colors, complementary colors, analogous colors, group, staged, portrait, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.broward.edu/students/student-life/_images/photo-id-office.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student ID card for Sammy Seawax from Broward College lies on a wooden desk surrounded by pens, a lighter, and keys.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, wood, textured, solid, two tone, bright colors, analogous colors, still-life, amateur, product, text heavy, graphic design, photorealism, fully focused subject, close up shot, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.browardcollegefoundation.org/wp-content/uploads/2023/11/Angeline-Jasmine-768x512.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling at a market stall with blue gift bags and a 'COFFEE' sign in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, textured, wood, pattern, bright colors, complementary colors, analogous colors, portrait, group, staged, photorealism, vintage, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.browardcollegefoundation.org/wp-content/uploads/2023/10/25-Years-of-Giving_VP-Stubbs-1-768x576.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people pose on stage in front of a presentation screen celebrating 25 years of giving for Janice Stubbs.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, light, gradient, pastel colors, analogous colors, bright colors, group, live stage, staged, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://news.broward.edu/images/2021/environmental-science-degree.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman examine a beetroot in a garden, with the woman using a magnifying glass and autumn foliage in the background.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, centered composition, textured, blurred, autumnal colors, bright colors, analogous colors, botanical, candid, amateur, photorealism, incomplete art, illustration, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://calendar.broward.edu/_images/06-06-26-dance-explosion.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of dancers in red costumes perform on stage under colored lighting, captured from the audience's perspective.
+- Keywords: colored, light on subject, bright, audience perspective, centered composition, rule of third, solid, gradient, dark, monotone, analogous colors, bright colors, live stage, group, action, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://news.broward.edu/images/2026/04/etc-kieronprince.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a patterned shirt holds a framed award against a solid blue background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, analogous colors, two tone, portrait, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

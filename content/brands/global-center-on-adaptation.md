@@ -230,6 +230,91 @@ visual_term_image_urls: {}
 
 - Country specific logos A country specific logo can be generated on request. Please contact: alex.gee@collingwoodworldwide.com
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://gca.org/wp-content/uploads/2024/11/iStock-1169085653-600x400.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a field holds a bundle of green plants, wearing a patterned headscarf and jacket, under bright natural light.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, vertical composition, blurred, textured, bright colors, analogous colors, complementary colors, portrait, candid, botanical, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://gca.org/wp-content/uploads/2026/05/GCA-CEO-at-WEF-event-Kigali-05-26-600x338.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals poses for a photo at the World Economic Forum event in a conference room setting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, wood, gradient, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, neutral density filter
+
+#### Image 3
+
+<img src="https://gca.org/wp-content/uploads/2022/10/0L8A1121-600x400.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman crouches in a lush green field, pointing at plants, with a blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, centered composition, blurred, textured, solid, bright colors, analogous colors, complementary colors, portrait, candid, botanical, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://gca.org/wp-content/uploads/2025/09/iStock-1252460803-600x400.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five women walk along a rural path, carrying yellow water containers on their heads, surrounded by lush greenery under bright sunlight.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://gca.org/wp-content/uploads/2026/03/IMG_6406-1200x900.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in traditional blue attire harvests grass with a tool, surrounded by others in a natural, outdoor setting.
+- Keywords: natural, moderate, light on subject, low angle photo, rule of third, point of view shot, textured, blurred, bright colors, complementary colors, analogous colors, candid, street, amateur, photorealism, incomplete art, wave pattern, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://gca.org/wp-content/uploads/2026/01/IMG20260121144221-450x600.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A conference room with attendees seated at round tables, listening to a speaker at the front near a projection screen.
+- Keywords: moderate, soft, light on subject, audience perspective, high angle photo, centered composition, textured, wood, pattern, analogous colors, monotone, two tone, interior, candid, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://gca.org/wp-content/uploads/2021/02/food_lab_1-600x240.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat works at a bench with bottles and equipment, while another person works in the background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, corner shot, textured, blurred, light, monotone, bright colors, analogous colors, candid, interior, still-life, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://gca.org/wp-content/uploads/2025/09/54714120030_03d62fdacf_6k-600x407.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a dense palm oil plantation with lush green fronds stretching across the landscape.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, textured, pattern, analogous colors, bright colors, monotone, landscape, botanical, photorealism, wide angle shot, multiple focal points, fully focused subject, high saturation, asymmetry
+
+#### Image 9
+
+<img src="https://gca.org/wp-content/uploads/2026/01/IMG20260121141159-600x365.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speaker at a podium during a conference, with a presentation screen displaying logos and a welcome message in the background.
+- Keywords: moderate, colored, light on subject, audience perspective, centered composition, vertical composition, textured, wood, dark, two tone, complementary colors, bright colors, live stage, interior, candid, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://gca.org/wp-content/uploads/2021/02/governments-can-help-hero-600x240.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cyclist in motion on a city street, focused on his phone, with blurred background and urban storefronts.
+- Keywords: natural, moderate, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, dark, monotone, analogous colors, street, action, candid, photorealism, incomplete art, motion capture, motion blur, fully focused subject, shallow depth of field, long exposure, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

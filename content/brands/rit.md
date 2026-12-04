@@ -269,6 +269,91 @@ visual_term_image_urls: {}
 - 9pt Akzidenz Grotesk Pro Regular
 - Circle diameter: 66mm
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.rit.edu/giving/sites/rit.edu.giving/files/images/impact-stories/Beth%20Singer%20and%20Howard%20Smith_0.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman sit closely together, smiling, in an indoor setting with soft lighting and a blurred background.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, vertical composition, solid, blurred, textured, two tone, analogous colors, bright colors, portrait, candid, group, photorealism, vintage, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, neutral density filter
+
+#### Image 2
+
+<img src="https://www.rit.edu/fa/sites/rit.edu.fa/files/images/paragraph/banner-item-2/cropped-EA19B85C-11B1-49BC-8DC1-CA05EA2E6E23.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grand, dimly lit library with tall wooden bookshelves and arched ceilings, featuring visible text on columns and a vanishing point perspective.
+- Keywords: dark, natural, soft, low angle photo, centered composition, vertical composition, wood, textured, monotone, analogous colors, architectural, interior, historical, typography, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.rit.edu/giving/sites/rit.edu.giving/files/images/impact-stories/Bal%20and%20Anita%20Dixit_sq_2.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally posed portrait of an older couple in a modern indoor setting with warm lighting and a blurred background.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, framed image, textured, blurred, wood, bright colors, complementary colors, autumnal colors, portrait, group, staged, photorealism, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://join-rit-edu.cdn.technolutions.net/www/images/NTID/events_Reception.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tiger mascot in an orange costume stands against a solid orange background with white text reading 'Upcoming Events Near You'.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, solid, colored, bright colors, analogous colors, two tone, staged, product, portrait, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, high saturation, symmetric
+
+#### Image 5
+
+<img src="https://www.rit.edu/sites/rit.edu/files/images/paragraph/banner-item-2/Community-Godness.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Volunteers wearing hairnets and gloves pack food into containers at a community service event.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.rit.edu/liberalarts/sites/rit.edu.liberalarts/files/inline-images/2-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold orange '21' with geometric lines connecting parts, set against a white background in a minimalist graphic design style.
+- Keywords: bright, light on subject, colored, centered composition, altered perspective, vertical composition, solid, transparent, monotone, bright colors, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.rit.edu/sites/rit.edu/files/images/immerse-yourself/AmazingThumb_research_big.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat examines a microscope under colorful lighting in a modern laboratory setting.
+- Keywords: colored, light on subject, soft, low angle photo, rule of third, point of view shot, blurred, gradient, textured, complementary colors, bright colors, two tone, staged, portrait, interior, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.rit.edu/sites/rit.edu/files/images/paragraph/banner-item-2/Emergency-Information.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Snow-covered trees and bushes line a pathway where people walk during a heavy snowfall, creating a serene winter scene.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, light, grayscale, monotone, two tone, candid, landscape, street, photorealism, vintage, incomplete art, wide angle shot, partly focused subject, multiple focal points, low contrast, motion capture, negative space
+
+#### Image 9
+
+<img src="https://www.rit.edu/sites/rit.edu/files/images/paragraph/banner-item-2/Academics.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students collaborates around a table in a classroom, using laptops and tablets with a teacher assisting.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, solid, blurred, light, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.rit.edu/sites/rit.edu/files/inline-images/2023WLS-19.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling woman with long braids, wearing a dark top, against a plain light background.
+- Keywords: natural, soft, light on subject, vertical composition, rule of third, point of view shot, solid, blurred, light, monotone, analogous colors, two tone, portrait, candid, amateur, photorealism, incomplete art, asymmetry, close up shot, shallow depth of field, isolated focal point, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

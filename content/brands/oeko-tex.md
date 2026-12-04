@@ -219,3 +219,88 @@ visual_term_image_urls: {}
 - 请注意：最小留白区“X”是指OEKO-TEX®徽标中 “X”的尺寸。
 - 颜色选择 1. 白底OEKO-TEX®绿色+黑色* XX.XXX.XXXX 机构 XX.XXX.XXXX机构 XX.XXX.XXXX 机构 2. 白底黑色（单色）* XX.XXX.XXXX 机构 XX.XXX.XXXX机构 XX.XXX.XXXX 机构 3. 非白底白色+黑色 XX.XXX.XXXX 机构 XX.XXX.XXXX机构 XX.XXX.XXXX 机构 4. 非白底白色+OEKO-TEX®绿色 XX.XXX.XXXX 机构 XX.XXX.XXXX机构 XX.XXX.XXXX 机构 客户登录系统即可下载标签的每种布局版本。若要使用其他颜色版本，必须先提交到OEKOTEX®进行审批。 黑白色以外的可选单色须经由OEKO-TEX®或负责的检测机构批准。 请将批准请求发送给相关检测机构的联系人 或发送至OEKO-TEX®秘书处： communication@oeko-tex.com *白色背景底色无需印刷
 - 色号 印刷 潘通色卡U 绿色U 黑色U – 潘通色卡C 绿色C 黑色C - CMYK c84 m0 y57 k0 c0 m0 y0 k98 c0 m0 y0 k0 RAL DESIGN 170 60 45 000 30 00 000 90 00 数字应用 RGB r0 g166 b135 r5 g5 b5 r255 g255 b255 HEX #00AC8C #050505 #FFFFFF
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/3/6/csm_STeP_facility_textile_production_6c74717ba5.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Workers in a factory line operate sewing machines, focused on their tasks in a well-lit industrial setting.
+- Keywords: bright, light on subject, soft, rule of third, point of view shot, audience perspective, blurred, textured, light, monotone, analogous colors, bright colors, candid, group, interior, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, isolated focal point, vanishing point, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/a/4/csm_little-girl_301a48b650.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a young child with curly hair covering their mouth, eyes closed, wearing a denim jacket, against a soft, blurred outdoor background.
+- Keywords: natural, soft, light on subject, close up shot, centered composition, point of view shot, blurred, gradient, light, pastel colors, analogous colors, soft colors, portrait, candid, amateur, photorealism, incomplete art, shallow depth of field, isolated focal point, fully focused subject, negative space, soft focus, asymmetry
+
+#### Image 3
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/9/b/csm_Website_16zu9_14_Brand_RGB_g_a30485366d.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist green outline of a brand tag with the word 'Brand' on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, monotone, two tone, aquatic colors, product, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/4/f/csm_New_Regulations_slider_2024_f38bb06b08.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person's hand gently touches tall grass in a sunlit field, with a blurred natural background.
+- Keywords: natural, bright, light on subject, point of view shot, low angle photo, rule of third, blurred, textured, pastel colors, analogous colors, bright colors, candid, botanical, landscape, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, low contrast, negative space
+
+#### Image 5
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/8/b/csm_worldmap-dark-green_501c5b42d0.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist world map in light teal on a white background, with no text or borders, emphasizing global geography in a clean, abstract style.
+- Keywords: bright, soft, light on subject, panorama view, centered composition, bird eye view, solid, transparent, light, monotone, pastel colors, aquatic colors, abstract, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, low contrast
+
+#### Image 6
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/2/e/csm_Meeting_7193bcd64d.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women engaged in a conversation in a bright, professional setting with one woman in focus and others blurred.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, bright colors, analogous colors, autumnal colors, candid, group, portrait, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/8/6/csm_OEKO-TEX_about_us_10_6cf0c2c2d7.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three friends laughing together outdoors on a sunny day, sitting on rocks in a grassy forest area.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, candid, group, portrait, photorealism, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/b/5/csm_OEKO-TEX_about_us_9_c2b5b207b3.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green sweater smiles outdoors, framed by blurred golden foliage with bright natural light and a soft background.
+- Keywords: natural, bright, light on subject, framed image, rule of third, point of view shot, blurred, textured, bright colors, analogous colors, autumnal colors, portrait, candid, botanical, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, motion capture
+
+#### Image 9
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/3/a/csm_laboratory_tests_eco_passport_6127e6c24d.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female scientist in a lab holds a purple liquid in a flask, wearing safety glasses and gloves, with a blurred male colleague in the background.
+- Keywords: bright, soft, light on subject, rule of third, framed image, audience perspective, blurred, solid, bright colors, analogous colors, two tone, candid, portrait, interior, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, bokeh effect, motion blur, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.oeko-tex.com/fileadmin/_processed_/c/2/csm_Chemical-products_02dce38c63.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of conical flasks with colorful liquids and solids, arranged on a reflective white surface under bright, even lighting.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, rule of third, solid, light, transparent, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, abstract, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+

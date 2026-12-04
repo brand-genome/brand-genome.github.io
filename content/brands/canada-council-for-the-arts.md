@@ -283,6 +283,91 @@ visual_term_image_urls: {}
 - Do not use the logo in one language
 - Do not separate or reposition components of the logo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://canadacouncil.ca/-/media/Images/CCA/Development/Building_mini.jpg?h=315&amp;iar=0&amp;w=600&amp;hash=38E97956DCD79DDB2B4A6FC40B67B875" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street view showing historic buildings alongside a modern glass skyscraper under a clear blue sky.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, solid, bright colors, complementary colors, analogous colors, architectural, historical, street, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://canadacouncil.ca/-/media/Images/CCA/Ajagemo/People-Places-Things/Large/meredith_carruthers.jpg?mw=330&amp;mh=660&amp;hash=3B7FF3ED2B3C1797F0D10BBC906A0AE9" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a colorful shirt leans over a table with books and a vintage typewriter in a bright, minimalist indoor setting.
+- Keywords: bright, soft, light on subject, rule of third, vertical composition, audience perspective, solid, light, bright colors, autumnal colors, complementary colors, candid, still-life, interior, vintage, text heavy, photorealism, fully focused subject, mid shot, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://canadacouncil.ca/-/media/Images/CCA/Ajagemo/ComingIntoSight/Gallery/23_4-0024_Briard_Annie.jpg?mw=330&amp;mh=660&amp;hash=E3B1059B780550B29D0F99158403E992" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, abstract landscape at sunset with glowing colors, blurred textures, and silhouetted trees on a hillside.
+- Keywords: natural, colored, light on subject, low angle photo, rule of third, vertical composition, gradient, textured, blurred, sunset colors, analogous colors, bright colors, landscape, sky, abstract, illustration, incomplete art, partly focused subject, radial blur, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://canadacouncil.ca/-/media/Images/CCA/Ajagemo/Thunderstruck/McLaughlin.jpg?mw=330&amp;mh=660&amp;hash=AB3DB96559C614D90B52D582BCF9E286" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three dancers in motion with broom-like props in a studio setting, captured with soft lighting and minimal background.
+- Keywords: studio, light on subject, soft, centered composition, rule of third, audience perspective, solid, dark, light, monotone, grayscale, two tone, staged, action, abstract, photorealism, motion capture, asymmetry, fully focused subject, multiple focal points, wide angle shot, negative space
+
+#### Image 5
+
+<img src="https://canadacouncil.ca/-/media/Images/CCA/Prizes/York-Wilson-Endowment-Award/OG_YorkWilson_CultureSantiago.png?mw=677&amp;hash=463327B7AD64D39713509E918924DE4D" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A miniature diorama inside an open vintage case depicting a lively indoor scene with small figurines engaged in various activities.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, framed image, solid, textured, wood, bright colors, analogous colors, complementary colors, still-life, product, staged, vintage, illustration, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://canadacouncil.ca/-/media/Images/CCA/Portraits/Senior_Management/LiseAnnJohnson.jpg?h=450&amp;iar=0&amp;w=330&amp;hash=C7F37CB0870E0D5D6913600C48A0DC77" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with gray hair and glasses in a red top poses with arms crossed against a solid magenta background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, colored, bright colors, complementary colors, two tone, portrait, staged, fashion, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://instrumentbank.canadacouncil.ca/-/media/Images/Mib/WinnerBios/2023/Alice_Haekyo_Lee_bio_image.jpg?h=609&amp;iar=0&amp;w=718&amp;hash=5F9FEE7C624F3987DBDBF7A066E4245B" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman in overalls holds a violin, standing near a modern staircase with glass railings, illuminated by natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, transparent, blurred, solid, pastel colors, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, illustration, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://canadacouncil.ca/-/media/Images/CCA/Ajagemo/Thresholds/Michel_de_Broin_04.jpg?mw=330&amp;mh=660&amp;hash=94528AB03DC43148ECD62266B907B73C" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman stands beside a row of blue and silver exercise machines in a modern, well-lit indoor fitness facility.
+- Keywords: moderate, soft, light on subject, rule of third, centered composition, point of view shot, solid, textured, dark, monotone, two tone, analogous colors, architectural, interior, candid, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 9
+
+<img src="https://canadacouncil.ca/-/media/Images/CCA/Ajagemo/ResistantFibres/0466_hr-600.jpg?h=983&amp;iar=0&amp;w=600&amp;hash=D60F10DE3342CE7DBF0E534DB8500909" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A textured abstract tapestry with a bold black X, pastel background, and text at the bottom, displayed vertically against a white wall.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, textured, pattern, light, pastel colors, analogous colors, two tone, abstract, still-life, product, incomplete art, illustration, text heavy, fully focused subject, isolated focal point, close up shot, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://canadacouncil.ca/-/media/Images/CCA/Corporate/Reports/Annual/2023-24-Annual-Report.png?h=279&amp;iar=0&amp;w=218&amp;hash=A97A6A469DA371048B47DFA57AE5D5B4" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract circular design on a gradient background with text indicating a 2023-24 annual report.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, symmetric, gradient, textured, solid, bright colors, complementary colors, analogous colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

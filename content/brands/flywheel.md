@@ -258,3 +258,88 @@ visual_term_image_urls: {}
 - The maximum size of our logo is infinite, while the minimum size stops at 1 inch wide for print (150 px for web).
 - We offer an even smaller, more simplified version of our logo that can be used as a bug for even smaller productions. It has six prongs, a heavier weight, and is tracked out more than the primary version.
 - min size = ½ in or 80 px
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://embed-ssl.wistia.com/deliveries/4ed5bd81f683c4e0a134ee5de8c0e3d7.jpg?image_crop_resized=640x360" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles at her laptop on a white desk with a blue backdrop, surrounded by a globe, mug, and books.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, vertical composition, solid, textured, bright, bright colors, aquatic colors, analogous colors, staged, portrait, still-life, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://getflywheel.com/wp-content/themes/flywheel15/images/support/support-luke@2x.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a yellow hard hat and black jacket holds a laptop and a branded mug against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, monotone, two tone, bright colors, portrait, staged, product, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://getflywheel.com/wp-content/themes/flywheel15/images/tour/blueprints-screenshot1@2x.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a website dashboard displaying various site blueprints with text labels and thumbnail previews.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, bright colors, two tone, product, still-life, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://getflywheel.com/wp-content/uploads/2021/03/help-doc-cyberduck-settings-300x225.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Cyberduck SFTP connection dialog box with server, username, and password fields filled in.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://localwp.com/wp-content/uploads/2021/06/log-into-local-account-768x499.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a local web development dashboard for 'Larry's Web Shop' with site settings and navigation menu.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, product, staged, abstract, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://getflywheel.com/wp-content/uploads/2019/11/the-ultimate-wordpress-ecommerce-performance-guide-COVER.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated book cover for 'The ultimate WordPress eCommerce performance guide' with abstract geometric designs.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, framed image, solid, pattern, bright colors, analogous colors, aquatic colors, product, abstract, still-life, illustration, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://getflywheel.com/wp-content/themes/flywheel15/images/tour/sftp-screenshot1@2x.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of an SFTP directory listing with four folders on a clean, light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://getflywheel.com/wp-content/themes/flywheel15/images/agencies/Novella-Brandhouse-Header_AT_High-Res-opt@2x.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals pose together at a white table with a laptop, notebook, and mug against a bright pink background.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, vertical composition, solid, colored, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://getflywheel.com/wp-content/uploads/2020/11/MySQL-workbench-connection-settings-266x190.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a database connection setup window with SSH and MySQL configuration fields on a dark interface.
+- Keywords: dark, moderate, soft, centered composition, vertical composition, point of view shot, solid, textured, grayscale, monotone, two tone, product, still-life, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, multiple focal points, high contrast, low saturation, asymmetry
+
+#### Image 10
+
+<img src="https://getflywheel.com/wp-content/uploads/2017/06/ebook-cover-50-sites.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue book cover with bold text and patterned background promoting a guide to managing 50+ WordPress sites with Flywheel.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, monotone, aquatic colors, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, artificial shadow
+

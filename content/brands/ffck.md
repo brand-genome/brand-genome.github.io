@@ -158,6 +158,91 @@ visual_term_image_urls: {}
 - ATTENTION : Pour chaque utilisation du logotype, il est important d'utiliser le fichier .eps de la charte graphique. Le logotype ne doit en aucun cas, être redessiné ou modifié.
 - Tout document conçu à partir de cette identité visuelle, doit être validé par la Direction de la communication de la Fédération Française de Canoë-Kayak, avant sa parution.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ffck.org/wp-content/uploads/2026/04/21-1-819x1024.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A turquoise kayak is displayed against a blue background with promotional text, highlighting its features and availability.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, gradient, bright colors, aquatic colors, analogous colors, product, staged, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.ffck.org/wp-content/uploads/2024/05/Plan-de-travail-2-100-215x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional poster for a 2024 Olympic and Paralympic event in Torcy, featuring sports, activities, and a photo of children holding a canoe kayak sign.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, pastel colors, bright colors, two tone, candid, group, amateur, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.ffck.org/wp-content/uploads/2018/08/DL_P2-300x124.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in life vests paddle a raft on a river, led by a drummer at the front.
+- Keywords: natural, moderate, soft, point of view shot, audience perspective, centered composition, textured, dark, blurred, bright colors, aquatic colors, complementary colors, action, group, candid, photorealism, live stage, incomplete art, wide angle shot, multiple focal points, fully focused subject, motion capture, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.ffck.org/wp-content/uploads/2024/07/annemasse4-300x187.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A kayaker in an orange jacket and red helmet paddles a red kayak loaded with trash on a river, with a bridge and trees in the background.
+- Keywords: natural, bright, light on subject, point of view shot, low angle photo, rule of third, textured, blurred, dark, bright colors, autumnal colors, complementary colors, action, landscape, candid, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.ffck.org/wp-content/uploads/2024/08/Maxence-BAROUH-768x768.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A framed portrait of Maxence Barouh celebrating a bronze medal in canoe sprint, set against a textured blue background with bold text and logos.
+- Keywords: natural, light on subject, soft, centered composition, framed image, vertical composition, textured, pattern, dark, monotone, analogous colors, aquatic colors, portrait, staged, action, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.ffck.org/wp-content/uploads/2021/08/20210805-02023_Tokyo.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female kayaker in a white kayak paddles vigorously on a sunny day, splashing water, with buoys visible in the background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, rule of third, blurred, textured, bright colors, aquatic colors, complementary colors, action, candid, sports, photorealism, motion capture, isolated focal point, fully focused subject, shallow depth of field, high contrast, high saturation
+
+#### Image 7
+
+<img src="https://www.ffck.org/wp-content/uploads/2021/08/20210807-03821_Tokyo-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four female athletes in a kayak race, paddling in sync on a water course with splashes and buoys visible.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, rule of third, blurred, textured, wood, bright colors, complementary colors, aquatic colors, action, group, candid, photorealism, motion capture, asymmetry, fully focused subject, shallow depth of field, multiple focal points, high contrast
+
+#### Image 8
+
+<img src="https://www.ffck.org/wp-content/uploads/2018/01/CDESI-FFCK-CANOE-KAYAK-300x212.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brochure cover for a canoe-kayak and nature sports plan, featuring river scenes, kayakers, and text overlays.
+- Keywords: natural, bright, soft, centered composition, vertical composition, framed image, blurred, textured, transparent, aquatic colors, analogous colors, bright colors, action, landscape, amateur, graphic design, typography, text heavy, multiple focal points, partly focused subject, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.ffck.org/wp-content/uploads/2024/09/Design-sans-titre-2-240x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling athlete holds a medal and flowers outdoors, wearing a navy jacket with a blue ribbon, against a blurred green background.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, blurred, textured, green, bright colors, analogous colors, complementary colors, portrait, candid, staged, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.ffck.org/wp-content/uploads/2015/12/Banner_FR_Campaign_Tickets-300x40.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional banner for Paris 2024 Olympics and Paralympics with new tickets available, featuring logos, text, and a patterned dark background.
+- Keywords: bright, moderate, light on subject, centered composition, panorama view, horizontal composition, pattern, solid, dark, two tone, analogous colors, graphic design, typography, product, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

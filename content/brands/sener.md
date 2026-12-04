@@ -80,6 +80,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.group.sener/wp-content/uploads/2022/05/respira-tablet-sener.gif" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a tablet displaying a data dashboard with maps and charts, set against a blurred indoor background with natural light.
+- Keywords: natural, bright, light on subject, point of view shot, corner shot, high angle photo, blurred, textured, wood, analogous colors, bright colors, two tone, product, candid, still-life, text heavy, graphic design, photorealism, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://senerhk.com/static/upload/image/20241102/1730559373285429.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product display of DL vertical multi-stage stainless steel pumps with text overlay on a blue and gray background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, gradient, dark, two tone, monotone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.senerhk.com/static/upload/image/20241029/1730193512511246.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale product shot of an industrial pump with a motor, mounted on a base, against a plain background.
+- Keywords: studio, light on subject, moderate, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://senerhk.com/static/upload/image/20250429/1745896161190984.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray industrial pump with an orange coupling, mounted on a base, photographed against a white background.
+- Keywords: studio, light on subject, soft, centered composition, high angle photo, vertical composition, solid, transparent, light, two tone, monotone, grayscale, product, still-life, staged, photorealism, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.senerhk.com/static/upload/image/20241029/1730192920378098.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale product shot of an industrial pump with a motor, mounted on a base, against a plain background.
+- Keywords: studio, light on subject, moderate, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://senerhk.com/static/upload/image/20241029/1730193512511246.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale product shot of an industrial pump with a motor, mounted on a base, against a plain background.
+- Keywords: studio, light on subject, moderate, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.senerhk.com/static/upload/image/20241029/1730192934515284.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Firefighters in full gear spray water from hoses during a training exercise on a sunny day in an urban setting.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, action, street, candid, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://senerhk.com/static/upload/image/20241029/1730192920378098.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale product shot of an industrial pump with a motor, mounted on a base, against a plain background.
+- Keywords: studio, light on subject, moderate, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.senerhk.com/static/upload/image/20250429/1745896161190984.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray industrial pump with an orange coupling, mounted on a base, photographed against a white background.
+- Keywords: studio, light on subject, soft, centered composition, high angle photo, vertical composition, solid, transparent, light, two tone, monotone, grayscale, product, still-life, staged, photorealism, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://senerhk.com/static/upload/image/20241029/1730192954708852.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product display of DL vertical multi-stage stainless steel pumps with text overlay on a blue and gray background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, gradient, dark, two tone, monotone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

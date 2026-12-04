@@ -379,6 +379,91 @@ visual_term_image_urls: {}
 - Extended Schedule.
 - Allow sufficient time for the creation of alternate formats — including proofing and review by an accessibility expert.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://nursing.umich.edu/sites/default/files/content/migrated/page/other/image/home_msn.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in a clinical setting interact with a pregnant patient lying on an examination table, with one holding a mug and another writing notes.
+- Keywords: bright, soft, light on subject, point of view shot, low angle photo, centered composition, blurred, textured, wood, pastel colors, analogous colors, bright colors, candid, group, amateur, photorealism, incomplete art, text heavy, mid shot, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://ro.umich.edu/sites/default/files/styles/link_box/public/RO_35.jpg?itok=rMV-frRC" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark wooden staircase with paneling and a handrail, illuminated by natural light from windows, showcasing classic architectural details.
+- Keywords: natural, moderate, light on subject, vertical composition, centered composition, framed image, wood, textured, dark, monotone, two tone, architectural, interior, historical, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://ro.umich.edu/sites/default/files/styles/link_box/public/RO_11.jpg?itok=Bj0DTzWC" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a stone building facade with a coat of arms and engraved text, partially blurred autumn leaves in foreground.
+- Keywords: natural, soft, light on subject, low angle photo, corner shot, vertical composition, textured, blurred, dark, monotone, autumnal colors, grayscale, architectural, historical, still-life, text heavy, typography, vintage, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://umich.edu/media/images/sidebar-images/facstaff-mhealthy-2016.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue shirt sits in a stadium, wearing glasses and hoop earrings, with a blurred background and selective color on her shirt.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, low angle photo, blurred, textured, pattern, grayscale, two tone, monotone, portrait, candid, amateur, photorealism, text heavy, typography, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://fordschool.umich.edu/sites/default/files/styles/large/public/2024-08/vote-here-aqui-featured-1090x681.jpg?itok=OYxlKyBx" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bilingual 'Vote Here / Vote Aquí' sign with red and blue bars, black text on white background, centered and framed.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, solid, transparent, light, two tone, complementary colors, bright colors, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://ro.umich.edu/sites/default/files/styles/section/public/RO_117.jpg?itok=OOFF9FB3" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People working on laptops at outdoor tables in front of a glass building with colorful, patterned window art.
+- Keywords: natural, bright, soft, audience perspective, centered composition, rule of third, transparent, pattern, textured, bright colors, aquatic colors, complementary colors, candid, street, interior, graphic design, wave pattern, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://ro.umich.edu/sites/default/files/styles/section/public/RO_47.jpg?itok=51-a1gOQ" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone building entrance with wooden doors, framed by green shrubs and trees under natural daylight.
+- Keywords: natural, moderate, light on subject, centered composition, panorama view, framed image, textured, solid, background as frame, analogous colors, autumnal colors, two tone, architectural, botanical, historical, photorealism, vintage, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://careers.umich.edu/sites/default/files/styles/large/public/images/professor_23.jpg?itok=14Vj46tu" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaking outdoors in front of a stone building, with students seated on benches in the background, framed by green leaves.
+- Keywords: natural, bright, light on subject, framed image, rule of third, centered composition, textured, blurred, wood, bright colors, analogous colors, candid, group, amateur, photorealism, incomplete art, live stage, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://giving.studentlife.umich.edu/sites/default/files/styles/triblock_image/public/2023-03/Trotter_0.jpg?itok=NyADUBbq" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern brick and glass building entrance with a blue welcome mat and white canopy on a sunny day.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, corner shot, textured, solid, bright colors, analogous colors, two tone, architectural, interior, still-life, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://campusinfo.umich.edu/sites/default/files/styles/triblock_image/public/2023-04/20140828-Canon40D-00842.jpg?itok=gfABoIVJ" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young men discussing a paper in a modern indoor space with others in the background.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, wood, blurred, monotone, pastel colors, analogous colors, candid, amateur, street, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

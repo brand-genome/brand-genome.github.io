@@ -219,3 +219,88 @@ visual_term_image_urls: {}
 
 - Our tagline is an expression of our brand. “Attainable luxury” speaks to our commitment to creating moments of comfort and ease, beauty and elegance, refinement and sophistication every day through customized bedding options.
 - The tagline is best used for placements that benefit from the additional context it provides, such as areas of limited space and materials where the brand is new to the audience.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://maloufhome.com/cdn/shop/files/MM10QQNE38GB-neve10incoolsync-ENcroppedstraightWEB.jpg?v=1730929432" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden bed frame with a gray mattress is shown in a well-lit room with a textured rug and white paneled walls.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, high angle photo, solid, textured, wood, two tone, analogous colors, monotone, product, interior, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://maloufhome.com/cdn/shop/files/MA25TX-Bamboo-EN3qtsplitWEB_224x224_crop_center.jpg?v=1731093267" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neatly arranged bed with beige linens in a modern bedroom with natural light and minimalist decor.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, monotone, analogous colors, pastel colors, interior, product, staged, photorealism, incomplete art, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://maloufhome.com/cdn/shop/files/LinenBlend_SecureFit_960x960_crop_center.webp?v=1776807005" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of hands fitting a white fitted sheet on a mattress, highlighting extra-thick elastic bands for secure fit.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, vertical composition, textured, solid, light, monotone, two tone, grayscale, product, staged, interior, graphic design, text heavy, photorealism, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://maloufhome.com/cdn/shop/files/S655-03_948078f1-ffbc-4b53-be6f-3c41f97b169f_375x375_crop_center.jpg?v=1774632469" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product image showcasing a modern adjustable bed with features like USB-C ports, underbed lighting, and massage functions.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, staged, interior, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://maloufhome.com/cdn/shop/files/STE255TXAB-E255-EN3qttalenttiltWIDE_375x249_crop_center.jpg?v=1750272364" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple in a modern bedroom; man reading in bed, woman adjusting bedding, with gray panel walls and matching bedside lamps.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, pattern, solid, monotone, analogous colors, pastel colors, interior, staged, product, photorealism, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://maloufhome.com/cdn/shop/files/ZZQQX2CG-convolution-ENstraightCROP_640x640_crop_center.jpg?v=1755720011" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neatly made bed with white linens and pillows against a dark gray upholstered headboard in a minimalist bedroom setting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, textured, solid, dark, monotone, two tone, grayscale, interior, product, staged, photorealism, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://maloufhome.com/cdn/shop/files/MA02QQCRCS-classiccottonsheetset-ENtalent3qtWEB_375x375_crop_center.jpg?v=1750269309" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits in a cozy, well-lit bedroom with neutral tones, holding a mug, surrounded by soft bedding and natural light from a window.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, dark, solid, monotone, analogous colors, pastel colors, interior, staged, product, photorealism, fully focused subject, wide angle shot, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://maloufhome.com/cdn/shop/files/MA0001UPLQQCH-thindeckuphpfbed-ENcroppedstraightWEB_770x770_crop_center.jpg?v=1769547495" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern bed with a Malouf mattress, styled with pillows and a throw, in a minimalist bedroom setting.
+- Keywords: soft, natural, light on subject, low angle photo, centered composition, vertical composition, solid, light, textured, analogous colors, two tone, monotone, interior, product, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://maloufhome.com/cdn/shop/files/ZZKKMPCCLT-carboncool-EN3qtWEBcrop-2256_960x960_crop_center.jpg?v=1730936502" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern bedroom with a tufted headboard, gray linens, and a teal polka-dot pillow, styled with soft lighting and dark walls.
+- Keywords: soft, moderate, light on subject, corner shot, vertical composition, centered composition, textured, dark, solid, monotone, analogous colors, pastel colors, interior, staged, product, photorealism, graphic design, incomplete art, fully focused subject, mid shot, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://maloufhome.com/cdn/shop/files/showroom-newyork-thumb_320x320_crop_center.jpg?v=1747237203" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern conference room with a marble table, leather chairs, and large windows, featuring natural light and a colorful wall display.
+- Keywords: bright, natural, soft, centered composition, audience perspective, vertical composition, textured, pattern, two tone, analogous colors, bright colors, interior, staged, architectural, photorealism, graphic design, symmetric, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space
+

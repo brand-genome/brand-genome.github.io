@@ -311,6 +311,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.oneblood.org/content/dam/oneblood/marketing/programs/specialty/sickle-cell/sickle-cell-santonio-video-cover.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals in lab attire examine a biohazard cabinet in a brightly lit laboratory hallway.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, solid, light, transparent, bright colors, analogous colors, two tone, candid, interior, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.oneblood.org/content/dam/oneblood/graphics/images/video-cover-donor-portal-wb.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person interacts with a smartphone displaying a blood challenge progress bar, with bold text overlay and a blurred dark background.
+- Keywords: soft, light on subject, moderate, point of view shot, centered composition, audience perspective, blurred, dark, solid, monotone, two tone, staged, product, portrait, graphic design, typography, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.oneblood.org/content/dam/oneblood/marketing/stories/share-your-story/recipient/khalil-CBC-D8240014-MOB.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman holds a young child who grips a football, both looking at the camera in a bright, natural outdoor setting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright, bright colors, analogous colors, complementary colors, portrait, candid, group, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.oneblood.org/content/dam/oneblood/graphics/video-covers/video-cover-careers-med-tech.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A medical technologist in blue scrubs works in a lab with equipment, wearing protective gear and handling samples.
+- Keywords: bright, light on subject, soft, high angle photo, centered composition, point of view shot, textured, solid, bright colors, analogous colors, aquatic colors, portrait, staged, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.oneblood.org/content/dam/oneblood/graphics/video-covers/video-cover-TYT.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful circular graphic with concentric rings on a teal gradient background, centered and symmetrically composed.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, symmetric, gradient, solid, light, bright colors, analogous colors, aquatic colors, abstract, still-life, graphic design, illustration, fully focused subject, isolated focal point, close up shot, negative space, high saturation
+
+#### Image 6
+
+<img src="https://oneblood.scene7.com/is/image/oneblood/1080_Mike-Family-IAOB.jpg?qlt=82&amp;wid=426&amp;ts=1729696578157&amp;dpr=off" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people smiling while holding a white t-shirt with 'I am OneBlood.' printed on it, indoors with curtains in the background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, textured, pattern, solid, monotone, two tone, bright colors, group, portrait, staged, photorealism, text heavy, typography, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, neutral density filter
+
+#### Image 7
+
+<img src="https://www.oneblood.org/content/dam/oneblood/graphics/video-covers/video-cover-Opos.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D golden droplet with 'O+' in white, set against a blue gradient background, representing blood type O positive.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, bright colors, complementary colors, aquatic colors, product, still-life, staged, graphic design, typography, illustration, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.oneblood.org/content/dam/oneblood/marketing/stories/i-am-oneblood/video-cover-Alexandra.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with braided hair in a red cardigan stands against a blue gradient background with text introducing her as Alexandra.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, bright colors, complementary colors, analogous colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://oneblood.scene7.com/is/image/oneblood/1080_Jackson-IAOB.jpg?qlt=82&amp;ts=1729696577849&amp;dpr=off" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young man in a white t-shirt with 'I am OneBlood.' text, posing outdoors with a blurred green background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, two tone, analogous colors, portrait, staged, fashion, photorealism, text heavy, typography, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.oneblood.org/content/dam/oneblood/graphics/video-covers/video-cover-careers-phlebotomist2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A phlebotomist draws blood from a seated patient in a clinical setting with medical equipment visible in the background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, solid, blurred, light, bright colors, analogous colors, complementary colors, candid, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

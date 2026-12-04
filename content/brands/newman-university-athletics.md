@@ -157,3 +157,88 @@ visual_term_image_urls: {}
 - The full primary marks and NU Jet Mark are our main athletics logos. Use these whenever possible.
 - The full primary mark has a version using only two Pantone colors plus white, to be used when having the full color suite would be too costly or impractical.
 - The NU Jet Mark also has a version using only two Pantone colors plus white, to be used when having the full color suite would be too costly or impractical.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://news.newmanu.edu/wp-content/uploads/2026/05/1-6-1568x882.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of graduates in academic regalia pose together in front of a Newman University banner indoors.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, textured, light, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://news.newmanu.edu/wp-content/uploads/2025/07/Sloppy-Joes-1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight people posing together on a stage set with furniture and curtains, smiling for the camera.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, solid, dark, bright colors, complementary colors, autumnal colors, group, staged, live stage, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, asymmetry
+
+#### Image 3
+
+<img src="https://news.newmanu.edu/wp-content/uploads/2026/05/1-8-1568x882.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in caps and gowns at a ceremony, smiling and holding diplomas, with a large audience in the background.
+- Keywords: light on subject, moderate, soft, audience perspective, rule of third, centered composition, blurred, dark, textured, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, live stage, staged, fully focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://news.newmanu.edu/wp-content/uploads/2026/05/1-1-1568x882.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical students in scrubs practice patient care in a simulation room with monitors and medical equipment visible through glass.
+- Keywords: bright, soft, light on subject, framed image, point of view shot, audience perspective, transparent, solid, textured, bright colors, analogous colors, monotone, candid, interior, staged, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://news.newmanu.edu/wp-content/uploads/2025/11/1-8-1568x882.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group celebrates in an office with confetti, holding signs and spraying bottles, capturing a joyful, energetic moment.
+- Keywords: bright, light on subject, soft, centered composition, low angle photo, audience perspective, solid, textured, light, bright colors, pastel colors, complementary colors, group, candid, action, text heavy, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, motion capture
+
+#### Image 6
+
+<img src="https://news.newmanu.edu/wp-content/uploads/2025/05/Baccalaureate-Mass-600x360.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A church interior during a religious service with congregation, altar, and choir visible from an elevated audience perspective.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, high angle photo, solid, textured, wood, monotone, analogous colors, pastel colors, interior, group, live stage, photorealism, staged, historical, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 7
+
+<img src="https://news.newmanu.edu/wp-content/uploads/2025/06/1-11-600x503.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium in front of branded banners, viewed from behind two audience members.
+- Keywords: moderate, light on subject, soft, point of view shot, audience perspective, centered composition, pattern, blurred, solid, analogous colors, two tone, bright colors, candid, portrait, live stage, text heavy, photorealism, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://news.newmanu.edu/wp-content/uploads/2026/04/Untitled-design-3-1568x882.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young men in blue team shirts holding tennis rackets on a sunny outdoor court, smiling at the camera.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, blurred, bright colors, complementary colors, analogous colors, portrait, group, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://news.newmanu.edu/wp-content/uploads/2026/05/1-10-1568x882.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduate receives a diploma at Newman University's commencement ceremony, surrounded by faculty in academic regalia.
+- Keywords: light on subject, moderate, soft, audience perspective, centered composition, rule of third, dark, solid, blurred, bright colors, complementary colors, analogous colors, live stage, candid, group, photorealism, text heavy, typography, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://newmanu.edu/numedia/images/misc/computer-science-1-square-sq.jpg#joomlaImage://local-numedia/images/misc/computer-science-1-square-sq.jpg?width=800&amp;height=800" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in glasses and a plaid shirt works at a computer in a modern office with blurred background monitors.
+- Keywords: soft, light on subject, natural, rule of third, point of view shot, audience perspective, blurred, textured, dark, analogous colors, monotone, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+

@@ -294,3 +294,88 @@ visual_term_image_urls: {}
 - The following rules are a guide to managing relationships between the Pride Mark and its potential partners, supporters or related organisations.
 - In situations where there is more than one logo supporting or collaborating with the Pride Mark, consistency and clarity are the priority.
 - The rules for scale and position are based on the Clear Space guidelines and a proportionate scaling approach. The overall volume is the guide to the scale of the other logos in the lock-up, as shown in the diagram below.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/2021-11/Maun-%289%29.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a boat cruising down a wide river surrounded by lush greenery under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, aquatic colors, bright colors, analogous colors, landscape, candid, amateur, photorealism, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/styles/2700_x_250/public/2021-07/KANANA%201.jpg?itok=-66eHXDp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An outdoor evening table setting with glowing lanterns, wooden chairs, and bottles, softly lit against a blurred natural background.
+- Keywords: colored, soft, light on subject, panorama view, audience perspective, rule of third, blurred, textured, dark, sunset colors, analogous colors, warm tones, still-life, staged, interior, vintage, photorealism, incomplete art, shallow depth of field, bokeh effect, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/styles/1200/public/2021-07/6000%20seater%20Convention%20Center%20.JPG?itok=ANhKfjz-" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A spacious, modern interior hall with a geometric ceiling, polished floor, and stage at the far end, illuminated by natural and recessed lighting.
+- Keywords: bright, natural, soft, centered composition, high angle photo, vertical composition, textured, pattern, solid, monotone, analogous colors, two tone, architectural, interior, still-life, photorealism, symmetric, wave pattern, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/styles/tabs_slideshow/public/2021-11/%20.jpg?itok=LegNlsB1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person on an ATV rides through a dry grassland with scattered trees under a bright, partly cloudy sky.
+- Keywords: natural, bright, light on subject, rule of third, high angle photo, vertical composition, textured, blurred, autumnal colors, analogous colors, two tone, landscape, action, candid, photorealism, incomplete art, wide angle shot, partly focused subject, multiple focal points, negative space, asymmetry, low saturation
+
+#### Image 5
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/styles/1200/public/2021-07/0Camp-Kalahari---Aerial-layout-of-camp.jpg?itok=8QwIT5Ts" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a dry savanna landscape with scattered huts and winding paths under warm golden light.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, solid, autumnal colors, analogous colors, monotone, landscape, architectural, candid, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/styles/1200/public/2021-07/1340.jpg?itok=uP41qzN0" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bathroom corner with a shower enclosure, tiled wall, and a framed mirror on a plain wall.
+- Keywords: moderate, light glare, light on subject, corner shot, vertical composition, altered perspective, solid, textured, light, monotone, grayscale, two tone, interior, architectural, amateur, photorealism, incomplete art, vintage, wide angle shot, fully focused subject, multiple focal points, low saturation, low contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/styles/2700_x_250/public/2021-07/50954900.jpg?itok=Ww8kGwsI" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lush green tree with hanging roots frames a beige architectural structure in a bright, natural outdoor setting.
+- Keywords: natural, bright, soft, panorama view, framed image, rule of third, textured, solid, blurred, analogous colors, two tone, bright colors, botanical, architectural, landscape, photorealism, incomplete art, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/styles/260_x_310/public/2021-11/KTP-%2816%29_1.jpg?itok=vVzfGupl" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a red, textured landscape with sparse green vegetation, showcasing natural earth tones and rugged terrain.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, solid, autumnal colors, analogous colors, two tone, landscape, abstract, amateur, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/styles/1200/public/2021-11/CKGR%20%282%29.jpg?itok=grs4lhIG" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two ostriches standing in a dry savanna with green shrubs in the blurred background under natural daylight.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, blurred, textured, monotone, analogous colors, two tone, landscape, candid, wildlife, photorealism, illustration, shallow depth of field, partly focused subject, bokeh effect, low saturation, asymmetry
+
+#### Image 10
+
+<img src="https://www.botswanatourism.co.bw/sites/default/files/styles/2700_x_250/public/2021-11/DJI_0735.JPG?itok=1Wq595zr" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a winding path through lush greenery and a narrow waterway in a natural savanna landscape.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, high angle photo, textured, bright colors, analogous colors, aquatic colors, landscape, botanical, amateur, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+

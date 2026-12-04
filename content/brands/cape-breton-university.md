@@ -303,6 +303,91 @@ visual_term_image_urls: {}
 - Gibson is our primary brand font family. Use this font for both print and digital content applications. Gibson is available in a range of weights: light, book, medium and bold with corresponding italics.
 - When the primary brand fonts are unavailable, the Arial font family is an acceptable substitution. For tighter fitting compositions, Arial Narrow can be utilized.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.cbu.ca/wp-content/uploads/2026/03/2-Heightened-Scrutiny-1600x900.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium in front of a classical building with columns, likely a courthouse or government building.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, centered composition, blurred, textured, solid, monotone, two tone, grayscale, portrait, candid, historical, photorealism, live stage, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.cbu.ca/wp-content/uploads/2024/11/Matthew-MacLeod-768x1069.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a beige hoodie with 'Cape Breton University 50 Years' text stands in front of white blinds, captured in a natural, centered portrait.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, light, monotone, two tone, pastel colors, portrait, amateur, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, low contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.cbu.ca/wp-content/uploads/2021/10/06-MyApplications_Edit_Status_Desktop.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of an application dashboard showing a 'My Applications' section with a started application and status highlighted.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, analogous colors, bright colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://d1qywhc7l90rsa.cloudfront.net/accounts/155732/profiles/149841/Mitchell-Jabalee.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a mustache and dark hair wearing a light blue shirt and a gold necklace, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, pastel colors, monotone, two tone, portrait, staged, amateur, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.cbu.ca/wp-content/uploads/2026/05/Hon-Doc-Spring-2026-photo-941x1200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of an elderly man in clerical attire, photographed against a plain light background with soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, monotone, two tone, grayscale, portrait, staged, historical, photorealism, vintage, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.cbu.ca/wp-content/uploads/2026/04/Anisko-10-800x533.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a white uniform jumps to shoot while being defended by an opponent in green, during a game in a crowded arena.
+- Keywords: bright, light on subject, hard, low angle photo, centered composition, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, negative space
+
+#### Image 7
+
+<img src="https://www.cbu.ca/wp-content/uploads/2026/05/Dan-in-the-Lab-cropped-1600x517.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in white lab coats pose for a selfie in a bright, clean laboratory setting.
+- Keywords: bright, light on subject, soft, point of view shot, panorama view, altered perspective, solid, light, monotone, bright colors, two tone, group, selfie, candid, photorealism, text heavy, staged, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.cbu.ca/wp-content/uploads/2020/06/Omar-Speaking-1-800x533.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks at a podium during an event honoring Omar Tag El-Din, with a colorful presentation screen and stage lighting in the background.
+- Keywords: colored, light on subject, soft, centered composition, audience perspective, vertical composition, textured, blurred, dark, bright colors, complementary colors, analogous colors, live stage, candid, portrait, text heavy, graphic design, typography, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.cbu.ca/wp-content/uploads/2021/06/Step-3-800x407.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of an email interface showing a waitlist seat notification with a highlighted registration link.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, monotone, two tone, grayscale, still-life, product, abstract, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.cbu.ca/wp-content/uploads/2026/05/Carter-Brown-1600x1066.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in academic regalia with a black and yellow sash, photographed against a dark studio background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, two tone, complementary colors, analogous colors, portrait, staged, professional, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

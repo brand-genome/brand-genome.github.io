@@ -422,6 +422,91 @@ visual_term_image_urls: {}
 - Visual material for Diskriminationslinjen should follow the overall visual identity, using the same fonts, colours, and design principles to ensure a cohesive and recognizable presence across platforms.
 - Images should be the primary design element, creating strong visual impact and reinforcing our messaging. Designs should be clear, engaging, and aligned with the tone of our communication.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.humanrights.dk/files/styles/portrait_03/public/media/image/Annotation%202025-12-15%20075533.jpg?h=e82c2355&amp;itok=GQ40E7Sp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist cover design for a guide on Fundamental Rights Impact Assessments under the EU AI Act, featuring text and geometric patterns.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, pattern, light, monotone, two tone, pastel colors, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, negative space, asymmetry, low contrast
+
+#### Image 2
+
+<img src="https://www.humanrights.dk/files/styles/common_04/public/media/image/REPORT.JPG?itok=_uQWltyL" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster with a magnifying glass over SDG wheel and text about human rights and 2030 agenda.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, bright colors, complementary colors, two tone, graphic design, illustration, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.humanrights.dk/files/styles/landscape_thin_04/public/media/image/660171587_18349496242208136_1263786867625399806_n.jpg?h=2c57e401&amp;itok=lrCywHQ2" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals in formal attire sit at a conference table, holding documents, in a well-lit meeting room with microphones and chairs.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, monotone, two tone, analogous colors, portrait, group, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.humanrights.dk/files/styles/landscape_thin_04/public/media/image/Annual-report_human-rights-defenders_0.jpg?h=dcd29284&amp;itok=cl5sgT-E" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people collaboratively push a large book in a dark, stylized illustration with pastel tones and symbolic depth.
+- Keywords: dark, soft, light on subject, corner shot, altered perspective, high angle photo, solid, textured, pastel colors, analogous colors, two tone, abstract, staged, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, artificial shadow
+
+#### Image 5
+
+<img src="https://menneskeret.dk/files/styles/teaser/public/pictures/laeringsportal/udskoling/billeder_af_ben_paa_raekke_640x360.jpg?h=68e2803e&amp;itok=1ew2LX3Z" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Lower bodies of five people standing on autumn leaves, wearing jeans and shoes, viewed from a low angle.
+- Keywords: natural, soft, moderate, worm eye view, low angle photo, centered composition, solid, dark, textured, autumnal colors, bright colors, analogous colors, group, candid, portrait, photorealism, incomplete art, vintage, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.humanrights.dk/files/styles/portrait_03/public/media/migrated/papua.png?h=67f3a205&amp;itok=ZUkz3yfG" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white photo of a group of people, including children, gathered outdoors in a natural setting, with text overlay indicating a human rights assessment report.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, audience perspective, textured, blurred, dark, grayscale, monotone, two tone, candid, group, historical, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://menneskeret.dk/files/styles/fullscreen_03/public/media/image/pexels-luca-barth-12998234.jpg?h=dc913856&amp;itok=I8YOC23Y" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Back view of people cycling down a sunlit city street at sunset, with warm golden light and blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, panorama view, blurred, textured, bright, sunset colors, warm tones, analogous colors, street, candid, group, photorealism, vintage, illustration, shallow depth of field, bokeh effect, partly focused subject, high contrast, vanishing point, motion capture
+
+#### Image 8
+
+<img src="https://www.humanrights.dk/files/styles/portrait_03/public/media/image/Capture_1.PNG?h=03aea596&amp;itok=p3cqxEdl" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document page with text and header, featuring a green gradient header and black text on white background, discussing facial recognition use by police.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, monotone, two tone, grayscale, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://menneskeret.dk/files/styles/landscape_04/public/media/image/diversity-report-cover-illustration_website.png?h=0ec481a7&amp;itok=DVZHFS_V" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of four people collaboratively holding up a large lightbulb, symbolizing teamwork and innovation.
+- Keywords: soft, light on subject, moderate, centered composition, high angle photo, altered perspective, solid, textured, light, pastel colors, monotone, analogous colors, illustration, abstract, group, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, low contrast
+
+#### Image 10
+
+<img src="https://www.humanrights.dk/files/styles/portrait_03/public/media/image/outcomereport_cover.PNG?h=bfc1d474&amp;itok=7eIXa9N4" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle architectural shot of a modern building with overlaid text about human rights and renewable energy investments.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, altered perspective, solid, textured, light, grayscale, monotone, two tone, architectural, abstract, staged, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

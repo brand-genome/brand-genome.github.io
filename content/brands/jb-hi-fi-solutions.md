@@ -229,3 +229,88 @@ visual_term_image_urls: {}
 ##### Digital Layout Guidelines
 
 - LAYOUT EXAMPLES – DIGITAL
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/files/814249-Product-0-I-638868596402739979_300x300.jpg?v=1752129052" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Xbox controller with colorful buttons is shown against a clean white background in a studio product shot.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, negative space, high contrast
+
+#### Image 2
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/files/839349-Product-0-I-638931413406823815_300x300.jpg?v=1757544607" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige portable projector with a wooden handle, shown against a clean white background in a studio product shot.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, pastel colors, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 3
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899051-Product-0-I-639148422602526156_200x200.jpg?v=1779245525" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and black flight simulator joystick with a base, featuring buttons and a throttle, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/files/72f4403cba354d5cbf693496939d3c9c_200x200.jpg?v=1764069780" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A set of five black packing cubes with mesh tops arranged on a white background, showcasing different sizes for travel organization.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747922-Product-0-I-638503157403912663_200x200.jpg?v=1773716105" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a Ledger hardware wallet with its protective case, showcasing the device's screen and branding.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, monotone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/products/662272-Product-0-I-638306774403846411_300x300.jpg?v=1695080715" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and silver ASUS USB adapter photographed against a clean white background, showcasing its compact design and branding.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, two tone, monotone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/files/750294-Product-0-I-638520979802481552_200x200.jpg?v=1716501246" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray textured rectangular pouch with a teal label, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/files/8182ccb067c44c3ca00ad13c9b600c0c_300x300.jpg?v=1779966962" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek silver tablet with a black screen displaying abstract, colorful, wave-like patterns with rounded shapes.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, complementary colors, aquatic colors, product, abstract, still-life, graphic design, wave pattern, incomplete art, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/products/666177-Product-0-I-638405483407008638_300x300.jpg?v=1705004413" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Thule laptop bag with a shoulder strap, shown against a plain white background in a studio product shot.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cdn.shopify.com/s/files/1/0024/9803/5810/files/848957-Product-0-I-638995498209159155_300x300.jpg?v=1763953085" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A front and back view of a Samsung tablet with a green and blue gradient screen, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, analogous colors, aquatic colors, product, still-life, staged, graphic design, wave pattern, photorealism, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+

@@ -220,3 +220,88 @@ visual_term_image_urls: {}
 - ## Suggested Hashtags Your Company’s Hashtag #IPVideo #IPProduction
 - ## Tips and Tricks • Make sure to have a captivating headline at the beginning of your post. This can consist of a declaration, leading question, or a call to action (CTA). Example: Need to expand your remote production capabilities? Sign up today for our latest webinar! • Keep the body of your post concise and to the point. • Complete your post with website links and hashtags. • Spacing between the headline, body, links, and hashtags is encouraged. This makes the post easier to read and is pleasing to the eye. Avoid walls of text. • It is encouraged to always post with an image or video, as it will garner more engagement than a post with just text.
 - ## It is encouraged to always post with an image or video, as it will garner more engagement than a post with just a text message.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/A9gOI_xc5vI/oar2.jpg?sqp=-oaymwEhCJUDENAFSFWQAgHyq4qpAxAIARUAAIhCcAHAAQa4AvMY&amp;rs=AOn4CLASR8Z9i9d1hXWfXSEycAW0od-1nQ&amp;usqp=CCk" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female reporter stands outdoors holding a microphone, with bold red text overlay and large red letters in the background.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, audience perspective, textured, solid, bright colors, complementary colors, two tone, portrait, candid, staged, typography, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/O65E3EUmoCc/oar2.jpg?sqp=-oaymwEYCNAFENAFSFqQAgHyq4qpAwcIARUAAIhC&amp;rs=AOn4CLAXEm9BmPG9Zd4ATwmhs9vj8xxj8g&amp;usqp=CCk" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and black PTZ camera with visible ports and power switch, photographed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://i.ytimg.com/vi/HoLxkThW9lU/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLDTJfbmj9NS1MIiJFjnzn1dy_Ehdg&amp;usqp=CCk" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of hands applying glue from a yellow tube to a patterned strip on white paper against a bright background.
+- Keywords: bright, studio, light on subject, point of view shot, vertical composition, centered composition, solid, transparent, bright colors, two tone, complementary colors, still-life, product, staged, text heavy, graphic design, incomplete art, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://ndi.video/wp-content/uploads/2025/09/miguel-c.jpg?w=800" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a young man with curly hair, looking directly at the camera against a plain background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, solid, textured, light, grayscale, monotone, portrait, candid, amateur, photorealism, vintage, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/Zb-NpvhnDEw/sddefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCghqEJQEGHgg6AJIWg&amp;rs=AMzJL3nZd6cjDGVzGl7g2YxOX_OJAWNvug" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic armored character holding a glowing weapon in a dimly lit indoor environment with colored lighting and a poster on the wall.
+- Keywords: colored, light on subject, moderate, low angle photo, point of view shot, altered perspective, solid, textured, light, bright colors, galaxy colors, complementary colors, action, staged, abstract, illustration, graphic design, cartoon, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://ndi.video/wp-content/uploads/2024/05/image.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle architectural shot of the UAL Greencoat Building with clear blue sky and bare trees in the background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, gradient, transparent, two tone, analogous colors, bright colors, architectural, interior, still-life, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://ndi.video/wp-content/uploads/2025/02/NDI-Cloud-Workflow-2.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating a distributed video production setup with local studio and remote locations connected via cloud for comms and camera control.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, pastel colors, two tone, abstract, product, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://i.ytimg.com/vi/G6VJi5rtH-4/oar2.jpg?sqp=-oaymwEhCJUDENAFSFWQAgHyq4qpAxAIARUAAIhCcAHAAQa4AvMY&amp;rs=AOn4CLA__HkUZAD_lr9u294DQOPJUWypAQ&amp;usqp=CCk" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic illustration showing 'Quasar' in a cloud connected to 'Pulsar' below, on a dark background with white text and lines.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, abstract, graphic design, still-life, illustration, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:63fd3bab-bcc7-478b-9365-64d3a08bc0ea/as/LMS-home-quote-SeanMaGinty-2x.jpg?width=1200&amp;preferwebp=true" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with text showing 150% new customers in one month, using pastel and neutral tones with a clean, modern layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, light, pastel colors, analogous colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://i.ytimg.com/vi/NWcBelqTypI/oardefault.jpg?sqp=-oaymwEsCJUDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC9xg=&amp;rs=AOn4CLDykPXlhsgyjue9yvD6swjumxHsug&amp;usqp=CCk" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful gradient background with confetti and text promoting a countdown sticker for mobile live streams.
+- Keywords: bright, soft, colored, centered composition, vertical composition, framed image, gradient, solid, pastel colors, bright colors, analogous colors, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, symmetric, negative space
+

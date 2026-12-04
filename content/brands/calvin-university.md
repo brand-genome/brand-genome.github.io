@@ -258,6 +258,91 @@ visual_term_image_urls: {}
 - 1.00” or 72px (web)
 - For all on-screen mediums, use the RGB or HEX (#) color mode and values.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://calvin.edu/sites/default/files/styles/call_out_large_/public/2024-08/Men%27s-Basketball-vs-Hope-142.webp?h=56d0ca2e&amp;itok=HW_StQBU" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively crowd of Calvin University students cheering in a gymnasium, wearing maroon shirts and face paint, captured with a wide-angle lens.
+- Keywords: bright, light on subject, soft, fish eye view, low angle photo, audience perspective, blurred, textured, bright colors, analogous colors, two tone, group, candid, live stage, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://calvin.edu/sites/default/files/styles/provus_square_medium/public/2024-09/DeVries%20Hall%20Atrium.jpg?h=1c9b88c9&amp;itok=STzuUNru" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An overhead view of a modern indoor garden with people walking on wooden walkways surrounded by lush green plants and glass walls.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, altered perspective, transparent, wood, textured, bright colors, analogous colors, architectural, interior, botanical, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://calvin.edu/sites/default/files/styles/testimonial_desktop/public/2026-02/matthew-toldy.webp?h=9a1fc23c&amp;itok=LjMRGtgC" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a smiling man with styled hair and beard, wearing a dark textured shirt against a solid dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://calvin.edu/sites/default/files/styles/provus_square_medium/public/images/Interim2016_Kayak_720x405.jpg?h=e7f7be8c&amp;itok=8fxJQhHM" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A first-person view from a yellow kayak on calm water with other kayakers in the distance under bright sunlight.
+- Keywords: bright, natural, light on subject, point of view shot, worm eye view, centered composition, blurred, textured, aquatic colors, bright colors, complementary colors, action, candid, amateur, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, partly focused subject, silhouette, high contrast, negative space
+
+#### Image 5
+
+<img src="https://calvin.edu/sites/default/files/styles/provus_slideshow_block/public/2024-07/ditl_10.jpg?h=8abcec71&amp;itok=URb8zBpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three young men sitting on a couch, one holding a game controller, engaged in a casual gaming session in a cozy living room.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, textured, pattern, solid, autumnal colors, analogous colors, bright colors, candid, group, amateur, photorealism, incomplete art, vintage, mid shot, fully focused subject, shallow depth of field, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://calvin.edu/sites/default/files/styles/wide/public/2025-05/CF-Calvin-vs-Alma-homecoming-2024-250.jpg?itok=t0CHca9Z" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student poses with a knight mascot wearing a Calvin College jersey, both smiling under bright sunlight on a campus pathway.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://calvin.edu/sites/default/files/styles/card/public/2025-05/Alumni-Choir-April-2025-12.webp?h=56d0ca2e&amp;itok=RjDpVdpB" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A choir in black robes performs on stage, holding music folders, with a cellist in the foreground, under stage lighting.
+- Keywords: light on subject, moderate, soft, audience perspective, centered composition, vertical composition, dark, blurred, solid, monotone, two tone, live stage, group, staged, photorealism, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://calvin.edu/sites/default/files/styles/call_out_large_/public/2024-08/home-visit-callout.webp?h=80cfc552&amp;itok=M3fenrK8" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people walking and smiling on a sunny campus path, surrounded by greenery and buildings, with others in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, illustration, fully focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://calvin.edu/sites/default/files/styles/card/public/2024-07/2024sibsweekendgraphic.webp?h=e7f7be8c&amp;itok=62ZsNlEO" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design with bold white and yellow typography reading 'Siblings Weekend' on a dark red patterned background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, dark, pattern, bright colors, complementary colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, high saturation, symmetric
+
+#### Image 10
+
+<img src="https://calvin.edu/sites/default/files/styles/provus_large_banner/public/2026-06/Calvin%20Professors%20on%20AI-2.jpg.webp?itok=oS3xY_M-" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three Calvin University professors in formal attire pose against a red background with circuit-like graphics and text about AI.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, vertical composition, solid, textured, dark, monotone, analogous colors, portrait, group, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

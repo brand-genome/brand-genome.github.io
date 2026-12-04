@@ -248,6 +248,91 @@ visual_term_image_urls: {}
 - The downloads are subject to strict compliance with these guidelines and the use of such downloads is restricted to Business Partners of Leica Geosystems only.
 - There is a media database called MediaSource, available to download the artwork of all marketing communication material. You can register for access at the following url: http://mediasource.leicageosystems.com/pdot/
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i0.wp.com/cpec.leica-geosystems.com/wp-content/uploads/2023/08/Core-Values-Illustrations-2019_Pods_800x428px_Engaged_blue-jpg.webp?fit=800%2C428&amp;ssl=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design featuring two speech bubbles within a circular gradient frame, symbolizing communication or chat.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, analogous colors, bright colors, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://i0.wp.com/cpec.leica-geosystems.com/wp-content/uploads/2023/06/accessories-leica-geosystems-cpec-jpg.webp?w=1200&amp;ssl=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of the Leica DISTO S910 P2P Package with tripod, accessories, and case arranged on a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, photorealism, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://i0.wp.com/cpec.leica-geosystems.com/wp-content/uploads/2024/01/gm30-jpg.webp?fit=300%2C300&amp;ssl=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and white Leica GM30 device shown against a plain white background, with clear branding and control buttons visible.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://i0.wp.com/cpec.leica-geosystems.com/wp-content/uploads/2025/10/intergeo5.jpg?resize=1024%2C580&amp;ssl=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men posing together at a trade show booth displaying surveying equipment with Leica branding and certification signs.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, framed image, pattern, textured, solid, pastel colors, bright colors, analogous colors, group, portrait, product, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://i0.wp.com/cpec.leica-geosystems.com/wp-content/uploads/2024/10/dealers-map-points-leica-cpec.jpg?fit=927%2C618&amp;ssl=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned abstract map of Europe and surrounding regions with textured appearance and no text.
+- Keywords: bright, colored, light on subject, bird eye view, centered composition, vertical composition, textured, solid, dark, monotone, aquatic colors, two tone, abstract, landscape, still-life, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 6
+
+<img src="https://i0.wp.com/cpec.leica-geosystems.com/wp-content/uploads/2025/10/ts15-p5-r400-cs20.jpg?fit=300%2C300&amp;ssl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a green surveying instrument and a handheld device with a screen, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://i0.wp.com/cpec.leica-geosystems.com/wp-content/uploads/2024/01/GG03-Ultimate-GNSS-gps-Antenna-jpg.webp?fit=300%2C300&amp;ssl=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular object with a gray rim and white center, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, close up shot, isolated focal point, negative space, high contrast
+
+#### Image 8
+
+<img src="https://i0.wp.com/cpec.leica-geosystems.com/wp-content/uploads/2024/09/electronic-waste-increase.jpg?resize=1024%2C612&amp;ssl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pile of old electronic devices including keyboards, phones, and cameras arranged in a cluttered still-life composition.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, dark, monotone, aquatic colors, high contrast, still-life, product, staged, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, close up shot, asymmetry, low saturation
+
+#### Image 9
+
+<img src="https://leica-geosystems.com/-/media/images/leicageosystems/products/laserscanners/laser-scanner-revamp/scanners/leica-blk2fly-800x428.jpg?h=428&amp;iar=0&amp;w=800&amp;hash=4EBCDE8C44D219D636B62312A57CF840" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black drone with green accents is centered against a textured grayscale background, showcasing a clean, modern product design.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, bird eye view, solid, pattern, textured, grayscale, monotone, two tone, product, staged, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://i0.wp.com/cpec.leica-geosystems.com/wp-content/uploads/2024/01/cs20.jpg?fit=800%2C800&amp;ssl=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Leica Captivate handheld device with a screen displaying a bridge, featuring a keypad and green accents, set against a white background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, two tone, bright colors, analogous colors, product, still-life, architectural, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

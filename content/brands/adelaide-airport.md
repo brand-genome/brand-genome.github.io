@@ -193,6 +193,91 @@ visual_term_image_urls: {}
 - Adelaide Airport is a single brand represented by an identity that has two variations, one of which has a sub-brand, Airport Business District, which adopts elements of the Corporate brand identity.
 - Whilst the Corporate and Traveller brand identities are designed to be used by themselves, the Airport Business District logotype should only ever appear along with the Corporate brand identity.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://adelaideairport.com.au/media/z2ykfz0y/child-wooden-plane.png?width=624&amp;height=347&amp;v=1dc295d780a98d0" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child in aviator gear holds a wooden toy airplane against a plain white background.
+- Keywords: bright, studio, light on subject, rule of third, point of view shot, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, portrait, staged, amateur, photorealism, vintage, incomplete art, fully focused subject, isolated focal point, mid shot, cut-out, negative space, high contrast
+
+#### Image 2
+
+<img src="https://corporate.adelaideairport.com.au/media/graj5xzl/allahabad-india-768x464.jpeg?width=551&amp;v=1dc8f895bc79410" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial black-and-white view of a historic temple complex near a river, surrounded by fields and sparse vegetation.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, textured, dark, solid, grayscale, monotone, two tone, historical, landscape, architectural, vintage, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 3
+
+<img src="https://corporate.adelaideairport.com.au/media/a02lbjfc/rangoon-burma-2.jpeg?width=551&amp;v=1dc8f98ae6185a0" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large historical crowd gathered outdoors with a pagoda in the background, captured from a high angle in grayscale.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, textured, blurred, dark, grayscale, monotone, two tone, historical, group, candid, vintage, photorealism, text heavy, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://adelaideairport.com.au/media/acwd3tcw/flightinformation-hero.jpg?width=1880&amp;height=460&amp;v=1dc06ae1314aaf0" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of commercial airplanes parked at an airport gate with visible tail logos and ground service equipment.
+- Keywords: natural, soft, moderate, panorama view, low angle photo, rule of third, blurred, solid, light, bright colors, complementary colors, analogous colors, architectural, candid, landscape, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://corporate.adelaideairport.com.au/media/wdne5dhn/bau_aerial_ste_final_v4_no-lamps-850x300-1.jpg?width=435&amp;height=242&amp;v=1dc23fae6105b20" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern airport terminal at dusk with airplanes parked, cityscape in background, and illuminated interior.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, rule of third, blurred, gradient, textured, sunset colors, analogous colors, pastel colors, architectural, interior, staged, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, negative space
+
+#### Image 6
+
+<img src="https://corporate.adelaideairport.com.au/media/wargf2nk/singapore-768x592.jpeg?width=551&amp;v=1dc8f72cabe11d0" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage biplane on the ground with people around, covered partially with tarps, in an outdoor historical setting.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, horizontal composition, textured, blurred, dark, grayscale, monotone, two tone, historical, candid, amateur, vintage, photorealism, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://corporate.adelaideairport.com.au/media/elcjkc54/the-vickers-vimy-6.png?width=551&amp;v=1dc89f7c2f4e8f0" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Newspaper front page from November 12, 1941, announcing the official opening of the Australian War Memorial in Canberra.
+- Keywords: moderate, natural, light on subject, centered composition, high angle photo, vertical composition, solid, textured, dark, grayscale, monotone, two tone, historical, architectural, still-life, vintage, text heavy, typography, fully focused subject, multiple focal points, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://corporate.adelaideairport.com.au/media/fded3ydm/b-876_funeral-of-sir-ross-smith-768x555-1.jpg?width=551&amp;v=1dc904a67b0ec60" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A historical funeral procession with a flower-covered carriage and uniformed officers marching in a town street.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, blurred, dark, grayscale, monotone, two tone, historical, street, candid, vintage, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://adelaideairport.com.au/media/1bzhx2fq/aelia-june-offer-website.png?width=624&amp;v=1dcf28569d7e140" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clearance sale advertisement with up to 40% off on tech items, featuring colorful shopping bags and bold text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, complementary colors, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://corporate.adelaideairport.com.au/media/434k1ub4/image-19.png?width=551&amp;v=1dc8c7b5db4d370" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage document showing a time table with distances for a flight journey from London to Adelaide, including dates, routes, times, and miles.
+- Keywords: moderate, natural, light on subject, vertical composition, centered composition, audience perspective, solid, textured, light, grayscale, monotone, two tone, historical, still-life, amateur, text heavy, vintage, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

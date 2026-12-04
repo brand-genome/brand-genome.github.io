@@ -211,3 +211,64 @@ visual_term_image_urls: {}
 
 - We use a set of textures to add emotion and personality to our PowerPoint slides.
 - We use a set of brushstroke to add emotion and personality to our website and materials.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://surfing.bombora.com/hs-fs/hubfs/Bombora-The-essential-Intent-data-guide-LP-thumbnail-Large%201.png?width=478&amp;name=Bombora-The-essential-Intent-data-guide-LP-thumbnail-Large%201.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally staged product shot of a brochure with a blue gradient cover and text-heavy content, set against a clean white background.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, high angle photo, gradient, solid, light, two tone, analogous colors, aquatic colors, product, still-life, staged, graphic design, text heavy, wave pattern, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://surfing.bombora.com/hs-fs/hubfs/Bombora-Building-an-advanced-first-party-data-strategy-eBook_thumbnail.png?width=500&amp;height=409&amp;name=Bombora-Building-an-advanced-first-party-data-strategy-eBook_thumbnail.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stack of blue and white brochures with text and wave design, showcasing a first-party data strategy playbook by Bombora.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, high angle photo, solid, gradient, light, two tone, analogous colors, aquatic colors, product, still-life, staged, graphic design, text heavy, wave pattern, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://surfing.bombora.com/hs-fs/hubfs/Group%2010-1.png?width=566&amp;height=306&amp;name=Group%2010-1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three overlapping Bombora marketing documents with orange and white design, featuring text and graphics on B2B data strategy.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, high angle photo, solid, gradient, light, pastel colors, two tone, analogous colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://surfing.bombora.com/hs-fs/hubfs/B2B%20persona%20LP-buying%20group%20orchestration.png?width=960&amp;height=540&amp;name=B2B%20persona%20LP-buying%20group%20orchestration.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating Marketing and Sales strategies targeting a Buying group with interconnected roles.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, two tone, pastel colors, bright colors, graphic design, illustration, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://customers.bombora.com/hs-fs/hubfs/CRC_Brand_Files%20and%20Videos/CRC_Company%20Surge/matchthumbnail.png?width=400&amp;height=247&amp;name=matchthumbnail.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a web dashboard with a blue circular chart, buttons, and text elements on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, pastel colors, product, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://surfing.bombora.com/hs-fs/hubfs/B2B%20persona%20LP-personalized%20outreach.png?width=960&amp;height=540&amp;name=B2B%20persona%20LP-personalized%20outreach.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration of Acme Corp with IT and Finance departments discussing cloud security and cost optimization.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, pastel colors, two tone, analogous colors, graphic design, illustration, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://surfing.bombora.com/hs-fs/hubfs/B2B%20persona%20LP-multi-threading%20and%20deal%20expansion.png?width=960&amp;height=540&amp;name=B2B%20persona%20LP-multi-threading%20and%20deal%20expansion.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two circular diagrams of Acme Corp with departments labeled, one in blue-gray tones and the other in orange-peach tones, arranged symmetrically.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, light, two tone, pastel colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+

@@ -381,6 +381,91 @@ visual_term_image_urls: {}
 - WHERE: Uniforms and branded gear; PLACEMENT: Flexible but must appear at least once.; WHAT: Logo
 - WHERE: Media; PLACEMENT: Online coverage, press releases, TV, radio, newspapers; WHAT: Messaging should follow requirements in main brand guidelines. Photos and videos should show branded uniforms and gear. Boilerplate language recommended on page 1 of this quick reference guide.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_325x325/public/media/image/2024-10/antifraud_memo.volume_4.thumbnail.png?itok=XXwqVO_v" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy graphic design poster for the Anti-Fraud Advisory with a blue gradient background and professional layout.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, gradient, light, bright colors, two tone, complementary colors, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_2600x2600/public/media/image/2023-05/org_chart_updated_5-8-23_no_names.png?itok=zD8LZNjZ" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An organizational chart showing the hierarchy and roles within an Inspector General's office, using color-coded boxes and connecting lines.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_325x325/public/media/image/2025-09/impactreportprivacyact.png?itok=_UN3RLNo" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal document cover with dark blue background, yellow stripes, and white text, featuring an official seal and title about privacy act compliance.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, framed image, solid, textured, two tone, monotone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_325x325/public/media/image/2024-03/stephen_ravas_headshot.png?itok=-B7Y_PpF" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a suit against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_325x325/public/media/image/2025-12/AntiFraudAlertVolume8_Sidebar.PNG?itok=2dLqzTpW" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional infographic with a woman in a suit, text-heavy design, and a blue and white color scheme promoting anti-fraud awareness.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, light, bright colors, complementary colors, two tone, staged, portrait, graphic design, text heavy, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_325x325/public/media/image/2026-03/ImpactReportGrantMakingImage.PNG?itok=7GUYyccB" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue and gold graphic design cover for an AmeriCorps FY 2025 Impact Report with centered text and a circular seal.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, framed image, solid, textured, two tone, monotone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_325x325/public/media/image/2025-07/antifraud_advisory.vol_7.thumbnail.png?itok=4BYlGfqV" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An informational poster from the Office of Inspector General warning about increased fraud risks, featuring a photo of two people discussing documents.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, two tone, analogous colors, bright colors, staged, portrait, group, graphic design, text heavy, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_325x325/public/media/image/2025-01/AntiFraud%20Memo.Volume%205.png?itok=Q1cnUvOT" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy infographic with a gradient background and structured layout, promoting anti-fraud activities by AmeriCorps.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, gradient, light, two tone, bright colors, complementary colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_325x325/public/media/image/2025-04/AntiFraud%20Memo.Volume%206_0.png?itok=WkktYCmN" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional anti-fraud advisory document with text-heavy layout, gradient background, and structured sections.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, gradient, light, two tone, bright colors, complementary colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.americorpsoig.gov/sites/default/files/styles/max_325x325/public/media/image/2026-01/AntiFraud.Volume%209.Cover%20Thumbnail.png?itok=JvswFiTl" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, text-heavy graphic design poster for Anti-Fraud Advisory with a blue gradient background and illustrated elements.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, solid, gradient, bright colors, complementary colors, analogous colors, staged, product, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -224,6 +224,91 @@ visual_term_image_urls: {}
 - Do not include the "®" within the logo.
 - Never use the 3-solid tile version of the NPR logo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://shopnpr.org/cdn/shop/files/NPR_enamel_pin_4_pack.png?v=1772661638&amp;width=1946" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A framed graphic design featuring the words 'why', 'how', 'who', 'npr' in red, black, and blue blocks, arranged vertically with clean typography.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, two tone, product, still-life, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, symmetric, negative space
+
+#### Image 2
+
+<img src="https://shopnpr.org/cdn/shop/files/NationalPublicRadioScriptToteBack_4x-8.png?v=1762972091&amp;width=1946" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige canvas tote bag with black 'npr' text in boxed letters, photographed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://media.npr.org/assets/img/2022/09/27/here_-_now_tile_npr-network-01_sq-8dcc2dd0cb86f91d52467199ab6d8ca0c0283de2.jpg?s=1100&amp;c=85&amp;f=jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with bold, colorful text reading 'here & now anytime' on a dark background, featuring NPR and WBUR logos.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, symmetric, solid, textured, complementary colors, bright colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 4
+
+<img src="https://shopnpr.org/cdn/shop/files/NPR-PRIDE-HEARTS-DI-CUT-STICKER.png?v=1778863342&amp;width=1946" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three heart-shaped stickers with rainbow and pride flag patterns, each containing a white letter spelling 'mpr', on a white background.
+- Keywords: bright, light on subject, soft, centered composition, horizontal composition, altered perspective, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://shopnpr.org/cdn/shop/files/wild-card-8.png?v=1776698791&amp;width=360" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stack of colorful 'Wild Card' game cards with bold text and vibrant designs, arranged against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://shopnpr.org/cdn/shop/files/NPR-Cooper-Long-Strap-Tote_37852c78-5c98-44f8-b246-36d00e5ab3b6.jpg?v=1776699813&amp;width=246" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige canvas tote bag with blue 'NATIONAL PUBLIC RADIO' text, photographed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, monotone, pastel colors, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://shopnpr.org/cdn/shop/files/Tiny-Desk-hoodie-folded_1.png?v=1778865286&amp;width=1946" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black hoodie with a white line drawing of a microphone stand, folded neatly against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, two tone, grayscale, product, still-life, staged, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://shopnpr.org/cdn/shop/files/NPR_-_Feral_for_the_Free_Press_-_Faded_Mustard_-_Muscle_Crop_-_Flat.png?v=1759168347&amp;width=360" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige sleeveless crop top with red cursive text 'FERAL FOR THE FREE PRESS' and a small graphic, photographed against a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, pastel colors, monotone, product, fashion, still-life, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://media.npr.org/assets/img/2020/05/22/npr-sponsorship_enl-5d3e820b7f803f2a8d80f787e35e9168645804b1.jpg?s=2600&amp;c=100&amp;f=jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product display of multiple devices showing media content with text overlays, arranged neatly against a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, analogous colors, complementary colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://shopnpr.org/cdn/shop/files/NPR-Cooper-Blue-Folded.png?v=1773353840&amp;width=1946" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A folded blue t-shirt with white 'NATIONAL PUBLIC RADIO' text, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, bird eye view, solid, light, textured, two tone, monotone, bright colors, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

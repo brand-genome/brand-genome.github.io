@@ -235,3 +235,72 @@ visual_term_image_urls: {}
 ##### Photography Style
 
 - Sample photography is shown here. The logo or icons may be placed over the images, but not over the faces in a photo. The photography that is recommended are photos of happy, productive adults. On this page, you will find stock photos that are used purely for examples. Real photos of real Hoosiers are recommended but not required.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mhsindiana.com/content/dam/centene/mhsindiana/landing-page-header/For-Members.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A happy family of four shares a joyful moment indoors, with natural light and a blurred green background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, bright, textured, pastel colors, analogous colors, bright colors, candid, group, portrait, photorealism, staged, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.mhsindiana.com/content/dam/centene/mhsindiana/landing-page-header/Welcome-Center.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A happy family of four laughing together indoors, with parents embracing their two young daughters in a warm, joyful moment.
+- Keywords: bright, natural, soft, centered composition, audience perspective, rule of third, solid, blurred, light, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, staged, illustration, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.mhsindiana.com/content/dam/centene/mhsindiana/landing-page-header/Get-Insured.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A happy Black family of three laughing together on a couch in a bright, cozy living room.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, solid, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.mhsindiana.com/content/dam/centene/mhsindiana/landing-page-header/Provider-Page.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two nurses in blue scrubs review a clipboard together in a bright, modern medical facility.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, wood, textured, blurred, bright colors, analogous colors, pastel colors, candid, portrait, group, photorealism, staged, illustration, mid shot, fully focused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://cdn.sanity.io/images/75zw3lpd/production/980ff2f8c388e258b113571d022bfd1807aa886a-3863x2578.png?rect=0,203,3863,2173&amp;w=1600&amp;h=900&amp;fit=max&amp;auto=format" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A highlighted map of Indiana with cities and roads, set against a blurred background of surrounding states.
+- Keywords: bright, light on subject, colored, bird eye view, centered composition, altered perspective, blurred, textured, gradient, two tone, bright colors, analogous colors, still-life, abstract, product, graphic design, text heavy, illustration, shallow depth of field, isolated focal point, fully focused subject, cut-out, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.mhsindiana.com/content/dam/centene/mhsindiana/medicaid/images/HCC-Member-Handbook.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman and child embrace against a vibrant gradient background with text promoting healthcare coverage.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, gradient, solid, bright colors, complementary colors, sunset colors, portrait, staged, group, graphic design, text heavy, photorealism, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://localist-images.azureedge.net/photos/34245703558606/card@2x/ad969d0b2ba387122d869f5be7bf7cd137c2f450.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of the Indiana state flag hanging indoors, illuminated softly against a dark, blurred background with ornate lighting above.
+- Keywords: dark, soft, light on subject, vertical composition, centered composition, framed image, blurred, textured, two tone, analogous colors, monotone, historical, still-life, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.mhsindiana.com/content/dam/centene/mhsindiana/medicaid/images/HIP_ID_card_front_2023.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Healthy Indiana Plan member ID card with logos, text fields, and pharmacy information on a clean white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, bright colors, two tone, analogous colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+

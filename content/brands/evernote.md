@@ -71,6 +71,91 @@ visual_term_image_urls: {}
 - [https://evernote.com/compare-plans](https://evernote.com/compare-plans)
 - [http://www.evernote.com/about-us](http://www.evernote.com/about-us)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.prismic.io/evernote/aWqTSQIvOtkhBqfM_blog_02.png?auto=format%2Ccompress&amp;fit=max&amp;w=3840" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design with bold black text 'V11' over a colorful pattern of abstract shapes in pastel and bright hues.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, pattern, solid, bright colors, pastel colors, complementary colors, abstract, graphic design, typography, illustration, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, cut-out
+
+#### Image 2
+
+<img src="https://images.prismic.io/evernote/aN_2OJ5xUNkB1dRX_feature-share.png?auto=format%2Ccompress&amp;fit=max&amp;w=1200" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling colleagues in a casual office setting with a digital note overlay showing a team sync agenda and shared updates.
+- Keywords: natural, soft, light on subject, rule of third, corner shot, audience perspective, blurred, textured, dark, analogous colors, bright colors, two tone, candid, group, portrait, text heavy, graphic design, photorealism, shallow depth of field, bokeh effect, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://images.prismic.io/evernote/aCYVBidWJ-7kSK81_FeaturedImage3.png?auto=format%2Ccompress&amp;fit=max&amp;w=3840" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful cartoon illustration with books, a cloud with stars, and a green character reading, set against a purple background.
+- Keywords: bright, soft, colored, centered composition, vertical composition, high angle photo, solid, pastel colors, bright colors, analogous colors, still-life, abstract, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, symmetric, high saturation, negative space
+
+#### Image 4
+
+<img src="https://media.invisioncic.com/Mevernote/pages_media/1_list@2x.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic with four green rectangles and one yellow rectangle arranged vertically in a clean, symmetrical layout.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, two tone, analogous colors, bright colors, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 5
+
+<img src="https://images.prismic.io/evernote/aONj4J5xUNkB1jZ9_feature-search.png?auto=format%2Ccompress&amp;fit=max&amp;w=1200" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showing search results for 'Lisbon' with a ticket for Torre de Belém overlaid on the right side.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, altered perspective, solid, transparent, light, pastel colors, bright colors, two tone, product, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://images.prismic.io/evernote/aWqTFAIvOtkhBqey_blog_01.png?auto=format%2Ccompress&amp;fit=max&amp;w=3840" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic design with abstract shapes and bold black text 'v11' on a white background, featuring vibrant pastel and bright colors.
+- Keywords: bright, colored, light on subject, corner shot, centered composition, vertical composition, pattern, solid, bright colors, pastel colors, complementary colors, abstract, graphic design, typography, illustration, fully focused subject, isolated focal point, multiple focal points, asymmetry, high saturation, negative space
+
+#### Image 7
+
+<img src="https://images.prismic.io/evernote/aOOKEZ5xUNkB1jxF_Hero-Enterprise.png?auto=format%2Ccompress&amp;fit=max&amp;w=3840" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface screenshot of a project management tool with task lists, user notifications, and shared tasks.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, monotone, bright colors, two tone, product, graphic design, abstract, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://images.prismic.io/evernote/Z8G8AZ7c43Q3gX5L_Image.png?auto=format%2Ccompress&amp;fit=max&amp;w=3840" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of three cloud-shaped clusters with books and documents connected by dashed lines on a blue background.
+- Keywords: bright, colored, light on subject, centered composition, bird eye view, altered perspective, solid, gradient, bright colors, complementary colors, analogous colors, abstract, still-life, graphic design, illustration, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://images.prismic.io/evernote/aN_2N55xUNkB1dRV_feature-organize.png?auto=format%2Ccompress&amp;fit=max&amp;w=1200" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in headphones sits in a gaming chair with overlaid task and notebook UI elements, set against a soft purple-lit background.
+- Keywords: colored, soft, light on subject, centered composition, point of view shot, vertical composition, gradient, blurred, solid, pastel colors, complementary colors, bright colors, portrait, candid, staged, graphic design, text heavy, photorealism, fully focused subject, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://images.prismic.io/evernote/aOALEZ5xUNkB1dal_feature-calendar.png?auto=format%2Ccompress&amp;fit=max&amp;w=1200" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle photo of Tokyo Tower with overlaid calendar and task management UI elements against a bright blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, blurred, transparent, bright colors, complementary colors, analogous colors, architectural, landscape, sky, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

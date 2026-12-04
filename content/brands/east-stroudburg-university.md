@@ -247,3 +247,88 @@ visual_term_image_urls: {}
 - An ESU Warrior wants to take on the world. ESU is a place where students are encouraged to learn, grow, and achieve. Lifelong memories, deep personal connections, and supportive networks are made here. Parents and family members can be assured that ESU students get the most from their college experience and are prepared for a successful future.
 - An ESU Warrior values community. Businesses and organizations have access to high-achieving interns or graduates of strong character. ESU students, faculty, sta˛ and administration have built tight relationships with the surrounding community.
 - An ESU Warrior works as part of a team. Faculty and sta˛ collaborate with students and mentor them to reach their full potential. Alumni maintain a lifelong connection to ESU, staying engaged and giving back to future generations.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.esu.edu/admission-aid/images/admissions-aid-visit-new-slide-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling women in red ESU orientation staff shirts pose outdoors under a red canopy, holding a teddy bear and fan.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, green, bright colors, analogous colors, two tone, group, portrait, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.esu.edu/images/academics/Bloomberg_Lab_03_20_2018_SF_063.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of computer monitors displaying financial data in a trading room with blurred background figures.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, point of view shot, blurred, solid, light, bright colors, two tone, complementary colors, candid, interior, still-life, text heavy, graphic design, photorealism, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.esu.edu/images/programs/black-studies-minor.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four smiling students in red orientation shirts pose together outdoors, wearing backpacks and name tags, in front of a building entrance.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, solid, blurred, bright colors, two tone, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.esu.edu/images/programs/minor-art.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant painting of two traditionally dressed figures against a swirling, colorful background, evoking historical and artistic themes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, textured, bright colors, sunset colors, analogous colors, portrait, historical, illustration, wave pattern, incomplete art, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.esu.edu/life-at-esu/images/life-at-esu-first-semester-2column-student-activities.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling friends pose together outdoors in front of a modern building, carrying bags and casual attire.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, bright colors, analogous colors, complementary colors, group, candid, portrait, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.esu.edu/images/academics/English-Dept-Classroom-Shots-09-12-2013-SF-035.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students focused on work in a classroom, seated at desks with laptops and notebooks, under natural lighting.
+- Keywords: natural, moderate, light on subject, audience perspective, point of view shot, rule of third, solid, textured, light, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.esu.edu/images/academics/Big-Belly-Receptacles--04-28-2020-SF-022.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solar-powered BigBelly trash bin with an ESU recycling poster displayed outdoors on a sunny day.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, street, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.esu.edu/images/programs/sport-management-bs-ms.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student athlete stands in front of a research poster on social media and personal branding at a university event.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, pattern, textured, solid, monotone, two tone, bright colors, portrait, staged, amateur, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.esu.edu/images/programs/exercise-science-bs.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people performing squats with barbells in a gym, guided by a trainer, with 'WARRIOR STRENGTH & CONDITIONING' visible on the wall.
+- Keywords: bright, natural, light on subject, panorama view, high angle photo, rule of third, textured, solid, dark, bright colors, complementary colors, analogous colors, candid, action, group, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.esu.edu/images/programs/hrtm-minor.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hotel receptionist in a suit works at a desk with a computer, while a colleague is visible in the blurred background near a window.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, monotone, analogous colors, two tone, candid, interior, portrait, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+

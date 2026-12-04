@@ -251,6 +251,91 @@ visual_term_image_urls: {}
 - We have also included a tone of voice, which we will explore later in these guidelines.
 - INSPIRING CAPITAL ESSENCE A WORLD INFLUENCER IN SCIENCE, TECHNOLOGY, EDUCATION, THE ARTS AND BUSINESS, WHOSE STUNNING PHYSICAL BEAUTY AND MAGICAL ATMOSPHERE ALWAYS INSPIRES INVENTIVE RICH STRIVING FOR SINCERE UNDERSTATED VISIONARY DIVERSITY EXCELLENCE WARMTH ELEGANCE IMAGINATIVE VIBRANT DETERMINED AUTHENTIC CONFIDENT TONE OF VOICE
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.visitscotland.com/binaries/content/gallery/visitscotland/cms-images/2024/08/28/forth-bridge-at-sunset.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene sunset over a frozen river with a steel truss bridge silhouetted against the colorful sky.
+- Keywords: natural, soft, colored, centered composition, horizontal composition, rule of third, gradient, blurred, solid, sunset colors, analogous colors, pastel colors, landscape, architectural, sky, photorealism, silhouette, vintage, long exposure, motion blur, shallow depth of field, negative space
+
+#### Image 2
+
+<img src="https://www.visitscotland.com/binaries/content/gallery/visitscotland/cms-images/2025/08/27/mary-queen-of-scots-visitor-centre.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day at a historic stone castle surrounded by green lawns, trees, and flowerbeds under a blue sky.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, high angle photo, textured, solid, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.visitscotland.com/binaries/content/gallery/visitscotland/cms-images/2023/06/27/cyclists-glen-feshie.jpg?size=sm" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cyclists ride along a winding dirt path through a lush green hillside with distant mountains under an overcast sky.
+- Keywords: natural, soft, moderate, rule of third, high angle photo, centered composition, textured, blurred, gradient, analogous colors, monotone, landscape, action, candid, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.edinburgh.gov.uk/images/Audiobook_Image.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman wearing headphones, resting her chin on her hand, seated on a couch in a softly lit indoor setting.
+- Keywords: soft, natural, light on subject, centered composition, rule of third, audience perspective, solid, light, blurred, monotone, pastel colors, analogous colors, portrait, candid, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.visitscotland.com/binaries/content/gallery/visitscotland/cms-images/2024/01/22/crawick-multiverse.jpg?size=md" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grassy field with a stone and wooden structure, possibly a historical or artistic installation, under an overcast sky.
+- Keywords: natural, soft, moderate, centered composition, high angle photo, rule of third, textured, solid, gradient, monotone, analogous colors, pastel colors, landscape, historical, architectural, photorealism, incomplete art, staged, wide angle shot, multiple focal points, fully focused subject, low contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.edinburghcastle.scot/media/1162/forewall-battery.jpg?width=1000&amp;height=800&amp;v=1db8771facfacd0" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A view of Edinburgh cityscape from a cannon's barrel, framed by dark stone, showcasing historic architecture and urban landscape.
+- Keywords: natural, bright, light on subject, framed image, high angle photo, point of view shot, background as frame, textured, dark, monotone, two tone, grayscale, landscape, architectural, historical, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, vignette, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.visitscotland.com/binaries/content/gallery/visitscotland/cms-images/2026/02/10/mountain-biking-in-glentress-forest.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three cyclists in helmets and colorful gear pause on a gravel path, overlooking a scenic autumn valley with rolling hills and trees.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, autumnal colors, bright colors, complementary colors, group, landscape, action, photorealism, staged, live stage, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.visitscotland.com/binaries/content/gallery/visitscotland/cms-images/2026/02/04/castle-stalker-loch-laich.jpg?size=sm" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a castle on a small island in a calm loch, surrounded by mountains and reflecting in the water.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, rule of third, textured, gradient, blurred, aquatic colors, bright colors, analogous colors, landscape, historical, architectural, photorealism, illustration, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.visitscotland.com/binaries/content/gallery/visitscotland/cms-images/2023/09/04/57246-duchess-suite-room-at-dunkeld-house-hotel-1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A luxurious hotel room with a large bed, chandeliers, patterned carpet, and elegant furniture, bathed in soft natural light.
+- Keywords: natural, soft, moderate, centered composition, corner shot, audience perspective, pattern, textured, solid, analogous colors, autumnal colors, bright colors, interior, architectural, staged, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, symmetric, high saturation, high contrast
+
+#### Image 10
+
+<img src="https://impact.ed.ac.uk/wp-content/uploads/2026/06/HJ2A0171-300x200.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person operates a 3D printer in a workshop, with others working in the background.
+- Keywords: natural, light on subject, soft, rule of third, audience perspective, centered composition, blurred, textured, light, monotone, analogous colors, bright colors, candid, interior, amateur, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -168,6 +168,91 @@ visual_term_image_urls: {}
 
 - Exemple d’entête rédigée sur word ou autre outil de traitement de texte et entête de lettre. Impression en CMJN.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nuclearblast.com/cdn/shop/files/0724_Madball_NotYourKingdom_CD-LP_1080x1080px.jpg?v=1778659840&amp;width=3000" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional image for Madball's 'Not Your Kingdom' vinyl release, featuring album art, blue and white vinyl records, and release details.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, framed image, textured, pattern, grayscale, two tone, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.nuclearblast.com/cdn/shop/files/20260602_bobv1320pd_cannibalcorpse_lp_lg.jpg?v=1780386680&amp;width=936" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cannibal Corpse vinyl record set with artwork, sleeve, and inner booklet displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, vertical composition, solid, transparent, dark, monotone, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.nuclearblast.com/cdn/shop/files/vn000ctn_458_hero.jpg?v=1754377730&amp;width=2808" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and red skate shoe with red accents, photographed in a clean studio setting against a light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, monotone, complementary colors, product, fashion, still-life, photorealism, graphic design, wave pattern, fully focused subject, isolated focal point, close up shot, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.nuclearblast.com/cdn/shop/files/beyondtheblack-209.jpg?v=1765346904&amp;width=2808" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in profile wears a tote bag with a skull design and text, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, vertical composition, rule of third, centered composition, solid, light, bright, monotone, two tone, analogous colors, product, fashion, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.nuclearblast.com/cdn/shop/files/cdonightwish01go-242_f1c75637-6885-4c5d-8a7a-aeaf43c48bb0.jpg?v=1767663175&amp;width=2808" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pair of gold hoop earrings with engraved monogrammed discs displayed on a wooden surface under soft studio lighting.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, high angle photo, wood, textured, solid, monotone, two tone, analogous colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.nuclearblast.com/cdn/shop/collections/20240212_in_flames_accountheader.jpg?v=1771847543&amp;width=5291" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five band members of In Flames stand in front of a beige building, wearing dark clothing, with the band name overlaid in white stylized text.
+- Keywords: natural, moderate, light on subject, centered composition, panorama view, audience perspective, solid, textured, dark, grayscale, monotone, two tone, group, portrait, staged, photorealism, typography, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, low saturation, asymmetry
+
+#### Image 7
+
+<img src="https://www.nuclearblast.com/cdn/shop/collections/20240201_avantasia_accountheader.jpg?v=1732863543&amp;width=2800" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A performer on stage in front of a fiery, skeletal backdrop, with a fantasy dragon illustration on the right.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, framed image, textured, gradient, dark, sunset colors, two tone, high contrast, live stage, staged, action, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, asymmetry, cut-out
+
+#### Image 8
+
+<img src="https://www.nuclearblast.com/cdn/shop/collections/20251010_robzombie_nub_header.webp?v=1760103495&amp;width=2800" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-contrast black and white close-up of Rob Zombie's face with graphic design elements and text overlay.
+- Keywords: dark, hard, light on subject, centered composition, close up shot, high angle photo, textured, pattern, grayscale, monotone, two tone, portrait, staged, abstract, graphic design, typography, illustration, fully focused subject, isolated focal point, high contrast, symmetric, asymmetry
+
+#### Image 9
+
+<img src="https://www.nuclearblast.com/cdn/shop/files/powerwolf_detail_1_1920x1920_b290256e-19cc-48e7-997e-fbe683bd84e0.jpg?v=1765269263&amp;width=200" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark bottle with ornate label and a black glass with orange garnish, set on a reflective surface against a dark background.
+- Keywords: dark, studio, light on subject, vertical composition, centered composition, high angle photo, solid, blurred, monotone, two tone, product, still-life, staged, vintage, graphic design, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.nuclearblast.com/cdn/shop/files/20260602_bobv1321pd_cannibalcorpse_lp_lg_1.jpg?v=1780386571&amp;width=936" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of Cannibal Corpse's 'Evisceration Plague' vinyl record with open sleeve and disc art displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

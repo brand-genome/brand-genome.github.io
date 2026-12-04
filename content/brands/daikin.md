@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 - [https://www.daikin.fr](https://www.daikin.fr)
 - [https://www.daikin.de](https://www.daikin.de)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.daikin.eu/en_us/solutions/_jcr_content/root/main_container/content_container/simple_container/manual_f491/manual_list_item7.coreimg.png/1651265794322/domestichotwaterhp-500x330.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue line illustration of a house with shower, water heater, and fan, on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, two tone, bright colors, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.daikin.eu/en_us/news-and-media/media-contact/_jcr_content/root/main_container/content_container/simple_container/two_column_content_b/column-container-2/textimage_8fb9/image.coreimg.jpeg/1651306578362/daisuke-1.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a blue suit and brown tie smiles gently against a light textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, textured, light, analogous colors, two tone, bright colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.daikin.eu/en_us/product-group/air-to-water-heat-pump-low-temperature/_jcr_content/root/main_container/content_container/simple_container/two_column_content_b_461301600/column-container-1/image_e2f5.coreimg.jpeg/1651304982598/erga-dv-01-001-ip.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass-enclosed dining area in a white brick courtyard with potted plants and people dining inside.
+- Keywords: natural, bright, soft, centered composition, rule of third, audience perspective, transparent, textured, solid, monotone, two tone, bright colors, architectural, interior, staged, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.daikin.eu/content/dam/internet-denv/catalogues_brochures/industrial/Daikin%20Cloud%20Plus_Product%20profile_ECPEN24-906_English.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals collaborating in a bright, modern office with laptops and documents, under natural light.
+- Keywords: natural, bright, light on subject, corner shot, rule of third, audience perspective, blurred, transparent, pastel colors, bright colors, analogous colors, candid, group, interior, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.daikin.eu/en_us/product-group/daikin-altherma-hpc/_jcr_content/root/main_container/content_container/simple_container/tabs_699e/tab_item0/column-container-1/image_7a13.coreimg.png/1651266393487/altherma-hpc-airflow.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating airflow through a cooling system with a fan, red and blue tubes, and temperature indication.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, bright colors, complementary colors, abstract, graphic design, still-life, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.daikin.eu/en_us/working-at-daikin/stories-of-our-people/_jcr_content/root/main_container/content_container/simple_container/two_column_content_b_1946943672/column-container-2/image_5e83.coreimg.png/1665289230456/par-two-column-content-b-1946943672-column1-colpar-image-5e83.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style portrait of a smiling young woman with shoulder-length hair, wearing a striped shirt against a textured patterned background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, pattern, textured, solid, grayscale, monotone, two tone, portrait, amateur, candid, vintage, photorealism, incomplete art, fully focused subject, close up shot, isolated focal point, low saturation, low contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.daikin.com/about/design/category/-/media/Project/Daikin/daikin_com/about/design/images/article/62-list-jpg.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of metal trowels with wooden handles arranged diagonally on a wooden surface, softly lit with shallow focus.
+- Keywords: natural, soft, light on subject, corner shot, high angle photo, rule of third, wood, textured, blurred, monotone, analogous colors, two tone, still-life, product, staged, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, low contrast
+
+#### Image 8
+
+<img src="https://www.daikin.eu/content/dam/internet-denv/catalogues_brochures/industrial/Daikin360-Modernise_Product%20Catalogue_ECPEN25-912.pdf/_jcr_content/renditions/cq5dam.thumbnail.319.319.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technician in protective gear works on copper piping, with Daikin branding and text overlay in a professional, staged product image.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, gradient, light, monotone, two tone, bright colors, staged, portrait, product, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.daikin.com/-/media/Project/Daikin/daikin_com/about/corporate/tic/topics/feature/hirano-naka/images/img_02-jpg.jpg?rev=4fd46fe154e2440c886581a830f930cd&amp;hash=153A62F3B914A922C1684C07803FDF86" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a lab coat works on a small robotic device at a desk near a bright window.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, solid, analogous colors, bright colors, two tone, portrait, candid, staged, photorealism, illustration, incomplete art, shallow depth of field, bokeh effect, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.daikin.eu/en_us/news-and-media/multimedia/_jcr_content/root/main_container/content_container/simple_container/manual_3ea8/manual_list_item2.coreimg.jpeg/1651304694689/ostend-office-night.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern building at dusk with illuminated glass facade, surrounded by trees and light trails from passing vehicles.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, rule of third, gradient, blurred, textured, monotone, analogous colors, two tone, architectural, landscape, interior, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, long exposure, motion capture, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

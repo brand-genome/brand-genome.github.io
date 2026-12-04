@@ -190,3 +190,88 @@ visual_term_image_urls: {}
 ##### Social Media Guidelines
 
 - Para a utilização da marca do Programa Luz para Todos em peças destinadas às redes sociais, devem ser seguidas as regras contidas neste documento. Ressalta-se, ainda, a atenção aos usos de forma incorreta da marca, para que não ocorra sua utilização indevidamente.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2026/05/FIEC-Divulgacao-1536x791.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals posing for a photo in a conference room with a projector screen in the background.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, high angle photo, solid, textured, blurred, bright colors, analogous colors, complementary colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, neutral density filter
+
+#### Image 2
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2023/06/linhas-de-transmissao-1017x1024.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white stylized illustration of a symmetrical, abstract object resembling a coat hanger or stand with geometric shapes.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, abstract, still-life, product, graphic design, illustration, typography, fully focused subject, isolated focal point, wide angle shot, symmetric, high contrast, cut-out
+
+#### Image 3
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2022/11/ouvidoria_falaBR_site-vertical.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a smartphone displaying the Fala.BR app against a colorful gradient background with promotional text.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, point of view shot, gradient, solid, bright colors, complementary colors, pastel colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2025/06/53093843985_9158e5c1f1_k-1024x682.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of men posing on stage at an outdoor event, one holding up a document, with a colorful LED screen and stage lights in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, pattern, bright colors, complementary colors, analogous colors, group, live stage, candid, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2026/05/Arte-caplabr-1536x791.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for CapLAB R, featuring commercial refrigerators and text about energy efficiency testing, with a blue background and extended registration deadline.
+- Keywords: bright, colored, light on subject, rule of third, centered composition, vertical composition, solid, gradient, dark, monotone, bright colors, analogous colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2023/06/Geradores-1024x822.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white graphic illustration of a stylized, segmented object with rounded edges and internal divisions, resembling a mechanical or abstract form.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, grayscale, two tone, abstract, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, cut-out
+
+#### Image 7
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2025/06/54422436148_b321e25b93_k-1024x683.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A shirtless man wearing a traditional headdress opens a chest freezer in a wooden structure.
+- Keywords: natural, moderate, light on subject, rule of third, vertical composition, centered composition, wood, textured, dark, bright colors, analogous colors, two tone, candid, portrait, amateur, photorealism, incomplete art, vintage, fully focused subject, mid shot, multiple focal points, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2026/06/Mineracao-ENBPar-Divulgacao-1536x791.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A conveyor belt dumps gravel onto a large pile under a clear blue sky, with trees visible in the background.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, rule of third, solid, textured, monotone, two tone, bright colors, landscape, sky, architectural, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 9
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2023/06/UHE-BOA-ESPERANCA-01-1024x768.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A concrete dam with flowing green water, orange safety barriers, and yellow overhead cranes under overcast skies.
+- Keywords: natural, moderate, soft, high angle photo, centered composition, vertical composition, textured, solid, dark, aquatic colors, analogous colors, two tone, architectural, landscape, historical, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://enbpar.gov.br/wp-content/uploads/2025/06/Linha-do-Tempo--570x1024.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline infographic showing the progress of Brazil's 'Luz Para Todos' program from 2000 to 2025, with photos and milestones.
+- Keywords: bright, natural, light on subject, vertical composition, centered composition, rule of third, pattern, textured, solid, bright colors, analogous colors, two tone, portrait, group, candid, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+

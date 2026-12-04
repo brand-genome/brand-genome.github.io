@@ -348,6 +348,91 @@ visual_term_image_urls: {}
 - Fig.2 In case there are two or more Government entity co-sponsors and several non-governmental entity sponsors.
 - Fig.3 If the space for sponsors on the application is vertical, the elements can be positioned as such:
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.dof.gov.ae/Style%20Library/img/DG%20Images/DGPortraitSmall_2025_July.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a man in traditional white attire and glasses, set against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, grayscale, two tone, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://dmo.dof.gov.ae/media/11qfbput/ceo_-final-size.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in traditional white attire with a black agal, set against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, gradient, monotone, two tone, grayscale, portrait, staged, professional, photorealism, cut-out, symmetric, fully focused subject, close up shot, isolated focal point, negative space
+
+#### Image 3
+
+<img src="https://dmo.dof.gov.ae/media/ikjbwc4d/pexels-andrea-piacquadio-3778694-5-1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal portrait of a man in traditional Middle Eastern attire, with a flag in the blurred background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, blurred, solid, background as frame, two tone, monotone, complementary colors, portrait, staged, historical, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.dof.gov.ae/en-us/sfp/PublishingImages/sfp_roadmap_en.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline roadmap for the Smart Fiscal Planning Program with key milestones from 2014 to 2020.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, pastel colors, two tone, analogous colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.dof.gov.ae/en-us/profile/PublishingImages/Strategy%20Map-E-04.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A strategic infographic for DOF Strategy 2022-2026 with a blurred cityscape background and prominent text elements.
+- Keywords: soft, natural, moderate, centered composition, vertical composition, altered perspective, blurred, gradient, textured, aquatic colors, two tone, analogous colors, architectural, landscape, abstract, graphic design, typography, text heavy, shallow depth of field, gaussian blur, partly focused subject, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.dof.gov.ae/en-us/sfp/PublishingImages/sfp_objectives_en.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular diagram with key project objectives and a vertical list of corresponding financial planning goals, using pastel-colored segments.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, pastel colors, analogous colors, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://dmpmedia.dm.gov.ae/uploads/2026/01/The-sustainable-alternatives-for-single-use-products-2026-209x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An informational infographic from Dubai Municipality about banning single-use plastics and promoting sustainable alternatives, with bilingual text and product examples.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, gradient, bright colors, analogous colors, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://dmo.dof.gov.ae/media/nudp1ftn/ia-48.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern architectural structure with a tall spire, viewed from a road lined with palm trees under a clear sky.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, gradient, solid, light, monotone, grayscale, two tone, architectural, landscape, still-life, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.dof.gov.ae/en-us/sfp/PublishingImages/sfp_benefits_ar.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured infographic in Arabic with layered text boxes, depicting a hierarchical model with three levels and a title at the bottom.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, transparent, two tone, pastel colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://dmpmedia.dm.gov.ae/uploads/2026/06/news-livestock-240x300.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in traditional attire stands in front of Dubai Municipality building, holding a box, under bright daylight.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, textured, solid, pastel colors, analogous colors, bright colors, architectural, staged, portrait, photorealism, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

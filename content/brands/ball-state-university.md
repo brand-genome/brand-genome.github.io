@@ -426,6 +426,91 @@ visual_term_image_urls: {}
 - All copy should adhere to the spirit of the Ball State brand. Messaging should be uplifting, welcoming, and inclusive but should also clearly and cleanly convey aspiration and promise. Be creative, friendly, and open while nurturing the ambition of the reader.
 - In addition to our key messages, we have developed writing style and usage guidelines to promote consistency throughout our Ball State messages: bsu.edu/brand/writing
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000277771/www.bsu.edu/-/media/www/departmentalcontent/health-and-campus-safety/frog-baby-with-mask.jpg?sc_lang=en&amp;hash=AD12830639E0E95813A31DD1C6B2D7E945B1DA03" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bronze statue of a boy wearing a black face mask stands in a fountain, with trees and a sidewalk in the blurred background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, vertical composition, blurred, textured, dark, monotone, analogous colors, street, still-life, historical, photorealism, incomplete art, staged, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000277771/www.bsu.edu/-/media/www/images/inhouseads/shrek.jpg?h=533&amp;w=800&amp;hash=A79B6D417FFE989FA5900A7E009BC2973718CDDA&amp;sc_lang=en" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three costumed performers on stage, including a rabbit, a green-skinned character, and a woman in period dress, under dramatic colored lighting.
+- Keywords: colored, light on subject, moderate, centered composition, audience perspective, vertical composition, textured, dark, blurred, complementary colors, bright colors, analogous colors, live stage, group, staged, photorealism, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000277771/www.bsu.edu/-/media/www/departmentalcontent/onlineanddistanceed/newphotos/maba-hero-graphic-2.png?sc_lang=en&amp;h=700&amp;w=1200&amp;hash=5353EDEC3290CCB09C9CE6FD94E18F9B4BAE788F" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black top and plaid skirt gestures while presenting data on a large screen in a modern office hallway.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, vertical composition, transparent, blurred, monotone, two tone, bright colors, candid, portrait, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000277771/www.bsu.edu/-/media/www/departmentalcontent/modernlanguages/img/majors/teaching-language-majors/french.jpg?sc_lang=en&amp;hash=1ED0CB75E71D6F66FA5BB532992404E26E5F60E0" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of colorful globe toys on printed papers with blurred background, emphasizing education or geography theme.
+- Keywords: soft, natural, light on subject, worm eye view, low angle photo, corner shot, blurred, textured, light, bright colors, aquatic colors, complementary colors, still-life, product, amateur, text heavy, photorealism, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000277771/www.bsu.edu/-/media/www/departmentalcontent/bsufoundation/images/foundation-passion-and-impact/beneficence-banner.png?sc_lang=en&amp;hash=A5DE6DCC639C5953F06AC6C62E48E29B334A6DC9" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bronze angel statue with outstretched wings holding a box, set against a blurred background of trees and a column under natural light.
+- Keywords: natural, light on subject, soft, low angle photo, centered composition, vertical composition, blurred, textured, gradient, monotone, analogous colors, autumnal colors, architectural, still-life, historical, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://static.overfuel.com/dealers/right-drive-muncie/image/right-drive-mobile-hero-3.webp?w=640&amp;q=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling blonde woman in a car at night, viewed through the window with a cool blue tint and soft lighting.
+- Keywords: dark, colored, light on subject, framed image, point of view shot, vertical composition, blurred, background as frame, monotone, grayscale, aquatic colors, portrait, candid, staged, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, low saturation, low contrast, negative space
+
+#### Image 7
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000277771/www.bsu.edu/-/media/www/departmentalcontent/gradschool/photos/landing-page/pathways.jpg?h=540&amp;iar=0&amp;w=810&amp;sc_lang=en&amp;hash=128F0B418F3EDDF37FD17CD3DA0140AF45E126E9" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman collaborate at a desk in an office, focusing on a laptop screen with natural lighting and blurred background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, dark, analogous colors, two tone, monotone, candid, portrait, interior, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000277771/www.bsu.edu/-/media/www/images/campuslife/volunteeringspotlight.jpg?h=307&amp;iar=0&amp;w=480&amp;sc_lang=en&amp;hash=7D3259CCE31050181314CF9E582962F310BEA8C7" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Volunteers in orange shirts sort donated clothes in a community center, focusing on organization and teamwork.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, wood, textured, blurred, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000277771/www.bsu.edu/-/media/www/departmentalcontent/undergraduateadmissions/information-for-admitted-students/admitted-banner-for-web.png?sc_lang=en&amp;h=1250&amp;w=5333&amp;hash=95FA8E770C89D17FC9B785D0245AABF9D9B2BCA9" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with bold black text 'Information for Admitted Students' on a white background with red diagonal shapes.
+- Keywords: bright, light on subject, soft, centered composition, corner shot, vertical composition, solid, transparent, two tone, monotone, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, wide angle shot, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.prairiefarms.com/wp-content/uploads/2026/02/PF-Indy500-Landing-page-banner-1240px-300x109.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image featuring Prairie Farms dairy products with an Indy 500 race scene in the background, emphasizing tradition and unity.
+- Keywords: bright, studio, light on subject, centered composition, framed image, audience perspective, blurred, background as frame, textured, bright colors, complementary colors, two tone, product, staged, action, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -180,6 +180,91 @@ visual_term_image_urls: {}
 - CLANCELF-BOLD (regular for tagline)
 - HELVETICA NEUE (light, regular, medium, bold and italics)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2024/11/Leen-Li-Headshot-scaled-e1732733425260.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with black hair wearing a blue top, photographed in natural light with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2024/09/word-image-485806-1.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A data visualization chart showing generational differences in customer service abandonment with percentages and categories.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, monotone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2024/12/Competitive-intelligence-556x556.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in orange loungewear uses a laptop, surrounded by data graphics, against a soft pink circular background.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, background as frame, bright colors, analogous colors, pastel colors, portrait, staged, fashion, graphic design, illustration, photorealism, fully focused subject, isolated focal point, mid shot, cut-out, high saturation, negative space
+
+#### Image 4
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2025/04/image-29-620x1053.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a police uniform speaks directly to the camera with social media handles and text overlays in a dark, staged indoor setting.
+- Keywords: light on subject, soft, moderate, centered composition, vertical composition, point of view shot, solid, dark, textured, monotone, two tone, portrait, staged, amateur, text heavy, graphic design, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2024/11/Cedric-Bruce-Kotey.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses and green eyeshadow, wearing a beige jacket, in front of a wooden wall with green foliage.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, wood, textured, background as frame, bright colors, analogous colors, complementary colors, portrait, candid, fashion, photorealism, staged, graphic design, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2025/11/image.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A heatmap chart showing best Instagram posting times for engagement, with highlighted peak periods and color-coded engagement rates.
+- Keywords: bright, moderate, soft, centered composition, vertical composition, rule of third, pattern, solid, gradient, monotone, two tone, grayscale, graphic design, abstract, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2025/04/image-37-620x388.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A data visualization chart showing best Instagram posting times for government engagement, with highlighted peak hours.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, grayscale, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2025/02/BTTP-LI-Healthcare-Q1-2025-310x207.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A data visualization chart showing optimal LinkedIn posting times for healthcare, pharma, and biotech industries, using color gradients to indicate engagement rates.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, monotone, analogous colors, aquatic colors, graphic design, abstract, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2024/08/Listening-Inpost-CTA.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design visualization showing competitor mentions over time with net sentiment and volume metrics.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, framed image, solid, transparent, light, pastel colors, bright colors, complementary colors, graphic design, abstract, still-life, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, cut-out
+
+#### Image 10
+
+<img src="https://blog.hootsuite.com/wp-content/uploads/2025/10/Screenshot-2025-10-20-at-1.48.57-PM-620x350.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark green web page promoting Salary Transparent Street with text, images of people, and media logos.
+- Keywords: moderate, soft, natural, centered composition, rule of third, vertical composition, solid, dark, blurred, monotone, two tone, street, candid, group, text heavy, graphic design, typography, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

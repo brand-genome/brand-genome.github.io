@@ -436,3 +436,88 @@ visual_term_image_urls: {}
 - En esta página se presenta la papelería corporativa de la Marca País El Salvador. Todas las piezas poseen dos versiones que solucionan diferentes necesidades y están dirijidas a audiencias especificas: 1. Versión oficial: se caracterizan por tener una solución más simple y sobria, dirijida al sector político, tales como ministros nacionales e internacionales. 2. Versión pública: caracterizadas por emplear las diferentes explosiones dependiendo el sector al que estén dirijidas, tales como: inversores, sector turístico y cultural.
 - Para lograr mantener unidad entre las firmas, se utilizó la tipografía Arial, esta se encontrará por sistema en cualquier computadora, así se podrán homologar.
 - Al utilizar el logotipo de la Marca País El Salvador en conjunto con el de Proesa, es importante mantener una correcta proporción y acomodo, la Marca País deberá de tener un papel protagónico y central
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i0.wp.com/d1t11jpd823i7r.cloudfront.net/images/desktop-ELSA-global-blog-floating-banner-QRcode.png?w=980&amp;ssl=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white QR code with a solid background, featuring a symmetrical pattern and high contrast for digital scanning.
+- Keywords: bright, light on subject, moderate, centered composition, vertical composition, bird eye view, solid, pattern, transparent, monotone, grayscale, two tone, abstract, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, pixelated image
+
+#### Image 2
+
+<img src="https://cms-stag-asset.elsanow.io/uploads/thumbnail_fb9fccd2d026f764e92606a2e87a31be60c26130_ea962691de.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of people in black ELSA shirts posing indoors with a Christmas tree and a banner in the background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, audience perspective, transparent, wood, solid, monotone, bright colors, two tone, group, portrait, interior, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, neutral density filter
+
+#### Image 3
+
+<img src="https://elsa-ai.eu/wp-content/uploads/2024/10/24_08_09_ELSA_Zine_EN_Poster-scaled.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic map of Europe showing ELSA project partners and work packages with labeled institutions and descriptions.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, light, gradient, two tone, pastel colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://elsa-ai.eu/wp-content/uploads/2024/04/borja.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration promoting an Ellis Distinguished Lecture on privacy in image classification models, featuring a lighthouse and logos.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, solid, textured, two tone, analogous colors, pastel colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://elsa-ai.eu/wp-content/uploads/2024/05/Workshop_InterAI.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration promoting the InterAI workshop on interactive AI for human-centered robotics, held in Pasadena, CA, USA on August 26, 2024.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, pastel colors, bright colors, complementary colors, abstract, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://elsa-ai.eu/wp-content/uploads/2025/11/ml-sec-webinar-Christian-Wressnegger-1-768x192.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital graphic poster for an MLSec Seminar Series event featuring logos, speaker details, and event information on a two-tone background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, light, two tone, monotone, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://elsa-ai.eu/wp-content/uploads/2025/03/25_03_19_GAM_News.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated poster for ELSA General Assembly Meeting 2025 in Brussels, featuring stylized towers and clouds with bold text.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, solid, light, gradient, bright colors, complementary colors, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://elsa-ai.eu/wp-content/uploads/2024/04/Algomo-team-300x189.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five men sitting on a stone wall by the sea, posing for a group photo under bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, horizontal composition, blurred, textured, aquatic colors, analogous colors, bright colors, group, portrait, amateur, photorealism, staged, illustration, fully focused subject, mid shot, multiple focal points, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://elsa-ai.eu/wp-content/uploads/2024/04/cvpr-workshop-seattle.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and white graphic illustration of Seattle's skyline with CVPR 2024 event details.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, horizontal composition, solid, transparent, monotone, two tone, bright colors, architectural, graphic design, abstract, typography, illustration, fully focused subject, multiple focal points, wide angle shot, silhouette, negative space, symmetric
+
+#### Image 10
+
+<img src="https://cms-asset.elsanow.io/uploads/thumbnail_7396b0df66edd89d2d15df06713c37636def6f44_f7ee570c0f.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people posing together in front of a blue ELSA Journey backdrop in a well-lit indoor space.
+- Keywords: bright, light on subject, soft, centered composition, panorama view, high angle photo, gradient, textured, solid, bright colors, aquatic colors, complementary colors, group, portrait, staged, text heavy, graphic design, photorealism, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+

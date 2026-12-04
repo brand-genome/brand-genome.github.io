@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ufv.ca/media/assets/housing/photos/ufv-housing-evergreen-intro-outside-path-wide.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students with backpacks walk along a path toward a modern green and white building on a sunny day.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, textured, pattern, solid, bright colors, analogous colors, complementary colors, architectural, candid, street, photorealism, graphic design, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.ufv.ca/media/assets/human-resources/careers/why-not-both/HR-Careers-web-banner.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in UFV hoodies stand outdoors with arms crossed, smiling, against green foliage and a building.
+- Keywords: natural, bright, light on subject, centered composition, panorama view, audience perspective, textured, blurred, bright colors, analogous colors, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.ufv.ca/media/assets/housing/photos/ufvhousing-explorenewbuilding-700x400.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling students walking outdoors on a sunny day, some wearing UFV apparel, with a blurred natural background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://international.ufv.ca/media/marketing/headers/international/ufv-chilliwack-campus.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern architectural interior with wooden slats, glass railings, and people walking through a bright, open hallway.
+- Keywords: natural, bright, soft, high angle photo, panorama view, altered perspective, wood, textured, transparent, analogous colors, monotone, two tone, architectural, interior, candid, photorealism, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.ufv.ca/media/assets/international-education/images/EQA_RGB_pos.gif" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular blue and gold seal for British Columbia Education Quality Assurance with text and a sunburst design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, two tone, analogous colors, monotone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.ufv.ca/media/assets/future-students/Convocation-2024---Smiling-student-with-credential-in-hand.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate in cap and gown holds a diploma at an outdoor ceremony with green banners and attendees in the background.
+- Keywords: natural, light on subject, bright, low angle photo, centered composition, point of view shot, blurred, textured, bright colors, analogous colors, two tone, portrait, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.ufv.ca/media/assets/bookstore/products-pictures/Catalyst-crew-blue.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue sweatshirt with white 'UFV' text, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright colors, two tone, aquatic colors, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.ufv.ca/media/marketing/headers/programs/Five-Student-Discussing-Hand-Gesture.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals engaged in a discussion in a modern office setting with blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, transparent, bright, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.ufv.ca/media/marketing/headers/research-engagement-graduate-studies/Stud-Res-Day-REGS-Banner.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowded academic poster session with attendees discussing research displayed on easels in a well-lit indoor space.
+- Keywords: bright, natural, light on subject, panorama view, audience perspective, rule of third, blurred, textured, light, bright colors, analogous colors, complementary colors, candid, group, amateur, text heavy, graphic design, photorealism, wide angle shot, multiple focal points, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.ufv.ca/media/assets/disability-services/Centre-for-Accessibility-Services-banner.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five smiling young women walk together outside a modern glass building on a sunny day.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, transparent, blurred, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

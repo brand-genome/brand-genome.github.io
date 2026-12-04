@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.induction.admin.cam.ac.uk/sites/default/files/styles/4_3_card_home_lg/public/image_7.webp?h=a214ca74&amp;itok=dWT3H31v" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a red box with a question mark, symbolizing mystery or surprise, against a blurred background.
+- Keywords: light on subject, moderate, soft, point of view shot, close up shot, vertical composition, blurred, solid, dark, bright colors, two tone, monotone, still-life, product, staged, graphic design, text heavy, photorealism, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.em.admin.cam.ac.uk/sites/default/files/styles/4_3_card_home_lg/public/sef_teaser.webp?h=2b3b0d5e&amp;itok=q1Fknysk" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated urban park scene with people walking, cycling, and relaxing among green trees and modern buildings.
+- Keywords: natural, bright, soft, rule of third, centered composition, audience perspective, textured, transparent, bright colors, pastel colors, analogous colors, architectural, botanical, candid, illustration, graphic design, incomplete art, wide angle shot, multiple focal points, fully focused subject, high saturation, asymmetry, vanishing point
+
+#### Image 3
+
+<img src="https://www.governanceandcompliance.admin.cam.ac.uk/sites/default/files/styles/4_3_card_home_lg/public/committee_2.webp?h=21dea684&amp;itok=Ord05WUB" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a modern glass-walled meeting room, working on laptops with a screen displaying a woman in the background.
+- Keywords: moderate, soft, light on subject, framed image, centered composition, vertical composition, transparent, blurred, textured, monotone, analogous colors, dark, interior, candid, architectural, photorealism, graphic design, text heavy, multiple focal points, partly focused subject, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.hsrf.admin.cam.ac.uk/sites/default/files/styles/4_3_card_home_lg/public/2026-04/lavendar.webp?h=52ccf11a&amp;itok=ownJnuRZ" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant field of blooming purple lavender with green foliage, captured from a high angle in natural daylight.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, vertical composition, textured, wood, blurred, bright colors, analogous colors, two tone, botanical, landscape, still-life, photorealism, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.childcare.admin.cam.ac.uk/sites/default/files/styles/1_1_thumb/public/2026-06/trumpington_meadows_still_shot_drupal_2.png?h=0e196f1f&amp;itok=rHRsObzQ" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children engaged in an indoor activity, with one girl in focus in the foreground and others blurred in the background.
+- Keywords: natural, moderate, light on subject, point of view shot, low angle photo, audience perspective, blurred, wood, bright, bright colors, pastel colors, analogous colors, candid, amateur, group, photorealism, incomplete art, illustration, shallow depth of field, partly focused subject, bokeh effect, low saturation, asymmetry, motion blur
+
+#### Image 6
+
+<img src="https://www.academic.admin.cam.ac.uk/sites/default/files/styles/featured_links_desktop_1x/public/2025-08/admissions_0.webp?h=9961f26c&amp;itok=7i3fVxTR" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in academic gowns gather outdoors in front of a classical building under a bright blue sky with clouds.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, candid, group, architectural, photorealism, vintage, historical, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 7
+
+<img src="http://www.induction.admin.cam.ac.uk/sites/default/files/styles/4_3_card_home_lg/public/image_5.webp?h=c30e7889&amp;itok=kDByWWed" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a woman with long dark hair, partially obscured by a computer monitor, in a softly lit, blurred indoor setting.
+- Keywords: soft, light on subject, moderate, point of view shot, centered composition, vertical composition, blurred, dark, solid, grayscale, monotone, two tone, portrait, candid, fashion, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, isolated focal point, low contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.em.admin.cam.ac.uk/sites/default/files/styles/4_3_card_home_lg/public/13135201223_613f198f92_o.webp?h=9961f26c&amp;itok=IetVXRdf" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of an ornate wrought iron gate with a heraldic shield against a clear blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, two tone, bright colors, analogous colors, architectural, historical, still-life, vintage, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.governanceandcompliance.admin.cam.ac.uk/sites/default/files/styles/4_3_card_home_lg/public/compliance_1.webp?h=d94f0a73&amp;itok=15aDovQ2" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand marks pink checkmarks on a checklist with a marker, emphasizing progress or completion.
+- Keywords: bright, soft, light on subject, point of view shot, corner shot, high angle photo, blurred, solid, light, pastel colors, two tone, monotone, still-life, product, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.hsrf.admin.cam.ac.uk/sites/default/files/styles/4_3_card_home_lg/public/2025-04/image002.webp?itok=XKqp32z7" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a sign for the University of Cambridge Security Control Centre, featuring bold black text on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, grayscale, two tone, architectural, interior, still-life, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

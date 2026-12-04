@@ -183,3 +183,88 @@ visual_term_image_urls: {}
 - Market Center Branded
 - Agent Branded
 - Agent Branded with Photo
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.sanity.io/images/7mbg6o4a/production/339600798b54bdf34aca8a2f06795a27e03a8cc7-1200x1200.jpg?w=800&amp;h=800&amp;fm=webp&amp;q=95&amp;fit=crop&amp;crop=center" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a blue suit and shirt against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, two tone, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://cdn.sanity.io/images/7mbg6o4a/production/1706eb9f75bc4758e42ac575c094609b1d04dbbb-1920x640.png?w=800&amp;fm=webp&amp;q=90&amp;fit=crop" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A majestic cathedral with golden and green domes under a vibrant sunset sky, captured from a low angle.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, panorama view, gradient, textured, bright, sunset colors, pastel colors, analogous colors, architectural, landscape, sky, photorealism, historical, illustration, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://images.squarespace-cdn.com/content/v1/6148b296f9acd24846f66c00/1632799555564-1959VQ5ET22ANPDXI4YX/Add.cover.1500.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing green neon cross with a red heart at its center, set against a dark background with faint eyes visible behind it.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, altered perspective, solid, blurred, monotone, two tone, analogous colors, still-life, product, abstract, graphic design, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://images.squarespace-cdn.com/content/v1/6148b296f9acd24846f66c00/1666196194216-RCBTHG6EPOUW5QVQ9GKA/STFUAL.fallback.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style poster featuring Keller Williams with a guitar, set against a green and teal striped background with bold text.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, pattern, gradient, textured, two tone, analogous colors, aquatic colors, portrait, staged, graphic design, typography, vintage, fully focused subject, isolated focal point, mid shot, pixelated image, cut-out, high contrast
+
+#### Image 5
+
+<img src="https://images.realstack.com/w440xh330xcrop/uploads/user/4951/gallery-file/58ba92bb04654cbc4b114b345536efbf/77cb262466ca22db.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of lush green forests and farmland under a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, bright colors, analogous colors, two tone, landscape, sky, botanical, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, negative space
+
+#### Image 6
+
+<img src="https://images.squarespace-cdn.com/content/v1/6148b296f9acd24846f66c00/c1c9eef8-5cae-4cd4-8fd7-8e71105453da/KATK.Grass.20.banner.2000x2000.060126.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional poster for Keller & The Keels' album 'grass' featuring band photos, vinyl release, tour dates, and streaming logos.
+- Keywords: natural, bright, light on subject, centered composition, framed image, vertical composition, textured, blurred, bright colors, analogous colors, two tone, group, portrait, product, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://images.squarespace-cdn.com/content/v1/6148b296f9acd24846f66c00/bc14b791-a9b1-4591-b137-711344bf40a4/KW.SkiTowns2025.2000x2000.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated concert poster for Keller Williams 2025 tour with mountain backdrop, skier character, and event details.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, gradient, textured, bright colors, complementary colors, analogous colors, illustration, portrait, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://images.squarespace-cdn.com/content/v1/6148b296f9acd24846f66c00/1632797403523-01SBUP54TK1UB8UIQ701/Thief.cover.1500.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated portrait of three band members with masks, set against a beige background with bold red text above.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, audience perspective, solid, light, gradient, monotone, two tone, grayscale, portrait, group, staged, illustration, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://cdn.sanity.io/images/7mbg6o4a/production/9f43c0c2d10e55460a4deb63a6395a334948a695-1200x1200.jpg?w=250&amp;h=250&amp;q=85&amp;fit=crop&amp;auto=format" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio portrait of a smiling older man with gray hair and mustache, wearing a black shirt against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, grayscale, two tone, portrait, staged, professional, photorealism, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://cdn.sanity.io/images/7mbg6o4a/production/8f9c969616822f598bfcddf5ca4beae3ebfef8b0-1920x1080.png?w=800&amp;auto=format&amp;fm=webp&amp;q=95" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold black background with red and white text announcing a real estate company as the only one named a 2025 Best-Led Company, featuring logos at the bottom.
+- Keywords: dark, light on subject, colored, centered composition, vertical composition, high angle photo, solid, transparent, two tone, complementary colors, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric
+

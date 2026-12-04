@@ -215,3 +215,88 @@ visual_term_image_urls: {}
 - DO • Capitalize the avatar style names: Bitmoji Deluxe, Bitmoji Classic, and Bitstrips DON'T • Translate the Avatar Style names
 - The art style of your avatar -Bitmoji Deluxe, Bitmoji Classic, and Bitstrips.
 - The section in the Bitmoji app for creating and modifying your avatar and changing outfits.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://news.itmo.ru/images/news/big/p14866.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people collaborate on laptops in a bright, modern workspace, focused on digital content with colorful screens.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, solid, light, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://news.itmo.ru/images/news/big/p14277.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in hoodies work on a laptop together on orange bean bags in a bright, casual indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, solid, textured, light, bright colors, complementary colors, autumnal colors, candid, group, interior, photorealism, text heavy, incomplete art, fully focused subject, shallow depth of field, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://optim.tildacdn.com/tild6637-3834-4335-b164-633436353164/-/resize/432x/-/format/webp/Photogenica-PHX96106.jpg.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A statue stands in front of a grand yellow neoclassical building under an overcast sky, surrounded by greenery and paved courtyard.
+- Keywords: natural, moderate, light on subject, centered composition, high angle photo, vertical composition, textured, solid, bright, pastel colors, bright colors, analogous colors, architectural, historical, landscape, photorealism, vintage, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://news.itmo.ru/images/news/big/1442302.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands in front of a branded backdrop with balloons, posing for a professional portrait in a bright, staged indoor setting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, light, bright colors, complementary colors, two tone, portrait, staged, interior, typography, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.ifmo.ru/images/pages_trans/206/International_Students_Council2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five young adults casually gathered indoors, engaging with each other and devices, framed within a circular design with dotted outlines.
+- Keywords: moderate, soft, light on subject, centered composition, framed image, audience perspective, blurred, dark, background as frame, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="http://news.itmo.ru/images/news/big/1487000.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with shoulder-length hair stands against a gray background, wearing a black long-sleeve shirt with a small graphic on the chest.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, grayscale, monotone, two tone, portrait, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://news.itmo.ru/images/news/big/1476900.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a lab coat stands with arms crossed in a laboratory filled with scientific equipment and instruments.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, framed image, blurred, textured, dark, monotone, pastel colors, analogous colors, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://news.itmo.ru/images/news/big/1455805.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing green cube labeled CsPbBr3 with BDD and ITO, illuminated with electric-like patterns, set against a dark background.
+- Keywords: colored, light on subject, hard, centered composition, low angle photo, vertical composition, solid, dark, textured, monotone, bright colors, analogous colors, still-life, product, abstract, text heavy, graphic design, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, high saturation, symmetric
+
+#### Image 9
+
+<img src="https://news.itmo.ru/images/news/big/1484202.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat examines petri dishes with orange samples in a well-lit laboratory setting.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, audience perspective, solid, light, blurred, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, staged, incomplete art, fully focused subject, mid shot, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://itmo.ru/images/pages_trans/244/4.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven young professionals collaborates around a wooden table with laptops, notebooks, and colorful materials in a bright, modern office setting.
+- Keywords: natural, soft, light on subject, high angle photo, bird eye view, centered composition, solid, light, blurred, pastel colors, bright colors, analogous colors, group, candid, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, asymmetry, high contrast
+

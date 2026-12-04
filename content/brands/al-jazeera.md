@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2026/07/image-1783770409.jpg?resize=270%2C152&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People carrying luggage and goods in an outdoor, tree-lined area with parked cars in the background.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, blurred, dark, bright colors, analogous colors, two tone, candid, street, amateur, photorealism, incomplete art, vintage, wide angle shot, fully focused subject, multiple focal points, asymmetry, low saturation
+
+#### Image 2
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2020/07/image-20200715172240768.jpeg?resize=270%2C152&amp;quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern stadium with wavy white exterior, surrounded by greenery and urban landscape under bright daylight.
+- Keywords: natural, bright, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, monotone, bright colors, analogous colors, architectural, landscape, still-life, photorealism, wave pattern, symmetric, fully focused subject, wide angle shot, multiple focal points, vanishing point, high contrast
+
+#### Image 3
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2026/07/image-1783832775.jpg?resize=270%2C152&amp;quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial grayscale view of a rugged terrain with visible tracks and dark patches, marked as 'UNCLASSIFIED' in green text.
+- Keywords: dark, moderate, natural, bird eye view, high angle photo, centered composition, textured, pattern, grayscale, monotone, two tone, landscape, historical, abstract, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, pixelated image, asymmetry
+
+#### Image 4
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2026/07/New-Sheinbaum-1783295558.png?resize=1920%2C1080&amp;quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized portrait of a woman in grayscale with a golden circular background, featuring a double image and elegant jewelry.
+- Keywords: soft, light on subject, colored, centered composition, framed image, vertical composition, solid, gradient, dark, grayscale, monotone, two tone, portrait, staged, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2026/07/AP25201227065645-1783765886.jpg?resize=120%2C80&amp;quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A weathered white and blue ferry boat with a crane docked on calm water under an overcast sky.
+- Keywords: natural, soft, moderate, rule of third, horizontal composition, audience perspective, blurred, textured, gradient, monotone, grayscale, two tone, landscape, amateur, candid, photorealism, incomplete art, vintage, fully focused subject, wide angle shot, multiple focal points, low saturation, low contrast, negative space
+
+#### Image 6
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2026/07/image-1783745453.jpg?resize=270%2C152&amp;quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large protest crowd carries a black banner with a stylized face and red text 'THERE WILL BE BLOOD', surrounded by flags and demonstrators.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, dark, textured, blurred, grayscale, two tone, high contrast, street, group, candid, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2026/07/image-1783758252.jpg?resize=270%2C152&amp;quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Firefighters battle a blaze amidst smoke and debris in a damaged structure, using hoses to extinguish flames.
+- Keywords: dark, natural, light on subject, high angle photo, framed image, rule of third, textured, blurred, monotone, two tone, action, candid, historical, photorealism, incomplete art, vintage, wide angle shot, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2026/07/tia-wide-thumb-1783730445.png?resize=270%2C152&amp;quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit and tie sits in a studio setting with a blue background and a screen displaying a cross.
+- Keywords: studio, light on subject, soft, centered composition, audience perspective, vertical composition, solid, textured, dark, two tone, complementary colors, portrait, staged, live stage, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2026/07/image-1783772239.jpg?resize=270%2C152&amp;quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fallen tree on a wet wooden deck in a park, surrounded by greenery and rain, with damaged planks and overcast lighting.
+- Keywords: natural, soft, moderate, low angle photo, rule of third, centered composition, textured, wood, blurred, monotone, analogous colors, dark, botanical, landscape, amateur, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, asymmetry, low saturation, low contrast
+
+#### Image 10
+
+<img src="https://www.aljazeera.com/wp-content/uploads/2026/07/image-1783748283.jpg?resize=270%2C152&amp;quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a damaged urban area with McDonald's signage amidst rubble and destroyed buildings near the coast.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, rule of third, textured, blurred, dark, monotone, low saturation, grayscale, architectural, street, historical, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, vanishing point, low contrast
+
+
 ## Additional Properties
 
 | Property | Value |

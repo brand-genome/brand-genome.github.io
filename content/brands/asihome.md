@@ -202,3 +202,88 @@ visual_term_image_urls: {}
 - The first variation features the full monogram, 2 "spa­ces" combined, representing unity and synergy. This version is primarily used in applications where the full logotype can be displayed. The second variation showcases a single "space", creating a sleek and mi-nimalistic brandmark. It is utilized in compact spaces or as a standalone representation of the brand. The­se logo variations ensure flexibility and visual cohe­rence across diverse branding contexts.
 - Brandmark 100% 75% 50% 25%
 - Favicon 100% 75% 50% 25%
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://asihome.ro/cdn/shop/products/116SAM1116_20-_201_512x512.jpg?v=1679506440" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall black-framed mirror on a light wall reflects a cozy living space with a sofa, dining table, and a potted plant beside it.
+- Keywords: soft, natural, moderate, vertical composition, centered composition, audience perspective, solid, light, textured, monotone, pastel colors, analogous colors, interior, product, staged, photorealism, graphic design, illustration, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://asihome.ro/cdn/shop/products/000000077666_512x713.jpg?v=1692100824" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gold-finished round side table with a marble top, photographed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, monotone, analogous colors, product, still-life, interior, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+#### Image 3
+
+<img src="https://asihome.ro/cdn/shop/files/314204_WEB001_LUMIERE_TL_236x236.png?v=1726030763" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist table lamp with a black base, white oval body, and metallic sphere top, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, interior, photorealism, graphic design, staged, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://asihome.ro/cdn/shop/files/interior_TR022-1-GU10-MG_standard__1_512x512.jpg?v=1719502384" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cozy interior corner with a wooden table, black chair, bench, and decorative vase, framed by a doorway and warm lighting.
+- Keywords: soft, natural, light on subject, framed image, corner shot, centered composition, solid, textured, light, analogous colors, autumnal colors, monotone, interior, staged, architectural, photorealism, illustration, graphic design, fully focused subject, multiple focal points, mid shot, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://asihome.ro/cdn/shop/products/TRA005CF-31W_w_67889f12-bc84-4498-b882-fed1b3079e90_512x512.jpg?v=1679482341" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white flexible conduit with rigid end connectors, shown against a plain background in a studio product shot.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://asihome.ro/cdn/shop/files/277967_WEB001_PERLAGE_PT4_BIANCO_236x236.png?v=1726030946" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist gold floor lamp with three white spherical bulbs, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, bright colors, product, still-life, interior, photorealism, graphic design, staged, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://asihome.ro/cdn/shop/files/RENDER_DL058-12W3K-TRS-B_on_w_standard_512x512.jpg?v=1719502417" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up product shot of a black and white LED recessed ceiling light with adjustable side wings, set against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, grayscale, product, still-life, interior, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://asihome.ro/cdn/shop/products/194DCH1929_20-_201_512x548.jpg?v=1680101289" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mint green throw blanket draped over a white sofa in a bright, minimalist living room with a circular inset showing color options.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, textured, pastel colors, analogous colors, bright colors, interior, product, staged, photorealism, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high saturation
+
+#### Image 9
+
+<img src="https://asihome.ro/cdn/shop/files/yaren-5546-1444-52_1197x1197.webp?v=1760375254" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern gold chandelier with cascading cylindrical lights against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, bright colors, product, still-life, interior, photorealism, graphic design, asymmetry, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://asihome.ro/cdn/shop/products/382NRC1206_20-_201_512x512.jpg?v=1695851131" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern black Z-shaped side table with a cup, vase, and books, placed beside a beige sofa in a bright, naturally lit living room.
+- Keywords: natural, soft, light on subject, corner shot, centered composition, audience perspective, textured, wood, light, monotone, two tone, analogous colors, interior, still-life, product, photorealism, staged, graphic design, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, high contrast
+

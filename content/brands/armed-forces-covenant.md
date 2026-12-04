@@ -343,6 +343,91 @@ visual_term_image_urls: {}
 - Organisations that are awarded an Employer Recognition Award will receive an electronic certificate and a logo to display on their website.
 - Please see page 12 for the suite of award logos.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.armedforcescovenant.gov.uk/wp-content/uploads/2023/04/JohnLewisAFC_Dr.-Andrew-Murrison-Sharon-White-5-1280x853.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two ceremonial guards in red uniforms flank a table with two seated individuals, in a bright indoor setting with banners and windows.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, solid, textured, bright colors, complementary colors, two tone, staged, group, historical, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.gov.uk/assets/frontend/how_government_works/cabinet_01-342922b8edae7c682ae8a2751fc97d05d35dad19f8c9164203be433877fb0b04.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formally set dining table with glassware, menus, and wooden coasters, captured with shallow depth of field and soft natural lighting.
+- Keywords: soft, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, dark, monotone, analogous colors, still-life, interior, staged, photorealism, vintage, text heavy, shallow depth of field, partly focused subject, bokeh effect, vanishing point, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.armedforcescovenant.gov.uk/wp-content/uploads/2016/02/Families-1.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sailor in uniform embraces his wife and child in a heartfelt reunion, with a ship visible in the blurred background.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, bright colors, analogous colors, two tone, candid, portrait, group, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.armedforcescovenant.gov.uk/wp-content/uploads/2023/08/Warwickshire-eLearning-thumbnail-1-pdf.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A webpage featuring the Armed Forces Covenant with images of military personnel in uniform and text-based content.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, two tone, high contrast, group, portrait, historical, text heavy, graphic design, illustration, fully focused subject, multiple focal points, mid shot, symmetric, negative space
+
+#### Image 5
+
+<img src="https://covenantfund.org.uk/wp-content/uploads/2026/03/Early-years-programme-600x400-1-300x200.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image promoting the Armed Forces Families Fund Early Years Programme with colorful building blocks in a circular frame against a red, white, and blue background.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, framed image, solid, pattern, bright colors, two tone, complementary colors, still-life, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.armedforcescovenant.gov.uk/wp-content/uploads/2024/02/AFC-Benefits-pages-7-pdf.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soldier and woman embrace under an umbrella against a brick wall, with text promoting the Armed Forces Covenant.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, textured, solid, dark, two tone, complementary colors, analogous colors, staged, portrait, group, graphic design, text heavy, typography, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.armedforcescovenant.gov.uk/wp-content/uploads/2021/06/3-scaled.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands typing on a backlit mechanical keyboard with red lighting, on a wooden desk, in a dimly lit environment.
+- Keywords: dark, colored, light on subject, point of view shot, low angle photo, corner shot, blurred, wood, monotone, two tone, candid, action, still-life, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.armedforcescovenant.gov.uk/wp-content/uploads/2016/12/Screen-Shot-2016-12-15-at-14.17.59.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children in school uniforms sit in a library, one holding a teddy bear, with bookshelves in the background.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, vertical composition, textured, wood, blurred, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, incomplete art, text heavy, mid shot, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.armedforcescovenant.gov.uk/wp-content/uploads/2025/07/2025-AIS-Minister-for-OVA-visit-Glasgow-3-July_0241-500x262.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speaker at a Ministry of Defence event addresses an audience from a stage with a large presentation screen behind him.
+- Keywords: colored, light on subject, moderate, audience perspective, centered composition, rule of third, gradient, solid, blurred, monotone, pastel colors, live stage, candid, group, text heavy, graphic design, typography, shallow depth of field, partly focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.armedforcescovenant.gov.uk/wp-content/uploads/2016/03/Support-and-Advice-e1458141417103.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of uniformed military personnel marching in formation outdoors, with trees and a statue in the background.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, blurred, textured, light, monotone, analogous colors, dark, group, candid, historical, photorealism, staged, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

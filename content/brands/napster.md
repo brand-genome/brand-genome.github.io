@@ -196,6 +196,91 @@ visual_term_image_urls: {}
 - Do not alter the size relationship between the Kittyhead and the Napster type.
 - Do not alter the typography.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/69ae6251111a514c4038172a/69b7cdd3970d88f7a107b687_Nyx-p-500.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylish woman in a purple and orange varsity jacket poses confidently with braided hair and bold accessories against a graffiti backdrop.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, dark, bright colors, complementary colors, analogous colors, portrait, fashion, beauty, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, vignette
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/69afddf56ce54da131973b12/6a1f366f309b305e9f32e059_jack.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showing a race track map and a virtual concierge, Jack, offering event information with interactive options.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, monotone, two tone, portrait, staged, product, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/69afddf56ce54da131973b12/6a077a76bf887ecf898bbc5a_Blog-Hero%20Image-p-500.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, pixelated 'BUILD' graphic for Microsoft Build 2026 in San Francisco, featuring Napster and Microsoft logos on a dark background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, background as frame, bright colors, sunset colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, pixelated image, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://app.napster.com/assets/images/album.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a black vinyl record with an orange center label, isolated on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, two tone, bright colors, analogous colors, product, still-life, staged, graphic design, illustration, vintage, fully focused subject, isolated focal point, close up shot, symmetric, cut-out, high contrast
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/69ae6251111a514c4038172a/69b7d43be779852fb433ed9b_May-p-500.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with purple and black hair holds a tablet, wearing a black top and earrings, in a softly lit indoor setting with blurred plants in the background.
+- Keywords: soft, light on subject, vignette, centered composition, vertical composition, point of view shot, blurred, dark, textured, monotone, two tone, complementary colors, portrait, fashion, beauty, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/69afddf56ce54da131973b12/6a186a0dfe3e1376cbb3b741_baner-p-1080.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Napster's AI agents featuring a smiling man in a red sweater against a dark, digital-themed background with text overlay.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, audience perspective, gradient, blurred, galaxy colors, complementary colors, portrait, staged, product, graphic design, text heavy, photorealism, fully focused subject, shallow depth of field, isolated focal point, pixelated image, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/69afddf56ce54da131973b12/6a077a76bf887ecf898bbc5a_Blog-Hero%20Image.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, pixelated 'BUILD' graphic for Microsoft Build 2026 in San Francisco, featuring Napster and Microsoft logos on a dark background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, background as frame, bright colors, sunset colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, pixelated image, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/69afddf56ce54da131973b12/6a0b9392e6efc7a3d3659b3a_Blog-Hero%20Image-2.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, pixelated graphic design for Microsoft Build 2026 in San Francisco, featuring Napster and Microsoft logos on a dark background.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, solid, background as frame, bright colors, sunset colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, pixelated image, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/69afddf56ce54da131973b12/69c6a1746a81ca0c172e7e29_jason-myers-p-500.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a dark gray V-neck shirt against a plain white background, captured in a studio-style portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, transparent, monotone, grayscale, two tone, portrait, staged, amateur, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/69afddf56ce54da131973b12/6a186a0dfe3e1376cbb3b741_baner-p-800.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a red sweater stands against a dark, digital-themed background with text promoting multimodal AI agents for apps.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, audience perspective, gradient, textured, galaxy colors, complementary colors, portrait, staged, abstract, graphic design, text heavy, photorealism, fully focused subject, isolated focal point, shallow depth of field, pixelated image, high contrast, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

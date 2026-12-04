@@ -263,6 +263,91 @@ visual_term_image_urls: {}
 - Commercial Partners' logos, and in some instances the Broadcast Partner's logo, must appear on media backdrops as well as interview and flash screens. The logos should be visually equal in size and displayed as an even step-and-repeat configuration as shown here.
 - Please always check you have the latest Partner logos and that logos are positioned and scaled to enable best possible on-screen visibility, especially around headshots.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/inline-images/footballwest_378126408_699929185497722_6591696100735322953_n%20%281%29.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Women's soccer team celebrates victory with trophy and banner on a field at night.
+- Keywords: bright, light on subject, natural, low angle photo, centered composition, rule of third, dark, blurred, solid, bright colors, complementary colors, analogous colors, group, candid, action, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/styles/image_600x/public/2023-07/363333857_273966635324428_1097541312404683091_n.jpg?itok=FP21pjWf" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Results of Round 25 NPL NSW Men's football matches displayed with team logos and scores on a blue gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, gradient, solid, dark, bright colors, complementary colors, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/styles/image_600x/public/2023-07/362228665_668715018619139_6434164431589037107_n.jpg?itok=PDlWwDxC" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for NPLWA Men's football matches with team logos, scores, and venues on a yellow gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, gradient, solid, bright colors, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/styles/image_600x/public/2023-07/358712011_582091610789019_2190790205815907729_n.jpg?itok=tVpnelHF" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for National Premier Leagues Women's Victoria Round 18 fixtures with team logos and match details.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, pattern, solid, bright colors, complementary colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/styles/image_600x/public/2023-06/Fz1tbaiacAEhxmF.jpeg?itok=Wvs1FeLy" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for National Premier Leagues Women's Victoria Round 16 fixtures with team logos and match details.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, pattern, solid, bright colors, complementary colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/2021-06/GettyImages-1267060176.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer coach in black and orange walks on a field during training, with a player in maroon and blue nearby and soccer balls on the grass.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, action, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, motion capture
+
+#### Image 7
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/styles/image_600x/public/2023-07/362213053_780770247172798_8836522025274980167_n.jpg?itok=FZjen7J2" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for Round Fifteen of NPL Men's football matches, featuring team logos, match times, and venues on a blue and gold background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, solid, dark, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/styles/image_600x/public/2023-07/F2BUbFXWEAAQPSz.jpeg?itok=OdgMkLdR" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic schedule for Round 21 of NPL NSW Women's football fixtures, displaying team logos, match times, and venues on a blue gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, rule of third, gradient, textured, solid, bright colors, aquatic colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/styles/image_600x/public/2023-07/362593778_782283727021450_2796589629668810961_n.jpg?itok=hy0Krtw8" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for Round Fifteen of NPL Men's football, displaying match results with team logos and scores on a blue gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, bird eye view, gradient, solid, dark, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://nationalpremierleagues.com.au/sites/npl/files/2025-02/brisbane-city.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A women's soccer team celebrates their championship victory with fans in a stadium, holding a trophy and banner.
+- Keywords: bright, light on subject, natural, centered composition, low angle photo, audience perspective, textured, blurred, bright colors, analogous colors, pastel colors, group, candid, staged, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

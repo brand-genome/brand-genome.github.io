@@ -396,3 +396,88 @@ visual_term_image_urls: {}
 - Outline of the rectangle in another colour.
 - Rounded corners.
 - A skewed, angled or irregular shape.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.coach.ca/sites/default/files/images/2026-04/exigences-pour-les-entraineurs-enregistres_new.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic document listing requirements for registered coaches in French, with checkmarks and logos, on a gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, gradient, solid, textured, two tone, monotone, grayscale, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.coach.ca/sites/default/files/images/2024-07/awg-one-foot-high-kick.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female athlete mid-air during a high jump event in an indoor gymnasium with spectators in the background.
+- Keywords: bright, light on subject, soft, low angle photo, rule of third, centered composition, blurred, textured, dark, bright colors, analogous colors, two tone, action, candid, sports, photorealism, motion capture, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.coach.ca/sites/default/files/styles/cta_tablet_1x/public/images/2024-06/utdv-stock-image.jpg?h=2e5cdddf&amp;itok=2VmMjoOY" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse young adults resting on bleachers after exercise, with towels and water bottles, in a bright, natural-lit outdoor sports facility.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, framed image, blurred, pattern, textured, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, staged, illustration, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.coach.ca/sites/default/files/styles/cta_tablet_1x/public/images/2025-07/2024-2025-annual-report-cover-photo.png?h=90a20d34&amp;itok=fLkKN66A" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated action scene of three athletes in vibrant uniforms playing lacrosse, kayaking, and volleyball against a bold red background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, red, bright colors, complementary colors, analogous colors, action, staged, group, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, cut-out
+
+#### Image 5
+
+<img src="https://www.coach.ca/sites/default/files/images/2024-08/university-of-toronto_nacac-event--35-.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Athletes in USA and Canada uniforms sprint on a blue track during a competitive race, captured in motion with focused foreground and blurred background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, blurred, solid, bright colors, analogous colors, aquatic colors, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.coach.ca/sites/default/files/images/2024-06/women-curling-leaders-circle-img_8292.JPG" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women posing together in front of a banner for the Women in Curling Leaders' Circle Canada event.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, audience perspective, solid, textured, light, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://coach.ca/sites/default/files/styles/card_news/public/images/2025-11/-en--in-article-ad-300x250.jpg?h=0b884c22&amp;itok=porkWbdG" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design with bold red and black text on a light gradient background, featuring a maple leaf outline and 'FACE Class of 2025' branding.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, gradient, light, two tone, monotone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.coach.ca/sites/default/files/styles/cta_tablet_1x/public/images/2024-07/082022_braddemers012.JPG?h=c6980913&amp;itok=dHQm0Ko0" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A volleyball coach instructs his team during a timeout in a gym with spectators in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, pattern, textured, bright colors, complementary colors, analogous colors, candid, group, action, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.coach.ca/sites/default/files/images/2024-05/contextes-entrainement-pnce.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart in French guiding users to select appropriate PNCE training based on athlete type and training goals, using color-coded sections.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, bright colors, analogous colors, two tone, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.coach.ca/sites/default/files/styles/cta_tablet_1x/public/images/2024-07/banner_desktop_notext.jpg?h=039ba930&amp;itok=clKO6mpD" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young soccer players and their coach huddle together with hands stacked, smiling under bright sunlight on a field.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, blurred, solid, bright colors, complementary colors, two tone, group, candid, action, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+

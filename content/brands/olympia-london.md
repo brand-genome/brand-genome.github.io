@@ -301,3 +301,88 @@ visual_term_image_urls: {}
 ##### News And Press Guidelines
 
 - ## News&Press
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace210/68cbcd6542d96113c1a24184_AERIAL%20HERO_DUSK_2025_2000x1307.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial night view of a modern architectural complex surrounded by urban residential buildings, illuminated by city lights.
+- Keywords: dark, natural, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, monotone, analogous colors, architectural, landscape, historical, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace23a/6a031661f765888a58e57579_wolves-of-tokyo-sushi-p-500.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully arranged sushi spread on a wooden table with natural lighting and elegant presentation.
+- Keywords: natural, soft, light on subject, high angle photo, corner shot, centered composition, textured, wood, solid, bright colors, analogous colors, complementary colors, still-life, product, staged, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace23a/69f9136941839040b1cb8755_idalia-cocktails-3.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand holding a red cocktail in a handbag-shaped glass with a straw, on a white table.
+- Keywords: dark, soft, light on subject, high angle photo, centered composition, point of view shot, solid, blurred, bright colors, complementary colors, sunset colors, still-life, fashion, product, photorealism, staged, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace23a/69397c584ffe41cf6f5665fd_BAUS.16.6.2025.193%20(1)-p-500.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People interact with medical devices at a tech exhibition, demonstrating equipment with focus on hands and connections.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, product, photorealism, staged, graphic design, shallow depth of field, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace23a/69dd0a6322f66af470521176_Roost.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crispy fried chicken burger with lettuce, tomato, and sauce on a sesame seed bun, presented on a wooden surface.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, wood, textured, blurred, bright colors, analogous colors, autumnal colors, product, still-life, staged, photorealism, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace23a/69dd094fe1adf59939f77629_London%20Kitchen.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stacked pulled meat sandwich with melted cheese and pickles, presented on a dark surface with a blurred background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, blurred, textured, dark, autumnal colors, analogous colors, high saturation, product, still-life, staged, photorealism, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace23a/6a030c7a9d46a85c073faa21_bar-arriba-f%26b-1.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two tuna tostadas with avocado and sesame seeds on a white plate, accompanied by a lime-garnished drink, under bright natural light on a red surface.
+- Keywords: natural, hard, light on subject, high angle photo, centered composition, corner shot, solid, dark, textured, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace23a/690dc7c208d7b1633e727895_grand-hall-ideal-home.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a bustling indoor exhibition with colorful displays, people exploring, and a large arched glass ceiling.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, transparent, bright colors, pastel colors, complementary colors, architectural, interior, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace210/68f7974b9d4d21272145f6bb_Masbro-Eldery0Xmas-Lunch-p-500.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a gold jacket sings into a microphone at a festive dinner event with guests seated at tables.
+- Keywords: colored, light on subject, bright, centered composition, audience perspective, rule of third, textured, blurred, bright colors, complementary colors, analogous colors, candid, live stage, group, photorealism, vintage, text heavy, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/68925780feb92eaa28ace23a/69e24b3c1b0f036eab423553_AnimeCon-p-500.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of cosplayers in colorful costumes poses together in front of a vibrant sunset-themed backdrop at a convention.
+- Keywords: bright, studio, light on subject, centered composition, low angle photo, audience perspective, gradient, pattern, bright colors, sunset colors, complementary colors, group, staged, portrait, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+

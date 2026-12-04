@@ -217,6 +217,91 @@ visual_term_image_urls: {}
 - We recommend that you use .eps or .ai version of the logo.
 - We recommend that you use .jpeg or .png.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/czgd0092azr0/1DvquCQ5yV9GAYBgfwdMLH/1f879c46a718b4050d2f68c70f6d8c5f/At_the_Airpot_Image.jpg?q=60&amp;fm=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Travelers walk through an airport terminal under a bilingual sign directing to gates, U.S. preclearance, and airline lounges.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, analogous colors, two tone, candid, street, interior, text heavy, photorealism, typography, wide angle shot, fully focused subject, multiple focal points, motion capture, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/56cfcbd0-6276-4875-a8c9-b5a5c69609f6/37-dawson-street-cocktail-bar-dublin-city.jpg?fm=webp&amp;q=66&amp;w=1180&amp;h=664&amp;fit=crop" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman holding beers converse outside a warmly lit pub with a golden Buddha statue in the background.
+- Keywords: light on subject, moderate, colored, rule of third, framed image, audience perspective, transparent, textured, blurred, complementary colors, bright colors, analogous colors, candid, street, portrait, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/2c443149-b0d4-48b9-b9df-e7f11c26d6f1/14-henrietta-street.jpg?fm=webp&amp;q=66&amp;w=450&amp;h=253&amp;fit=crop" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage wooden shelf filled with retro products against patterned wallpaper, evoking a nostalgic interior scene.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, pattern, textured, wood, pastel colors, analogous colors, bright colors, still-life, interior, historical, vintage, text heavy, photorealism, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/czgd0092azr0/4KCiagHfavFiwG2S7xvdle/68ec912ae4f8ba2e515f53ce856dcf5e/Main_image_by_taxi.jpg?q=60&amp;fm=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern airport terminal with curved metallic facade, a taxi in the foreground, and clear blue sky above.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, altered perspective, textured, solid, monotone, bright colors, analogous colors, architectural, street, landscape, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 5
+
+<img src="https://preview-assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/79b5943d-7d40-4354-a062-c459cc805efa/the-laughter-lounge-comedian.jpg?w=484&amp;h=323&amp;fm=jpg&amp;fit=crop" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A comedian performs on stage under spotlight, arms raised, with a dark background and a 'Male Toilets Stand Ups' sign visible.
+- Keywords: dark, light on subject, colored, audience perspective, centered composition, low angle photo, textured, blurred, monotone, two tone, live stage, candid, action, photorealism, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, silhouette
+
+#### Image 6
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/5f992bf1-0be7-4550-ab65-54f9813e3313/mountain-bikers-on-ticknock.jpg?fm=webp&amp;q=66&amp;w=380&amp;h=380&amp;fit=crop" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two mountain bikers ride along a trail with a coastal city and industrial area in the blurred background under bright natural light.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, centered composition, blurred, textured, gradient, aquatic colors, analogous colors, bright colors, action, landscape, candid, photorealism, live stage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, vanishing point
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/czgd0092azr0/45qgAVnu29iHW4HOziAFE7/9fd1698c81dc552efbbd8ee604c4c6b3/Parking_options_T1_Short_term_C.jpg?q=60&amp;fm=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern white parking structure with blue signage and a car entering, captured from a high angle.
+- Keywords: bright, natural, hard, vertical composition, centered composition, high angle photo, solid, light, textured, monotone, two tone, bright colors, architectural, street, interior, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 8
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/7d0475c8-731d-417c-9170-2460cfdaeb06/peadar-kearneys-exterior.jpeg?fm=webp&amp;q=66&amp;w=1280&amp;h=720&amp;fit=crop" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle street view of P. Kearney's pub at dusk, featuring illuminated signage, flags, and a dark, textured facade.
+- Keywords: moderate, light on subject, colored, corner shot, low angle photo, altered perspective, textured, dark, wood, two tone, analogous colors, street, architectural, interior, typography, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 9
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/1d0726a4-ac03-437f-a971-c7375e549b76/Hapenny-Bridge-Dublin.jpg?fm=webp&amp;q=66&amp;w=1180&amp;h=664&amp;fit=crop" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic view of the Ha'penny Bridge in Dublin at sunset, with historic buildings lining the riverbank and soft golden light illuminating the scene.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, low angle photo, gradient, textured, blurred, sunset colors, analogous colors, bright colors, architectural, street, landscape, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/aa24ba70-9a12-01ae-259b-7ef588a0b2ef/f3a9a954-07a6-42b5-9045-05f3040545f9/drivers-at-starting-position-with-green-light.jpg?fm=webp&amp;q=66&amp;w=484&amp;h=323&amp;fit=crop" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Indoor go-kart racers in motion on a track with numbered lanes and checkered walls under colored lighting.
+- Keywords: colored, light on subject, moderate, point of view shot, centered composition, low angle photo, textured, pattern, dark, bright colors, complementary colors, aquatic colors, action, candid, interior, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, high contrast, vanishing point, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -120,3 +120,88 @@ visual_term_image_urls: {}
 - Minimum size: 25 mm 95 pixels
 - CMYK 100.47.0.47 RGB 0.70.119 HEX 004577 Pantone 540U
 - CMYK 0.34.91.0 RGB 252.177.49 HEX fbb130 Pantone 137U
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.kerryfoodservice.com/cdn/shop/files/iloedof0ohiailwvnhn1_500x_crop_center.jpg?v=1775237973" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a DaVinci Gourmet Lavender syrup bottle against a plain white background, showcasing its label and purple liquid.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, analogous colors, monotone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="http://images.salsify.com/image/upload/s--9yj1MEY1--/c_crop,w_490,h_1000,x_115,y_352,dpr_auto,q_80/zitkzpsdlbeyfzrzjteb.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clear, text-heavy nutrition facts label with black text on a white background, showing detailed dietary information per serving.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.kerryfoodservice.com/cdn/shop/files/Aseptic_New_Packaging_FPO_1000x.jpg?v=1754584193" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five colorful Island Oasis beverage mix cartons arranged in a row on a vibrant green surface with a gradient teal and yellow background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, gradient, solid, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="http://images.salsify.com/image/upload/s--Tg8hrC8P--/c_crop,w_490,h_1000,x_115,y_352,dpr_auto,q_80/to9ka0o6rw481y5pt3wd.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clear, text-heavy nutrition facts label with black text on a white background, showing detailed dietary information per serving.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.kerryfoodservice.com/cdn/shop/files/9a12f683e56bf3bc2155fae2dadd0afe005ac439_1000x.jpg?v=1710338786" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a DaVinci Gourmet Vanilla Syrup bottle against a clean white background, showcasing its label and golden liquid.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, light, analogous colors, bright colors, autumnal colors, product, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.kerryfoodservice.com/cdn/shop/products/ltfqsfqxyt7f5bwkpvvr_500x.jpg?v=1632319855" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A front-facing product shot of a Strawberry Banana frozen beverage mix carton with vibrant colors and text.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, light, bright colors, complementary colors, sunset colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 7
+
+<img src="https://khni.kerry.com/wp-content/uploads/2026/03/Soil-1024x427.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up ground-level view of rich soil with emerging plants and colorful leafy vegetables in a garden bed.
+- Keywords: natural, moderate, light on subject, worm eye view, low angle photo, centered composition, textured, dark, solid, analogous colors, autumnal colors, two tone, botanical, still-life, amateur, photorealism, incomplete art, close up shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.kerryfoodservice.com/cdn/shop/products/cllipp4ig8gvngqavjwr_1000x.jpg?v=1672264261" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clear bottle of DaVinci Gourmet Turkish Hazelnut Syrup with a brown cap, set against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, light, pastel colors, analogous colors, two tone, product, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, negative space, symmetric, cut-out
+
+#### Image 9
+
+<img src="https://www.kerryfoodservice.com/cdn/shop/files/Smoothie_Group_rgb_1000x.jpg?v=1632323971" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three colorful fruit smoothies garnished with fresh fruits on a wooden table with a blurred tropical poolside background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, horizontal composition, blurred, wood, bright colors, pastel colors, analogous colors, product, still-life, staged, photorealism, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.kerryfoodservice.com/cdn/shop/products/ffaupbmvmcrtue7gezfj_1000x.jpg?v=1672262565" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a chocolate protein drink mix package with images of prepared drinks and nutritional highlights.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, two tone, analogous colors, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+

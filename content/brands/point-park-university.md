@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 - [https://pointparksports.com](https://pointparksports.com)
 - [https://www.pointpark.edu](https://www.pointpark.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pointpark.edu/Alumni/Giving/media/1200dorothyfinkelhor_3.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photo of women in formal attire shaking hands at a social event, with a man observing nearby.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, vertical composition, textured, pattern, solid, grayscale, monotone, two tone, candid, group, historical, vintage, photorealism, illustration, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, neutral density filter
+
+#### Image 2
+
+<img src="https://playhouse.pointpark.edu/about/artistic-laboratories/media/CostumeShop1_1200x800.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit fashion design studio with people working at tables, mannequins, and ornate arched windows in the background.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, corner shot, textured, solid, light, pastel colors, analogous colors, bright colors, interior, candid, architectural, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://playhouse.pointpark.edu/about/artistic-laboratories/media/Soundstage2_1200x800.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio setup with green screen, lighting, and audio-visual equipment, viewed from a control desk perspective.
+- Keywords: studio, moderate, colored, audience perspective, centered composition, high angle photo, solid, dark, textured, monotone, analogous colors, interior, staged, live stage, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.pointpark.edu/Academics/Schools/COPA/media/1000villageparksign_jpl.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone wall with 'Point Park University' engraved, set against an urban backdrop with buildings and a sidewalk.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, corner shot, textured, solid, monotone, analogous colors, bright colors, architectural, street, still-life, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 5
+
+<img src="https://playhouse.pointpark.edu/shows-events/community-features/IMG_7331.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Candy corn-shaped plush toys with Halloween faces displayed on a white wire rack, with a blurred background.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, audience perspective, blurred, textured, solid, bright colors, analogous colors, complementary colors, product, still-life, staged, cartoon, photorealism, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://playhouse.pointpark.edu/Venue-Rentals/rentals/Ruah_1200x800.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An empty industrial-style auditorium with black chairs, exposed ceiling grids, and dark walls, illuminated by overhead lights.
+- Keywords: dark, hard, light on subject, centered composition, audience perspective, corner shot, textured, solid, grayscale, monotone, two tone, architectural, interior, staged, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 7
+
+<img src="https://playhouse.pointpark.edu/WINTER-DANCE-1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A ballerina in mid-leap over a snowy Pittsburgh landscape with a red trolley, promoting a winter dance concert.
+- Keywords: soft, natural, light on subject, bird eye view, altered perspective, centered composition, blurred, textured, transparent, pastel colors, two tone, monotone, action, staged, landscape, graphic design, typography, illustration, fully focused subject, multiple focal points, wide angle shot, cut-out, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://playhouse.pointpark.edu/shows-events/FALL-DANCE-3.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male dancer in mid-air split pose against a city fountain backdrop with overlaid text promoting a dance concert.
+- Keywords: natural, bright, light on subject, centered composition, altered perspective, vertical composition, blurred, textured, bright colors, analogous colors, aquatic colors, action, portrait, staged, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 9
+
+<img src="https://playhouse.pointpark.edu/about/artistic-laboratories/EOS_0908.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit woodworking workshop with machinery, tools, and people working, featuring a large CNC router in the foreground.
+- Keywords: bright, light on subject, moderate, corner shot, rule of third, audience perspective, textured, wood, solid, monotone, analogous colors, grayscale, interior, architectural, candid, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, vanishing point
+
+#### Image 10
+
+<img src="https://playhouse.pointpark.edu/about/Full-Company-Dance-Shot-on-Airplane-Steel-Pier.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant stage performance with dancers in matching blue outfits, illuminated by pink and orange lights, arranged symmetrically on platforms.
+- Keywords: colored, light on subject, bright, centered composition, audience perspective, low angle photo, gradient, solid, bright colors, complementary colors, sunset colors, live stage, group, staged, photorealism, vintage, multiple focal points, fully focused subject, wide angle shot, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

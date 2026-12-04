@@ -129,6 +129,91 @@ visual_term_image_urls: {}
 - Le logo en quatrième de couverture peut vivre sur fond photographique ou sur fond de couleur, la règle absolue étant de privilégier sa lisibilité et l'harmonie générale de la page. Il s'agira donc de faire un choix subtil et pertinent entre les différentes formes du logo et les associations de couleurs.
 - La vague structurante prend toute la largeur du document (voir les differents exemples ci-apres).
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2026/02/BA6A6344-768x512.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in a kitchen wearing hairnets and aprons, preparing food together with focus on hands and ingredients.
+- Keywords: bright, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, light, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, incomplete art, graphic design, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2025/09/Famille-480x187.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of three children riding bicycles and a scooter along a lakeside path at dusk, with a distant shoreline in the background.
+- Keywords: natural, soft, light on subject, panorama view, rule of third, audience perspective, gradient, textured, blurred, monotone, aquatic colors, sunset colors, candid, action, landscape, photorealism, silhouette, wide angle shot, fully focused subject, multiple focal points, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2025/08/Informations-Pratiques-Carcassonne-Agglo-2025-480x187.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop on a desk near a window with potted flowers, glasses in foreground, soft natural light, shallow depth of field.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, corner shot, blurred, solid, light, analogous colors, pastel colors, monotone, interior, still-life, botanical, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low contrast, negative space
+
+#### Image 4
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2025/09/Patrouille-feu-de-foret-2025-1-400x267.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow pickup truck with decals and rugged tires parked on gravel near a rocky wall.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, low angle photo, textured, solid, dark, bright colors, monotone, two tone, product, action, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2025/10/Pour-les-jeunes-Lac-de-la-Cavayere-Carcassonne-Agglo-2025-480x187.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of runners participates in an outdoor race on a sunny day, captured mid-stride on a tree-lined path.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, textured, blurred, bright colors, complementary colors, analogous colors, action, candid, group, photorealism, text heavy, incomplete art, wide angle shot, multiple focal points, partly focused subject, motion capture, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2025/10/RSA-480x187.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hands clasped together against a light blue background, symbolizing support or connection.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, vertical composition, solid, light, pastel colors, two tone, analogous colors, staged, portrait, still-life, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2025/12/Clip-Video-AL-Peyriac-Minervois-Carcassonne-Agglo-Decembre-2025-4-400x267.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A photographer films a group of children posing playfully in a bright gallery with wooden floors and artwork on walls.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, solid, wood, light, monotone, two tone, bright colors, candid, group, amateur, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2025/09/CODEV-Carcassonne-Agglo-1280x497.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people seated at a table during a CODEV plenary meeting, with a presentation screen and banner in the background.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, wood, textured, solid, pastel colors, bright colors, analogous colors, group, candid, amateur, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2026/04/Aides-A-la-Renovation-Energetique-Carcassonne-Agglo-2026-480x187.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A construction worker in a hard hat views a modern house under construction, holding blueprints.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, rule of third, blurred, textured, solid, analogous colors, two tone, bright colors, architectural, candid, amateur, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.carcassonne-agglo.fr/app/uploads/2025/07/Mediatheque-Grain-dArts-Carcassonne-1-480x187.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, spacious library interior with people browsing books, children reading, and modern furniture, featuring red and white color accents.
+- Keywords: bright, natural, light on subject, panorama view, audience perspective, rule of third, solid, transparent, bright colors, complementary colors, two tone, candid, interior, architectural, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

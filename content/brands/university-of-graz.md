@@ -72,6 +72,59 @@ visual_term_image_urls: {}
 - [http://www.nawigraz.at](http://www.nawigraz.at)
 - [http://www.uni-graz.at](http://www.uni-graz.at)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://online.uni-graz.at/kfuprod/img/co_loc_fp_banner_2.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a classical stone statue of a bearded man in contemplative pose against a clear blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, monotone, grayscale, two tone, portrait, historical, still-life, photorealism, incomplete art, illustration, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://online.uni-graz.at/kfuprod/img/co_loc_fp_banner_1.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gloved hand holds a pipette dripping yellow liquid into a test tube with green leaves in a lab setting.
+- Keywords: soft, light on subject, studio, point of view shot, centered composition, rule of third, blurred, gradient, light, analogous colors, bright colors, two tone, still-life, botanical, product, photorealism, staged, illustration, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://online.uni-graz.at/kfuprod/img/co_loc_fp_anmelden.png?20140508185239" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic with a blue circular shape and a gray abstract form on a light background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, monotone, grayscale, abstract, product, still-life, graphic design, typography, incomplete art, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://online.uni-graz.at/kfuprod/img/co_loc_fp_banner_5.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a human brain in a transparent head with blue wave patterns, set against a dark gradient background.
+- Keywords: colored, light on subject, bright, centered composition, point of view shot, altered perspective, gradient, solid, dark, complementary colors, aquatic colors, two tone, abstract, staged, illustration, wave pattern, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://online.uni-graz.at/kfuprod/img/co_loc_fp_banner_3.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up view of vibrant green grass under a bright blue sky with soft white clouds, captured from a low angle.
+- Keywords: bright, natural, soft, worm eye view, low angle photo, centered composition, blurred, gradient, bright colors, analogous colors, pastel colors, landscape, botanical, sky, photorealism, abstract, shallow depth of field, partly focused subject, bokeh effect, high saturation, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://online.uni-graz.at/kfuprod/img/co_loc_fp_banner_4.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 360-degree aerial view of a city with roads, buildings, trees, and a river, featuring a plane and vehicles in a stylized, illustrative design.
+- Keywords: bright, natural, light on subject, bird eye view, fish eye view, altered perspective, solid, transparent, bright colors, analogous colors, complementary colors, architectural, abstract, landscape, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

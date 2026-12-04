@@ -449,3 +449,88 @@ visual_term_image_urls: {}
 - Please check that artwork complies with these guidelines and the artwork submission checklist on page 34.
 - Please note: incomplete information on artwork applications will result in a delay.
 - The Licensee must make certain that both the product and the artwork are approved prior to publication or printing or public distribution of any product, packaging or promotional material that displays the FAIRTRADE Mark.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/fairtrade-america/images/farmers/Coffee_Adam%20Thatcher_Ketiara_Grace%20Farms%202024.png/_jcr_content/renditions/1x1_768w.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in a lush green outdoor setting wearing Fairtrade apparel, smiling and posing with colorful aprons.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, group, portrait, botanical, typography, text heavy, graphic design, fully focused subject, shallow depth of field, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/fairtrade-america/images/commodity/cocoa_1x1_pods_ghana_nipah_dennis_2024_48532.png/_jcr_content/renditions/1x1_768w.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of ripe and unripe cacao pods with textured surfaces, showcasing natural colors and shallow depth of field.
+- Keywords: natural, soft, light on subject, close up shot, centered composition, low angle photo, blurred, textured, dark, bright colors, analogous colors, autumnal colors, still-life, botanical, product, photorealism, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/fairtrade-ireland/img/ie_fairtrade-premium-impact.jpg/_jcr_content/renditions/1x1_768w.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red hijab handles a white container while a man above her manages blue ropes in a dim, textured urban setting.
+- Keywords: natural, light on subject, moderate, low angle photo, point of view shot, worm eye view, textured, dark, wood, bright colors, analogous colors, complementary colors, candid, street, portrait, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, motion capture
+
+#### Image 4
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/global/for-business/benefits-for-businesses/VV_CLAC_GOLDEN%20CUP%20BRAZIL%202022%20%E2%80%93%20WINNERS.jpg/_jcr_content/renditions/21x9_1920w.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in blue shirts exchange a framed award on stage, smiling, with a green backdrop and text visible behind them.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, gradient, solid, bright colors, analogous colors, two tone, candid, group, live stage, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/fairtrade-america/images/farmers/Banana_Colombia_21x9%20BanaExport%20workers%20%28Nidia%20Torres%2C%20Kelly%20Alegria%2C%20Rosa%20Mosquera%29_2023_47154.png/_jcr_content/renditions/21x9_1280w.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling workers in aprons and hairnets at a banana processing facility, surrounded by green bananas in nets.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, low angle photo, blurred, textured, dark, bright colors, complementary colors, analogous colors, group, portrait, candid, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/fairtrade-africa/Selected%20images/Page%20Lead%20desktop/Coffee.png/_jcr_content/renditions/21x9_1920w.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in colorful attire sorts grains under natural light in a rural setting.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/max-havelaar-france/page-accueil/page-hero-caroussel/Revue%20de%20presse.png/_jcr_content/renditions/21x9_1920w.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a stack of folded newspapers with visible creases and edges, softly lit with shallow depth of field.
+- Keywords: soft, moderate, light on subject, close up shot, vertical composition, centered composition, blurred, textured, dark, grayscale, monotone, two tone, still-life, abstract, product, photorealism, vintage, text heavy, shallow depth of field, partly focused subject, isolated focal point, asymmetry, low contrast, negative space
+
+#### Image 8
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/global/why-we-do-it/hredd/GRUPO%202%20-%20ACOPAGRO%20%281%29_edited.jpg/_jcr_content/renditions/21x9_1440w.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men discuss near a wooden compost bin in a lush tropical forest, surrounded by palm trees and greenery.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, wood, blurred, analogous colors, bright colors, candid, botanical, landscape, photorealism, wide angle shot, fully focused subject, multiple focal points, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/global/why-we-do-it/thumbnails/deforestation.png/_jcr_content/renditions/4x3_640w.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a lush green forested mountain range with scattered buildings and winding paths.
+- Keywords: natural, bright, moderate, bird eye view, high angle photo, panorama view, textured, blurred, dark, analogous colors, monotone, landscape, botanical, amateur, photorealism, illustration, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.fairtrade.net/content/dam/fairtrade/global/why-we-do-it/mitigating-risks/Fairtrade_scr.png/_jcr_content/renditions/1x1_640w.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A farmer harvests cocoa pods from a tree in a lush, sunlit plantation, using a machete with focused effort.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, framed image, blurred, textured, analogous colors, bright colors, candid, botanical, action, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+

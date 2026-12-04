@@ -157,3 +157,88 @@ visual_term_image_urls: {}
 - As we are proud of our B Corp certification it should also be promoted in corporate communications, such as in email signatures and corporate brochures.
 - The logo is available in both black and white variations, and has its own set of brand guidelines, which should be reviewed separately.
 - Supporting files: Comprehensive brand guidelines (and a complete set of logos) are available for B Corp certification. These are available in English, French, German, Italian, Spanish and Portuguese.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cws.chiesi.com/img/computer.png?v=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white laptop and smartphone displaying the Chiesi app interface, with a magenta and white color scheme, arranged on a clean white background.
+- Keywords: bright, studio, soft, corner shot, centered composition, high angle photo, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.chiesi.fr/img/banner-foto.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two portraits: an older man playing a trumpet and a woman blowing up a red balloon, both in indoor settings with warm lighting.
+- Keywords: soft, light on subject, moderate, centered composition, point of view shot, audience perspective, textured, blurred, dark, bright colors, analogous colors, two tone, portrait, staged, interior, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.chiesi.fr/img/prodotti/784_pack-100-.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of Innovair NexThaler inhaler and packaging, showcasing product details against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.chiesi.it/img/diverse-people-smiling.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of five professionals poses confidently in a modern office setting with soft, natural lighting and a blurred background.
+- Keywords: soft, light on subject, natural, centered composition, audience perspective, vertical composition, blurred, textured, light, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, bokeh effect, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.chiesi.fr/img/prodotti/877_147_raxone-150-sm5.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of Raxone 150mg medication packaging, bottle, tablets, and blister pack on a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, light, monotone, two tone, bright colors, product, still-life, staged, text heavy, graphic design, photorealism, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.chiesi.fr/img/news/galleria/preview/99_521_chiesi_fda_approval.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person with long hair sits by a calm lake, facing a tree-lined shore under an overcast sky.
+- Keywords: natural, soft, moderate, point of view shot, rule of third, audience perspective, blurred, textured, aquatic colors, analogous colors, candid, landscape, amateur, photorealism, incomplete art, shallow depth of field, partly focused subject, multiple focal points, negative space, asymmetry, low contrast
+
+#### Image 7
+
+<img src="https://www.chiesi.it/img/pagine/chiesi-hq-entrance-front-view.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern architectural building with glass and stone facade under clear blue sky, featuring landscaped foreground and minimalistic design.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, textured, monotone, two tone, analogous colors, architectural, landscape, still-life, photorealism, typography, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.chiesi.fr/img/prodotti/426_ferriprox_tablets-500-mg.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Ferriprox 500 mg tablet box against a white background, showcasing product details and branding.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, monotone, two tone, analogous colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.chiesi.fr/img/prodotti/545_pack-200-et-device-face.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of INNOVAIR NEXThaler inhalation powder packaging and device against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.chiesi.fr/img/prodotti/148_beclospin-800-dert.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a BECLOSPIN medication box with orange and white design, showing text and branding clearly against a white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, vertical composition, solid, transparent, two tone, bright colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+

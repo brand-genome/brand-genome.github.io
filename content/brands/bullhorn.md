@@ -248,6 +248,91 @@ visual_term_image_urls: {}
 - The title font is Gotham Light and should match the Bullhorn "B" in height. Color should be Presentation Gray (Pantone 431).
 - Don't use the wordmark by itself Don't change the color Don't add a shadow or effects Don't outline the logo Don't squish the logo Don't elongate the logo Staffing & Recruiting Software, target, On demand Don't add a different tagline Don't rotate the logo
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s40808.pcdn.co/engage-sydney-2025/wp-content/uploads/sites/26/2024/08/EngageSYD25_Website-Launch_Image1-254x300.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a gray suit and glasses speaking on stage, framed by a teal circular background, with a microphone attached to his lapel.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, background as frame, two tone, pastel colors, aquatic colors, portrait, live stage, staged, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, negative space, high contrast
+
+#### Image 2
+
+<img src="https://s40808.pcdn.co/wp-content/uploads/2023/05/Engage_BOS23_Gallery_B_V1-1024x684.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A branded display table with HubSpot materials, colorful figurines, and a large illuminated 'HUB' sign in the background.
+- Keywords: colored, light on subject, moderate, centered composition, high angle photo, audience perspective, dark, solid, blurred, bright colors, complementary colors, two tone, still-life, product, staged, typography, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://embed-ssl.wistia.com/deliveries/0a68f9b005b8c3815a6812e6520771a8.webp?image_crop_resized=960x510" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Wendy Kennah with a colorful gradient background and overlaid text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, gradient, solid, bright colors, complementary colors, analogous colors, portrait, staged, professional, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 4
+
+<img src="https://embed-ssl.wistia.com/deliveries/0b71c34b9f260831701d14581d67e1d4f12c4a04.webp?image_crop_resized=640x360" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks in a bright office with large windows and blurred background, suggesting a professional interview or presentation.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, bright, monotone, analogous colors, bright colors, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://s40198.pcdn.co/wp-content/uploads/2016/10/view@2x-8-768x434.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A MacBook Air displaying a Gmail interface with resume parsing and contact management features, highlighted with annotations and logos for Outlook and Gmail.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, audience perspective, solid, transparent, bright colors, two tone, monotone, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, symmetric
+
+#### Image 6
+
+<img src="https://embed-ssl.wistia.com/deliveries/aa5bbde8f065be11d8c3389b9b9376e8ac7d9e80.webp?image_crop_resized=640x360" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women seated on stage during a panel discussion, with a colorful backdrop and text display.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, rule of third, gradient, pattern, solid, pastel colors, bright colors, analogous colors, live stage, group, candid, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://s40198.pcdn.co/wp-content/uploads/2025/12/GRID-2025_Talent-Trends-Report_Healthcare-Spotlight_Dec25_V3_G-scaled.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bar chart comparing candidate satisfaction across recruitment stages in 2024 vs 2025, showing declining satisfaction in 2025.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, complementary colors, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://s40198.pcdn.co/wp-content/uploads/2024/09/reimagining-recruitment-inblog-image-300x103.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A comparison infographic showing old vs. new AI-driven candidate screening methods with text and arrows.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://embed-ssl.wistia.com/deliveries/1b1379ce9163ad8a43ceba3b52a79783.webp?image_crop_resized=960x540" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks in a modern office with large windows and a blurred background, featuring bright natural lighting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, two tone, bright colors, analogous colors, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://s40808.pcdn.co/engage-boston-2025/wp-content/uploads/sites/25/2025/06/bullhorn_amplify_launch_v2-1024x768.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience views a live stage event with blue lighting, speakers on stage, and large screens displaying 'Bulhorn AMPLIFY' and 'Agentforce'.
+- Keywords: colored, dark, light on subject, audience perspective, centered composition, point of view shot, solid, blurred, monotone, aquatic colors, two tone, live stage, group, candid, text heavy, graphic design, typography, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

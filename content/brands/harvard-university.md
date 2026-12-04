@@ -83,6 +83,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://news.harvard.edu/wp-content/uploads/2024/03/Earth2500.jpg?w=300" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digitally rendered Earth from space, half illuminated by sunlight, with a smoky atmosphere and starry background.
+- Keywords: natural, light on subject, light glare, bird eye view, centered composition, altered perspective, dark, solid, textured, sunset colors, bright colors, complementary colors, landscape, sky, abstract, illustration, photorealism, graphic design, fully focused subject, wide angle shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://hsph.harvard.edu/wp-content/uploads/2024/11/Tianshu-Liu-on-Unsplash-1024x450-1.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red torii gate stands over calm water with hills in the background under a cloudy sky.
+- Keywords: natural, soft, moderate, centered composition, framed image, point of view shot, blurred, textured, gradient, autumnal colors, monotone, analogous colors, landscape, architectural, historical, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, vanishing point, negative space, low saturation
+
+#### Image 3
+
+<img src="https://college.harvard.edu/sites/default/files/styles/page_header_x_large/public/2019-05/af5i3262.jpg.webp?itok=SGE-GLeN" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young men walking in a hallway, one wearing a Harvard 2022 t-shirt, with others in the background.
+- Keywords: natural, soft, light on subject, rule of third, framed image, audience perspective, blurred, textured, background as frame, monotone, analogous colors, low saturation, candid, group, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, low contrast
+
+#### Image 4
+
+<img src="https://fxb.harvard.edu/wp-content/uploads/2025/07/Permanence-of-Anti-Roma-Racism-Carousel-1-1440x615.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book cover titled 'The Permanence of Anti-Roma Racism' displayed against a dark gradient background with colorful geometric shapes.
+- Keywords: dark, moderate, vignette, centered composition, vertical composition, framed image, gradient, pattern, bright colors, complementary colors, grayscale, abstract, product, graphic design, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://college.harvard.edu/sites/default/files/styles/billboard_image_wide/public/2024-03/71_0.jpg.webp?h=06ac0d8c&amp;itok=XL5yyOyT" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young women sitting outdoors on a stone ledge, smiling and looking at phones, surrounded by autumn foliage and a brick building.
+- Keywords: natural, bright, light on subject, panorama view, rule of third, audience perspective, textured, blurred, autumnal colors, bright colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.cityleadership.harvard.edu/wp-content/uploads/2024/07/20240715_BHCLI_Mayors_Day-2_CW8_9042-sm-1000x665.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a professional conference with a speaker addressing an audience seated in a circular arrangement.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, solid, monotone, bright colors, analogous colors, group, candid, interior, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 7
+
+<img src="https://www.harvard.edu/wp-content/uploads/2025/04/051220_features_1192.jpg?w=375&amp;h=281&amp;crop=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in protective gear with a breathing apparatus works outdoors near parked cars on a sunny day.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, centered composition, blurred, textured, bright colors, analogous colors, two tone, street, candid, action, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://college.harvard.edu/sites/default/files/styles/2_3/public/2026-04/IMG_3299.jpg.webp?h=71976bb4&amp;itok=ZW_8QA3C" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight students pose playfully in front of a presentation screen at Harvard College's Advising Programs Office.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, altered perspective, solid, textured, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://college.harvard.edu/sites/default/files/styles/max_800_x_985/public/2025-04/Watkins%20Glen.jpg.webp?itok=Q6XmRXeR" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A narrow rocky gorge with a cascading stream surrounded by lush green vegetation, viewed from above.
+- Keywords: natural, moderate, soft, high angle photo, vertical composition, centered composition, textured, dark, background as frame, analogous colors, two tone, landscape, botanical, amateur, photorealism, incomplete art, wide angle shot, multiple focal points, fully focused subject, asymmetry, vanishing point
+
+#### Image 10
+
+<img src="https://news.harvard.edu/wp-content/uploads/2025/12/Fixed-book-cover-John-Campbell.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing a book cover with red background and text on the left, and a professional portrait of a man in a blue blazer on the right.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, blurred, two tone, bright colors, complementary colors, portrait, staged, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

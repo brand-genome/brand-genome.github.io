@@ -324,6 +324,91 @@ visual_term_image_urls: {}
 - ALPHA PHI ALPHA®
 - Raytheon
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://apa1906.net/wp-content/uploads/2019/10/041a76e1-91aa-4371-b411-5e8308c0d6d7-600x401.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five men in formal attire pose together at an event, one holding an award, in front of a black banner with gold text and emblem.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, audience perspective, solid, dark, textured, monotone, two tone, high contrast, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, symmetric, negative space
+
+#### Image 2
+
+<img src="https://apa1906.net/wp-content/uploads/2018/09/Group-3533@2x-300x300.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular graphic design promoting voter participation with bold text and gold stars, centered on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, two tone, monotone, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://apa1906.net/wp-content/uploads/2021/12/writerser-600x125.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional banner for 'WritersER' featuring a smiling man in a suit, with bold text and a clean, professional design.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, vertical composition, solid, gradient, light, two tone, bright colors, complementary colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://apa1906.net/wp-content/uploads/2018/08/Mask-Group-62@2x-600x800.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white cap reads a 'High School Musical 3' book to a young girl at a table with colorful background decorations.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, rule of third, solid, textured, bright colors, analogous colors, pastel colors, candid, amateur, portrait, photorealism, text heavy, graphic design, fully focused subject, close up shot, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://apa1906.net/wp-content/uploads/2019/10/cbb5da48-828d-480a-8849-7435082156fd-202x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Movie poster for 'Harriet' featuring three central figures against a fiery sunset, with a lone figure holding a torch in the foreground.
+- Keywords: natural, light on subject, colored, centered composition, vertical composition, low angle photo, gradient, textured, dark, sunset colors, analogous colors, autumnal colors, portrait, historical, group, graphic design, typography, text heavy, multiple focal points, partly focused subject, isolated focal point, silhouette, high contrast, negative space
+
+#### Image 6
+
+<img src="https://apa1906.net/wp-content/uploads/2025/08/Bradford.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a suit and tie, with a neutral background and studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, high contrast, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space
+
+#### Image 7
+
+<img src="https://apa1906.net/wp-content/uploads/2018/08/Mask-Group-29@2x-600x359.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two older men in suits share a joyful moment, one laughing with his arm around the other, in a softly lit indoor setting with a blurred background.
+- Keywords: natural, light on subject, soft, centered composition, audience perspective, vertical composition, blurred, solid, light, analogous colors, bright colors, two tone, portrait, candid, group, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://apa1906.net/wp-content/uploads/2018/09/ResizeImage-600x352.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people, including scouts and adults, pose outdoors holding a Troop 495 Fairfield, AL banner in front of a stone building.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, solid, dark, bright colors, analogous colors, two tone, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://apa1906.net/wp-content/uploads/2018/08/170713_APhiA_JL_304-X2@2x-300x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling women, one wearing a crown and sash, take a selfie against a vibrant purple background.
+- Keywords: bright, colored, light on subject, point of view shot, centered composition, vertical composition, blurred, gradient, bright colors, complementary colors, analogous colors, selfie, portrait, beauty, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://apa1906.net/wp-content/uploads/2018/09/WPC2016-200x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster with a golden background, featuring a globe emblem, the year 2016, and text on climate change.
+- Keywords: moderate, colored, light on subject, centered composition, vertical composition, framed image, solid, dark, textured, monotone, two tone, autumnal colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

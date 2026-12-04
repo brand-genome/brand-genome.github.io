@@ -192,6 +192,91 @@ visual_term_image_urls: {}
 - DO NOT separate graphic elements
 - DO NOT adjust or combine color
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nps.gov/common/uploads/grid_builder/getinvolved/crop16_9/720B57E6-1DD8-B71B-0BFA657332F4F28C.jpg?width=1300&amp;quality=90&amp;mode=crop" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a city skyline with kayakers in the foreground on a calm river under a clear blue sky.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, audience perspective, blurred, gradient, solid, bright colors, aquatic colors, analogous colors, landscape, action, architectural, photorealism, text heavy, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://www.nps.gov/common/uploads/grid_builder/maritimeheritage/crop16_9/BDF72097-BAAD-C166-3CB01EA3838AA255.jpeg?width=420&amp;quality=90&amp;mode=crop" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lighthouse with red roof on rocky cliff overlooking the ocean, captured from a high angle.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, dark, bright colors, complementary colors, aquatic colors, landscape, architectural, historical, photorealism, wave pattern, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.nps.gov/common/uploads/grid_builder/crop16_9/5F2F85C6-9F5D-2E4C-7BCC8A3A68210D85.jpg?width=420&amp;quality=90&amp;mode=crop" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person snorkeling underwater gives two thumbs up, wearing a mask and blue gear, with clear water and coral visible below.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, worm eye view, transparent, textured, aquatic colors, bright colors, analogous colors, underwater, action, selfie, photorealism, wave pattern, incomplete art, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast
+
+#### Image 4
+
+<img src="https://www.nps.gov/common/uploads/grid_builder/aviation/crop16_9/7A730B4F-1DD8-B71B-0B3AA9400B0259C1.jpg?width=640&amp;quality=90&amp;mode=crop" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage silver and red Tuskegee Airmen P-51 Mustang aircraft on a tarmac under clear skies.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, textured, blurred, solid, bright colors, complementary colors, two tone, historical, action, staged, photorealism, vintage, text heavy, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.nps.gov/common/uploads/grid_builder/kids/crop16_9/37526A5D-FCB7-C654-D7A330591E3FFDF3.jpg?width=420&amp;quality=90&amp;mode=crop" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a hat holds three colorful children's activity books outdoors, with a blurred natural background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, aquatic colors, complementary colors, portrait, staged, product, illustration, cartoon, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.nps.gov/common/uploads/grid_builder/bears/crop16_9/3F7CB0CB-1DD8-B71B-0B82F17632DE4D63.jpg?width=640&amp;quality=90&amp;mode=crop" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A totem pole stands in a lush forest, surrounded by green foliage and autumn-colored flowers, under natural daylight.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, wood, bright colors, analogous colors, autumnal colors, landscape, historical, botanical, photorealism, incomplete art, vintage, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.nps.gov/common/uploads/grid_builder/pollinators/crop16_9/E3078DD2-A468-2370-39AB476CE0781C08.jpg?width=1300&amp;quality=90&amp;mode=crop" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant pollinator garden with colorful flowers and a stone sign listing pollinators and their habitat.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, framed image, blurred, textured, bright colors, complementary colors, analogous colors, botanical, landscape, still-life, typography, text heavy, photorealism, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.nps.gov/common/uploads/grid_builder/oceans/crop16_9/263555B8-1DD8-B71B-0B57FA996D052E07.jpg?width=420&amp;quality=90&amp;mode=crop" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright tropical beach with white sand, palm trees, turquoise water, and lush green mountains under a blue sky with clouds.
+- Keywords: bright, natural, light on subject, rule of third, low angle photo, centered composition, textured, blurred, bright colors, aquatic colors, complementary colors, landscape, sky, botanical, photorealism, natural scene, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.nps.gov/common/uploads/cropped_image/secondary/C53F4AF3-A60D-DF13-3E46248DB16E226B.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rushing river flows through a narrow, moss-covered canyon surrounded by lush green trees.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, textured, dark, background as frame, analogous colors, bright colors, aquatic colors, landscape, action, botanical, photorealism, wave pattern, asymmetry, wide angle shot, fully focused subject, multiple focal points, motion capture, vanishing point
+
+#### Image 10
+
+<img src="https://www.nps.gov/common/uploads/grid_builder/music/crop16_9/414BC3D8-DDB2-0430-AB4DBC3849FCE93A.jpg?width=640&amp;quality=90&amp;mode=crop" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of dancers in red dresses perform a traditional dance on grass, watched by an audience under tents in a park.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, candid, group, live stage, photorealism, staged, historical, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

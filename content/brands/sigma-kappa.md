@@ -307,3 +307,48 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn5.dcbstatic.com/files/s/i/sigmakappa_docebosaas_com/themes/2a0f46a8bcc28cf150039d20524e60acd7a887a9.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Text 'Learning Center' in dark purple serif font on a transparent background, centered and clearly legible.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, analogous colors, typography, graphic design, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://youat.sigmakappa.org/images/DefaultProfile.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist gray silhouette of a person with a circular head and rounded body on a light background.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, grayscale, pastel colors, portrait, abstract, staged, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, symmetric, negative space, low contrast
+
+#### Image 3
+
+<img src="https://imis.sigmakappa.org/SKSIMIS/images/welcome-volunteers-banner.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling women outdoors with a gradient purple background and 'Welcome Volunteers!' text overlay.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, gradient, blurred, solid, sunset colors, analogous colors, bright colors, group, portrait, candid, typography, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast
+
+#### Image 4
+
+<img src="https://imis.sigmakappa.org/SKSIMIS/images/dh_academics.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized purple outline illustration of a closed book with a bookmark and a simple cover design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, pastel colors, two tone, still-life, product, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://imis.sigmakappa.org/SKSIMIS/images/dh_foundation.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A simple purple heart outline with a small pink arc on the right, set against a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, transparent, solid, light, monotone, two tone, pastel colors, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+

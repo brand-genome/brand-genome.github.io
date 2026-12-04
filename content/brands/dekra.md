@@ -298,6 +298,91 @@ visual_term_image_urls: {}
 - *Hashtag searches should be performed regularly to identify new/current tags with a broad reach. These can then be used in combination with DEKRA hashtags to create an ongoing brand presence when expanding our reach.
 - 3. Level: If necessary, one or two special hashtags from the following areas can be added under the text block: • Special events (#globalDEKRAday, etc.) • Seasonal (#summer, etc.) • Location (#nurburgring, etc.) • Campaigns and your own DEKRA hashtags (#thesafeway #aheadforsafety; #onthesafeside; #moreattention; #DEKRAsolutions; #DEKRA2022; #DEKRArecap; #DEKRAaward2022; #DEKRAcareers)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dekraprod-media.e-spirit.cloud/fb2198ff-7a46-490d-8c58-de62fd7caa44/media/collaudatori-parchi-pubblici_600x340.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, colorful playground with slides and climbing structures set in a grassy park under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, landscape, amateur, candid, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://dekraprod-media.e-spirit.cloud/578b2cd5-7629-485e-a4b6-6c4e73f71231/media/oldtimer-0286_600x450.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mechanic in a green uniform inspects a car's undercarriage with a flashlight in a well-lit garage.
+- Keywords: light on subject, bright, studio, low angle photo, centered composition, point of view shot, blurred, textured, solid, bright colors, analogous colors, two tone, staged, portrait, product, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://image.de.dev2.dekra.pro/media/images/aHR0cHM6Ly90eXBvMy5kZWtyYS1hcmJlaXQuZGUvZmlsZWFkbWluL3VzZXJfdXBsb2FkL3BleGVscy1vbGx5LTM3NjgxNDYuanBn/400/image.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman and a young girl baking together in a bright kitchen, sharing a joyful moment while making cookies.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, solid, light, monotone, pastel colors, analogous colors, candid, portrait, interior, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.dekra-norisko.fr/media/15207_DEK_AFFICHE_REGLEMENTATION_A5%5B1%5D.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic illustrating key vehicle inspection points for technical control, with a central car illustration and surrounding text in French.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, complementary colors, two tone, product, still-life, graphic design, typography, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://dekraprod-media.e-spirit.cloud/416969f7-5dae-4948-b0f6-809804143c1e/media/teaser-image_0x0.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A metallic battery with a green world map design, symbolizing global sustainability and energy, set against a clean white background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, altered perspective, solid, light, bright, two tone, complementary colors, bright colors, product, still-life, staged, graphic design, illustration, photorealism, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://image.de.dev2.dekra.pro/media/images/aHR0cHM6Ly90eXBvMy5kZWtyYS1hcmJlaXQuZGUvZmlsZWFkbWluL3VzZXJfdXBsb2FkL1BlcnNvbmFsYW5mcmFnZV9CMkIucG5n/400/image.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cheerful man with glasses gives a high-five in a bright office setting, smiling widely with a blurred background.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, autumnal colors, portrait, candid, staged, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://image.de.dev2.dekra.pro/media/images/aHR0cHM6Ly90eXBvMy5kZWtyYS1hcmJlaXQuZGUvZmlsZWFkbWluL2ltYWdlcy9zdGFuZG9ydGUvTWFubmhlaW1fU3RhbmRvcnRlXzQ0MF82MDBweF9jb3JuZXJzLnBuZw/400/image.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day at a historic water tower with a fountain in the foreground, surrounded by greenery and flowers.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, low angle photo, solid, gradient, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://dekraprod-media.e-spirit.cloud/e4a059f3-faa3-42d3-9b6f-96599ba3c1ff/media/dekra-e-mobility_600x340.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic cityscape with electric vehicles at a charging station, showcasing green energy and urban sustainability.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, architectural, product, staged, illustration, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://dekraprod-media.e-spirit.cloud/57956817-e658-4b8c-8c3a-2d15978dc5d6/media/thumbnail_600x340.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up abstract image of a glowing green eye-like structure with intricate patterns against a dark background.
+- Keywords: dark, colored, light on subject, centered composition, point of view shot, altered perspective, solid, blurred, monotone, analogous colors, abstract, still-life, staged, graphic design, illustration, wave pattern, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://blog.dekra-norisko.fr/wp-content/uploads/2026/04/Stationnement-visu-400x188.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street view showing parked cars in a row with a blurred background and a motorbike in the distance.
+- Keywords: natural, moderate, soft, rule of third, low angle photo, corner shot, blurred, textured, dark, analogous colors, two tone, bright colors, street, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, vanishing point, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

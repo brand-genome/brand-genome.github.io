@@ -71,6 +71,91 @@ visual_term_image_urls: {}
 - [https://engagecsu.com](https://engagecsu.com)
 - [http://www.csuohio.edu](http://www.csuohio.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://engagecsu.com/sites/default/files/hero/2018-05/succeed_career_hero02.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in professional attire speaks in a classroom, gesturing with her hands, with audio equipment and a blackboard in the background.
+- Keywords: light on subject, soft, natural, rule of third, centered composition, audience perspective, solid, dark, blurred, monotone, two tone, portrait, candid, interior, photorealism, incomplete art, text heavy, mid shot, fully focused subject, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.csuohio.edu/sites/default/files/styles/4_3_medium/public/2024/07/30/podcast-7876792_1280.webp?itok=YrTGw77C" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a professional studio microphone on a stand, illuminated by soft overhead lighting with a blurred dark background.
+- Keywords: soft, studio, light on subject, low angle photo, centered composition, rule of third, blurred, dark, gradient, monotone, analogous colors, product, still-life, staged, photorealism, vintage, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://engagecsu.com/sites/default/files/2021-02/succeed_multiterm_bw.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people sit at a table in a cafe, engaged in conversation, with cityscape visible through large windows.
+- Keywords: natural, moderate, light on subject, high angle photo, corner shot, audience perspective, transparent, textured, blurred, grayscale, monotone, two tone, candid, group, interior, photorealism, text heavy, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://graduate-studies.csuohio.edu/sites/default/files/styles/4_3_medium/public/2024/06/17/HeroTemplate-quad.webp?itok=zDj1T4X7" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cleveland State University campus with clock tower, greenery, and students in front of modern buildings under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, aquatic colors, architectural, candid, landscape, photorealism, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.csuohio.edu/sites/default/files/2026/05/21/accomplishments-2026-student-header.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals in collegiate apparel smiling outdoors, each in a separate panel with blurred natural backgrounds.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, vertical composition, blurred, textured, bright, bright colors, analogous colors, autumnal colors, portrait, candid, fashion, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.law.csuohio.edu/sites/default/files/styles/jumbotron_2000x2000_/public/medialib/image/sidebar-promo-terryvoh-hd.jpg?itok=Pn0rekAO" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style graphic featuring two men in suits with text 'TERRY v OHIO COLLECTION' on a dark background with a green block.
+- Keywords: studio, soft, light on subject, centered composition, rule of third, framed image, solid, dark, textured, grayscale, two tone, monotone, portrait, historical, staged, vintage, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.law.csuohio.edu/sites/default/files/styles/widescreen_16_10/public/medialib/image/law_library_curls_1.jpg?itok=9FITW7qt" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of golden metallic plaques with engraved text, showcasing historical legal excerpts in a structured, angular composition.
+- Keywords: bright, light on subject, hard, corner shot, altered perspective, vertical composition, solid, textured, light, monotone, analogous colors, bright colors, architectural, still-life, historical, typography, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.csuohio.edu/sites/default/files/2024/09/06/Police%20Department%20Hero_0.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of police officers and students pose together indoors in a well-lit, wooden-floored space with visible text on clothing and background.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, wood, textured, blurred, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 9
+
+<img src="https://www.csuohio.edu/sites/default/files/styles/4_3_medium/public/2026/03/23/55027792063_f5e11bb85b_k.webp?itok=0u7GiVm-" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in caps and gowns at a ceremony, one with a bejeweled cap reading 'CSU' and 'African Studies', viewed from behind.
+- Keywords: moderate, soft, light on subject, point of view shot, audience perspective, high angle photo, blurred, dark, textured, monotone, two tone, candid, group, live stage, text heavy, typography, photorealism, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.csuohio.edu/sites/default/files/styles/16_9_large_2x/public/2024/09/05/52991456980_c5950047bf_o%202.jpg?itok=ZtuIb7tk" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in academic regalia speaks at a podium during a formal event, illuminated by soft stage lighting.
+- Keywords: light on subject, soft, moderate, rule of third, centered composition, audience perspective, dark, blurred, solid, analogous colors, two tone, portrait, live stage, staged, photorealism, text heavy, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -152,3 +152,88 @@ visual_term_image_urls: {}
 - Cree monitors the use of its corporate and ingredient brands very closely. Cree has the right to exercise all rights and remedies for violations of the requirements for use of Cree brand marks set forth in this Guide and any associated Trademark License Agreement. Typically, the general course of action for violating the requirements for use of Cree’s brand marks will be as follows: 1. Those who violate the guidelines will receive a call or written notice of the specific violation. 2. They must let Cree know a course of action for correction of the mark violation. 3. Cree will follow up with them to ensure that the mistake/violation has been corrected.
 - Further misuse or blatant disregard for the mark guidelines and rules may result in loss of rights to the Cree brand marks as well as Cree’s exercise of other available rights and remedies.
 - If you have any questions regarding the use of Cree’s brand marks, please contact: trademarks@cree.com
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.wolfspeed.com/static/1de82be56823267679963e610b000d59/a3671/ilv-header.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial pumps and motors mounted on concrete bases in a dimly lit outdoor setting with gravel ground and visible piping.
+- Keywords: dark, vignette, natural, panorama view, low angle photo, rule of third, textured, solid, monotone, two tone, architectural, still-life, product, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.wolfspeed.com/static/732daeeadca3c59297e1f020015a04d7/6e95a/careers.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a data center holding a laptop, standing between server racks with dim lighting and focused on his work.
+- Keywords: dark, light on subject, vignette, rule of third, framed image, point of view shot, blurred, textured, monotone, two tone, grayscale, staged, portrait, interior, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.wolfspeed.com/static/ef64e2b8c803a08773d0883ca372727b/daca1/wolfspeed_power_to-247-4_package_web.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two black electronic components with metallic leads, one featuring a white top surface and a circular hole, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.wolfspeed.com/static/a60cd8ab37245bbe7923da22c663005c/7f241/commercial-ft-img.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of yellow electric vans charging at stations in an autumn forest setting.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, vertical composition, textured, blurred, wood, bright colors, autumnal colors, two tone, product, still-life, candid, photorealism, staged, graphic design, multiple focal points, partly focused subject, shallow depth of field, vanishing point, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.cree-led.com/wp-content/uploads/2026/06/Cree-LED-XLamp-XE-B-News-tile-v2-300x286.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five ultra-compact XE-B LED products displayed against a vibrant, colorful gradient background with promotional text.
+- Keywords: bright, colored, light on subject, centered composition, high angle photo, vertical composition, gradient, bright colors, complementary colors, galaxy colors, product, still-life, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.wolfspeed.com/static/b3b426533888606ce676f379e7e5a1fb/647c9/wolfspeed_tm_power_module_product_image_web.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two black electronic modules with copper terminals and white connectors, shown in a clean studio product shot against a white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, two tone, monotone, analogous colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.wolfspeed.com/static/23d1e60b3fb126173b8281be69a41952/650d2/materials-how-to-order-infographic.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating the structure of a Wolfspeed standard part number with labeled components and specifications.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, grayscale, product, still-life, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.wolfspeed.com/static/9390823f5b1997935a5b3a3007108188/e3277/Wolfspeed_AI_application_banner.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital server room with glowing circuit patterns, blue and red lights, and abstract data streams in a dark, high-tech environment.
+- Keywords: colored, dark, light glare, panorama view, altered perspective, centered composition, blurred, gradient, complementary colors, aquatic colors, two tone, abstract, staged, architectural, graphic design, illustration, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.wolfspeed.com/static/084ff4500ece33b2e1c1c1b761bd47a3/daca1/wolfspeed_power_module_dm_package_web.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black electronic connector with gold pins, shown in a studio setting against a white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, corner shot, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.wolfspeed.com/static/fcf25c66e9599adcaa07733f94f18e76/a2144/pcim2026_use2.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white electric car charging at night with vibrant city lights blurred in the background, emphasizing modern urban sustainability.
+- Keywords: colored, light on subject, soft, corner shot, rule of third, low angle photo, blurred, dark, textured, complementary colors, sunset colors, bright colors, product, staged, still-life, photorealism, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, high saturation, asymmetry
+

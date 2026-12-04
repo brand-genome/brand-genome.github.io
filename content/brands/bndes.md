@@ -193,6 +193,91 @@ visual_term_image_urls: {}
 - Nunca utilizar a assinatura de uso restrito sem a aprovação do departamento de gestão da marca do BNDES.
 - Para reproduzir as assinaturas, utilizar somente os arquivos digitais em anexo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/742/2022/07/Politcias-Socioambientais-Ing-300x146.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline infographic showing BNDES's E&S policies from 1999 to 2022, categorized by corporate, operations, and sector levels.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, analogous colors, two tone, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/742/2022/07/Politcias-Socioambientais-Port-1-768x387.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline infographic showing BNDES's socioenvironmental policies from 1999 to 2022, categorized into corporate, operational, and sectoral policies.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, analogous colors, two tone, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/742/2026/05/Historico-de-dividendos-Ingles-300x190.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bar chart showing available profit and declared dividends in BRL millions from 2009 to 2025 with percentage labels.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, monotone, analogous colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/742/2025/07/Organizational-chart-1-300x150.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Organizational chart showing company structure with departments, directors, and reporting lines in a clear, structured layout.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, light, two tone, bright colors, complementary colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="http://ri-bndes.mz-sites.com/wp-content/uploads/sites/742/2021/07/Imagem1.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two pie charts comparing environmental risk activities by value and quantity, with legend and labels in Portuguese.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, pastel colors, analogous colors, two tone, graphic design, still-life, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.bndes.gov.br/wps/wcm/connect/site/73eb3b99-8c55-4653-99b4-a0d52d7d2c6e/herobanner_RA2025_horizontal.png?MOD=AJPERES&amp;CACHEID=ROOTWORKSPACE.Z18_7QGCHA41LORVA0AHO1SIO51085-73eb3b99-8c55-4653-99b4-a0d52d7d2c6e-pW4jKle" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract illustration of diverse faces in a group, set against a solid green background with vibrant, stylized colors.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, textured, bright colors, complementary colors, analogous colors, abstract, group, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/742/2026/05/Historico-dividendos-300x174.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar and line chart showing available profit and declared dividends from 2009 to 2025 in Brazilian reais, with percentage labels.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, monotone, analogous colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/742/2024/11/Imagem1-300x136.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Organizational chart of a fiscal council with hierarchical committees and boards, presented in a clean, structured, text-heavy format.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="http://ri-bndes.mz-sites.com/wp-content/uploads/sites/742/2021/07/Group-6919-1.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart showing distribution of adjusted net income into dividends, share capital, and additional dividends with legal and financial constraints.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, two tone, bright colors, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.bndes.gov.br/wps/wcm/connect/site/aba4fd15-d0fc-4f67-905a-280d7dfe745e/20260409_IA.png?MOD=AJPERES&amp;CACHEID=ROOTWORKSPACE.Z18_7QGCHA41LORVA0AHO1SIO51085-aba4fd15-d0fc-4f67-905a-280d7dfe745e-pVf.7EE" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital interface with glowing data streams and binary code, rendered in vibrant blue and pink hues.
+- Keywords: colored, dark, light on subject, high angle photo, corner shot, altered perspective, pattern, textured, complementary colors, galaxy colors, analogous colors, abstract, still-life, product, graphic design, illustration, wave pattern, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, motion capture
+
+
 ## Additional Properties
 
 | Property | Value |

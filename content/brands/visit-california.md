@@ -80,6 +80,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://industry.visitcalifornia.com/images/default-source/default-album/awareness-intent-funnel-detail.png?sfvrsn=95fa7827_1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A funnel diagram illustrating awareness and intent layers for a travel marketing campaign with KPIs and media partnership goals.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, gradient, light, two tone, pastel colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://industry.visitcalifornia.com/images/default-source/default-album/borezee_blaise1.jpg?sfvrsn=9e2bc02b_1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a man in a dark suit and white shirt against a solid gray background, smiling at the camera.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, two tone, grayscale, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, isolated focal point, shallow depth of field, neutral density filter, high contrast, negative space
+
+#### Image 3
+
+<img src="https://industry.visitcalifornia.com/images/default-source/default-album/sample-leveraged-co-op-creative-1.png?sfvrsn=5cbae364_1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children playing in a forest with text overlay promoting California as 'The Ultimate Playground.'
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, wood, bright colors, complementary colors, analogous colors, candid, action, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, high saturation, negative space
+
+#### Image 4
+
+<img src="https://industry.visitcalifornia.com/images/default-source/default-album/sample-leveraged-co-op-creative-3.png?sfvrsn=3d26079_1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people joyfully riding in a convertible through a desert landscape under bright sunlight, with promotional text overlay.
+- Keywords: bright, natural, light on subject, point of view shot, low angle photo, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, landscape, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://industry.visitcalifornia.com/images/default-source/default-album/sample-leveraged-co-op-creative-2.png?sfvrsn=5befedb_3" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant promotional image of a group on a colorful playground structure under a clear blue sky, with bold text and branding.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, solid, transparent, bright colors, complementary colors, high saturation, action, group, staged, graphic design, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

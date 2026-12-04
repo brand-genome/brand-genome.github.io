@@ -339,6 +339,91 @@ visual_term_image_urls: {}
 
 - Website content should meet accessibility standards as outlined in Web Content Accessibility Guidelines (WCAG) 2.0 (http://www.w3.org/TR/ WCAG20/). These standards are part of the Web Accessibility Initiative (WAI), a working group of World Wide Web Consortium. Many elements built into the CMS facilitate this accessibility, including heading styles, ALT tags for image description, and color contrast for color-blindness. However, proper application remains the responsibility of the individual website owners, including correct use of heading styles and the inclusion of alternate text for all images, tables, and infographics that the CMS does not already require. In addition, all videos accessed from a site (both embedded and those leading to YouTube.com) must be accurately closed-captioned. For more information see Website Accessibility (http://miamioh.edu/ucm/web/ reference/accessibility/).
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://admission-miamioh-edu.cdn.technolutions.net/images/profiles/mart1236.jpg?v=008" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses and colorful floral blouse, photographed in a studio setting with a gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, blurred, bright colors, complementary colors, autumnal colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://miamioh.edu/onestop/_images/home-images/paying-for-college-600-400.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in red gowns and caps stand in formation at an outdoor ceremony with a large audience in the background.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, two tone, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://miamioh.edu/life-at-miami/student-involvement/_images/student-involvement-landing/20220818_j0723_113.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men exercise on rowing machines outdoors while a group of people watches in a campus courtyard.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, action, candid, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, motion capture
+
+#### Image 4
+
+<img src="https://miamioh.edu/life-at-miami/new-students-orientation/_images/content/first-day-23.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students pose with chalkboard signs on their first day of 13th grade in front of a large 'FIRST DAY!' marquee sign.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, solid, bright colors, analogous colors, two tone, group, portrait, staged, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://miamioh.edu/life-at-miami/health-well-being/_images/fitness-class-yoga.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women practicing dance or fitness in a studio, stretching with arms raised, captured in natural light.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, textured, wood, blurred, bright colors, complementary colors, analogous colors, candid, action, group, photorealism, incomplete art, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://miamioh.edu/human-resources/about/strategic-plan/_images/miami-university-human-resources-team-meeting.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals collaborates around a table with laptops, discussing OHRM time reporting in front of a whiteboard.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, solid, textured, bright colors, complementary colors, analogous colors, group, candid, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://miamioh.edu/campuses-and-locations/_files/_images/campus-sunrise-oxford.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunset silhouette of a historic building with a bell tower, framed by tree branches against a golden sky.
+- Keywords: natural, colored, light on subject, rule of third, framed image, vertical composition, gradient, textured, dark, sunset colors, analogous colors, autumnal colors, architectural, landscape, sky, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, silhouette, high contrast, negative space
+
+#### Image 8
+
+<img src="https://miamioh.edu/academic-programs/academic-calendar/_images/sundial-fall.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people walk near a metal armillary sphere sculpture on a college campus during autumn, with colorful trees and buildings under a twilight sky.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, gradient, textured, blurred, autumnal colors, sunset colors, complementary colors, landscape, candid, architectural, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://miamioh.edu/regionals/giving/_images/clinical-health-sciences-and-wellness-building.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern brick campus with green lawns, pathways, and trees under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, gradient, textured, bright colors, analogous colors, two tone, architectural, landscape, interior, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://miamioh.edu/aspire/government-relations/_images/iw-capitol-1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals poses on a balcony overlooking Washington D.C., with the Washington Monument visible in the background under a bright blue sky.
+- Keywords: natural, bright, light on subject, centered composition, framed image, high angle photo, blurred, background as frame, bright colors, pastel colors, complementary colors, group, portrait, landscape, photorealism, staged, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

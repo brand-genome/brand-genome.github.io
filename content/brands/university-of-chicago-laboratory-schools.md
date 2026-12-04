@@ -241,3 +241,88 @@ visual_term_image_urls: {}
 - In short documents use a single font; in longer documents both fonts may be used to differentiate and enliven discrete bodies of information
 - General rule: for headlines 16 point or larger
 - General rule: 10 point minimum for body copy, 9 point for narrow columns, 7 point for captions; 3 point leading for all sizes
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ucls.uchicago.edu/uploaded/Finance_and_Ops/lg-Screenshot_from_20140723_130415.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map illustration showing shuttle bus routes around the University of Chicago campus with labeled streets and stops.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, pattern, solid, light, two tone, bright colors, grayscale, illustration, graphic design, abstract, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.ucls.uchicago.edu/uploaded/facultystaffphotos/2025-2026/JoeG.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a mustache in a blue shirt smiles at the camera, standing in front of a wooden bookshelf filled with books.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, wood, textured, background as frame, bright colors, analogous colors, two tone, portrait, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.ucls.uchicago.edu/uploaded/Alumni/Alumni_of_Note/61-DAVID-FRIEDMAN.JPG" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man with curly gray hair, wearing glasses and a plaid shirt, captured in natural light with a blurred background.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, point of view shot, blurred, gradient, light, two tone, analogous colors, moderate, portrait, candid, live stage, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.ucls.uchicago.edu/data/news/thumbs/35811.full.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a smiling woman with short hair, wearing a collared shirt and blazer, against a blurred background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, point of view shot, blurred, dark, solid, grayscale, monotone, portrait, staged, professional, photorealism, vintage, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.ucls.uchicago.edu/uploaded/images/Teaching_at_Lab/Faces_TH.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white close-up portrait of a young girl with glasses, looking directly at the camera with a neutral expression.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, dark, grayscale, monotone, two tone, portrait, candid, amateur, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, low saturation, negative space
+
+#### Image 6
+
+<img src="https://www.ucls.uchicago.edu/uploaded/facultystaffphotos/2024/School_Leadershiop/400x600/Woods-Martin-L.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a gray suit with a maroon bow tie, photographed in a softly lit, blurred wooden background.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, framed image, blurred, textured, wood, two tone, complementary colors, analogous colors, portrait, staged, fashion, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.ucls.uchicago.edu/uploaded/facultystaffphotos/2024/School_Leadershiop/400x600/Johnson-Eli.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses and a black turtleneck, wearing a gray blazer, in a softly lit indoor setting with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, wood, monotone, two tone, grayscale, portrait, staged, professional, photorealism, illustration, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.ucls.uchicago.edu/uploaded/athletics/Coaches/Coaches_24-25/200x300/Austin_Warner_Varsity_Boys_Cross_Ctry_HS_Indor_TRF067.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with a beard wearing a maroon polo shirt with a white eagle emblem, photographed against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, gradient, dark, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.ucls.uchicago.edu/uploaded/athletics/Coaches/Coaches_24-25/200x300/Adam_Justice_104.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with red hair and beard wearing a maroon shirt with 'MAROONS' text, photographed against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, gradient, dark, monotone, two tone, portrait, staged, amateur, photorealism, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.ucls.uchicago.edu/uploaded/facultystaffphotos/2024/School_Leadershiop/400x600/Anglin-Sylvie.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with curly hair, wearing a black blazer and gold jewelry, against a blurred background with window panes.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, framed image, blurred, pattern, dark, monotone, two tone, portrait, staged, professional, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+

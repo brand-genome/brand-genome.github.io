@@ -199,3 +199,88 @@ visual_term_image_urls: {}
 
 - Para que a identidade mantenha sempre legibilidade, foram definidas dimensões mínimas para "Print' e Digital. A dimensão nunca deverá ser inferior à apresentada e em casos de reprodução com pouca definição será necessário a utilização de dimensões superiores à apresentada.
 - ctt 10px 15px
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://appserver2.ctt.pt/feapl_2/app/images/pageBanners/aplicativos-codigos-postais.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red location pin and magnifying glass on a textured gray surface, symbolizing search and location.
+- Keywords: soft, studio, light on subject, rule of third, centered composition, audience perspective, solid, textured, dark, two tone, monotone, bright colors, still-life, product, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://www.bancoctt.pt/dA/7981b6ed5f/ImgHeCHTrans.png?language_id=1555597541833" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple painting a room together, with text promoting a housing credit, in a bright, staged interior setting.
+- Keywords: bright, soft, light on subject, rule of third, centered composition, vertical composition, solid, light, transparent, pastel colors, bright colors, analogous colors, interior, staged, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, mid shot, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://www.bancoctt.pt/dA/50ec61ac77/header2_missao_bancoctt.png?language_id=1555597541833" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a Banco CTT branch with wooden paneling, overlaid text, and a person at a counter.
+- Keywords: bright, soft, light on subject, corner shot, framed image, rule of third, wood, textured, blurred, two tone, analogous colors, monotone, interior, architectural, candid, typography, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.bancoctt.pt/dA/d7dc21ca5b/headerpagdpjunior.png?language_id=1555597541833" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young plant in soil with a red watering can, set in a sunlit garden with blurred background and overlaid Portuguese text.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, centered composition, blurred, textured, wood, bright colors, sunset colors, analogous colors, botanical, still-life, staged, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.bancoctt.pt/dA/b6fe2b87a0/Dpnovosmon_pagheader.png?language_id=1555597541833" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman opens curtains to bright light, symbolizing a new chapter for savings, with bold text on a soft blue background.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, framed image, gradient, blurred, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.bancoctt.pt/dA/c6f5f12186/Plano_SVMVencer.png?language_id=1555597541833" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured table displaying insurance coverage amounts and age-based access with red arrows indicating multipliers and permanence.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, grayscale, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.ctt.pt/dA/e9740371-832c-4824-8d46-1c47939a9fda/imagemBanner/certificadosTesouro.jpg?language_id=1555597541833" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Wooden blocks arranged in a staircase with red arrows pointing upward against a solid red background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, red, two tone, bright colors, monotone, still-life, product, staged, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.ctt.pt/dA/32cf97bb-a72d-4a28-a929-ed331271a056/image/cacifos24-loja-online-sem-opcao-de-entrega.jpg?language_id=1555597541833" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plain light gray gradient background with no visible subjects or text, appearing minimalist and abstract.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, light, gradient, grayscale, monotone, two tone, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, wide angle shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.ctt.pt/dA/544198a7bb/phishing_13012025.jpg?language_id=1555597541833" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a text message with a dark background and white text, containing a suspicious link.
+- Keywords: dark, moderate, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, grayscale, two tone, abstract, amateur, still-life, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.ctt.pt/dA/a348d94ef02ec1bc786846dbb71e4abd/image/CTA-imagem-d-pedro.jpg?language_id=1555597541833" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book cover featuring a portrait of D. Pedro I of Brazil and IV of Portugal, set against a blurred historical battle scene background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, blurred, transparent, gradient, monotone, analogous colors, dark, product, historical, portrait, graphic design, text heavy, vintage, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, high contrast
+

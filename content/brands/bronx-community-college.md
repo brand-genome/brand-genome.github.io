@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bcc.cuny.edu/wp-content/uploads/2025/09/header-cafe-01-300x157.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, inviting cafe entrance with open doors, digital menu boards, and a customer at the counter.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, solid, light, background as frame, pastel colors, bright colors, analogous colors, interior, candid, architectural, text heavy, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/bcccuny.sidearmsports.com/images/2024/4/8/Coffee__1920___1080_px_.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image showcasing the CUNY Athletics Scholar-Athlete Honor Roll with names and logos against a blurred book background.
+- Keywords: colored, moderate, light on subject, centered composition, vertical composition, altered perspective, blurred, gradient, textured, bright colors, complementary colors, sunset colors, graphic design, staged, still-life, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="http://www.bcc.cuny.edu/wp-content/uploads/2025/08/header-op1b-300x157.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium in front of a historic building with a dome, under a warm-toned, blue-tinged filter.
+- Keywords: natural, moderate, colored, rule of third, centered composition, audience perspective, textured, gradient, blurred, monotone, two tone, sunset colors, portrait, architectural, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, low saturation, high contrast
+
+#### Image 4
+
+<img src="https://welcome-bcc-cuny-edu.cdn.technolutions.net/www/images/hq720.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Bronx Community College campus with surrounding urban landscape under a partly cloudy sky.
+- Keywords: natural, bright, moderate, bird eye view, high angle photo, panorama view, textured, blurred, gradient, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, vanishing point
+
+#### Image 5
+
+<img src="http://www.bcc.cuny.edu/wp-content/uploads/2026/05/olivia-casillas-saludatorian-2026-7-533x800-1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with long dark hair stands against a brick and stone wall, wearing a black top and jeans, with natural lighting and a centered composition.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, pattern, solid, monotone, two tone, analogous colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.bcc.cuny.edu/wp-content/uploads/2025/06/header-cd-03-300x157.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals shaking hands at a meeting table in a bright, modern office setting.
+- Keywords: bright, natural, soft, rule of third, centered composition, audience perspective, solid, textured, light, analogous colors, pastel colors, monotone, group, candid, interior, photorealism, staged, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.bcc.cuny.edu/wp-content/uploads/2023/08/bgccci-row2b-300x48.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic banner featuring logos of BGC, CUNY, NSF, NASA, and satellite imagery with text on workforce and career pathways.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, light, transparent, two tone, bright colors, grayscale, architectural, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.bcc.cuny.edu/wp-content/uploads/2024/11/header-international-3-300x169.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a colorful globe on a wooden surface with a softly blurred background featuring warm lights and books.
+- Keywords: soft, light on subject, moderate, rule of third, centered composition, audience perspective, blurred, wood, dark, bright colors, analogous colors, aquatic colors, still-life, interior, product, photorealism, text heavy, vintage, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="http://www.bcc.cuny.edu/wp-content/uploads/2024/11/thumb-webvid1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a university campus with green lawns, classical buildings, and a cityscape in the background under an overcast sky.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, centered composition, textured, blurred, gradient, monotone, grayscale, low saturation, architectural, landscape, historical, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, low contrast, symmetric
+
+#### Image 10
+
+<img src="http://www.bcc.cuny.edu/wp-content/uploads/2022/05/cuny-start.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of eight people in blue CUNYSTART shirts pose together against a bright white background in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, panorama view, audience perspective, solid, light, bright colors, monotone, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

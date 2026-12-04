@@ -212,3 +212,88 @@ visual_term_image_urls: {}
 - Do not use or register the logo (or any part of it) as part of another trademark, logo or name. This includes but is not limited to a company name, trade name, product name, service name, technology name, social media name or handle.
 - Do not use the logo in any manner that expresses or implies that Kigen has any affiliation, sponsorship, endorsement, certification, or approval of your product, service or company.
 - Do not use the logo to make fun of Kigen or portray Kigen in a negative way.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://kigen.com/wp-content/uploads/2024/11/iScreen-Shoter-Adobe-Acrobat-241108171202-300x296.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing non-technical influences on IoT connectivity provider choice between users and non-users, with highlighted data points.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, bright colors, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://kigen.com/wp-content/uploads/2025/11/GettyImages-1335671721.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A composite image showcasing solar panels in the foreground, wind turbines, and a dam releasing water in the background under a warm sunset sky.
+- Keywords: natural, soft, colored, low angle photo, centered composition, altered perspective, blurred, gradient, textured, sunset colors, analogous colors, warm tones, landscape, architectural, staged, photorealism, graphic design, illustration, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, vignette
+
+#### Image 3
+
+<img src="https://kigen.com/wp-content/uploads/2026/03/day1today2Kigen-Simetric-Digi-Itron1-300x209.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant gradient background with network lines and bold text promoting eSIMs for scaled operations from Day 1 to Day 2.
+- Keywords: bright, colored, soft, centered composition, vertical composition, altered perspective, gradient, pattern, textured, bright colors, galaxy colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://kigen.com/wp-content/uploads/2023/06/Kigen-RSP-GSMA-accredited-300x300.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A triptych image showcasing a port, wind turbines, and a smartwatch, overlaid with text promoting eSIM RSP for 5G monetization.
+- Keywords: natural, bright, colored, bird eye view, vertical composition, centered composition, blurred, gradient, textured, pastel colors, analogous colors, two tone, landscape, architectural, product, graphic design, typography, text heavy, partly focused subject, shallow depth of field, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://kigen.com/wp-content/uploads/2026/05/GettyImages-1323484296-768x511.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Solar panels and a wind turbine in a field of yellow flowers under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, framed image, solid, blurred, bright colors, complementary colors, analogous colors, landscape, sky, botanical, photorealism, staged, illustration, shallow depth of field, bokeh effect, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://kigen.com/wp-content/uploads/2022/07/website-resources-page-banners-2022-3-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital presentation slide on eSIM in IoT devices, set against a blue gradient background with circuit patterns and text overlays.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, gradient, pattern, textured, aquatic colors, complementary colors, two tone, abstract, graphic design, still-life, text heavy, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://kigen.com/wp-content/uploads/2025/12/GettyImages-2185689237.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman takes a selfie with a smartphone against a backdrop of hot air balloons floating over a scenic, hilly landscape.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, textured, gradient, autumnal colors, analogous colors, portrait, selfie, landscape, photorealism, amateur, staged, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, low contrast
+
+#### Image 8
+
+<img src="https://kigen.com/wp-content/uploads/2025/06/GettyImages-1369000428-300x200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of an orange control panel with analog and digital meters, illuminated displays, and switches, showcasing industrial monitoring equipment.
+- Keywords: bright, light on subject, colored, corner shot, rule of third, altered perspective, solid, blurred, bright colors, analogous colors, complementary colors, still-life, product, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, high saturation
+
+#### Image 9
+
+<img src="https://kigen.com/wp-content/uploads/2020/12/Kigen-iSIM-lowest-power-footprint-768x432.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic comparing iSIM, eSIM, and plastic SIM cards, highlighting iSIM's security, size, power, and performance benefits.
+- Keywords: dark, colored, vignette, centered composition, vertical composition, altered perspective, gradient, textured, sunset colors, analogous colors, two tone, product, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://kigen.com/wp-content/uploads/2020/10/GettyImages-1268601565_compressed-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital circuit board with a glowing padlock, symbolizing cybersecurity, rendered in blue and orange hues.
+- Keywords: colored, light on subject, dark, high angle photo, centered composition, altered perspective, blurred, textured, monotone, aquatic colors, two tone, abstract, still-life, product, illustration, graphic design, typography, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+

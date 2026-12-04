@@ -141,3 +141,72 @@ visual_term_image_urls: {}
 
 - A marca deve ser aplicada sempre em conformidade com o padrão e as normas contidas neste manual.
 - Relações de proporções e distâncias.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://lai.cg.df.gov.br/wp-content/uploads/2026/02/1-2-scaled.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful banner for a hackathon event featuring text and a cartoon robot character on a white background.
+- Keywords: bright, soft, light on subject, centered composition, horizontal composition, framed image, solid, transparent, bright colors, pastel colors, complementary colors, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="http://lai.cg.df.gov.br/wp-content/uploads/2026/02/7-scaled.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic banner promoting 100% transparency of GDF organs, featuring a 3D trophy, bold text, and a green-yellow color scheme.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, altered perspective, solid, gradient, textured, bright colors, complementary colors, analogous colors, graphic design, still-life, product, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="http://lai.cg.df.gov.br/wp-content/uploads/2026/02/2-3.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic design promoting a hackathon with a cartoon robot and bold text on a white background.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, transparent, bright colors, pastel colors, complementary colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="http://lai.cg.df.gov.br/wp-content/uploads/2026/02/8.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image promoting 100% transparency of GDF organs with a 3D trophy and bold text on a green background.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, altered perspective, solid, gradient, bright colors, complementary colors, analogous colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, artificial shadow, symmetric
+
+#### Image 5
+
+<img src="http://lai.cg.df.gov.br/wp-content/uploads/2026/02/4-2.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration promoting an online course on LAI, featuring a person with a laptop, books, and a smartphone, set against a blue and yellow background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, textured, bright colors, complementary colors, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="http://lai.cg.df.gov.br/wp-content/uploads/2026/02/3-3-scaled.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital banner promoting an online course on LAI in practice, featuring a cartoon illustration and bold text on a blue and yellow background.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, corner shot, solid, gradient, textured, bright colors, complementary colors, two tone, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="http://lai.cg.df.gov.br/wp-content/uploads/2026/04/Banner-Participa-DF-pagina-principal-scaled.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for ParticipaDF encouraging access to information with logos and text on a light gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, textured, light, bright colors, two tone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="http://lai.cg.df.gov.br/wp-content/uploads/2026/04/3a-edicao-premio-IPE-scaled.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional banner for the 3rd edition of Prêmio IPÊ, highlighting public transparency innovation with a trophy and text on a black and cream background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, gradient, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+

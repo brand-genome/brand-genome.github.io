@@ -211,6 +211,91 @@ visual_term_image_urls: {}
 - GREY VERSION DIRECT COLOUR: BLACK 46% PANTONE: 428 C RGB : 135, 136, 138, HEXA. CODE (web) : #87888A
 - Dimensions en mm.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.robertjuliat.com/images/PhotosHD_Products/PhotoWebS_TIBO-HE_115W-LED.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black professional stage light with a handle, shown against a plain white background in a studio product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.robertjuliat.com/images/PhotosHD_Products/PhotoWebHD_TIBO-525-HID_Fresnel_vBlack.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio lighting fixture with barn doors and a handle, shown against a white background in a product-style photograph.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.robertjuliat.com/images/produits_pics/714sx.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black stage spotlight with a handle and control knobs, shown against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.robertjuliat.com/images/SULLY/654SX/PhotoWeb_654SX.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black stage lighting fixture with visible branding, shown against a plain white background in a studio product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.robertjuliat.com/images/Cover_Brochure_RJ.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white staged action shot of a dancer in mid-split, with brand logos and text overlay on a clean white background.
+- Keywords: studio, hard, light on subject, centered composition, vertical composition, high angle photo, solid, bright, transparent, grayscale, monotone, two tone, action, staged, fashion, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.robertjuliat.com/images/PhotosHD_Products/PhotoWeb_DALIS-864.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black LED light bar with multiple bulbs, displayed against a white background with 'DALIS 864' text in the corner.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, solid, transparent, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.robertjuliat.com/Heros/News/SpotMe/p_01.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stage scene at Paddington Station featuring Paddington Bear, a family, and a vintage taxi under blue lighting.
+- Keywords: colored, light on subject, studio, audience perspective, centered composition, rule of third, solid, dark, blurred, bright colors, autumnal colors, complementary colors, live stage, group, staged, vintage, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.robertjuliat.com/images/PhotosHD_Products/PhotoWeb_CRICKET_1116.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black cylindrical stage lighting device with visible text and controls, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, dark, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.robertjuliat.com/images/produits_pics/PhotoSmall_BLACK_TIBO_PSU.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio product shot of a black stage light with a control panel, mounted on a bracket, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.robertjuliat.com/images/BIZET/370LF/PhotoWeb_BIZET_370LF_Back-View.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a black Robert Julat stage lighting device with control panel, power inputs, and DMX ports, isolated on white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

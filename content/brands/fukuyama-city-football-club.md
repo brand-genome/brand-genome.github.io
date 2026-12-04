@@ -253,3 +253,88 @@ visual_term_image_urls: {}
 ##### Direct Mailer
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://fukuyama-city.com/wp-content/themes/EXE_WP2020/images/story/2026/story_31_cholhwan-ono_sect_1_01.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young child in an orange sweater with a rabbit design stands in front of a dark wooden door, looking directly at the camera.
+- Keywords: moderate, light on subject, natural, centered composition, vertical composition, audience perspective, wood, textured, dark, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, vintage, incomplete art, fully focused subject, mid shot, isolated focal point, low saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://fukuyama-city.com/wp-content/uploads/2025/02/S__11599876_0.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals pose with soccer balls and a banner promoting an SDGs project partnership between a veterinary clinic and a football club.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, wood, textured, solid, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://fukuyama-city.com/wp-content/uploads/2024/09/1920x1080-5-768x432.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic announcement for Fukuyama City FC Junior (U-12) selection second recruitment with text overlay on a patterned background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, transparent, monotone, two tone, pastel colors, graphic design, typography, staged, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://fukuyama-city.com/wp-content/uploads/2024/04/126A8507-2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A football player in a red and maroon jersey smiles during a training session, with another player blurred in the background.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, audience perspective, blurred, solid, dark, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://fukuyama-city.com/wp-content/themes/EXE_WP2020/images/team/2024/team_player_3_Ryota-Tokunaga.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a male athlete in a white sports jersey with red and black logos, set against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright colors, two tone, analogous colors, portrait, staged, sports, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://fukuyama-city.com/wp-content/uploads/2024/08/last3-1-300x169.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional poster for Fukuyama City FC's last three home games, featuring players in team kits and match details.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, rule of third, solid, textured, gradient, bright colors, complementary colors, two tone, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, high contrast, negative space
+
+#### Image 7
+
+<img src="https://fukuyama-city.com/wp-content/uploads/2023/11/IMG_8561.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman presents a certificate to a man on a nighttime soccer field, with children in jerseys watching in the background.
+- Keywords: dark, light on subject, hard, audience perspective, centered composition, rule of third, textured, blurred, monotone, grayscale, two tone, candid, group, amateur, photorealism, text heavy, staged, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://fukuyama-city.com/wp-content/uploads/2025/04/9104075d61a868852007c7784fbc41ee-1024x576.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic announcement for Fukuyama City Football Club's management of a sports park, featuring bold Japanese text and a patterned background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, transparent, monotone, two tone, pastel colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://fukuyama-city.com/wp-content/themes/EXE_WP2020/images/school/staff/school_staff_standard_Ryuto-Fukada.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio portrait of a man in a sports jersey with logos and text, against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, bright colors, complementary colors, two tone, portrait, staged, fashion, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://fukuyama-city.com/wp-content/uploads/2024/04/IMG_5115-300x203.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling soccer player in a white jersey high-fives a child in a yellow cap and school uniform outside a building.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, transparent, blurred, wood, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+

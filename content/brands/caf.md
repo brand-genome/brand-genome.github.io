@@ -321,3 +321,88 @@ visual_term_image_urls: {}
 - This is a PowerPoint template, from which each user can design their own content, whilst maintaining certain elements as a common base (red title block above, font, slide footer, etc.).
 - The standardisation of corporate presentations across the whole company provides consistency and generates an image of a solid, coherent and cohesive group.
 - PowerPoint presentations are sensitive documents, easily accessible and com­parable between the various GAF part­ners.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://red20.caf.com/images/Gabriel-Felpeto.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a man in a blue suit and tie, smiling against a dark gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, gradient, monotone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.cafonline.com/media/udjh1ntn/highlights_-_nigeria_-_mozambique_-_totalenergiesafcon2025_-_round_of_16.jpg?width=720" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Nigeria celebrates 4-0 victory over Mozambique in Africa Cup of Nations 2025 match highlights.
+- Keywords: bright, light on subject, natural, centered composition, audience perspective, vertical composition, blurred, solid, dark, bright colors, two tone, complementary colors, action, group, candid, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, cut-out, asymmetry
+
+#### Image 3
+
+<img src="https://www.cafonline.com/media/ff4kxudn/afcon-metrics-wide.jpg?width=1320" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for AFCON 2025 showcasing digital impact stats with a trophy, stadium, and bold text overlays.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, framed image, textured, blurred, bright colors, complementary colors, two tone, architectural, still-life, product, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.cafonline.com/media/acphqjoe/24kodk_02132.jpg?width=400" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer player in a red jersey dribbles the ball on a green field with teammates and stadium seats in the background.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, blurred, textured, pattern, bright colors, analogous colors, two tone, action, sports, candid, photorealism, live stage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.cafonline.com/media/sesbmk0q/final_cl26_ok.jpg?width=650" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden CAF Champions League trophy is held aloft, flanked by team crests, against a dark, glowing background with text and logos.
+- Keywords: light on subject, bright, colored, centered composition, low angle photo, framed image, blurred, dark, background as frame, bright colors, complementary colors, two tone, staged, still-life, graphic design, typography, text heavy, bokeh effect, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.cafonline.com/media/b05jmaqc/match-officials_3-4x-100.jpg?width=550" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female match official in a black uniform signals during the CAF Women's Africa Cup of Nations, set against a vibrant purple graphic background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, rule of third, solid, pattern, bright colors, complementary colors, analogous colors, portrait, staged, action, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.cafonline.com/media/y1yd1a1v/senegal-crowned-african-u-17-champions.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A football team celebrates victory on a podium with medals and a trophy, standing behind large 'CHAMPIONS' letters in a stadium.
+- Keywords: bright, light on subject, natural, centered composition, low angle photo, audience perspective, blurred, pattern, dark, bright colors, complementary colors, analogous colors, group, action, staged, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.cafonline.com/media/nrhb4g0m/b26faak050.jpg?width=450" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Soccer players in white jerseys celebrate a goal on a brightly lit field at night.
+- Keywords: light on subject, bright, hard, low angle photo, rule of third, centered composition, blurred, dark, solid, monotone, bright colors, two tone, action, group, candid, photorealism, live stage, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://www.cafonline.com/media/i4vjxlxn/660856828_1263440679334664_4736346250987020321_n.jpg?width=400" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young football players in red and green uniforms celebrate on a podium with 'CHAMPION' letters in front, under bright stadium lighting.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, group, action, candid, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.cafonline.com/media/h1mjkyth/whatsapp-image-2026-05-29-at-112717.jpeg?width=1320" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in yellow holds a trophy while a large crowd of children in yellow and blue uniforms cheer and wave from below.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, point of view shot, textured, blurred, bright colors, complementary colors, analogous colors, group, candid, action, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+

@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.princeton.edu/sites/default/files/styles/third_1x_crop/public/images/2024/12/20150112_CL_ClassicsBooks_DJA_7466_crop.jpg?itok=YB0hiuq-" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit library corner with marble busts, open books, leather chairs, and bookshelves, illuminated by natural light from a leaded window.
+- Keywords: natural, soft, light on subject, point of view shot, corner shot, rule of third, textured, wood, dark, monotone, analogous colors, interior, still-life, historical, photorealism, vintage, incomplete art, multiple focal points, partly focused subject, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.princeton.edu/sites/default/files/styles/third_1x/public/images/2017/03/04302009_CampuBeau_034-3840.jpg?itok=YB7sNzF3" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A long stone cloister with arched ceilings and windows, leading into the distance with natural light filtering through.
+- Keywords: natural, moderate, soft, centered composition, point of view shot, vertical composition, textured, dark, pattern, monotone, grayscale, two tone, architectural, interior, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.princeton.edu/sites/default/files/styles/third_1x/public/images/2017/03/20170111_CBLIPosterFair_ND_155.jpg?itok=KDtDz765" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women discussing a research poster on mental health stigma in a well-lit indoor setting.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, vertical composition, blurred, solid, two tone, analogous colors, bright colors, candid, portrait, group, text heavy, graphic design, photorealism, fully focused subject, mid shot, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.princeton.edu/sites/default/files/styles/third_1x/public/images/2017/03/100percent.png?itok=0K04SueM" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular orange frame with white center displaying bold black text '100%' in a clean, graphic design style.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, two tone, bright colors, monotone, graphic design, product, still-life, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.princeton.edu/sites/default/files/styles/third_1x/public/images/2017/03/GradSchoolActivities_OliviaMartel_1.jpg?itok=Q9Dnmc9L" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people sitting on blankets on a sandy field watching a movie on an inflatable screen outdoors.
+- Keywords: natural, moderate, soft, audience perspective, high angle photo, rule of third, textured, blurred, dark, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, partly focused subject, asymmetry, low saturation, negative space
+
+#### Image 6
+
+<img src="https://www.princeton.edu/sites/default/files/styles/third_1x/public/images/2017/03/career-services-PCA_Group-mll.jpg?itok=YwCfdaUu" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in matching jackets posing together indoors for a professional team photo.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, solid, blurred, monotone, two tone, bright colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, asymmetry
+
+#### Image 7
+
+<img src="https://www.princeton.edu/sites/default/files/styles/third_1x_crop/public/images/2023/05/b_3000x1688_4_1.jpg?itok=Z5s6Xld2" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a historic stone building with turrets surrounded by autumn trees and pathways.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, solid, autumnal colors, bright colors, analogous colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 8
+
+<img src="https://www.princeton.edu/sites/default/files/styles/third_1x/public/20161006_CL_DJA_028.jpg?itok=ewrtOwR7" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny street scene with pedestrians, brick storefronts, awnings, and outdoor seating under leafy trees.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, corner shot, textured, solid, analogous colors, bright colors, two tone, street, candid, architectural, photorealism, vintage, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 9
+
+<img src="https://online.princeton.edu/sites/g/files/toruqf1006/files/styles/freeform_750w/public/media/nassau_hall_tiger_2.jpg?h=c2171162&amp;itok=uxQgT_kC" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bronze statue of a panther in front of a stone building, with trees blurred in the background under bright natural light.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, framed image, blurred, textured, monotone, analogous colors, architectural, still-life, historical, photorealism, incomplete art, vintage, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.princeton.edu/sites/default/files/styles/half_1x_crop/public/images/2017/03/Screen-Shot-2017-03-21-at-3.14.19-PM.jpg?itok=cEeBxsQN" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a red shirt launches a rocket on a grassy field with a large building in the background under a clear blue sky.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, textured, solid, bright colors, complementary colors, analogous colors, action, amateur, candid, photorealism, incomplete art, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, motion capture
+
+
 ## Additional Properties
 
 | Property | Value |

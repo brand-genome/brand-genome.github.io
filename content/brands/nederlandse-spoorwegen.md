@@ -83,6 +83,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nsinternational.com/upload_mm/b/a/9/5344_fullimage_20231027_112337_1024x1024.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a modern glass structure framing the Cologne Cathedral, with visible signage and people below.
+- Keywords: natural, moderate, light on subject, low angle photo, framed image, vertical composition, transparent, textured, background as frame, grayscale, monotone, two tone, architectural, street, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://ocp.ns.nl/caas/v1/media/100496/data/97aceeb7d15a8758509f8f7cc931223a/landscape_ratio3x2/1024/ns00005885-trein-in-landschap.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow and blue train passes through a green field with cows grazing near a calm water body under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, framed image, textured, blurred, bright colors, complementary colors, analogous colors, landscape, candid, amateur, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.nsinternational.com/upload_mm/f/0/6/6162_fullimage_adobestock_377729226_475x316.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cobblestone street lined with red brick buildings, greenery, and flower boxes under a partly cloudy sky.
+- Keywords: natural, moderate, soft, rule of third, centered composition, audience perspective, textured, solid, blurred, analogous colors, bright colors, autumnal colors, architectural, street, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.nsinternational.com/upload_mm/f/1/1/3830_fullimage_brussel%20centraal%20plein%20station_1440x991_2555x1051.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Brussels Central Station exterior on a sunny day with pedestrians and modern architectural elements.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, solid, monotone, bright colors, analogous colors, architectural, street, candid, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://www.nsinternational.com/upload_mm/9/1/5/2507_fullimage_booker-alkmaar-paris_1024x474.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface for booking travel from Alkmaar to Paris with date and passenger details, set against a blue gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, dark, two tone, complementary colors, product, graphic design, still-life, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.nsinternational.com/upload_mm/4/f/d/601_fullimage_vrouw%20bij%20kaartautomaat_1440x600.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman interacts with a yellow and blue NS ticket machine in a well-lit indoor setting.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, pattern, transparent, textured, bright colors, complementary colors, two tone, candid, product, interior, photorealism, text heavy, graphic design, mid shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.nsinternational.com/upload_mm/f/1/e/4809_fullimage_panorama-beeld-gen%C3%A8ve_475x201.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Geneva with Jet d'Eau fountain, harbor, cityscape, and mountains under clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, panorama view, high angle photo, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, architectural, sky, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.nsinternational.com/upload_mm/a/2/d/3121_fullimage_original_afdelingbeeld.nl_ab1063_08122020_475x316_3000x1795.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles at a man in a train station, holding a phone and coffee, with a yellow train blurred in the background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright, bright colors, analogous colors, complementary colors, candid, street, portrait, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.nsinternational.com/upload_mm/e/c/0/5193_fullimage_small%20a6-20231204_gb_john_adrian_2659_475x316.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Eurostar high-speed train at a station platform, showcasing its sleek design and vibrant livery under natural lighting.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, textured, blurred, solid, bright colors, complementary colors, analogous colors, architectural, product, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://www.nsinternational.com/upload_mm/1/8/7/4346_fullimage_ice%20in%20het%20groen_1440x885_2127x2622.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-speed train travels through lush green countryside, curving along tracks with rolling hills and farmland in the background.
+- Keywords: natural, bright, light on subject, high angle photo, bird eye view, rule of third, textured, gradient, analogous colors, bright colors, two tone, landscape, architectural, action, photorealism, illustration, staged, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

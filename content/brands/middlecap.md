@@ -309,3 +309,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://middlecap.com/wp-content/uploads/2021/02/240_Rushworth_Street_View_09_Top_Floor-scaled.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern open-plan office with exposed ceilings, glass partitions, and employees interacting in a bright, industrial-chic space.
+- Keywords: bright, natural, soft, bird eye view, high angle photo, altered perspective, textured, wood, transparent, monotone, analogous colors, two tone, architectural, interior, staged, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://middlecap.com/wp-content/uploads/2021/05/MDC-Home-Slider-2000x840-Master-20210407-Recovered2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly man undergoes an eye examination with a slit lamp, viewed from the side by an optometrist in a clinical setting.
+- Keywords: soft, light on subject, natural, point of view shot, framed image, rule of third, blurred, solid, dark, analogous colors, monotone, soft colors, portrait, candid, staged, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://middlecap.com/wp-content/uploads/2021/05/Matus-Vyboh-1-225x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a dark plaid suit and tie poses confidently against a plain white background in a professional studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, light, monotone, two tone, analogous colors, portrait, fashion, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://middlecap.com/wp-content/uploads/2021/02/240_Rushworth_Street_View_03_Exterior_Night-1-283x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern brick building at dusk with illuminated windows, a glass entrance, and a person walking by on the street.
+- Keywords: moderate, natural, light on subject, centered composition, low angle photo, vertical composition, gradient, textured, dark, analogous colors, monotone, two tone, architectural, interior, still-life, photorealism, illustration, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 5
+
+<img src="https://middlecap.com/wp-content/uploads/2022/03/Southworks-39-200x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a modern brick building with black railings, overlooking a cityscape with residential and commercial structures under an overcast sky.
+- Keywords: natural, soft, moderate, high angle photo, bird eye view, vertical composition, textured, blurred, gradient, analogous colors, two tone, monotone, architectural, landscape, interior, photorealism, graphic design, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space
+
+#### Image 6
+
+<img src="https://middlecap.com/wp-content/uploads/2021/04/AdobeStock_203669387-768x420.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, purple-toned digital display showing financial charts, graphs, and data with overlaid text and a 50% indicator.
+- Keywords: dark, colored, vignette, centered composition, altered perspective, point of view shot, gradient, transparent, monotone, analogous colors, abstract, still-life, graphic design, text heavy, typography, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://middlecap.com/wp-content/uploads/2022/05/mipim-2022-0954-800px-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks on stage at the MIPIM Awards, with trophies and a branded podium under colorful stage lighting.
+- Keywords: light on subject, colored, bright, centered composition, audience perspective, vertical composition, gradient, blurred, dark, complementary colors, bright colors, two tone, live stage, staged, portrait, typography, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://middlecap.com/wp-content/uploads/2022/05/047_Spilka-Stein_by_StefanCipar-MartinMatula__94I2194-E_hires-300x212.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red tram blurs past modern and classic buildings on a city street under soft, overcast lighting.
+- Keywords: natural, soft, moderate, rule of third, framed image, audience perspective, blurred, textured, solid, two tone, complementary colors, monotone, architectural, street, action, photorealism, motion capture, incomplete art, motion blur, multiple focal points, partly focused subject, long exposure, asymmetry
+
+#### Image 9
+
+<img src="https://middlecap.com/wp-content/uploads/2025/05/Virtuplex-Expo.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic indoor space with a large white sculptural installation, palm trees, and a checkered floor, blending nature and architecture.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, rule of third, pattern, textured, solid, grayscale, monotone, two tone, architectural, interior, abstract, illustration, graphic design, wave pattern, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://middlecap.com/wp-content/uploads/2021/04/MDC-Home-Slider-2000x840-Master-2-300x126.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of hands restoring a textured painting under focused light, with a digital device nearby.
+- Keywords: hard, light on subject, dark, high angle photo, centered composition, point of view shot, textured, solid, sunset colors, analogous colors, autumnal colors, still-life, historical, staged, incomplete art, photorealism, vintage, close up shot, fully focused subject, isolated focal point, high contrast, artificial shadow, negative space
+

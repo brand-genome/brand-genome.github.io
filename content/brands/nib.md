@@ -213,6 +213,91 @@ visual_term_image_urls: {}
 - – A) su sfondo colorato: 80% colore principale
 - – B) su sfondo bianco: max. 10% blu
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nib.int/files/de8a5000f41057c21d933eba67d824b58803a51e/img-1734-1024x576.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and white industrial machine labeled 'ascott' and 'CC ip 1000' in a clean indoor setting with a white bucket nearby.
+- Keywords: bright, light on subject, soft, corner shot, centered composition, high angle photo, solid, light, textured, two tone, bright colors, complementary colors, product, still-life, interior, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.nib.int/files/994125f7abdde457cb1741b2b75d9e5b170191b4/7530-green-bond-image-167-695x475.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of tall green grass against a bright blue sky with scattered white clouds.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, vertical composition, gradient, textured, bright colors, complementary colors, analogous colors, landscape, botanical, sky, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.nib.int/files/68b7d6240a7d18cbab7d2a4a9614cb777fd97b00/financing-2560-960-1920x800.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wind turbine under construction with a crane lifting components against a clear blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, pastel colors, analogous colors, two tone, architectural, landscape, sky, photorealism, incomplete art, asymmetry, fully focused subject, isolated focal point, wide angle shot, high saturation, negative space
+
+#### Image 4
+
+<img src="https://www.nib.int/files/9ec5ee7a84285ad4e976e51f771667c7bae94d71/minna-kroger-web2-2-500x500.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed woman sits on a gray sofa in a bright, modern office with green plants in the background.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, pastel colors, monotone, two tone, portrait, staged, interior, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.nib.int/files/a090e754567aa30833b7045fdd5fb1a0ed4bba3e/7473-green-bond-lithuania-167-695x475.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall white wind turbine against a bright blue sky with scattered white clouds, viewed from a low angle.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, solid, textured, bright colors, complementary colors, two tone, landscape, sky, architectural, photorealism, incomplete art, symmetric, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, vanishing point
+
+#### Image 6
+
+<img src="https://www.nib.int/files/6f4627255f49d5efc89a308e4fb9c9ad280e4035/webimage-a2703829-0bb0-481a-bc6a534addc37f05-1-1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man with glasses and a beard stands in a modern office setting, looking directly at the camera.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, rule of third, blurred, transparent, pattern, monotone, analogous colors, two tone, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.nib.int/files/e80627d42fc249da0deed73f05a0b6c98930633e/funding-stocks-shutterstock-788390137-695x475.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green-toned abstract image of financial data, coin stacks, and stock charts with overlaid numbers and candlestick graphs.
+- Keywords: colored, moderate, light on subject, low angle photo, centered composition, altered perspective, blurred, gradient, textured, monotone, analogous colors, abstract, still-life, staged, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, high saturation
+
+#### Image 8
+
+<img src="https://www.nib.int/files/4d0abfab8aad202f40a3e96945ec81f929c5726b/parnu-sild-500x500.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern arched bridge over a river, connecting urban areas with green spaces and roundabouts under bright daylight.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, bright colors, aquatic colors, analogous colors, landscape, architectural, street, photorealism, incomplete art, wave pattern, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 9
+
+<img src="https://www.nib.int/files/d3b766a2970df50ca31205e8edff0b0b4db4c6e5/funding-stocks-2020-695x475.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital financial chart with overlaid data, graphs, and numbers in blue and orange tones, depicting market trends and analytics.
+- Keywords: colored, bright, light on subject, centered composition, vertical composition, altered perspective, blurred, gradient, textured, aquatic colors, two tone, analogous colors, abstract, still-life, graphic design, text heavy, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.nib.int/files/1f040436528c92a6af6da4fa375ccc133a153250/faerch-loop-071-crop-500x500.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of teal granular substance in a metallic tray, with textured surface and soft natural lighting.
+- Keywords: soft, natural, light on subject, corner shot, high angle photo, centered composition, textured, solid, dark, monotone, aquatic colors, two tone, still-life, product, abstract, photorealism, wave pattern, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -219,3 +219,88 @@ visual_term_image_urls: {}
 - Carta Fedrigoni Splndorgel EW da 300 gr/mq
 - Formato 210x297mm.
 - Stampa 1 colore Pantane 300 U
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://usecases.vfirst.com/assets/images/send-rem-edu-voice-2.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen shows an incoming call from VF Edu with a reminder message about an assignment due on May 5th.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, pastel colors, monotone, two tone, product, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://usecases.vfirst.com/assets/images/new-mod-lnch1.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a light blue shirt holds a red toy car toward the camera with a surprised expression, against a blurred outdoor background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, framed image, blurred, transparent, light, bright colors, pastel colors, complementary colors, portrait, staged, product, photorealism, graphic design, cut-out, shallow depth of field, isolated focal point, bokeh effect, negative space, high saturation
+
+#### Image 3
+
+<img src="https://usecases.vfirst.com/assets/images/avail-voice-board-ann2.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displays an incoming call from VF Fly with a boarding notification message for flight VF 123.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, gradient, light, pastel colors, monotone, two tone, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://usecases.vfirst.com/assets/images/dead-rem-edu-sms-1.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a calendar with 'Deadline!' written on it, pinned with colorful thumbtacks, emphasizing urgency.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, corner shot, solid, wood, light, bright colors, two tone, complementary colors, still-life, product, staged, typography, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://usecases.vfirst.com/assets/images/trade-offers2.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital mockup of a text message from VF Motors promoting a car trade-in offer with a clean, minimalist design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, monotone, pastel colors, two tone, product, graphic design, still-life, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://usecases.vfirst.com/assets/images/provide-avi-whatsapp-1.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in business attire wearing a headset, framed in a circular cut-out with a blurred office background and decorative orange dots.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, blurred, transparent, light, two tone, bright colors, analogous colors, portrait, staged, professional, photorealism, graphic design, cut-out, shallow depth of field, fully focused subject, isolated focal point, negative space, high contrast
+
+#### Image 7
+
+<img src="https://usecases.vfirst.com/assets/images/dead-rem-edu-sms-cover.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pink alarm clock, calendar, and pen on wood surface with 'deadline!' written, symbolizing time pressure and urgency.
+- Keywords: bright, natural, light on subject, high angle photo, corner shot, centered composition, textured, wood, pattern, pastel colors, two tone, bright colors, still-life, product, staged, typography, text heavy, graphic design, close up shot, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://usecases.vfirst.com/assets/images/last-min-avi-sms2.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone mockup displaying a promotional text message from VF Motors with a clean, minimalist background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, monotone, pastel colors, two tone, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://usecases.vfirst.com/assets/images/vehicle-del2.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displays a text message from VF Motors about a vehicle delivery, set against a soft pastel background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, pastel colors, monotone, two tone, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://usecases.vfirst.com/assets/images/ref-prog-edu-sms-2.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone mockup displaying a referral message from VF Edu with a clean, pastel background and centered text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, pastel colors, monotone, two tone, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+

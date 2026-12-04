@@ -135,3 +135,88 @@ visual_term_image_urls: {}
 - Space between vertical black line and COVID-19 Response logo 1 pt. 100% Black line betwenn the UN emblem and COVID-19 logo
 - ENTITY LOGO maximum height of entity logo
 - [NAME OF ENTITY] SUPPORTS THE COVID-19 RESPONSE
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.who.int/images/default-source/default-album/who-018649.jpg?sfvrsn=6d096f85_14" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional cameras capture a press conference, with live feeds on monitors and a blurred background, emphasizing media coverage.
+- Keywords: dark, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, monotone, grayscale, live stage, candid, action, photorealism, silhouette, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.who.int/images/default-source/health-topics/health-financing/afro-man-smile.tmb-479v.png?Culture=en&amp;sfvrsn=d8e3bf21_6" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in light blue scrubs stands in front of a blue building with wooden crates and people in the background.
+- Keywords: natural, light on subject, bright, centered composition, audience perspective, vertical composition, textured, blurred, pattern, pastel colors, two tone, bright colors, portrait, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://cdn.who.int/media/images/default-source/hero-images/women-phc-india.tmb-768v.jpg?sfvrsn=5802c91d_12" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a colorful sari writes in a notebook while others observe, in a modest indoor setting with posters on the wall.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, solid, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://cdn.who.int/media/images/default-source/default-album/gettyimages-1182783619.tmb-768v.jpg?sfvrsn=4d86ae4_1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a white shirt uses a calculator and pen at a desk with financial charts and a laptop nearby.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, light, bright colors, analogous colors, monotone, still-life, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://cdn.who.int/media/images/default-source/emergencies/miaron_0012.tmb-1366v.jpg?sfvrsn=f2b8e6b4_2" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A WHO health worker administers medicine to a child in green attire, with others observing in a bright, indoor setting.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, textured, wood, solid, bright colors, complementary colors, analogous colors, candid, group, action, photorealism, text heavy, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://cdn.who.int/media/images/default-source/world-health-assembly/wha76/wha76-dg-opening.tmb-768v.jpg?sfvrsn=360d8992_6" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a large conference hall with a speaker at a podium, audience seated in curved rows, and a wooden geometric ceiling.
+- Keywords: bright, light on subject, soft, high angle photo, audience perspective, altered perspective, wood, textured, pattern, monotone, analogous colors, bright colors, architectural, candid, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 7
+
+<img src="https://cdn.who.int/media/images/default-source/world-health-assembly/wha71/day-3/2018-05-23-wha-day-4-tardy-78_18ac0002-a54c-4c3a-94fe-2190f80387f6.jpg?sfvrsn=6c822144_3&amp;Status=Master" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals, including a woman in a wheelchair, participate in a panel discussion at a World Health Organization event.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, solid, pattern, bright colors, complementary colors, analogous colors, staged, group, live stage, text heavy, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.who.int/images/default-source/campaigns/together-at-home/gettyimages-1153816803-170667a.tmb-479v.jpg?Culture=en&amp;sfvrsn=a71dafa8_1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman works on a laptop at a wooden table in a bright, modern home setting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, bright, textured, monotone, two tone, analogous colors, portrait, candid, interior, photorealism, incomplete art, wave pattern, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://cdn.who.int/media/images/default-source/funding/colombia_ops-karen-gonzalez-abril.tmb-768v.jpg?sfvrsn=2964795c_3" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling child sits in a wooden boat by a riverbank, with a blurred natural background and soft natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, aquatic colors, analogous colors, portrait, candid, amateur, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.who.int/images/default-source/default-album/who-covid19-response-keyachievements.tmb-479v.png?Culture=en&amp;sfvrsn=eb60daaa_2" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic showcasing WHO's key achievements in COVID-19 response with statistics and illustrations.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, pastel colors, bright colors, two tone, graphic design, illustration, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high contrast
+

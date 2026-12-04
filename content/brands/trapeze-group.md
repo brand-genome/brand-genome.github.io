@@ -313,3 +313,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/PRO_6019_2_730_487_-_28de80_-_a1b1c5d0c5055b2a89a5691a52f912fbc333ede4.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional group handshake outside a building, with individuals in formal attire and a red handbag as a focal point.
+- Keywords: natural, light on subject, moderate, rule of third, centered composition, audience perspective, textured, solid, blurred, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, staged, typography, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/07_OMS_-_28de80_-_a31fe89700100f5a028356b6267733a90aee97ec.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses sits at a desk, viewing multiple computer monitors displaying data and maps, in a professional office setting.
+- Keywords: moderate, natural, light on subject, point of view shot, audience perspective, rule of third, blurred, dark, solid, bright colors, analogous colors, complementary colors, candid, interior, portrait, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/it-trans-opnv-bilder-03_-_28de80_-_a1b1c5d0c5055b2a89a5691a52f912fbc333ede4.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a white cap and sunglasses holds a phone and earbuds outdoors, with a blurred natural background.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, bright colors, analogous colors, sunset colors, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/Bern-17-kl_660_468_90_-_28de80_-_1c6f6d0e52e8e92e72e78f5c71c4b81011e4a592.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red tram in motion with blurred pedestrians and background, captured with long exposure in an urban setting.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, altered perspective, blurred, textured, gradient, bright colors, two tone, complementary colors, street, action, candid, photorealism, text heavy, incomplete art, motion blur, partly focused subject, multiple focal points, long exposure, motion capture, asymmetry
+
+#### Image 5
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/Optimierung_QAMPO_-_28de80_-_ad928c43542dddb9af71bca6971ad3fb2587009a.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white frosted cake decorated with fresh berries and a chocolate-inscribed 'Happy Optimisation' plaque.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, solid, textured, light, bright colors, analogous colors, two tone, still-life, product, amateur, typography, text heavy, photorealism, fully focused subject, close up shot, multiple focal points, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/Postauto-Bus-News_-_28de80_-_58be58e5a2ae0eb30ec5a7d229d4d23703e96b97.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow bus travels along a rural road surrounded by green fields, trees, and hills under a bright blue sky.
+- Keywords: bright, natural, light on subject, rule of third, low angle photo, centered composition, textured, blurred, bright colors, analogous colors, complementary colors, landscape, street, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/News_Maik_Fletcher_-_28de80_-_03c892378e155402b6f171342617b5ef25f8b916.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a suit stands in a modern office hallway with blurred background and natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, light, monotone, analogous colors, bright colors, portrait, candid, interior, photorealism, staged, incomplete art, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/news_crewmanager_092025_-_28de80_-_ad928c43542dddb9af71bca6971ad3fb2587009a.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a smartphone displaying the Trapeze app with a checkmark, at a modern train station with blurred background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, two tone, complementary colors, staged, product, architectural, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, vanishing point, high contrast
+
+#### Image 9
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/SmartVLU-thumbn_-_28de80_-_1523056284490984232181961d6e7ddb0eb7a176.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a car dashboard with GPS device, radio, and keys, taken from driver's perspective on a sunny day.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, monotone, two tone, dark, interior, candid, amateur, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.trapezegroup.de/images/jcogs_img/cache/Lux_Tram_810px_-_28de80_-_ad928c43542dddb9af71bca6971ad3fb2587009a.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern tram travels along a green, tree-lined urban street with pedestrians and vehicles under a bright sky.
+- Keywords: natural, bright, soft, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, architectural, staged, landscape, illustration, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high saturation, asymmetry
+

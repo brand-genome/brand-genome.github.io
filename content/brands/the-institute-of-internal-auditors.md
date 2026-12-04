@@ -376,6 +376,91 @@ visual_term_image_urls: {}
 - Web site
 - webmaster
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.theiia.org/globalassets/site/learning/episerver_grouplearning_1440-949.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional meeting with four individuals engaged in discussion around a wooden table in a modern office setting.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, wood, analogous colors, pastel colors, bright colors, candid, group, interior, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.theiia.org/globalassets/site/content/guidance/recommended/supplemental/practice-guides/gtag-continuous-auditing-and-monitoring/cover-650x900.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned cover of a professional guide on continuous auditing with text and abstract design elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, dark, gradient, monotone, analogous colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.theiia.org/globalassets/site/products/2024redbookcover.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cover of the 2024 Global Internal Audit Standards by The Institute of Internal Auditors, featuring a colorful modern building against a red background.
+- Keywords: bright, light on subject, colored, low angle photo, corner shot, altered perspective, solid, gradient, bright colors, complementary colors, sunset colors, architectural, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.theiia.org/globalassets/site/certifications/certifications/certs-change-1200x600.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person writing in a notebook with a green pen, wearing a white sweater, in a softly lit, blurred background setting.
+- Keywords: natural, soft, light on subject, point of view shot, close up shot, rule of third, blurred, textured, dark, analogous colors, pastel colors, two tone, candid, still-life, amateur, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.theiia.org/globalassets/site/content/guidance/recommended/supplemental/practice-guides/global-practice-guide-assessing-the-risk-management-process/assessing-the-risk-mgmt-process-2nd-edition-cover.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned cover of a professional guide with text and abstract shapes, aligned with global internal audit standards.
+- Keywords: moderate, soft, colored, centered composition, vertical composition, altered perspective, solid, gradient, dark, monotone, analogous colors, aquatic colors, graphic design, abstract, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.theiia.org/contentassets/89aba819a66941a888cdcff36f3a618d/ethics-290x360.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A directional signpost with arrows pointing in multiple directions against a bright blue sky with scattered clouds.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, textured, blurred, bright colors, complementary colors, aquatic colors, landscape, sky, still-life, photorealism, vintage, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.theiia.org/globalassets/site/events/conferences/hybrid/gam/2026/fountainebleau-600x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic cityscape of Las Vegas featuring modern skyscrapers, the Stratosphere Tower, and clear blue skies.
+- Keywords: bright, natural, light on subject, panorama view, high angle photo, centered composition, solid, transparent, bright colors, aquatic colors, complementary colors, architectural, landscape, cityscape, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 8
+
+<img src="https://www.theiia.org/globalassets/site/content/guidance/recommended/supplemental/practice-guides/global-practice-guide-internal-auditing-competency-framework/iacf-workbook-cover.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document page from the Institute of Internal Auditors showing a competency framework table with titles, descriptions, and structured content.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, textured, two tone, complementary colors, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.theiia.org/globalassets/site/learning/cpe-opportunities/cpe-hero-1200x600.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of a laptop, coffee cup, and sticky note on a blue background with text promoting CPEs and certification from IIA.
+- Keywords: bright, soft, light on subject, bird eye view, corner shot, high angle photo, solid, light, bright colors, complementary colors, two tone, still-life, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.theiia.org/globalassets/site/content/guidance/recommended/supplemental/practice-guides/auditing-insider-threat-programs/gpg-ai-threat-programs-cover.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned cover of a global practice guide on auditing insider threat programs, featuring text and abstract shapes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, gradient, dark, monotone, analogous colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

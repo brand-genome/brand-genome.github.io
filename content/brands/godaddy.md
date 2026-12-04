@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s23.q4cdn.com/406380394/files/images/2026/04/2-2023_EmployerBrand_0923.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals collaborate at a laptop in a bright, nature-filled office space, engaging in a focused discussion.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, textured, bright colors, analogous colors, complementary colors, candid, portrait, interior, photorealism, staged, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://s23.q4cdn.com/406380394/files/images/awards/2026/hiringPerformance_2026.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: GoDaddy ranked Top 10 for best hiring performance in 1000+ FTEs category per Starred 2026 Hiring Benchmarks Report.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, pattern, solid, pastel colors, two tone, analogous colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://s23.q4cdn.com/406380394/files/images/2026/04/walking-through-door.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a person in motion, surrounded by geometric shapes, stars, and hearts, conveying energy and emotion.
+- Keywords: bright, light on subject, colored, centered composition, altered perspective, vertical composition, solid, transparent, bright colors, two tone, complementary colors, abstract, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 4
+
+<img src="https://s23.q4cdn.com/406380394/files/images/about_team/Aman-Bhutani-Hero.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man wearing a white turban and dark suit, smiling against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, two tone, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.linuxfoundation.org/hs-fs/hubfs/Post%20on%20Gradient%20w%20Image%20Round%20(2).png?width=775&amp;height=405&amp;name=Post%20on%20Gradient%20w%20Image%20Round%20(2).png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gradient background with bold text announcing 43 new members to the Agentic AI Foundation, emphasizing enterprise and government adoption.
+- Keywords: bright, soft, colored, centered composition, vertical composition, point of view shot, gradient, solid, light, pastel colors, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://s23.q4cdn.com/406380394/files/doc_downloads/2024_09_12_Thea_Monyee_FRE_TN_1774.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with dreadlocks wearing headphones works at a desk with a laptop, microphone, and notebook, surrounded by plants and natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright, bright colors, autumnal colors, analogous colors, portrait, candid, interior, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://s23.q4cdn.com/406380394/files/doc_financials/2024/ar/2024-Annual-Report_BLUE.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue background with a teal patterned wave design at the bottom corner, creating an abstract graphic illustration.
+- Keywords: dark, moderate, colored, corner shot, vertical composition, centered composition, solid, pattern, textured, monotone, two tone, aquatic colors, abstract, graphic design, illustration, wave pattern, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://s23.q4cdn.com/406380394/files/images/2025/07/14/GoDaddy_Guides_RGB_White.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://s23.q4cdn.com/406380394/files/images/2024/june/High-five_L.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hands in a high-five gesture, one outlined in black, the other filled with teal, against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, bright colors, aquatic colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://s23.q4cdn.com/406380394/files/images/2026/04/3-2025_GD_Tempe_EmployerBrand_0688.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people in a modern lounge with large windows, engaged in conversation around a white table, with greenery visible outside.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, point of view shot, transparent, textured, bright colors, analogous colors, aquatic colors, candid, group, interior, photorealism, staged, illustration, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

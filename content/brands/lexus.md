@@ -506,6 +506,91 @@ visual_term_image_urls: {}
 - When referring to Lexus editions, (e.g., SportCross) leave a half-space and add the edition name in Nobel as shown above.
 - In single-color applications, 70% black may be substituted for a spot color.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.lexus.re/wp-content/uploads/2023/08/2023rz450eaethermonotonedynamic-001-1280x853.jpg.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver Lexus SUV in motion on a scenic road, captured with dynamic blur and natural lighting.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, blurred, textured, gradient, monotone, analogous colors, bright colors, product, action, staged, photorealism, illustration, graphic design, motion blur, fully focused subject, shallow depth of field, motion capture, high contrast, negative space
+
+#### Image 2
+
+<img src="https://images.lexus-europe.com/cy/product-token/53daa43b-be6e-4aac-b840-09de006ee526/vehicle/9ef48a99-e89c-4fa7-8d70-5f0133e4ff95/width/1920/height/850/scale-mode/1/padding/0/background-colour/FFFFFF/image-quality/80/interior-2_8X1_LB48.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a car's rear seats, showcasing dark brown upholstery and modern design in a dimly lit, staged environment.
+- Keywords: dark, soft, light on subject, point of view shot, high angle photo, centered composition, solid, blurred, monotone, two tone, interior, product, staged, photorealism, illustration, fully focused subject, mid shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://images.lexus-europe.com/dk/product-token/18fc92fc-b724-42fc-8f89-4ac8901672e4/vehicle/e19bb1ba-4a16-4e6c-883b-73bfbef6ca95/width/1000/height/533/scale-mode/1/padding/0/image-quality/75/day-exterior-3_1L2_EA10.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver Lexus RZ electric SUV showcased in a studio setting with a clean white background and sharp focus.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, corner shot, solid, transparent, monotone, two tone, grayscale, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, cut-out, artificial shadow, negative space
+
+#### Image 4
+
+<img src="https://www.lexus.com.jo/sites/default/files/styles/scale_and_crop_970_x_520/public/2024-07/Gallery%204.jpg.webp?itok=SrguP4Wu" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a car's gear shift lever with illuminated buttons, set against a dark, blurred interior background.
+- Keywords: dark, soft, light on subject, close up shot, centered composition, point of view shot, blurred, textured, monotone, two tone, product, interior, still-life, photorealism, staged, text heavy, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://images.lexus-europe.com/hu/product-token/c830f8c1-e745-4690-ad18-a12b45a1fe55/submodel/2edc31fd-550a-4c45-b473-2931dc05240b/width/1140/height/426/background-colour/00FFFFFF/image-quality/75/day-exterior-4.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Lexus RX SUV with black wheels and trim, shown in a studio setting with a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, corner shot, rule of third, solid, transparent, monotone, two tone, bright colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, negative space
+
+#### Image 6
+
+<img src="https://delivery.lcom.assetscs.lexus.com/adobe/assets/urn:aaid:aem:7bb8c11c-80ed-424b-9c94-f33308f0e336/as/lexus-nxh-plugged-desktop-960x411-LEX-NXH-MY26-0002-01.jpg?width=960&amp;length=411" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue Lexus SUV is parked on a concrete ramp with orange railings, showcasing its rear and side profile in bright daylight.
+- Keywords: natural, bright, light on subject, corner shot, rule of third, centered composition, textured, solid, bright colors, complementary colors, two tone, product, staged, automotive, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://vehicle.imgix.net/4343966/544c676d-1010-4059-8cc3-e2c996d7f550.jpg?auto=format&amp;w=360&amp;h=240&amp;fit=crop" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white SUV is shown in profile against a plain light background in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, rule of third, solid, light, monotone, bright colors, two tone, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://global.toyota/pages/models/images/hilux/hilux_kv_w1920_02.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Toyota Hilux pickup trucks, one yellow and one gray, parked side by side by the seaside at sunset.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, gradient, blurred, textured, bright colors, sunset colors, two tone, product, staged, landscape, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast
+
+#### Image 9
+
+<img src="https://images.lexus-europe.com/am/product-token/b33b102b-173d-408f-954f-76cc7f091f0c/submodel/d874c9cc-be45-4064-8c19-af57c6582e28/width/1140/height/426/background-colour/00FFFFFF/image-quality/75/day-exterior-4.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a gray Lexus RX SUV from a front three-quarter angle on a white background.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, rule of third, solid, transparent, monotone, grayscale, two tone, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, cut-out, artificial shadow, negative space
+
+#### Image 10
+
+<img src="https://images.lexus-europe.com/ro/product-token/b3d6817a-cd7a-4f48-a8e6-ee37eabca1b6/vehicle/e514eb2e-fd4a-4e70-8eb5-ea785a340366/width/1920/height/850/scale-mode/1/padding/0/background-colour/FFFFFF/image-quality/80/interior-2_M48_FD21.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a car's rear seats with black upholstery and blue stitching, showcasing a modern and sleek design.
+- Keywords: studio, soft, light on subject, high angle photo, corner shot, audience perspective, dark, solid, blurred, monotone, two tone, grayscale, product, interior, staged, photorealism, graphic design, illustration, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

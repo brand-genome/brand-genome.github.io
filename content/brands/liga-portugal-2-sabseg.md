@@ -312,6 +312,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ligaportugal.pt/media/highlight/bg_cms.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist abstract image with a light pastel background and a curved corner cutout, creating negative space and asymmetry.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, light, transparent, monotone, pastel colors, two tone, abstract, still-life, product, graphic design, typography, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, asymmetry, low contrast
+
+#### Image 2
+
+<img src="https://1419080370.rsc.cdn77.org/temp/1755913522_3977e0ef2c159331d4be6496801a5a74.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow shirt with logos and text poses confidently with hands in pockets against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, analogous colors, portrait, fashion, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, cut-out, negative space
+
+#### Image 3
+
+<img src="https://www.ligaportugal.pt/media/highlight/player_stat_bg.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract minimalist design with soft pastel curves and negative space, creating a clean, modern visual composition.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, vertical composition, solid, light, transparent, monotone, pastel colors, two tone, abstract, graphic design, still-life, incomplete art, wave pattern, fully focused subject, wide angle shot, isolated focal point, negative space, asymmetry, low contrast
+
+#### Image 4
+
+<img src="https://1419080370.rsc.cdn77.org/temp/1755913754_ab14d7ffae635625cb58f9603592d5b4.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red and white Santa Clara sports scarf with team crest, displayed diagonally against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, two tone, bright colors, analogous colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://esports.ligaportugal.pt/images/newsletter/Site_Eliga_BannerNewsletter_883x334_AF.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic metallic object against a starry gradient background with bold text 'FORGING STARS DEFYING LIMITS' in a dynamic, abstract composition.
+- Keywords: hard, light on subject, colored, low angle photo, centered composition, altered perspective, gradient, dark, textured, complementary colors, two tone, galaxy colors, abstract, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://lpbs.ligaportugal.pt/images/noticias/listagem/mhjovm3m65w80sc040.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together indoors, holding certificates, under blue-toned lighting with a screen in the background.
+- Keywords: colored, light on subject, moderate, centered composition, audience perspective, vertical composition, solid, dark, blurred, galaxy colors, complementary colors, bright colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, asymmetry
+
+#### Image 7
+
+<img src="https://www.ligaportugal.pt/media/channels/canal11.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two symmetrical black and green geometric shapes resembling stylized letter 'L' or hooks on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, two tone, bright colors, complementary colors, abstract, graphic design, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 8
+
+<img src="https://video-oir.skoiy.com/snvay33mlujyt573/4zrbxesnnix4-128.jpg?q=90&amp;h=250" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people posing on a soccer field, holding a trophy, with a blurred background and overlaid graphics.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, complementary colors, group, portrait, candid, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 9
+
+<img src="https://www.ligaportugal.pt/media/highlight/bg_cms_title.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue abstract image with white curved shapes on the left, resembling a corner cut-out or partial frame.
+- Keywords: dark, moderate, light on subject, corner shot, vertical composition, centered composition, solid, transparent, monotone, two tone, abstract, graphic design, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, cut-out
+
+#### Image 10
+
+<img src="https://www.ligaportugal.pt/media/highlight/profile_bg.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue abstract geometric composition with sharp edges and negative space, resembling a cut-out design.
+- Keywords: dark, moderate, light on subject, corner shot, vertical composition, centered composition, solid, transparent, monotone, two tone, abstract, graphic design, still-life, incomplete art, typography, fully focused subject, isolated focal point, shallow depth of field, asymmetry, negative space, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

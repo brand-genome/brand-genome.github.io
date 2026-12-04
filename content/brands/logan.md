@@ -263,3 +263,88 @@ visual_term_image_urls: {}
 - Word mark on color screen
 - Word mark on photography
 - Email embeded image The same guidelines must be followed when creating email headers or email images.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://d35xwg5b6z69e9.cloudfront.net/store/a543fe9ea67e9866eaeeabc9c0a6349a.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five medical professionals in white coats stand in front of a blue mobile health unit bus on a city sidewalk.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, solid, bright colors, analogous colors, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.uchicago.edu/-/jssmedia/project/uchicago-tenant/www/edu-demo-content/who-we-are/img-wwa-values-3_2x.jpg?w=280&amp;h=280&amp;iar=0" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in conversation on a city street, with buildings in the background, wearing event lanyards and holding clipboards.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, framed image, blurred, textured, background as frame, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://president.uchicago.edu/-/media/project/uchicago-tenant/president/anderson-full-size.png?h=382&amp;w=300&amp;hash=8036928258DB70EADE4106D4011515AC" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a man in a suit and tie against a dark background, with soft lighting and centered composition.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, high contrast, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric
+
+#### Image 4
+
+<img src="http://humdev.uchicago.edu/sites/default/files/styles/desktop_hero/public/2024-02/buddhist_monks_chiang_mai.jpg?itok=8_PXxsoO" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young Buddhist monks in orange robes walking outdoors, some drinking from bottles, near a white wall and fence.
+- Keywords: natural, bright, light on subject, panorama view, audience perspective, rule of third, textured, solid, bright colors, analogous colors, monotone, candid, group, street, photorealism, incomplete art, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.uchicago.edu/-/media/ai-art-cloaking-demonstration-courtesy-ben-zhao.jpg?h=1000&amp;iar=0&amp;w=1600&amp;hash=E6D62D1E7399BBA78380C6996EF5DC9F" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale illustration of a robed figure holding a cloth over their head, set against a dark, textured background with vertical framing.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, framed image, textured, blurred, grayscale, monotone, two tone, portrait, historical, illustration, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://exqcbqgksyx.exactdn.com/wp-content/uploads/2018/01/home-banner-gargoyle.png?strip=all&amp;lossy=1&amp;ssl=1&amp;fit=1210,797" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized abstract flame design in deep red tones with white highlights, set against a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, transparent, solid, light, monotone, analogous colors, dark, abstract, graphic design, still-life, illustration, wave pattern, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, cut-out
+
+#### Image 7
+
+<img src="http://anthropology.uchicago.edu/sites/default/files/styles/tablet_hero/public/2023-10/haskellhall-byjasonsmith-feature.jpg?itok=ykcjsEQU" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunlit historic building with ivy-covered walls and trees in the foreground, showcasing architectural and botanical details.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, horizontal composition, textured, pattern, solid, analogous colors, bright colors, autumnal colors, architectural, botanical, landscape, photorealism, vintage, historical, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, natural lighting
+
+#### Image 8
+
+<img src="https://president.uchicago.edu/-/media/lori-berko-headshot.png?h=400&amp;w=300&amp;hash=456CFF8B22D2D7F38A20EEC582105C30" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a purple plaid jacket with a blurred natural background, captured in soft natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, wood, bright colors, analogous colors, two tone, portrait, staged, fashion, photorealism, graphic design, vintage, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.uchicago.edu/-/media/project/uchicago-tenant/www/images/education-and-research/centers/epic_greenstone.jpg?h=295&amp;iar=0&amp;w=464&amp;hash=76FB69F0F099AD34FF4FEE75ADD8D0A6" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits seated in front of a branded backdrop, engaged in a discussion or panel event.
+- Keywords: soft, light on subject, moderate, centered composition, audience perspective, rule of third, solid, textured, pattern, monotone, two tone, grayscale, portrait, staged, group, text heavy, photorealism, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://d35xwg5b6z69e9.cloudfront.net/store/39242ee47239c5a839baa6b910d26b4a.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a Chicago jersey high-fives children in a gymnasium with other players and spectators in the background.
+- Keywords: bright, light on subject, soft, point of view shot, centered composition, audience perspective, textured, blurred, wood, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+

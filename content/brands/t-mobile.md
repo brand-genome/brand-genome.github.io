@@ -254,6 +254,91 @@ visual_term_image_urls: {}
 - In Adobe Illustrator, use the direct selection tool to select the two points you wish to reduce/extend.
 - :y reducing/extending horizontally and vertically, the correct shape can be found to frame the text.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.telekom.de/resources/images/1011524/shop-kundenberatung.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A customer interacts with a service station employee in a brightly lit retail environment with pink and blue accents.
+- Keywords: bright, light on subject, soft, rule of third, centered composition, audience perspective, solid, gradient, bright colors, two tone, complementary colors, candid, staged, interior, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://geschaeftskunden.telekom.de/tgkp-resource/image/50954/landscape_ratio4x3/643/482/9a1ba14663f1a273667f883a996368b0/68D31E6BACD8622D4366959A10570C41/vorregistrierung-istock-1040485218.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals working at laptops in a bright, modern office with natural light and blurred background elements.
+- Keywords: bright, natural, soft, framed image, rule of third, audience perspective, blurred, transparent, monotone, bright colors, analogous colors, candid, interior, group, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.telekom.de/resources/resp-images/1207138/ratio5x1/1680/336/633b4aca62467ecc5f9d2d3673d80689/3caa/meinmagenta-app--20-.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated scene of two people walking in a park with dogs, holding phones, viewed from different angles.
+- Keywords: bright, natural, soft, point of view shot, panorama view, rule of third, gradient, light, transparent, pastel colors, two tone, analogous colors, candid, landscape, street, illustration, graphic design, cartoon, wide angle shot, fully focused subject, multiple focal points, negative space, asymmetry, cut-out
+
+#### Image 4
+
+<img src="https://www.telekom.de/resources/images/858608/group-festnetz.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright pink background with white text reading 'Kündigung Festnetz-Vertrag' in a centered, minimalist design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, monotone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.telekom.de/resources/images/1272102/telekom-disney-plus-contentwall-m.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showcasing Disney+ content with a glowing blue frame and various show thumbnails in a dark, futuristic layout.
+- Keywords: dark, colored, light on subject, centered composition, framed image, altered perspective, blurred, gradient, aquatic colors, monotone, product, graphic design, abstract, typography, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.telekom.de/resources/images/1320170/next-magenta-tv.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of multiple devices displaying a Magenta TV interface with 'Mr. Monk's Last Case' on screen, arranged on a dark reflective surface.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, audience perspective, solid, dark, blurred, monotone, two tone, high contrast, product, staged, still-life, graphic design, text heavy, photorealism, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.telekom.de/resources/images/1229272/trassen-defender-app--4-.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated scene of construction workers, an excavator, and a child with a shovel near a house under construction.
+- Keywords: bright, soft, light on subject, panorama view, rule of third, centered composition, gradient, solid, light, bright colors, pastel colors, complementary colors, staged, group, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high saturation
+
+#### Image 8
+
+<img src="https://egs-cdn.telekom-dienste.de/_ipx/f_webp&amp;w_760/content/content-images/landingpages/smart-home-2026/stage/32d520d01b6038621441adfed34ac0f2/sp7-seitl-2.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek, dark gray router with diagonal texture and a glowing Wi-Fi indicator, photographed in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, corner shot, solid, dark, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, wave pattern, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.telekom.de/resources/images/1247876/MM-Abstand-10-px-transparent-weiss.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white image with no visible subjects, featuring a clean, blank canvas with no text or graphics.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.telekom.de/resources/images/1320948/megasport.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark background with bold pink and white text 'MEGA SPORT' and logos of WOW, DAZN, and Magenta Sport below.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, symmetric, solid, gradient, two tone, bright colors, complementary colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

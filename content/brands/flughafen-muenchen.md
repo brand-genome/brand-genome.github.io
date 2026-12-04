@@ -258,3 +258,88 @@ visual_term_image_urls: {}
 - Die Kombination des Logos „M Flughafen München" mit anderen Logos ist in Heft „Grafik Flughafen München Logo, Farbe, Schrift" und in Heft „Grafik Multifunktio­naler KonzernverbundLogos, - Farben, Schrift" geregelt.
 - Bei gemeinsamer Verwendung des Zeichens „M" und der Bildmarke „Kranich" werden diese in einem bestimmten Größenverhältnis und Abstand zueinander eingesetzt. Die dargestellten Abstände sind Mindestab­stände, die auf jedem Format eingehalten werden müssen. Die Reihenfolge der Zeichen bei horizontaler Anordnung, von links nach rechts: M, Kranich. Bei vertikaler Anordnung, von oben nach unten: M, Kranich.
 - „M Flughafen München" und „Lufthansa" gelten die Angaben auf Seite 20 bezogen auf Farben, Anordnung und Mindestabstand. Das abwei­chende Größenverhältnis der Logos zueinander ist unten dargestellt.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.munich-airport.de/_b/0000000000000006148014bb5c90a92d/terminal2-satellit.jpg?t=eyJoZWlnaHQiOjI3NCwid2lkdGgiOjQ4MCwicXVhbGl0eSI6NzV9--0a2ecca2e879676925cc7685f890c9b629ac442b" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a modern, multi-level retail store with bright lighting, organized displays, and glass railings.
+- Keywords: bright, natural, soft, bird eye view, high angle photo, centered composition, transparent, textured, monotone, bright colors, analogous colors, architectural, interior, product, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.munich-airport.com/_b/0000000000000001046752bb58822ab1/Gucci-handtasche-shopping.jpg?t=eyJoZWlnaHQiOjY4Niwid2lkdGgiOjEyMDAsInF1YWxpdHkiOjc1fQ==--395d7d1112de9505d976ac25d4ba46ada732a0bb" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant pink handbag with bamboo handles displayed in a glass case, illuminated by studio lighting.
+- Keywords: studio, light on subject, bright, centered composition, framed image, vertical composition, blurred, transparent, bright colors, monotone, two tone, product, fashion, still-life, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.munich-airport.de/_b/0000000000000001144537bb5888a92c/toilette-fuer-alle-haende-waschbecken.jpg?t=eyJoZWlnaHQiOjQ1Nywid2lkdGgiOjgwMCwicXVhbGl0eSI6NzV9--8e1738114267304cbf3c9b0e695f3619db058d76" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person washing hands under a running faucet in a public restroom with blue tiled walls and white fixtures.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, rule of third, pattern, textured, solid, two tone, analogous colors, aquatic colors, candid, interior, still-life, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.munich-airport.de/_b/0000000000000000452315bb5846ab0e/keyvisual-immobilienentwicklung-campus1.jpg?t=eyJoZWlnaHQiOjM3Niwid2lkdGgiOjE0NDAsInF1YWxpdHkiOjc1fQ==--ac49e7b36f39e78fb1eb0c6ca7c2c83044783200" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic autumnal view of an airport surrounded by colorful trees under a cloudy sky.
+- Keywords: natural, bright, soft, panorama view, bird eye view, high angle photo, textured, blurred, gradient, autumnal colors, bright colors, analogous colors, landscape, architectural, sky, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 5
+
+<img src="https://www.munich-airport.de/_b/0000000000000040368311bb69fd9f80/singapore-airlines1.jpg?t=eyJoZWlnaHQiOjI3NCwid2lkdGgiOjQ4MCwicXVhbGl0eSI6NzV9--0a2ecca2e879676925cc7685f890c9b629ac442b" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A commercial airplane takes off from an airport runway under clear blue skies with terminal and control tower in the background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, blurred, textured, bright colors, analogous colors, two tone, action, landscape, sky, photorealism, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, motion capture, negative space
+
+#### Image 6
+
+<img src="https://www.munich-airport.de/_b/0000000000000032986764bb68401ea3/frau-shopped.jpg?t=eyJoZWlnaHQiOjQ1Nywid2lkdGgiOjgwMCwicXVhbGl0eSI6NzV9--8e1738114267304cbf3c9b0e695f3619db058d76" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a dark dress stands in a brightly lit store, looking at her phone, with reflections visible on the glass.
+- Keywords: bright, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, transparent, analogous colors, bright colors, two tone, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.munich-airport.de/_b/0000000000000032000835bb680b7299/te-pv-peter-schembera-benjamin-heigl.jpg?t=eyJoZWlnaHQiOjgwMCwid2lkdGgiOjE0MDAsInF1YWxpdHkiOjc1fQ==--10cc77c47a7474cc6d92316be562f49e0d955ef7" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men stand on a rooftop with solar panels, holding a tablet, with a distant tower and overcast sky in the background.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, centered composition, blurred, textured, gradient, monotone, grayscale, two tone, portrait, group, architectural, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, negative space, low saturation, asymmetry
+
+#### Image 8
+
+<img src="https://www.munich-airport.de/_b/0000000000000033987460bb68789a31/kv-ib-24-de.jpg?t=eyJoZWlnaHQiOjUwMCwid2lkdGgiOjE0NDAsInF1YWxpdHkiOjc1fQ==--ba5c0152dd1b6195eb0fa0627609e6a83988d8c0" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two travelers with luggage walk along a glass-walled airport corridor overlooking the tarmac, with bold text overlay promoting value creation.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, framed image, transparent, background as frame, pastel colors, two tone, complementary colors, architectural, candid, interior, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.munich-airport.de/_b/0000000000000013361976bb6267cc29/compliance.jpg?t=eyJoZWlnaHQiOjI3NCwid2lkdGgiOjQ4MCwicXVhbGl0eSI6NzV9--0a2ecca2e879676925cc7685f890c9b629ac442b" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two businessmen shaking hands in a modern office with natural light and blurred background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, point of view shot, blurred, transparent, monotone, two tone, analogous colors, staged, portrait, interior, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.munich-airport.com/_b/0000000000000037552393bb6943c568/datenschutz-hinweise.jpg?t=eyJoZWlnaHQiOjgwMCwid2lkdGgiOjE0MDAsInF1YWxpdHkiOjc1fQ==--10cc77c47a7474cc6d92316be562f49e0d955ef7" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large white letter 'M' displayed on a glass facade with metal framing, under bright natural light.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, transparent, pattern, monotone, two tone, bright colors, architectural, still-life, product, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+

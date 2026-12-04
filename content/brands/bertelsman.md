@@ -223,3 +223,88 @@ visual_term_image_urls: {}
 - Working with images: Photos should be avoided. Photos can be centered or arranged in a pattern-type arrangement. Large, clipped images are also not permitted. Images of different sizes can be achieved for instance by using two themes. Visual interest and contrast can be achieved by working together in terms of their color.
 - Images on a double page should work together in terms of their color. Colored areas can be added to supplement the design. Photos on a double page should work together in terms of their color.
 - Monochrome photos in two-color printing: Only tints of the dark blue can be used to color areas, two colors are not permitted. Orange is used for area rules or text, but only Bertelsmann blue. Combinations or mixing colors of Bertelsmann AG are represented in one color. In monochrome printing, monochrome photos should be used.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bertelsmann-stiftung.de/fileadmin/files/_processed_/5/7/csm_AdobeStock_239576466_KONZERN_ST-CC_01_074306cae7.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of people crossing a zebra crossing with colorful umbrellas, creating a vibrant urban scene.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, solid, textured, dark, bright colors, complementary colors, analogous colors, street, candid, abstract, photorealism, graphic design, asymmetry, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.bertelsmann-stiftung.de/fileadmin/files/_processed_/d/6/csm_111253614AdobeStock_102861378_KONZERN_ST-CC_f896e3aeda.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A workspace with a laptop, coffee cup, newspapers, and smartphone displaying a business article, arranged on a white wooden desk.
+- Keywords: bright, natural, soft, high angle photo, corner shot, rule of third, wood, textured, solid, monotone, two tone, analogous colors, still-life, product, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://www.bertelsmann-stiftung.de/fileadmin/files/_processed_/3/4/csm_1853803415AdobeStock_367747871_KONZERN_ST_CO_bear_ba9578e263.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of six professionals collaborating around a wooden table with laptops, tablets, and documents in a modern office setting.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, wood, solid, analogous colors, bright colors, monotone, group, staged, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.bertelsmann-stiftung.de/fileadmin/files/_processed_/6/9/csm_IN_change_Magazin_2-2024_20241127_638933a5c6.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person crossing a street while looking at their phone, with bold text 'change' overlaid, in a bright urban setting.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, point of view shot, textured, blurred, bright colors, two tone, analogous colors, street, candid, amateur, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.bertelsmann-stiftung.de/fileadmin/canto/_processed_/1/a/csm_AdobeStock_519500516_KONZERN_ST-BNG_9ad0c4297e.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five children sitting on colorful mats in a classroom, reading books together in a bright, organized environment.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, textured, wood, bright colors, pastel colors, analogous colors, group, candid, interior, photorealism, staged, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.bertelsmann-stiftung.de/fileadmin/files/_processed_/c/f/csm_377_2024_BST_Studie_Missionen_mit_Wirkung_ID2187-EN_screen_06f10977b9.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of an eye with vibrant, colorful textures, overlaid with text promoting a guide on effective missions for social market economies.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, framed image, textured, blurred, gradient, galaxy colors, bright colors, complementary colors, abstract, still-life, product, graphic design, text heavy, typography, close up shot, partly focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Publikationen/imported/cover/9783689330064.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children drawing on a large white sheet from a top-down view, surrounded by text and a green border.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, solid, light, transparent, bright colors, pastel colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.bertelsmann-stiftung.de/fileadmin/files/_processed_/0/4/csm_Verlag_BSt_Header_40_Jahre_1113215aaa.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while reading a colorful brochure in a library, surrounded by bookshelves and a bright yellow chair.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, wood, textured, bright colors, complementary colors, analogous colors, staged, portrait, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.bertelsmann-stiftung.de/fileadmin/files/_processed_/e/b/csm_AdobeStock_448220820_KONZERN_ST-CC_bb51796f42.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a yellow cardigan records audio into a studio microphone while wearing headphones.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, vertical composition, blurred, solid, light, bright colors, analogous colors, autumnal colors, portrait, candid, staged, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://ar2025.bertelsmann.com/images/65e9b0605368fec6f2e6f4bc_TR_21.2.2024-4862-240307-crop-01-p-1600.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a light blue shirt stands in a bright, minimalist white interior with large windows and architectural curves.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, solid, blurred, monotone, pastel colors, two tone, portrait, staged, interior, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast
+

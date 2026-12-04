@@ -205,6 +205,91 @@ visual_term_image_urls: {}
 
 - The wordmark can be used in special circumstances where context, layout or reproduction requirements deem it beneficial. The full logo should be considered first.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/large/public/2025-04/christa%20davis%20RIA.png?itok=jV4Es3bF" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular-framed portrait of a woman with red hair and green eyes, softly lit with a blurred background.
+- Keywords: soft, light on subject, studio, centered composition, framed image, vertical composition, blurred, textured, background as frame, autumnal colors, analogous colors, bright colors, portrait, beauty, fashion, photorealism, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, high saturation, symmetric
+
+#### Image 2
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/large/public/2023-09/ED-Location.jpg?itok=Of1FDegD" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a campus area showing existing and new emergency departments with labeled streets and buildings.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, solid, dark, grayscale, monotone, two tone, architectural, landscape, historical, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/large/public/2025-08/Madi%20Lewis%20Headshot.jpg?itok=807pZ_WY" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a smiling woman with long brown hair against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, analogous colors, portrait, staged, beauty, photorealism, illustration, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/news_teaser/public/2024-07/Nora3.jpg?h=0435678f&amp;itok=YVd4d3bk" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child in a hospital bed gives a thumbs-up while being comforted by an adult, both wearing masks, with medical equipment in the background.
+- Keywords: bright, soft, light on subject, point of view shot, high angle photo, centered composition, solid, textured, light, pastel colors, bright colors, analogous colors, portrait, candid, selfie, photorealism, amateur, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/large/public/2026-03/Mahsa.jpg?itok=Qqkjm8eD" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a beige blazer with a lanyard smiles softly, standing outdoors with blurred greenery and buildings in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, green, pastel colors, analogous colors, bright colors, portrait, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/large/public/2025-03/juliana-christiani.jpg?itok=mABOoQyD" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a graduation gown holds her diploma on a sunny campus lawn, smiling at the camera.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, pastel colors, bright colors, two tone, portrait, staged, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/large/public/2025-08/Patti%20Douglas%20Headshot.jpg?itok=FgmJQb1J" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio portrait of a woman with wavy blonde hair, wearing a floral black top, against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, analogous colors, pastel colors, portrait, staged, beauty, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/large/public/2026-02/_DSC6858_1%20Preferred.jpg?itok=gtx8i30o" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling bald man in a dark suit and tie against a black background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/large/public/2025-09/Ada%20Agbili_0.jpg?itok=hhp-WdFY" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with braided hair, wearing glasses and a green blazer, against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, analogous colors, bright colors, two tone, portrait, staged, beauty, photorealism, graphic design, illustration, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://iwkhealth.ca/sites/default/files/styles/larger_600x600_/public/oembed_thumbnails/2023-06/473yLofBAQk6qYLzhPM17MF7GGTxyALNFTmNe5MkspY.jpg?itok=DjUOmrRG" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling toddler in Thomas the Tank Engine pajamas sits in a high chair with colorful toys, captured in a bright, natural light setting.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, pattern, textured, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, cartoon, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

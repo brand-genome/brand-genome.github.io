@@ -68,6 +68,91 @@ visual_term_image_urls: {}
 - [http://www.wearemansfield.com](http://www.wearemansfield.com)
 - [http://www.mansfield.gov.uk](http://www.mansfield.gov.uk)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mansfieldplumbing.com/wp-content/uploads/2024/05/Willow_Run_Wall-Mount_1917C-4_003-300x222.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white ceramic bathroom sink with three faucet holes, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, transparent, light, monotone, grayscale, bright colors, product, still-life, interior, photorealism, staged, fully focused subject, close up shot, isolated focal point, cut-out, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.mansfieldplumbing.com/wp-content/uploads/2025/01/MS_Oval_Drop-In_237-4_003_1-1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white oval bathroom sink with three faucet holes, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, grayscale, bright colors, product, still-life, interior, photorealism, staged, fully focused subject, close up shot, isolated focal point, negative space, symmetric, cut-out
+
+#### Image 3
+
+<img src="https://www.wearemansfield.com/wp-content/uploads/2025/12/20030715-OneFest23Saturday-OneFestHIGH-451.JPG.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant street parade with smiling participants in matching t-shirts, colorful costumes, and rainbow flags, celebrating inclusivity and joy.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, street, group, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, multiple focal points, high contrast, asymmetry, motion capture
+
+#### Image 4
+
+<img src="https://www.mansfield.gov.uk/images/Live_stream_Jadu_advert.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live-streamed interior shot of a wooden-furnished meeting room with a large 'LIVE' graphic overlay.
+- Keywords: bright, soft, light on subject, high angle photo, corner shot, audience perspective, wood, textured, solid, monotone, analogous colors, pastel colors, interior, architectural, live stage, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.mansfield.gov.uk/images/Garden_waste_sign_up.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant spring-themed graphic with floral border and text promoting garden waste collection service.
+- Keywords: bright, colored, light on subject, centered composition, framed image, vertical composition, solid, background as frame, textured, bright colors, complementary colors, analogous colors, botanical, graphic design, still-life, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.mansfieldplumbing.com/wp-content/uploads/2025/10/25-abril-240x300.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying a professional website for plumbers, contractors, and architects, with a clean, modern design and prominent text overlay.
+- Keywords: bright, soft, light on subject, corner shot, high angle photo, centered composition, gradient, blurred, solid, two tone, analogous colors, pastel colors, product, staged, still-life, graphic design, text heavy, typography, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.mansfield.gov.uk/images/Strategy_for_Mansfield_cover.JPG" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of Mansfield town with purple overlay and text announcing a 2030 strategy refresh by Mansfield District Council.
+- Keywords: natural, moderate, colored, bird eye view, high angle photo, centered composition, blurred, textured, dark, monotone, architectural, landscape, historical, text heavy, graphic design, typography, wide angle shot, partly focused subject, multiple focal points, high contrast, vignette, negative space
+
+#### Image 8
+
+<img src="https://www.mansfield.gov.uk/images/Mansfield_Chapel.JPG" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone church with a tall spire surrounded by trees under a partly cloudy sky, captured in natural daylight.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, textured, blurred, dark, monotone, analogous colors, architectural, historical, landscape, photorealism, vintage, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.mansfieldplumbing.com/wp-content/uploads/2020/04/Hampton_OV_Bathtub_5578_006_Web-600x600.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Top-down view of a white oval bathtub with smooth contours and built-in features, set against a plain white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, transparent, monotone, grayscale, bright colors, product, still-life, interior, photorealism, staged, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.mansfield.gov.uk/images/Boards_1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A photorealistic architectural rendering of a modern brick building complex with people in a sunny urban plaza.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, corner shot, textured, gradient, autumnal colors, analogous colors, bright colors, architectural, staged, interior, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

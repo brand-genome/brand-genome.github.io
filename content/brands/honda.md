@@ -461,6 +461,91 @@ visual_term_image_urls: {}
 - Border Corner Radius: .1667 in.
 - Logo Dimensions: 1.0 in W x .6725 in. H
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://global.honda/tech/motorsports/MotoGP/RC211V_part04/images/main.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A custom-built motorcycle with exposed engine and frame, displayed on a stand against a plain white background.
+- Keywords: studio, bright, light on subject, rule of third, centered composition, low angle photo, solid, light, two tone, bright colors, analogous colors, product, staged, still-life, photorealism, incomplete art, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://global.honda/en/sustainability/cq_img/report/images/pdf/thumb-2006.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children play with a robot in a narrow, sunlit alleyway with old buildings, captured in a staged, dynamic action shot.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, dark, background as frame, bright colors, complementary colors, analogous colors, staged, action, group, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, motion capture, negative space
+
+#### Image 3
+
+<img src="https://global.honda/en/sports/soccer/img/img2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer team in red jerseys huddles together on a green field during a match, with spectators and banners in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, textured, blurred, bright colors, analogous colors, two tone, action, group, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://global.honda/en/sports/baseball/img/img_suzuka_new.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baseball player in a gray and red uniform swings a bat during a game, captured mid-action on a field with blurred background advertisements.
+- Keywords: natural, light on subject, bright, low angle photo, rule of third, audience perspective, blurred, textured, solid, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.honda.co.jp/fishing/picture-book/blue-gill/image/main.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a sunfish with detailed scales and fins, set against a blurred green aquatic background.
+- Keywords: natural, light on subject, bright, centered composition, point of view shot, vertical composition, blurred, textured, aquatic colors, analogous colors, still-life, product, staged, photorealism, cut-out, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space
+
+#### Image 6
+
+<img src="https://global.honda/en/F1/redbull/top/movie/RB_8Years_load_sp.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration showcasing Red Bull Racing and AlphaTauri F1 cars from 2018 to 2025 with key milestones and team partnerships.
+- Keywords: bright, colored, light on subject, vertical composition, altered perspective, centered composition, gradient, solid, bright colors, complementary colors, analogous colors, graphic design, illustration, product, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, vanishing point
+
+#### Image 7
+
+<img src="https://global.honda/en/about/group/assets/img/img-fig05.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of two professionals in blue suits shaking hands, symbolizing business agreement or partnership.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, vertical composition, blurred, transparent, monotone, analogous colors, aquatic colors, staged, portrait, business, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://global.honda/en/POWEREDbyHONDA/top/movie/2026_SoundofProgress_sp.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A floating Honda engine in a minimalist, grid-lined studio environment with digital overlays and soft lighting.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, altered perspective, solid, transparent, light, grayscale, monotone, two tone, product, still-life, abstract, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, low saturation
+
+#### Image 9
+
+<img src="https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2026/honda_sns.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold red 'HONDA' text centered on a plain white background, with no additional elements or textures.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, solid, transparent, monotone, two tone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://global.honda/en/common/img/report_img02.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design with red lines and black text on a white background, titled 'Honda ESG Report 2025'.
+- Keywords: bright, light on subject, soft, corner shot, centered composition, vertical composition, solid, transparent, monotone, two tone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

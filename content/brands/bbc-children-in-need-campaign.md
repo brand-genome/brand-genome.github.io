@@ -325,3 +325,88 @@ visual_term_image_urls: {}
 - For partnerships, always use the primary or stacked Lockups. Where possible, align the logos horizontally.
 - For partners, by default, our SPOTacular logo should be locked up with our We're supporting BBC Children in Need logo.
 - We have one logo asset; we must not use multiple BBC Children in Need or SPOTacular logos on one design. Use it once and with confidence.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bbcchildreninneed.co.uk/wp-content/uploads/2021/07/2021_04_10_CiN_Little_Gate_Farm_0254-960x540.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a person in boots pushing a wheelchair with rugged tires on a dirt path in a natural setting.
+- Keywords: natural, moderate, light on subject, point of view shot, low angle photo, rule of third, blurred, textured, dark, monotone, two tone, grayscale, candid, action, street, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, partly focused subject, negative space, low saturation
+
+#### Image 2
+
+<img src="https://www.bbcchildreninneed.co.uk/wp-content/uploads/2023/09/Aljaz-Dylan-and-Pudsey-lead-the-Just-Dance-moment-on-Morning-Live-600x400.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people, including a mascot, perform a dance in a city plaza with modern buildings in the background.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, audience perspective, textured, solid, bright colors, complementary colors, analogous colors, group, candid, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://ichef.bbci.co.uk/images/ic/240xn/p0npdr4s.jpg.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue plaque commemorating Oscar Wilde on a red brick wall, indicating he lived here, issued by London County Council.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, textured, pattern, solid, two tone, monotone, bright colors, historical, architectural, still-life, text heavy, typography, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.bbcchildreninneed.co.uk/wp-content/uploads/2022/09/BAKING_8-general-960x588.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling girl in a yellow shirt and bear ears holds a cup at an outdoor party with colorful balloons and greenery in the background.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, vertical composition, textured, blurred, bright colors, complementary colors, pastel colors, candid, portrait, amateur, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.bbcchildreninneed.co.uk/wp-content/uploads/2022/10/workplace-960x540.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue suit with bear ears sits on a couch, showing a tablet with a fundraising website, surrounded by plush toys and a coffee cup.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, textured, blurred, solid, bright colors, analogous colors, complementary colors, portrait, staged, interior, photorealism, graphic design, text heavy, mid shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://ichef.bbci.co.uk/images/ic/480xn/p087sbp3.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cartoon-style illustration of three anthropomorphic animals in karate outfits with bold text 'KARATE CATS MATHS' on a vibrant green gradient background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, bright colors, complementary colors, analogous colors, group, staged, illustration, cartoon, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.bbcchildreninneed.co.uk/wp-content/uploads/2025/10/Impact-Image_HappyYP-V2-1-1920x1080.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three children engaged in different activities: thinking, painting, and listening to music with headphones.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, blurred, solid, light, bright colors, complementary colors, analogous colors, portrait, candid, staged, photorealism, illustration, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://ichef.bbci.co.uk/images/ic/480xn/p09w4prv.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of a bearded man in medieval attire holding a chicken and a sack, standing against a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, bright colors, analogous colors, complementary colors, portrait, staged, illustration, cartoon, graphic design, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, high contrast
+
+#### Image 9
+
+<img src="https://www.bbcchildreninneed.co.uk/wp-content/uploads/2025/08/WeMove_Photography_16x911-1920x1080.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a pink shirt smiles softly at the camera in a brightly lit indoor setting with a blurred purple background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, solid, bright, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.bbcchildreninneed.co.uk/wp-content/uploads/2026/05/banner-5.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A solid purple background with white centered text reading 'Top tips from specialist projects we fund'.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, light, monotone, pastel colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+

@@ -212,3 +212,88 @@ visual_term_image_urls: {}
 - グラフィックエレメントを面で使用する際は既定のエレメントスタイル1を1ブロックとし隙間なく繰り返す形で使用してください。中の要素の位置を変更することは可能な限り避けてください。サイズを変えるときは同比率のまま使用してください。縦横比率を変えたり、敷き詰める際に隙間ができることは避けてください。
 - グラフィックエレメントを線で使用する際は既定のエレメントスタイル2を1ブロックとし隙間なく繰り返す形で使用してください。中の要素の位置を変更することは可能な限り避けてください。サイズを変えるときは同比率のまま使用してください。縦横比率を変えたり、敷き詰める際に隙間ができることは避けてください。
 - 基本サイズX=297mm 最大サイズX=00 最小サイズX=100mm
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://andgreen-kitamoto.com/wp-content/uploads/2022/03/2022_0224_shimizu_0004.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two masked individuals inspect tomato plants in a sunlit greenhouse, one holding a clipboard.
+- Keywords: natural, bright, light on subject, rule of third, framed image, centered composition, textured, blurred, bright colors, analogous colors, botanical, candid, portrait, photorealism, staged, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 2
+
+<img src="http://andgreen-kitamoto.com/wp-content/uploads/2024/07/re_2024_0604_0054_NZ7_3978-2057x1371.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five smiling women in Hawaiian shirts and aprons pose together in a bright cafe with a chalkboard menu behind them.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, solid, light, bright colors, pastel colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://andgreen-kitamoto.com/wp-content/uploads/2026/03/d9441454c0fb711818ae07600089c72b-300x159.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated poster for a green festival featuring live performances, street art, and nature-themed designs.
+- Keywords: bright, soft, natural, centered composition, bird eye view, panorama view, solid, pattern, textured, bright colors, pastel colors, complementary colors, illustration, graphic design, botanical, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="http://andgreen-kitamoto.com/wp-content/uploads/2021/03/11-1024x681.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A covered shopping arcade with closed shutters, a large sign for Big-A, and a person walking near the entrance on a bright day.
+- Keywords: bright, natural, light on subject, centered composition, worm eye view, framed image, textured, solid, light, monotone, bright colors, analogous colors, architectural, street, amateur, text heavy, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 5
+
+<img src="http://andgreen-kitamoto.com/wp-content/uploads/2021/09/542850e2d5c7eb50b423ef2ae0a123be.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child's hands holding a collection of acorns, with a blurred natural background, captured in soft natural light.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, high angle photo, blurred, textured, dark, autumnal colors, analogous colors, still-life, candid, botanical, photorealism, amateur, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.city.kitamoto.lg.jp/material/images/group/33/suzumidokoro1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pastel-colored illustration with Japanese text and a decorative windsock against a cloudy sky background.
+- Keywords: bright, soft, natural, centered composition, vertical composition, framed image, gradient, transparent, pastel colors, bright colors, analogous colors, illustration, still-life, graphic design, typography, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high saturation
+
+#### Image 7
+
+<img src="https://andgreen-kitamoto.com/wp-content/uploads/2026/01/b66c79f6136629feb7fd893ef525d5c4-300x159.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated poster for a green festival featuring hills, flowers, animals, and Japanese text promoting vendor stores.
+- Keywords: bright, soft, natural, bird eye view, centered composition, panorama view, solid, pattern, textured, bright colors, pastel colors, analogous colors, illustration, botanical, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="http://andgreen-kitamoto.com/wp-content/uploads/2021/09/e4fc185dba2633be0a66adfdef4bfe41-725x1024.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional flyer for a tax incentive seminar in Kitamoto City, featuring product photos, speaker portrait, and event details.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, bird eye view, solid, light, bright colors, analogous colors, two tone, product, still-life, portrait, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.city.kitamoto.lg.jp/material/images/group/16/shiteirejibukuro.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white plastic shopping bag with Japanese text and a cartoon character, placed against a light background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, two tone, product, still-life, amateur, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="http://andgreen-kitamoto.com/wp-content/uploads/2026/05/re_NZ6_2266-2057x1368.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman presents at a seminar with a large screen displaying a Japanese IT presentation, viewed from the audience's perspective.
+- Keywords: bright, light on subject, soft, audience perspective, point of view shot, centered composition, wood, textured, blurred, bright colors, analogous colors, two tone, candid, live stage, portrait, text heavy, graphic design, photorealism, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+

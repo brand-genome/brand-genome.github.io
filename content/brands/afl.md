@@ -164,3 +164,88 @@ visual_term_image_urls: {}
 - Pantone® (spot) -AFL03a.eps Process (CMYK) -AFL03b.eps
 - AFL Blue PMS 287 or Black No other colour is acceptable
 - Note: ensure ® symbol is reversed
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://resources.afl.com.au/photo-resources/2023/06/14/e0f4b20d-0a5e-462b-9e07-18a3ea8f26a8/Partner-Tile-Carlton-Draught.png?width=432&amp;height=244" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red background with white text 'CARLTON DRAUGHT' and a silhouette of two horses above it.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, dark, two tone, monotone, high contrast, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, symmetric, negative space
+
+#### Image 2
+
+<img src="https://resources.afl.com.au/photo-resources/2026/06/02/60c03b42-4c25-43bb-83d3-0f1f0cbc2f7f/KWQmHU2S.png?width=1064&amp;height=600" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for AFL Daily featuring athletes and commentators with a blue gradient background and bold text.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, framed image, gradient, blurred, solid, bright colors, aquatic colors, complementary colors, portrait, action, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://resources.afl.com.au/photo-resources/2025/06/08/7cb0fff2-5a9e-453e-9ed3-0a867369d302/165x2j9i.jpg?width=451&amp;height=268" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of football players in blue and white uniforms stand on a field with a coach, under bright natural light.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, two tone, group, candid, action, photorealism, staged, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://resources.afl.com.au/photo-resources/2025/11/24/f1492e08-9888-4526-8c75-25d2488ffe0c/GFGeBr25RC063144025.jpg?width=1600&amp;height=900" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A football player in a maroon and blue jersey celebrates with raised fists in front of a blurred crowd during a game.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high contrast, high saturation, asymmetry
+
+#### Image 5
+
+<img src="https://resources.afl.com.au/photo-resources/2020/05/01/2bac1d8a-83ef-4e9e-9c7a-de8703090cb9/jsoHFNsF.jpg?width=268&amp;height=268" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Action shot of Australian rules football players contesting a mark in a stadium with blurred crowd background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, dark, bright colors, complementary colors, two tone, action, candid, sports, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 6
+
+<img src="https://www.afl.com.au/resources/club-watermarks/25370/syd-left-colour.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soft, pastel-toned abstract illustration of a stylized creature with flowing lines and gradient background.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, corner shot, gradient, transparent, light, pastel colors, monotone, two tone, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, low saturation, low contrast, negative space
+
+#### Image 7
+
+<img src="https://www.afl.com.au/resources/club-watermarks/25370/wce-left-colour.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized, monochromatic graphic of a bird's head with soft gradients and minimal detail, set against a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, gradient, transparent, light, monotone, pastel colors, two tone, abstract, graphic design, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, low saturation, low contrast, negative space
+
+#### Image 8
+
+<img src="https://resources.afl.com.au/photo-resources/2026/05/31/d9420dbd-e794-4a73-89ec-7cbfc03d6dcd/n5XIXkBS.jpg?width=451&amp;height=268" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle street view of a modern building with hanging patterned panels and blurred pedestrians, featuring visible text on the facade.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, altered perspective, pattern, textured, blurred, monotone, two tone, grayscale, architectural, street, candid, typography, graphic design, text heavy, motion blur, partly focused subject, multiple focal points, long exposure, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://resources.afl.com.au/photo-resources/2026/05/31/bd6fefc2-4401-4886-8b34-82159ae4bf1e/p1RjsiwW.jpg?width=451&amp;height=268" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a black sports jersey speaks at a press conference with a red football and microphones, against a branded backdrop.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, vertical composition, pattern, textured, bright, bright colors, two tone, complementary colors, portrait, staged, candid, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.afl.com.au/resources/club-watermarks/25370/coll-left.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist grayscale graphic of a stylized bird with geometric shapes, set against a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, still-life, typography, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, low contrast
+

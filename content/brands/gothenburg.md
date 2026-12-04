@@ -269,3 +269,88 @@ visual_term_image_urls: {}
 - Please note that the project logotype should be placed in the lower left corner, in the same size as the Gothenburg logotype.
 - The project logotype is placed in the lower left corner, in the same size as the logotype for destination Gothenburg.
 - The destination Gothenburg logotype is always placed in the lower right corner.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cms.goteborg.com/uploads/2026/06/David-Urwitz-300x169.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man sits on ornate red-carpeted stairs, framed by dark wood railings, in a dimly lit, vintage-style interior.
+- Keywords: soft, light on subject, dark, centered composition, vertical composition, framed image, textured, pattern, monotone, two tone, portrait, staged, interior, photorealism, vintage, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://cms.goteborg.com/uploads/2020/10/Majorna-fran-forr-43-1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street view of a green wooden building with outdoor furniture display and shop signage, under natural daylight.
+- Keywords: natural, moderate, soft, eye level, centered composition, audience perspective, textured, wood, solid, analogous colors, pastel colors, monotone, street, architectural, still-life, photorealism, vintage, text heavy, wide angle shot, multiple focal points, fully focused subject, asymmetry, natural lighting, high contrast
+
+#### Image 3
+
+<img src="https://cms.goteborg.com/uploads/2026/05/PLAZA_5726-750x563.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large crowd gathers in a city square at dusk to watch a football match on a big screen, illuminated by string lights and Swedish flags.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, gradient, textured, blurred, sunset colors, bright colors, complementary colors, candid, group, street, photorealism, live stage, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://cms.goteborg.com/uploads/2026/06/1920x1254-5_1920x860_acf_cropped-300x134.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a man in a dark shirt, illuminated by a bright light source from the side, set against a dark gradient background.
+- Keywords: light on subject, hard, light glare, centered composition, vertical composition, rule of third, dark, solid, gradient, grayscale, monotone, two tone, portrait, staged, abstract, photorealism, graphic design, asymmetry, fully focused subject, isolated focal point, mid shot, high contrast, negative space
+
+#### Image 5
+
+<img src="https://cms.goteborg.com/uploads/2020/12/Tjoloholm_Peter-Kvarnstrom_2408-15_43-750x563.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A symmetrical garden with stone pathways, benches, and a large flower pot in front of a historic stone and timber-framed house.
+- Keywords: natural, bright, soft, centered composition, audience perspective, rule of third, textured, pattern, solid, bright colors, analogous colors, complementary colors, architectural, landscape, botanical, photorealism, vintage, historical, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://cms.goteborg.com/uploads/2021/02/sk-mat-manniskor-43-1-2500x1875.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit modern dining space with patterned walls, wooden tables, and chairs, featuring abstract geometric designs.
+- Keywords: soft, moderate, light on subject, centered composition, audience perspective, vertical composition, pattern, textured, dark, monotone, two tone, grayscale, interior, architectural, still-life, graphic design, typography, illustration, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cms.goteborg.com/uploads/2020/11/universeum-43-2-600x450.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of the Universum museum with people walking outside, a Ferris wheel and tower in the background.
+- Keywords: bright, natural, light on subject, low angle photo, altered perspective, corner shot, textured, transparent, bright colors, analogous colors, complementary colors, architectural, candid, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 8
+
+<img src="https://cms.goteborg.com/uploads/2020/10/Champagnebaren_Klara-Hammerth_2506-6_43.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people sit at a table in a leafy outdoor courtyard, framed by green foliage with soft natural lighting.
+- Keywords: natural, soft, moderate, framed image, rule of third, audience perspective, blurred, textured, background as frame, pastel colors, analogous colors, monotone, candid, botanical, interior, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, partly focused subject, asymmetry, negative space, low contrast
+
+#### Image 9
+
+<img src="https://cms.goteborg.com/uploads/2021/06/Bjorko-marin-o-fiske-kraftfiske-13-2500x1661.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a high-visibility vest handles a fishing net on a boat in bright sunlight over calm blue waters.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, vertical composition, textured, blurred, bright colors, aquatic colors, complementary colors, candid, action, amateur, photorealism, incomplete art, wave pattern, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://cms.goteborg.com/uploads/2026/03/OIS-matchbild-allsvenskan-300x169.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer player in a red jersey with 'HAMMÄRVIKEN' and number 11 gives a thumbs-up, viewed from behind against a blurred outdoor background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, gradient, solid, two tone, analogous colors, bright colors, action, candid, portrait, photorealism, text heavy, typography, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+

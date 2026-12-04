@@ -303,3 +303,88 @@ visual_term_image_urls: {}
 - AA selection of social media and generic icons
 - Back page of a QUB presentation folder shows icons grouped for social media
 - "' Social media icons in intoglobal.com footer
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.intoglobal.com/media/cy2bwj3a/into_osu_202425_brochure-56.jpg?width=1905&amp;height=809&amp;v=1dc111c01862fc0&amp;format=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a university campus at dusk, featuring modern and historic brick buildings, illuminated pathways, and surrounding greenery.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, blurred, sunset colors, autumnal colors, analogous colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.intoglobal.com/media/ovolhvdt/about-us-hero-v2.jpg?width=1905&amp;height=809&amp;v=1dbc4bc94ce37c0&amp;format=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a colorful graphic sweatshirt stands confidently in an office space with blurred background and modern decor.
+- Keywords: natural, light on subject, soft, centered composition, framed image, audience perspective, blurred, transparent, textured, bright colors, complementary colors, two tone, portrait, staged, interior, graphic design, photorealism, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://media.intostudy.com/image/upload/w_3840,q_auto/t_optimized/v1765896927/2024_Thumbnail_MAN_WhyStudyAtUoM_16X9_TItle_EN.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students walk in front of the University of Manchester's historic stone buildings on a cloudy day with autumn trees.
+- Keywords: natural, moderate, soft, audience perspective, centered composition, rule of third, textured, blurred, bright, bright colors, autumnal colors, complementary colors, architectural, street, candid, typography, text heavy, graphic design, motion blur, multiple focal points, partly focused subject, long exposure, motion capture, high contrast
+
+#### Image 4
+
+<img src="https://www.intoglobal.com/media/rrai5big/translate.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design featuring red and black text on a light gray background, with 'INTO' and Korean text below.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, light, two tone, monotone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.intoglobal.com/media/ivdgfpgb/into-lancaster-press-release-2.jpg?width=720&amp;height=480&amp;v=1dc00c88217cf90&amp;format=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a town surrounded by green fields, roads, and forests under bright natural light.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, bright colors, analogous colors, landscape, architectural, aerial, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 6
+
+<img src="https://media.intostudy.com/image/upload/w_3840,q_auto/v1717422013/card-tile-testimonial-ying-ru_EXE_2x.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman with long black hair stands outdoors, wearing a green jacket over a white t-shirt, with a blurred background of trees and brick wall.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, background as frame, autumnal colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, asymmetry, low contrast
+
+#### Image 7
+
+<img src="https://blog.intostudy.com/wp-content/uploads/2020/09/Giants-Causeway-720x340.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Sunset over hexagonal basalt columns at the seaside, with waves reflecting golden light.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, corner shot, textured, gradient, blurred, sunset colors, analogous colors, bright colors, landscape, sky, historical, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.intoglobal.com/media/levltwqh/into-london-2017-science-lab-class-_external_26462.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two scientists in lab coats work with chemicals and equipment in a well-lit laboratory setting.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, monotone, bright colors, analogous colors, candid, amateur, still-life, photorealism, incomplete art, text heavy, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://media.intostudy.com/image/upload/w_3840,q_auto/v1700825691/Marketing_Team/Global/Images/hero-success-with-into.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in black gowns with yellow stoles celebrate outdoors, holding diplomas, with a blurred background of fellow students.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, solid, dark, two tone, complementary colors, bright colors, candid, group, portrait, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://media.intostudy.com/image/upload/w_3840,q_auto/v1687446951/Marketing_Team/ContentfulV1/Fatoumata%20from%20Guinea%20-%20testimonial%20image.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue blazer sits in a modern office, looking toward the camera, with colleagues working in the background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, textured, blurred, bright, analogous colors, bright colors, two tone, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+

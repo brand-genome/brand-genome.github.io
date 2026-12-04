@@ -74,6 +74,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bhsu.edu/directory/_directory-images/Faye_LaDukePelster_2025%20Large.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a cream cardigan over a white shirt, smiling against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, light, monotone, pastel colors, analogous colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.bhsu.edu/academics/programs/_programs-images/chemistry.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student in a lab wearing goggles examines chemicals on a paper-covered table with labeled beakers and notes.
+- Keywords: bright, natural, light on subject, point of view shot, low angle photo, rule of third, solid, blurred, light, monotone, analogous colors, bright colors, candid, still-life, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.bhsu.edu/academics/programs/_programs-images/spanish/Remmie_Gavle.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a Black Hills State University sweatshirt stands on a bridge overlooking a river and hilly landscape under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, blurred, bright colors, analogous colors, natural colors, portrait, landscape, amateur, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, natural lighting, negative space
+
+#### Image 4
+
+<img src="https://www.bhsu.edu/_images/images/homepage/bailey.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid portrait of a woman outdoors with natural lighting and a blurred green background, wearing a light-colored top.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, point of view shot, blurred, textured, bright, pastel colors, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.bhsu.edu/academics/programs/_programs-images/military-science/Flag-Soliders-Military-Science.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of soldiers in camouflage pose outdoors with flags and rifles on a grassy hill under an overcast sky.
+- Keywords: natural, moderate, light on subject, centered composition, high angle photo, audience perspective, textured, blurred, gradient, monotone, analogous colors, low saturation, group, candid, amateur, photorealism, staged, text heavy, fully focused subject, wide angle shot, multiple focal points, asymmetry
+
+#### Image 6
+
+<img src="https://www.bhsu.edu/directory/_directory-images/Katherine-Kemp.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with red hair, wearing a black blazer, against a neutral beige background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, vintage, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.bhsu.edu/university-resources/lp/college-of-business/_assets/Business_Shots_MH_31.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals discuss a backward-bending labor supply curve diagram on a whiteboard in a classroom or meeting room setting.
+- Keywords: bright, light glare, light on subject, point of view shot, rule of third, audience perspective, solid, blurred, light, monotone, analogous colors, bright colors, candid, group, interior, text heavy, incomplete art, photorealism, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/bhsu.sidearmsports.com/images/2026/4/1/2025-26_RMAC_MBB___WBB_Attendance_Leaders.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split-image collage of men's and women's basketball games with crowd, court, and RMAC attendance statistics overlay.
+- Keywords: bright, light on subject, natural, bird eye view, high angle photo, centered composition, textured, wood, pattern, bright colors, complementary colors, analogous colors, action, candid, group, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, cut-out
+
+#### Image 9
+
+<img src="https://www.bhsu.edu/student-life/_images/eat/Dough-Trader-Pizza.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Outdoor seating area of a pizza restaurant with neon signs, wooden and metal tables, and stone walls under bright sunlight.
+- Keywords: bright, natural, hard, high angle photo, corner shot, audience perspective, textured, wood, solid, bright colors, analogous colors, autumnal colors, architectural, interior, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.bhsu.edu/academics/programs/_programs-images/accounting.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people at a career fair engaging with a representative from the Bureau of Finance & Management, with informational banners and tables in view.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, rule of third, blurred, wood, textured, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

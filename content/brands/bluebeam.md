@@ -123,6 +123,91 @@ visual_term_image_urls: {}
 - This is an example of improper use of the Bluebeam logo on a photographic background. Notice how there is low contrast between the logos and backgrounds, which makes it difficult to read.
 - PLEASE DO NOT: 1. Change the logo’s orientation. 2. Add special effects to the logo. This includes, but is not limited to: • bevel and emboss • drop shadow • lighting effects 3. Change the logo colors. 4. Attempt to recreate the logo. 5. Scale the logo disproportionately. 6. Make alterations, additions or substitutions to the words and/or colors contained in the logo. 7. Display the logo without the ® symbol.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bluebeam.com/wp-content/uploads/2023/09/careers-hero-v3-min.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling individuals in separate frames, showcasing diverse expressions in a professional or casual setting with soft, natural lighting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, vertical composition, blurred, textured, wood, bright colors, analogous colors, pastel colors, portrait, candid, group, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 2
+
+<img src="https://www.bluebeam.com/wp-content/uploads/2023/09/TrainindDay-Australia-30-1-min.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men collaborating at a desk, focused on laptops in a bright, modern office setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, solid, light, monotone, analogous colors, low saturation, candid, group, portrait, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low contrast, negative space
+
+#### Image 3
+
+<img src="https://www.bluebeam.com/wp-content/uploads/2022/09/careers-hero@2x.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a white hard hat and green jacket holds a tablet, with a blurred wooden background and soft lighting.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, point of view shot, blurred, wood, textured, bright colors, analogous colors, pastel colors, portrait, staged, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.bluebeam.com/de/wp-content/uploads/sites/4/2023/09/smg-nav-thumbnail.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two technicians in SMG uniforms review a technical blueprint on a large screen and laptop in a workshop setting.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, point of view shot, textured, solid, light, two tone, bright colors, analogous colors, candid, amateur, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.bluebeam.com/wp-content/uploads/2024/07/DSC08991_02.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People interacting at a tech expo, engaging with a touchscreen display, with others in the background near branded booths.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, blurred, textured, pattern, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://unbound.bluebeam.com/wp-content/uploads/2025/01/Slice-1-1-1024x940.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowing abstract wave pattern in pastel pink and yellow lines on a white background, creating a dynamic and elegant visual effect.
+- Keywords: bright, soft, colored, vertical composition, corner shot, centered composition, solid, transparent, pastel colors, analogous colors, two tone, abstract, still-life, graphic design, wave pattern, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high saturation
+
+#### Image 7
+
+<img src="https://play.vidyard.com/F6PrVaQdA1zfSYawX9TPsE.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue shirt looks upward, surrounded by smaller images of professionals using tablets, against a blue and white background with text 'What is Bluebeam?'
+- Keywords: bright, studio, light on subject, centered composition, point of view shot, framed image, solid, gradient, bright colors, complementary colors, two tone, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.bluebeam.com/uk/wp-content/uploads/sites/2/2024/08/Group-962-2.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An architectural floor plan with annotations highlighting repairs and modifications needed, including light switch replacement and door changes.
+- Keywords: bright, light on subject, soft, bird eye view, centered composition, vertical composition, solid, transparent, light, two tone, pastel colors, grayscale, architectural, interior, graphic design, text heavy, illustration, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://play.vidyard.com/fCEVhVYjgKiau7657oyenJ.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman looks upward thoughtfully against a blue background with inset images of professionals using tablets and text asking 'Qu'est-ce que Bluebeam?'
+- Keywords: bright, studio, light on subject, centered composition, point of view shot, framed image, solid, gradient, bright colors, complementary colors, two tone, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://play.vidyard.com/t365HuPymjrrWGqDbgFKQj.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men discuss technical drawings on a large monitor in a dark, professional setting with a laptop and mouse on the table.
+- Keywords: moderate, soft, light on subject, rule of third, centered composition, audience perspective, dark, textured, solid, monotone, analogous colors, low saturation, candid, interior, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

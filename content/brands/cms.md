@@ -217,3 +217,80 @@ visual_term_image_urls: {}
 - ## DHHS Logo
 - ## CMS Logo
 - ## Standard listserv e-mail template
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gohealth.com/wp-content/uploads/2024/08/equipment-300x200.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a motorized wheelchair viewed from behind, waiting at a city street intersection with blurred background.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, light, monotone, analogous colors, pastel colors, street, candid, portrait, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, bokeh effect, negative space, asymmetry, low saturation
+
+#### Image 2
+
+<img src="https://www.gohealth.com/wp-content/uploads/2024/08/preventitive-300x200.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a Hepatitis A vaccine vial with a syringe blurred in the background on a grid paper.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, blurred, pattern, light, monotone, two tone, grayscale, product, still-life, staged, text heavy, photorealism, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.gohealth.com/wp-content/uploads/2025/10/device-019-help-768x511.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling and interacting at a kitchen table, one using a keyboard, in a bright, natural-lit indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, bright, textured, pastel colors, monotone, bright colors, candid, portrait, interior, photorealism, vintage, graphic design, shallow depth of field, partly focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.gohealth.com/wp-content/uploads/2024/08/BS-48-300x97.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling older woman with short white hair and glasses uses a laptop in a modern kitchen with blurred background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, framed image, blurred, solid, light, monotone, analogous colors, pastel colors, portrait, interior, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.gohealth.com/wp-content/uploads/2025/10/Funeral-Expense-Insurance-300x200.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly couple reviews financial documents with a small dog, seated on a couch in a cozy, book-lined room.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, pattern, pastel colors, analogous colors, monotone, candid, portrait, interior, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, low contrast, negative space
+
+#### Image 6
+
+<img src="https://www.gohealth.com/wp-content/uploads/2024/08/surgery-768x511.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of surgeons' gloved hands performing surgery with medical instruments under soft, colored lighting.
+- Keywords: soft, light on subject, colored, point of view shot, centered composition, close up shot, blurred, solid, light, pastel colors, monotone, analogous colors, action, candid, staged, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, low saturation, asymmetry
+
+#### Image 7
+
+<img src="https://www.gohealth.com/wp-content/uploads/2024/11/Veterans-Day-header-image-screengrab-1-300x172.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a waving American flag with a Veterans Day text overlay, expressing gratitude to heroes.
+- Keywords: natural, bright, soft, centered composition, vertical composition, framed image, textured, pattern, solid, bright colors, complementary colors, analogous colors, landscape, still-life, historical, typography, graphic design, text heavy, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://www.gohealth.com/wp-content/uploads/2021/08/1000x666-mom-daughter-walking-300x200.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling together outdoors, with a blurred background, conveying warmth and connection in a natural, candid moment.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, dark, monotone, pastel colors, analogous colors, candid, portrait, group, photorealism, vintage, illustration, shallow depth of field, bokeh effect, isolated focal point, low saturation, low contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.gohealth.com/wp-content/uploads/2024/09/three-generations-smiling-together-768x512.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful family moment in a sunlit park, with a child on a man's shoulders high-fiving another man.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, pastel colors, candid, group, portrait, photorealism, vintage, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+

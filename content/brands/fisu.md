@@ -256,6 +256,91 @@ visual_term_image_urls: {}
 - Never alter the graphic style
 - Never add effects
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.fisu.net/app/uploads/2026/05/GAR-and-GRY-Venue-visit-1-300x169.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of adults and students interact on a gymnasium floor, with bleachers, a scoreboard, and a brick wall visible in the background.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, textured, wood, solid, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.fisu.net/app/uploads/2024/09/arrival-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of travelers with luggage gather outdoors near a blue banner, engaging in conversation under natural daylight.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, framed image, blurred, textured, bright colors, complementary colors, analogous colors, candid, street, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.fisu.net/app/uploads/2026/01/Erasmus_en-768x432.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: European Union flag and text 'Co-funded by the European Union' on a white background, clean and professional design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, two tone, monotone, complementary colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.fisu.net/app/uploads/2026/06/wushu_2022-1180x814.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A martial artist in blue uniform performs a sword stance on a purple mat, with a FISU and QIAODAN banner in the background.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, pattern, gradient, textured, bright colors, analogous colors, two tone, action, staged, sports, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.fisu.net/app/uploads/2026/03/cover-1180x814.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of Australian athletes poses together with a flag, wearing green and gold uniforms, in an outdoor setting under cloudy skies.
+- Keywords: natural, moderate, light on subject, centered composition, low angle photo, audience perspective, blurred, solid, textured, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.fisu.net/app/uploads/2024/09/cover-2-1180x814.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A team celebrates on podium at FISU World University Championship, holding trophy and medals, with green banner in background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, solid, textured, bright colors, analogous colors, two tone, group, candid, action, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://www.fisu.net/app/uploads/2026/02/Sam-Raven-2-1180x814.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gamer in a red and white jersey reacts passionately during a live esports event, arms raised, with teammates and monitors in the background.
+- Keywords: colored, light on subject, moderate, centered composition, audience perspective, rule of third, dark, blurred, solid, bright colors, complementary colors, two tone, live stage, action, candid, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.fisu.net/app/uploads/2026/06/WhatsApp-Image-2026-06-05-at-10.47.43-1180x814.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five people pose in front of a concrete wall with inspirational text, in a well-lit, professional indoor setting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, monotone, two tone, grayscale, group, portrait, staged, typography, text heavy, photorealism, fully focused subject, mid shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.fisu.net/app/uploads/2026/01/cover-1180x814.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant evening lakeside scene with colorful reflections, illuminated tents, and a cityscape in the background.
+- Keywords: colored, soft, natural, centered composition, low angle photo, framed image, blurred, gradient, textured, aquatic colors, complementary colors, bright colors, landscape, architectural, candid, photorealism, vintage, illustration, shallow depth of field, bokeh effect, partly focused subject, long exposure, high saturation, high contrast
+
+#### Image 10
+
+<img src="https://www.fisu.net/app/uploads/2026/03/Chungnam-International-Tennis-Center-1-March-212026-1180x814.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing in front of a construction site with tall buildings and a crane under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, textured, solid, bright colors, analogous colors, monotone, group, architectural, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -398,3 +398,88 @@ visual_term_image_urls: {}
 ##### Brand Values
 
 - FREE COSMOPOLITAN ENTERPRISING SECURE EXCELLENCE CONNECTED INNOVATIVE DIVERSE QUALITY LIVING DYNAMIC
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gov.hk/en/residents/transport/images/ban_HZMB-Web-Banner_EN_442-x-246px.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic view of a long bridge over calm waters with overlaid text announcing northbound travel for Hong Kong vehicles.
+- Keywords: natural, soft, bright, panorama view, centered composition, high angle photo, gradient, blurred, light, aquatic colors, pastel colors, analogous colors, landscape, architectural, sky, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.gov.hk/en/nonresidents/images/deco58_sch.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a school basketball court with children in uniform, surrounded by modern buildings under natural daylight.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright, bright colors, complementary colors, analogous colors, architectural, candid, group, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.gov.hk/en/business/images/contentitem/img_mii7.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two hands painted with a world map held up against a cloudy sky, symbolizing global unity and environmental awareness.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, altered perspective, blurred, textured, bright colors, aquatic colors, complementary colors, staged, abstract, landscape, graphic design, typography, illustration, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.gov.hk/en/business/registration/images/IRD_Information_about_Cancellation_of_Business_Registration_cluster_EN.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 'CLOSED for BUSINESS' sign on a wooden slatted background, with bold red and black text.
+- Keywords: bright, light on subject, natural, centered composition, framed image, vertical composition, textured, wood, pattern, two tone, bright colors, complementary colors, still-life, product, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.gov.hk/en/residents/culture/images/2024/libact.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smiling girls posing together in front of a globe and world map background with overlaid Chinese text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, pattern, bright colors, pastel colors, analogous colors, portrait, group, staged, graphic design, typography, text heavy, fully focused subject, close up shot, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.gov.hk/en/business/images/contentitem/img_eoppe1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of friends posing with colorful photo frames by the sea, smiling and making playful gestures in a bright, candid outdoor setting.
+- Keywords: natural, bright, light on subject, framed image, centered composition, audience perspective, blurred, transparent, bright colors, complementary colors, analogous colors, group, candid, amateur, graphic design, text heavy, photorealism, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, cut-out
+
+#### Image 7
+
+<img src="https://www.gov.hk/en/residents/education/images/content_image3e.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of students at wooden desks, one resting head on paper, in a classroom setting with natural lighting.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, wood, textured, solid, monotone, grayscale, two tone, candid, amateur, interior, photorealism, incomplete art, vintage, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.gov.hk/en/nonresidents/images/deco58_pet.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a fluffy brown poodle with a tag, outdoors in a bright, casual setting with blurred background figures.
+- Keywords: natural, light on subject, soft, point of view shot, rule of third, vertical composition, blurred, textured, bright, bright colors, analogous colors, complementary colors, candid, portrait, amateur, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.news.gov.hk/eng/2025/05/20250520/20250520_103323_264/images/20250520125944411.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks at a podium with the Hong Kong emblem, against a solid teal background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, textured, monotone, aquatic colors, bright colors, portrait, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cms.brandhk.gov.hk/images/default-source/event-photos/2021/wrldcty-2021/-meetthegamechangers.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white dress stands beside a white robot in a park, gesturing with open arms on a paved walkway surrounded by greenery.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, rule of third, textured, blurred, pattern, monotone, analogous colors, pastel colors, staged, portrait, product, photorealism, graphic design, typography, fully focused subject, mid shot, multiple focal points, asymmetry, negative space, high contrast
+

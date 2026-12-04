@@ -232,6 +232,91 @@ visual_term_image_urls: {}
 
 - Les affiches avec les Crous en co-émetteurs 1 -En rouge sur un bandeau blanc 2 -En monochrome quand c'est imposé par le partenariat.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/sites/23/2025/12/IMG_4363-reduit-400x400.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people stand behind a table with craft items in a dimly lit indoor event space, with others in the background.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, blurred, textured, dark, bright colors, analogous colors, two tone, candid, group, amateur, text heavy, photorealism, graphic design, mid shot, partly focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/sites/23/2025/10/VEILLEUR-300x153.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse individuals standing back-to-back with arms around each other, facing away from the camera, against a plain light background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, bright colors, analogous colors, two tone, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/2024/09/Paiement-anticipe-bourses--300x169.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students study together in a library, surrounded by bookshelves, engaged with books and notes on a beige couch.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, textured, wood, solid, analogous colors, monotone, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/sites/23/2026/04/Dossier_conception_CROUS_Dareau-image-768x483.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: 3D architectural rendering of an outdoor garden space with shaded seating, dining area, and labeled zones for relaxation and meals.
+- Keywords: bright, soft, natural, high angle photo, corner shot, centered composition, solid, light, transparent, pastel colors, analogous colors, bright colors, architectural, interior, staged, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, artificial shadow, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/sites/23/2026/04/AFFICHE-DYN-Menu-a-6-points-2026-reduit-300x169.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for student meals with fresh vegetables, text overlays, and pricing details on a dark textured background.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, dark, textured, solid, bright colors, complementary colors, analogous colors, still-life, product, botanical, graphic design, typography, text heavy, fully focused subject, multiple focal points, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/sites/23/2023/01/16043-AFFICHE-APASO-400x600-web-204x300.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and white poster promoting student mental health support with text-heavy design and illustrated figures.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, solid, light, two tone, bright colors, complementary colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/sites/23/2025/12/BANNIERE-Sejour-courte-duree-Stagiaire-1-300x153.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic illustration of a student with a suitcase, promoting housing for students doing internships in Île-de-France.
+- Keywords: bright, colored, light on subject, rule of third, horizontal composition, audience perspective, solid, gradient, bright colors, complementary colors, two tone, illustration, graphic design, action, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/sites/23/2024/02/INSTA-AILE-200x200.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student works at a desk in a bright, organized room with books and a laptop, surrounded by promotional text about student aid in Paris.
+- Keywords: bright, natural, light on subject, high angle photo, corner shot, rule of third, textured, solid, bright colors, analogous colors, complementary colors, candid, interior, staged, graphic design, text heavy, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/sites/23/2026/04/BANNIERE-Click-and-collect-Nation-1-300x153.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful graphic advertisement for a 'Click & Collect' food service at Crous Paris cafeteria, featuring a paper bag and bold text.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, high angle photo, pattern, solid, bright colors, complementary colors, pastel colors, product, still-life, graphic design, typography, illustration, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.crous-paris.fr/wp-content/uploads/sites/23/2024/08/IMG-20240730-WA0026.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plated dish with fish, chips, and garnishes on a gray plate, viewed from above on a textured surface.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, textured, solid, light, monotone, analogous colors, autumnal colors, still-life, product, staged, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, asymmetry, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

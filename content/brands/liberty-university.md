@@ -262,6 +262,91 @@ visual_term_image_urls: {}
 - All content presented through university-affiliated social media outlets must be consistent in supporting the university brand and mission. Inappropriate or objectionable content, including photos and links, will be removed.
 - For more information on university social media, visit: Liberty.edu/SocialMedia.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.liberty.edu/residential/wp-content/uploads/Admissions-2-300x200.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman in a red shirt and gray cardigan writes on a form at a table in a busy indoor setting.
+- Keywords: bright, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, analogous colors, complementary colors, candid, portrait, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.liberty.edu/residential/wp-content/uploads/Doctoral-Engineering-Programs-at-Liberty-1-e1745420773750-300x143.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of four people in an office setting discussing a presentation on a monitor, with one person pointing at the screen.
+- Keywords: bright, soft, light on subject, rule of third, centered composition, audience perspective, solid, light, wood, analogous colors, bright colors, pastel colors, group, candid, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.liberty.edu/online/wp-content/uploads/Advanced-Certificates-Online-Military-Doctoral-Tuition-Rate.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a soldier's camouflage uniform with an American flag patch, backpack straps visible, background blurred.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, pattern, analogous colors, two tone, monotone, candid, action, historical, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.liberty.edu/online/wp-content/uploads/Ranked-3-Masters-in-Accounting.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A calculator rests on financial documents with handwritten notes, suggesting investment planning or budgeting.
+- Keywords: bright, soft, light on subject, corner shot, high angle photo, rule of third, solid, blurred, light, monotone, two tone, grayscale, still-life, product, staged, text heavy, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.liberty.edu/residential/wp-content/uploads/Liberty-University-Masters-Programs-e1746216578750.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a black blazer stands confidently with arms crossed, framed by green trees and a stone pathway in a bright outdoor setting.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, textured, bright, analogous colors, bright colors, two tone, portrait, staged, landscape, photorealism, text heavy, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.liberty.edu/news/wp-content/uploads/sites/137/Bradley-Campbell-feature-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a SpaceX hoodie stands in front of palm trees and a rocket at sunset, with a fenced launch site in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, textured, gradient, blurred, sunset colors, analogous colors, bright colors, portrait, landscape, amateur, photorealism, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.liberty.edu/residential/wp-content/uploads/Student-Counseling-1-e1746809375376.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a white blazer holds a tablet while conversing with another woman in a bright, modern office setting.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, pattern, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high saturation, negative space
+
+#### Image 8
+
+<img src="https://www.liberty.edu/online/wp-content/uploads/bRdOSWTW.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling graduate in a blue cap and gown with red and light blue accents, surrounded by peers at a graduation ceremony.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, blurred, solid, light, bright colors, complementary colors, analogous colors, portrait, group, candid, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.liberty.edu/online/wp-content/uploads/Military-Affairs-Office-768x217.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An American flag on a stick waving in the breeze against a blurred autumn landscape at sunset.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, corner shot, blurred, gradient, textured, sunset colors, autumnal colors, bright colors, landscape, still-life, candid, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.liberty.edu/online/wp-content/uploads/Top-10-Reasons-To-Choose-Liberty-University.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students walk across a sunny campus lawn in front of a modern brick and glass academic building under a bright blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, panorama view, textured, solid, bright colors, complementary colors, analogous colors, architectural, candid, street, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

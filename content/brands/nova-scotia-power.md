@@ -314,6 +314,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nspower.ca/images/default-source/default-album/nspower_batterycampaign-112.jpg?sfvrsn=cad7ab0f_1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people are gathered around a table, smiling and working together on a colorful jigsaw puzzle in a bright, cozy room.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, rule of third, blurred, solid, light, analogous colors, bright colors, pastel colors, candid, group, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high saturation
+
+#### Image 2
+
+<img src="https://www.nspower.ca/images/default-source/default-album/rates-(tvp)/your-home/soulsharbour.jpg?sfvrsn=f71b3cb3_5" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An older man in sunglasses works outdoors, handling a black cable, partially framed by another person in a black shirt.
+- Keywords: natural, bright, light on subject, point of view shot, framed image, low angle photo, textured, wood, blurred, monotone, analogous colors, two tone, candid, action, amateur, photorealism, incomplete art, illustration, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.nspower.ca/images/default-source/default-album/feature-images-440x345/residential-solutions/family-of-4-sitting-on-couch-with-dog.jpg?sfvrsn=13a6a4d0_3" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of four sits on a couch with their dog in a cozy living room, smiling at the camera in a warm, natural-lit portrait.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, wood, blurred, analogous colors, pastel colors, bright colors, group, portrait, interior, photorealism, staged, vintage, fully focused subject, multiple focal points, mid shot, high saturation, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.nspower.ca/images/default-source/default-album/meter-example-graphic.jpg?sfvrsn=6468007f_1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of an electric meter with annotations explaining kWh consumption against a solid dark blue background.
+- Keywords: bright, light on subject, studio, centered composition, bird eye view, vertical composition, solid, dark, transparent, monotone, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://assets.cms.talentplatform.us/cltwqa5bj03j8lq2ia345b5w3/attachments/cluas4z720lad2w2eei2fh3sk-emera-field-2.full.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a football field with players, surrounded by greenery and hills, under bright natural light.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, analogous colors, complementary colors, landscape, action, candid, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://www.nspower.ca/images/default-source/default-album/business-solutions/rooftop-solar-panels.jpg?sfvrsn=abf6ac95_0" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rooftop covered in solar panels under a clear blue sky, with a cityscape in the background.
+- Keywords: bright, natural, light on subject, high angle photo, bird eye view, centered composition, textured, gradient, solid, monotone, analogous colors, bright colors, architectural, landscape, sky, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 7
+
+<img src="https://www.nspower.ca/images/default-source/default-album/feature-images-440x345/reliability/worker-in-hard-hat-goggles-safety-vest.jpg?Status=Master&amp;sfvrsn=7a9ed8e6_3" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A construction worker in a yellow hard hat and safety vest stands on a bridge at dusk, overlooking a snowy landscape with trees and a waterway.
+- Keywords: natural, light on subject, soft, rule of third, centered composition, framed image, textured, blurred, dark, bright colors, sunset colors, complementary colors, portrait, candid, landscape, photorealism, text heavy, illustration, fully focused subject, mid shot, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 8
+
+<img src="https://www.nspower.ca/images/default-source/clean-energy-imagery/img_3589.jpg?sfvrsn=dc775abc_4" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a yellow hard hat and high-vis jacket holds tools on a road with a crane and crew in the background.
+- Keywords: natural, moderate, light on subject, centered composition, point of view shot, audience perspective, textured, blurred, bright, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.emera.com/images/librariesprovider3/emera-images/img_5084.jpg?sfvrsn=fd2c57cf_2" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern glass and steel Emera building with a skywalk, set against a clear blue sky and surrounded by trees and urban structures.
+- Keywords: natural, bright, soft, low angle photo, centered composition, vertical composition, solid, gradient, light, monotone, analogous colors, two tone, architectural, landscape, sky, photorealism, typography, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.nspower.ca/images/default-source/default-album/ev-wind-charging.jpg?sfvrsn=1f84310_3" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing wind forecast, managed, and unmanaged charging over time, with a green curve overlay.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, complementary colors, two tone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

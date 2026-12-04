@@ -454,3 +454,88 @@ visual_term_image_urls: {}
 - Als Richtwerte für Prospekte und Folder/Flyer sind folgende Grammaturen möglich: → Umschläge: 150 / 170 / 200 / 250 g/qm → Innenteile: 80 / 90 / 100 / 115 / 130 / 150 g/qm
 - Für spezielle Produktionen, bei denen eine betont natürliche Wirkung beabsichtigt ist, kann ein ungestriche-nes Naturpapier verwendet werden: Munken LYNX von Arctic Paper (Europapier). Dieses passt durch seine leichte Tönung gut zu den beiden genannten gestrichenen Papieren, betont aber durch seine ungestrichene Oberfläche einen natürlichen Ausdruck. – Munken LYNX ist in folgenden Grammaturen lieferbar, die adäquat zum Einsatzzweck bestimmt werden: 80 / 90 / 100 / 120 / 130 / 150 / 170 / 200 / 240 / 300 / 400 g/qm.
 - Für die Bürokommunikation kommen weiße, ungestrichene Papiere mit leichter Tönung zum Einsatz – passend zu den erwähnten Papiersorten.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://alpenverein.it/wp-content/uploads/2024/09/Holy-Crap-Beitrag-1_c-Valentine-He_c-AVS-300x225.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-line illustration of a climber falling from a cliff, surrounded by rocks and mountains, with a snowboard and ice axe mid-air.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, altered perspective, solid, transparent, textured, monotone, grayscale, two tone, action, landscape, abstract, illustration, cartoon, graphic design, fully focused subject, wide angle shot, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://www.alpenverein.de/img/containers/assets/artikel_bilder/skitourenfuehrer-natuerlich-mit-oeffis-boris-storz-1702914789.jpg/43bde9fa6d699c1ae5bd7eefe04a4b29/skitourenfuehrer-natuerlich-mit-oeffis-boris-storz-1702914789.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two skiers pose in front of a snow-covered train labeled 'Oberland' in a mountainous winter landscape.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, blurred, light, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.alpenverein.de/img/containers/assets/artikel_bilder/alpinklettern_adobestock_68806612.jpeg/6cd66cdfc96cfcc723b6ab91900d8322/alpinklettern_adobestock_68806612.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rock climber in a yellow helmet ascends a steep gray rock face, secured by a rope, under natural daylight.
+- Keywords: natural, light on subject, moderate, high angle photo, vertical composition, rule of third, textured, solid, dark, monotone, two tone, grayscale, action, landscape, candid, photorealism, incomplete art, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.alpenverein.de/img/containers/assets/artikel_bilder/buchpras.-bilder-aus-den-alpen-2013_foto-benedikter_5.jpg/b21109471f881c210428cb6be873db43/buchpras.-bilder-aus-den-alpen-2013_foto-benedikter_5.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white portrait of an older man speaking at a podium with microphones, in a formal indoor setting.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, audience perspective, solid, dark, blurred, grayscale, portrait, candid, live stage, photorealism, vintage, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.alpenverein.de/img/containers/assets/artikel_bilder/brunnenkopfhaeuser_wolfgang-ehn.jpg/d5af139d26344772ffbc20fe28b2541b/brunnenkopfhaeuser_wolfgang-ehn.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of rustic cabins nestled on a grassy hillside, framed by pine branches, with distant mountains under a dynamic sky.
+- Keywords: natural, bright, light on subject, high angle photo, framed image, rule of third, blurred, textured, background as frame, autumnal colors, bright colors, analogous colors, landscape, architectural, botanical, photorealism, vintage, incomplete art, wide angle shot, partly focused subject, motion blur, long exposure, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.alpenverein.at/jugend_wAssets/img/Ausbildung/weblication/wThumbnails/2-base-camp-tirol-913d48da-6e4e3d30@ll.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people gather on a grassy lakeshore with scattered paper cutouts, one raising an arm, surrounded by calm green water and trees.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, centered composition, textured, blurred, bright colors, aquatic colors, analogous colors, candid, group, amateur, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.alpenverein.at/portal_wAssets/img/huetten-wege/huettentipps/2026/05_Oeffi-Huetten/weblication/wThumbnails/9f2d07d84e526abgfffe4eb54ca1932b.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny mountain landscape with a wooden alpine hut, green meadows, yellow flowers, and rocky peaks under a blue sky.
+- Keywords: bright, natural, light on subject, high angle photo, framed image, rule of third, textured, background as frame, bright colors, analogous colors, complementary colors, landscape, architectural, amateur, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.alpenverein.de/img/containers/assets/artikel_bilder/abb.-13-expeditionsrucksack-ddr-dav.jpg/b57f3ab405825ce6bc04d9eebf382241/abb.-13-expeditionsrucksack-ddr-dav.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style beige backpack with multiple pockets and lacing, photographed against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright, monotone, analogous colors, pastel colors, product, still-life, staged, vintage, photorealism, historical, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://alpenverein.it/wp-content/uploads/2024/09/DSC03196-300x221.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight people pose indoors with a green banner, holding a coiled orange rope, in a wooden-beamed room.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, wood, textured, solid, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.alpenverein.de/img/containers/assets/artikel_bilder/symbolbild-barrierefreiheit-adobestock.jpeg/6bc0c0f32da4302c8c5172a198d11325/symbolbild-barrierefreiheit-adobestock.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding paper cutouts of a family, including a person in a wheelchair, symbolizing inclusivity and care.
+- Keywords: soft, natural, light on subject, centered composition, point of view shot, vertical composition, blurred, solid, light, monotone, grayscale, pastel colors, still-life, staged, portrait, illustration, graphic design, incomplete art, shallow depth of field, isolated focal point, fully focused subject, negative space, symmetric, soft focus
+

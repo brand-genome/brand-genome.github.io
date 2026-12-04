@@ -530,3 +530,88 @@ visual_term_image_urls: {}
 ##### Appels D Offres Guidelines
 
 - Pour les appels d'offres en Arabie Saoudite, Argentine, Australie, Bahreïn, Belgique, Brésil, Bulgarie, Canada, Chine, Emirat Arabes Unis, Espagne, États-Unis, Finlande, Hongrie, Irlande, Israël, Italie, Lituanie, Luxembourg, Norvège, Nouvelle-Zélande, Oman, Pays Bas, Pologne, Portugal, Qatar, République Tchèque, Roumanie, Royaume Uni, Russie, Singapour, Slovaquie, Suède.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.dalkia.fr/sites/default/files/styles/proof_image/public/2021-12/combustibles-solides-recuperation-dalkia.jpg.webp?itok=MqWoER04" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of an industrial facility with circular tanks and surrounding fields, overlaid with green monochrome and text.
+- Keywords: natural, moderate, colored, bird eye view, high angle photo, centered composition, textured, pattern, solid, monotone, two tone, architectural, landscape, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, low saturation, symmetric
+
+#### Image 2
+
+<img src="https://www.dalkia.fr/sites/default/files/styles/proof_image/public/2021-08/decret-tertiaire-solutions-dalkia.gif.webp?itok=rvE3r7Wz" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green-tinted interior office space with large windows, desks, chairs, and a plant, captured in a centered, bright, and symmetrical composition.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, monotone, colored, grayscale, interior, architectural, still-life, photorealism, graphic design, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, low saturation
+
+#### Image 3
+
+<img src="https://www.dalkia.fr/sites/default/files/styles/job_page_image/public/2021-12/centre-commercial-la-part-dieu_0.jpg.webp?itok=JlFBFSUQ" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green-tinted, pixelated high-angle view of an interior space with a person and architectural elements.
+- Keywords: colored, moderate, light on subject, high angle photo, altered perspective, corner shot, textured, pattern, dark, monotone, grayscale, architectural, interior, abstract, graphic design, pixelated image, illustration, partly focused subject, multiple focal points, wide angle shot, low contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.dalkia.com/sites/default/files/styles/job_page_media_image/public/2022-07/D-EN-Multitechnical_0.jpg.webp?itok=YyiSMB8r" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic showcasing Dalkia's 80+ years of energy optimization, CO2 savings, and multi-technical contracts in France.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, pastel colors, two tone, analogous colors, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.dalkia.com/sites/default/files/styles/card_image/public/2021-07/tour%20chaleur.gif.webp?itok=1CdfF-hi" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green-toned, pixelated image of a cylindrical building with trees and skyline in the background, featuring text on the structure.
+- Keywords: natural, moderate, colored, centered composition, eye level, vertical composition, textured, pattern, gradient, monotone, two tone, architectural, landscape, street, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, pixelated image, high contrast
+
+#### Image 6
+
+<img src="https://www.dalkia.fr/sites/default/files/styles/job_page_image/public/2021-08/technicien-chauffagiste-dalkia.jpg.webp?itok=ewoOEooE" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two workers in hard hats review documents in an industrial setting with a green monochromatic overlay.
+- Keywords: colored, light on subject, moderate, point of view shot, centered composition, audience perspective, blurred, textured, dark, monotone, grayscale, candid, group, architectural, graphic design, photorealism, pixelated image, partly focused subject, shallow depth of field, multiple focal points, low contrast
+
+#### Image 7
+
+<img src="https://www.dalkia.fr/sites/default/files/styles/job_page_image/public/2021-08/technicien-cvc-dalkia.jpg.webp?itok=gu44iSox" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a factory points upward, surrounded by industrial equipment, under bright green-tinted lighting with a pixelated effect.
+- Keywords: bright, colored, light on subject, low angle photo, altered perspective, vertical composition, textured, pattern, monotone, grayscale, architectural, interior, candid, graphic design, pixelated image, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast
+
+#### Image 8
+
+<img src="https://www.dalkia.fr/sites/default/files/styles/job_page_image/public/2023-08/Dalkia_Mock%20up%20technicienne.webp?itok=V8pC_q84" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green-toned promotional banner for Dalkia featuring a smiling worker, bold text, and environmental messaging.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, solid, textured, pattern, monotone, two tone, grayscale, portrait, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, pixelated image, negative space
+
+#### Image 9
+
+<img src="https://www.dalkia.fr/sites/default/files/styles/job_page_image/public/2021-08/maintenance-nucleaire-dalkia.gif.webp?itok=EwA-9N3N" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a nuclear power plant with cooling towers emitting steam, rendered in green monochrome with a pixelated texture.
+- Keywords: bright, natural, colored, bird eye view, high angle photo, centered composition, textured, solid, dark, monotone, grayscale, architectural, landscape, historical, photorealism, graphic design, vintage, wide angle shot, fully focused subject, multiple focal points, pixelated image, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.dalkia.fr/sites/default/files/styles/job_page_image/public/2021-08/trichloramine-piscine-municipale-dalkia.gif.webp?itok=YRxwYKo4" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person crouching by a water edge, reaching out, captured in a green-tinted, pixelated, high-contrast style.
+- Keywords: colored, light on subject, bright, worm eye view, low angle photo, point of view shot, textured, pattern, solid, monotone, grayscale, candid, street, action, graphic design, photorealism, incomplete art, fully focused subject, mid shot, multiple focal points, pixelated image, high contrast, asymmetry
+

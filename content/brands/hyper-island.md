@@ -321,6 +321,91 @@ visual_term_image_urls: {}
 
 - The 40-week Motion Graphics pro­gram is an unique Hyper Island learning experience that takes you on a tour through motion graphic design, editing and...
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://hyperisland.com/hubfs/blog-images/Innovative-thinkers.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses sits at a table with a laptop, microphone, and drink, in a bright, modern office setting.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, framed image, blurred, solid, light, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.hyperisland.com.br/cdn/shop/files/team-retro.png?v=1713377885&amp;width=600" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital team retrospective template with colorful sticky note sections for feedback and action items.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, bright colors, complementary colors, analogous colors, graphic design, abstract, still-life, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.hyperisland.com.br/cdn/shop/files/who-what-when-matrix.png?v=1713378007&amp;width=600" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hand-drawn 'Next Steps' table listing names, tasks, and deadlines in a simple, text-heavy, monochrome format.
+- Keywords: bright, light on subject, natural, vertical composition, centered composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, amateur, abstract, text heavy, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.hyperisland.com.br/cdn/shop/articles/pexels-ann-h-45017-32342292.jpg?v=1758632344&amp;width=1200" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Wooden blocks spelling 'FEEDBACK' arranged in a row on a light textured surface with soft studio lighting.
+- Keywords: soft, studio, light on subject, centered composition, high angle photo, vertical composition, solid, light, textured, monotone, two tone, pastel colors, still-life, product, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://hyperisland.com/hs-fs/hubfs/some_screenshots.jpg?width=800&amp;height=450&amp;name=some_screenshots.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smartphones displaying a sports app interface with scores, leaderboards, and game challenges against a dark gradient background.
+- Keywords: dark, soft, vignette, centered composition, vertical composition, framed image, gradient, solid, monotone, bright colors, complementary colors, product, staged, still-life, graphic design, text heavy, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.hyperisland.com.br/cdn/shop/articles/1736526061196_afd741c6-ade6-4409-b547-29a8469a588d.jpg?v=1761844406&amp;width=1200" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red ant balances on a thread with water droplets, each reflecting vibrant colors, against a blurred, multicolored background.
+- Keywords: bright, natural, light on subject, worm eye view, low angle photo, altered perspective, blurred, gradient, bright colors, complementary colors, sunset colors, macro, still-life, botanical, photorealism, abstract, incomplete art, macro shot, shallow depth of field, isolated focal point, high saturation, high contrast, bokeh effect
+
+#### Image 7
+
+<img src="https://hyperisland.com/hs-fs/hubfs/MA%20Website%20Images/Need%20help%20image.webp?width=379&amp;height=290&amp;name=Need%20help%20image.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two speech bubbles, one orange with a question mark, the other white with three dots, symbolizing a question and response.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, two tone, bright colors, monotone, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.hyperisland.com.br/cdn/shop/files/Mockup_15_Ferramentas_1.png?v=1717506357&amp;width=600" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tablet displays a 'Quick, Draw!' game interface with bold text and illustrations, set against a dark background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, two tone, bright colors, complementary colors, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.hyperisland.com.br/cdn/shop/articles/1736526061196_8baa1c13-2633-49a8-a7b4-bc45365e9fee.jpg?v=1750372006&amp;width=1200" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red ant carries a dewdrop on a thin thread against a vibrant, blurred background with colorful reflections in the droplets.
+- Keywords: bright, natural, light on subject, worm eye view, low angle photo, rule of third, blurred, gradient, bright colors, complementary colors, sunset colors, macro, still-life, botanical, photorealism, abstract, incomplete art, macro shot, shallow depth of field, isolated focal point, high saturation, high contrast, bokeh effect
+
+#### Image 10
+
+<img src="https://hyperisland.com/hs-fs/hubfs/Emiliano%20Vittoriosi%20Unsplash%201.png?width=666&amp;height=500&amp;name=Emiliano%20Vittoriosi%20Unsplash%201.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying a ChatGPT webpage sits on a wooden desk with a coffee cup and a cookbook, under soft natural lighting.
+- Keywords: soft, natural, light on subject, corner shot, high angle photo, rule of third, blurred, wood, textured, bright colors, complementary colors, analogous colors, still-life, interior, product, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

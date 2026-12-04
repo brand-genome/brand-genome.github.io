@@ -279,6 +279,91 @@ visual_term_image_urls: {}
 - if you are using one or more accent color (up to three), please use at least one color from the primary or secondary palette.
 - Do not use a color from the accent palette as the dominant color in the application.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.denvergov.org/files/assets/public/v/1/citywide-marketing/images/denvertv-hero.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nighttime cityscape of Denver with illuminated buildings, overlaid with colorful text promoting DenverTV streaming.
+- Keywords: dark, colored, vignette, panorama view, low angle photo, centered composition, gradient, solid, analogous colors, bright colors, aquatic colors, architectural, landscape, staged, graphic design, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.denvergov.org/files/assets/public/v/3/finance/images/treasury/drop-box.png?dimension=largethumbnail&amp;w=380&amp;h=250" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a Denver County Drop Box Services sign on a textured metal box, with clear text and minimal background distractions.
+- Keywords: moderate, natural, light on subject, high angle photo, corner shot, centered composition, textured, solid, dark, grayscale, monotone, two tone, still-life, product, amateur, text heavy, graphic design, typography, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.denvergov.org/files/assets/public/v/1/auditor/images/denver-labor/tip-credit-form.png?w=1146&amp;h=767" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bilingual employee daily tip record form from Denver Auditor with fields for tip tracking and employer details.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, light, two tone, monotone, grayscale, product, still-life, graphic design, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.denvergov.org/files/assets/public/v/1/emergency-management/images/build-a-kit.png?dimension=largethumbnail&amp;w=380&amp;h=250" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mother and daughter pack emergency supplies into a backpack in a modern kitchen, with text 'SEVERE READY' visible in the corner.
+- Keywords: soft, light on subject, natural, centered composition, audience perspective, vertical composition, wood, textured, dark, bright colors, analogous colors, complementary colors, staged, interior, candid, photorealism, typography, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.denvergov.org/files/assets/public/v/1/global-ccd/images/bg-images/rise-denver_nav-tile.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Sunset over a city skyline with vibrant green trees in the foreground and sunburst effect.
+- Keywords: natural, bright, light glare, high angle photo, centered composition, panorama view, gradient, textured, blurred, sunset colors, bright colors, analogous colors, landscape, architectural, sky, photorealism, illustration, vintage, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, high saturation
+
+#### Image 6
+
+<img src="https://www.denvergov.org/files/assets/public/v/1/safety/images/dsd-disciplinary-flowchart_9-30-21.png?w=3050&amp;h=1738" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart illustrating the disciplinary and appeal processes of the Denver Sheriff Department, with clear text and structured layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, two tone, bright colors, analogous colors, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.denvergov.org/files/assets/public/v/1/global-ccd/images/homepage-features/tatstails2026-feature.jpg?dimension=homepagefeaturecontent&amp;w=380&amp;h=380" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a black dog with sunglasses, floral patterns, and tattoos, set against a textured background with vibrant colors.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, low angle photo, textured, pattern, bright colors, complementary colors, analogous colors, portrait, fashion, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.denvergov.org/files/assets/public/v/1/economic-development/images/workforce/websiteresized-05.png?dimension=largethumbnail&amp;w=380&amp;h=250" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a wheelchair works with a power tool in a workshop, surrounded by tools and equipment, captured in natural light.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, framed image, blurred, textured, wood, analogous colors, bright colors, autumnal colors, candid, portrait, action, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.denvergov.org/files/assets/public/v/1/animal-shelter/images/das_5_7_21-11.jpg?dimension=largethumbnail&amp;w=380&amp;h=250" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tabby cat sits inside a cabinet on a blue cloth, looking directly at the camera with bright green eyes.
+- Keywords: natural, soft, light on subject, centered composition, framed image, high angle photo, blurred, dark, background as frame, analogous colors, two tone, portrait, candid, interior, photorealism, incomplete art, vintage, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.denvergov.org/files/assets/public/v/1/global-ccd/images/navigation-tiles/denver-bike-map_nav-tile.png?dimension=largethumbnail&amp;w=380&amp;h=250" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful transit map with overlapping lines in various hues, showing a dense network over a light grid background.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, transparent, pattern, light, bright colors, complementary colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

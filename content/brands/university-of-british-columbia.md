@@ -80,6 +80,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ubc.ca/_assets/img/okanagan-campus-800x253.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a campus nestled in green hills with mountains in the background during golden hour.
+- Keywords: natural, soft, bright, bird eye view, panorama view, high angle photo, textured, gradient, sunset colors, bright colors, analogous colors, landscape, architectural, interior, photorealism, graphic design, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://parking.ubc.ca/sites/default/files/styles/hero_focal_point_325/public/feature-images/2024-06/parking_feature_image.jpeg?h=68c5e252&amp;itok=PfNypOs2" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a university campus with a clock tower, historic building, and modern structures under golden sunset lighting.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, blurred, gradient, sunset colors, bright colors, analogous colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://www.ubc.ca/_assets/img/about-ubc/benoit_antoine_bacon-1920x700.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed bald man with a beard smiles at the camera against a blurred cityscape background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, transparent, two tone, complementary colors, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://libapps-ca.s3.amazonaws.com/accounts/77535/images/cc.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale graphic with CC and BY symbols, featuring a solid background and centered text elements.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, framed image, solid, gradient, dark, grayscale, monotone, two tone, product, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://it.ubc.ca/sites/default/files/styles/hero_focal_point_325/public/feature-images/2025-04/campus-wide-login-1700x600.jpg.webp?h=8dd7ea19&amp;itok=lvhkbnHO" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle architectural shot of a stone building with greenery, showcasing natural lighting and detailed stonework.
+- Keywords: natural, bright, light on subject, high angle photo, panorama view, rule of third, textured, solid, analogous colors, bright colors, monotone, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.ubc.ca/_assets/img/about-ubc/strategic_plan-480x175.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a campus with green fields, buildings, and surrounding hills under bright natural light.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, solid, gradient, textured, bright colors, analogous colors, sunset colors, landscape, architectural, botanical, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="http://www.ubc.ca/_cache/images/26390-diverse_group_students_walking-370x370_1x.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a wheelchair and a walking man on a paved path, with cyclists in the background on a sunny day.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, bright colors, pastel colors, analogous colors, candid, street, amateur, photorealism, incomplete art, graphic design, fully focused subject, shallow depth of field, multiple focal points, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.ubc.ca/_assets/img/faculty-staff/ubc_ca_image_faculty_staff-hero-1920x700.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat and gloves works with glowing blue equipment, viewed from a low angle in a brightly lit laboratory setting.
+- Keywords: colored, light on subject, bright, low angle photo, point of view shot, altered perspective, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, portrait, action, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://magazine.alumni.ubc.ca/sites/default/files/styles/portrait_270x360_3_4/public/2022-04/MerrymenxChickpeaceRefillery-11_20-039_cropped.jpg?h=db573502&amp;itok=MJt7StYv" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a striped top stands in a bright, minimalist interior with soft natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, blurred, monotone, two tone, pastel colors, portrait, interior, candid, photorealism, incomplete art, text heavy, fully focused subject, shallow depth of field, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://hours.library.ubc.ca/img/hours-locations-header.gif" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, centered typographic image displaying 'Hours & Locations' in a classic serif font on a light background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, typography, graphic design, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

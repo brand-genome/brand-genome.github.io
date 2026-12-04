@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sdsu.edu/news/2025/10/images/aztec-hunger-resizing.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in matching black t-shirts poses on steps in a sunlit courtyard, holding branded items and smiling.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, textured, background as frame, monotone, bright colors, two tone, group, portrait, staged, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://brand.sdsu.edu/_images/zoom/monogram-zoom.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design featuring large, light gray 'SDSU' letters with a teal diamond emblem above reading 'EST. 1897' on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, grayscale, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, low contrast
+
+#### Image 3
+
+<img src="https://brand.sdsu.edu/_images/notebook.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist black and white graphic of three concentric arches on a plain white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, grayscale, two tone, abstract, graphic design, still-life, illustration, wave pattern, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+#### Image 4
+
+<img src="https://president.sdsu.edu/_resources/images/agnes.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with short brown hair, wearing a blazer and gold necklace against a light solid background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, two tone, pastel colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://brand.sdsu.edu/_images/pedbridge2_jimbrady.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern illuminated pedestrian bridge leads toward a lit student union building at twilight, with trees and a clear blue sky in the background.
+- Keywords: light on subject, soft, natural, centered composition, audience perspective, point of view shot, gradient, solid, dark, analogous colors, two tone, sunset colors, architectural, landscape, street, photorealism, text heavy, illustration, wide angle shot, fully focused subject, multiple focal points, long exposure, vanishing point, high contrast
+
+#### Image 6
+
+<img src="https://sacd.sdsu.edu/health-promotion/images/whp-calendar-square.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of a calendar with a checkmark, labeled 'W&HP CALENDAR' on a solid light yellow background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, bright colors, pastel colors, complementary colors, graphic design, illustration, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, negative space
+
+#### Image 7
+
+<img src="https://www.sdsu.edu/news/2026/02/_images/daily-aztec-ribboncutting.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four individuals pose for a group photo at an SDSU event, cutting a ribbon with large scissors in front of a display board.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, dark, textured, monotone, analogous colors, bright colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.sdsu.edu/news/2025/09/images/kristine-in-lab.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling scientist in a lab holding a vial, wearing safety goggles and gloves, with lab equipment and whiteboard in the background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, textured, transparent, bright colors, analogous colors, complementary colors, portrait, candid, staged, photorealism, text heavy, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.sdsu.edu/news/2025/11/images/student-ambassadors.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students in red and black attire pose energetically on a grassy lawn in front of a white Spanish-style building with palm trees.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, textured, background as frame, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://brand.sdsu.edu/_images/ai-library_two-girls.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling women holding drinks pose together outdoors, with blurred background and natural lighting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, background as frame, bright colors, analogous colors, autumnal colors, portrait, candid, group, photorealism, staged, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

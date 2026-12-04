@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://data.shorthand.com/dmjIqcDLty/collections/zwKwCQOEGI/7165383694_83a3006d51_k-thumbnail-thumbnail.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female construction engineer in a white hard hat holds blueprints at a building site with exposed concrete and a crane in the background.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, low angle photo, textured, blurred, dark, monotone, two tone, grayscale, portrait, architectural, staged, photorealism, incomplete art, illustration, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://ifc.shorthandstories.com/from-composting-to-carbon-credits-ar/assets/g99CzsIktL/africa-agriculture5-4000x2250.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gather in a rural outdoor setting, engaging in agricultural or communal activity with tools and containers around.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, illustration, incomplete art, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://ifc.shorthandstories.com/12-people-we-met-in-2024-ar/assets/Dp1i8NBWo1/leadartfinalv3-2560x1440.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of diverse portraits and scenes, including people, tomatoes, and cityscapes, showcasing varied cultures and environments.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, bird eye view, blurred, solid, textured, bright colors, complementary colors, analogous colors, portrait, candid, landscape, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://ifc.shorthandstories.com/empowering-turkiyes-women-entrepreneursAR/index-html/assets/yf6geqke03/dsc00415-min-4096x2736.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a factory setting operates machinery, wearing protective gear and focusing on a task.
+- Keywords: bright, light on subject, soft, rule of third, point of view shot, audience perspective, blurred, textured, light, monotone, two tone, grayscale, candid, interior, action, photorealism, incomplete art, asymmetry, mid shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 5
+
+<img src="https://ifc.shorthandstories.com/malawians-move-towards-a-digital-future/assets/YK2lqqfsR6/malawi-inqdigital-frame-0ms-1920x1080.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a safety uniform walks across a wooden rooftop under a cloudy sky, viewed from behind.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, high angle photo, textured, wood, pattern, bright colors, analogous colors, two tone, architectural, candid, landscape, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
+#### Image 6
+
+<img src="https://ifc.shorthandstories.com/mexicos-blueprint-for-green-buildings/assets/glg7RnbcHz/hero-image-2560x1383.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling couple poses closely together against a textured white wall, exuding warmth and intimacy in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, textured, solid, light, pastel colors, analogous colors, two tone, portrait, staged, interior, photorealism, incomplete art, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://ifc.shorthandstories.com/wired-for-work/assets/ywKoHAyQU6/050_jdot_ifc__sb_0422-4000x2666.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman undergoes biometric verification at a Digital India CSC center, assisted by a staff member.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, framed image, transparent, textured, blurred, bright colors, analogous colors, complementary colors, candid, street, portrait, text heavy, photorealism, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://ifc.shorthandstories.com/financial-returns-on-equity-investments-in-infrastructure-in-emerging-markets-and-developing-economies/assets/u1B5ABqO8E/shutterstock_2315713121-4096x2185.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic digital cityscape with glowing blue binary code and upward arrows, rendered in a monochromatic blue gradient.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, blurred, monotone, aquatic colors, analogous colors, abstract, architectural, graphic design, illustration, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://ifc.shorthandstories.com/how-private-capital-by-and-for-women-can-be-good-for-business/assets/sOxrHy7pMF/mongolia-0530-750x422.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a patterned blazer smiles while looking out a window overlooking a cityscape with green hills in the distance.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, framed image, blurred, transparent, textured, pastel colors, analogous colors, two tone, portrait, staged, interior, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://ifc.shorthandstories.com/improving-access-to-essential-medicines-through-local-manufacturing-in-africa-copy/assets/8v8DBxWInD/11135215-1820x1227.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat pours liquid into glassware, surrounded by lab equipment in a bright, modern laboratory setting.
+- Keywords: bright, light on subject, soft, framed image, centered composition, audience perspective, blurred, transparent, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

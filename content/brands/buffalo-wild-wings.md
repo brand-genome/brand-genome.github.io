@@ -301,6 +301,67 @@ visual_term_image_urls: {}
 - Overuse this graphic element
 - Use as a substitution for the Buffalo Wild Wings logo
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/6dxmiqksdkqb/4pzMFf7HyfDgBR1vOCthaJ/aeadc7760dc925cade3c233f58b2173d/DAT-BWW_Flame_Solid_White.webp?fm=avif&amp;w=960&amp;q=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white outline of a flame-like or leaf-like shape on a transparent background, resembling a graphic design or abstract illustration.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, transparent, solid, light, monotone, grayscale, two tone, abstract, still-life, graphic design, incomplete art, illustration, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, low contrast
+
+#### Image 2
+
+<img src="https://foundation.buffalowildwings.com/wp-content/uploads/2023/10/0536BGCABWW062823-1-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children in team shirts pose with a trophy at a table, smiling and making hand gestures during an event.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://foundation.buffalowildwings.com/wp-content/uploads/2020/02/cheering.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful young girl in a yellow shirt cheers with pom-poms, smiling widely in a lively indoor setting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, dark, bright colors, analogous colors, complementary colors, candid, portrait, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://foundation.buffalowildwings.com/wp-content/uploads/2020/02/home-team-advantage-image.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five young cheerleaders in black and yellow 'All Stars' uniforms pose with purple pom-poms indoors.
+- Keywords: bright, light on subject, soft, centered composition, low angle photo, vertical composition, textured, solid, light, bright colors, complementary colors, two tone, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://foundation.buffalowildwings.com/wp-content/uploads/2020/02/why-youth-access-to-sports-image-300x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of young boys in 'All Stars' jerseys with three adult coaches, posing outdoors on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, vertical composition, blurred, textured, bright colors, complementary colors, two tone, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://foundation.buffalowildwings.com/wp-content/uploads/2020/02/all-stars-photo-300x300.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful young boy in an 'All Stars' jersey raises his arms in celebration outdoors, with a blurred background.
+- Keywords: natural, light on subject, soft, low angle photo, centered composition, vertical composition, blurred, textured, light, bright colors, complementary colors, analogous colors, portrait, candid, action, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://foundation.buffalowildwings.com/wp-content/uploads/2020/02/team-up-for-kids-photo.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four girls posing together, wearing team jerseys and t-shirts, smiling in a brightly lit indoor setting.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, audience perspective, solid, bright, textured, bright colors, complementary colors, analogous colors, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

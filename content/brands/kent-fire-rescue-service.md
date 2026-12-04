@@ -271,3 +271,88 @@ visual_term_image_urls: {}
 - The following points should be adhered to: 03.08 Maintain minimum space around the logotype. See section 03.08.
 - Use only the colours from the corporate palette. See section 01.02.
 - The headings on all slides should be the ones shown below. Photos should be used sparingly and as shown.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/styles/wide/public/dam/images/1_Offices_and_Shops_Gov_UK%20saved%20at%2050%25_0.jpg?itok=cYyBbacF" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue gradient background with white smoke-like texture and vertical text reading 'fire safety risk assessment' for offices and shops by HM Government.
+- Keywords: soft, moderate, colored, vertical composition, centered composition, altered perspective, gradient, blurred, textured, monotone, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, shallow depth of field, motion blur, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/styles/wide/public/dam/images/fire%20alarms.jpg?itok=5hrIUOp1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red fire alarm with 'BREAK GLASS PRESS HERE' text mounted on a textured white wall.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, bird eye view, textured, solid, light, bright colors, two tone, complementary colors, still-life, product, interior, text heavy, graphic design, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/styles/wide/public/dam/images/Caravan%20park%20.jpeg?itok=OOu3mL_7" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of white caravans parked on grass beside a gravel path under a clear blue sky.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, horizontal composition, textured, gradient, monotone, bright colors, analogous colors, landscape, candid, amateur, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/styles/wide/public/dam/images/RiskAssessment-%20AdobeEdited_0.jpg?itok=RTF1qBoj" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of a man with a giant pencil checking a risk assessment clipboard with a magnifying glass and exclamation mark.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, illustration, graphic design, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/styles/wide/public/dam/images/Event%20for%20Martyn%27s%20law%203.jpeg?itok=dMmi5MBp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden signpost with directional arrows pointing to festival areas like Main Arena, VIP, and Outdoor Stage, set against a blurred green background with colorful flags.
+- Keywords: bright, natural, light glare, low angle photo, centered composition, point of view shot, blurred, textured, bright colors, pastel colors, analogous colors, still-life, candid, amateur, text heavy, typography, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/styles/wide/public/dam/images/FireRiskAssessor%20-%20AdobeEdited.jpg?itok=f-xfuj7a" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person fills out a document in a binder with fire extinguishers in the blurred background, suggesting a safety inspection.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, centered composition, blurred, wood, textured, bright colors, complementary colors, analogous colors, candid, staged, interior, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/styles/wide/public/dam/images/51189332023_bf19d3a3c1_o.jpg?itok=UILGBmy-" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A healthcare professional reviews documents with an elderly man seated on a patterned sofa in a bright, home-like setting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, pattern, textured, bright colors, analogous colors, two tone, candid, portrait, interior, photorealism, text heavy, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/styles/wide/public/dam/images/AdobeStock_320288714_3.jpeg?itok=H67fG77P" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down view of fire safety equipment and evacuation plans on a white surface, including a smoke detector and alarm.
+- Keywords: bright, studio, light on subject, bird eye view, high angle photo, centered composition, solid, light, bright colors, two tone, complementary colors, still-life, product, staged, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/styles/wide/public/dam/images/Flood-Wardens.jpg?itok=8y_bXBsI" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Flood Wardens in high-visibility jackets observe a water level marker near a bridge in a park setting.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, centered composition, textured, blurred, background as frame, bright colors, two tone, analogous colors, candid, street, amateur, photorealism, text heavy, typography, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.kent.fire-uk.org/sites/default/files/inline-images/Map%20layers%20for%20website%20%28February%202017%29.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of Kent, England, with labeled towns and locations marked by diamond symbols on a light green background.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, light, transparent, monotone, pastel colors, two tone, landscape, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+

@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://accessories.jaguar.com/media/1240/france-e-pace-desktop.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red sports car with a roof box drives on a highway, captured from a high angle with natural lighting and a blurred background.
+- Keywords: natural, bright, light on subject, high angle photo, bird eye view, rule of third, textured, blurred, dark, bright colors, complementary colors, analogous colors, product, action, staged, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://shop.jaguar.com/media/wysiwyg/Optimise/Jaguar/Modlux-Jaguar/JLifestyle-03.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dynamic close-up of a glowing red and yellow light trail on a dark blue background, suggesting motion and speed.
+- Keywords: colored, light on subject, bright, corner shot, altered perspective, low angle photo, blurred, gradient, dark, complementary colors, bright colors, two tone, abstract, action, product, graphic design, wave pattern, incomplete art, motion blur, unfocused subject, shallow depth of field, long exposure, motion capture, high contrast
+
+#### Image 3
+
+<img src="https://www.jaguar.com/content/dam/jdx/global/x260/24my/int/X26024GL_303101393_007.jpg.res/JLRHASH53B5FB4E0AEED66DD21F5D5D3F4A58ADCEB77FE5/X26024GL_303101393_007.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of geometric shapes illuminated with blue and purple light, creating a futuristic, abstract pattern with shallow depth of field.
+- Keywords: dark, colored, light on subject, corner shot, altered perspective, vertical composition, blurred, pattern, monotone, analogous colors, two tone, abstract, still-life, product, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.jaguar.com/content/dam/dual-brand/global/25my/customer-care/int/JAG25GL_303101946_008_FEMALE.jpg.res/JLRHASHA17B1AC8A830B3555E3EFD33562781E112056D09/JAG25GL_303101946_008_FEMALE.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mechanic in gloves holds a car brake disc under blue neon lighting, highlighting automotive repair in a studio setting.
+- Keywords: colored, light on subject, studio, high angle photo, centered composition, point of view shot, dark, blurred, solid, monotone, aquatic colors, two tone, staged, product, still-life, photorealism, graphic design, illustration, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://media.cdn-jaguarlandrover.com/api/v2/images/106497/w/640/h/360.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek blue sports car in motion at night, illuminated by vibrant purple and blue lights with a blurred urban background.
+- Keywords: colored, light on subject, dark, low angle photo, corner shot, rule of third, blurred, gradient, monotone, analogous colors, aquatic colors, product, action, staged, photorealism, incomplete art, graphic design, motion blur, isolated focal point, shallow depth of field, long exposure, motion capture, high contrast
+
+#### Image 6
+
+<img src="https://shop.jaguar.co.uk/media/catalog/product/cache/38244231b37e0530de4a1f8846d67e2f/1/4/14738b52aa4bca900ae6686c60537619_1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black toy car with glossy finish, photographed in studio lighting on a white reflective surface.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, high angle photo, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://www.jaguar.com/content/dam/dual-brand/global/25my/customer-care/int/JAG25GL_303101946_007.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a luxury car wheel under blue lighting with red laser lines, framed by a dark industrial setting.
+- Keywords: colored, light on subject, studio, framed image, centered composition, vertical composition, dark, blurred, solid, monotone, analogous colors, product, staged, abstract, photorealism, graphic design, incomplete art, close up shot, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.jaguar.com/content/dam/dual-brand/global/25my/customer-care/int/JAG25GL_303101946_005_16x9.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a dial gauge measuring a metallic surface under blue lighting, with blurred background and sharp focus on the instrument.
+- Keywords: colored, light on subject, light glare, corner shot, low angle photo, altered perspective, blurred, textured, dark, monotone, aquatic colors, analogous colors, still-life, product, staged, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, close up shot, high contrast, asymmetry, motion blur
+
+#### Image 9
+
+<img src="https://media.cdn-jaguarlandrover.com/api/v2/images/34554/w/1216/h/684.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver Jaguar SUV drives along a coastal road at sunset, with blurred motion and scenic background.
+- Keywords: natural, light on subject, soft, rule of third, low angle photo, centered composition, blurred, gradient, textured, sunset colors, analogous colors, monotone, product, staged, action, photorealism, graphic design, illustration, motion blur, fully focused subject, shallow depth of field, motion capture, high contrast, negative space
+
+#### Image 10
+
+<img src="https://media.cdn-jaguarlandrover.com/api/v2/images/119486/w/1024/h/416.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek Jaguar Formula E race car with sponsor logos, displayed in a studio setting with reflective flooring and patterned background.
+- Keywords: studio, bright, light on subject, centered composition, low angle photo, rule of third, pattern, textured, gradient, monotone, two tone, high contrast, product, staged, action, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, vignette, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

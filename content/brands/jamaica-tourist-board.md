@@ -298,6 +298,91 @@ visual_term_image_urls: {}
 
 - The design of the JAMAICA trade booth reflects the Heartbeat campaign. The iconic wordmark is lit up in Rhodamine Red light and dominates the entrance of the booth to be seen from far and up close. The interior of the booth is occupied by digital boards of various Jamaicans whose music and heartbeats are eternally imbedded into Jamaican music represented by the outsized headphone set combined with heartbeat/music element that speaks to JAMAICA's influence on the world's culture. he campaign pillars are prominently displayed, along with a few exotic Jamaican plants And wood panels -creating a warm inviting environment. The floor has 2 component white dotted marble representing Jamaican sand/rocky-shores against the black reflective marble that would act like a water line. The ceiling is not fully closed keeping the booth light and breezy to nod to our might island.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mot.gov.jm/sites/default/files/styles/470x320/public/2023-12/SNP_5154_0.jpg?itok=wPzA3io8" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An airplane receives a water salute on the tarmac under a clear blue sky, with airport vehicles and control tower in the background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, audience perspective, solid, textured, bright colors, analogous colors, complementary colors, action, landscape, sky, photorealism, symmetric, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_188,q_65,w_640/v1/clients/jamaica/2019_Westmoreland_NegrilBeachaerial_1_04d825d5-8dc4-4fdd-be1d-1048984cd058.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a tropical beach with white sand, turquoise water, palm trees, and lounge chairs arranged neatly along the shore.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, aquatic colors, pastel colors, landscape, candid, staged, photorealism, wave pattern, symmetric, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast
+
+#### Image 3
+
+<img src="https://lcms-mysql-server.s3.us-east-2.amazonaws.com/jtbonline.org/wp-content/uploads/20260427145938/image-41-300x200.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six people, including a man speaking into a microphone, gathered outdoors under a tent in bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, solid, bright colors, analogous colors, two tone, group, candid, amateur, photorealism, text heavy, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_188,q_65,w_640/v1/clients/jamaica/jtb_caves_b7e51d41-8ebc-4a74-898c-77e952afadfe.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit cave interior with stone formations, illuminated pathways, and natural rock textures, viewed from a wide-angle perspective.
+- Keywords: dark, soft, light on subject, panorama view, framed image, audience perspective, textured, background as frame, monotone, analogous colors, autumnal colors, landscape, interior, historical, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.jtbonline.org/wp-content/uploads/Kn_bl_Spanish-Town-Cathedral51.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red brick Gothic-style church with arched windows, surrounded by greenery under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, textured, solid, analogous colors, bright colors, monotone, architectural, historical, amateur, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_188,q_65,w_640/v1/clients/jamaica/Blue_Mountains_4_6c05c3e2-3c26-4b22-9983-0f283b91415f.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of lush green hills and valleys with palm trees and a river under an overcast sky.
+- Keywords: natural, soft, moderate, panorama view, bird eye view, high angle photo, textured, blurred, dark, monotone, analogous colors, low saturation, landscape, botanical, photorealism, vintage, wide angle shot, multiple focal points, partly focused subject, low contrast, asymmetry
+
+#### Image 7
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_188,q_65,w_640/v1/clients/jamaica/DSC_1778_964e410a-f620-44fb-bc30-bed2b825c12e.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three fried food items with sauce on a white plate, set against a blurred blue ocean and sky background.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, blurred, solid, bright colors, aquatic colors, complementary colors, still-life, product, landscape, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.mot.gov.jm/sites/default/files/styles/470x320/public/dfs_3361.jpg?itok=W0oabO7c" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit stands at a podium with a microphone, smiling, in front of a crest at the Monego Bay Convention Centre.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, audience perspective, solid, textured, light, monotone, two tone, pastel colors, portrait, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, neutral density filter
+
+#### Image 9
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_188,q_65,w_640/v1/clients/jamaica/IMG_2180_a7066e0e-c8f6-4a6b-b6a6-21cb19f784e1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A joyful bridal party in pink dresses poses outdoors with colorful bouquets, smiling brightly in a natural, sunlit garden setting.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, audience perspective, blurred, textured, bright colors, pastel colors, analogous colors, bridal, group, portrait, photorealism, staged, graphic design, shallow depth of field, bokeh effect, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.jtbonline.org/wp-content/uploads/pa_at_Reach-Falls04-768x514.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children playing with balloons in a clear pool at a waterfall, enjoying a sunny day outdoors.
+- Keywords: natural, bright, light on subject, eye level, centered composition, rule of third, textured, blurred, bright colors, aquatic colors, complementary colors, candid, action, group, photorealism, natural scene, live stage, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, natural lighting
+
+
 ## Additional Properties
 
 | Property | Value |

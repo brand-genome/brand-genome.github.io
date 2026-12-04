@@ -421,3 +421,88 @@ visual_term_image_urls: {}
 
 - ## INSTAGRAM GRID
 - [Figure description: **Chandler City Instagram Profile Overview** - The image replicates an Instagram profile page for the city of Chandler, Arizona, with a clean, white background and a layout typical of the platform. At the top, there is a circular profile picture featuring a blue and white emblem or logo with stylized sun rays or a sunrise over a landscape, representing the city. To the right of the profile picture, the username 'cityofchandler' is displayed, along with a blue 'Follow' button, the account's name 'City of Chandler, Arizona,' and a short bio describing the city as 'Progressive, upbeat, eco-friendly, low-carbon, community-oriented, innovative, and active.' Below, the profile shows engagement metrics: '2,084 posts,' '47.4K followers,' and '157 following.' The main section consists of a grid of nine images representing diverse content related to Chandler. The top row includes: a photo of a community or city scene, a dog indoors with large windows in the background, and an event poster for February 6 at Chandler Center for the Arts featuring two individuals speaking or performing. The second row showcases: a sunset over a water body with vibrant sky colors, a promotional image for 'CULTURAL diversity' with the city skyline behind, and a culinary scene of a meal with multiple dishes. The bottom row displays: an individual in casual outdoor attire with a cap, a colorful nighttime cityscape with illuminated buildings, and a close-up of a hand holding a burger with fresh toppings. The overall aesthetic emphasizes community, culture, and vibrant city life, with a balanced arrangement of images highlighting various aspects of Chandler.]
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.chandleraz.gov/sites/default/files/inline-images/PW-kid-with-artwork-on-garbage-truck_0.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A boy stands in front of a green recycling truck with a child's drawing on the back, under bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, solid, dark, bright colors, analogous colors, two tone, candid, amateur, street, illustration, cartoon, text heavy, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_424,q_65,w_640/v1/clients/chandler/Intel_West_Chandler_Campus__9413e7c4-61e7-417a-865d-9b4cf38d791f.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of an industrial complex with surrounding desert landscape and distant mountains under bright daylight.
+- Keywords: bright, natural, hard, bird eye view, high angle photo, panorama view, textured, blurred, monotone, bright colors, analogous colors, architectural, landscape, interior, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 3
+
+<img src="https://www.chandleraz.gov/sites/default/files/2026-05/27_flags_web.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: American flags with informational plaques displayed outdoors, set against a blurred background of trees and buildings.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, transparent, bright colors, complementary colors, analogous colors, historical, still-life, staged, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_383,q_65,w_640/v1/crm/chandler/DSC010100-e54418875056a36_e5441bde-5056-a36a-0b9ebcb00ddd1d7c.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Visitors explore a museum hallway with historical black-and-white photos and a digital display advertising Saturday family programs.
+- Keywords: moderate, natural, light on subject, audience perspective, rule of third, vertical composition, textured, pattern, dark, grayscale, monotone, two tone, candid, interior, historical, vintage, text heavy, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,g_xy_center,h_383,q_65,w_640,x_568,y_320/v1/clients/chandler/Page_Share_Choose_Chandler_Holiday_Pass_13950f50-b6ce-4ed8-9e39-94c845423796.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A festive graphic promoting 'Choose Chandler for the Holidays' with colorful, blurred holiday lights in the background and text overlay.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, gradient, bright colors, pastel colors, complementary colors, still-life, abstract, product, typography, graphic design, text heavy, shallow depth of field, bokeh effect, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.chandleraz.gov/sites/default/files/aqua-fit-class.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children swimming in a pool lined with umbrellas and lounge chairs under a clear blue sky.
+- Keywords: bright, natural, light on subject, high angle photo, rule of third, centered composition, textured, solid, bright colors, aquatic colors, analogous colors, candid, group, amateur, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 7
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_188,q_65,w_640/v1/clients/chandler/DJI_0024_c065748b-5a3e-4bf2-bbb1-7097d16c8182.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a suburban park with green fields, trees, playgrounds, and surrounding residential areas under bright sunlight.
+- Keywords: bright, natural, hard, bird eye view, panorama view, high angle photo, textured, solid, bright colors, analogous colors, complementary colors, landscape, architectural, amateur, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 8
+
+<img src="https://www.chandleraz.gov/sites/default/files/2024-05/recycling-and-trash.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green and white recycling and trash truck is parked on a sunny street, with a driver visible inside and a text overlay reading 'Recycling and Trash'.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, textured, blurred, bright colors, two tone, complementary colors, street, action, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,h_424,q_65,w_640/v1/clients/chandler/South_Mountain_Credit_Teresa_Bitler_e3095a48-c262-4d2b-8524-b5fdb7b82e78.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, natural desert landscape with saguaro cacti, rocky terrain, and distant mountains under a clear blue sky.
+- Keywords: bright, natural, hard, high angle photo, rule of third, centered composition, textured, gradient, analogous colors, bright colors, two tone, landscape, botanical, amateur, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,g_xy_center,h_383,q_65,w_640,x_4283,y_3718/v1/clients/chandler/Veterans_Oasis_park_508d3adc-357e-49ac-aa7c-ab8766eb35c7.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people walking along a lakeside path surrounded by trees and desert vegetation with a mountain in the background.
+- Keywords: natural, bright, soft, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, autumnal colors, landscape, candid, botanical, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+

@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.aam-us.org/wp-content/uploads/2026/04/AI-MENTAL-HEALTH-ARTICLE.jpg?resize=850%2C425" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An AI robot and a distressed man sit facing each other in a minimalist setting, symbolizing mental health support through artificial intelligence.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, gradient, pastel colors, two tone, analogous colors, illustration, abstract, staged, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.aam-us.org/wp-content/uploads/2023/03/Beth-AM19-Futuring-Workshop-edited-1.jpg?resize=1024%2C576" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaking into a microphone on stage, holding a remote, wearing a vest with a graphic, against a wooden panel background.
+- Keywords: light on subject, moderate, soft, rule of third, vertical composition, audience perspective, pattern, textured, wood, monotone, two tone, analogous colors, live stage, portrait, candid, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.aam-us.org/wp-content/uploads/2023/02/AdobeStock_124638534-edited-1.jpeg?w=4476" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stack of white papers with colorful paper clips, arranged in a wave-like shape against a plain light background.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, vertical composition, solid, light, monotone, grayscale, two tone, still-life, product, staged, photorealism, incomplete art, wave pattern, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.aam-us.org/wp-content/uploads/2023/03/AdobeStock_537580828.jpeg?resize=8256%2C5504" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair and glasses takes a selfie in an art gallery, smiling in front of framed abstract paintings.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, rule of third, solid, light, blurred, pastel colors, analogous colors, bright colors, selfie, portrait, candid, photorealism, incomplete art, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.aam-us.org/wp-content/uploads/2026/03/Penny-medium.jpg?resize=1024%2C731" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, top-down view of a circular marble surface with radial lines and a coin at the center.
+- Keywords: moderate, natural, light on subject, bird eye view, centered composition, vertical composition, textured, pattern, dark, monotone, analogous colors, still-life, architectural, abstract, photorealism, vintage, symmetric, fully focused subject, close up shot, isolated focal point, vanishing point, high contrast
+
+#### Image 6
+
+<img src="https://www.aam-us.org/wp-content/uploads/2025/03/web-1280x7203-1.jpg?w=1280" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A framed illustration of a layered, complex ecosystem with text overlays, alongside logos and titles for a museum forecasting report.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, transparent, bright colors, analogous colors, autumnal colors, still-life, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.aam-us.org/wp-content/uploads/2018/08/mphoto-scaled-e1606162404392.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with gray hair in a red jacket, photographed against a neutral gray background in a professional studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, two tone, bright colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.aam-us.org/wp-content/uploads/2023/01/admin-ajax.jpg?resize=400%2C267" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles at a camera during an event registration, with a backdrop displaying 'AAM REGISTRATION' and green banners.
+- Keywords: natural, light on subject, soft, point of view shot, audience perspective, centered composition, blurred, textured, bright, bright colors, analogous colors, complementary colors, portrait, candid, amateur, text heavy, photorealism, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.aam-us.org/wp-content/uploads/2019/12/Screen-Shot-2019-12-04-at-1.36.08-PM.png?w=791&amp;resize=791%2C1024" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teal-toned graphic design cover for a museum volunteer program guide, featuring line art of a group and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, gradient, monotone, two tone, aquatic colors, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.aam-us.org/wp-content/uploads/2026/04/1.Group_.jpg?w=800" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together in a museum gallery in front of a large abstract painting and a map display.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, textured, wood, solid, bright colors, analogous colors, autumnal colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, neutral density filter
+
+
 ## Additional Properties
 
 | Property | Value |

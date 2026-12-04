@@ -250,3 +250,88 @@ visual_term_image_urls: {}
 ##### Direct Mailer
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/008/417/henreihin03.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of various food, product, and lifestyle images showcasing vibrant colors and professional studio lighting.
+- Keywords: bright, studio, light on subject, centered composition, bird eye view, high angle photo, solid, blurred, light, bright colors, analogous colors, complementary colors, product, still-life, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, high saturation, negative space
+
+#### Image 2
+
+<img src="https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/006/918/panhureltuto.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustrated poster promoting citizen participation in city development, featuring cartoon characters and Japanese text.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, gradient, solid, pastel colors, bright colors, analogous colors, illustration, graphic design, cartoon, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/001/703/r5aaa.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three framed paintings displayed on a dark wall in a gallery, illuminated by spotlights, with a wooden ceiling and tiled counter below.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, framed image, dark, textured, solid, analogous colors, bright colors, autumnal colors, interior, still-life, architectural, illustration, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://brand.city.nagareyama.chiba.jp/wp-content/uploads/2024/01/DSC09463_w1558h1306.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child in a cap holds an adult's hand outdoors, with a blurred leafy background and soft natural lighting.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, light, pastel colors, analogous colors, bright colors, candid, portrait, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/000/007/2019_shichoupic.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit and tie against a solid green background, evenly lit and sharply focused.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, monotone, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/050/842/tasukete3.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split-panel illustration with two white figures against starry backgrounds, featuring Japanese text promoting mental health awareness.
+- Keywords: dark, soft, light on subject, vertical composition, centered composition, altered perspective, gradient, textured, two tone, monotone, galaxy colors, abstract, illustration, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, silhouette
+
+#### Image 7
+
+<img src="https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/028/216/sou24.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pastel-colored informational poster with illustrated characters and contact numbers for mental health support services.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, pastel colors, bright colors, two tone, graphic design, illustration, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/019/980/suido.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based diagram illustrating types of water supply systems in Japan, with hierarchical branching structure and Japanese labels.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/037/131/chatbot.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Screenshots of a LINE chat interface for a city service, showing menu options and automated responses in Japanese.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, pastel colors, two tone, product, graphic design, abstract, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/054/707/20260611.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magazine cover featuring a smiling elderly woman and a younger woman, promoting home life support services with text-heavy design and soft lighting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, light, textured, pastel colors, bright colors, analogous colors, portrait, candid, staged, graphic design, text heavy, typography, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+

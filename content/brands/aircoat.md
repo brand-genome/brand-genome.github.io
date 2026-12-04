@@ -212,3 +212,88 @@ visual_term_image_urls: {}
 - When using illustrations, prefer modern flat or isometric design.
 - When showing ships, avoid pictures showing dark smoke coming out of the funnels.
 - When showing ships, prefer pictures showing the backwash of the ship to highlight speed.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://aircoat.eu/wp-content/uploads/2021/11/MicrosoftTeams-image-450x253.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant event agenda poster with a pink and blue gradient background, featuring text-heavy layout and logos for a final event.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, bright colors, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, high saturation, symmetric
+
+#### Image 2
+
+<img src="https://aircoat.eu/wp-content/uploads/2022/03/previewvideoContainer-450x252.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large ship under maintenance with scaffolding, viewed from below in a shipyard setting.
+- Keywords: natural, moderate, light on subject, low angle photo, vertical composition, centered composition, textured, solid, dark, monotone, two tone, architectural, industrial, amateur, photorealism, incomplete art, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://aircoat.eu/wp-content/uploads/2021/01/aircoat-benefits2-v2.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a magnifying glass over arrows and a building, symbolizing inspection or growth in a business context.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, altered perspective, transparent, solid, light, bright colors, complementary colors, two tone, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, cut-out
+
+#### Image 4
+
+<img src="https://aircoat.eu/wp-content/uploads/2021/01/salvinia-infographic_for_web-1440x709.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic illustrating the development and application of AIRCOAT foil inspired by Salvinia floating fern for ship hulls.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, dark, transparent, bright colors, complementary colors, analogous colors, illustration, graphic design, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://aircoat.eu/wp-content/uploads/2021/01/aircoat-benefits-Artboard-3-450x232.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated diagram showing a transformation process with two magnified containers, arrows indicating flow, and color-coded elements.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, complementary colors, two tone, illustration, graphic design, abstract, cartoon, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://aircoat.eu/wp-content/uploads/2021/01/salvinia-effect-290x290.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular diagram showing Salvinia plants with air pockets under water, labeled with text in a stylized, illustrative design.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, gradient, light, bright colors, analogous colors, aquatic colors, botanical, still-life, abstract, illustration, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://aircoat.eu/wp-content/uploads/2021/01/salvinia-effect_smaller.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular diagram showing Salvinia plants with air pockets under water, labeled with text in a stylized, illustrative design.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, gradient, light, bright colors, analogous colors, aquatic colors, botanical, still-life, abstract, illustration, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://aircoat.eu/wp-content/uploads/2021/01/aircoat-benefits-Artboard-5-450x232.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two stylized ships, one red and one green, communicate via wireless signals with arrows indicating data exchange.
+- Keywords: bright, light on subject, soft, centered composition, bird eye view, high angle photo, solid, transparent, bright colors, complementary colors, two tone, illustration, graphic design, abstract, cartoon, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://aircoat.eu/wp-content/uploads/2021/10/previewvideoMalta-450x252.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two boats moving across calm waters, leaving trails, with a distant shoreline and lighthouse under overcast skies.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, rule of third, textured, gradient, dark, monotone, aquatic colors, grayscale, landscape, action, amateur, photorealism, wave pattern, incomplete art, wide angle shot, multiple focal points, fully focused subject, motion capture, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://aircoat.eu/wp-content/uploads/2021/01/aircoat-benefits-Artboard-2-1440x743.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated graphic showing a transformation from red to green, with magnifying glasses and arrows indicating a process or change.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, high angle photo, solid, transparent, bright colors, complementary colors, two tone, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+

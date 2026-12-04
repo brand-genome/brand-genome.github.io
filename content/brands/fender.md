@@ -246,6 +246,91 @@ visual_term_image_urls: {}
 - The Fender logos and typefaces should never appear in any colors other than those specified. If the logo appears in any colors other than those designated in this guide, the branded item will be held in violation of the FMIC logo and style standards.
 - Please send art pending approval to: LICENSING Brian Tedeschi Director of Business Development (480) 845-5453 | btedeschi@fender.com
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.spectrumcustomizer.com:443/assets/client/fender/thumbnails/stratocaster-orientation-right-handed.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white electric guitar with a black pickguard and maple fretboard, photographed against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.fender.com/cdn-cgi/image/format=auto,resize=height=auto,width=850/https://www.fmicassets.com/Damroot/eCommPNG/10142/0730155403_fen_acc_frt_1_nr.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a Fender Classic Core electric guitar string package with light green background and black text.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, gradient, light, monotone, pastel colors, aquatic colors, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://cdn.spectrumcustomizer.com:443/assets/client/fender/thumbnails/jazz-bass-orientation-right-handed.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white electric bass guitar with a black pickguard and maple fretboard, displayed against a plain light background.
+- Keywords: bright, studio, light on subject, centered composition, horizontal composition, point of view shot, solid, light, transparent, two tone, monotone, pastel colors, product, still-life, staged, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, cut-out
+
+#### Image 4
+
+<img src="https://www.fender.com/cdn-cgi/image/format=auto,resize=height=auto,width=850/https://www.fmicassets.com/Damroot/eCommPNG/10052/0234611000_fen_pdl_bck_1_nr.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up studio shot of a black guitar pedal with input/output jacks, knobs, and DC power input, against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/r1mvpfown1y6/5faKq5UxgqEKld0if9TOJe/43f0ee5d0199799ff6b64aa939a997a1/AULV_CenterAlign_Stack.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.fender.com/cdn-cgi/image/format=auto,resize=height=auto,width=100/https://www.fmicassets.com/Damroot/eCommPNG/10131/0142660506_fen_ins_fbd_1_nr.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Fender electric guitar with a Pac-Man arcade game design, featuring pixelated characters and score text.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, cartoon, pixelated image, fully focused subject, close up shot, isolated focal point, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.fender.com/cdn-cgi/image/format=auto,resize=height=auto,width=850/https://www.fmicassets.com/Damroot/eCommPNG/10001/7711007000_merch_back_001_nr.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beige fabric storage box with a top handle, shown against a plain background in a studio-style product shot.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, corner shot, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/mdpgzc1lmx9t/5gvKGKChW5qgBrhSgLthkL/ef3a76935d68b8b1146c8c6562a4549d/starcaster_body_plp_tile.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cream-colored semi-hollow electric guitar with f-holes, a single humbucker pickup, and a white pickguard, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, pastel colors, two tone, product, still-life, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.fender.com/cdn-cgi/image/format=auto,resize=height=auto,width=100/https://www.fmicassets.com/Damroot/eCommPNG/10018/0235150000_fen_pdl_dtl_3_nr.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a gold-colored guitar effects pedal with illuminated display, footswitches, and control knob.
+- Keywords: bright, studio, light on subject, corner shot, high angle photo, centered composition, solid, light, transparent, monotone, two tone, bright colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cdn.spectrumcustomizer.com:443/assets/client/fender/thumbnails/acoustasonic-telecaster-orientation-right-handed.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Fender acoustic-electric guitar with a wooden fretboard and pickguard, displayed against a plain light background.
+- Keywords: bright, studio, light on subject, centered composition, horizontal composition, point of view shot, solid, transparent, light, monotone, two tone, pastel colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -85,6 +85,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.smithsonian.com/static/smithsonian/img/navpromo_donate.b638abd262f0.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Pink magnolia blossoms frame a historic brick tower with overlaid donation text promoting support for the Smithsonian.
+- Keywords: natural, soft, moderate, framed image, centered composition, low angle photo, blurred, textured, background as frame, pastel colors, analogous colors, bright colors, architectural, botanical, landscape, text heavy, graphic design, typography, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://th-thumbnailer.cdn-si-edu.com/05x6G74qO6Qi9TjLNiwR9LHrXYg=/580x340/filters:focal(2025x1350:2026x1351)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/65/1e/651e7a00-2459-4cd9-b0bf-73d22729a386/crf-smithsonian-250719-090.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver fox sits alert on a rocky surface with a blurred forest background, captured in natural light.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, centered composition, blurred, textured, dark, monotone, analogous colors, grayscale, wildlife, landscape, candid, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, negative space
+
+#### Image 3
+
+<img src="https://affiliations.si.edu/wp-content/uploads/revslider/initiative-innovation-2/Lisa-Falk.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a pink top sits in a wooden chair against a warm, textured orange background, framed in a circular crop.
+- Keywords: soft, light on subject, colored, centered composition, framed image, vertical composition, textured, gradient, solid, sunset colors, analogous colors, bright colors, portrait, candid, amateur, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://smithsonian.com/static/smithsonian/img/navpromo_channel.4a5500174747.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Smithsonian Channel's streaming service with aurora borealis, satellite dishes, and bold text overlay.
+- Keywords: natural, dark, colored, centered composition, panorama view, horizontal composition, gradient, textured, galaxy colors, bright colors, complementary colors, landscape, sky, staged, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://learninglab.si.edu/public/images/small/resource/5649845/file.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red cardigan speaks in an office setting with a computer monitor and wooden furniture in the background.
+- Keywords: moderate, natural, light on subject, centered composition, audience perspective, vertical composition, textured, wood, blurred, bright colors, complementary colors, sunset colors, portrait, interior, amateur, photorealism, text heavy, incomplete art, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://learninglab.si.edu/public/images/small/ll_collection_item/922832/type-text.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist gray background with five horizontal bars of varying lengths, resembling a text or data visualization graphic.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, altered perspective, solid, light, transparent, grayscale, monotone, two tone, abstract, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, low contrast
+
+#### Image 7
+
+<img src="https://affiliations.si.edu/wp-content/uploads/2021/11/Ann-Fortescue.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue top, framed in a circular crop, with blurred colorful artwork in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, pattern, textured, bright colors, complementary colors, analogous colors, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://affiliations.si.edu/wp-content/uploads/revslider/initiative-ed-program-3/Reaching-for-the-Stars-Together-img-1.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a bright yellow shirt instructs a young boy using a telescope on a tripod outdoors, with people and glass walls in the background.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, transparent, textured, bright colors, complementary colors, analogous colors, candid, amateur, street, photorealism, incomplete art, graphic design, mid shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://affiliations.si.edu/wp-content/uploads/2021/12/CAAM-replacement-image.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An indoor exhibition space featuring text-heavy panels and portraits celebrating Black storytellers and cultural figures.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, vertical composition, textured, wood, transparent, grayscale, monotone, two tone, architectural, interior, historical, typography, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.smithsonian.com/static/smithsonian/img/navpromo_channel.4a5500174747.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Smithsonian Channel's streaming service with aurora borealis, satellite dishes, and bold text overlay.
+- Keywords: natural, dark, colored, centered composition, panorama view, horizontal composition, gradient, textured, galaxy colors, bright colors, complementary colors, landscape, sky, staged, graphic design, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

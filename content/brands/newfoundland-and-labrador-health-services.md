@@ -267,6 +267,91 @@ visual_term_image_urls: {}
 - The framework allows internal entities to have a distinct identity while ensuring they are clearly recognized as part of NL Health Services. This helps present a consistent, professional image that patients and the public expect from a provincial health authority.
 - A clear brand structure (also known as brand architecture) helps organize various services under one strong, trusted brand. This method is widely supported by experts, including organizational theorist Dr. David Aaker, who helped define this approach.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/01/LeMarchant-House-2-scaled.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A two-story beige house with a porch, labeled as St. Clare's Mercy Hospital Lemarchant House, surrounded by greenery under overcast skies.
+- Keywords: natural, soft, moderate, low angle photo, centered composition, vertical composition, textured, wood, solid, monotone, pastel colors, analogous colors, architectural, historical, amateur, photorealism, text heavy, vintage, fully focused subject, wide angle shot, multiple focal points, asymmetry, low contrast, negative space
+
+#### Image 2
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/01/shutterstock_2400862479-Large-1024x683.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nurse in blue scrubs assists an elderly woman with a walker in a bright, indoor setting near a window.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, pastel colors, analogous colors, bright colors, portrait, candid, interior, photorealism, staged, illustration, fully focused subject, mid shot, shallow depth of field, high saturation, asymmetry
+
+#### Image 3
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/01/UCC-EAST-155-1024x751.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, well-lit medical examination room with white furniture, a teal accent wall, and clinical equipment.
+- Keywords: bright, light on subject, soft, centered composition, corner shot, high angle photo, solid, light, monotone, pastel colors, aquatic colors, interior, architectural, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/01/shutterstock_2483848893-Large-1024x682.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A medical professional in scrubs stands in focus with arms crossed, while blurred colleagues are visible in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, bright, transparent, pastel colors, analogous colors, bright colors, portrait, staged, group, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, bokeh effect, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/01/shutterstock_1922004554-Medium.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A healthcare professional in blue gloves administers a test to a patient's finger, with medical tools visible on a bright, clean table.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, light, monotone, pastel colors, bright colors, staged, still-life, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/03/Endoscopy-Image-2-1024x683.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Surgeons in blue scrubs perform an endoscopic procedure in a brightly lit operating room.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, vertical composition, blurred, solid, light, monotone, pastel colors, aquatic colors, action, staged, candid, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/01/shutterstock_2290014337-Large-1024x682.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical professionals observe an endoscopic view on a monitor during a surgical procedure in a brightly lit operating room.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, centered composition, blurred, solid, light, monotone, bright colors, analogous colors, candid, action, interior, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/01/shutterstock_2082343576-Large-1024x682.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A newborn baby lies on a blanket while a medical professional in blue gloves gently holds its feet.
+- Keywords: soft, light on subject, natural, high angle photo, centered composition, point of view shot, blurred, solid, light, pastel colors, bright colors, analogous colors, portrait, candid, staged, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/07/istockphoto-1423288643-612x612-1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and a young boy share a playful moment in a kitchen, with natural light highlighting their interaction.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, wood, textured, bright colors, analogous colors, candid, portrait, interior, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://nlhealthservices.ca/wp-content/uploads/2025/01/shutterstock_2452452959-Medium.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A medical professional in blue gloves holds a blood vial during a blood draw procedure on a patient's arm in a clinical setting.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, high angle photo, blurred, solid, light, monotone, pastel colors, analogous colors, staged, candid, still-life, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

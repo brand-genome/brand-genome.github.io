@@ -244,3 +244,88 @@ visual_term_image_urls: {}
 ##### Planning And Organization
 
 - Public transit is in many ways an unseen industry. The planning, managing and maintaining of transit services -from funding negotiations at the state level to local regulatory compliance to daily vehicular maintenance -play a large role in keeping transit in motion. While these images may not be the expected "face" of transit, they have a place in our brand as a way to reiterate what it means to advocate for, and operate, an essential service.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://caltransit.org/Portals/0/adam/Content/Jdl-IUJZDEey6HxOjwbiNw/Image/card-train2.jpg?w=1166&amp;quality=75&amp;mode=max&amp;scale=both" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A subway train at a station platform with blurred passengers and red digital signage in the background.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, framed image, blurred, textured, dark, monotone, two tone, grayscale, street, candid, architectural, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, silhouette, vanishing point, negative space
+
+#### Image 2
+
+<img src="https://caltransit.org/Portals/0/adam/Content/01hmmZEh3UagHpzttnibhw/Image/A4486D6D-443D-4CA8-8AF9D582923593E6_gridimage.jpg?w=933&amp;h=576&amp;quality=75&amp;mode=crop&amp;scale=both" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling older man with a mustache, wearing a light blue shirt, against a blurred bright background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, transparent, bright, monotone, pastel colors, grayscale, portrait, candid, staged, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, low saturation, low contrast, negative space
+
+#### Image 3
+
+<img src="https://caltransit.org/Portals/0/adam/Content/swMHyQokb0eZDtXCQ9ws7g/Image/EDB_timeline-1.jpg?w=700&amp;quality=75&amp;mode=max&amp;scale=both" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white group photograph of people gathered around a desk in an official room, likely the Oval Office, with large windows and curtains in the background.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, solid, textured, dark, grayscale, monotone, two tone, group, historical, portrait, vintage, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://caltransit.org/Portals/0/adam/Content/REXXmn13m0agqqmY7EE4Gg/Image/Membership%20Benefits.png?w=1400&amp;h=865&amp;quality=75&amp;mode=crop&amp;scale=both" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals engaging in conversation at a trade show booth with bright lighting and blurred background.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, centered composition, blurred, gradient, bright colors, analogous colors, autumnal colors, candid, group, portrait, photorealism, wave pattern, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://caltransit.org/Portals/0/adam/Content/ZBsdZkLhckKXLyvGnijWdQ/Image/CATA%20_02242023_MJA_478.JPG?w=1400&amp;h=865&amp;quality=75&amp;mode=crop&amp;scale=both" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People waiting at a Potrero Avenue bus stop on an overcast day, with blurred traffic and urban surroundings in the background.
+- Keywords: natural, soft, light on subject, audience perspective, centered composition, rule of third, blurred, textured, transparent, monotone, grayscale, low saturation, street, candid, group, photorealism, text heavy, typography, shallow depth of field, isolated focal point, fully focused subject, low contrast, negative space
+
+#### Image 6
+
+<img src="https://caltransit.org/Portals/0/adam/Content/2qvdd3kyMEGObOUw-Ga38w/Image/_MG_1489.JPG?w=1400&amp;h=865&amp;quality=75&amp;mode=crop&amp;scale=both" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals converse near a Novabus LFS e+ exhibit at a trade show, with a bus and promotional banner in focus.
+- Keywords: bright, soft, light on subject, rule of third, audience perspective, centered composition, blurred, solid, transparent, bright colors, complementary colors, analogous colors, candid, product, staged, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://caltransit.org/portals/0/Brand%20Guidelines%20Page/Hero%20Banner%20Photos/Caltransit_brand_hero-3.jpg?ver=df0wTbv5YZgKu2n3KTzUHw%3d%3d" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red MTS Blue Line trolley at a station with passengers boarding under a bright, clear sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, audience perspective, textured, gradient, bright colors, complementary colors, two tone, street, candid, architectural, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, vanishing point
+
+#### Image 8
+
+<img src="https://caltransit.org/Portals/0/adam/Content/2Hpx-gs1MUqfR7D5d6ViUA/Image/Strat%20plan%201099x600-1.png?w=1400&amp;h=865&amp;quality=75&amp;mode=crop&amp;scale=both" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dynamic corner shot of an orange transit bus with motion blur, overlaid with text for the California Transit Association Strategic Plan 2023-2028.
+- Keywords: bright, natural, light on subject, corner shot, centered composition, altered perspective, blurred, solid, transparent, bright colors, two tone, complementary colors, action, product, staged, typography, graphic design, text heavy, motion blur, partly focused subject, shallow depth of field, motion capture, negative space, cut-out
+
+#### Image 9
+
+<img src="https://caltransit.org/Portals/0/adam/Content/YzHVKOoSt0--bYbAqdfSgA/Image/Advocacy%20(ZEB%20Regulation)%201099x620.png?w=933&amp;h=576&amp;quality=75&amp;mode=crop&amp;scale=both&amp;anchor=topleft" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright green and blue 100% electric bus with leaf patterns parked outdoors under trees on a sunny day.
+- Keywords: bright, natural, light on subject, centered composition, eye level, audience perspective, textured, blurred, bright colors, analogous colors, pastel colors, product, staged, botanical, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://caltransit.org/Portals/0/Gene%20Kim.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man with glasses, wearing a suit, against a bright, solid background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, monotone, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+

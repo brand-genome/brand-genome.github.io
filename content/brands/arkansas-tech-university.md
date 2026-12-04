@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.atu.edu/stem/engineering/cis/images/2022_photos/0A8A2042.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men assembling computer hardware at a table in a tech workshop environment.
+- Keywords: moderate, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, dark, textured, grayscale, monotone, two tone, candid, group, interior, photorealism, incomplete art, asymmetry, shallow depth of field, multiple focal points, partly focused subject, low saturation, high contrast
+
+#### Image 2
+
+<img src="https://www.atu.edu/business/images/greenhouse_water_hat.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green uniform waters seedlings in a greenhouse with a green watering can.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, wood, analogous colors, bright colors, two tone, botanical, candid, action, photorealism, shallow depth of field, isolated focal point, fully focused subject, motion capture, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.atu.edu/cfl/images/ajohnson93.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio portrait of a woman with long brown hair, wearing a patterned top and necklace, against a gradient gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, light, two tone, monotone, bright colors, portrait, staged, beauty, photorealism, graphic design, wave pattern, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/atu.sidearmsports.com/images/2026/5/2/GAC_Track_Champs.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes compete in a steeplechase event, splashing through water during a nighttime track and field championship.
+- Keywords: light on subject, bright, hard, low angle photo, rule of third, centered composition, dark, blurred, solid, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, motion capture, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.atu.edu/ozark/academics/Lisa%20Snow.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long brown hair, wearing a light sweater and a star necklace, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, pastel colors, monotone, portrait, staged, beauty, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.atu.edu/ozark/academics/Kristen%20Wendling.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with red hair, wearing a black top and pearl necklace against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/atu.sidearmsports.com/images/2026/5/9/NCAA_MGOLF_Regional_Tournament__FINAL_.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golfer in mid-swing during the NCAA DII Men's Golf Championships, set against a lush green backdrop.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, blurred, textured, green, bright colors, analogous colors, action, sports, candid, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.atu.edu/spirit/images/cheer/New%20Headshot%20KSHIPP%202024.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with blonde hair, wearing a teal blazer over a white top, against a dark gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, gradient, two tone, bright colors, analogous colors, portrait, staged, beauty, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space
+
+#### Image 9
+
+<img src="https://marvel-b1-cdn.bc0a.com/f00000000280486/www.atu.edu/stem/images/affordability2024.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students and a teacher conduct a chemistry experiment in a well-lit lab, smiling and engaging with equipment and notes.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, blurred, textured, solid, bright colors, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, incomplete art, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.atu.edu/ceh/tel/images/M.ED%20New%20Teacher%20Leader%20NTL.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a brick building through a leaf-covered walkway with black railings, bathed in soft autumn sunlight.
+- Keywords: natural, bright, soft, worm eye view, centered composition, framed image, textured, blurred, background as frame, autumnal colors, analogous colors, architectural, landscape, still-life, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, isolated focal point, vanishing point, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

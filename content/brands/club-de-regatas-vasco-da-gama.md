@@ -260,6 +260,91 @@ visual_term_image_urls: {}
 
 - 2016 ANNUAL CONFERENCE Inspired Marketing UX Design Trends Save the date for THE marketing event of the year. Save the date for THE marketing event of the year. SEPTEMBER 27-29 JW Marriott, Austin, TX JW Marriott, Austin, TX ama.org/annual ama.org/annual Join us in Austin this September and be prepared to go beyond the content, to seek clarity, innovations, insights & next practices. AM> content, to seek clarity, innovations, insights & next practices. AM> American Marketing Association American Marketing Association 311 South Wacker Drive #5800 311 South Wacker Drive #5800 Chicago IL 60606-6629 Chicago IL 60606-6629 KEYNOTE SPEAKERS KEYNOTE SPEAKERS Guy Kawasaki Chris Di Cesare Guy Kawasaki Chris Di Cesare Chief Evangelist, Canva Head of Creative Programming Chief Evangelist, Canva Head of Creative Programming at Google/YouTube • at Google/YouTube STRATEGIC TRACKS STRATEGIC TRACKS • Insights & Innovation • From Chaos to Clarity: Resilience • Insights & Innovation: • From Chaos to Clarity: Resilience An Inextricable Link in an Ever-Changing World An Inextricable Link in an Ever-Changing World • Next Practices: Getting Ahead • Beyond Content: The Key to • Next Practices: Getting Ahead • Beyond Content: The Key to of the Marketing Curve Competitive Advantage of the Marketing Curve Competitive Advantage Register before September 1st to save To learn more visit: ama.org/annual Register before September 1st to save To learn more visit: ama.org/annual with the early registration fee. with the early registration fee. Official Conference Official Conference Partner Sponsors PPA! @aapresv Partner Sponsors PPAJ @dapresv Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org Sponsorship and exhibit opportunities are available. Contact Lore Gil at 312-542-9033 or email Igil@ama.org
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://crvascodagama.com/wp-content/uploads/2023/09/Design-sem-nome-28-300x150.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four soccer players in action, wearing different team kits, captured in dynamic poses on a grass field under bright daylight.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, vertical composition, blurred, solid, textured, bright colors, complementary colors, analogous colors, action, portrait, candid, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, motion capture, asymmetry
+
+#### Image 2
+
+<img src="https://crvascodagama.com/wp-content/uploads/2023/03/03-Santiago-Chile.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vintage sepia-toned photo of Santiago, Chile, showing Avda. R. O'Higgins with buildings and snow-capped Andes in the background.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, panorama view, textured, blurred, gradient, grayscale, monotone, two tone, architectural, historical, landscape, vintage, photorealism, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 3
+
+<img src="https://crvascodagama.com/wp-content/uploads/2023/05/03-300x212.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large crowd in a stadium greets a procession carrying a banner from the National Steel Company, celebrating a return.
+- Keywords: natural, moderate, light on subject, high angle photo, bird eye view, centered composition, textured, blurred, solid, grayscale, monotone, two tone, historical, group, candid, vintage, text heavy, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 4
+
+<img src="https://crvascodagama.com/wp-content/uploads/2023/06/W7-201x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vintage administrative map of Portugal with colored regions, grid lines, and labeled provinces, showing geographical and political divisions.
+- Keywords: moderate, natural, soft, bird eye view, vertical composition, centered composition, solid, textured, light, pastel colors, analogous colors, bright colors, historical, illustration, graphic design, vintage, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://crvascodagama.com/wp-content/uploads/2023/04/02-1-1536x674.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vintage black-and-white photo of men in suits standing in a grassy field, one holding a hat and gesturing, with natural lighting and a wide landscape background.
+- Keywords: natural, moderate, light on subject, panorama view, rule of third, centered composition, textured, dark, blurred, grayscale, monotone, two tone, historical, landscape, candid, vintage, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://crvascodagama.com/wp-content/uploads/2023/04/05-Verso-da-medalha-de-ouro-225x300.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage gold medal with engraved text and a central emblem, dated June 19, 1904, displayed against a plain light background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, textured, monotone, two tone, analogous colors, still-life, historical, product, vintage, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://crvascodagama.com/wp-content/uploads/2024/01/1-300x225.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage sepia-toned photograph of a coastal village with people, boats, and a pier, capturing daily life by the shore.
+- Keywords: natural, moderate, soft, high angle photo, rule of third, centered composition, textured, gradient, blurred, grayscale, monotone, two tone, historical, street, candid, vintage, photorealism, incomplete art, wide angle shot, multiple focal points, fully focused subject, low saturation, low contrast, asymmetry
+
+#### Image 8
+
+<img src="https://crvascodagama.com/wp-content/uploads/2023/04/52447494865_f23b5133a3_c-300x200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flag of Vasco da Gama flutters in the wind against a bright sky, with stadium seating visible in the background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, vertical composition, blurred, gradient, two tone, complementary colors, bright colors, sky, landscape, candid, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://crvascodagama.com/wp-content/uploads/2025/12/Imagem-do-WhatsApp-de-2025-12-08-as-21.00.58_3358384d-768x1024.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five people posing together on a blue carpet, holding a trophy, in front of a green branded backdrop with logos.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, audience perspective, pattern, solid, textured, bright colors, analogous colors, two tone, group, staged, amateur, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 10
+
+<img src="https://crvascodagama.com/wp-content/uploads/2023/11/53352266208_8b773531ca_o-819x1024.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling Brazilian athlete in a wheelchair holds a medal and mascot, wearing a yellow and green uniform against a blue and yellow backdrop.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, bright colors, complementary colors, analogous colors, portrait, staged, candid, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

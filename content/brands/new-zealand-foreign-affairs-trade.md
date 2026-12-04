@@ -349,3 +349,88 @@ visual_term_image_urls: {}
 - • Use your email signature as an advertising billboard
 - • Add quotes or other sentiments
 - • Use the email signature on formal messages
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mfat.govt.nz/assets/About-us-Corporate/MFAT-corporate-publications/Diversity-and-inclusion/Stockholm-pride__ScaleMaxWidthWzEyMDBd.PNG" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people in New Zealand shirts pose with rainbow fans and balloons at a vibrant outdoor pride event.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, textured, blurred, bright colors, complementary colors, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.mfat.govt.nz/assets/Uploads/Kiribati-Darren-James__ScaleMaxWidthWzEyMDBd.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a tropical island chain surrounded by turquoise waters and scattered clouds under bright sunlight.
+- Keywords: bright, natural, light on subject, bird eye view, vertical composition, high angle photo, gradient, textured, bright colors, aquatic colors, analogous colors, landscape, sky, underwater, photorealism, asymmetry, vanishing point, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.mfat.govt.nz/assets/1-Homepage-images/police-pac-compressed__ScaleMaxWidthWzU0MF0.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five uniformed personnel stand in a line against a bright green wall, smiling and posing for a group photo.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright, pastel colors, two tone, analogous colors, group, portrait, staged, photorealism, incomplete art, fully focused subject, mid shot, multiple focal points, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.mfat.govt.nz/assets/Environment-images/Ocean-Acidification-Handbook-cover__ScaleMaxWidthWzEyMDBd.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A coastal scene with people fishing and cycling by turquoise waters under a clear blue sky, overlaid with text about ocean acidification.
+- Keywords: bright, natural, light on subject, rule of third, vertical composition, audience perspective, gradient, solid, bright colors, aquatic colors, analogous colors, candid, landscape, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.mfat.govt.nz/assets/Countries-and-Regions/South-East-Asia/ASEAN/ASEAN-family-photo__ScaleMaxWidthWzEyMDBd.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Leaders at the ASEAN-New Zealand Commemorative Summit in Kuala Lumpur, 2025, posing together on stage with flags and backdrop.
+- Keywords: bright, light on subject, studio, centered composition, audience perspective, vertical composition, solid, gradient, dark, bright colors, complementary colors, analogous colors, group, staged, portrait, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.mfat.govt.nz/assets/Peace-and-Security/un3_405_1__ScaleMaxWidthWzEyMDBd.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Flags of various nations line a walkway in front of tall glass buildings under a bright sky.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, vertical composition, textured, pattern, solid, bright colors, complementary colors, analogous colors, architectural, landscape, street, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.mfat.govt.nz/assets/Environment-images/Rena-Lee__ScaleMaxWidthWzEyMDBd.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a suit stands at a podium labeled 'PRESIDENT' as colleagues applaud in a formal meeting setting.
+- Keywords: bright, soft, light on subject, audience perspective, centered composition, rule of third, solid, light, blurred, monotone, analogous colors, bright colors, candid, group, portrait, photorealism, text heavy, typography, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.mfat.govt.nz/assets/Peace-Rights-and-Security/Disarmament/disarmament-strategy-A3__ScaleMaxWidthWzEyMDBd.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic illustrating New Zealand's 2024-2026 Disarmament and Arms Control Strategy with 3D isometric visuals and text sections.
+- Keywords: bright, colored, light on subject, bird eye view, centered composition, altered perspective, gradient, solid, dark, bright colors, complementary colors, aquatic colors, graphic design, illustration, still-life, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, vanishing point
+
+#### Image 9
+
+<img src="https://www.mfat.govt.nz/assets/About-us-Corporate/MFAT-corporate-publications/historical-records-cover__ScaleMaxWidthWzEyMDBd.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy cover design for a reference guide by New Zealand's Ministry of Foreign Affairs and Trade, featuring a solid red background and decorative pattern.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, point of view shot, solid, pattern, textured, monotone, two tone, autumnal colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.mfat.govt.nz/assets/Peace-Rights-and-Security/Multilateralism/GettyImages-1317817464-flags-Copy__Resampled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of international flags on poles against a clear blue sky, captured from a low angle.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, rule of third, gradient, solid, bright colors, complementary colors, analogous colors, sky, landscape, still-life, photorealism, asymmetry, negative space, wide angle shot, fully focused subject, multiple focal points, vanishing point
+

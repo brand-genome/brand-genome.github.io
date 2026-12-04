@@ -282,6 +282,91 @@ visual_term_image_urls: {}
 - Consequently, it will be placed on the left of the partner's logo, according to the normal reading order.
 - In any of the co-branded situations, the safety area will be given by the height of the "f" letter as described in the above scheme.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://techzone.bitdefender.com/en/image/uuid-3c2d4fb9-183e-f7db-781a-9eaf81d13676.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart illustrating PHASR's security process with steps for learning, blocking, incident generation, and policy updates.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, bright colors, two tone, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://techzone.bitdefender.com/en/image/uuid-c8454c68-e9de-5c23-6341-90d4e414658c.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a cybersecurity software interface showing network attack defense settings with checkboxes and toggle options.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, bright colors, product, still-life, abstract, graphic design, text heavy, typography, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.bitdefender.com/adobe/dynamicmedia/deliver/dm-aid--f10f94f7-a517-4825-920f-e241c79fff48/overview--2-660x371.jpg?quality=50&amp;preferwebp=true" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in glasses works at a computer with digital data overlays, in a dark, tech-focused environment.
+- Keywords: dark, soft, light on subject, centered composition, point of view shot, vertical composition, blurred, transparent, monotone, aquatic colors, portrait, staged, abstract, graphic design, illustration, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.bitdefender.com/en-us/consumer/media_1b8951321a6b16297e6d3ea0295de87b79fd9ad4f.jpg?width=2000&amp;format=webply&amp;optimize=medium" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman sits on a couch using her phone, with a Bitdefender Scamio chat interface overlaid on the left side of the image.
+- Keywords: natural, bright, soft, point of view shot, centered composition, rule of third, blurred, textured, bright colors, analogous colors, two tone, portrait, staged, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.bitdefender.com/content/dam/bitdefender/business/events-webinars/bit_back_13.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a human head in profile with glowing tech graphics overlaying the brain, set against a dark, blurred background.
+- Keywords: dark, colored, light on subject, rule of third, vertical composition, altered perspective, blurred, gradient, monotone, aquatic colors, analogous colors, abstract, portrait, staged, graphic design, illustration, text heavy, shallow depth of field, isolated focal point, partly focused subject, silhouette, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.bitdefender.com/adobe/dynamicmedia/deliver/dm-aid--0add1dc0-b579-44a2-8c54-52174b2575fe/overview--1-660x371.jpg?quality=50&amp;preferwebp=true" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teacher presents in front of a whiteboard to a class of students using laptops in a bright, modern classroom.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, point of view shot, solid, blurred, bright colors, complementary colors, analogous colors, candid, group, staged, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.bitdefender.com/adobe/dynamicmedia/deliver/dm-aid--1fa8c37a-3eb1-40c3-a4cf-725e1bd531bc/bitdefender-phasr-compare.webp?preferwebp=true&amp;quality=50" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated portrait of a man against a solid blue background with numbered grid elements and digital design effects.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, monotone, two tone, aquatic colors, portrait, abstract, staged, graphic design, pixelated image, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.bitdefender.com/adobe/dynamicmedia/deliver/dm-aid--c4ff628b-0426-4630-aa50-cea39cb50dd4/abstract-background.jpg?quality=50&amp;preferwebp=true" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing blue network of connected nodes with a dark, blurred background, evoking digital connectivity and abstract technology.
+- Keywords: colored, dark, light on subject, centered composition, altered perspective, point of view shot, blurred, gradient, monotone, aquatic colors, analogous colors, abstract, still-life, staged, graphic design, illustration, incomplete art, shallow depth of field, bokeh effect, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://techzone.bitdefender.com/en/image/uuid-4150c14c-cddb-c33d-f3e0-2b9e3c451be9.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned Venn diagram illustrating cybersecurity concepts: Prevention, Protection, Detection, and Response with overlapping circles and text.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, dark, monotone, analogous colors, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.bitdefender.com/adobe/dynamicmedia/deliver/dm-aid--8f116cc9-2571-407e-a1dd-777df3aa3356/overview-ati-660x371.jpg?quality=50&amp;preferwebp=true" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic server room corridor illuminated with blue light, showcasing rows of glowing data racks converging toward a bright exit.
+- Keywords: colored, bright, light on subject, centered composition, vanishing point, audience perspective, pattern, textured, monotone, aquatic colors, analogous colors, architectural, abstract, interior, photorealism, graphic design, wave pattern, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

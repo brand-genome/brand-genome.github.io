@@ -317,6 +317,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Assets/Images-and-Video/LangleyPark2020EastPerthjpg_32ej.jpg?modified=20260513005504&amp;w=1440&amp;hash=DE8E62D1FE586B5D7C8E14434A1D837B" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a city skyline at sunset with a river, park, and modern buildings in the foreground.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, panorama view, gradient, textured, blurred, sunset colors, analogous colors, bright colors, landscape, architectural, cityscape, photorealism, illustration, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, negative space
+
+#### Image 2
+
+<img src="https://www.studyperth.com.au/media/vbndlsns/study-perth-conference-188of192-web.jpeg?width=322&amp;height=320&amp;v=1dc837af58e6170&amp;format=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people conversing at an indoor event, with one man in a yellow shirt as the focal point, blurred background, and name tag visible.
+- Keywords: moderate, light on subject, soft, point of view shot, rule of third, audience perspective, blurred, textured, dark, bright colors, analogous colors, autumnal colors, candid, portrait, group, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Site-files/Top-Level-Images/community_wellbeing.jpg?modified=20221205213604&amp;w=1440&amp;hash=F1B29DF72093CC27EC75C3420168830B" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunlit garden path framed by foliage, leading to wooden benches under trees, with soft bokeh and natural light.
+- Keywords: natural, bright, light glare, framed image, rule of third, audience perspective, blurred, textured, background as frame, analogous colors, bright colors, landscape, botanical, candid, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Site-files/Top-Level-Images/residents_parking.jpg?modified=20180718011311&amp;w=1440&amp;hash=BFB2529324F10B79DD432F63305230EF" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nighttime street scene with people walking and sitting on benches under tree-lined sidewalks, illuminated by warm streetlights.
+- Keywords: moderate, natural, light on subject, panorama view, rule of third, audience perspective, textured, blurred, dark, autumnal colors, analogous colors, warm tones, street, candid, architectural, photorealism, vintage, wide angle shot, multiple focal points, motion blur, long exposure, motion capture, vignette
+
+#### Image 5
+
+<img src="https://assets-us-01.kc-usercontent.com:443/53c284ed-8b6d-0077-d7d1-762b0c10baee/fb0c659d-9d0a-4bed-ab18-ad973b02b800/New%20southern%20coast%20nature-based%20partnership%20opportunity%20image.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a coastal road flanked by green shrubbery, leading toward a mountain with turquoise ocean on one side.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, bright colors, aquatic colors, analogous colors, landscape, sky, botanical, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://www.studyperth.com.au/media/e0mpgtmk/uwa-march-477-image-by-jarrad-seng-copy-vibrance-web.jpeg?width=680&amp;height=640&amp;v=1dc837afec7d4b0&amp;format=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students relax on stone steps in front of a historic building with arched doorways and red-tiled roof, surrounded by green trees.
+- Keywords: natural, bright, soft, centered composition, high angle photo, rule of third, textured, solid, background as frame, bright colors, analogous colors, pastel colors, candid, architectural, group, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.studyperth.com.au/media/btulowl4/jtsi-1-web.jpeg?width=840&amp;height=500&amp;v=1dc837b11099910&amp;format=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a city skyline at sunset with pink and purple skies, reflecting on calm water with boats and bridges.
+- Keywords: natural, soft, colored, bird eye view, high angle photo, panorama view, gradient, blurred, textured, sunset colors, pastel colors, analogous colors, architectural, landscape, sky, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, long exposure, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Site-files/Top-Level-Images/community_maintenance.jpg?modified=20180716061237&amp;w=1440&amp;hash=5CA879B9491B92D81E2A7F30F4860FF8" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Nighttime close-up of security cameras mounted on a pole, illuminated by warm orange light against a blurred tree background.
+- Keywords: colored, dark, light on subject, low angle photo, vertical composition, centered composition, blurred, textured, autumnal colors, monotone, still-life, street, abstract, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.studyperth.com.au/media/vdxbibng/studyperth-june-member-update-002-web.jpeg?rxy=0.49802028326794034,0.2753186364353899&amp;width=840&amp;height=500&amp;v=1dc837af5007950&amp;format=webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in business attire pose together at a conference room with a cityscape backdrop and name tags.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, transparent, monotone, analogous colors, bright colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://perth.wa.gov.au/-/media/Project/COP/COP/COP/Assets/Images-and-Video/Website-Rebrand-Header-Images/Event-partnerships-1440x960px.jpg?modified=20251003062007&amp;w=1440&amp;hash=00B0C3EF0502E14731710C1B5DAF5C7D" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant evening fair in a city with a colorful carousel, crowds, and skyscrapers under a twilight sky.
+- Keywords: natural, colored, light on subject, low angle photo, audience perspective, altered perspective, gradient, textured, bright, sunset colors, bright colors, complementary colors, street, candid, live stage, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

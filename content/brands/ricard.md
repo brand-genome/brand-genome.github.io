@@ -309,3 +309,88 @@ visual_term_image_urls: {}
 ### 2009
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pernod-ricard.com/sites/default/files/2025-09/Jules%20FOURNIER.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of vibrant, illustrative scenes depicting people, drinks, food, and landscapes with bold colors and clear compositions.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, point of view shot, solid, pattern, textured, bright colors, complementary colors, analogous colors, still-life, group, product, illustration, graphic design, typography, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/hero_desktop_2880x1234_/public/2022-10/high_res_2_1.jpg.jpg?h=257ac4b3&amp;itok=yfptL75m" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern office interior with open workstations, private pods, and industrial ceiling lighting.
+- Keywords: bright, soft, light on subject, panorama view, centered composition, audience perspective, textured, wood, pattern, monotone, analogous colors, pastel colors, interior, architectural, staged, photorealism, graphic design, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/brand_tile_3_in_row_desktop_958x1048_/public/2021-06/chivas_regal_ultis.jpg.jpg?h=e458ced2&amp;itok=3_xSTo-c" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle of Chivas Regal Ultis whisky with two glasses on a marble tray, set on a red sofa with soft lighting and blurred background.
+- Keywords: soft, light on subject, colored, centered composition, audience perspective, vertical composition, blurred, textured, dark, analogous colors, two tone, autumnal colors, product, still-life, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/hero_desktop_2880x1234_/public/2025-08/13_originalsizejpeg-14_beefeater_0372_rtv1.jpg.jpg?h=8043eca9&amp;itok=G2KI3zLw" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three friends enjoying drinks on a sunny rooftop, backlit by bright sunlight, with a blurred cityscape in the background.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, gradient, bright colors, analogous colors, sunset colors, candid, group, portrait, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, partly focused subject, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/article_image_text_desktop_1440x1080_/public/2024-05/dmw_image_2.jpg.jpg?h=78df4449&amp;itok=Mz73fR7N" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green jacket drinks from a fishbowl at a lively party, surrounded by people under colorful lighting.
+- Keywords: colored, light on subject, dark, point of view shot, low angle photo, altered perspective, blurred, textured, bright colors, complementary colors, aquatic colors, candid, live stage, action, photorealism, incomplete art, asymmetry, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/menu_secondary_item_380x380_/public/2021-04/augier-distillery-casks.jpg.jpg?h=44f825d0&amp;itok=2NCJ0dOz" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacked wooden wine barrels in a cellar, arranged in neat rows with metal bands and small chalkboard labels.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, altered perspective, solid, textured, light, monotone, analogous colors, autumnal colors, interior, still-life, architectural, photorealism, vintage, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, vanishing point
+
+#### Image 7
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/people_profile_desktop_820x820_/public/people/Veronica%20Vargas%2042%201.jpeg.jpg?h=336d6667&amp;itok=sPR5Qzg-" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling woman with blonde hair, wearing a brown top, against a dark blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, analogous colors, portrait, staged, beauty, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/wide_cards_desktop_958x958_/public/people/Max_Koeune_2025.jpg.jpg?h=350ff607&amp;itok=bCQ-KwKn" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally lit portrait of a smiling man in a dark suit against a solid dark blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, two tone, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/brand_tile_3_in_row_desktop_958x1048_/public/2025-02/ballantines_fy25_b7.jpg.jpg?h=bb2d85cd&amp;itok=ra1ra5XD" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle of Ballantine's whisky with two cocktails on a bar, set against a blurred background of people.
+- Keywords: soft, light on subject, colored, centered composition, audience perspective, low angle photo, blurred, dark, textured, autumnal colors, analogous colors, warm tones, product, still-life, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, high saturation
+
+#### Image 10
+
+<img src="https://www.pernod-ricard.com/sites/default/files/styles/hero_desktop_2880x1234_/public/2021-06/pr_fi_header_2880x1234.jpg.jpg?h=44f825d0&amp;itok=NmCRz-v4" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two copper mugs filled with ice and lime garnish on a wooden bar, with a blurred background and warm lighting.
+- Keywords: bright, soft, light on subject, centered composition, low angle photo, rule of third, blurred, wood, textured, bright colors, analogous colors, warm colors, still-life, product, staged, photorealism, vintage, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+

@@ -312,3 +312,88 @@ visual_term_image_urls: {}
 - Animate Identity HD (1920x1080)
 - Static Title Card HD (1920x1080)
 - Static Title Card Standard (720x486)
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.arco.com/img/rewards/value-sw-en-qr.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.arco.com/img/toptier-shield-mobile.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white shield with a red four-pointed star emblem, rendered in a clean, graphic style with soft lighting and a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, bright colors, complementary colors, product, still-life, abstract, graphic design, illustration, symmetric, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space
+
+#### Image 3
+
+<img src="https://www.arco.com/img/en-us/east-of-the-rockies/toptier-4-blue.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold, dark blue number '4' on a plain white background, centered and isolated with clean, graphic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, two tone, dark, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, negative space, symmetric
+
+#### Image 4
+
+<img src="http://www.arco.com/img/renewable-diesel/renewable-diesel--vegoils.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three green metal barrels stacked in a pyramid formation against a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, bright colors, analogous colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, artificial shadow, symmetric, high contrast
+
+#### Image 5
+
+<img src="http://www.arco.com/img/home-mobile-wallet-mobile.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone displaying a digital credit card and fingerprint scanner on a dark screen with minimalistic design.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, point of view shot, solid, dark, transparent, monotone, grayscale, two tone, product, still-life, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="http://www.arco.com/img/en-mx/mexico/ARCO-MX-map_COMBINED.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of Mexico with selected regions highlighted in blue against a white background.
+- Keywords: bright, light on subject, natural, bird eye view, centered composition, panorama view, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, cut-out, negative space, asymmetry
+
+#### Image 7
+
+<img src="http://www.arco.com/img/en-mx/mexico/toptier-3-blue.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold blue number '3' on a white background, centered and isolated, with clean graphic design elements.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, altered perspective, solid, transparent, monotone, bright colors, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, high contrast
+
+#### Image 8
+
+<img src="http://www.arco.com/img/rewards/sw-es-qr.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.arco.com/img/rewards/sw-en-qr.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.arco.com/img/en-us/east-of-the-rockies/toptier-2-blue.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold, dark blue number '2' on a white background, centered and isolated with clean, graphic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, light, monotone, two tone, dark, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, cut-out
+

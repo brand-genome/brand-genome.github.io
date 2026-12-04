@@ -169,3 +169,88 @@ visual_term_image_urls: {}
 - Current and Noncurrent Brand Elements You can no longer use Dolby logos that represent specific technology brands such as Dolby Digital, Dolby Digital Plus, Dolby TrueHD, Dolby Volume, etc. You can however continue to represent these technologies using plain type in technical specifications or other specific contexts (such as an indicator on home audio equipment) as outlined in Section 2 of this document.
 - When using multiple Dolby platform logos together, you must use the same orientation of each logo (vertical with vertical and horizontal with horizontal) and the same color for each logo (white with white and black with black). Additionally, the platform logos must have the same height. When stacking the logos vertically, you must left-align the logos. When placing the logos next to one another, the double-D symbols should be top-aligned.
 - When placing Dolby platform logos together, maintain clear space as shown in the following examples.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://professional.dolby.com/siteassets/all/ac-4/ac-4-header-flipped.jpg?width=1440&amp;quality=80&amp;crop=767,1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling couple sitting closely together, engaged in conversation, with a warm, natural lighting and blurred wooden background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, wood, textured, pastel colors, complementary colors, bright colors, candid, portrait, group, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://professional.dolby.com/siteassets/music/banner-atmos-r.jpg?width=2048&amp;quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing, abstract orb with floating particles against a dark blue background, resembling a cosmic or digital eye.
+- Keywords: colored, light on subject, soft, centered composition, point of view shot, altered perspective, solid, dark, gradient, monotone, galaxy colors, analogous colors, abstract, still-life, staged, illustration, graphic design, incomplete art, isolated focal point, fully focused subject, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://professional.dolby.com/siteassets/tv/home/dolby-vision/non-atmos.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a person with closed eyes, face covered in colorful, galaxy-like speckles, set against a dark background.
+- Keywords: colored, light on subject, soft, centered composition, vertical composition, close up shot, solid, dark, blurred, galaxy colors, bright colors, complementary colors, portrait, beauty, abstract, photorealism, graphic design, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.dolby.com/siteassets/xf-site/blocks/hero/vudu-gradient.png?width=1440" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant abstract gradient blending red, pink, and blue hues against a dark background with soft, blurred transitions.
+- Keywords: colored, soft, dark, corner shot, centered composition, vertical composition, gradient, solid, complementary colors, bright colors, two tone, abstract, still-life, product, graphic design, illustration, wave pattern, gaussian blur, unfocused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://professional.dolby.com/siteassets/cinema/products/cinema-product-images/dolby-atmos-cinema-processor-cp850-line-back.png?width=1440&amp;mode=crop&amp;heightratio=0.5625" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rear view of a professional audio processing unit with multiple input/output ports and labeled connectors, set against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://professional.dolby.com/globalassets/france/professional/music/dam-campaigns/hero-image_static-gradient_2048x1152.jpg?width=1440&amp;quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant abstract gradient background blending red, orange, purple, and dark tones with soft lighting and no distinct subject.
+- Keywords: colored, soft, bright, centered composition, vertical composition, altered perspective, gradient, solid, dark, sunset colors, analogous colors, bright colors, abstract, still-life, artistic, graphic design, illustration, incomplete art, gaussian blur, unfocused subject, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://professional.dolby.com/siteassets/products/dolby-audio-products/dolby-cinema-processor-cp950/cp950_noatmos_left.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black Dolby audio processor with a digital display, shown against a clean white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, high angle photo, solid, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://professional.dolby.com/contentassets/e34a880ae84d4427bae563a786b4d8b1/uploaded-files/gradient-black_638532171512902501.png?width=1440" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant abstract gradient background with smooth color transitions from dark to bright blues, purples, and pinks.
+- Keywords: colored, soft, dark, centered composition, corner shot, altered perspective, gradient, solid, bright colors, complementary colors, galaxy colors, abstract, still-life, graphic design, wave pattern, illustration, gaussian blur, unfocused subject, shallow depth of field, asymmetry, high saturation, negative space
+
+#### Image 9
+
+<img src="https://professional.dolby.com/siteassets/professional-images/atmos-mixing-facility-3240-x-1340.jpg?width=2048&amp;quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional audio mixing studio with multiple screens, mixing consoles, and speakers in a dark, tech-focused environment.
+- Keywords: dark, colored, light on subject, centered composition, audience perspective, panorama view, textured, solid, monotone, two tone, interior, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://professional.dolby.com/siteassets/professional-blocks/events/dolby_gradient_16x9-flipped.jpg?width=1440&amp;quality=80&amp;crop=767,1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark abstract image with a blue and purple gradient light source in the bottom left corner, creating a vignette effect.
+- Keywords: dark, colored, vignette, corner shot, centered composition, vertical composition, gradient, solid, two tone, analogous colors, aquatic colors, abstract, still-life, product, graphic design, incomplete art, wave pattern, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+

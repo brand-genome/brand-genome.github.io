@@ -100,6 +100,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/thumbnail_Anak_Krakatau_COMPOSITE_QL_4x3_ca221c0695/thumbnail_Anak_Krakatau_COMPOSITE_QL_4x3_ca221c0695.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of textured, crater-like formations on a dark, rocky surface with intricate patterns and shadows.
+- Keywords: dark, hard, light on subject, bird eye view, centered composition, high angle photo, textured, solid, grayscale, monotone, two tone, landscape, abstract, still-life, photorealism, asymmetry, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/EXPH_2073_42_EXPH_2073_42_f1c85b421a/EXPH_2073_42_EXPH_2073_42_f1c85b421a.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A military helicopter in flight over a grassy, rocky landscape with yellow flowers in the foreground.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, framed image, textured, blurred, bright colors, analogous colors, two tone, action, landscape, staged, photorealism, shallow depth of field, partly focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 3
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/r77517_9_pleiades_neo_image_merida_mexico_96b02ac15f/r77517_9_pleiades_neo_image_merida_mexico_96b02ac15f.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying a colorful abstract map-like image with green, yellow, and brown patches on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, analogous colors, complementary colors, product, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, mid shot, high saturation, negative space, symmetric
+
+#### Image 4
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/thumbnail_worlddem_satellite_image_oslo_norway_thumbnail_198d462ded/thumbnail_worlddem_satellite_image_oslo_norway_thumbnail_198d462ded.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A topographic map view of a coastal region with green landmasses, blue water, and scattered islands, rendered in bright, natural colors.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, textured, gradient, solid, bright colors, analogous colors, aquatic colors, landscape, abstract, historical, illustration, graphic design, incomplete art, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/thumbnail_reflectance_radiometric_correction_58f66d6e16/thumbnail_reflectance_radiometric_correction_58f66d6e16.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Satellite view of a coastal city with dense urban areas, waterways, and boats, showcasing urban planning and geography.
+- Keywords: natural, bright, moderate, bird eye view, high angle photo, centered composition, dark, textured, solid, grayscale, monotone, aquatic colors, landscape, architectural, historical, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/thumbnail_Pleiades_Neo_Catfish_in_Nigeria_e45b23e15d/thumbnail_Pleiades_Neo_Catfish_in_Nigeria_e45b23e15d.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Satellite image of a city and airport in Nigeria, showing urban layout, runways, and surrounding arid terrain.
+- Keywords: natural, bright, moderate, bird eye view, high angle photo, centered composition, textured, pattern, solid, monotone, grayscale, two tone, landscape, architectural, historical, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 7
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/thumbnail_r63737_9_headband_city_landscape_with_highways_and_skyscraper_9c37d70b8e/thumbnail_r63737_9_headband_city_landscape_with_highways_and_skyscraper_9c37d70b8e.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial panoramic view of a city skyline at sunset with busy highways and modern skyscrapers under golden light.
+- Keywords: natural, bright, light on subject, bird eye view, panorama view, high angle photo, gradient, textured, blurred, sunset colors, bright colors, analogous colors, architectural, landscape, sky, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 8
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/thumbnail_Website_comms_banner_b6d69c9ca6/thumbnail_Website_comms_banner_b6d69c9ca6.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a glowing Earth surrounded by concentric dot patterns in blue and purple hues, symbolizing global connectivity.
+- Keywords: dark, colored, light on subject, centered composition, framed image, altered perspective, pattern, gradient, galaxy colors, complementary colors, analogous colors, abstract, graphic design, illustration, wave pattern, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/thumbnail_Legal_Documents_and_Resources_image_c462eff0ad/thumbnail_Legal_Documents_and_Resources_image_c462eff0ad.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand interacts with a futuristic transparent digital checklist interface above a laptop, set against a dark, blurred background.
+- Keywords: dark, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, transparent, monotone, grayscale, two tone, staged, abstract, product, graphic design, text heavy, illustration, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/thumbnail_zoom_QE_2_Center_UK_London_P_Neo_20231117_3_3089dc0c86/thumbnail_zoom_QE_2_Center_UK_London_P_Neo_20231117_3_3089dc0c86.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of London's cityscape featuring the Houses of Parliament, Westminster Bridge, and the River Thames.
+- Keywords: natural, bright, hard, bird eye view, high angle photo, panorama view, textured, dark, solid, grayscale, monotone, analogous colors, architectural, landscape, historical, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -83,6 +83,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/cars/outlander/my24/models/2024-mitsubishi-outlander-suv-silver-night.jpg?width=1080&amp;auto=webp&amp;quality=70" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white SUV is showcased on a tiled patio at dusk, illuminated by warm ambient lighting with a dark, blurred forest background.
+- Keywords: colored, light on subject, soft, high angle photo, corner shot, rule of third, blurred, dark, textured, pastel colors, complementary colors, sunset colors, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, high contrast, vignette, asymmetry
+
+#### Image 2
+
+<img src="https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/cars/eclipse-cross/my25/safety/2024-2025-mitsubishi-eclipse-cross-adjusting-rearview-mirror-d.jpg?width=320&amp;auto=webp&amp;quality=70" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a car adjusts the sun visor, viewed from the passenger side with natural light and a blurred green background.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, centered composition, blurred, transparent, light, monotone, two tone, pastel colors, candid, interior, portrait, photorealism, staged, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.mitsubishi-motors.de/fileadmin/images/seiten/Modelle_Redesign/ECPiH/00_global/MLP_Eclipse_Cross_Header_Desktop.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Mitsubishi Eclipse Cross EV is charging in front of a modern house with solar panels under bright daylight.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, wood, solid, bright colors, two tone, complementary colors, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.mitsubishi-motors.de/fileadmin/images/seiten/Modelle_Redesign/Grandis/06_Infotainment/Header_Grandis_Infotainment_Desktop.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a modern Mitsubishi car with black and gray upholstery, digital dashboard, and central touchscreen display.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, solid, textured, transparent, monotone, two tone, grayscale, product, interior, staged, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.mitsubishi-motors.de/fileadmin/images/seiten/Home_Redesign/Slider/cw_softrelaunch_home_slider_2_desktop_1920x940.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a road through a lush green forest with a white car and 'greenmobility' text overlay.
+- Keywords: natural, bright, moderate, bird eye view, centered composition, vertical composition, textured, pattern, analogous colors, bright colors, two tone, landscape, botanical, staged, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.mitsubishi-motors.de/fileadmin/images/seiten/Modelle_Redesign/Colt/11_exit/01_CW_COLT_Auslaufmodell_Header_Desktop.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray Mitsubishi Colt drives along a winding mountain road with lush green hills and clear blue sky in the background.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, rule of third, blurred, textured, bright colors, analogous colors, two tone, action, product, staged, photorealism, illustration, motion blur, fully focused subject, isolated focal point, motion capture, high contrast, vanishing point
+
+#### Image 7
+
+<img src="https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/cars/outlander-phev/my25/trims/2024-2025-mitsubishi-outlander-phev-two-silver-d.jpg?width=320&amp;auto=webp&amp;quality=70" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two silver Mitsubishi SUVs displayed in a clean studio setting with gradient background, showcasing front and rear views.
+- Keywords: studio, bright, light on subject, rule of third, centered composition, audience perspective, gradient, solid, light, monotone, pastel colors, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/siteimages/careers/overhaul/interviewing/mitsubishi-careers-interview.jpg?width=1440&amp;auto=webp&amp;quality=70" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a Mitsubishi Motors polo shirt with glasses and earbuds, looking at a laptop against a solid red background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, audience perspective, solid, gradient, dark, monotone, analogous colors, autumnal colors, portrait, staged, product, photorealism, graphic design, incomplete art, fully focused subject, mid shot, isolated focal point, cut-out, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.mitsubishi-motors.de/fileadmin/images/seiten/Modelle_Redesign/NewOutlander/01_verteiler/LY04_CW_Outlander_B2C_Header_E-Praemie_Desktop.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in sunglasses takes a selfie next to a blue Mitsubishi Outlander SUV with a promotional offer graphic.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, rule of third, blurred, gradient, solid, bright colors, complementary colors, two tone, product, selfie, portrait, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.mitsubishicars.com/content/dam/mitsubishi-motors-us/images/cars/eclipse-cross/2025/primary/exterior/05-sel/W85_225_25EclipseCross-05-Rear-R.png?width=1080&amp;auto=webp&amp;quality=70" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Mitsubishi ASX SUV shown from a rear three-quarter angle on a plain white background with studio lighting.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, rule of third, solid, transparent, monotone, two tone, bright colors, product, staged, architectural, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

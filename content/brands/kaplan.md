@@ -600,3 +600,88 @@ visual_term_image_urls: {}
 - Content inside image blocks should not exceed 150 characters with spaces.
 - Headers do's & dont's B2C marketing email headers should only display logo on the left and nothing else. B2B email headers should display Facebook and LinkedIn icons. Only use black header for Black Friday. Do not use headers with icons for contact, brochure, quote, and call, or social media icons for Facebook, Twitter, YouTube, Instagram, and LinkedIn above the logo. Action icons should be the same as the ones currently on the website and appear underneath the Kaplan logo, not above. The social icons should be white and in the footer to keep the header as clean as possible.
 - Pre-flight checklist This checklist is to ensure that your email is all good before you hit the send button. Timing Send date and time: Choose the date and time for your send and schedule it on your calendar. Ensure it doesn't conflict with any other sends. The details Subject line: Check for typos and personalisations. Pre-header text: Have you updated it? Check for typos. Footer: Have you updated if necessary? Check your footer includes the correct social channels, Rated 'EXCELLENT' on Trustpilot image, show view in browser option, the physical address, Privacy Policy and Unsubscribe links. If the email features a promotion, include all promotional T&C's after the view in browser link. Sender address: Always include the physical address of your business. Permission reminder: Have you updated as needed? Unsubscribe link: You must always include this. Social icons: Are they linked to the correct social networks? Emojis: Use emojis to shorten subject lines or convey emotion. Double check if the use of emoji fits the tone of the email and if it's appropriate your audience. The content Body copy: Check for typos and readability. Images: Are they properly linked? Have you added ALTtext? Background images: Have you added a fallback color? Headlines: Are they properly linked? Keep short and simple, check length on mobile. CTA buttons: Are they properly linked? Personalization: Do you have a fallback in place? Keep 2-3 words max and action focused. Dynamic content: Who should see it? Lists Suppressions: Do you need to suppress any list? Exclusions: Do you need to exclude any portion of your list? Data: Does your subscriber list have all of the fields you need? Testing In box preview: Have you sent yourself a test email? Full inbox test: Have you tested all email clients? A/B testing: Are you A/B testing this campaign? If so, for clear testing results make sure you're testing one element at a time and that the variations are very different. Other Notify team: Notify appropriate teams like support or sales. Send them the link to the campaign, let them know who the audience is and tell them when it will send. Send Schedule your campaign to send immediately or in the future. After the send Analytics: See how your campaign performed.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.bfldr.com/RLMRWMXQ/at/6h5xmwph7hnwm8cxkbh7ns/AYA_Hero_zoomed.jpg?drupal-image-style=promo_banner_lg&amp;precrop=739%2C558%2Cx126%2Cy0%2Csafe&amp;width=530&amp;height=400&amp;auto=webp&amp;itok=n57nazPj" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with a yellow suitcase stands in a cityscape, surrounded by graphic elements and bright colors.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, altered perspective, blurred, transparent, bright colors, complementary colors, two tone, portrait, street, staged, graphic design, illustration, photorealism, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/gogvzi849aaj/5qYkYObXUdm23Nca2TOShd/26bb0d12587a2c512689822e0c610bd7/HighSchool_Hero.jpg?fm=webp&amp;q=90" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl focuses on her homework at a kitchen table, writing in a notebook with a textbook open beside her.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, monotone, analogous colors, portrait, candid, interior, photorealism, text heavy, illustration, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/gogvzi849aaj/49HJkE8cAYQ5HZON2cUfwt/7a0517033b8bbd7e39adbbce52cd81d6/dreamstime_s_375949653.jpg?fm=webp&amp;q=90" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young person in a gray hoodie writes on a transparent whiteboard filled with handwritten notes and equations, viewed from behind in a bright, natural-lit room.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, transparent, bright, monotone, grayscale, pastel colors, candid, portrait, interior, text heavy, incomplete art, typography, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.kaplanpathways.com/tachyon/sites/4/2023/10/university-of-nottingham-campus-students-No23061099.jpg?resize=400%2C225&amp;crop_strategy=smart&amp;zoom=1.5" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women walking together along a park path beside a calm river, surrounded by lush green trees and foliage.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, candid, portrait, group, photorealism, illustration, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.kaplanpathways.com/tachyon/sites/4/2023/02/uwe-bristol-campus-UWE0506162.jpg?fit=1439%2C956&amp;zoom=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern courtyard with people sitting at tables, surrounded by buildings and flowering shrubs under a bright sky.
+- Keywords: natural, bright, soft, corner shot, rule of third, audience perspective, textured, transparent, pattern, monotone, analogous colors, bright colors, architectural, candid, botanical, photorealism, graphic design, illustration, wide angle shot, multiple focal points, fully focused subject, asymmetry, vanishing point, high contrast
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/gogvzi849aaj/1eNkWHo24Yeu0gKATt9fJ1/b6eb7edd6b4613396157acb42ee24678/41958_KNA_-_EAB_-_Thought_Leadership_Hero_Images_-_Image_-_6000x4000.jpg?fm=webp&amp;q=90" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student attends an online calculus class, taking notes while viewing a teacher on a laptop screen in a bright, home-like setting.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, rule of third, blurred, wood, textured, analogous colors, bright colors, two tone, candid, interior, staged, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/gogvzi849aaj/SemLeY4uaH9pfNpIKEHFZ/d13deadb8c7c1c747231ea07a6072b7a/CFFP_-2026_UG_Financial_Services.jpg?fm=webp&amp;q=90" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young man with glasses works on a laptop in a bright, modern indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, light, analogous colors, monotone, two tone, portrait, staged, interior, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/gogvzi849aaj/23tVwSfTTL2yCew7ocEYt4/ebe5c60b204743cbaf678fcda7f9abe0/securities-premium-insructor-link.jpg?fm=webp&amp;q=90" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person holds a tablet displaying a contact form, with a blurred background of a table and board game.
+- Keywords: bright, natural, soft, point of view shot, corner shot, rule of third, blurred, solid, light, bright colors, analogous colors, two tone, staged, product, interior, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/gogvzi849aaj/3PfpfVyymCWQ7XnV1NHK4f/f1ed51fb807c29efb5b01ebb74d9632b/43437_-_Caribbean_-_Sec_2_Image_1_-_Doctor.jpg?fm=webp&amp;q=90" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling female doctor in a white coat holding a tablet, with a blurred hospital background and colleagues in the distance.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, transparent, light, bright colors, analogous colors, two tone, portrait, staged, candid, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/gogvzi849aaj/Grfj8H4GwLqFIfAaTzabv/a4584650b69849e7c6e8706cb40741d8/Joseph-Testani_200x200_circle.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally taken circular portrait of a smiling man in glasses and a suit, with a blurred brick and greenery background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, background as frame, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, cut-out, shallow depth of field, fully focused subject, isolated focal point, high contrast, symmetric
+

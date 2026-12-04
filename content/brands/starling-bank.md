@@ -69,6 +69,91 @@ visual_term_image_urls: {}
 
 - [https://www.starlingbank.com](https://www.starlingbank.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.starlingbank.com/images/2720x1512/7262d0531b/0326-invoicing.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Starling Invoicing dashboard showing invoice details, filters, and navigation menu in a clean, professional interface.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, gradient, monotone, two tone, grayscale, product, still-life, graphic design, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.starlingbank.com/images/1356x1808/abda92e430/new-york-image-2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red apple with 'I ♥ NY' carved into it, topped with a London to New York boarding pass, placed on a red checkered napkin and a pink cup.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, gradient, two tone, analogous colors, bright colors, still-life, product, staged, typography, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.starlingbank.com/images/1080x720/b07a2a3a56/mhaw_bodyimage_3.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Yellow flowers in foreground frame a white building with arched windows, creating a soft, natural botanical scene.
+- Keywords: natural, soft, bright, framed image, centered composition, audience perspective, blurred, textured, solid, bright colors, analogous colors, pastel colors, botanical, architectural, landscape, photorealism, graphic design, vintage, shallow depth of field, bokeh effect, partly focused subject, high saturation, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.starlingbank.com/images/1358x1356/6c7348b7c4/netzero.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People planting and tending to young plants in a nursery, with some carrying a basket, in a natural outdoor setting.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, framed image, textured, blurred, wood, bright colors, analogous colors, candid, botanical, group, photorealism, amateur, incomplete art, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry
+
+#### Image 5
+
+<img src="https://www.starlingbank.com/images/1340x1005/2376de2a78/2503-woman-on-call.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with short blonde hair and glasses talks on her phone in a cozy living room with warm lighting and soft furnishings.
+- Keywords: soft, natural, light on subject, rule of third, centered composition, audience perspective, blurred, textured, wood, autumnal colors, analogous colors, warm tones, portrait, candid, interior, photorealism, staged, illustration, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.starlingbank.com/images/1200x1200/b7d822d879/with-women-trip.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing in front of the Museum of Brands, with colorful murals and bright daylight.
+- Keywords: bright, natural, light on subject, fish eye view, low angle photo, centered composition, textured, solid, bright colors, complementary colors, analogous colors, group, amateur, candid, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://www.starlingbank.com/images/1800x960/3040f20845/split-the-bill-screens.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three smartphone screens showing a bill-splitting feature with transaction details, sharing options, and a money request interface.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, two tone, bright colors, monotone, product, still-life, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://www.starlingbank.com/images/482x321/6c1d8010af/2601-kite-spending-notifications.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital screen displaying a list of recent shopping transactions with logos, times, categories, and amounts.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, light, monotone, two tone, bright colors, product, still-life, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.starlingbank.com/images/2160x1440/b8fdbf66a5/step-3_-pay-bills-on-autopilot.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displaying a financial app interface with options for managing monthly bills and space settings against a light purple background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, pastel colors, monotone, two tone, product, staged, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.starlingbank.com/images/680x420/89f813f920/environment.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of green and white striped leaves with a dark background, showcasing natural patterns and textures.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, vertical composition, dark, textured, blurred, analogous colors, two tone, aquatic colors, botanical, still-life, abstract, photorealism, wave pattern, symmetric, close up shot, fully focused subject, shallow depth of field, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

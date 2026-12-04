@@ -218,6 +218,91 @@ visual_term_image_urls: {}
 - The margin shown is set at 70px (1460px x 1060px).
 - Logo is scaled to 25% of the tile height
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ic.c4assets.com/vps/the-inbetweeners-movie/3613577B-6C3B-45D7-9F46B9C24EFFD79F.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young men lean over a table, eagerly drinking from a bowl with straws under colorful, dim lighting.
+- Keywords: colored, light on subject, soft, point of view shot, low angle photo, centered composition, blurred, gradient, dark, aquatic colors, bright colors, group, candid, amateur, photorealism, staged, incomplete art, close up shot, shallow depth of field, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://ic.c4assets.com/vps/house-md/BE0992BA-1615-4A22-80BCA529D21A1590.jpg?imformat=chrome&amp;resize=1380px:*" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man holds two smoking irons, his shirt scorched, in a studio portrait with a neutral background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, monotone, grayscale, two tone, portrait, staged, abstract, photorealism, graphic design, illustration, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://ic.c4assets.com/bips/collections/B96900DB-F9E9-47c5-a301-703382af5f92.jpg?imformat=chrome&amp;resize=320px:*" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in winter gear, covered in snow, screams in distress during a blizzard, with the movie title 'The Day After Tomorrow' overlaid.
+- Keywords: natural, moderate, light on subject, point of view shot, low angle photo, centered composition, textured, dark, blurred, monotone, two tone, grayscale, action, staged, portrait, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, motion blur, asymmetry
+
+#### Image 4
+
+<img src="https://ic.c4assets.com/bips/167767/91F7D74D-1FC6-4f00-899f-d805d9577b0d.png?imformat=chrome" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized white text 'RENFIELD' with sharp, pointed letterforms and subtle shadowing on a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, horizontal composition, solid, transparent, light, grayscale, monotone, two tone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://ic.c4assets.com/vps/suits/A5C43294-1DC3-408C-9E2BEFE8EA29E1E5.jpg?imformat=chrome&amp;resize=1380px:*" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six elegantly dressed individuals pose in a luxurious library setting with city views, exuding sophistication and drama.
+- Keywords: studio, soft, light on subject, centered composition, rule of third, audience perspective, textured, wood, dark, analogous colors, monotone, pastel colors, group, portrait, fashion, photorealism, staged, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://ic.c4assets.com/bips/collections/E9EE3188-ECE5-4a2a-8347-d9c4453c041b.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women protest outdoors, holding signs demanding truth and justice, with a somber, overcast background.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, dark, monotone, low saturation, group, candid, street, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://ic.c4assets.com/vps/location-location-location/0F4EB3E2-A588-40E2-970031E4DC222409.jpg?imformat=chrome&amp;resize=400px:*" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman walk together on a tree-lined street with cars parked along the side, under soft natural light.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright, pastel colors, analogous colors, bright colors, portrait, staged, group, photorealism, vintage, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://ic.c4assets.com/vps/cold-summer/044EC6E6-09F5-4719-838E20EC942AEA41.jpg?imformat=chrome&amp;resize=500px:*" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bearded man in a leather jacket stands in a rainy, dilapidated urban setting with a group and vehicle in the background.
+- Keywords: dark, natural, light on subject, centered composition, low angle photo, vertical composition, textured, blurred, monotone, grayscale, two tone, portrait, staged, historical, photorealism, graphic design, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://assets-corporate.channel4.com/_flysystem/s3/styles/square/s3/2021-07/Channel%204%20Paralympics%20Presenter%20Line%20Up_0.jpg?itok=mSignm3V" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals in business attire posed against a blue and red gradient background with wave patterns.
+- Keywords: studio, colored, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, dark, complementary colors, bright colors, two tone, group, portrait, staged, photorealism, wave pattern, graphic design, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://ic.c4assets.com/brands/frasier/bcb39d35-acea-49c0-a5ba-7e9d50d0f86a.jpg?imformat=chrome&amp;resize=400px:*" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five formally dressed people posing closely together on a rooftop with a cityscape background under bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, vertical composition, textured, blurred, monotone, two tone, high contrast, group, portrait, staged, photorealism, fully focused subject, mid shot, shallow depth of field, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

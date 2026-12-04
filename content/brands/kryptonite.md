@@ -292,6 +292,83 @@ visual_term_image_urls: {}
 - CAR RACK ON THE ROAD QUICK STOP: 4–6 MODERATE SECURITY COUPLE OF HOURS: 4–6 MODERATE SECURITY ALL DAY: 7–8 HIGH SECURITY OVERNIGHT: 9–10 ULTIMATE SECURITY
 - Current Security Rating 10/10 Security Rating Outdated Security Rating X
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.allegion.com/content/dam/allegion-corp/leadership-bio/Vince%20W%202018%20004b.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a dark suit and light blue shirt against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, bright colors, analogous colors, two tone, portrait, staged, professional, photorealism, cut-out, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.kryptonitelock.com/content/dam/kryt-us/en/product-images/004318-411-Key-Chain.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Kryptonite chain lock with white branding, displayed against a plain white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://support.kryptonitelock.com/hc/article_attachments/115009596848/Pic_of_where_key_no_are.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product-style image showing keys with annotations explaining key numbering for NY locks, set against a plain light background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, transparent, monotone, grayscale, two tone, product, still-life, staged, graphic design, text heavy, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.kryptonitelock.com/en/locks-landing/product-details-scooter/_jcr_content/root/teaser.coreimg.jpeg/1746022911647/e-scooter-header.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of black electric scooters parked on a sunny sidewalk with a blurred urban background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, corner shot, blurred, textured, light, monotone, two tone, dark, product, street, still-life, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.kryptonitelock.com/en/proper-lockup-landing/_jcr_content/root/container_1082120688/columnselector/left_par/teaser.coreimg.jpeg/1713398236869/bike-lockup.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of an orange Kryptonite bike lock securing a rusted bicycle to a metal pole on a city street.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, blurred, textured, dark, two tone, analogous colors, bright colors, street, product, still-life, photorealism, vintage, text heavy, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.kryptonitelock.com/content/dam/kryt-us/en/product-images/Cinch_1275_web.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Product image of Kryptonite New York Cinch Ring Chain and Evolution Disc Lock in looped and extended positions with text specifications.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.kryptonitelock.com/content/dam/kryt-us/en/product-images/XBR-off.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Kryptonite bicycle tail light with red illumination, black and yellow casing, and a mounting strap, against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.kryptonitelock.com/en/resourcelibrarylogin/_jcr_content/root/teaser.coreimg.jpeg/1709621883205/resources-banner-tablet.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant red and pink bicycle is parked against a concrete post in an urban setting, with blurred background activity.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, textured, blurred, solid, bright colors, analogous colors, two tone, street, product, still-life, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.kryptonitelock.com/content/dam/kryt-us/en/product-images/004110_Keeper_Folding_Lock_585_Key.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two black Kryptonite keys on a silver ring, photographed against a white background with clear text and metallic details.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

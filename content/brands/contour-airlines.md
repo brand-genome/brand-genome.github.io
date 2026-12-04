@@ -172,6 +172,91 @@ visual_term_image_urls: {}
 - The word Contour may be used on its own as an alternative to the logo mark. This should only be used when a one color application is required.
 - Logo mark on acceptable background colors Typography
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/60edaae34a8ee86b04715f4a/67a52725a2174d5dd535071e_Contour%20-%20jet%201000x1280-p-500.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white private jet is centered on a tarmac under a bright blue sky with scattered clouds, showcasing a clean and professional aviation scene.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, textured, solid, monotone, bright colors, analogous colors, product, landscape, architectural, photorealism, staged, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://contourairlines.com/images/content/RealID-Banner-2025.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue gradient background with white text promoting REAL ID compliance for U.S. domestic flights by May 7th, 2025.
+- Keywords: dark, moderate, colored, centered composition, vertical composition, audience perspective, gradient, pattern, monotone, two tone, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.contourairlines.com/images/destinations/Destinations_-_Washington_DC_Dulles_-_IAD.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: The U.S. Capitol Building at sunrise, illuminated with warm light, reflected in wet pavement under a pastel sky.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, vertical composition, gradient, bright, textured, sunset colors, pastel colors, bright colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://contourairlines.com/images/content/img_speaclassistance.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand gripping a bus seat handle, with a blurred background suggesting motion and public transit.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, dark, textured, monotone, two tone, grayscale, candid, street, action, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/60edaae34a8ee8e2b1715f4c/60edaae34a8ee8a9f7716075_N611BV-p-1080.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Top-down illustration of a futuristic spacecraft interior with seating, windows, and compartments.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, architectural, interior, abstract, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, low contrast
+
+#### Image 6
+
+<img src="https://contourairlines.com/images/content/security.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand placing a smartphone into a black container on a conveyor belt, with blurred background activity.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, centered composition, blurred, textured, light, bright colors, analogous colors, two tone, candid, product, still-life, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/60edaae34a8ee8e2b1715f4c/60edaae34a8ee8b5aa71607e_N16510_Banner-p-800.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and blue Contour private jet on a tarmac at sunset with a colorful sky and distant greenery.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, rule of third, gradient, textured, blurred, sunset colors, complementary colors, bright colors, product, staged, landscape, photorealism, typography, graphic design, fully focused subject, wide angle shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.contourairlines.com/images/content/tsa.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A busy airport check-in area with people waiting in queues behind blue stanchions, under bright overhead lighting.
+- Keywords: bright, natural, light glare, audience perspective, centered composition, framed image, blurred, textured, bright colors, analogous colors, sunset colors, candid, street, amateur, photorealism, vintage, text heavy, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, motion blur
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/60edaae34a8ee86b04715f4a/60edaae34a8ee83bcc716012_1111%402x.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern, well-lit interior of a lounge or café with wooden flooring, marble tables, and contemporary furniture.
+- Keywords: moderate, soft, natural, audience perspective, centered composition, corner shot, textured, wood, solid, analogous colors, monotone, two tone, interior, architectural, still-life, photorealism, graphic design, typography, wide angle shot, multiple focal points, fully focused subject, asymmetry, vanishing point, negative space
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/60edaae34a8ee86b04715f4a/60edaae34a8ee87b1c716022_Mask%2520Group%252016%25402x%2520(1)-p-500.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Luxurious private jet interior with cream leather seats, wooden accents, and natural light from oval windows.
+- Keywords: bright, natural, soft, centered composition, point of view shot, vertical composition, textured, wood, light, monotone, pastel colors, two tone, interior, architectural, staged, photorealism, symmetric, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

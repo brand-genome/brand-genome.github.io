@@ -212,6 +212,59 @@ visual_term_image_urls: {}
 - A couple of application examples have been chosen to illustrate how Hello Tractor's visual identity can be applied to branded media.
 - When creating future applications, please pay attention to: »Relationship between graphic devices » Hierarchy of information » Image and iconography usage » Viewing distance »White space
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ghost.hellotractor.com/content/images/2026/03/1763379201435.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular infographic illustrating the five-stage service flow at Hello Tractor, with text descriptions for each stage.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, analogous colors, autumnal colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://ghost.hellotractor.com/content/images/2026/03/1747888739345.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A data visualization comparing PAYG/Hello Tractor to other agri-lenders, highlighting performance metrics and solution effectiveness.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, bright colors, complementary colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://ghost.hellotractor.com/content/images/size/w600/2026/03/DSC00664--2-.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An outdoor agricultural exhibition with orange structures, tractors, and white tents under a cloudy sky.
+- Keywords: natural, moderate, soft, rule of third, centered composition, audience perspective, textured, solid, blurred, bright colors, two tone, complementary colors, architectural, candid, landscape, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://ghost.hellotractor.com/content/images/size/w600/2026/03/1763380405810.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouette of a person in a cap using a phone against a blurred, reddish-purple background with overlaid text about booking agents and mechanization.
+- Keywords: dark, colored, natural, centered composition, vertical composition, point of view shot, blurred, textured, two tone, sunset colors, monotone, portrait, abstract, candid, typography, graphic design, text heavy, shallow depth of field, bokeh effect, unfocused subject, silhouette, high contrast, negative space
+
+#### Image 5
+
+<img src="https://ghost.hellotractor.com/content/images/2026/03/1747888981505.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in silhouette uses a phone at sunset with a tractor in the blurred background.
+- Keywords: natural, dark, colored, rule of third, point of view shot, audience perspective, blurred, gradient, sunset colors, monotone, analogous colors, portrait, candid, landscape, photorealism, silhouette, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space
+
+#### Image 6
+
+<img src="https://ghost.hellotractor.com/content/images/2026/03/1763379839996.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern shipping container structure with 'hello tractor' branding under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, solid, gradient, bright colors, complementary colors, analogous colors, architectural, landscape, sky, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

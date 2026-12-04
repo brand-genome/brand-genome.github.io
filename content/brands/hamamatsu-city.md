@@ -233,3 +233,88 @@ visual_term_image_urls: {}
 - 影をつけてはいけません。
 - ロゴマークのバランスを変えてはいけません。
 - 立体にしてはいけません。
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.hamamatsu-japan.com/wp/wp-content/uploads/2025/01/IMG_5828-thumb-1000x660-2829-300x198.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman wearing a light hat and pastel outfit smiles gently in front of a wooden lattice background.
+- Keywords: natural, bright, light on subject, centered composition, framed image, vertical composition, wood, pattern, textured, pastel colors, analogous colors, two tone, portrait, candid, amateur, photorealism, vintage, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.city.hamamatsu.shizuoka.jp/images/14177/plastic3.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds an empty white paper cup with food residue, viewed from above against a light textured background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, high angle photo, textured, solid, light, monotone, grayscale, two tone, still-life, candid, amateur, photorealism, incomplete art, close up shot, fully focused subject, shallow depth of field, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.city.hamamatsu.shizuoka.jp/images/1/nichiyoukouhu.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic announcement for My Number Card electronic certificate renewal on the second Monday of each month, with a cartoon rabbit and a card illustration.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, monotone, two tone, bright colors, graphic design, typography, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.city.hamamatsu.shizuoka.jp/images/14548/main.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue rectangular banner with white Japanese text reading '年間イベント情報' in a clean, bold font.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, monotone, two tone, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.city.hamamatsu.shizuoka.jp/images/171894/tenryuflags_03amend.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red top smiles while painting, surrounded by pastel green and white wave patterns and Japanese text overlays.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, pattern, blurred, light, pastel colors, bright colors, two tone, portrait, staged, interior, graphic design, text heavy, wave pattern, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.hamamatsu-japan.com/wp/wp-content/uploads/2021/06/20210330_MATCHA_Hamamatsu_068-sc-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant garden with colorful flowers frames a charming pink and green house under a bright sky.
+- Keywords: natural, bright, light on subject, framed image, rule of third, audience perspective, blurred, textured, background as frame, bright colors, complementary colors, pastel colors, botanical, architectural, landscape, photorealism, vintage, historical, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.city.hamamatsu.shizuoka.jp/images/149731/qr.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white QR code with a solid dark background, featuring a centered, symmetrical, pixelated pattern.
+- Keywords: bright, light on subject, high contrast, centered composition, vertical composition, bird eye view, solid, dark, pattern, grayscale, monotone, two tone, abstract, product, still-life, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, symmetric, pixelated image
+
+#### Image 8
+
+<img src="https://www.city.hamamatsu.shizuoka.jp/images/343/kaigosikumi.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An informational brochure about Japan's long-term care insurance system, featuring text, illustrations, and flowcharts in pastel colors.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, pastel colors, bright colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.city.hamamatsu.shizuoka.jp/images/14434/kgsmb.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful map of three districts with administrative centers and offices labeled in Japanese, using distinct colors for each area.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, light, transparent, pastel colors, analogous colors, bright colors, illustration, graphic design, abstract, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.city.hamamatsu.shizuoka.jp/images/156501/chuo.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic night view of a city skyline with illuminated buildings against a deep blue sky.
+- Keywords: bright, colored, light on subject, panorama view, centered composition, horizontal composition, gradient, dark, solid, analogous colors, bright colors, sunset colors, architectural, landscape, sky, photorealism, graphic design, typography, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+

@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ucc.ie/en/media/support/techtransfer/uccinnovationwebsitebuild2023/uccquad.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a historic stone building with a central tower, surrounded by greenery under a bright blue sky.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, framed image, textured, background as frame, solid, analogous colors, bright colors, autumnal colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://www.ucc.ie/en/media/academic/languagecentre/images/TR-484x400.JPG" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse professionals smiling at the camera in a bright office setting, with one woman in focus in the foreground.
+- Keywords: bright, soft, light on subject, rule of third, audience perspective, centered composition, blurred, solid, light, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.ucc.ie/en/media/studyatucc/international/aboutus/brandedimages/VIAgentHubhomev3.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man with a beanie and glasses holds a drink while walking among a crowd on a sunny day, with a blurred background and colorful graphic overlay.
+- Keywords: natural, light on subject, bright, rule of third, point of view shot, corner shot, blurred, textured, solid, bright colors, analogous colors, two tone, candid, street, portrait, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.ucc.ie/en/media/1newsimages/2026/may/Awards_Web2026.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six people in formal attire stand outdoors holding wooden awards, smiling at the camera against a green, blurred background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, wood, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, graphic design, typography, fully focused subject, multiple focal points, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.ucc.ie/en/media/studyatucc/international/aboutus/brandedimages/Happystudentsbanner.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in graduation gowns and caps smiling at the camera outdoors with a blurred background and colorful graphic elements on the side.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, gradient, bright colors, complementary colors, analogous colors, portrait, group, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.ucc.ie/en/media/studyatucc/international/aboutus/brandedimages/Lanbanner.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue sweater stands in focus in front of a blurred crowd outside a modern building.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, dark, pastel colors, bright colors, analogous colors, portrait, candid, street, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.ucc.ie/en/media/design-2017/imagebanner2022/Banner_Quad_Front-1920x550.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a historic stone castle with ivy-covered walls, a central tower, and a manicured lawn under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, framed image, textured, solid, monotone, analogous colors, bright colors, architectural, landscape, historical, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.ucc.ie/en/media/research/uccfutures/quantumandphotonics/linkboxes/QuantumandPhotonics.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in glasses works with lab equipment under colorful lighting, overlaid with a yellow network graphic.
+- Keywords: colored, light on subject, soft, centered composition, point of view shot, altered perspective, blurred, gradient, dark, complementary colors, bright colors, aquatic colors, portrait, abstract, candid, graphic design, illustration, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, cut-out
+
+#### Image 9
+
+<img src="https://www.ucc.ie/en/media/alumniandadvancement/banner_stonecorridor.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A long hallway lined with stone slabs on display, illuminated by natural light, leading to a stone-walled corridor with directional signs.
+- Keywords: natural, soft, light on subject, panorama view, framed image, audience perspective, textured, solid, dark, monotone, analogous colors, grayscale, architectural, interior, historical, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.ucc.ie/en/media/discoverucc/leadershipandstrategy/LeadershipBanner.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A highly detailed silver ceremonial mace with ornate engravings and gemstones, displayed on a dark wooden base against a black background.
+- Keywords: studio, light on subject, soft, centered composition, high angle photo, panorama view, solid, dark, textured, monotone, grayscale, two tone, still-life, product, historical, photorealism, vintage, staged, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -272,3 +272,88 @@ visual_term_image_urls: {}
 
 - Our common name is “Banner Engineering” or “Banner”. Our legal name is “Banner Engineering Corp.”. Please be sure to not deviate from our common and legal name usage. Any other versions are technically incorrect. The use of our legal name, Banner Engineering Corp., is required to be used on the following: • Invoices • Checks • Purchase orders • Papers to be filed with governmental agencies or offices • Documents requiring the signature of an officer of the corporation
 - Careful consideration must be taken before selecting or registering marks due to the international markets in which Banner participates. The diverse cultures and markets must be considered when naming Banner products. A trademark chosen for the United States market may have a substantially different meaning in the international market. Too many trademarks can also diminish the effectiveness of the Banner brand. For the reasons listed above, all trademarks and naming of products must be approved by Banner officers.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bannerengineering.com/content/dam/banner-engineering/photography/general---stock-photography/stock_photo_new/Group-of-operators-control-process-on-product-line-uses-industry-40-and-digital-technology-on-modern-factory-Two-engineers-follow-assembly-process-uses-Banner-CDS-system-529642258.psd/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two engineers in hard hats analyze data on multiple monitors in a dimly lit industrial control room.
+- Keywords: dark, colored, light on subject, point of view shot, rule of third, corner shot, blurred, textured, analogous colors, two tone, staged, portrait, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.bannerengineering.com/content/dam/banner-engineering/3d-renders/product-renders/sgs-grid/sgs-mirror-split.psd/jcr:content/renditions/cq5dam.thumbnail.200.200.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertical yellow and black object with a white wave-like cutout, set against a plain white background.
+- Keywords: bright, light on subject, studio, vertical composition, centered composition, altered perspective, solid, transparent, light, two tone, bright colors, monotone, product, still-life, abstract, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.bannerengineering.com/content/dam/banner-engineering/3d-renders/application-notes/material-handling/ve-5mp-camera-drop-tray-object-detection.psd/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A photorealistic industrial scene showing a camera inspecting folded clothes on a yellow conveyor belt in a factory setting.
+- Keywords: bright, light on subject, soft, centered composition, high angle photo, point of view shot, blurred, textured, bright colors, complementary colors, two tone, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, vanishing point, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.bannerengineering.com/content/dam/banner-engineering/3d-renders/product-renders/q26/q26_158544_a.psd/jcr:content/renditions/cq5dam.thumbnail.319.319.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black electronic device with indicator lights, shown in a clean studio shot against a white background.
+- Keywords: studio, light on subject, soft, vertical composition, centered composition, corner shot, solid, transparent, light, monotone, two tone, dark, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 5
+
+<img src="https://www.bannerengineering.com/content/dam/banner-engineering/photography/product-photography/wireless/DX80N9Q120BL-RG_Facing_Right.psd/jcr:content/renditions/cq5dam.thumbnail.319.319.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white industrial control box with black front panel, six knobs, and BANNER branding, photographed against a plain background.
+- Keywords: studio, soft, light on subject, centered composition, corner shot, vertical composition, solid, light, transparent, two tone, monotone, grayscale, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.bannerengineering.com/content/dam/banner-engineering/3d-renders/application-notes/predictive-maint/qm30vt-motor-vibration-detection.psd/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a red industrial motor with cooling fins, a sensor, and a shaft, showcasing detailed textures and mechanical design.
+- Keywords: bright, light on subject, soft, corner shot, high angle photo, centered composition, textured, solid, blurred, two tone, analogous colors, monotone, product, still-life, staged, photorealism, illustration, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.bannerengineering.com/content/dam/banner-engineering/3d-renders/product-renders/wireless/s15c/s15c-ct600a-mq.psd/jcr:content/renditions/cq5dam.thumbnail.200.200.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black current sensor with a coiled cable and connector, shown against a plain white background.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.bannerengineering.com/content/dam/banner-engineering/3d-renders/product-renders/s15j/S15J-In-Line-Fuse-grn.psd/jcr:content/renditions/cq5dam.thumbnail.319.319.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up product shot of a black and silver Banner device with a green LED light, set against a plain white background.
+- Keywords: studio, light on subject, bright, centered composition, vertical composition, corner shot, solid, transparent, light, two tone, monotone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://bannerengineering-h.assetsadobe.com/is/image//content/dam/banner-engineering/3d-renders/product-group/snap/tower-ad-DXMR90-4K-Snap-signal.png?$PNG-alpha-Half-width-retina-constrain-70qlt$&amp;scale=1.1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Banner DXM90-X1 device with illuminated LEDs, set against a dark gradient background with 'SNAP SIGNAL' text.
+- Keywords: studio, light on subject, soft, centered composition, high angle photo, vertical composition, gradient, dark, pattern, monotone, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.bannerengineering.com/content/dam/banner-engineering/3d-renders/application-notes/machine-guarding/interlocks/interlocks-rfid-mulitple-door-vial-filler.psd/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial cable and connector setup with red components mounted on a beige panel, blurred machinery in background.
+- Keywords: bright, soft, light on subject, corner shot, vertical composition, rule of third, blurred, transparent, solid, two tone, monotone, grayscale, product, still-life, staged, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+

@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bordeaux-tourism.co.uk/sites/bordeaux_tourisme/files/styles/large/public/medias/widgets/misc/GRAND%20TH%C3%89%C3%82TRE%20%C2%A9Steve%20Le%20Clech%20Photos.jpg.webp?itok=b9kEmeGy" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a grand neoclassical building in a city square at dusk, with a moving tram and scattered pedestrians.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, blurred, textured, gradient, pastel colors, analogous colors, sunset colors, architectural, street, landscape, photorealism, vintage, symmetric, wide angle shot, motion blur, multiple focal points, long exposure, motion capture, vanishing point
+
+#### Image 2
+
+<img src="https://www.bordeaux-tourism.co.uk/sites/bordeaux_tourisme/files/styles/sit_teaser_image/public/externals/a5eada92207b4a9f5611d5ac1a9307a3.jpg.webp?itok=wAoqiI18" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rustic stone barn with red doors and shutters, a wooden cart in front, under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, high angle photo, textured, solid, light, monotone, two tone, analogous colors, architectural, historical, amateur, vintage, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.musee-aquitaine-bordeaux.fr/sites/bor-musaq-drupal/files/styles/slider_header_xl/public/2025-04/__GAUTHIER_Lysiane_slider.jpg.webp?h=7b803887&amp;itok=GiMoO8ax" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children play in a European town square with historic buildings and a fountain, under soft natural light.
+- Keywords: natural, soft, moderate, audience perspective, rule of third, centered composition, textured, solid, blurred, pastel colors, analogous colors, monotone, street, candid, group, photorealism, vintage, text heavy, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, vanishing point
+
+#### Image 4
+
+<img src="https://www.musee-aquitaine-bordeaux.fr/sites/bor-musaq-drupal/files/styles/diaporama_xxxl/public/2025-12/Le_bon_graveur_TOULOUSE_LAUTREC_preview.jpg.webp?h=e955d1d3&amp;itok=M9ocxN6D" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pencil sketch of a man in a bowler hat writing at a desk, framed by a textured background with soft natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, dark, background as frame, grayscale, monotone, two tone, portrait, historical, still-life, illustration, vintage, incomplete art, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.bordeaux-tourism.co.uk/sites/bordeaux_tourisme/files/styles/sit_teaser_image/public/externals/4a5d3cd2492867d3183389f078d1c0da.jpg.webp?itok=x9XUeqPz" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, minimalist interior with white tables and chairs, large windows, and a bookshelf against a two-tone wall.
+- Keywords: natural, bright, soft, centered composition, audience perspective, vertical composition, solid, light, textured, monotone, two tone, pastel colors, interior, architectural, still-life, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.musee-aquitaine-bordeaux.fr/sites/bor-musaq-drupal/files/styles/slider_header_xxxl/public/2025-04/Parcours_tactile_Lysiane_Gauthier_slider.jpg.webp?h=05bdd2ed&amp;itok=-wFKKkxK" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands assembling a detailed architectural model of a cathedral with twin spires in dim lighting.
+- Keywords: dark, soft, light on subject, point of view shot, rule of third, low angle photo, solid, blurred, monotone, grayscale, two tone, architectural, still-life, product, photorealism, incomplete art, staged, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.musee-aquitaine-bordeaux.fr/sites/bor-musaq-drupal/files/styles/paragraphe_grande_image_paysage_xxl/public/2025-04/Moto_Faret_____Lysiane_GAuthier_mairieBx._1_format_a5.jpg.webp?itok=rLx95ZzF" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage red and black FARET motorcycle photographed in studio lighting against a dark background.
+- Keywords: studio, soft, light on subject, high angle photo, centered composition, rule of third, solid, dark, two tone, analogous colors, product, historical, still-life, vintage, photorealism, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, artificial shadow
+
+#### Image 8
+
+<img src="https://www.bordeaux.fr/sites/bor-bdxfr-drupal/files/styles/16_9_576x324/public/2025-11/unisol.png.webp?h=d84d56fe&amp;itok=qSBSd7CV" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a colorful UniSol program flyer in a rainy outdoor market in Bordeaux, with blurred background stalls and people.
+- Keywords: natural, soft, moderate, point of view shot, audience perspective, rule of third, blurred, textured, dark, bright colors, pastel colors, complementary colors, street, candid, amateur, graphic design, typography, text heavy, shallow depth of field, isolated focal point, partly focused subject, motion blur, low contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.musee-aquitaine-bordeaux.fr/sites/bor-musaq-drupal/files/styles/mosaique_xxl/public/2025-12/2013.2.1._Ph_Lysiane_Gauthier_Mairie_de_bx_format_a5.jpg.webp?h=c5335650&amp;itok=6gyxv8-j" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage street scene with people in 19th-century attire gathered near a stone building under a bright sky.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, textured, blurred, gradient, pastel colors, analogous colors, autumnal colors, historical, street, group, vintage, illustration, incomplete art, multiple focal points, partly focused subject, wide angle shot, vanishing point, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.bordeaux.fr/sites/bor-bdxfr-drupal/files/styles/3_2_930x620/public/2025-04/01-05-04-planning-familial.jpg.webp?h=936e674c&amp;itok=fQ3QdBbz" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People gather along a paved path to view a public art installation of large digital billboards featuring women's portraits and text.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, textured, blurred, pattern, bright colors, analogous colors, pastel colors, street, candid, portrait, graphic design, text heavy, photorealism, wide angle shot, multiple focal points, partly focused subject, asymmetry, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

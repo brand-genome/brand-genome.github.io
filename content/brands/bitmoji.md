@@ -214,6 +214,91 @@ visual_term_image_urls: {}
 - The art style of your avatar -Bitmoji Deluxe, Bitmoji Classic, and Bitstrips.
 - The section in the Bitmoji app for creating and modifying your avatar and changing outfits.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://support.bitmoji.com/hc/article_attachments/360045923212/Bitmoji_Android_keyboard_smart_sticker_suggestion.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital keyboard interface with Bitmoji stickers and text suggestions, featuring bright colors and cartoon characters.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, bright colors, two tone, analogous colors, product, graphic design, illustration, cartoon, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, cut-out
+
+#### Image 2
+
+<img src="https://support.bitmoji.com/hc/article_attachments/360045923332/in_the_samsung_keyboard.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface displaying a collection of cartoon-style stickers with expressive characters and bold text in a bright, colorful layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, complementary colors, analogous colors, illustration, cartoon, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://support.bitmoji.com/hc/article_attachments/360048085712/Snapchat-531441399.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface prompting users to take a selfie for Bitmoji creation, featuring cartoon avatars and a green gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, dark, grayscale, monotone, two tone, selfie, portrait, staged, cartoon, illustration, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://support.bitmoji.com/hc/article_attachments/360087614871/BitmojiWheelchairModels.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three joyful people in wheelchairs celebrate with colorful confetti in a bright, cartoon-style illustration.
+- Keywords: bright, light on subject, colored, centered composition, audience perspective, vertical composition, transparent, solid, bright colors, complementary colors, analogous colors, group, staged, portrait, illustration, cartoon, graphic design, fully focused subject, isolated focal point, multiple focal points, cut-out, high saturation, symmetric
+
+#### Image 5
+
+<img src="https://support.bitmoji.com/hc/article_attachments/360047320651/reset_friendmoji.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface displaying Bitmoji stickers with cowboy-themed characters and colorful text, arranged in a grid layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, complementary colors, analogous colors, illustration, cartoon, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://support.bitmoji.com/hc/article_attachments/360055009011/Bitmoji_stories_snapcode.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow square with black dot pattern and a central black Snapchat ghost silhouette with 'BITMOJI STORIES' text.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, solid, pattern, bright colors, two tone, monotone, graphic design, abstract, product, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, silhouette
+
+#### Image 7
+
+<img src="https://support.bitmoji.com/hc/article_attachments/4413216383764/Image_from_iOS__11_.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Bitmoji app welcome screen with cartoon avatars, colorful buttons, and a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, complementary colors, pastel colors, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://bitmoji.com/img/3a104f3c.friendmoji.cache.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style digital chat interface with animated avatars, colorful stickers, and a 'HELLO' text graphic.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, point of view shot, solid, transparent, bright colors, complementary colors, analogous colors, illustration, cartoon, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.bitmoji.com/img/7703af64.cookies-full.cache.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of assorted cookies and gummy bears arranged in a close-up, high-angle view on a transparent background.
+- Keywords: bright, soft, light on subject, high angle photo, centered composition, corner shot, transparent, solid, light, bright colors, complementary colors, analogous colors, still-life, product, staged, illustration, cartoon, graphic design, fully focused subject, close up shot, multiple focal points, cut-out, high saturation, asymmetry
+
+#### Image 10
+
+<img src="https://support.bitmoji.com/hc/article_attachments/360047261512/sending_from_iOS_keyboard.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of colorful Bitmoji stickers featuring a cartoon character in a cowboy hat with various expressions and text overlays.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, complementary colors, analogous colors, illustration, cartoon, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

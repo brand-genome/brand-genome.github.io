@@ -78,6 +78,59 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://energir.com/files/energir_common/import/Images/GNR/_medium/526677/visuel-vaches.webp?transformId=22708&amp;site=energirFr" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of black and white dairy cows feeding in a barn, viewed from a low angle with soft natural lighting.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, framed image, textured, blurred, dark, monotone, two tone, grayscale, candid, documentary, amateur, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, multiple focal points, low saturation, low contrast, asymmetry
+
+#### Image 2
+
+<img src="https://energir.com/files/energir_common/_medium/445719/nouvelle-image-bloc-1-resi-GNR.webp?transformId=23614&amp;site=energirFr" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline infographic with green circles showing percentage growth from 2020-2021 to 2030-2031 on a light blue background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, pastel colors, two tone, monotone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://energir.com/files/energir_common/import/Images/Partenaire/_medium/486000/11060_Reseau-Partenaire-Energir_1200x500_FR.webp?transformId=4252&amp;site=energirFr" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling delivery man in uniform holding a tablet, standing beside a white van in bright daylight.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, point of view shot, blurred, solid, bright colors, two tone, analogous colors, portrait, staged, product, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://energir.com/files/energir_common/import/Images/Corpo/Dons-et-engagements-communautaires/_medium/486458/Photo.webp?transformId=4522&amp;site=energirFr" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Workers in orange vests load boxes onto a van outside a building, with vehicles and supplies visible in the background.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, solid, blurred, bright colors, complementary colors, analogous colors, candid, street, action, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://energir.com/files/energir_common/import/Images/GNR/_medium/526679/image-champ.webp?transformId=22709&amp;site=energirFr" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a rural industrial facility surrounded by green fields and farmland under an overcast sky.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, centered composition, textured, gradient, analogous colors, bright colors, two tone, landscape, architectural, botanical, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://energir.com/files/energir_common/import/Images/GNR/_medium/526678/plan-vol-oiseau.webp?transformId=22710&amp;site=energirFr" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a suburban town with greenery, houses, and a river under bright daylight.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, gradient, bright colors, analogous colors, aquatic colors, landscape, architectural, amateur, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

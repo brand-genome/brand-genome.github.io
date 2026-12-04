@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.tuhh.de/t3resources/tuhh/img/universitaet/Loop/DSC_2041.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a large lecture hall filled with students attending a presentation, with wooden seating and a projector screen at the front.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, centered composition, textured, wood, solid, monotone, analogous colors, pastel colors, architectural, interior, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://www.tuhh.de/t3resources/tuhh/img/aktuelles/campusnews/Praesentation_Projekt_ProHyGen_Besuch_Dr._Ploss.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals poses for a photo at an exhibition with wind turbine models and informational posters in the background.
+- Keywords: bright, light on subject, soft, bird eye view, high angle photo, centered composition, textured, wood, dark, monotone, analogous colors, bright colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://dual.tuhh.de/images/tuhh/audimax_tuhh_crop.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a large lecture hall filled with students, a speaker on stage, and a bright projection screen.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, centered composition, wood, textured, solid, monotone, analogous colors, bright colors, architectural, interior, group, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, vanishing point
+
+#### Image 4
+
+<img src="https://www.tuhh.de/t3resources/tuhh/_processed_/b/c/csm_20220612_Bewerbungsprozess_Bachelor_fcea4520e4.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart illustrating the application process for studying at TUHH, with steps from Abitur to beginning of studies.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, pastel colors, bright colors, analogous colors, graphic design, typography, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.tuhh.de/t3resources/cie/_processed_/d/4/csm_UNU_Hub_on_Engineering_to_Face_Climate_Change_fbcb0588c2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of formal event photos featuring speakers, handshakes, and group poses at the UNU Hub on Engineering to Face Climate Change at Hamburg University of Technology.
+- Keywords: bright, soft, light on subject, centered composition, rule of third, framed image, solid, pattern, bright colors, complementary colors, analogous colors, group, portrait, staged, typography, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.tuhh.de/t3resources/tuhh/_processed_/0/d/csm_abt9_be2c268a51.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle fisheye view of a modern circular atrium with glass dome, curved staircase, and teal-framed windows, illuminated by natural light.
+- Keywords: natural, bright, light glare, fish eye view, low angle photo, altered perspective, transparent, textured, pastel colors, analogous colors, two tone, architectural, interior, abstract, photorealism, graphic design, symmetric, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast
+
+#### Image 7
+
+<img src="https://dual.tuhh.de/images/tuhh/DSC_1966_crop.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fisheye view of a circular atrium with a glass dome ceiling, bright natural light, and teal-framed windows.
+- Keywords: bright, natural, light glare, fish eye view, bird eye view, altered perspective, transparent, textured, pastel colors, analogous colors, monotone, architectural, interior, abstract, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, vanishing point
+
+#### Image 8
+
+<img src="https://www.tuhh.de/t3resources/tuhh/_processed_/1/5/csm_Preview-Pic_6a07148866.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people standing outdoors in front of a brick building, engaged in conversation on a sunny day.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, solid, blurred, autumnal colors, analogous colors, bright colors, candid, group, amateur, photorealism, incomplete art, graphic design, multiple focal points, fully focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.tuhh.de/t3resources/tuhh/_processed_/9/6/csm_NIT_add16b2c7c.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduation cap flies above a sign for the Northern Institute of Technology Management, with a building and tree in the background.
+- Keywords: natural, moderate, light on subject, low angle photo, corner shot, altered perspective, blurred, solid, light, monotone, two tone, grayscale, architectural, candid, still-life, typography, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, silhouette, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.tuhh.de/t3resources/tuhh/_processed_/2/e/csm_P2080050_04998b1c01.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a turtleneck and blazer against a solid orange background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, solid, dark, textured, monotone, analogous colors, autumnal colors, portrait, staged, professional, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

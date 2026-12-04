@@ -477,3 +477,88 @@ visual_term_image_urls: {}
 ##### Screen Actors Guild Guidelines
 
 - Please note that the talent that provides the voice for Alexa is a SAGAFTRA member. Please let us know if you'd like us to provide you with contact information for her agent. Amazon is not a SAG-AFTRA signatory, and Amazon's agreement with the voice talent does not cover fees that may be owing by third parties who use the voice of Alexa in advertising, television or other video productions that fall under the jurisdiction of SAG-AFTRA.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/76316bae-8fa9-4caa-b05b-16775ce4ef1a.__AC_SR166,182___.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black tablet with a detachable keyboard and case, displayed in a studio setting with a colorful screen.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, monotone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/33823971-c5a3-4ea4-aae1-3eb49bdf1a65._CR0,136,1200,628_SX507_CB1169409_QL70_.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of black wireless earbuds with a charging case displaying a digital battery level on a light blue background.
+- Keywords: studio, soft, light on subject, bird eye view, centered composition, high angle photo, solid, light, gradient, monotone, two tone, pastel colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, negative space, high contrast
+
+#### Image 3
+
+<img src="https://m.media-amazon.com/images/I/51EKclKt8aL._AC_UC154,154_CACC,154,154_QL85_.jpg?aicid=community-reviews" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated abstract illustration of a figure in dark and pastel tones against a dark background with text in the corner.
+- Keywords: dark, soft, light on subject, vertical composition, centered composition, corner shot, solid, transparent, two tone, monotone, pastel colors, abstract, illustration, staged, incomplete art, pixelated image, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/4d3ff4a1-6b8b-4c70-b5db-91d16c2a4904._CR0,64,1997,1047_SX507_CB1169409_QL70_.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in hats relaxing in deck chairs outdoors, enjoying drinks on a sunny day.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, pastel colors, analogous colors, bright colors, candid, group, portrait, photorealism, vintage, staged, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast
+
+#### Image 5
+
+<img src="https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/bc946601-a7fe-483f-997c-43750249477b._CR0,0,1200,628_SX507_CB1169409_QL70_.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue patterned polo shirt displayed on a desk in a modern office with city skyline view through large windows.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, blurred, wood, bright colors, analogous colors, aquatic colors, product, interior, still-life, photorealism, graphic design, illustration, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://ds6yc8t7pnx74.cloudfront.net/content/dam/alexa/blog/CES_HeyDisney.jpg/_jcr_content/renditions/cq5dam.web.1380.1380.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Mickey Mouse-themed smart display with a colorful screen showing Disney stories, set against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, cartoon, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 7
+
+<img src="https://ds6yc8t7pnx74.cloudfront.net/content/dam/alexafunds/LP_bghero_grad_bg_1800x500.jpg/_jcr_content/renditions/cq5dam.web.1280.1280.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blurred cityscape at dusk with tall buildings, warm streetlights, and cool blue tones, creating an abstract urban atmosphere.
+- Keywords: dark, colored, light glare, panorama view, altered perspective, centered composition, blurred, gradient, two tone, analogous colors, sunset colors, architectural, abstract, street, graphic design, incomplete art, motion blur, gaussian blur, unfocused subject, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://m.media-amazon.com/images/I/410xIfBfCGL.__AC_SR166,182___.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neatly folded white quilt with cotton and bamboo leaves, presented with a gift box and green ribbon, in a clean, bright studio setting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, blurred, monotone, two tone, pastel colors, product, still-life, botanical, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://ds6yc8t7pnx74.cloudfront.net/content/dam/alexa/common/case-studies/example-skills_ticket-to-ride_900x200.png/_jcr_content/renditions/cq5dam.web.1380.1380.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage steam train in a circular frame with text 'Alexa, launch Ticket to Ride.' on a light background.
+- Keywords: soft, light on subject, natural, centered composition, low angle photo, framed image, textured, blurred, dark, monotone, autumnal colors, grayscale, historical, still-life, product, vintage, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://ds6yc8t7pnx74.cloudfront.net/content/dam/miscellaneous-/sr-lady%2Bstaff.png/_jcr_content/renditions/cq5dam.web.1280.1280.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man shows a tablet to a woman in a cozy living room setting, engaging in a friendly interaction.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, blurred, wood, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, asymmetry, high contrast, negative space
+

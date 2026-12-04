@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://nsw.scouts.com.au/wp-content/uploads/2021/03/Pg-14-Who-is-responsible-for-the-local-Scout-Group.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scout leader addresses a group of scouts in a wooded outdoor setting, with trees and natural light surrounding them.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, point of view shot, blurred, textured, wood, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://nsw.scouts.com.au/wp-content/uploads/2017/03/scout-saftey-1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling children in yellow and black uniforms with hats, outdoors in a natural setting with blurred background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, wood, bright colors, analogous colors, complementary colors, candid, portrait, group, photorealism, amateur, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, blurred background
+
+#### Image 3
+
+<img src="https://nsw.scouts.com.au/wp-content/uploads/2017/06/Asset-1.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style envelope with a star sticker inside a circular frame, depicted with soft lighting and pastel colors.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, transparent, light, pastel colors, two tone, bright colors, still-life, product, abstract, illustration, cartoon, graphic design, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high saturation
+
+#### Image 4
+
+<img src="https://scouts.com.au/wp-content/plugins/revslider/sr6/assets/assets/dummy.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.nsw.scouts.com.au/wp-content/uploads/2017/06/Asset-1.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style envelope with a star sticker inside a circular frame, depicted in soft pastel colors.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, transparent, light, pastel colors, two tone, bright colors, still-life, product, abstract, illustration, cartoon, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high saturation
+
+#### Image 6
+
+<img src="https://nsw.scouts.com.au/wp-content/uploads/2021/03/JOB-Ad.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in an orange shirt and red helmet rappels down a rocky cliff surrounded by trees and shrubs.
+- Keywords: natural, bright, light on subject, high angle photo, bird eye view, point of view shot, textured, blurred, dark, bright colors, complementary colors, autumnal colors, action, candid, landscape, photorealism, staged, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://nsw.scouts.com.au/wp-content/themes/scoutsnswtheme/images/en-au.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated image of the Australian flag with a blue background, Union Jack, and white stars.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, dark, blurred, bright colors, complementary colors, two tone, still-life, historical, abstract, graphic design, typography, incomplete art, fully focused subject, shallow depth of field, partly focused subject, pixelated image, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.nsw.scouts.com.au/wp-content/themes/scoutsnswtheme/images/en-au.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated image of the Australian flag with a blue background, Union Jack, and white stars.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, rule of third, solid, dark, blurred, bright colors, complementary colors, two tone, still-life, historical, abstract, graphic design, typography, incomplete art, fully focused subject, shallow depth of field, gaussian blur, pixelated image, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://nsw.scouts.com.au/wp-content/uploads/2021/03/pg-8-what-can-we-learn-from-scouting-2-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of kayakers paddling on a calm river surrounded by lush green trees under a clear blue sky.
+- Keywords: natural, bright, light on subject, point of view shot, low angle photo, rule of third, textured, blurred, dark, bright colors, analogous colors, aquatic colors, action, landscape, amateur, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://nsw.scouts.com.au/wp-content/uploads/2020/09/4WD-scaled.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white Jeep navigates a rugged dirt trail surrounded by dry brush and trees under a clear sky.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, point of view shot, textured, blurred, gradient, autumnal colors, analogous colors, two tone, action, landscape, staged, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, low saturation
+
+
 ## Additional Properties
 
 | Property | Value |

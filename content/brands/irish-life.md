@@ -220,3 +220,88 @@ visual_term_image_urls: {}
 - The Irish Life logo should never be reproduced smaller than: 25mm for printed material 95 pixels@ 92dpi for digital
 - See Section 4 for more information on using our Brand Assets.
 - Position of Dual Branded logo: Place the other company's logo on the top left hand side of the document as indicated.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ilim.com/media/oxbbzah4/ilim-home-hero-13.jpg?width=1920&amp;height=480&amp;v=1d9e53cb1ce5c30" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle architectural shot of a brick building with white balconies, arched windows, and a central entrance marked '80'.
+- Keywords: natural, moderate, light on subject, panorama view, centered composition, horizontal composition, textured, solid, dark, two tone, monotone, analogous colors, architectural, street, historical, photorealism, vintage, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ffd8d21b-ebd4-0151-55d5-297335c8f50f/9ad9bb77-c3ba-471d-9f13-646d5b21ddf3/clever-ways-to-save-money-for-kids-graphic-650x600.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration of a monthly savings plan showing €12,000 goal, €100 monthly savings, and 120-month timeline with blue cylindrical elements.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, bright colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ffd8d21b-ebd4-0151-55d5-297335c8f50f/82860cfc-faca-4e94-9f28-50097b61f996/claiming-back-on-GP-visits.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stethoscope rests on a laptop keyboard with a doctor writing in the blurred background, symbolizing modern healthcare and technology.
+- Keywords: bright, natural, soft, corner shot, centered composition, audience perspective, blurred, light, solid, monotone, pastel colors, bright colors, still-life, candid, product, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, negative space, high contrast
+
+#### Image 4
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ffd8d21b-ebd4-0151-55d5-297335c8f50f/e1d0dfb5-97fc-41ac-b501-9f56e602ad1c/JanuaryOfferv3.jpg?auto=format&amp;w=552&amp;dpr=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young children with red hair, one yawning widely, the other smiling with hands near face, captured in a warm, intimate close-up.
+- Keywords: soft, light on subject, natural, centered composition, point of view shot, audience perspective, solid, blurred, dark, pastel colors, analogous colors, bright colors, candid, portrait, group, photorealism, vintage, illustration, close up shot, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ffd8d21b-ebd4-0151-55d5-297335c8f50f/0a78dd79-627f-4f8b-9d2c-730c70075c93/irish-life-responsible-pensions-hero-image.jpg?auto=format&amp;w=552&amp;dpr=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person stands under a spotlight on a dark stage, arms raised, facing a glowing golden globe made of text.
+- Keywords: light on subject, colored, studio, centered composition, audience perspective, vertical composition, dark, solid, gradient, monotone, analogous colors, staged, live stage, abstract, illustration, graphic design, typography, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ffd8d21b-ebd4-0151-55d5-297335c8f50f/e39a971c-c8ae-497f-a15c-847d449ba3cb/slt_header_2.jpg?auto=format&amp;w=552&amp;dpr=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling girl wearing headphones gives thumbs up while using a laptop at a desk with plants and colorful background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, solid, blurred, light, bright colors, pastel colors, analogous colors, portrait, candid, interior, photorealism, staged, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ffd8d21b-ebd4-0151-55d5-297335c8f50f/4dafce30-aa34-483a-8382-0e38e5c0292f/guy%20on%20sofa%20-%20full%20reolution%202%20%281%29.jpg?auto=format&amp;w=552&amp;dpr=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man lies on a couch holding a tablet showing a video call with a woman, in a bright, naturally lit living room with large windows.
+- Keywords: natural, soft, light on subject, point of view shot, low angle photo, altered perspective, blurred, textured, wood, bright colors, analogous colors, complementary colors, candid, interior, staged, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.ilim.com/media/su1duljp/high-yield-2.webp?width=1200&amp;v=1db46fcfdf8b740" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line chart comparing High Yield and Emerging Market dollar spreads from 2012 to 2023, with median lines and data sources noted.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.ilim.com/media/0j0fgtel/equity-market-2.webp?width=1200&amp;v=1db46fcc3f55620" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart showing equity-market P/Es across regions with 10-year range, forward P/E, and 10Y average, sourced from Bloomberg.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, pastel colors, two tone, monotone, graphic design, abstract, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 10
+
+<img src="https://assets-eu-01.kc-usercontent.com:443/ffd8d21b-ebd4-0151-55d5-297335c8f50f/8d093d1a-617d-4323-8e2b-6cfa1b15c68a/NOC_Homepage.jpg?auto=format&amp;w=552&amp;dpr=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A healthcare professional in blue scrubs holding a smartphone, stethoscope around neck, against a white background.
+- Keywords: bright, studio, light on subject, point of view shot, rule of third, vertical composition, solid, blurred, two tone, pastel colors, bright colors, staged, portrait, product, photorealism, incomplete art, graphic design, close up shot, shallow depth of field, isolated focal point, negative space, asymmetry, high contrast
+

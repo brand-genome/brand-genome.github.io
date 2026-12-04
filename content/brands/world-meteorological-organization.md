@@ -82,6 +82,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://wmo.int/sites/default/files/styles/news_card_mobile_1x/public/2025-03/53982136198_18b72f6a02_o.jpg?h=71976bb4&amp;itok=t8JVgCP0" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant sunset over the ocean with fiery orange and red clouds reflecting on the water's surface.
+- Keywords: natural, colored, bright, centered composition, horizontal composition, rule of third, gradient, textured, sunset colors, analogous colors, bright colors, landscape, sky, photorealism, wave pattern, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://cloudatlas.wmo.int/images/b/1-a-2.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold, black letter 'S' centered on a plain white background, presented in a clean, minimalist typographic style.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, abstract, typography, still-life, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://wmo.int/sites/default/files/styles/prose_1x/public/2024-11/AdobeStock_858585428.jpeg?itok=KDI1WGgs" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing digital globe with network connections, set against a blurred bokeh background of warm and cool lights.
+- Keywords: colored, light on subject, soft, centered composition, high angle photo, altered perspective, blurred, gradient, dark, complementary colors, aquatic colors, sunset colors, abstract, still-life, product, illustration, graphic design, typography, bokeh effect, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://wmo.int/sites/default/files/styles/news_card_mobile_1x/public/2025-11/thumbnails_0.jpg?h=d1cb525d&amp;itok=drHang1-" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Farmers working in a flooded field at sunset with a horse-drawn plow, bathed in golden light.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, framed image, textured, blurred, dark, sunset colors, analogous colors, warm tones, candid, landscape, historical, photorealism, vintage, illustration, shallow depth of field, partly focused subject, bokeh effect, silhouette, high contrast, negative space
+
+#### Image 5
+
+<img src="https://wmo.int/sites/default/files/styles/activity_type_card_mobile_1x/public/2023-11/53154522232_708e3018f7_o.jpeg?h=401f4476&amp;itok=sOX8cCfp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A seal rests on a floating iceberg in a calm glacial lake with snow-capped mountains in the background under a bright blue sky.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, low angle photo, textured, blurred, aquatic colors, complementary colors, bright colors, landscape, nature, still-life, photorealism, natural scene, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://wmo.int/sites/default/files/styles/news_card_mobile_1x/public/2025-06/Canva-Youth-news_19-06-25.jpg?h=d1cb525d&amp;itok=soKLYqLR" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Adult hands holding a globe above child's outstretched hands, set against a blurred green natural background.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, bright, textured, bright colors, analogous colors, natural colors, staged, still-life, botanical, photorealism, illustration, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://wmo.int/sites/default/files/styles/activity_type_card_mobile_1x/public/2024-01/MicrosoftTeams-image.png?h=5a3aedb9&amp;itok=nN0myzoK" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling elderly woman in a teal blouse with pearl jewelry, softly lit against a blurred indoor background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, analogous colors, aquatic colors, portrait, staged, beauty, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://cloudatlas.wmo.int/images/cartoon/Cirrocumulus.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated cartoon-style landscape with mountains, trees, and a bright sky with clouds.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, gradient, solid, light, pastel colors, bright colors, analogous colors, landscape, sky, botanical, illustration, cartoon, graphic design, fully focused subject, multiple focal points, wide angle shot, pixelated image, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://wmo.int/sites/default/files/styles/news_card_mobile_1x/public/CREWS_Caribbean.jpg?h=bf9a07c9&amp;itok=tIl5eAv4" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fallen tree blocks a street after a storm, with people observing the damage near a house.
+- Keywords: natural, moderate, soft, low angle photo, rule of third, audience perspective, textured, blurred, dark, monotone, two tone, low saturation, candid, street, amateur, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, partly focused subject, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://wmo.int/sites/default/files/styles/cta_with_image_lg_1x/public/2023-03/52723142976_077055e2b7_k.jpg?h=ae3c4d9e&amp;itok=7WZBAYby" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large conference room with attendees seated at desks, facing a stage with speakers and large screens, under bright, even lighting.
+- Keywords: bright, soft, light on subject, audience perspective, high angle photo, centered composition, wood, textured, solid, monotone, analogous colors, bright colors, architectural, interior, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

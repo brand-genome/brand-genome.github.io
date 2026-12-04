@@ -453,6 +453,91 @@ visual_term_image_urls: {}
 - For more information on utilizing the university brand for merchandise needs and for a full list of licensed vendors, please contact the trademark and licensing manager at licensing@nau.edu.
 - University Trademark Licensing Phone: 928-523-5404 Email: licensing@nau.edu nau.edu/licensing
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/nau.sidearmsports.com/images/2026/5/1/FullSizeRender.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tennis player in a blue outfit prepares to hit a ball on a sunny outdoor court with spectators in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, solid, textured, dark, bright colors, analogous colors, two tone, action, candid, amateur, photorealism, incomplete art, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/nau.sidearmsports.com/images/2026/4/27/Colin_Sahlman_Louies.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a striped shirt holds an award in front of a branded backdrop with NAU and Big Sky Conference logos.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, audience perspective, pattern, dark, textured, two tone, complementary colors, bright colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/nau.sidearmsports.com/images/2026/3/5/MBB_Tourney.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle shot of NAU basketball players huddled together on the court during a game, wearing white and blue uniforms.
+- Keywords: bright, light on subject, hard, worm eye view, low angle photo, altered perspective, blurred, textured, wood, bright colors, complementary colors, two tone, action, group, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://nau.edu/assets/images/11ty/zi6vLt1Htr-1600.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women examining plants in a sunny, mountainous landscape with green shrubs and distant hills under a blue sky.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, gradient, bright colors, analogous colors, candid, botanical, landscape, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://nau.edu/assets/images/11ty/dbR_0W2KxW-1600.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern brick building with large glass windows at a street corner, with students crossing the road under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, corner shot, low angle photo, altered perspective, textured, solid, bright colors, analogous colors, autumnal colors, architectural, street, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 6
+
+<img src="https://nau.edu/assets/images/11ty/Hm92Kf_5qB-400.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of smiling people in matching blue shirts with 'NALI' text, making hand gestures, outdoors in bright daylight.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, dark, bright colors, analogous colors, two tone, group, candid, amateur, text heavy, photorealism, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, motion capture
+
+#### Image 7
+
+<img src="https://nau.edu/assets/images/11ty/rFUQZTNPkw-1600.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A student in a lab wearing a beanie works with glassware and a notebook, with a whiteboard and equipment in the background.
+- Keywords: natural, soft, light on subject, framed image, centered composition, audience perspective, blurred, solid, textured, bright colors, analogous colors, complementary colors, candid, portrait, still-life, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 8
+
+<img src="https://nau.edu/assets/images/11ty/8wErf3Uftl-1600.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three nursing students in blue scrubs with stethoscopes smile and interact in a clinical setting, with others in the background.
+- Keywords: bright, light on subject, soft, rule of third, centered composition, audience perspective, blurred, solid, light, bright colors, analogous colors, two tone, group, candid, portrait, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://nau.edu/assets/images/11ty/xd6K4p8bwl-400.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab wearing gloves and glasses carefully handles a pipette while working at a lab bench.
+- Keywords: bright, natural, light on subject, vertical composition, rule of third, point of view shot, blurred, textured, dark, bright colors, analogous colors, two tone, candid, portrait, interior, photorealism, staged, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://in.nau.edu/wp-content/uploads/sites/91/2022/09/NAU_Orientation_6_6-2097-2-1024x1024.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women at a Northern Arizona University booth smiling and making hand gestures outdoors on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, two tone, group, candid, amateur, text heavy, graphic design, photorealism, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

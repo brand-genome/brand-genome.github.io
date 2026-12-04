@@ -317,6 +317,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.sacd.fr/sites/default/files/inline-images/DSCF2390_bd.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally set podcast studio with microphones, headphones, and audio equipment arranged around a wooden table.
+- Keywords: moderate, soft, light on subject, high angle photo, centered composition, altered perspective, solid, dark, textured, monotone, analogous colors, pastel colors, interior, staged, still-life, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.sacd.fr/sites/default/files/slideshow/slider_mobile_protection_des_oeuvres.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two children sit at a table writing, with ghostly figures behind them in a dimly lit, illustrated scene.
+- Keywords: dark, soft, light on subject, centered composition, audience perspective, high angle photo, blurred, textured, monotone, two tone, illustration, staged, abstract, cartoon, incomplete art, partly focused subject, shallow depth of field, multiple focal points, low saturation, low contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.sacd.fr/sites/default/files/inline-images/exploiter_un_spectacle_mode_d_emploi_couv.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic design poster with bold text and a hand illustration, promoting professional theater production guidance by SACD.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, two tone, pastel colors, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.sacd.fr/sites/default/files/auteurs_humour_775.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful infographic illustrating a 10-step creative support pathway by SACD, with a winding path and numbered stages.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, light, gradient, bright colors, analogous colors, pastel colors, graphic design, illustration, abstract, wave pattern, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.sacd.fr/sites/default/files/magazine_illustration_contenu_froid_775x517.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of stacked SACD discs with 'LE MAGAZINE' text, showcasing clean typography and monochromatic design.
+- Keywords: bright, soft, light on subject, corner shot, altered perspective, high angle photo, solid, light, textured, monotone, two tone, grayscale, product, still-life, staged, typography, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.sacd.fr/sites/default/files/mes_exploitations_service.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for SACD's new online service for managing authorizations and performances, featuring bold typography and a clean layout.
+- Keywords: bright, soft, colored, centered composition, vertical composition, framed image, solid, light, pastel colors, analogous colors, two tone, graphic design, typography, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="http://www.sacd.fr/sites/default/files/2026-06/auditorium_2026_380.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An empty modern auditorium with dark textured walls, rows of black seats, and a large white screen at the front.
+- Keywords: moderate, soft, light on subject, audience perspective, centered composition, high angle photo, textured, dark, pattern, monotone, two tone, architectural, interior, staged, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.sacd.fr/sites/default/files/jeunedame775.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed black-and-white sketch of an ornate building entrance with decorative ironwork, steps, and lanterns.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, textured, solid, light, grayscale, monotone, two tone, architectural, interior, historical, illustration, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.sacd.fr/sites/default/files/codir_h_tilliet.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale circular portrait of a smiling man in a suit, centered against a plain light background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, solid, light, background as frame, grayscale, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="http://www.sacd.fr/sites/default/files/2024-06/fonds_grandes_formes_theatre_380.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live stage performance with actors on set pieces, illuminated by colored lights, with bold blue text overlay reading 'FONDS GRANDES FORMES THÉÂTRE'.
+- Keywords: colored, light on subject, dark, audience perspective, centered composition, vertical composition, blurred, solid, monotone, live stage, staged, group, typography, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

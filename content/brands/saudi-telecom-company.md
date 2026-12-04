@@ -91,6 +91,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.stc.com/content/stcgroupwebsite/sa/ar/equity-empowerment/_jcr_content/root/container/columncontainer_2850/par_1/image_951584356.coreimg.png/1742118619408/accrediting-mowaamah-certificate-with-gold.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal certificate from Mowaamah awarded to Saudi Telecom for creating a disability-friendly work environment in 2024.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, solid, light, two tone, pastel colors, analogous colors, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.stc.com/content/dam/groupsites/common/generic/academy.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright red, minimalist illustration of a graduation cap on a transparent background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, bird eye view, transparent, solid, light, monotone, bright colors, two tone, product, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, cut-out
+
+#### Image 3
+
+<img src="https://www.stc.com/content/dam/stc/stc-annual-report-2024/assets/img/banners/business_unit.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in a modern office meeting, with a woman in hijab leading the discussion at a table with a laptop.
+- Keywords: natural, soft, colored, point of view shot, centered composition, framed image, blurred, solid, light, pastel colors, complementary colors, bright colors, candid, group, interior, photorealism, staged, graphic design, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high saturation, negative space
+
+#### Image 4
+
+<img src="https://www.stc.com/content/dam/groupsites/common/generic/key-figures3.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of two individuals in traditional attire working at a desk with a computer, one pointing at the screen.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, centered composition, blurred, solid, light, two tone, monotone, bright colors, candid, interior, staged, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.stc.com/content/dam/groupsites/ar/globalimages/apply-nowbanner2_ar.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional woman in a hijab and glasses stands confidently in a blurred office environment with colleagues working in the background.
+- Keywords: colored, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, gradient, dark, monotone, analogous colors, sunset colors, portrait, staged, candid, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, motion blur, motion capture, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.stc.com.sa/content/dam/corporatesite/common/individual/generic/645x667-E-Self-activation-SIM-campaign.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration promoting self-activation of an STC SIM card via a mobile app interface on a purple background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, point of view shot, solid, dark, monotone, bright colors, complementary colors, product, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.stc.com.sa/content/dam/corporatesite/common/internet-data-packages-en.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person typing on a laptop beside an STC-branded device on a sleek desk under soft, colored lighting.
+- Keywords: soft, colored, light on subject, rule of third, point of view shot, audience perspective, gradient, blurred, dark, monotone, analogous colors, product, staged, still-life, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.stc.com/content/dam/stc/content-fragments/press-release-assets-/stc-2024-cohort-partner.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group photo of professionals at STC Partner Development Program graduation, standing in front of a branded backdrop.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, solid, gradient, monotone, bright colors, analogous colors, group, staged, portrait, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.stc.com.sa/content/dam/corporatesite/common/individual/homepage/1440x858px/Baity-games-412x450-Arb.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young men playing video games in a dimly lit room with colorful ambient lighting and gaming gear.
+- Keywords: colored, soft, light on subject, centered composition, audience perspective, vertical composition, textured, dark, blurred, monotone, two tone, candid, group, interior, photorealism, staged, graphic design, multiple focal points, partly focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.stc.com.sa/content/dam/corporatesite/common/business/banners/ebuimages/Green-and-smart-buildings-solution-s1-645x667.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in traditional white thobes and red-checkered ghutras descend a modern staircase surrounded by green walls and glass ceiling.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, textured, greenery, transparent, monotone, two tone, analogous colors, architectural, interior, candid, photorealism, staged, botanical, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

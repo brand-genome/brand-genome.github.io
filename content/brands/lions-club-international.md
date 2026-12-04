@@ -67,6 +67,91 @@ visual_term_image_urls: {}
 
 - [https://lionsclubs.org](https://lionsclubs.org)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://lionscon.lionsclubs.org/wp-content/uploads/2025/12/Meals_3c_600x600_01-A.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively night market food stall with steam rising, people interacting, and vibrant lighting under a tent.
+- Keywords: bright, light on subject, colored, audience perspective, rule of third, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, street, live stage, photorealism, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, motion capture
+
+#### Image 2
+
+<img src="http://lionsusa.com/wp-content/uploads/2018/12/roseparade2019.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional flyer for a Rose Parade breakfast and VIP float tour with photos, text, and event details.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, complementary colors, two tone, portrait, group, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://lionscon.lionsclubs.org/wp-content/uploads/2025/11/1400x830_asiaWorld_00b.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern building exterior with flags, sculpture, and wooden facade under a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, textured, wood, bright colors, complementary colors, analogous colors, architectural, landscape, still-life, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://lionscon.lionsclubs.org/wp-content/uploads/2025/05/PromoTools_Resources_1400x600_VirtualBack.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling person on a laptop screen with a patterned green background and event text in the top left corner.
+- Keywords: bright, soft, light on subject, centered composition, framed image, audience perspective, pattern, light, textured, pastel colors, bright colors, two tone, portrait, staged, product, graphic design, text heavy, wave pattern, fully focused subject, isolated focal point, mid shot, cut-out, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://lionscon.lionsclubs.org/wp-content/uploads/2023/07/2J6A9818.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a lion costume and a man with flags pose together at an outdoor event with a crowd in the background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://lionscon.lionsclubs.org/wp-content/uploads/2025/11/Hotel_600x600_B-1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A luxurious lounge with city skyline view at dusk, featuring modern furniture and warm ambient lighting.
+- Keywords: soft, natural, moderate, centered composition, audience perspective, vertical composition, blurred, gradient, transparent, sunset colors, analogous colors, bright colors, interior, architectural, landscape, photorealism, staged, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 7
+
+<img src="https://lionscon.lionsclubs.org/wp-content/uploads/2024/08/Stage_Presentations_carousel.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowd of people seated indoors, many taking selfies, with a food stall and bright signage in the background.
+- Keywords: bright, natural, light on subject, audience perspective, point of view shot, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, selfie, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, high saturation
+
+#### Image 8
+
+<img src="https://lionscon.lionsclubs.org/wp-content/uploads/2026/01/ExhibitHall_1400x915_0001__RT27284.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A speaker on stage with a vibrant pink and purple palm tree backdrop, addressing an audience with raised hands.
+- Keywords: bright, colored, light on subject, audience perspective, low angle photo, point of view shot, gradient, pattern, bright colors, complementary colors, sunset colors, live stage, candid, group, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://lionscon.lionsclubs.org/wp-content/uploads/2024/01/IntElection_2col_576x376_C-200x131.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman with white hair sits on a couch, using a laptop on a wooden table, with a bookshelf in the background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, textured, solid, blurred, pastel colors, analogous colors, monotone, portrait, interior, candid, photorealism, vintage, illustration, fully focused subject, shallow depth of field, isolated focal point, asymmetry, negative space, low contrast
+
+#### Image 10
+
+<img src="https://lionsclubsinternational.myshopify.com/cdn/shop/files/B30_2_500x500.jpg?v=1762536849" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful sticker with 'I ♥ LIONS' in bold yellow and purple, promoting Lions International with a website below.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, bright colors, complementary colors, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -71,6 +71,91 @@ visual_term_image_urls: {}
 
 - [https://www.wilkes.edu](https://www.wilkes.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.wilkes.edu/_images/feature-images/JohnWilkesStatue_600x400.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bronze statue of a historical figure in formal attire, holding a document, with a blurred brick building and bare trees in the background.
+- Keywords: natural, moderate, light on subject, low angle photo, rule of third, vertical composition, blurred, textured, background as frame, monotone, grayscale, two tone, historical, portrait, street, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.wilkes.edu/_images/homepage-images/SpencerYacuboski_360x360.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue suit and checkered shirt poses indoors with a softly blurred background featuring framed artwork.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, light, bright colors, complementary colors, analogous colors, portrait, staged, fashion, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://onlinenursingdegrees.wilkes.edu/sites/default/files/styles/large/public/2024-10/fast-pace-program.png.webp?itok=JDqFL8AP" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a stopwatch with motion lines, symbolizing speed or time, in a clean, minimal design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, bright colors, abstract, still-life, product, illustration, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, motion capture
+
+#### Image 4
+
+<img src="https://www.wilkes.edu/_images/feature-images/Radio_600x400.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in a radio studio with microphones, mixing console, and computers, engaged in a broadcast or recording session.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, transparent, blurred, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi_webp/AN7e6wiewNg/sddefault.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Medical students in blue scrubs perform a procedure on a patient under supervision, with a stethoscope graphic overlay.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, blurred, light, transparent, bright colors, analogous colors, two tone, group, candid, staged, graphic design, illustration, text heavy, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://community.wilkes.edu/s/344/23/images/quotesBkgd.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a college campus with green lawns, brick buildings, and autumn trees under soft natural light.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, panorama view, textured, blurred, dark, autumnal colors, analogous colors, low saturation, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi_webp/rdl2oS5L7rU/sddefault.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with braided hair in a pink top, captured in a softly lit indoor setting with a blurred background and overlaid text.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, point of view shot, blurred, solid, light, bright colors, pastel colors, analogous colors, portrait, candid, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://community.wilkes.edu/s/344/images/editor/Events/alumni_us_map__2_.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of the United States showing Wilkes University alumni distribution by state with color-coded density levels.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, light, transparent, pastel colors, analogous colors, two tone, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://i.ytimg.com/vi_webp/-AIoiEDMzB0/sddefault.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graduate in cap and gown smiles during a ceremony, interacting with an official in academic regalia, with text overlay expressing personal transformation.
+- Keywords: natural, light on subject, moderate, point of view shot, rule of third, centered composition, blurred, dark, textured, monotone, two tone, candid, portrait, live stage, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.wilkes.edu/_images/feature-images/StudentCenter_600x400.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brick building with a clock tower in the foreground, viewed from a paved walkway under an overcast sky.
+- Keywords: natural, soft, moderate, centered composition, audience perspective, low angle photo, textured, solid, light, monotone, analogous colors, pastel colors, architectural, landscape, historical, photorealism, vintage, typography, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

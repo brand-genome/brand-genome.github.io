@@ -184,3 +184,88 @@ visual_term_image_urls: {}
 - Clear space is the area surrounding the entire mark. It should be kept free of any visual elements, including text, graphics, borders, patterns and other logos.
 - For the logotype, clear space is measured in relation to “X”, which equals the height of the letter “C”. Minimum clear space should be equal to or greater than 1X on all four sides of the mark.
 - For the mark, clear space is measured in relation to “X”, which equals the indent between the upper and lower ends of the letter C. Minimum clear space should be equal to or greater than 2X on all four sides of the mark.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.clever.com/wp-content/uploads/2025/12/Daniel-2025-1-1-768x428.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue graphic with a quote from Tom Clark, IT Director in Arizona, featuring a small portrait cut-out in the corner.
+- Keywords: bright, soft, light on subject, centered composition, corner shot, vertical composition, solid, dark, transparent, monotone, two tone, high contrast, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, cut-out
+
+#### Image 2
+
+<img src="https://www.clever.com/wp-content/uploads/2024/08/unnamed-9-1-1024x693-1-300x203.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a password reset settings dialog in a Clever SSO interface, with a modal overlay on a blurred background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, dark, solid, monotone, grayscale, two tone, product, staged, abstract, graphic design, text heavy, typography, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://support.clever.com/resource/1689343373000/cleverHomePage/Clever-CustomerEducation-PersonaGraphic-StudentAndFamilies-855x595.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling father and son look at a tablet together, framed in a circular cut-out with a blue geometric shape and light burst effect.
+- Keywords: bright, natural, light on subject, centered composition, corner shot, framed image, solid, transparent, blurred, bright colors, analogous colors, two tone, portrait, candid, group, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.clever.com/wp-content/uploads/2024/05/Ottawa-Catholic-blog-CTAv3-1024x341-1-300x100.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling girl using a tablet with a QR code, framed in a colorful hexagon, promoting secure digital learning with text on a dark blue background.
+- Keywords: natural, soft, light on subject, framed image, corner shot, audience perspective, solid, blurred, dark, bright colors, complementary colors, analogous colors, portrait, candid, staged, graphic design, text heavy, photorealism, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.clever.com/wp-content/uploads/2025/10/Bulk-Password-Reset-1-300x243.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A user interface screenshot of a Clever SSO setting with a bulk password reset dialog for students, showing selected users and destinations.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, corner shot, solid, transparent, light, monotone, pastel colors, two tone, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.clever.com/wp-content/uploads/2025/05/Jeremy-Case-Study.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a smiling man in a green sweater, framed with geometric shapes, set against a dark blue background with the word 'Clever' in white.
+- Keywords: natural, soft, light on subject, centered composition, framed image, corner shot, solid, dark, blurred, two tone, complementary colors, analogous colors, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, cut-out, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.clever.com/wp-content/uploads/2023/10/20OCT-CLEVER-HAPPYNUMBERS-ALEXA-QUOTE-GRAPHIC-1920x1000-KS-768x517.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue graphic with white text and a minimalist orbital design, featuring a quote from Alexa, Head of Customer Support at Happy Numbers.
+- Keywords: dark, soft, moderate, centered composition, vertical composition, rule of third, solid, textured, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.clever.com/wp-content/uploads/2025/09/Cracking-the-K12-Code-.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teacher assists a student with a laptop in a bright classroom filled with children using computers.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, staged, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://engineering.clever.com/wp-content/uploads/2022/09/work-at-clever-300x89.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern office space with employees working on laptops, featuring blue sofas, wooden shelves, and large windows with natural light.
+- Keywords: natural, bright, soft, rule of third, centered composition, audience perspective, textured, wood, blurred, bright colors, analogous colors, complementary colors, interior, candid, architectural, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.clever.com/wp-content/uploads/2024/05/Cybersecurity-Blueprint-1024x788-1-300x231.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured cybersecurity blueprint for schools with five strategies, key tactics, Clever tools, NIST guidelines, and space for personal plans.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, pastel colors, bright colors, graphic design, still-life, product, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

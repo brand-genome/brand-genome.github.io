@@ -188,6 +188,91 @@ visual_term_image_urls: {}
 - A color background may be used, but only with black and white versions of the logos. Please see rules regarding usage of logos in black and white.
 - If a logo is placed over an image, the image must encompass the entire logo and spread beyond the outside edge of the free space. The logo cannot overlap the edge of an image or be placed over two different backgrounds or images.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.isa-arbor.com/Portals/0/Assets/IMG/online-quizzes-2-w1200.jpg?ver=iUWzlVeg8ji2jMpceHPIPA%3d%3d" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students working on computer-aided design in a classroom setting, focused on screens with technical drawings.
+- Keywords: moderate, light on subject, soft, point of view shot, audience perspective, rule of third, blurred, textured, light, analogous colors, bright colors, two tone, candid, amateur, interior, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.isa-arbor.com/portals/0/Assets/IMG/membership/ISAA-member-recognition-400.jpg?w=400" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in blue shirts shaking hands on stage, one holding an award, with a branded backdrop behind them.
+- Keywords: light on subject, bright, studio, centered composition, vertical composition, audience perspective, solid, dark, textured, analogous colors, bright colors, two tone, staged, portrait, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.isa-arbor.com/Portals/0/Assets/IMG/other-resources-w1200.jpg?ver=oQ3ixnhVTl0clvi9ZnbP7A%3d%3d" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men, one in a blue shirt and one in a uniform, collaborate on a laptop at an event booth with banners in the background.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, audience perspective, textured, blurred, solid, bright colors, analogous colors, complementary colors, candid, portrait, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.isa-arbor.com/portals/0/student-programs-400.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a cherry picker bucket, wearing safety gear, surrounded by green trees and holding tree branches.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, vertical composition, textured, blurred, bright colors, analogous colors, portrait, candid, action, photorealism, amateur, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.isa-arbor.com/Portals/0/Assets/IMG/scientific-symposia-2-w1200.jpg?ver=TfLRlASlpkbJnz0t4nyGYg%3d%3d" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of attendees at a conference seated at tables with nameplates, water bottles, and notebooks, captured in a candid, well-lit indoor setting.
+- Keywords: moderate, natural, light on subject, audience perspective, rule of third, centered composition, textured, wood, solid, monotone, analogous colors, pastel colors, candid, group, amateur, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, neutral density filter
+
+#### Image 6
+
+<img src="https://www.isa-arbor.com/Portals/0/EasyDNNNews/279/images/img-ISA_May26-Product-of-the-Month_Homepage_400x5001-600-600-p-L-97.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing five children's books about trees, arranged on a leaf-patterned background with ISA branding.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, gradient, pattern, textured, bright colors, pastel colors, analogous colors, product, still-life, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.isa-arbor.com/Portals/0/Assets/IMG/Podcasts/2021_Science_of_Arboriculture.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with 'Science of Arboriculture' text over a leaf pattern background in warm, pastel tones.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, light, pastel colors, analogous colors, two tone, botanical, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.isa-arbor.com/portals/0/Assets/IMG/research/ISAA-research-accent-2-w400.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a gray cap and black shirt digs soil with a tool, surrounded by people and snow-capped mountains in the background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, audience perspective, textured, blurred, bright colors, analogous colors, complementary colors, candid, action, amateur, photorealism, text heavy, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.isa-arbor.com/portals/0/Assets/IMG/credentials/Certified-Arborist-754.jpg?w=400" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a safety vest and hard hat examines a tree trunk in a grassy outdoor area.
+- Keywords: natural, light on subject, moderate, rule of third, vertical composition, point of view shot, blurred, textured, wood, bright colors, analogous colors, complementary colors, botanical, candid, portrait, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.isa-arbor.com/portals/0/Assets/IMG/ISAA-Job-Bank-400.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman wearing a white helmet and safety glasses, outdoors in a park-like setting with blurred background activity.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, light, bright colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

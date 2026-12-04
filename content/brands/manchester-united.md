@@ -233,6 +233,91 @@ visual_term_image_urls: {}
 - The crest must not sit on multi-coloured images.
 - Partner schools, some Foundation projects, funders and partners have composite logos. The Foundation logo should always appear on the left and the other logo on the right. Composite logos must not be edited or changed in anyway. Only the variations below should be used.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4317582/media_96286868_95893378_compressed.jpg?fmt=webp&amp;f=center&amp;w=1920&amp;h=2882" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A soccer player in a red jersey with number 39 runs on the field during a match, with a blurred stadium background.
+- Keywords: natural, moderate, light on subject, low angle photo, rule of third, vertical composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, illustration, shallow depth of field, isolated focal point, fully focused subject, motion capture, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4952821/media_103489078_103096478.jpg?fmt=webp&amp;f=center&amp;w=1440&amp;h=960" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in black attire holds a medal in a box, smiling at the camera in front of a blurred historic building.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, solid, monotone, two tone, dark, portrait, staged, fashion, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4965665/media_103722073_103329586_compressed.jpg?fmt=webp&amp;f=center&amp;w=1920&amp;h=2878" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in red Manchester United jerseys pose against a plain white background with strong studio lighting and shadows.
+- Keywords: studio, hard, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright, bright colors, two tone, analogous colors, fashion, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, artificial shadow, high contrast, negative space
+
+#### Image 4
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/5082307/media_106481589_106089371.jpg?fmt=webp&amp;f=center&amp;w=1440&amp;h=2039" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photo of a rugby player running on a field with a blurred crowd in the background.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, dark, grayscale, monotone, two tone, action, historical, candid, vintage, photorealism, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/5080792/media_106459989_106067742.jpg?fmt=webp&amp;f=center&amp;w=720&amp;h=480" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: German women's national football team posing for a group photo on the field during a match.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, group, staged, portrait, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/5006916/media_104737104_104344683.jpg?fmt=webp&amp;f=center&amp;w=1920&amp;h=1280" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lively crowd in a stadium-like venue takes a group selfie with performers on stage, wearing red jerseys under bright, colorful lighting.
+- Keywords: bright, colored, light on subject, fish eye view, low angle photo, centered composition, blurred, textured, dark, bright colors, complementary colors, analogous colors, live stage, group, selfie, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4925856/media_103125633_102733013.jpg?fmt=webp&amp;f=center&amp;w=1920" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five football players in red Manchester United jerseys pose together in a studio setting, showcasing team unity and sponsor branding.
+- Keywords: studio, bright, light on subject, centered composition, point of view shot, audience perspective, solid, light, bright colors, two tone, analogous colors, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4839661/media_102309546_101916668.png?fmt=webp&amp;f=center&amp;w=1440&amp;h=1800" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man models a red Manchester United jersey with Snapdragon branding, standing against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, bright, light, bright colors, two tone, analogous colors, fashion, product, portrait, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://contentfulproxy.stadion.io/unzgbvss5tuy/2016ed72-a774-4f9d-b8d8-25c24ec132e6/d94b36899054b922d530fc5fe91da18f/contact-us-_-man-utd-phone-numbers-_-ema.jpg?fm=webp&amp;fit=fill&amp;f=face&amp;w=1440&amp;h=960&amp;q=75" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Crowd walking toward a stadium with motion blur, under bright natural light, showing East Stand in background.
+- Keywords: natural, bright, light glare, point of view shot, audience perspective, centered composition, blurred, textured, monotone, two tone, grayscale, street, candid, architectural, photorealism, motion capture, incomplete art, motion blur, partly focused subject, multiple focal points, long exposure, asymmetry
+
+#### Image 10
+
+<img src="https://dynamic-crop-cdn.scoreplay.io/472/4759824/media_100968311_100575334.jpg?fmt=webp&amp;f=center&amp;w=1920&amp;h=1280" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young man with curly hair, wearing a dark shirt, captured in bright natural light with a blurred green background.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, vertical composition, blurred, solid, bright colors, analogous colors, two tone, portrait, live stage, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -70,6 +70,91 @@ visual_term_image_urls: {}
 - [https://www.unsw.edu.au/brand](https://www.unsw.edu.au/brand)
 - [http://www.unsw.edu](http://www.unsw.edu)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.unsw.edu.au/content/dam/images/engineering/general/headshots/2025-11-lll-cycleway-design-facilitator-headshot/2025-11-dr-mike-harris-headshot.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a man with short hair, smiling, wearing a dark shirt against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, monotone, grayscale, two tone, portrait, staged, professional, photorealism, illustration, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://studyonline.unsw.edu.au/sites/default/files/styles/featured_image_tablet/public/hero-banner-graduate-certificate-analytics-mobile.png.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with braids and glasses focuses on a computer screen in a softly lit office environment.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, wood, analogous colors, autumnal colors, bright colors, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://studyonline.unsw.edu.au/sites/default/files/styles/featured_image_tablet/public/hero-banner-graduate-certificate-data-science-mobile_0.png.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with glasses works at a computer in a dimly lit, tech-focused workspace with blurred background elements.
+- Keywords: dark, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, monotone, grayscale, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.unsw.edu.au/content/unsw-sites/au/en/research/hdr/industry-engagement/_jcr_content/root/responsivegrid-layout-fixed-width/responsivegrid-full-top/column_layout_579515/par_2_1_50/image.coreimg.82.700.jpeg/1741650317943/industry-engagement-diagram.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A Venn diagram with three overlapping circles labeled Industry Partner, UNSW Academic, and Student on a light blue background.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, symmetric, solid, light, gradient, monotone, pastel colors, aquatic colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, low contrast
+
+#### Image 5
+
+<img src="https://www.unsw.edu.au/content/dam/images/ada/general/headshots/2025-05-course-images/2025-05-Martin-Bean_headshot.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a black suit and red tie, standing against a dark background with white geometric patterns.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, pattern, monotone, two tone, complementary colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.unsw.edu.au/content/dam/images/science/bees/headshots/2025-02-04-profile/2025-02-04-blank-profile.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist white silhouette of a woman's head and shoulders within a circular frame on a light gray background.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, light, background as frame, monotone, grayscale, two tone, portrait, abstract, staged, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.unsw.edu.au/content/dam/images/business/agsm/headshots/2025-05-course-images/2025-06-Lara-Moroko.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses and a gray blazer stands in front of a brick wall, captured in a professional portrait style.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, pattern, solid, two tone, analogous colors, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.unsw.edu.au/content/dam/images/unsw-wide/general/news/2023/2023-06-newsroom/2023-06-ben-knight-headshot.JPG" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a checkered shirt against a plain gray background, captured in a professional studio portrait style.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, light, monotone, two tone, grayscale, portrait, staged, amateur, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.events.unsw.edu.au/sites/default/files/styles/event_header_image/public/2026-04/2024-02-SH03-Object-2-Ceramics-0169.jpg?itok=gYehLN8H" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person carefully crafting clay molds on a wooden table with tools and materials scattered around.
+- Keywords: natural, soft, light on subject, point of view shot, high angle photo, rule of third, wood, textured, solid, monotone, analogous colors, pastel colors, candid, still-life, amateur, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://studyonline.unsw.edu.au/sites/default/files/styles/featured_image_tablet/public/hero-banner-graduate-certificate-diversity-equity-inclusion-mobile.png.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair sits thoughtfully at a laptop, hand on chin, in a softly lit indoor setting with blurred background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, textured, wood, monotone, analogous colors, pastel colors, portrait, candid, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

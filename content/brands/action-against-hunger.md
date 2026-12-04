@@ -82,6 +82,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.actionagainsthunger.org/app/uploads/2024/06/gaza-image-1-685x685-c-center.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowded outdoor scene of people collecting water from large white tanks under a clear blue sky.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, textured, solid, bright colors, analogous colors, complementary colors, candid, street, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, natural lighting
+
+#### Image 2
+
+<img src="https://www.actionagainsthunger.org/app/uploads/2026/02/DJI_20260211083559_0016_V-aspect-ratio-1920-800.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a densely packed urban area with damaged buildings and flooded streets, suggesting post-disaster conditions.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, panorama view, textured, pattern, dark, grayscale, monotone, pastel colors, architectural, street, historical, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, vanishing point, low saturation
+
+#### Image 3
+
+<img src="https://www.actionagainsthunger.org/app/uploads/2022/09/IMG_0799ss-scaled-aspect-ratio-685-602-685x685-c-center.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits pose together in front of a birch wood background, smiling at the camera.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, textured, wood, pattern, analogous colors, two tone, monotone, portrait, group, staged, photorealism, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.actionagainsthunger.org/app/uploads/2026/04/KEN_2025_NUT_Isiolo_Malnutrition_Abel-Gichuru-077-1130x753.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in traditional attire with two children sits with a man in casual clothing in front of huts in a dry, rural landscape.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, solid, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, vintage, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.actionagainsthunger.org/app/uploads/2025/11/photo_2025-11-06_12-28-22-aspect-ratio-1920-800.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a vest stands amidst destroyed wooden and thatched structures under a clear blue sky, surveying disaster damage.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, centered composition, textured, wood, bright colors, analogous colors, two tone, candid, street, historical, photorealism, incomplete art, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.actionagainsthunger.org/app/uploads/2022/09/Philippines_2018_LysArango-31-scaled-aspect-ratio-584-489.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl fills buckets with water from a hand pump in a lush, green outdoor setting.
+- Keywords: natural, soft, light on subject, worm eye view, point of view shot, low angle photo, blurred, textured, dark, aquatic colors, pastel colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, partly focused subject, motion capture, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.actionagainsthunger.org/app/uploads/2026/01/environment-climate-change-drought-aspect-ratio-1920-800.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up view of dry, cracked earth with a textured, monochromatic surface under natural lighting.
+- Keywords: natural, moderate, light on subject, bird eye view, centered composition, high angle photo, textured, pattern, solid, monotone, analogous colors, grayscale, landscape, still-life, abstract, photorealism, fully focused subject, close up shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.actionagainsthunger.org/app/uploads/2023/07/smart-tap-1-1130x753.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and child collect water from an Action Against Hunger water kiosk in a dry, rural setting with yellow jerrycans nearby.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, framed image, textured, solid, bright colors, analogous colors, two tone, candid, street, documentary, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.actionagainsthunger.org/app/uploads/2022/10/CO_FSL_CASH_2021_Guajira_David_Quijano_16-scaled-aspect-ratio-584-489.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman tenderly kisses a baby she is holding, surrounded by laundry and household items in a modest indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, pattern, solid, bright colors, analogous colors, two tone, candid, portrait, amateur, photorealism, vintage, incomplete art, fully focused subject, close up shot, shallow depth of field, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://res.cloudinary.com/actioncontrelafaim/images/w_630,h_420,c_scale/f_auto,q_auto/v1756114534/uas-acf-prod/instit/AFG_Wash_2022_Sandra-Calligaro-8/AFG_Wash_2022_Sandra-Calligaro-8.jpg?_i=AA" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children gather around a water tap in a rural setting, drinking and interacting joyfully under bright daylight.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, analogous colors, bright colors, candid, group, street, photorealism, vintage, illustration, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

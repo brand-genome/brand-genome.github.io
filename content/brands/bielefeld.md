@@ -175,6 +175,91 @@ visual_term_image_urls: {}
 - Bildmotiv Aussagekräftige und authentische Motive in ruhiger Bildsprache
 - Vollflächige Bildmotive sind in einzelnen Medien möglich
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bielefeld.jetzt/sites/default/files/styles/medium/public/bild/2025/Gaming-Ue-50.png?itok=XeXfyUw-" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of bowling pins with yellow star bursts on both sides, set against a transparent background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, transparent, bright colors, two tone, complementary colors, still-life, staged, product, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, cut-out
+
+#### Image 2
+
+<img src="https://www.bielefeld.jetzt/sites/default/files/styles/medium/public/imported_events/bielefeld_veranstaltung_importer_eventim/nina-chuba-live-26-tickets-2025.jpg?itok=mJTwbwWY" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A performer in a dark, smoky stage environment with bold red text overlay, captured from a low angle with dramatic lighting.
+- Keywords: dark, light on subject, soft, centered composition, low angle photo, vertical composition, blurred, solid, monotone, two tone, high contrast, live stage, fashion, action, typography, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, negative space, silhouette
+
+#### Image 3
+
+<img src="https://www.bielefeld.de/sites/default/files/styles/large/public/bild/2022/Schluessel.jpg?itok=MhF7d37I" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand passes house keys to another hand in a sunlit, shadowed setting, symbolizing transfer or ownership.
+- Keywords: natural, hard, light on subject, point of view shot, centered composition, audience perspective, solid, dark, textured, monotone, sunset colors, analogous colors, staged, still-life, portrait, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, artificial shadow
+
+#### Image 4
+
+<img src="https://www.citybielefeld.de/sites/default/files/styles/large_1x1/public/bild/2024/Dominik%20Heuer.jpg?h=fde7f611&amp;itok=QoTeSkV0" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man with glasses, wearing a dark blazer over a light blue shirt, against a blurred light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, light, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://b.tile.openstreetmap.de/tiles/osmde/15/17161/10815.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed map view showing streets, buildings, and landmarks with labeled roads and a school, rendered in pastel tones and clear typography.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, pattern, textured, transparent, pastel colors, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 6
+
+<img src="https://shop.bielefeld.jetzt/wp-content/uploads/2020/07/Entdecker-Karte-6.png.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two overlapping orange and yellow cards labeled 'Entdecker-Karte' with numbers 24 and 72, featuring city silhouettes and bold typography.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, altered perspective, solid, transparent, light, two tone, analogous colors, bright colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.bielefeld-marketing.de/sites/default/files/styles/small/public/bilder/pressemeldungen/2017/German_Brand_Award_Bielefeld.JPG?itok=SXVFO3Qt" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits holding an award plaque in front of a branded wall with 'German Brand Award' logos.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, audience perspective, solid, light, textured, monotone, two tone, grayscale, portrait, staged, group, typography, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.bielefeld.jetzt/sites/default/files/styles/medium/public/webform/termine_melden/20329/natur-mit-allen-sinnen.jpg?itok=gs8et9RF" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bare feet standing on lush green moss, with patterned pants visible, captured from a low angle in natural light.
+- Keywords: natural, soft, light on subject, worm eye view, point of view shot, low angle photo, textured, solid, bright, bright colors, analogous colors, candid, botanical, amateur, photorealism, incomplete art, close up shot, fully focused subject, shallow depth of field, high saturation, asymmetry
+
+#### Image 9
+
+<img src="https://www.bielefeld.jetzt/sites/default/files/styles/medium/public/webform/termine_melden/20488/spielzeit.jpg?itok=xJdPdhrq" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a colorful sweater raises her arms joyfully in a dimly lit indoor setting, captured mid-expression with a blurred background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, blurred, solid, dark, autumnal colors, bright colors, analogous colors, candid, portrait, live stage, photorealism, incomplete art, wave pattern, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, motion capture
+
+#### Image 10
+
+<img src="https://www.bielefeld.jetzt/sites/default/files/styles/medium/public/bild/2025/Hinterland-of-Things-2024_Impressions_7.jpg?itok=yg7WzAv5" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle shot of a live stage event with a large audience, vibrant colored lighting, and a central screen displaying a map, taken from the audience perspective.
+- Keywords: colored, light on subject, bright, fish eye view, audience perspective, centered composition, dark, solid, textured, bright colors, complementary colors, live stage, group, candid, graphic design, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vignette
+
+
 ## Additional Properties
 
 | Property | Value |

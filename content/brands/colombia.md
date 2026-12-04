@@ -327,3 +327,88 @@ visual_term_image_urls: {}
 - Asegúrese de que las pruebas de diseño y de color sean minuciosas y cuidadosamente revisadas y si se requiere alguna enmienda, comuníquela claramente.
 - Donde haya materiales o medios desconocidos y su uso no sea especificado, siga estos pasos para asegurar la representación del color exacta y lograr su mayor consistencia.
 - Hay una estrecha relación y articulación entre quien suministra la información y quien sigue las especificaciones dadas en esta guía. De su corresponsabilidad depende que todos los pasos aquí indicados se sigan al pie de la letra y cuiden nuestra imagen y la reproducción de nuestra marca.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://colombia.travel/sites/default/files/styles/imagen_300x300_/public/actividades/isla_fuerte_monteria.jpg.webp?itok=bv0uzJOs" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright tropical coastal scene with turquoise water, palm trees, and a rocky shore under a clear blue sky.
+- Keywords: bright, natural, light on subject, rule of third, horizontal composition, audience perspective, gradient, textured, bright colors, aquatic colors, analogous colors, landscape, sky, botanical, photorealism, natural scene, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://colombia.co/sites/default/files/styles/banner_slider_simple_xs/public/articles/Mompox-a.png.webp?itok=HxR2JI9m" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A quiet, tree-lined colonial street with white buildings and tiled roofs, bathed in soft natural light.
+- Keywords: natural, soft, moderate, rule of third, centered composition, audience perspective, textured, blurred, pastel colors, analogous colors, monotone, architectural, historical, landscape, photorealism, vintage, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://colombia.co/sites/default/files/styles/banner_slider_simple_xs/public/articles/PRCO_Adaptacion_Imagen_800x600.jpg.webp?itok=ZE0NxW5q" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle landscape view of lush green mountains under a cloudy sky with natural lighting and depth.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, blurred, gradient, bright colors, analogous colors, landscape, sky, botanical, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://colombia.travel/sites/default/files/styles/imagen_350x350/public/actividades/PROCOLOMBIA_32.jpg.webp?itok=8PwYf0jX" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person stands under a large rock overhang with textured stone walls, possibly near ancient carvings or inscriptions.
+- Keywords: natural, dark, moderate, low angle photo, corner shot, point of view shot, textured, solid, monotone, grayscale, two tone, landscape, amateur, historical, photorealism, incomplete art, text heavy, wide angle shot, fully focused subject, multiple focal points, low saturation, low contrast, negative space
+
+#### Image 5
+
+<img src="https://colombia.travel/sites/default/files/styles/imagen_1600x300/public/Mejores-paisajes-Colombia-inexplorada-imagen-destacada_3.jpg.webp?itok=8AZrlhwO" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic aerial view of a winding river surrounded by lush greenery during golden hour.
+- Keywords: natural, soft, light on subject, bird eye view, panorama view, high angle photo, textured, blurred, sunset colors, analogous colors, bright colors, landscape, botanical, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://colombia.co/sites/default/files/styles/banner_slider_simple_xs/public/articles/Torre-reloj-Cartagena.png.webp?itok=XlFyifZk" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, historic stone gateway with a yellow bell tower under a clear blue sky, showcasing architectural details and symmetry.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, textured, gradient, solid, bright colors, complementary colors, analogous colors, architectural, historical, landscape, photorealism, vintage, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://colombia.co/sites/default/files/styles/banner_slider_simple_xs/public/articles/Buque-Gloria-Colombia.jpg.webp?itok=D2fdooBn" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tall ship with the Colombian flag docked in a colorful harbor, with colonial-style buildings in the background under a partly cloudy sky.
+- Keywords: natural, moderate, light on subject, low angle photo, rule of third, centered composition, textured, blurred, bright, bright colors, complementary colors, analogous colors, landscape, historical, architectural, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://colombia.co/sites/default/files/inline-images/Lego-2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two boys interact with a robotic arm device at a table with a laptop and electronics, in a bright indoor setting.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, candid, amateur, portrait, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://colombia.travel/sites/default/files/styles/imagen_350x350/public/actividades/Como-llegar-a-nuqui.jpg.webp?itok=A371UOB2" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a lush green island surrounded by turquoise waters and forested hills, with waves crashing along the shore.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, blurred, aquatic colors, analogous colors, bright colors, landscape, botanical, photorealism, wave pattern, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://colombia.travel/sites/default/files/44400643194_ac9483be17_o%20Casanare%20Cortesia%20ProColombia%20%281%29.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Cowboys on horseback herd cattle across a grassy field near a calm body of water under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, rule of third, low angle photo, centered composition, textured, blurred, bright colors, analogous colors, landscape, candid, action, photorealism, live stage, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space
+

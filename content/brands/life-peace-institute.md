@@ -236,6 +236,91 @@ visual_term_image_urls: {}
 - LPI has already used story-telling successfully, particularly in the long-form. It can also further use these stories through various channels including social media, the website, presentations, reports, proposals, blogs, podcasts and emails. Stories can also be enhanced by or told through photos and videos.
 - Some guidelines for story-telling (genuine and authentic). A good story is: • A FEEL piece, not a THINK piece. What emotions are you trying to elicit? Use an authentic voice – do not try to tailor it, so it is too professional or standard organisation language. It should be in a language that resonates with those reading it. • A moment in time. No two moments are alike. What happened? Who was there? What did they say and see? • About an individual, not about the general public. It is also tailored to a specific audience, not to the general public. • About dignity and hope, not about victims or those who lead perfectly happy lives. It should lead to a learning. It can teach ethics, values, cultural norms and differences. • Inspired or about those you work with. Ideas can come from meetings, dialogues, events, social media comments and conversations. • Focused outwards. Avoid wording like “I thought,” “I felt,” “I realised,” or “I learned.” That interpretation and analysis puts up a wall between you and your reader. Experiment with different ways to present your thoughts and feelings using dialogue, sensory details, and physical descriptions. • Short. Think of short stories for short attention spans.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/jzxyrkiixcim/4Ial1lidIUwioNGTPjErPN/8529275f3c54721d77fa667e07c5640c/Peace_Financing_Case_Study_Front_Page_1.jpg?w=250&amp;h=354&amp;q=80&amp;fm=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue hijab speaks expressively outdoors, with blurred greenery in the background, for a peacebuilding case study cover.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/jzxyrkiixcim/5m8bWefdiS3tt689etRPIj/719aa55eb06c6dfc9121b929ca8d5cc1/DSC_3939_.jpg?w=900&amp;h=479&amp;q=80&amp;fm=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group photo of participants at a consultative meeting on Nigeria's National Action Plan on UNSCR 2250, held in Abuja, with a banner and modern building background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, transparent, textured, bright colors, complementary colors, analogous colors, group, staged, portrait, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://life-peace.org/static/799dd93206fb0ab942cbb1dbb49d5505/6b354/who_we_are_background.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gathered around a table outdoors, writing and discussing, under a blue monochrome filter.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, centered composition, blurred, textured, dark, monotone, colored, grayscale, candid, group, amateur, photorealism, incomplete art, graphic design, mid shot, partly focused subject, multiple focal points, low saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/jzxyrkiixcim/7J9q4hjl7tuYniqCVEP3LG/fc0a7dee1497eaff9676870082533d99/Financing.png?w=250&amp;h=334&amp;q=80&amp;fm=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy graphic design with a light blue background, featuring titles and logos for a peacebuilding report.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, pastel colors, monotone, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/jzxyrkiixcim/22FXONMEYCScvqqOE71SPZ/340d269c517fd689df29b47ecec44e7c/Front_Cover_Lyssna.jpg?w=250&amp;h=354&amp;q=80&amp;fm=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic poster with a woman's face in blue and orange tones, overlaid with bold text promoting a discussion on violence and inclusion.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, bright colors, complementary colors, two tone, portrait, abstract, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, cut-out
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/jzxyrkiixcim/3yCdWtnNs93875RhuHPCiK/11b5164beef7c8c1ceb40dd4247b8b4a/Somalia_ACTS_2014-1.jpg?w=250&amp;h=358&amp;q=80&amp;fm=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist cover design for a report on conflict transformation in Somalia, featuring purple tones and centered text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, dark, light, monotone, two tone, pastel colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/jzxyrkiixcim/3x1Ve5w4Xpb1aSMLLPD5T0/a614a9794a38e0b43aff43490db494b1/Research_Methods_Briefing_Note.png?w=250&amp;h=358&amp;q=80&amp;fm=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue cover page of a research briefing note with white text, featuring a centered title and author details.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, textured, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/jzxyrkiixcim/2YeYcbTnPukY62ecsl8kd4/1e24a593bec2baa1aab489fdf6ad8091/Groupes_armes_Uvira__Fizi_.jpg?w=250&amp;h=358&amp;q=80&amp;fm=webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gradient-colored cover with white text discussing armed groups in South Kivu, DRC, featuring a clean, typographic design.
+- Keywords: moderate, colored, soft, vertical composition, centered composition, high angle photo, gradient, solid, analogous colors, two tone, aquatic colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/jzxyrkiixcim/7n7oi3CatAWPds3RbVHhMn/cc4ef2bf840bf7c0063e2169f7886b80/Stories_of_Change.jpg?w=250&amp;h=354&amp;q=80&amp;fm=webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of four youth portraits with text overlay promoting the Life & Peace Institute's 2018-2019 peace initiative.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, solid, blurred, transparent, grayscale, two tone, colored, portrait, candid, amateur, typography, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, cut-out
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/jzxyrkiixcim/5K3DPG7WMC9o7BUCvYykYn/a780eb117d22a339732b15b55a14083d/Somalia_Covid_19_update__003_.jpg?w=900&amp;h=500&amp;q=50&amp;fm=webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Somalia COVID-19 update infographic for May 17, 2020, showing tested cases, recoveries, deaths, and regional distribution.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, rule of third, gradient, dark, solid, bright colors, complementary colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

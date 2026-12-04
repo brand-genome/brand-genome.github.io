@@ -231,6 +231,91 @@ visual_term_image_urls: {}
 - Our email signatures use the Arial font and do not include images or banners (unless approved by the brand team for specific events or campaigns.)
 - For color and typeface size, please visit the Wiki page where you can simply copy a template signature and replace with your information.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://boomi.com/wp-content/uploads/boomi-managed-cloud.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing blue cloud with interlocking gears and binary code, symbolizing cloud computing and digital technology.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, blurred, textured, monotone, aquatic colors, analogous colors, abstract, still-life, graphic design, illustration, text heavy, bokeh effect, shallow depth of field, partly focused subject, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://boomi.com/wp-content/uploads/TN-CaseStudyAustralianMotoringServices.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist design with the text 'australianmotoring services' in blue and gray on a soft pink gradient background.
+- Keywords: soft, bright, light on subject, centered composition, vertical composition, gradient, solid, light, pastel colors, two tone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, low contrast
+
+#### Image 3
+
+<img src="https://boomi.com/wp-content/uploads/AdobeStock_1728916400.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing digital cube surrounded by neon data streams on a futuristic circuit board background.
+- Keywords: bright, colored, light on subject, centered composition, high angle photo, altered perspective, blurred, dark, pattern, galaxy colors, complementary colors, bright colors, abstract, still-life, product, illustration, graphic design, wave pattern, bokeh effect, isolated focal point, fully focused subject, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://marketplace.boomi.com/marketplace/47dc2311-f303-4e65-a6c4-c263f/tags/aaf6ca74-6b41-5085-9c10-c12b58c349d6/OP-Intelligence-Prod.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue brain outline with the word 'Onepoint' above it on a transparent background, representing a concept of intelligence or thought.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, transparent, solid, light, monotone, two tone, aquatic colors, abstract, graphic design, typography, illustration, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://boomi.com/wp-content/uploads/AdobeStock_937795292.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic laptop on a circuit board with glowing orange and blue lights, surrounded by digital structures in a cybernetic environment.
+- Keywords: colored, dark, light on subject, bird eye view, centered composition, high angle photo, blurred, textured, two tone, complementary colors, aquatic colors, abstract, staged, still-life, illustration, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, high saturation
+
+#### Image 6
+
+<img src="https://boomi.com/wp-content/uploads/IMAGE-BlogAIAgents2.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a modern office meeting room, viewed through glass with floating pink balloons in the foreground.
+- Keywords: natural, soft, light on subject, framed image, audience perspective, centered composition, blurred, transparent, textured, bright colors, analogous colors, pastel colors, interior, candid, group, photorealism, graphic design, illustration, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://boomi.com/wp-content/uploads/TN-eBookTamingComplexity.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hiker on a mountain peak raises arms in triumph, with bold text overlay about taming technology complexity.
+- Keywords: natural, bright, light on subject, point of view shot, high angle photo, rule of third, blurred, gradient, bright colors, complementary colors, two tone, landscape, action, staged, typography, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://boomi.com/wp-content/uploads/TN-SolutionBriefFSI-2048x1529.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing neon 3D line graph with pink and purple hues on a dark reflective surface, showcasing data trends in an abstract, futuristic style.
+- Keywords: colored, light on subject, studio, centered composition, altered perspective, high angle photo, solid, dark, gradient, bright colors, analogous colors, complementary colors, abstract, still-life, product, illustration, wave pattern, graphic design, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://help.boomi.com/assets/images/img-api-getting_started-b1c7d8c50abc307f64c580543a385e87.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating Boomi's API management platform, showing developers, consumers, integration components, and cloud/on-premise services.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, solid, transparent, light, bright colors, two tone, complementary colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 10
+
+<img src="https://boomi.com/wp-content/uploads/AdobeStock_1805958603-2048x2048.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark abstract network of connected nodes with a highlighted orange focal point, creating a sense of depth and digital connectivity.
+- Keywords: dark, soft, light on subject, centered composition, altered perspective, high angle photo, blurred, solid, grayscale, monotone, two tone, abstract, still-life, product, graphic design, illustration, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

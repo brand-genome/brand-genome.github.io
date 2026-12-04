@@ -265,3 +265,88 @@ visual_term_image_urls: {}
 
 - The system font Verdana is used for all editable text on the Internet, in email correspondence and in PowerPoint presentations.
 - German_American_Partnership_Program_Logotype_Blue_RGB_Web.jpg German_American_Partnership_Program_Logotype_Gray_RGB_Web.jpg JPG German_American_Partnership_Program_Logotype_Green_RGB_Web copy.jpg German_American_Partnership_Program_Logotype_Purple_RGB_Web.jpg German_American_Partnership_Program_Logotype_True_Black_RGB_Web.jpg German_American_Partnership_Program_Logotype German_American_Partnership_Program_Logotype_Blue_RGB_Web.png German_Ameri ca n_Pa rtnersh ip_Program_Logotype_Gray_RGB_Web.png German_Ameri ca n_Pa rtn ersh ip_Program_Logotype_Green_RGB_Web.png PNGI German_American_Partnership_Program_Logotype_Purple_RGB_Web.png German_American_Partnership_Program_Logotype_True_Black_RGB_Web.png German_American_Partnership_Program_Logotype_White_RGB_Web.png German_American_Partnership_Program_Full_Signature_Blue_RGB_Web.jpg German_Ameri ca n_Pa rtnersh ip_Program_Full_Signature_Gray_Cream_RGB_Web.jpg JPG German_American_Partnership_Program_Full_Signature_Green_RGB_Web.jpg German_American_Partnership_Program_Full_Signature_Purple_Orange_RGB_Web.jpg German_American_Partnership_Program_Full_Signature_True_Black_RGB_Web.jpg German_American_Partnership_Program_Signature German_American_Partnership_Program_Full_Signature_Blue_RGB_Web.png German_American_Partnership_Program_Full_Signature_Gray_Cream_RGB_Web.png German_American_Partnership_Program_Full_Signature_Green_RGB_Web.png PNGI German_American_Partnership_Program_Full_Signature_Purple_Orange_RGB_Web.png German_American_Partnership_Program_Full_Signature_True_Black_RGB_Web.png German_American_Partnership_Program_Full_Signature_White_RGB_Web.png
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.goethe.de/resources/files/jpg1335/goethe-institut_kikuk_1080x1080-v1-formatkey-webp-w640r.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of a robot with musical and tech elements, surrounded by flowers, with text 'KIKUK' and German tagline below.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, symmetric, solid, light, bright colors, complementary colors, pastel colors, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high saturation, negative space
+
+#### Image 2
+
+<img src="https://www.goethe.de/resources/files/jpg1272/titelgrafik-ohne-schriftzug_-formatkey-jpg-w320r.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant cartoon scene of people in a park with city buildings in the background, featuring playful characters and bright colors.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, textured, background as frame, bright colors, complementary colors, analogous colors, group, candid, street, cartoon, illustration, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.goethe.de/resources/files/png198/1-formatkey-webp-w800r.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a yellow hard hat and gloves repairs an electrical box on a wall, focused on the task.
+- Keywords: natural, moderate, light on subject, vertical composition, rule of third, point of view shot, solid, textured, dark, autumnal colors, analogous colors, two tone, candid, action, portrait, photorealism, staged, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.goethe.de/resources/files/png204/schulwaerts_teaser-formatkey-png-w1280r.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring a blue map of Germany with a bold text overlay 'SCHULWÄRTS!' on a light background with green dot patterns.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, pattern, solid, light, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.goethe.de/resources/files/png211/shkoon_meiosis_23_10-formatkey-jpg-w320r.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men stand in doorways of a weathered white building in a desert landscape, with text 'Shkoon' in the corner.
+- Keywords: natural, hard, light on subject, centered composition, framed image, rule of third, textured, solid, dark, monotone, two tone, autumnal colors, portrait, staged, landscape, photorealism, vintage, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.goethe.de/resources/files/jpg1329/ida_neu-formatkey-png-w320r.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman holding a microphone against a solid colored background with a circular graphic element.
+- Keywords: colored, light on subject, soft, rule of third, centered composition, audience perspective, solid, light, monotone, two tone, portrait, staged, live stage, graphic design, vintage, typography, fully focused subject, isolated focal point, mid shot, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.goethe.de/resources/files/jpg1451/exile-newsletter-formatkey-jpg-w320r.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man sits centered against a wooden panel between dark walls, with bold yellow text 'EXILE' above and festival logos around.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, framed image, solid, wood, dark, two tone, monotone, analogous colors, portrait, staged, interior, typography, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, negative space, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.goethe.de/resources/files/png204/banner_2300x1000_antikriegsfilm-formatkey-png-w320r.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of historical war figures in grayscale against a green patterned background, evoking a dramatic, stylized wartime narrative.
+- Keywords: dark, hard, light on subject, centered composition, altered perspective, low angle photo, pattern, gradient, textured, grayscale, monotone, two tone, historical, group, staged, graphic design, illustration, wave pattern, multiple focal points, fully focused subject, isolated focal point, cut-out, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.goethe.de/resources/files/png104/german-for-hire1-formatkey-png-w480r.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic featuring a smiling student with a backpack, bold text 'GERMAN FOR HIRE', and the tagline 'GERMANY VISITS AMERICAN CLASSROOMS' on a dark blue background.
+- Keywords: light on subject, moderate, soft, rule of third, corner shot, centered composition, solid, dark, blurred, bright colors, complementary colors, two tone, staged, portrait, candid, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.goethe.de/resources/files/png121/1-v19-formatkey-png-w275.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange background with white text and number '1' in a clean, minimalist graphic design style.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, solid, monotone, bright colors, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

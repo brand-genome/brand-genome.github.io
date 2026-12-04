@@ -211,6 +211,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.thenewschool.com/Files/Image/GALERIE/MINIATURES/SpinningatRenFairRD.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a vintage green gown twirls in a wooded forest, framed by a rustic wooden fence and autumn leaves.
+- Keywords: natural, soft, light on subject, rule of third, framed image, vertical composition, textured, wood, blurred, pastel colors, analogous colors, autumnal colors, portrait, fashion, historical, photorealism, vintage, staged, fully focused subject, shallow depth of field, isolated focal point, motion capture, asymmetry, natural lighting
+
+#### Image 2
+
+<img src="https://newschool.imgix.net/Media/Resources/Content/Homepage_v2/announcements/Announcements_WatsonNewberyMedal.jpg?n=1&amp;w=960&amp;h=640&amp;fit=crop&amp;crop=top,center?&amp;q=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair and red lipstick stands against a brick wall, wearing a black top and hoop earrings.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, blurred, textured, solid, monotone, two tone, bright colors, portrait, candid, beauty, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="http://www.thenewschool.com/WEFiles/Image/WEImage/Claire-WE7798c79d2c.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young child with blonde hair lies on a textured surface, holding a pine needle, smiling joyfully under soft natural light.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, framed image, solid, dark, textured, pastel colors, monotone, two tone, candid, portrait, amateur, photorealism, incomplete art, vintage, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="http://www.thenewschool.com/WEFiles/Image/WEImage/RopeBridgeMethod-WE8d25151f6c.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three shirtless young men in a forest, one swinging on a rope while two others hold it, surrounded by greenery and trees.
+- Keywords: natural, moderate, light on subject, high angle photo, rule of third, centered composition, textured, wood, blurred, bright colors, analogous colors, candid, group, amateur, photorealism, incomplete art, vintage, mid shot, partly focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="http://www.thenewschool.com/Files/Image/GALERIE/MINIATURES/MeetingaGoatRD.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three children stand near a goat in a barn, observing it through a wire fence, with wooden walls and hay on the ground.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, framed image, textured, wood, background as frame, monotone, pastel colors, analogous colors, candid, amateur, group, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, asymmetry, low saturation
+
+#### Image 6
+
+<img src="https://newschool.imgix.net/Media/Resources/Content/work/learn-something-new-cw.jpg?w=460&amp;h=260&amp;max-w=460&amp;max-h=260&amp;fit=crop&amp;q=90" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a modern office space discussing documents around a wooden table with books and papers.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, transparent, blurred, textured, monotone, analogous colors, neutral colors, candid, group, interior, photorealism, text heavy, graphic design, mid shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="http://www.thenewschool.com/Files/Image/GALERIE/MINIATURES/SwimmingRD.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of children and adults in a swimming pool, wearing life vests and goggles, captured from above in a candid, lively moment.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, blurred, textured, aquatic colors, bright colors, analogous colors, candid, group, amateur, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, partly focused subject, high saturation, asymmetry, motion capture
+
+#### Image 8
+
+<img src="https://newschool.imgix.net/Media/Resources/Images/menu/030116_Loft_Opera_003.png?w=460&amp;h=260&amp;max-w=460&amp;max-h=260&amp;fit=crop&amp;q=90" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in a workshop, one gesturing while the other listens, with tools and wood in the background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, solid, light, blurred, bright colors, complementary colors, analogous colors, candid, interior, amateur, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="http://www.thenewschool.com/Files/Image/VISUELS_DIVERS/MelanieHistory.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a winter hat and coat, wearing gloves, sitting outdoors in a natural, textured background.
+- Keywords: natural, light on subject, soft, centered composition, point of view shot, high angle photo, textured, blurred, dark, monotone, analogous colors, portrait, candid, amateur, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, low saturation, low contrast, asymmetry
+
+#### Image 10
+
+<img src="https://newschool.imgix.net/Media/Resources/Content/Homepage_v2/work/Jessica_Pisano.jpeg?n=1?&amp;w=700&amp;h=394&amp;fit=crop&amp;crop=top,left&amp;q=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A portrait of Jessica Pisano, Professor of Politics, speaking outdoors with a blurred background and overlaid text.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, blurred, textured, dark, grayscale, monotone, two tone, portrait, candid, staged, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, low saturation, low contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

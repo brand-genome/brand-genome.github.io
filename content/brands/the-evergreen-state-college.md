@@ -237,6 +237,91 @@ visual_term_image_urls: {}
 - Show interaction with nature
 - Show unique on-campus events
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.evergreen.edu/sites/default/files/styles/medium/public/2023-08/NPP-in-Longhouse-fall3.jpg.webp?itok=aOBoZHJb" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people sitting outdoors in folding chairs, engaged in conversation and work, with a building and large windows in the background.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, transparent, textured, wood, analogous colors, bright colors, two tone, candid, group, amateur, photorealism, incomplete art, text heavy, multiple focal points, fully focused subject, wide angle shot, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.evergreen.edu/sites/default/files/2023-07/map-standalone.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale map of Evergreen State College and surrounding area, showing roads, inlets, and key locations with text labels and directional indicators.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, illustration, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.evergreen.edu/sites/default/files/styles/card/public/2025-10/KevinLesterField.jpg.webp?h=69f56c86&amp;itok=_uQCBtZ3" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a life jacket on a boat, gazing sideways, with a bright blue sea and distant hills in the background.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, vertical composition, blurred, gradient, aquatic colors, bright colors, analogous colors, portrait, action, candid, photorealism, incomplete art, wave pattern, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, negative space
+
+#### Image 4
+
+<img src="https://www.evergreen.edu/sites/default/files/styles/hero_image_right/public/2023-06/winter-sunset-4.jpg.webp?itok=EIbqRZqV" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A twilight view of a campus plaza with a modern building, clock tower, and banners, framed by trees under a pink and blue sky.
+- Keywords: natural, soft, moderate, centered composition, high angle photo, rule of third, gradient, textured, dark, sunset colors, pastel colors, analogous colors, architectural, landscape, candid, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.evergreen.edu/sites/default/files/styles/medium/public/2025-07/Capitol_Lake_in_Spring-13.jpg.webp?itok=gRB-cPw_" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene landscape of a domed capitol building surrounded by trees, reflected perfectly in calm water under a clear blue sky.
+- Keywords: natural, bright, soft, centered composition, panorama view, horizontal composition, gradient, textured, blurred, bright colors, analogous colors, aquatic colors, landscape, architectural, historical, photorealism, symmetric, fully focused subject, wide angle shot, multiple focal points, long exposure, negative space
+
+#### Image 6
+
+<img src="https://www.evergreen.edu/sites/default/files/styles/hero_image_right/public/2025-10/KevinLesterField.jpg.webp?itok=V3d45JdQ" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a wetsuit sits on a boat with a camera, facing the ocean under bright sunlight.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, point of view shot, blurred, textured, gradient, monotone, aquatic colors, analogous colors, portrait, candid, action, photorealism, incomplete art, wave pattern, fully focused subject, mid shot, shallow depth of field, high contrast, motion capture, negative space
+
+#### Image 7
+
+<img src="https://www.evergreen.edu/sites/default/files/styles/listing_small/public/2023-10/Winkley-Genevieve1.jpg.webp?itok=8HfylpZS" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with brown hair wearing a white shirt and brown floral vest, photographed against a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, two tone, autumnal colors, bright colors, portrait, staged, fashion, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.evergreen.edu/sites/default/files/2023-07/Graduation_2022-8835.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling volunteers in rain gear at an outdoor event, with a blurred background of people and greenery.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, blurred, textured, background as frame, bright colors, complementary colors, analogous colors, portrait, candid, group, photorealism, text heavy, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.evergreen.edu/sites/default/files/styles/hero_image_right/public/2023-05/2022_Block_Party-30.jpg.webp?itok=m1pUll1_" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse young people walking outdoors, some smiling, one taking a photo, with a red vehicle and building in the background.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, solid, bright colors, complementary colors, analogous colors, candid, street, group, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.evergreen.edu/sites/default/files/styles/hero_image_right/public/2023-05/2017-fall-drone-aerials-6.jpg.webp?itok=N58JEdTt" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern campus with buildings, sports fields, and surrounding forest under bright daylight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, bright colors, analogous colors, autumnal colors, architectural, landscape, interior, photorealism, graphic design, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

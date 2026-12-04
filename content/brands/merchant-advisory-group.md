@@ -291,3 +291,88 @@ visual_term_image_urls: {}
 ##### Partner Logo Guidelines
 
 - MAG often conducts its work in association with partners. One aspect of being a good partner is sharing credit. Your company logo may be inserted only on the Introduction page of the presentation. Commercial logos and marketing messages are prohibited in presentations.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/education/voice-of-the-merchant/vom-2024.png?sfvrsn=a66dca18_3" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue abstract background with swirling light patterns and bold white text presenting 3 key insights from a 2024 merchant study.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, altered perspective, pattern, textured, monotone, aquatic colors, analogous colors, abstract, graphic design, typography, wave pattern, radial blur, fully focused subject, multiple focal points, long exposure, motion capture, symmetric
+
+#### Image 2
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/international-member-sponsor/sponsors-table-europe-nov25.png?sfvrsn=5a53441e_1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured table displaying annual sponsor benefits for Europe by Merchant Advisory Group, with tiered pricing and benefits.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, dark, light, two tone, analogous colors, aquatic colors, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/us-meet-ups/uae-meet-ups/thewestin-dxbmb-exterior.jpeg?sfvrsn=444a0c8b_1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grand illuminated building at dusk, framed by palm trees and gardens, with light trails from moving vehicles in the foreground.
+- Keywords: light on subject, soft, colored, panorama view, centered composition, low angle photo, gradient, textured, dark, analogous colors, warm colors, two tone, architectural, landscape, still-life, photorealism, symmetric, illustration, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast
+
+#### Image 4
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/conferences/2026-conferences/mpc26/who-attends-mag-levels-graphic.png?sfvrsn=8eddaca7_3" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart displaying professional levels with percentages, using blue and gray tones on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, monotone, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/education/mpp-2024-pricing-chart-10-2024.jpg?sfvrsn=b01aadbf_9" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured table displaying membership levels and course pricing for merchant payments and technology courses.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, light, two tone, monotone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/mag-insights/2025-articles/leadership-lens/article-1/screenshot-2025-01-16-at-2.53.54-pm.png?sfvrsn=6d6661b0_3" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured table with verticals and topics for a scheduled event on February 12, displayed in a clean, professional layout.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, light, two tone, monotone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/past-conferences/2020-mid-year-conference/sponsor-images/mag_feb20-7893.jpg?sfvrsn=2f454387_7" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a busy trade show with multiple booths, attendees, and colorful branding in a large convention hall.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, altered perspective, textured, pattern, solid, bright colors, complementary colors, autumnal colors, candid, architectural, interior, text heavy, graphic design, wave pattern, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 8
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/infographics/meetourmembers.png?sfvrsn=4752c11e_6" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionally dressed individuals in a stylized, flat illustration format, arranged in rows against a white background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, bright colors, analogous colors, complementary colors, group, portrait, staged, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, cut-out, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/past-conferences/2020-mid-year-conference/sponsor-images/mag_feb20-8348.jpg?sfvrsn=d7898c84_9" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman smiles while using her phone at a trade show booth with a neon sign, surrounded by attendees and promotional items.
+- Keywords: colored, light on subject, bright, point of view shot, rule of third, audience perspective, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, portrait, group, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, high saturation
+
+#### Image 10
+
+<img src="https://www.merchantadvisorygroup.org/images/default-source/us-meet-ups/apac/11-11-25/royal-albatross_adobestock_724718124_editorial_use_only.jpeg?sfvrsn=56e45441_1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large, white and blue sailing ship with red masts, named Royal Albatross, docked at a marina with smaller boats and buildings in the background under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, low angle photo, fish eye view, altered perspective, textured, blurred, bright colors, complementary colors, aquatic colors, landscape, architectural, historical, photorealism, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+

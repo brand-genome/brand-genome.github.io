@@ -80,6 +80,67 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://combo.staticflickr.com/ap/build/images/jobs/donuts@2x.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful frosted donuts with sprinkles, pink and blue, arranged closely on a dark surface, shallow depth of field.
+- Keywords: soft, light on subject, moderate, low angle photo, centered composition, close up shot, blurred, dark, solid, bright colors, complementary colors, pastel colors, still-life, product, staged, photorealism, graphic design, illustration, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, bokeh effect
+
+#### Image 2
+
+<img src="https://combo.staticflickr.com/ap/build/images/jobs/bay-bridge@2x.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a large bridge over water with a city skyline in the background and a sailboat in the foreground.
+- Keywords: natural, bright, soft, low angle photo, rule of third, centered composition, blurred, gradient, textured, aquatic colors, analogous colors, pastel colors, landscape, architectural, sky, photorealism, incomplete art, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://combo.staticflickr.com/ap/build/images/jobs/good-panda@2x.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stick figure pulls a paper panda with a red string on a sandy ground, creating a whimsical, staged scene.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, altered perspective, textured, solid, light, monotone, two tone, bright colors, staged, abstract, still-life, illustration, cartoon, graphic design, fully focused subject, isolated focal point, wide angle shot, artificial shadow, cut-out, negative space
+
+#### Image 4
+
+<img src="https://combo.staticflickr.com/ap/build/images/jobs/party-louie@2x.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man wearing a party hat at a casual indoor celebration with balloons and other guests in the background.
+- Keywords: natural, light on subject, bright, audience perspective, centered composition, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, asymmetry
+
+#### Image 5
+
+<img src="https://combo.staticflickr.com/ap/build/images/jobs/ruppel@2x.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bearded man in sunglasses and a cap smiles while working at a computer in a Flickr office with flags and branding in the background.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, pattern, textured, solid, bright colors, complementary colors, analogous colors, candid, portrait, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://combo.staticflickr.com/ap/build/images/jobs/chewie@2x.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A happy yellow Labrador stands in an office, looking up with its mouth open, surrounded by desks and chairs.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, audience perspective, textured, blurred, dark, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, amateur, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://combo.staticflickr.com/ap/build/images/jobs/war-room@2x.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a meeting room, seated around a table with laptops, engaged in discussion or work.
+- Keywords: moderate, soft, light on subject, high angle photo, corner shot, audience perspective, wood, solid, textured, monotone, analogous colors, dark, candid, group, amateur, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, asymmetry, low saturation, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

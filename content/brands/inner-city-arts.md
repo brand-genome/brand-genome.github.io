@@ -198,6 +198,91 @@ visual_term_image_urls: {}
 - Inspired by the relationship between our campus and logo, our design team utilized the lines, shapes and design of our spaces to develop logos for each program within our organization.
 - The initial lines drawn from the space transform, find balance, and take shape as a sub logo to visually express the program it is representing.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://inner-cityarts.org/wp-content/uploads/2026/05/Sarah-Tytus-300x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue tie-dye top stands in front of an orange bookshelf filled with books on art and design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, textured, bright colors, analogous colors, aquatic colors, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://inner-cityarts.org/wp-content/uploads/galerii/gala-2024-step-and-repeat/IMG_9771.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly couple poses between two event banners at the Inner-City Arts Gala 2024, celebrating 35 years, with a green hedge background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, blurred, dark, monotone, two tone, analogous colors, portrait, group, staged, text heavy, typography, graphic design, fully focused subject, mid shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://inner-cityarts.org/wp-content/uploads/2026/05/Rosanna-12.14.23_2-300x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a patterned knit hoodie smiles at the camera, seated in front of an orange bookshelf filled with books.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, bright, pattern, bright colors, complementary colors, analogous colors, portrait, staged, interior, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://inner-cityarts.org/wp-content/uploads/2026/05/Tom-Simmermaker_2-300x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue shirt stands in front of a red brick wall, captured in natural light with a centered, close-up portrait composition.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, pattern, solid, analogous colors, two tone, moderate, portrait, staged, amateur, photorealism, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, neutral density filter
+
+#### Image 5
+
+<img src="https://inner-cityarts.org/wp-content/uploads/2026/05/Emily_11.7.23-300x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person with short brown hair and layered necklaces stands in front of a bright orange textured wall with large letters.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, analogous colors, two tone, portrait, fashion, staged, typography, text heavy, photorealism, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://inner-cityarts.org/wp-content/uploads/galerii/work-of-art-graduation-2025/DSC08686-1024x683.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people conversing around a table in a well-lit indoor space with natural light and modern decor.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, blurred, solid, light, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, graphic design, typography, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://inner-cityarts.org/wp-content/uploads/2026/05/Family-Arts-Day-event-header-300x215.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for a free Family Arts Day event featuring photos of families engaging in arts and outdoor activities.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, solid, transparent, light, bright colors, complementary colors, pastel colors, candid, group, amateur, graphic design, typography, text heavy, fully focused subject, multiple focal points, mid shot, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://inner-cityarts.org/wp-content/uploads/2026/05/Anabel_11.7.23-300x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a black top stands in front of a colorful mosaic wall with green foliage, captured in natural daylight.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, bright colors, complementary colors, analogous colors, portrait, candid, amateur, photorealism, incomplete art, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://inner-cityarts.org/wp-content/uploads/2026/05/Document-2-300x215.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people at a gallery opening with text overlay promoting 'Work of Art' and the permanent collection.
+- Keywords: colored, soft, light on subject, audience perspective, centered composition, rule of third, pattern, textured, solid, pastel colors, monotone, two tone, candid, group, interior, typography, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, low saturation, asymmetry
+
+#### Image 10
+
+<img src="https://inner-cityarts.org/wp-content/uploads/2026/05/Karina_2025-300x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman wearing sunglasses and a denim jacket stands in front of a red brick wall.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, solid, bright colors, analogous colors, two tone, portrait, candid, amateur, photorealism, vintage, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

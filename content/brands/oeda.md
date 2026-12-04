@@ -200,3 +200,88 @@ visual_term_image_urls: {}
 - Dont change size relationship between the logo and type. No changes the proportions of the logo vertically/horizontally
 - A grid can be used to organize graphic elements in relation to a page, to other graphic elements on the page, or relation to other parts of the same graphic element or shape.
 - In graphic design, a grid is a structure made up of a series of inter­secting straight (vertical, horizontal, and angular} or curved guide lines used to structure content. The grid serves as an armature on which a designer can organize graphic elements (images, glyphs, paragraphs) in a rational, easy to absorb manner.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ohioeda.com/wp-content/uploads/2025/07/OEDA-business-marketing-1024x683.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in business attire discuss work at a table in a dimly lit restaurant setting.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, dark, textured, monotone, analogous colors, candid, portrait, group, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://ohioeda.com/wp-content/uploads/2025/08/Expand-Your-Knowledge-300x78.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright teal background with white text reading 'EXPAND YOUR KNOWLEDGE.' in a clean, modern typography style.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, solid, light, monotone, bright colors, aquatic colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://ohioeda.com/wp-content/uploads/2024/08/landing-drone-768x1024.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men posing outdoors, one making a hand gesture, both wearing casual clothes and sunglasses, with trees in the blurred background.
+- Keywords: natural, moderate, light on subject, point of view shot, centered composition, vertical composition, blurred, textured, monotone, two tone, candid, group, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://ohioeda.com/wp-content/uploads/2025/07/OEDA-combination-mark-web-white-e1499090079290-1024x329.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and neutral visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://ohioeda.com/wp-content/uploads/2024/09/2024-SS-March-Cover-Medium.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two riders on horseback traverse a rugged desert landscape under a warm, golden sky, with text overlay indicating a magazine cover.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, textured, blurred, gradient, autumnal colors, sunset colors, analogous colors, landscape, action, historical, illustration, text heavy, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, motion capture
+
+#### Image 6
+
+<img src="https://ohioeda.com/wp-content/uploads/2025/06/Basic-Course-Congratulations-1.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of professionals poses for a photo in a well-lit indoor space with a congratulatory banner from OEDA.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, audience perspective, textured, wood, blurred, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://ohioeda.com/wp-content/uploads/2025/03/25SSMarch-GovCups-CoverFinalBlue-RN-FINALFLAT-301x400-1.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned portrait of two individuals in profile with overlaid text promoting the 2024 Governor's Cups.
+- Keywords: colored, soft, light on subject, vertical composition, centered composition, rule of third, gradient, blurred, dark, monotone, aquatic colors, two tone, portrait, staged, group, typography, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://ohioeda.com/wp-content/uploads/2026/05/MDP6894-1367x2048.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a patterned top and green pants poses confidently with hands on hips against a light, blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, blurred, analogous colors, two tone, bright colors, portrait, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://ohioeda.com/wp-content/uploads/bb-plugin/cache/Gary-Thompson-1-square-9b6c9dfc7d9e558f3036568982bb90e8-sfbat1r0nwzj.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a man in a dark suit and light blue tie, smiling against a gradient gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, dark, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://ohioeda.com/wp-content/uploads/2025/07/Sharon-Erichsen-600-300x300.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed woman with glasses smiles at the camera in a modern interior setting with a staircase in the background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, audience perspective, blurred, wood, pattern, monotone, two tone, dark, portrait, staged, interior, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+

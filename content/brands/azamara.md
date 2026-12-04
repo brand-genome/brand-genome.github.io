@@ -257,6 +257,91 @@ visual_term_image_urls: {}
 
 - AZAMARA TRI-BRANDED - U.S. TRADEMARKS UPDATED AUGUST 4, 2017 TRADEMARK SYMBOL TRADEMARK SYMBOL SM ® AZAMARA ® CHOICEAIR ® AZAMARA CLUB CRUISES ® CRUISECARE ® AZAMARA JOURNEY ® MYCRUISE ® AZAMARA QUEST ® SAVE THE WAVES ® AZAMARA PURSUIT SM SEAPASS ® JOURNEY ® THE WILDERNESS EXPRESS ® QUEST ® DESTINATION IMMERSION ® AZAMAZING EVENINGS ® CRUISE GLOBAL. EAT LOCAL ® AZAMARA – PENDING - U.S. TRADEMARKS UPDATED JANUARY 11, 2018 LAND DISCOVERIES ® LONGER STAYS. MORE OVERNIGHTS. NIGHT TOURING. ® PENDING MARKS SYMBOL NIGHTS AND COOL PLACES ® COUNTRY INTENSIVE VOYAGES SM THINK OUTSIDE THE SHIP ® BOUTIQUE HOTEL AT SEA SM STAY LONGER. EXPERIENCE MORE. SM CRUISE GLOBAL. BIKE LOCAL SM CRUISE GLOBAL. CONNECT LOCAL. SM CRUISE GLOBAL. SHOP LOCAL SM EXPLORE FURTHER SM LE CLUB VOYAGE SM EXPIRED MARKS YOU'LL LOVE WHERE WE TAKE YOU SYMBOL ®
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.azamara.com/static-assets/images/land_brochure_europe.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic lakeside village with colorful buildings nestled between lush green hills and a deep blue lake under a bright sky.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, rule of third, textured, blurred, gradient, bright colors, analogous colors, aquatic colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.azamara.com/static-assets/images/heros/caribbean-aruba-sunset.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene sunset at a tropical beach with palm trees, gentle waves, and colorful sky.
+- Keywords: natural, soft, colored, low angle photo, rule of third, panorama view, gradient, textured, bright, sunset colors, pastel colors, analogous colors, landscape, sky, candid, photorealism, wave pattern, silhouette, wide angle shot, multiple focal points, fully focused subject, high saturation, negative space
+
+#### Image 3
+
+<img src="https://www.azamara.com/static-assets/images/hub-suite.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A luxurious yacht cabin with a living area, dining table, large windows, and modern furnishings.
+- Keywords: bright, natural, soft, corner shot, audience perspective, centered composition, textured, pattern, solid, monotone, analogous colors, pastel colors, interior, staged, architectural, photorealism, wave pattern, wide angle shot, fully focused subject, multiple focal points, asymmetry, neutral density filter, high contrast
+
+#### Image 4
+
+<img src="https://www.azamara.com/static-assets/sitka_alaska.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic view of a coastal town nestled between forested mountains and a calm blue body of water under a clear sky.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, rule of third, textured, gradient, solid, aquatic colors, analogous colors, bright colors, landscape, sky, amateur, photorealism, incomplete art, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.azamara.com/static-assets/images/cruises/segment_8_singapore.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant evening view of Singapore's Gardens by the Bay with illuminated Supertrees and city skyline in the background.
+- Keywords: colored, light on subject, moderate, panorama view, centered composition, high angle photo, gradient, textured, blurred, bright colors, complementary colors, analogous colors, landscape, architectural, botanical, photorealism, graphic design, illustration, wide angle shot, multiple focal points, fully focused subject, long exposure, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://www.azamara.com/static-assets/images/ships/staterooms/continent_full_suite.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit, modern cruise ship stateroom with a large bed, desk, TV, and balcony overlooking the ocean.
+- Keywords: bright, soft, natural, centered composition, audience perspective, vertical composition, textured, solid, light, monotone, pastel colors, analogous colors, interior, architectural, staged, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.azamara.com/static-assets/images/ports/ESBCN.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic evening view of a grand cathedral and surrounding historic buildings in a spacious plaza, illuminated by warm lights under a clear blue sky.
+- Keywords: natural, light on subject, soft, panorama view, centered composition, low angle photo, gradient, textured, bright, sunset colors, analogous colors, bright colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.azamara.com/static-assets/images/heros/Air_hotel_transfers.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A commercial airplane flying against a clear, bright blue sky, captured from a low angle with ample negative space.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, corner shot, solid, light, monotone, bright colors, aquatic colors, sky, action, landscape, photorealism, incomplete art, asymmetry, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.azamara.com/static-assets/images/blogs/world_vegeterian_day.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant fruit salad with watermelon, kiwi, figs, grapes, and mint, served in white trays with a shallow depth of field.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, corner shot, blurred, solid, light, bright colors, complementary colors, analogous colors, still-life, product, food, photorealism, staged, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.azamara.com/static-assets/images/CT_Travel_Doc.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a blue passport resting on a blurred newspaper, emphasizing travel and documentation.
+- Keywords: natural, soft, light on subject, corner shot, high angle photo, rule of third, blurred, textured, light, two tone, monotone, aquatic colors, still-life, product, staged, photorealism, text heavy, typography, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

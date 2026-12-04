@@ -77,6 +77,83 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ila.um.es/ila/img/imgs-slider-chile.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A long-exposure night photo of the word 'Chile' written in glowing light against a dark sky with a faint silhouette of a face and distant lights.
+- Keywords: bright, light on subject, colored, centered composition, panorama view, altered perspective, dark, blurred, gradient, monotone, pastel colors, galaxy colors, abstract, landscape, sky, typography, text heavy, graphic design, unfocused subject, motion blur, multiple focal points, long exposure, motion capture, high contrast
+
+#### Image 2
+
+<img src="https://datos.um.es/portada.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of an ornate arched colonnade in a historic building, showcasing architectural details and natural lighting.
+- Keywords: natural, moderate, light on subject, low angle photo, vertical composition, centered composition, textured, background as frame, light, monotone, analogous colors, pastel colors, architectural, interior, historical, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, vanishing point, symmetric, high contrast
+
+#### Image 3
+
+<img src="http://eventos.um.es/_files/_event/_155290/_header_img/_233925.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Osiris event, featuring a greenhouse background with overlaid text and logos, emphasizing data and decision-making.
+- Keywords: dark, natural, soft, centered composition, high angle photo, vertical composition, blurred, textured, monotone, grayscale, two tone, botanical, architectural, interior, graphic design, typography, text heavy, wide angle shot, partly focused subject, multiple focal points, low saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.um.es/o/um-lr-74-portales-theme/images/defaults/noticias_default.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Flags of Universidad de Murcia and Spain waving in the wind against a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, vertical composition, centered composition, solid, gradient, bright colors, complementary colors, analogous colors, sky, landscape, still-life, text heavy, typography, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, motion capture
+
+#### Image 5
+
+<img src="https://ila.um.es/ila/img/imgs-slider-mexico.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman crafts textiles at a vibrant outdoor market surrounded by colorful handmade crafts and pottery.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, high angle photo, textured, pattern, wood, bright colors, complementary colors, analogous colors, street, candid, still-life, photorealism, vintage, incomplete art, multiple focal points, partly focused subject, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://ila.um.es/ila/img/imgs-slider-iguazu.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people with arms raised facing a majestic waterfall at golden hour, capturing a moment of awe and freedom.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, bright, sunset colors, warm tones, analogous colors, landscape, candid, group, photorealism, incomplete art, natural scene, shallow depth of field, partly focused subject, bokeh effect, silhouette, low contrast, negative space
+
+#### Image 7
+
+<img src="http://eventos.um.es/_files/_event/_140482/_header_img/_207864.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design banner for AELCO 2026 conference on cognitive linguistics and multimodality, held at Universidad de Murcia, September 23-25, 2026.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, bright colors, two tone, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="http://eventos.um.es/imgs/welcome/swipe-left.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black silhouette of a hand pointing at a circular pin or location marker against a transparent background.
+- Keywords: dark, light on subject, hard, centered composition, point of view shot, vertical composition, solid, transparent, monotone, grayscale, two tone, abstract, graphic design, illustration, silhouette, fully focused subject, close up shot, isolated focal point, high contrast, cut-out
+
+#### Image 9
+
+<img src="http://eventos.um.es/_files/_event/_153347/_header_img/_229985.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern wooden building under bright sunlight with palm trees and text overlay for a scientific congress.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, textured, wood, solid, monotone, analogous colors, bright colors, architectural, landscape, still-life, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

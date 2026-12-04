@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://media.ffycdn.net/us/f5-networks-inc/4EXGtMU7RhgKWJ3tC8ht.png?width=1200&amp;format=webp&amp;quality=100" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of the F5 Tower building facade with metallic signage and modern architectural elements.
+- Keywords: natural, moderate, light on subject, low angle photo, vertical composition, corner shot, textured, solid, dark, monotone, two tone, grayscale, architectural, still-life, product, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://docs.nginx.com/dashboard/dos-tab.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of an NGINX App Protect DoS dashboard showing protected objects, traffic metrics, and a graph of pass-through requests and mitigations.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, two tone, grayscale, abstract, product, still-life, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://nginxblog-8de1046ff5a84f2c-endpoint.azureedge.net/blobnginxbloga72cde487e/wp-content/uploads/2025/06/NGINX_Introduces_103EarlyHints-1024x536.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated person sits in a green chair, coding on a large screen with a plant beside, against a dark background.
+- Keywords: bright, soft, light on subject, altered perspective, point of view shot, corner shot, solid, dark, transparent, bright colors, analogous colors, complementary colors, abstract, staged, illustration, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, cut-out
+
+#### Image 4
+
+<img src="https://docs.nginx.com/nginx/images/aws-elastic-ip-address-switch.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Diagram showing high availability setup with Elastic IP, Master and Backup nodes across two Availability Zones in a Region, with one node failed.
+- Keywords: bright, light on subject, soft, centered composition, bird eye view, vertical composition, solid, transparent, light, bright colors, two tone, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://docs.nginx.com/nginx/images/onelogin-sso-roles-page.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the OneLogin dashboard showing the Roles section with a 'Default' role assigned to NGINX Plus.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, product, abstract, staged, text heavy, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://docs.nginx.com/nginx/images/azure-create-image-ngx-oss.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Microsoft Azure portal showing a virtual machine named 'ngx-oss' with its configuration details and management options.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, two tone, bright colors, product, abstract, still-life, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://docs.nginx.com/nginx/images/pingidentity-sso-my-applications-empty.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the PingOne dashboard showing the 'My Applications' section with no OIDC applications listed.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, grayscale, product, abstract, still-life, graphic design, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://nginxblog-8de1046ff5a84f2c-endpoint.azureedge.net/blobnginxbloga72cde487e/wp-content/uploads/2025/02/OptimizingSSL-2-300x169.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green rocket ship flying through a starry black space background with motion lines and white stars.
+- Keywords: dark, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, analogous colors, bright colors, two tone, abstract, still-life, product, illustration, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://docs.nginx.com/img/aws/aws-nlb-instance-choose-type.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the AWS EC2 instance launch page showing instance type details and pricing information.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, abstract, still-life, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://docs.nginx.com/nginx/images/adfs-sso-welcome.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the 'Add Application Group Wizard' interface showing steps, name field, description, and template options for application types.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, transparent, monotone, grayscale, two tone, product, still-life, abstract, text heavy, graphic design, illustration, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -186,3 +186,88 @@ visual_term_image_urls: {}
 - Photography that shows visitor experiences within the context of land are encouraged.
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2021/10/IMG-7066-1024x1024.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white line-art crest depicting a coastal village with a church, waves, and mountains on a dark background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, grayscale, two tone, abstract, graphic design, historical, illustration, wave pattern, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2018/07/04-04-03_police-municipale-300x158.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a 'Police Municipale' sign in French colors, mounted on a white building facade with a secondary sign below.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, textured, solid, light, bright colors, complementary colors, two tone, architectural, street, still-life, typography, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2026/05/DSC02515-300x200.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people playing petanque in a sunny outdoor court surrounded by trees and buildings.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, textured, solid, bright colors, analogous colors, two tone, candid, street, group, photorealism, vintage, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, vanishing point
+
+#### Image 4
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2023/12/DJI_20231124092700_0005_D-300x169.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a coastal town with red-roofed buildings, marina, and surrounding mountains under a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, bright colors, aquatic colors, analogous colors, landscape, architectural, sky, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 5
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2024/03/Capture-decran-2024-03-19-142840-300x226.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a marina with yachts, green spaces, and coastal buildings under bright natural light.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, gradient, bright colors, aquatic colors, analogous colors, architectural, landscape, staged, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 6
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2025/09/inauguration-cuisine-municipale-23.04.2025_006-1-scaled.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle shot of a concrete building wall with blue text and a city emblem reading 'Città di Portivechju Cucina municipali'.
+- Keywords: natural, bright, light on subject, low angle photo, corner shot, vertical composition, textured, solid, light, monotone, two tone, grayscale, architectural, still-life, amateur, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2026/01/DSC01082-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people seated around a long wooden table in a formal meeting room with chandeliers and a banner in the background.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, framed image, textured, solid, wood, monotone, analogous colors, dark, group, interior, candid, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2026/02/cover-agenda-frivaghju-2026-212x300.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist green cover with white text and a crest, featuring 'L'agenda in Portivechju Frivaghju 2026' in a clean, typographic design.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, framed image, solid, light, monotone, pastel colors, aquatic colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2025/04/U-Sittimanali_Agenda-du-maire-1_Plan-de-travail-1-01-300x158.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark-themed graphic design with white text and a city emblem, presenting a weekly agenda for the mayor of Portivechju.
+- Keywords: dark, soft, moderate, centered composition, vertical composition, framed image, solid, transparent, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.portivechju.corsica/wp-content/uploads/2018/07/05-01-06-Luddareddu-e1531497770673-768x403.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Adult and child crafting straw dolls with colorful fabrics on a white table outdoors.
+- Keywords: natural, bright, light on subject, point of view shot, high angle photo, audience perspective, solid, light, textured, bright colors, pastel colors, complementary colors, candid, amateur, still-life, photorealism, incomplete art, vintage, mid shot, multiple focal points, fully focused subject, high saturation, asymmetry
+

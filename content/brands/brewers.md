@@ -135,6 +135,91 @@ visual_term_image_urls: {}
 
 - Note: Yellow outline must remain on overall mark.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w372/mlb/u3gndolbowyhepgmi8ga.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image for Royals Groups at a baseball stadium, featuring fans in blue jerseys and large text overlays.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, panorama view, textured, blurred, bright colors, complementary colors, two tone, group, candid, live stage, typography, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, high saturation
+
+#### Image 2
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_5x2/t_w640/mlb/yyvbozvtxaonbf5n7x5h.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children smiling and posing for a promotional image advertising kids and seniors discount days with 50% off tickets.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, gradient, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, graphic design, text heavy, photorealism, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://img.mlbstatic.com/mlb-images/image/private/t_5x2/t_w1024/mlb/vynxjpzg2su7yz6kz5mu.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold yellow and navy graphic with 'BREWERS GIFT CARDS' text, framed by double lines, on a textured background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, textured, solid, two tone, bright colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_w1024/mlb/wkcxfbebcopr9flf68eq.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showing a QR code sign and three smartphone screens for activating a parking pass at American Family Field.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, dark, transparent, two tone, monotone, bright colors, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, silhouette, negative space, symmetric
+
+#### Image 5
+
+<img src="https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/eh1i9isq4vgia7tw40z2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing together in a large stadium, with some raising their hands, under bright natural light.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, blurred, textured, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w372/mlb/rxpcxwlzpxb1k38wszmw.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in an orange shirt celebrates at a baseball stadium, holding a bat, with the field and crowd in the background.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, high angle photo, textured, blurred, pattern, bright colors, analogous colors, complementary colors, candid, amateur, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w372/mlb/ra6exeerr7msdbb9dscs.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baseball pitcher in a Braves uniform mid-throw, with a blurred stadium crowd in the background.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, text heavy, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, bokeh effect, negative space
+
+#### Image 8
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w640/mlb/dbbrumwx89ihe9aatpec.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional calendar for Chicago Cubs 2026 merchandise with product images and release dates on a blue background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, gradient, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_4x1/t_w1024/mlb/oapdkgc8sugzs0vqsrvd.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle interior shot of a bustling food hall with prominent signage, wooden tables, and people dining under bright lighting.
+- Keywords: bright, natural, light on subject, panorama view, audience perspective, centered composition, textured, wood, bright colors, analogous colors, two tone, interior, architectural, candid, text heavy, typography, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w640/mlb/myy5fvuiqoa6jq4tix0q.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brick wall with a 'Wall of Honor' sign and oval plaques featuring engraved portraits, illuminated by warm, colored lighting.
+- Keywords: colored, light on subject, moderate, centered composition, vertical composition, high angle photo, textured, pattern, solid, monotone, sunset colors, analogous colors, architectural, historical, interior, typography, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, artificial shadow
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -297,6 +297,91 @@ visual_term_image_urls: {}
 - # Contact: press@gaia-x.eu www.gaia-x.eu
 - © 2021 Gaia-X European Association for Data and Cloud AISBL All rights reserved.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2024/11/gaiaxsummit-e1732546500505.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight professionals poses in front of Gaia-X Summit 2024 banners in a well-lit indoor setting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, textured, gradient, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, neutral density filter
+
+#### Image 2
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2023/03/mario-drobics-200x160.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man in a dark suit and white shirt against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright, monotone, two tone, grayscale, portrait, staged, professional, photorealism, cut-out, illustration, fully focused subject, isolated focal point, mid shot, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2023/08/Francesca-Bertin-scaled-e1692171833797.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with glasses and a yellow scarf stands with arms crossed, smiling, against a blurred mountainous background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, dark, analogous colors, autumnal colors, bright colors, portrait, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2023/09/Inside-15.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for Inside Gaia-X #15 event featuring host Georg Hahn and guest Herbert Leitold, with a portrait and event details.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, corner shot, gradient, solid, bright, two tone, grayscale, bright colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 5
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2024/01/Inside-17_ohne-Foto-1536x803.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Inside Gaia-X #17 event with text, gradient background, and logos, featuring host and guests.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, gradient, solid, two tone, complementary colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2025/05/GettyImages-1999749030-200x133.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene snowy mountain village reflected in a calm lake under a bright blue sky.
+- Keywords: natural, bright, soft, centered composition, panorama view, high angle photo, textured, gradient, monotone, bright colors, analogous colors, landscape, architectural, still-life, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2023/06/Inside-13-1-200x105.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for 'Inside Gaia-X #13' featuring a portrait of Christian Rechberger against a gradient background with event details and text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, gradient, solid, two tone, complementary colors, grayscale, portrait, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2023/05/Inside-9-coverimgEN.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit against a gradient background with event details and text overlay for Gaia-X Inside #9.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, gradient, solid, two tone, grayscale, complementary colors, portrait, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2023/09/Inside-14-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for Inside Gaia-X #14 event featuring two male guests in formal attire against a gradient background with event details.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, corner shot, gradient, solid, bright, two tone, monotone, grayscale, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 10
+
+<img src="https://www.gaia-x.at/wp-content/uploads/2023/09/Bleicher_9-300x262.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bald man with a white beard in a suit and tie, wearing a blue lanyard, standing in front of a dark green background.
+- Keywords: light on subject, soft, moderate, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, two tone, portrait, staged, live stage, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

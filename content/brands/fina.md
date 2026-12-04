@@ -243,6 +243,91 @@ visual_term_image_urls: {}
 - The logo can have different proportions, but the surface of the partner logo has to be equal or smaller than FINA logo surface. w, ww, , * * * * etc. H, H, H,
 - To integrate the partner or sponsor logo, use the shown example fol lowing it's rules. The most general description of the limitations, is that the logo of the partner can't exeed the horizontal lines (shown in blue). The logo area can have different proportions as indicated by but the area (X*Y) has to be equal or smaller than FINA logo area.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://resources.fina.org/photo-resources/2025/10/24/647be65a-cafc-4524-8752-a0ebc9174991/Ellen-Walshe-9.jpg?width=1280" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A swimmer in action, wearing an arena cap and goggles, captured mid-breaststroke with splashing water in a bright pool setting.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, point of view shot, blurred, textured, bright colors, aquatic colors, analogous colors, action, sport, portrait, photorealism, text heavy, wave pattern, close up shot, fully focused subject, shallow depth of field, motion capture, high contrast, high saturation
+
+#### Image 2
+
+<img src="https://resources.fina.org/photo-resources/2025/09/04/0378ce86-8282-4fdc-9e4e-537084e310ea/2025-08-07_WCH-Masters_Photo-By-MUHAMMAD-ADIB_A9C09863.jpg?width=1660" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A swimmer in action, captured mid-stroke with water splashing around, wearing a cap and goggles in a bright blue pool.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, altered perspective, blurred, textured, bright colors, aquatic colors, analogous colors, action, underwater, candid, photorealism, wave pattern, motion capture, motion blur, partly focused subject, shallow depth of field, high saturation, high contrast
+
+#### Image 3
+
+<img src="https://resources.fina.org/photo-resources/2025/07/28/f21e24a3-d5ad-40a3-810d-89d9eac88a29/Masters-OWS-28-July-2025.jpg?width=1660" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of swimmers diving into water in synchronized motion, captured from a low angle against a bright sky.
+- Keywords: natural, light glare, dark, low angle photo, centered composition, altered perspective, blurred, gradient, monotone, grayscale, action, group, staged, photorealism, silhouette, motion capture, shallow depth of field, partly focused subject, multiple focal points, high contrast, negative space
+
+#### Image 4
+
+<img src="https://resources.fina.org/photo-resources/2026/05/01/0d78cc0d-628d-4a4b-8c56-d68206394b93/0E4A8832.jpg?width=1280" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two synchronized divers mid-air above a blue pool during a competition, with event banners in the background.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, solid, blurred, bright colors, aquatic colors, complementary colors, action, sports, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://resources.fina.org/photo-resources/2026/05/04/2e3a5344-e4a0-4fe0-9508-5a0b1ead62ad/Men-s-10m-_-Day-3-_-Diving-World-Cup-2026-Super-Final-_-Beijing_0203.jpg?width=360" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two athletes in red uniforms stand on a podium holding a trophy at a World Aquatics Super Final event with a blue gradient backdrop.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, audience perspective, gradient, solid, dark, aquatic colors, two tone, bright colors, staged, group, live stage, text heavy, graphic design, typography, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://resources.fina.org/photo-resources/2025/06/24/c029a55c-68e8-4e97-8465-9f24b205b27f/singapore-masters-header.jpg?width=1580&amp;height=228" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a swimming pool with starting blocks and orange graphic elements overlaying the scene.
+- Keywords: colored, moderate, light on subject, bird eye view, high angle photo, altered perspective, solid, gradient, textured, two tone, aquatic colors, complementary colors, architectural, abstract, staged, graphic design, illustration, typography, fully focused subject, wide angle shot, multiple focal points, vanishing point, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://resources.fina.org/photo-resources/2025/10/26/4f1dfefe-5e53-417b-8fb8-e1b88b777191/Chris-Guiliano-World-Aquatics-WC-h-25oct202541482.JPG?width=1280" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male swimmer in a cap and goggles stands focused, with Olympic rings tattooed on his chest, against a World Aquatics backdrop.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, blurred, solid, dark, bright colors, aquatic colors, analogous colors, portrait, action, candid, photorealism, text heavy, typography, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://resources.fina.org/photo-resources/2025/01/30/37da56f2-013e-48c3-9343-6d74b52ef543/SW-riccione2012-sw.jpg?width=1660" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouette of a swimmer diving from a starting block into a pool under a cloudy sky, captured from a low angle.
+- Keywords: natural, dark, light on subject, worm eye view, fish eye view, low angle photo, blurred, gradient, textured, monotone, aquatic colors, two tone, action, sports, candid, photorealism, silhouette, motion capture, wide angle shot, fully focused subject, multiple focal points, high contrast
+
+#### Image 9
+
+<img src="https://resources.fina.org/photo-resources/2026/06/05/02d6f2e2-586f-4580-a2a6-794b184b45a2/GettyImages-2240317852.jpg?width=1660" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Swimmers in action during an open water race, splashing through water with focused effort and dynamic movement.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, audience perspective, blurred, textured, dark, aquatic colors, bright colors, analogous colors, action, candid, sports, photorealism, motion capture, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://resources.fina.org/photo-resources/2025/10/25/50d2e632-ee41-495c-a7f1-1d513c899ab2/Hubert-Kos_2025-World-Cup-Toronto-Day-2-Final_86165.jpg?width=1280" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male athlete wearing a crown celebrates on stage, holding a prize sign, with sponsor logos and a blue gradient background.
+- Keywords: bright, light on subject, studio, centered composition, low angle photo, vertical composition, gradient, solid, bright colors, complementary colors, analogous colors, staged, portrait, action, graphic design, text heavy, typography, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, artificial shadow
+
+
 ## Additional Properties
 
 | Property | Value |

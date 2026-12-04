@@ -201,3 +201,88 @@ visual_term_image_urls: {}
 - Product Image
 - Brand Symbol
 - Blue green line on top and centered bottom of photo. (Height l % of picture height) -Corporate Logo with Denomination lberico -lmage Area Brand symbol 1 1 Product name and text Communication logo -white on blue
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.prismic.io/icelandic/eb18fd1c-3ef8-431c-804f-121013331a1e_20140413-_D3A4015+-+Copy.jpg?auto=compress%2Cformat&amp;rect=705%2C0%2C2832%2C2832&amp;w=1000&amp;h=1000" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fishing boat floats on calm waters with a snow-capped mountain in the background under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, textured, gradient, solid, aquatic colors, complementary colors, analogous colors, landscape, sky, candid, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://images.prismic.io/icelandic/35e82781-a449-4516-b270-22fb94ae5e21_20140416-DSC_1888.png?auto=format&amp;cs=srgb&amp;quality=92&amp;rect=126%2C0%2C534%2C684&amp;w=722" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an apron carries a box labeled 'Icelandic Seafood' at a market entrance, surrounded by fresh produce and shelves of goods.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, wood, transparent, analogous colors, bright colors, candid, street, interior, photorealism, text heavy, vintage, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://images.prismic.io/icelandic/50486230-202d-4479-b2b2-8875beb5035d_slzsg91j4c-boat_1.jpg?auto=format&amp;cs=srgb&amp;quality=92&amp;rect=401%2C0%2C1235%2C1580&amp;w=722" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sailboat floats alone on deep blue waters with misty snow-covered mountains in the background.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, centered composition, textured, blurred, gradient, aquatic colors, monotone, analogous colors, landscape, action, still-life, photorealism, wave pattern, incomplete art, fully focused subject, wide angle shot, isolated focal point, negative space, low contrast, asymmetry
+
+#### Image 4
+
+<img src="https://images.prismic.io/icelandnaturally/9ca5607c-5923-4887-95d3-bc46762c6c67_Fried_fish_risotto.png?ixlib=gatsbyFP&amp;auto=compress%2Cformat&amp;fit=max&amp;w=594&amp;h=424" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plated dish of grilled fish topped with green onions and cheese, served with lemon and garnishes in small bowls on a dark textured surface.
+- Keywords: soft, light on subject, studio, high angle photo, centered composition, rule of third, textured, dark, solid, monotone, analogous colors, still-life, product, staged, photorealism, vintage, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://images.prismic.io/icelandic/5fdbff15-5ec8-40fe-a8cb-df4506770592_20140414-DSC_0979.jpg?auto=format&amp;cs=srgb&amp;quality=92&amp;rect=1443%2C0%2C3138%2C4016&amp;w=722" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Fresh Icelandic seafood fillets on ice in a white foam container, labeled 'Fresh Fish, Line-Caught'.
+- Keywords: bright, soft, light on subject, high angle photo, corner shot, centered composition, solid, blurred, light, monotone, pastel colors, aquatic colors, product, still-life, staged, photorealism, text heavy, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://images.prismic.io/icelandnaturally/6f58351e-2a50-41af-bdc6-c52288783059_Kristinn_2021.jpg?ixlib=gatsbyFP&amp;auto=format%2Ccompress&amp;fit=max&amp;rect=0%2C0%2C1800%2C1200&amp;w=900&amp;h=600" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a man with short hair and beard, wearing a crewneck sweater, centered against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, transparent, grayscale, monotone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 7
+
+<img src="https://images.prismic.io/icelandnaturally/9d83cadb-cacc-4a8c-8a2d-9a5de9ab03ee_Fish_croquette.png?ixlib=gatsbyFP&amp;auto=compress%2Cformat&amp;fit=max&amp;w=2000&amp;h=1429" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Golden fried balls with herb filling served on a speckled plate with red sauce and fresh greens, styled for food photography.
+- Keywords: studio, soft, light on subject, high angle photo, centered composition, rule of third, textured, dark, solid, bright colors, complementary colors, autumnal colors, still-life, product, staged, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://images.prismic.io/icelandic/bf2f0f57-9566-4c89-a4eb-b9c0bdcda288_20140416-_D3A5950+-+Copy.png?auto=format&amp;cs=srgb&amp;quality=92&amp;rect=57%2C0%2C912%2C513&amp;w=640" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman and a fishmonger interact at a seafood counter filled with fresh fish on ice in a well-lit market.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, textured, wood, bright colors, analogous colors, autumnal colors, candid, interior, still-life, photorealism, vintage, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://images.prismic.io/icelandnaturally/c02fe705-2dfa-4c36-beb2-228dd62c21ed_Fish%20is%20our%20story%20fisherman%206.jpg?ixlib=gatsbyFP&amp;auto=compress%2Cformat&amp;fit=max&amp;rect=1121%2C0%2C2204%2C2821&amp;w=361&amp;h=462" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in work gear stands on a ship's deck, gazing at the calm ocean under a clear blue sky.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, point of view shot, gradient, solid, aquatic colors, analogous colors, bright colors, portrait, candid, landscape, photorealism, vintage, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://images.prismic.io/icelandic/e68b7cd9-f204-4d51-87e8-4405b28d2bb4_icelandic_graphic.jpg?auto=format&amp;cs=srgb&amp;quality=92&amp;rect=0%2C0%2C939%2C445&amp;w=422" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist line drawing of a mountain above the word 'ICELANDIC' in bold, dark blue letters on a white background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+

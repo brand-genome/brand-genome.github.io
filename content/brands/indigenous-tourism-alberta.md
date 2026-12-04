@@ -185,3 +185,88 @@ visual_term_image_urls: {}
 - Photography that shows visitor experiences within the context of land are encouraged.
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2020/07/F5F96062-53A1-4783-AA51-E26C5B4C0AEB-scaled.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a river winding through a rocky, grassy landscape under a bright, cloudy sky.
+- Keywords: natural, bright, soft, panorama view, high angle photo, framed image, textured, gradient, bright colors, analogous colors, complementary colors, landscape, sky, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2020/08/iStock-1138294193.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person writes in a notebook beside a latte and laptop, bathed in soft natural light with a blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, corner shot, blurred, bright, textured, pastel colors, analogous colors, soft colors, candid, still-life, interior, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2024/01/Zucman.Guiding.Final_.Edits-1-2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three hikers in colorful winter gear trek uphill on a snowy slope with mountain peaks and clouds in the background.
+- Keywords: natural, bright, light on subject, rule of third, high angle photo, centered composition, textured, blurred, bright colors, complementary colors, analogous colors, action, landscape, group, photorealism, candid, staged, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2024/05/Native.Diva_.Creations.Finals-6.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a colorful dress sits in a field of wildflowers with a lake and stormy sky in the background.
+- Keywords: natural, soft, light on subject, centered composition, low angle photo, audience perspective, textured, blurred, dark, bright colors, complementary colors, aquatic colors, portrait, landscape, candid, photorealism, graphic design, wave pattern, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2020/12/ITA-DriftOutWest-54-2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands in a black Stealthcraft boat on a calm river, arms raised, with hills and trees in the background during soft, natural light.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, rule of third, blurred, textured, gradient, pastel colors, analogous colors, aquatic colors, landscape, candid, action, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, low saturation
+
+#### Image 6
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2022/07/RoamCreative.caPhotography-DC.Roadshow.Alberta.Finals135-1024x683.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horse-drawn carriage travels down a gravel path lined with autumn trees, surrounded by people walking in a scenic outdoor setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, textured, blurred, background as frame, autumnal colors, bright colors, analogous colors, candid, group, landscape, photorealism, vintage, historical, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2020/07/F6D2CD75-75B2-4DAB-80BF-BA38910768CF-scaled.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child stands atop rock formations overlooking a winding river in a vast, natural landscape.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, framed image, textured, background as frame, solid, monotone, analogous colors, landscape, candid, amateur, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2025/06/JRA01912-1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple enjoys a meal together at a restaurant with a vibrant floral mural in the background.
+- Keywords: soft, light on subject, bright, centered composition, audience perspective, rule of third, pattern, blurred, bright colors, complementary colors, pastel colors, candid, portrait, interior, photorealism, staged, illustration, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2024/09/Brittany4.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with dark hair, wearing a blue jacket and statement earrings, against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, bright colors, complementary colors, two tone, portrait, beauty, staged, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, high saturation, negative space
+
+#### Image 10
+
+<img src="https://indigenoustourismalberta.ca/content/uploads/2025/05/Kelly-Armstrong-Staff-Headshot-Photo.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a floral blouse stands against a wooden block wall, captured in natural light with a centered, portrait-style composition.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, wood, pattern, textured, pastel colors, analogous colors, bright colors, portrait, staged, fashion, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, symmetric, high contrast
+

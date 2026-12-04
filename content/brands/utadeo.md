@@ -76,6 +76,51 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.elespectador.com/resizer/v2/PBOJYO2IAVGANI4QFWO4JCX4V4.jpeg?auth=39a35e04ee5b6686267ce534b6344c8204eb3b5a4d30aa935c4419443f93156c&amp;width=657&amp;smart=true&amp;quality=60" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a busy legislative chamber with people seated at curved desks, laptops, and monitors visible.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, wood, solid, monotone, two tone, bright colors, architectural, candid, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://www.elespectador.com/resizer/v2/H4TEUS33HJH6DPWW2LUPNPLKKM.jpg?auth=aa27fc8e800eee49f19546db3c96d989adec0aab6bb23742111dda41437f9576&amp;width=657&amp;smart=true&amp;quality=60" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of fresh green fig leaves and a small fig bud on a branch, set against a dark blurred background.
+- Keywords: natural, light on subject, soft, close up shot, rule of third, vertical composition, blurred, dark, solid, analogous colors, bright colors, monotone, botanical, still-life, nature, photorealism, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.elespectador.com/resizer/v2/7EOTKSJ2ZZALXBXMHPEL65JHJQ.jpg?auth=2f3a712af331b4168cd92c895c01d0ebb26ba97c21bb09a690076c1054f0d198&amp;width=920&amp;height=613&amp;smart=true&amp;quality=60" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman react with concern while looking at a smartphone in a dimly lit indoor setting.
+- Keywords: soft, light on subject, moderate, point of view shot, rule of third, centered composition, blurred, dark, textured, monotone, grayscale, two tone, candid, portrait, staged, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.elespectador.com/resizer/v2/CVIJK77NLBGEFCC4G6H4ZGMFLY.jpg?auth=6b0b3e9cca1cedd33e13235fe1081e09e7be1e8ffc8f282236749c8df742faeb&amp;width=657&amp;smart=true&amp;quality=60" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Masked individuals in camouflage handle containers under a tent in a forested area, with jugs in the foreground.
+- Keywords: natural, moderate, light on subject, low angle photo, rule of third, centered composition, blurred, textured, monotone, analogous colors, candid, action, group, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low saturation
+
+#### Image 5
+
+<img src="https://www.elespectador.com/resizer/v2/R4XMJIYV4FELVCXISTCBRO23KQ.png?auth=050982a9e6875325cbae787c675218c4b60f5939053075558ec84615276196e8&amp;width=657&amp;smart=true&amp;quality=60" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Side-by-side portraits of two men, one in formal attire and the other in a red jacket with official insignia.
+- Keywords: natural, light on subject, moderate, centered composition, vertical composition, point of view shot, blurred, solid, textured, bright colors, two tone, complementary colors, portrait, staged, amateur, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

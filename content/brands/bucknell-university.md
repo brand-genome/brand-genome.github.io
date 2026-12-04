@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/3_2_s_aspect_switcher/public/libris/C00001GOQFVeT0YE/G0000cFUVXSqknXY/26YosiefTeweldeCareerSearchAccelerator09.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in a professional setting discussing over a laptop, seated in blue chairs with geometric wall art in the background.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, pattern, transparent, textured, two tone, analogous colors, bright colors, candid, interior, portrait, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/3_2_s_aspect_switcher/public/libris/C00001GOQFVeT0YE/G0000xGr1JWPRvo0/AdvancedLighting022.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A live stage performance with performers on a ladder under colorful lights and smoke, projected patterns on a brick wall.
+- Keywords: colored, light on subject, bright, centered composition, low angle photo, audience perspective, pattern, textured, dark, bright colors, complementary colors, galaxy colors, live stage, action, staged, wave pattern, graphic design, incomplete art, multiple focal points, partly focused subject, wide angle shot, silhouette, high contrast, high saturation
+
+#### Image 3
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/16_9_max/public/2026-04/bu_magazine_2026_spring_header.png?h=c9a3a702" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Pink cherry blossoms frame a classical building under a clear blue sky, captured from a low angle.
+- Keywords: bright, natural, light on subject, low angle photo, framed image, centered composition, blurred, solid, pastel colors, bright colors, analogous colors, architectural, botanical, landscape, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/2_1_l/public/libris/C00001GOQFVeT0YE/G0000xGr1JWPRvo0/Brawley008.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bronze bust of a man in formal attire, set against a blurred brick building with a window, captured in natural light.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, rule of third, blurred, textured, pattern, monotone, analogous colors, dark, portrait, historical, still-life, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/wysiwyg_left_right/public/libris/C00001GOQFVeT0YE/G0000cFUVXSqknXY/26AlyssaZimmer0243.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long brown hair in a gray sleeveless top, photographed against a plain white background in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, rule of third, solid, bright, light, monotone, two tone, grayscale, portrait, staged, fashion, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, high contrast
+
+#### Image 6
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/3_2_s_aspect_switcher/public/2025-07/img_0121.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women posing together on a porch, holding a flag, with a wooden background and natural lighting.
+- Keywords: natural, bright, light on subject, high angle photo, centered composition, framed image, pattern, textured, wood, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/wysiwyg_square_right/public/libris/C00001GOQFVeT0YE/G0000e7S6EaZckAM/21Feyrer005.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man with glasses smiles while leaning against a red brick wall, wearing a striped polo shirt.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, corner shot, textured, pattern, solid, two tone, analogous colors, bright colors, portrait, staged, amateur, photorealism, wave pattern, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/3_2_l/public/libris/C00001GOQFVeT0YE/G0000xGr1JWPRvo0/ChemistryCamp04.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man pours liquid from a large container into a bowl while a woman in safety glasses smiles, with others in the background.
+- Keywords: bright, natural, light on subject, low angle photo, point of view shot, corner shot, solid, blurred, light, bright colors, analogous colors, complementary colors, candid, amateur, group, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/16_9_l/public/libris/C00001GOQFVeT0YE/G0000dilAUoV30jk/24SpringCampusBeautyBlossoms084.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students relax in colorful Adirondack chairs on a sunny campus lawn with blooming cherry trees and a historic building in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, pastel colors, complementary colors, candid, group, landscape, photorealism, vintage, illustration, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.bucknell.edu/sites/default/files/styles/wysiwyg_square_right/public/libris/C00001GOQFVeT0YE/G0000Szz5oTniLSw/24PreODTLWorkingTime1.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of students collaborates on a project, sitting on the floor in front of a whiteboard covered in sticky notes and text.
+- Keywords: natural, moderate, light on subject, audience perspective, low angle photo, rule of third, wood, textured, solid, bright colors, analogous colors, pastel colors, candid, group, interior, text heavy, graphic design, photorealism, multiple focal points, fully focused subject, wide angle shot, asymmetry, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

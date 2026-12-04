@@ -310,6 +310,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://enlargement.ec.europa.eu/sites/default/files/styles/oe_theme_medium_no_crop/public/2021-06/banner_berlaymont_01.jpg?itok=Ft5_ubUY" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of European Union flags in front of a modern glass building with horizontal slats, captured in natural daylight.
+- Keywords: natural, moderate, light on subject, panorama view, centered composition, horizontal composition, pattern, textured, solid, monotone, two tone, analogous colors, architectural, still-life, landscape, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.eeas.europa.eu/sites/default/files/styles/text_box_image_on_side/public/media/2023/EEAS%20building.jpg?h=4521fff0&amp;itok=dg6qmFlS" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern glass building on a sunny day with pedestrians and cyclists in the foreground.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, centered composition, transparent, textured, bright colors, analogous colors, two tone, architectural, street, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 3
+
+<img src="https://www.eeas.europa.eu/sites/default/files/styles/text_box_image_on_side/public/2025/image_medium_resolution/Photo%20Ambassadeur%20Razaaly%20-%20low%20res.JPG?h=f3cf3e9d&amp;itok=OKKWTrDt" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a suit standing in front of a European Union flag with a blurred cityscape background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, solid, bright, two tone, complementary colors, bright colors, portrait, staged, professional, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.eeas.europa.eu/sites/default/files/styles/text_box_image_on_side/public/media/2024/eu-indo-pac-minsterial-forum-1220px-tiny.JPG?h=10d202d3&amp;itok=NMyHZltf" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A conference room with attendees seated at blue tables, watching a speaker on multiple screens under colored lighting.
+- Keywords: colored, moderate, light on subject, audience perspective, low angle photo, centered composition, gradient, solid, dark, monotone, analogous colors, live stage, group, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.eeas.europa.eu/sites/default/files/styles/hero_inside_content2/public/2026/image_medium_resolution/EUMAM%20MOZ%20FADM%20AUSTRIA%20%281%29.JPG?itok=uCkrGuNi" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of soldiers in camouflage uniforms posing for a photo outdoors on a sunny day with trees in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, dark, analogous colors, monotone, group, staged, portrait, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.eeas.europa.eu/sites/default/files/styles/full_content_width/public/2026/image_medium_resolution/IMG-20260601-WA0006.jpg?itok=1pIUc0r_" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits seated in armchairs during a formal meeting, with flags of the EU, Slovakia, and another regional flag in the background.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, wood, solid, analogous colors, two tone, monotone, portrait, staged, interior, photorealism, symmetric, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.eeas.europa.eu/sites/default/files/styles/hero_filterpage/public/media/publications.jpg?h=dd7e6500&amp;itok=_Wp0bb5i" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An open book with fanned pages in the foreground and a blurred stack of colorful books in the background.
+- Keywords: bright, soft, light on subject, panorama view, centered composition, audience perspective, blurred, solid, monotone, bright colors, analogous colors, still-life, product, staged, photorealism, vintage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.eeas.europa.eu/sites/default/files/styles/full_content_width/public/2026/image_medium_resolution/BaseMap_2026-05.png?itok=KAa0LoTR" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic map showing EU security and defence missions worldwide with color-coded missions and key statistics.
+- Keywords: bright, colored, light on subject, bird eye view, centered composition, vertical composition, solid, dark, gradient, bright colors, complementary colors, analogous colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.eeas.europa.eu/sites/default/files/styles/full_content_width/public/media/2025/_X1A6328web.jpg?itok=RB-9a8TV" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a blue pinstripe suit stands in a modern wooden interior with flags in the background.
+- Keywords: soft, light on subject, bright, centered composition, vertical composition, audience perspective, wood, blurred, textured, analogous colors, bright colors, aquatic colors, portrait, staged, interior, photorealism, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://www.eeas.europa.eu/sites/default/files/styles/text_box_image_on_side_wide/public/2026/image_medium_resolution/IMG_4409.jpg?h=f5c1ac2a&amp;itok=RmwZLyM8" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of professionally dressed individuals poses for a photo in a grand, well-lit atrium with stone columns and a glass ceiling.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, panorama view, textured, solid, background as frame, bright colors, complementary colors, analogous colors, group, portrait, interior, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, symmetric, high contrast, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

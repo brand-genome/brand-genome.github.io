@@ -249,6 +249,91 @@ visual_term_image_urls: {}
 - Do not add any effects to the logo
 - Do not use busy backgrounds in order to maintain legibility
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.aub.edu.lb/oip/wideImagesRotator/OIP-banner-1a.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large diverse group of people waving at the camera from a high-angle perspective outdoors in bright daylight.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, blurred, textured, light, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.aub.edu.lb/President/PublishingImages/medals/University%20medal%20webpage%20rotator-01.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rich maroon textured background with golden laurel wreaths framing bold gold text: 'The American University of Beirut UNIVERSITY MEDALS'.
+- Keywords: light on subject, soft, colored, centered composition, vertical composition, framed image, textured, dark, gradient, two tone, analogous colors, monotone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://www.aub.edu.lb/hr/ImagesRotatorPSEA/PSEA2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of formally dressed individuals pose on stage with bouquets and awards, in front of a large wooden organ.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, wood, textured, bright colors, complementary colors, analogous colors, group, staged, portrait, photorealism, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, high saturation
+
+#### Image 4
+
+<img src="https://www.aub.edu.lb/AboutUs/PublishingImages/Abdo_George_Kadifa.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man with gray hair wearing a light blue shirt, set against a plain light background with a red border.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, light, background as frame, monotone, pastel colors, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.aub.edu.lb/PublishingImages/ResearchSupport/URB.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman wearing VR glasses smiles while using a computer, with a colorful screen and keyboard in the foreground.
+- Keywords: soft, light on subject, moderate, point of view shot, rule of third, vertical composition, blurred, gradient, dark, bright colors, complementary colors, analogous colors, portrait, candid, interior, photorealism, graphic design, incomplete art, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.aub.edu.lb/tred/ImagesRotator/5.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in an auditorium laughing and reacting during a live event, captured from the audience perspective.
+- Keywords: bright, light on subject, soft, audience perspective, rule of third, centered composition, blurred, textured, solid, bright colors, analogous colors, complementary colors, candid, group, live stage, photorealism, mid shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.aub.edu.lb/nyo/Upcoming%20Events%20Main%20Image/MET.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lecture hall audience watches a presentation on 3D digitization projects displayed on a large screen.
+- Keywords: bright, natural, light on subject, audience perspective, high angle photo, centered composition, wood, textured, solid, analogous colors, monotone, bright colors, live stage, group, interior, text heavy, graphic design, photorealism, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.aub.edu.lb/AboutUs/iac/PublishingImages/Rodney_Frelinghuysen.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Formal portrait of a man in a suit and tie, with an American flag in the background, taken in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, gradient, blurred, solid, two tone, complementary colors, analogous colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.aub.edu.lb/President/PublishingImages/Dr.FadloKhuri.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man with gray hair and glasses stands outdoors in a garden, smiling at the camera with a blurred green background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, green, analogous colors, two tone, portrait, staged, professional, photorealism, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.aub.edu.lb/ifi/news/PublishingImages/ICTJ.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring logos of American University of Beirut and ICTJ on a solid pastel pink background with text in English and Arabic.
+- Keywords: soft, moderate, light on subject, centered composition, vertical composition, rule of third, solid, light, pastel colors, two tone, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

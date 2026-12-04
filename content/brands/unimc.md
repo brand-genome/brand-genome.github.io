@@ -71,6 +71,91 @@ visual_term_image_urls: {}
 - [https://apply.unimc.it](https://apply.unimc.it)
 - [https://www.unimc.it](https://www.unimc.it)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.unimc.it/portal/unimc/it/didattica/edvance/++contextportlets++plone.navigationportlets/banner/@@display-file/banner/Banner_EDVANCE__.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white digital banner for 'eDuance Digital Education Hub Higher Education' with logos and a pixelated pattern on the right.
+- Keywords: dark, light on subject, high contrast, centered composition, panorama view, horizontal composition, solid, pattern, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.unimc.it/++theme++unimc-theme/images/chiamaci-title.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist image featuring the word 'Chiamaci' in bold, dark gray text on a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://corsi.unimc.it/it/archividigitali/bacheca/formazione-insegnanti-in-arrivo-i-bandi-60-30-36-cfu/@@images/image-600-138e098b7eb6dfcd9c966cb3769e87b6.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional woman holding books stands against a gradient background with university text promoting educational programs.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, bright colors, complementary colors, sunset colors, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://www.unimc.it/portal/unimc/it/dottorato-di-ricerca/++contextportlets++plone.navigationportlets/banner/@@display-file/banner/banner-statico_SDA_2020.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned graphic design featuring bold white typography for 'SDA scuola di dottorato' with large, partially visible letters in the background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, light, gradient, monotone, two tone, pastel colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://www.unimc.it/portal/unimc/it/orientamento/++contextportlets++plone.navigationportlets/banner/@@display-file/banner/Banner_Orientamento_2020.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design banner with red, black, and white circles and text for 'orientament' at Università di Macerata.
+- Keywords: bright, soft, light on subject, centered composition, panorama view, rule of third, pattern, solid, two tone, bright colors, complementary colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://corsi.unimc.it/it/scienze-motorie-inclusione/bacheca/partecipa-al-primo-palio-unimc/@@images/image-1600-06932f36a5e99ca70fd8e3c5eccadb4e.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Palio UNIMC 2026, featuring logos, bold text, and abstract circular patterns in pastel tones.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, pattern, transparent, pastel colors, analogous colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.unimc.it/++theme++unimc-theme/images/ascoltaci-title.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist image featuring the word 'Ascoltaci' in bold, dark gray text on a plain white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://corsi.unimc.it/it/archividigitali/bacheca/partecipa-al-primo-palio-unimc/@@images/image-1600-06932f36a5e99ca70fd8e3c5eccadb4e.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for Palio UNIMC 2026, featuring logos, bold text, and abstract circular patterns in pastel tones.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, pattern, transparent, pastel colors, analogous colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.unimc.it/portal/unimc/it/unimc-comunica/news/campagna-scavi-tifernum/@@images/41e36dd3-18a8-4776-9a66-4fe4c8edd413.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of archaeologists excavating an ancient stone-paved site under bright natural light, surrounded by trees and buildings.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, rule of third, textured, solid, dark, monotone, analogous colors, historical, candid, amateur, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://corsi.unimc.it/it/scienze-motorie-inclusione/bacheca/giovedi-mindfulness-corsi-gratuiti-per-studenti-e-studentesse/@@images/image-1000-b358dd62f52a961ad496ecc41d99784a.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design poster for mindfulness events at Università di Macerata, featuring purple typography and abstract shapes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, pastel colors, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

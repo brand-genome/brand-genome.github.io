@@ -244,6 +244,91 @@ visual_term_image_urls: {}
 - Frame width -320 pixels Logo height 50 pixels [ Masthead using reverse logo
 - When another language is used with the logo the text is set the in the same style as the English language version. See pages 11, 13, 16 & 17 for instructions. The symbol stays unchanged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.iabc.com/portals/0/Images/wendy-thatcher.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with glasses and curly hair takes a selfie by a waterfront with mountains and buildings in the background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, high angle photo, blurred, textured, bright colors, analogous colors, aquatic colors, selfie, portrait, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast
+
+#### Image 2
+
+<img src="https://www.iabc.com/portals/0/roy%20woods%20%282%29.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a suit against a solid blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, bright colors, analogous colors, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://detroit.iabc.com/Portals/_default/skins/chapterskin/images/home_map.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated world map in gradient colors from green to purple on a dark background, resembling digital data visualization.
+- Keywords: dark, colored, light on subject, bird eye view, centered composition, panorama view, solid, gradient, analogous colors, galaxy colors, bright colors, abstract, graphic design, illustration, pixelated image, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://hs-44029122.f.hubspotemail.net/hub/44029122/hubfs/Tammy%20Nienaber-1.png?upscale=true&amp;width=220&amp;upscale=true&amp;name=Tammy%20Nienaber-1.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with gray hair and glasses, wearing a black denim jacket, against a plain white background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, framed image, solid, transparent, light, monotone, grayscale, two tone, portrait, staged, fashion, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, negative space
+
+#### Image 5
+
+<img src="https://edmonton.iabc.com/wp-content/uploads/2026/05/Campio_CommUnity_7036-38-1-300x169.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People socializing at an outdoor event under umbrellas, seated at wooden picnic tables with drinks and name tags.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, solid, wood, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.iabc.com/portals/0/Cropped%20Jenn%20-%20Copy.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a woman with glasses and shoulder-length hair, smiling softly in a well-lit indoor setting.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, point of view shot, blurred, solid, light, monotone, analogous colors, pastel colors, portrait, selfie, candid, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://wc.iabc.com/portals/0/image-20260327141538-1.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black background with two podcast logos: PodCatalyst and Stories & Strategies, featuring white, yellow, and blue text and graphics.
+- Keywords: dark, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, two tone, monotone, complementary colors, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 8
+
+<img src="https://wc.iabc.com/Portals/_default/skins/siteskin26/images/page_hero.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design for the World IA BC Conference 2026 with bold text and colorful abstract shapes on a dark background.
+- Keywords: dark, colored, light on subject, centered composition, altered perspective, vertical composition, solid, transparent, bright colors, complementary colors, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.iabc.com/portals/0/Camilla%20Osborne.JPG" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a light blue sleeveless top with arms crossed, wearing jewelry, against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, pastel colors, bright colors, analogous colors, portrait, staged, fashion, photorealism, fully focused subject, close up shot, isolated focal point, negative space, cut-out, high contrast
+
+#### Image 10
+
+<img src="https://www.iabc.com/portals/0/Nicole%20Merrifield%20%282%29.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a leather jacket with a mountainous landscape in the blurred background under natural daylight.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, textured, gradient, bright colors, analogous colors, natural colors, portrait, candid, landscape, photorealism, illustration, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

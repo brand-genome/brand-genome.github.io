@@ -177,3 +177,88 @@ visual_term_image_urls: {}
 - > Use in either BLACK or WHITE -Files are set up for CMYK separation.
 - > Mission Logo set up for CMYK separation.
 - > Files are set up for CMYK separation. They can be converted for PMS or RGB by following the DUNLOP COLORS on page 2 of this guide.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn11.bigcommerce.com/s-n26aknlnlm/images/stencil/500x659/products/2142/10826/DVP1XL.MAIN__84176.1703283684.jpg?c=2" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black guitar effects pedal with four labeled jacks (INPUT, EXP, TUNER, OUTPUT) on a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://lifestyle.jimdunlop.com/wp-content/uploads/2025/08/RR104C.MAIN_-1-206x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of an MXR Distortion+ guitar pedal with gold knobs and a red LED, set against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, bird eye view, solid, light, transparent, monotone, two tone, pastel colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://cdn11.bigcommerce.com/s-n26aknlnlm/images/stencil/500x659/products/592/6211/11103000001.MAIN__02046.1663874793.jpg?c=2" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down studio shot of a blue MXR Blue Box guitar effects pedal with black knobs and red LED on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, bright colors, two tone, aquatic colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cdn11.bigcommerce.com/s-n26aknlnlm/images/stencil/500x659/products/1801/10206/WA38.MAIN__96691.1692645863.jpg?c=2" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue and black chorus guitar pedal with clear knobs and a hypnotic spiral design, photographed from above on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, bright colors, two tone, aquatic colors, product, still-life, staged, graphic design, wave pattern, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://dunlopmotorcycleracingtires.com/wp-content/uploads/2025/07/MINIMOTO-191x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two motorcycle tires in focus with blurred racers in the background, showcasing product design and racing context.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, blurred, solid, transparent, grayscale, two tone, monotone, product, action, staged, graphic design, photorealism, typography, fully focused subject, isolated focal point, shallow depth of field, cut-out, high contrast, negative space
+
+#### Image 6
+
+<img src="https://cdn11.bigcommerce.com/s-n26aknlnlm/images/stencil/500x659/products/1565/8637/11303000001.MAIN__11561.1663874800.jpg?c=2" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of an MXR Clone Looper guitar pedal on a white background, showcasing its controls and branding.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://cdn11.bigcommerce.com/s-n26aknlnlm/images/stencil/500x659/products/508/5942/57120196001.MAIN__78935.1663888620.jpg?c=2" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black zip-up hoodie with 'CRY BABY' text in white, displayed flat against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, monotone, two tone, grayscale, product, fashion, still-life, typography, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://cdn11.bigcommerce.com/s-n26aknlnlm/images/stencil/500x659/products/603/6275/11133000001.MAIN__67570.1663874794.jpg?c=2" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A top-down studio shot of a cream-colored MXR Micro Amp guitar pedal with black controls and text, set against a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, monotone, two tone, pastel colors, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://cdn11.bigcommerce.com/s-n26aknlnlm/images/stencil/500x659/products/589/6193/11101000001.MAIN__38391.1663874793.jpg?c=2" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange MXR Phase 90 guitar effects pedal with black text and controls, photographed against a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, bright colors, two tone, monotone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cdn11.bigcommerce.com/s-n26aknlnlm/images/stencil/500x659/products/609/6311/11173000001.MAIN__25944.1663874794.jpg?c=2" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright turquoise MXR Classic 108 Fuzz guitar pedal with black knobs and text, photographed against a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, light, bright colors, aquatic colors, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+

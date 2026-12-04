@@ -287,3 +287,88 @@ visual_term_image_urls: {}
 - Co-branded lockups should never be used on certain touchpoints, like gear.
 - Co-branded lockups should never have the logos touching, never create a new joint logo, or using Duquesne key branded elements other than the monogram. Limit lockups to the previously established direction.
 - When used on gear or uniforms, Duquesne branding should be more dominant. Sponsor logos may be applied in secondary locations (e.g. shoulder vs. center chest of a basketball uniform), and should never use the co-branded lockup, or be as large as the Duquesne branding.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/3/31/UPMC_Cooper_Fieldhouse_Exterior.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior view of UPMC Cooper Fieldhouse, a modern brick building with large glass windows and prominent signage.
+- Keywords: natural, bright, light on subject, low angle photo, corner shot, centered composition, solid, textured, analogous colors, bright colors, two tone, architectural, interior, still-life, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/4/21/DUQ_ROW_GW_INVITATIONAL.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A women's rowing team in a shell glides across a river under a bridge, with industrial buildings and trees in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, blurred, dark, bright colors, analogous colors, aquatic colors, action, group, candid, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/4/13/DUQ_ROWING.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A women's rowing team in synchronized motion on a calm blue river, viewed from above.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, dark, solid, aquatic colors, bright colors, analogous colors, action, group, candid, photorealism, symmetric, motion capture, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/5/20/MICKEY_WINOGRAD_IN_MEMORIAM.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A memorial tribute to Mickey Winograd, featuring vintage black-and-white photos of him in basketball and formal attire, set against a dark background with text.
+- Keywords: studio, soft, light on subject, centered composition, framed image, rule of third, solid, dark, textured, grayscale, monotone, two tone, portrait, historical, action, vintage, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/4/29/2026_DUKES_AWARDS_ybkWy.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven award recipients pose together in front of a branded backdrop, holding glass awards and wearing sashes.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, dark, textured, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/5/7/wtf_team_photo_at_2026_A-10_outdoor_meet.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of the Duquesne Dukes women's track and field team posing on a grass field, wearing team apparel and medals.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, blurred, textured, bright colors, analogous colors, two tone, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/5/28/keck_-_grusky_NCAA_regional_action_photos_side_by_side.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two female athletes from Duquesne University competing in javelin throw, captured mid-action in bright outdoor lighting.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, blurred, textured, solid, bright colors, two tone, complementary colors, action, sports, candid, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 8
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/4/15/DUQ_MARIBETH_BAKER.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in bowling jerseys celebrate at a bowling alley, clapping near a ball return with colorful bowling balls.
+- Keywords: bright, natural, light on subject, rule of third, audience perspective, centered composition, wood, textured, solid, bright colors, complementary colors, analogous colors, candid, action, amateur, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/5/20/duquesne_campus_photo_with_city_in_background_-_spring_time_2020.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Pink blossoms frame a city skyline with petals scattered on the ground in a springtime urban park.
+- Keywords: natural, soft, moderate, worm eye view, framed image, low angle photo, textured, blurred, background as frame, bright colors, pastel colors, analogous colors, landscape, botanical, architectural, photorealism, incomplete art, text heavy, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/goduquesne.com/images/2026/4/28/DUQ_ROWING_EMU.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of female rowers in Duquesne University apparel pose together outdoors with rowing shells in the background.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, solid, bright colors, two tone, analogous colors, group, amateur, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric
+

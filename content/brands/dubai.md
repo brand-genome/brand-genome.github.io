@@ -786,6 +786,91 @@ visual_term_image_urls: {}
 - The Participant is not allowed to use the Trademarks for commercial purposes without the prior written consent of Expo 2020 Dubai® .
 - The Participant shall use the Expo 2020 Dubai® assets in its sole interest within the scope of the Guidelines and for the purpose of supporting Expo 2020 Dubai® . No third party shall have the right to use any of the Expo 2020 Dubai® assets without the prior written consent of The Expo 2020 Dubai® Brand Team. The Entity shall not use the Expo 2020 Dubai® assets in any way which associates Expo 2020 Dubai® to any other event, entity, subsidiary or other party without the prior written consent of the Expo 2020 Dubai® Brand Team.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://gdrfad.gov.ae/themes/gdrfad/images/strategy/strategy-02.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Isometric illustration of ascending white cubes with red C-shaped elements and floating data charts on a clean white background.
+- Keywords: bright, soft, light on subject, altered perspective, corner shot, high angle photo, solid, transparent, light, monotone, two tone, grayscale, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, multiple focal points, isolated focal point, artificial shadow, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.gdrfad.gov.ae/themes/gdrfad/images/strategy/internship-program.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a computer monitor with a document and speech bubble, alongside stacked books, on a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, pastel colors, two tone, bright colors, still-life, product, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.gdrfad.gov.ae/sites/default/files/styles/max_1300x1300/public/news-images/WhatsApp%20Image%202024-12-18%20at%202.21.45%20PM.jpeg?itok=veQwl0zw" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of illuminated self-service kiosks in a modern, brightly lit airport terminal with blurred background and purple signage.
+- Keywords: bright, colored, light on subject, centered composition, point of view shot, audience perspective, blurred, textured, pastel colors, two tone, bright colors, architectural, interior, still-life, photorealism, graphic design, text heavy, wide angle shot, partly focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.gdrfad.gov.ae/sites/default/files/styles/max_1300x1300/public/news-images/WhatsApp%20Image%202024-12-16%20at%207.26.36%20PM.jpeg?itok=9zfT6Yqx" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a passport page with UAE entry and exit stamps, showing red and blue ink on textured paper.
+- Keywords: bright, soft, light on subject, high angle photo, centered composition, vertical composition, textured, pattern, solid, pastel colors, two tone, monotone, still-life, product, candid, photorealism, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://gdrfad.gov.ae/sites/default/files/styles/medium/public/2023-05/%D8%A7%D9%81%D8%B7%D8%A7%D8%B1%20%D8%B5%D8%A7%D8%A6%D9%85%20%281%29.JPG?itok=GDvPJofE" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people seated on patterned mats in a tent, facing rows of boxes, likely during a communal event or distribution.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, audience perspective, solid, textured, light, bright colors, analogous colors, two tone, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.gdrfad.gov.ae/themes/gdrfad/images/ApplyAmer.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Isometric illustration of a building with a satellite dish, a car on a road, trees, and speech bubbles, rendered in a clean, minimalist style.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, corner shot, solid, transparent, light, monotone, two tone, bright colors, architectural, still-life, abstract, illustration, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, artificial shadow, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.gdrfad.gov.ae/sites/default/files/2023-01/D08BC37E-0E64-4963-AC52-0CDD801A216D.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in military uniform speaks into a microphone in front of a large screen displaying a digital interface.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, bright colors, portrait, live stage, staged, text heavy, graphic design, photorealism, fully focused subject, mid shot, isolated focal point, pixelated image, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://dubailand.gov.ae/assets/img/entities-bg.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two businessmen shaking hands in a modern office with city skyline visible through large windows.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, framed image, transparent, blurred, bright colors, analogous colors, two tone, staged, portrait, interior, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.gdrfad.gov.ae/sites/default/files/2023-05/%D8%B4%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A%20%281%29.JPG" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men, one in uniform and one in traditional attire, hold a golden award plaque in a well-lit indoor setting with floral arrangements.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, portrait, staged, group, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.gdrfad.gov.ae/sites/default/files/styles/max_1300x1300/public/news-images/WhatsApp%20Image%202024-12-27%20at%2011.58.13%20AM.jpeg?itok=0rkPlaQd" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four men in traditional attire seated on stage at a press conference announcing New Year celebrations for the workforce in Dubai.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, high angle photo, solid, transparent, monotone, bright colors, two tone, staged, group, live stage, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

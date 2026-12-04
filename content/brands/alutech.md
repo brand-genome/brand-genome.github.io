@@ -153,6 +153,91 @@ visual_term_image_urls: {}
 - Горизонтальная компоновка. ‹˘ˇ ˝˙ ˙˘ˇ .ai | .eps | .pdf | .cdr | .png | .jpg | .svg
 - Вертикальная компоновка. ‹˘ˇ ˝˙ ˙˘ˇ .ai | .eps | .pdf | .cdr | .png | .jpg | .svg
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://alutech-group.com/upload/resize_cache/iblock/99a/376_376_2/ry37gevhhtwn1yma2e9dv4fzr3aq6rod.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men stand in a modern interior space with glass walls and text panels, engaged in conversation or observation.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, framed image, transparent, textured, pattern, monotone, two tone, high contrast, candid, interior, group, text heavy, typography, photorealism, fully focused subject, multiple focal points, mid shot, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://alutech-group.com/upload/iblock/1e1/Illyustratsiya_dlya_shapki_CU_TR230_CU_TR400_01.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A front-facing product shot of a silver and black ALUTECH device with buttons and connectors, set against a neutral gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, front view, gradient, solid, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://alutech-group.com/upload/resize_cache/iblock/589/503_500_2/qvgzz8wxymt38j0as61z96b4wmdhr2aq.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a large industrial building under construction with surrounding fields and clear sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, corner shot, textured, solid, monotone, two tone, bright colors, architectural, landscape, interior, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, high contrast
+
+#### Image 4
+
+<img src="https://alutech-group.com/upload/o-kompanii/sotrudnichestvo/diler-aps/2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technician in a gray uniform operates a machine with a control panel and monitor in an industrial setting.
+- Keywords: bright, light on subject, soft, point of view shot, rule of third, centered composition, solid, blurred, light, monotone, two tone, bright colors, candid, product, action, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://alutech-group.com/upload/resize_cache/iblock/8eb/316_316_2/1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Glass doors of a modern building reflect a sunny street scene with parked cars and trees under a blue sky.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, framed image, transparent, textured, monotone, bright colors, analogous colors, architectural, interior, street, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://alutech-group.com/upload/itc/img8.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technical cutaway illustration of a modern window frame with double glazing, showcasing its internal structure and materials.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, corner shot, gradient, solid, light, grayscale, monotone, two tone, product, architectural, still-life, illustration, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://alutech-group.com/upload/o-kompanii/zavod/ink_okras.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial warehouse interior with forklift, machinery, and stacked materials under bright overhead lighting.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, audience perspective, textured, solid, light, bright colors, analogous colors, two tone, architectural, interior, still-life, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://alutech-group.com/upload/resize_cache/filestorage/1ac/256_256_0/szgty0vnnpjf83bb863764x66yaf15of.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: 3D technical illustration of a window frame cross-section with transparent glass and metal components.
+- Keywords: studio, soft, light on subject, corner shot, centered composition, vertical composition, gradient, solid, light, grayscale, monotone, two tone, product, architectural, still-life, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://alutech-group.com/upload/iblock/393/Bokovaya_dver_ALUTECH_GD_030-1.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple stands in front of a house and car, smiling, in a bright, staged portrait with shallow depth of field.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, solid, pastel colors, bright colors, analogous colors, portrait, staged, group, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://alutech-group.com/upload/resize_cache/iblock/909/503_500_2/1d5f8b76b23c2271356a35d8a85ac7bd.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern industrial building with parking lot, green accents, and clear sky in the background.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, corner shot, textured, solid, bright colors, analogous colors, two tone, architectural, landscape, interior, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

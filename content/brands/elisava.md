@@ -73,6 +73,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdnmedia.elisava.net/main-web/2023/02/04092922/juan-crespo-1-440x513.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a man with curly hair and beard, wearing a crewneck sweater, against a plain light background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, grayscale, monotone, portrait, staged, professional, photorealism, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://cdnmedia.elisava.net/main-web/2025/06/03174027/catedres-elisava-subhome.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women engaged in a creative workshop, handling paper cutouts and design materials at a table with others in the background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, solid, blurred, light, monotone, analogous colors, bright colors, candid, group, amateur, graphic design, incomplete art, typography, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://cdnmedia.elisava.net/main-web/2023/02/04095532/juan-arrausi-440x513.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a man in a patterned shirt, centered against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, grayscale, monotone, portrait, staged, professional, photorealism, illustration, fully focused subject, close up shot, isolated focal point, high contrast, neutral density filter, negative space
+
+#### Image 4
+
+<img src="https://cdnmedia.elisava.net/main-web/2023/03/04092722/research-home-06-2560x1440.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of abstract product designs and artistic installations with prominent 'Elisava Research' text overlay on a dark background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, grayscale, monotone, pastel colors, product, still-life, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://cdnmedia.elisava.net/main-web/2023/02/04092919/oriol-miro-1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a man with curly hair, wearing a black sweater over a white shirt, and a large hoop earring, against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, grayscale, monotone, portrait, staged, professional, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://cdnmedia.elisava.net/main-web/2023/02/04090258/tona-monjo-professorat-elisava-440x513.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a smiling woman with shoulder-length hair, wearing hoop earrings and a dark top, against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, grayscale, monotone, portrait, staged, professional, photorealism, neutral, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://cdnmedia.elisava.net/main-web/2023/07/04092136/types-per-minute-440x267.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An open ring-bound notebook with black abstract patterns on white pages, placed on a textured gray surface with a printed sheet underneath.
+- Keywords: bright, soft, light on subject, high angle photo, corner shot, rule of third, textured, solid, light, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, illustration, fully focused subject, multiple focal points, close up shot, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://cdnmedia.elisava.net/main-web/2023/10/04091945/guanyadors-premis-ei-elisava-2023.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group of award recipients posing on stage at the 12th Elisava Design and Engineering Awards 2023, holding trophies under stage lighting.
+- Keywords: light on subject, studio, soft, centered composition, audience perspective, low angle photo, dark, solid, blurred, bright colors, complementary colors, analogous colors, group, live stage, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://cdnmedia.elisava.net/main-web/2023/03/04092631/belen-sancristobal.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black and white portrait of a woman with shoulder-length hair, wearing a knitted cardigan, against a plain light background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, grayscale, monotone, portrait, staged, amateur, photorealism, vintage, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://cdnmedia.elisava.net/main-web/2023/02/04095447/ajuntament-sant-sadurni-440x292.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people stand on a wooden platform in front of translucent panels in a sunlit courtyard surrounded by trees and potted plants.
+- Keywords: natural, bright, soft, centered composition, audience perspective, rule of third, transparent, textured, light, monotone, pastel colors, analogous colors, architectural, candid, botanical, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

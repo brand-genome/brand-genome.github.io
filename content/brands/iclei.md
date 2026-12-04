@@ -206,6 +206,91 @@ visual_term_image_urls: {}
 - If a partnership or project represents several regional or country offices, then use of the global organizational logo is appropriate.
 - Use of another region or country office’s logo requires permission from that office.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://icleiusa.org/wp-content/uploads/2021/01/PAGE-16-Bloomington-IN-Flickr-Poren-Chiang-1536x1152-1-768x576.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of historic stone buildings and red-roofed structures surrounded by lush green trees under a bright blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://iclei.org/wp-content/uploads/2025/10/images-5-224x300.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a blue top, with a blurred cityscape and greenery in the background under bright natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, gradient, bright, two tone, complementary colors, bright colors, portrait, staged, professional, photorealism, graphic design, cut-out, shallow depth of field, fully focused subject, bokeh effect, high contrast, negative space
+
+#### Image 3
+
+<img src="https://icleiusa.org/wp-content/uploads/2021/01/Recycling-and-composting-protocol-thumbnail-285x300.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A document cover titled 'Recycling and Composting Emissions Protocol' displayed against a pastel gradient background with geometric shapes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, solid, transparent, pastel colors, two tone, analogous colors, still-life, product, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, cut-out
+
+#### Image 4
+
+<img src="https://citytalk.s3.eu-central-1.amazonaws.com/wp-content/uploads/2022/03/30105631/AdobeStock_143239879-Copy-300x150.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A road closed sign and traffic cone block a flooded street with buildings and trees in the background under overcast skies.
+- Keywords: natural, soft, moderate, centered composition, audience perspective, rule of third, textured, blurred, dark, monotone, two tone, grayscale, street, landscape, candid, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, vanishing point, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://icleiusa.org/wp-content/uploads/2021/01/SantaMonicaContributionAnalysis-231x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy graphic design document with a blue and yellow color scheme, presenting a case study on GHG inventory and employee commute trends in Santa Monica, CA.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, gradient, light, two tone, bright colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://citytalk.s3.eu-central-1.amazonaws.com/wp-content/uploads/2024/12/20092046/UNCCD_COP16_MayorsForum-1-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group photo of delegates at UNCCD COP16 in Riyadh 2024, standing in front of a branded backdrop.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, gradient, pattern, textured, aquatic colors, analogous colors, bright colors, group, portrait, staged, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://icleiseas.org/wp-content/uploads/2024/01/4._S2C_Bandung_tries_to_build_the_ideal_city_for_its_youth_p1-800x534.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people walking in a line under a large wall with an Indonesian quote, captured in a candid street photography style.
+- Keywords: natural, moderate, light on subject, rule of third, low angle photo, audience perspective, solid, textured, light, grayscale, monotone, two tone, street, candid, architectural, typography, text heavy, vintage, fully focused subject, multiple focal points, wide angle shot, negative space, asymmetry, vanishing point
+
+#### Image 8
+
+<img src="https://icleiusa.org/wp-content/uploads/2026/02/Preemption-Report-Cover-570x736-1-232x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle landscape photo of a hillside residential area with houses, greenery, and a plane in the sky, overlaid with text from a report cover.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, bright colors, aquatic colors, analogous colors, landscape, architectural, sky, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://icleiusa.org/wp-content/uploads/2025/03/New-Board-1080-x-1080-px-300x300.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white portrait of a smiling older woman with short white hair, wearing layered necklaces and earrings, against a plain light background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, low angle photo, solid, light, transparent, grayscale, portrait, staged, candid, photorealism, vintage, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://citytalk.s3.eu-central-1.amazonaws.com/wp-content/uploads/2020/11/19152511/image1-e1605796473291-300x120.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Group of people in formal attire holding certificates and thermometer props at a climate change event with a colorful backdrop.
+- Keywords: bright, light on subject, studio, centered composition, audience perspective, vertical composition, solid, wood, bright colors, complementary colors, analogous colors, group, staged, portrait, typography, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

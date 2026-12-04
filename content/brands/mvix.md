@@ -234,3 +234,88 @@ visual_term_image_urls: {}
 - Mvix is customer focused, informing its customers and partners, and offering several choices on products, services, and support options. Solution Consultants weigh in on pros and cons of all options and assist clients to narrow them down based on their requirements.
 - Mvix is a Curious brand. We value intellectual pursuits. We are always seeking knowledge from our users, clients, partners and even competitors. We are curious to learn new use cases of our products, new technologies that could help us make better products, new processes (both internal and external) and above all, new markets to explore.
 - Mvix solutions aim to be robust and reliable. The Mvix brand should offer a sense of comfort to our clients and partners.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/68a53c4a49a8dad9159afb50_bg_media-player-p-800.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three black Mvix mini computers with antennas, arranged on a white background, showcasing USB ports and branding.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, corner shot, solid, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/68472596a8f01c7818ab361f_digital-menu-boards-cuban-grill-p-500.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful menu for HavanaGrill featuring Cuban cuisine with sections for chicken, pork, salads, sides, kids menu, coffee, desserts, and soups.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, dark, textured, bright colors, analogous colors, two tone, product, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/6875587848b9a3caa753d4c2_Waiting%20Room%20Displays-p-1600.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern hospital waiting area with a digital appointment queue display, wooden accents, and white seating.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, textured, wood, solid, pastel colors, analogous colors, two tone, interior, architectural, staged, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/690afa245d8d26ffccc40eeb_platform-asset-1-p-500.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern building at dusk with a digital directory overlay showing company names, deck numbers, and contact information.
+- Keywords: natural, soft, light on subject, low angle photo, corner shot, rule of third, textured, gradient, dark, sunset colors, two tone, monotone, architectural, landscape, sky, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/67efb04979760cf76d740071_Line-p-800.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or objects, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, grayscale, bright colors, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/6847031495a618d4217f91b3_education-back-to-school-p-500.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A back-to-school graphic with a green chalkboard background, white illustrations, and a photo of a boy in a circular frame.
+- Keywords: bright, soft, light on subject, centered composition, framed image, vertical composition, solid, textured, wood, two tone, analogous colors, bright colors, staged, portrait, graphic design, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/6880f6204d2b770d64ba77ab_MAN.Production%20Metrics%20KPIs-p-500.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital display mounted on a brick wall shows weather, news, and data in a modern industrial interior setting.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, vertical composition, textured, pattern, dark, analogous colors, two tone, interior, staged, architectural, graphic design, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/698ba8a7266d6b184ca88572_SP.Managed%20Services%20V2%20(1)-p-1600.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital display showing seasonal weather updates and holiday themes with autumn and cityscape backgrounds.
+- Keywords: natural, bright, soft, bird eye view, centered composition, panorama view, blurred, textured, transparent, autumnal colors, bright colors, complementary colors, landscape, architectural, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/68701a5893025f410800e921_Worship-Venues-Promo-Video-Cover-1.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern interior space with a digital display showing event listings and donor walls, framed by arched windows and minimal furniture.
+- Keywords: soft, moderate, natural, corner shot, centered composition, audience perspective, solid, gradient, dark, monotone, two tone, analogous colors, interior, architectural, staged, graphic design, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://cdn.prod.website-files.com/67c41ee75ab2202820ff18af/69af2742a204cb935a20deba_SP.Signature%20Care%20Program%20(2).jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professional scenes showcasing improved support, lifetime warranties, and tech refresh with clear text overlays in a bright office environment.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, vertical composition, blurred, solid, bright colors, analogous colors, pastel colors, staged, product, interior, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+

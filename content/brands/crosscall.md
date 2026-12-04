@@ -365,6 +365,91 @@ visual_term_image_urls: {}
 - La grille print est composée de 9 colonnes. Le nombre impair des colonnes permet d'en garder toujours une centrale dans la composition.
 - Partons d'un exemple au format A4 : 0 Diviser la largeur en 9 colonnes. Celles de gauche et droite servent à determiner le blanc tournant. 210/9=23,333 mm : largeurgrille Diviser ensuite en hauteur pour faire une grille basée sur des carrés (au plus près). 297/13= 22, 846 mm : hauteur grille (au plus près de la largeur grille) 9 Diviser les carrés en 2 pour faire la grille secondaire (dans lndesign, utiliser la grille du document dans les préférences). Elle sert pour la construction des marges, des gouttières et des blancs internes. @ Monter le document sur la grille.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.crosscall.com/cdn/shop/files/X-DOCKe_MIN_02.jpg?crop=center&amp;height=1162&amp;v=1754289899&amp;width=1162" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a smartphone above a wooden table with a black phone stand, in a cozy indoor setting with soft lighting.
+- Keywords: soft, natural, light on subject, high angle photo, corner shot, point of view shot, textured, wood, blurred, autumnal colors, analogous colors, galaxy colors, product, still-life, interior, photorealism, wave pattern, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.crosscall.com/cdn/shop/files/preview_images/0a65daf8426240d586fd02d164022240.thumbnail.0000000000_small.jpg?v=1770802913" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A row of buses parked in a lot, viewed from a moving vehicle with blurred foreground and text 'SANS VOYAGEURS' visible on the front bus.
+- Keywords: natural, moderate, light on subject, point of view shot, framed image, rule of third, blurred, solid, dark, monotone, two tone, low saturation, street, candid, action, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, motion blur, motion capture, vignette
+
+#### Image 3
+
+<img src="https://www.crosscall.com/cdn/shop/files/imgi_62_HEADER_SECURITE_FORCES_INTERVENTION_MINISTERE_INTERIEUR.png?crop=center&amp;height=515&amp;v=1753258781&amp;width=1170" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two tactical officers in full gear holding rifles, positioned against brick and concrete walls in an urban environment.
+- Keywords: natural, moderate, light on subject, rule of third, point of view shot, centered composition, textured, pattern, solid, monotone, two tone, dark, action, staged, portrait, photorealism, graphic design, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.crosscall.com/cdn/shop/files/X-STORY-Header.jpg?v=1758033428&amp;width=1450&amp;height=400" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A couple on a beach at sunset views a smartphone screen displaying a photo gallery, with warm lighting and soft focus on the background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, textured, blurred, dark, sunset colors, analogous colors, warm tones, candid, portrait, product, photorealism, text heavy, illustration, shallow depth of field, isolated focal point, partly focused subject, silhouette, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.crosscall.com/cdn/shop/files/CORE-X5_Main.png?crop=center&amp;height=400&amp;v=1754292131&amp;width=400" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black rugged smartphone shown front and back, with a red digital display and textured casing, against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.crosscall.com/cdn/shop/files/header-nos-valeurs.jpg?v=1755851332&amp;width=1950&amp;height=400" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dynamic group of people running outdoors in a forested area, wearing casual and branded apparel, captured in bright natural light.
+- Keywords: natural, bright, light on subject, panorama view, low angle photo, centered composition, blurred, textured, dark, bright colors, analogous colors, pastel colors, action, group, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, motion capture
+
+#### Image 7
+
+<img src="https://www.crosscall.com/cdn/shop/articles/capture-decran-2026-05-27-a-11.27.59-1_68700926-65f0-4743-834c-b3536ccec933.jpg?v=1779960471&amp;width=1900" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person relaxing on a paddleboard in calm blue water, surrounded by trees and a serene lakeside landscape.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, centered composition, textured, blurred, aquatic colors, bright colors, complementary colors, landscape, candid, action, photorealism, text heavy, wave pattern, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.crosscall.com/cdn/shop/files/FILM_PROTECTEUR_Main.png?crop=center&amp;height=1500&amp;v=1753081205&amp;width=1500" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and blue rugged waterproof phone with a wave wallpaper, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, front view, solid, transparent, two tone, aquatic colors, bright colors, product, still-life, staged, photorealism, graphic design, wave pattern, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.crosscall.com/cdn/shop/files/preview_images/1e17d6648fa249959d47f0eeb9f927e4.thumbnail.0000000000_874x.jpg?v=1759931675" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A runner in bright green and purple attire ascends a rocky mountain trail toward a stone structure under an overcast sky.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, high angle photo, textured, blurred, gradient, bright colors, complementary colors, analogous colors, action, landscape, candid, photorealism, incomplete art, vintage, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, motion capture
+
+#### Image 10
+
+<img src="https://www.crosscall.com/cdn/shop/files/X-POWER_Visuel2.jpg?crop=center&amp;height=980&amp;v=1754289827&amp;width=980" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green top holds two black smartphones, focusing on their backs, with a blurred outdoor background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, bright, textured, bright colors, analogous colors, aquatic colors, product, candid, still-life, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

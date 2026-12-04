@@ -304,3 +304,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s3.eu-west-2.amazonaws.com/assets.papyrus-uk.org/images/Fundraising-Images/_375x282_crop_center-center_90_none/23490/HL247-Cyclist.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cyclist in a blue jersey with a HopeLine24/7 message rides away on a paved path beside a green hedge.
+- Keywords: natural, moderate, light on subject, point of view shot, rule of third, high angle photo, textured, solid, blurred, bright colors, aquatic colors, complementary colors, action, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://s3.eu-west-2.amazonaws.com/assets.papyrus-uk.org/images/Fundraising-Images/_375x282_crop_center-center_90_none/58086/Fliss-2.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of runners in a marathon, with a woman in the foreground raising her arms, set against urban residential buildings and modern skyscrapers.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, street, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, motion capture, asymmetry
+
+#### Image 3
+
+<img src="http://images.salsify.com/image/upload/w_1040/h_1040/q_70/nb5qhubsxaekyjhqqhcq.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dream-themed pendant with tassel rests on a colorful illustrated mountain landscape with a C.S. Lewis quote.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, high angle photo, textured, gradient, pattern, bright colors, analogous colors, pastel colors, product, still-life, staged, typography, illustration, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="http://images.salsify.com/image/upload/w_520/h_520/q_70/yb9lhzn1cw5nuzowdlc6.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A festive red and green Hello Kitty holiday card with embroidered details, patterned envelope, and gold seal, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, pattern, textured, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, typography, cartoon, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="http://images.salsify.com/image/upload/w_520/h_520/q_70/yhriqgwhjune0piwgl2m.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A festive gingerbread man card with a candy cane, set against a green background with a patterned red envelope.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, pattern, textured, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, illustration, cartoon, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="http://images.salsify.com/image/upload/w_520/h_520/q_70/bndbaqa1jzfhui9aqmc4.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two cats wearing leaf crowns sit on a stool with autumn leaves falling; text reads 'FORGET TURKEY...' on a greeting card with a gold-lined envelope.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, autumnal colors, bright colors, analogous colors, staged, portrait, product, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, symmetric, negative space
+
+#### Image 7
+
+<img src="http://images.salsify.com/image/upload/w_520/h_520/q_70/qkpky4zwbf5vm3dllull.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated festive Hogwarts Great Hall with Christmas tree, candles, and golden envelope, framed by ornate doors.
+- Keywords: bright, colored, light on subject, centered composition, framed image, audience perspective, background as frame, textured, bright colors, analogous colors, complementary colors, interior, product, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high saturation, vanishing point
+
+#### Image 8
+
+<img src="http://images.salsify.com/image/upload/w_520/h_520/q_70/280d350a88d5601bd494aeb92cd4925d3999fdc3.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of colorful greeting cards with floral, birthday, and baby themes, displayed with matching envelopes on a white background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, pastel colors, bright colors, analogous colors, product, still-life, staged, illustration, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, negative space
+
+#### Image 9
+
+<img src="http://images.salsify.com/image/upload/w_520/h_520/q_70/082f9a9661854ce60fe3c697a775e4b20b97ff75.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A thank you card with green watercolor stripes, a matching envelope, and a gold wax seal, presented in a clean, minimalist style.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, gradient, textured, analogous colors, pastel colors, bright colors, product, still-life, graphic design, illustration, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 10
+
+<img src="http://images.salsify.com/image/upload/w_520/h_520/q_70/e0d3b3c41277389da8821c480d85cb95e3d20949.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful birthday card with beer-themed illustrations and a patterned green envelope, displayed flat against a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, vertical composition, solid, pattern, textured, bright colors, analogous colors, complementary colors, product, still-life, staged, illustration, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, asymmetry, cut-out
+

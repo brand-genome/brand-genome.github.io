@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/c33634c93e109a558ba8213bc0bc20d865fd1f3f-2880x1234.jpg?auto=format&amp;fit=max&amp;q=75&amp;w=1440" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a meerkat peeking through golden grass, with a soft, blurred background and warm natural lighting.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, low angle photo, blurred, gradient, textured, autumnal colors, analogous colors, monotone, portrait, wildlife, candid, photorealism, incomplete art, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, negative space, high contrast
+
+#### Image 2
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/4ebbd6b7883a28e302702b5cc5da0806ccbed2cb-5472x3648.jpg?auto=format&amp;fit=max&amp;q=75&amp;rect=0,831,5472,2817&amp;w=2736" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a boat navigating through a lush, green swamp with calm waters reflecting clouds and vegetation.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, dark, pattern, aquatic colors, analogous colors, bright colors, landscape, action, botanical, photorealism, wave pattern, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, motion capture, negative space
+
+#### Image 3
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/4cb56980eb3617191cd6dd5cb0552d4d1d0a9dc8-5760x3840.jpg?auto=format&amp;crop=entropy&amp;fit=crop&amp;h=726&amp;q=75&amp;w=968" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green shirt and red cap rows a blue boat down a river surrounded by lush greenery under an overcast sky.
+- Keywords: natural, soft, moderate, point of view shot, centered composition, audience perspective, blurred, textured, dark, analogous colors, bright colors, aquatic colors, candid, landscape, amateur, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, isolated focal point, negative space, asymmetry, low contrast
+
+#### Image 4
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/6e0d370675f110de9466532b8471b7724321458e-4680x3115.jpg?auto=format&amp;crop=entropy&amp;fit=crop&amp;h=726&amp;q=75&amp;w=968" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A majestic baobab tree stands tall in a savanna at sunset, with warm sky hues and scattered trees in the distance.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, vertical composition, gradient, textured, blurred, sunset colors, analogous colors, pastel colors, landscape, botanical, sky, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, silhouette, high contrast, negative space
+
+#### Image 5
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/148fd990355b8a982e2dc4c1757f1ba76799bec6-4320x2880.jpg?auto=format&amp;fit=max&amp;q=75&amp;rect=0,0,3659,2478&amp;w=1830" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baby sea turtle swims upward through clear turquoise water, viewed from below with sunlight filtering through the surface.
+- Keywords: natural, bright, light on subject, fish eye view, low angle photo, centered composition, transparent, textured, gradient, aquatic colors, bright colors, analogous colors, underwater, action, wildlife, photorealism, wave pattern, incomplete art, fully focused subject, wide angle shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/ba81223dd56e03230ffb47c1a4d6d82370feba37-5550x3700.jpg?auto=format&amp;fit=max&amp;q=75&amp;w=1388" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A school of fish swims underwater beneath sunbeams piercing the ocean surface, creating a dynamic and serene aquatic scene.
+- Keywords: natural, bright, light on subject, low angle photo, fish eye view, centered composition, gradient, textured, dark, aquatic colors, monotone, analogous colors, underwater, landscape, action, photorealism, wave pattern, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/1f1f416305c637929acc20fc3b0057541ec6ddcf-2199x1465.png?auto=format&amp;crop=entropy&amp;fit=crop&amp;h=726&amp;q=75&amp;w=968" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of young adults collaboratively working on a laptop outdoors in a bright, casual setting.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, rule of third, blurred, transparent, bright colors, analogous colors, pastel colors, group, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, multiple focal points, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/bc1acfd62683626808a49070a35eff86df71c354-1290x811.jpg?auto=format&amp;fit=max&amp;q=75&amp;w=1290" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Underwater scene featuring two giant clams on a coral reef with a small fish nearby, captured from above.
+- Keywords: natural, moderate, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, blurred, aquatic colors, analogous colors, bright colors, underwater, landscape, amateur, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, low saturation, low contrast
+
+#### Image 9
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/9ac8a7210a9160c93d32e32a35fde808f32ddfe8-3543x2362.jpg?auto=format&amp;fit=max&amp;q=75&amp;w=2215" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a boat navigating through turquoise waters with dark coral formations visible beneath the surface.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, gradient, transparent, aquatic colors, bright colors, analogous colors, landscape, action, underwater, photorealism, wave pattern, asymmetry, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://cdn.sanity.io/images/71jmx9y3/production/67149b16b7245304a645bb06962b5136eec35402-7760x5820.jpg?auto=format&amp;fit=max&amp;q=75&amp;w=1940" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A majestic, ancient tree with gnarled branches and a hollow trunk stands in a lush, sun-dappled forest clearing.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, vertical composition, textured, blurred, dark, analogous colors, autumnal colors, bright colors, landscape, botanical, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

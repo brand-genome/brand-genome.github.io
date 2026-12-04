@@ -199,6 +199,91 @@ visual_term_image_urls: {}
 - Greater Nevada Field's logo must always be used in addition when a Reno Aces logo is present.
 - *BASEBALL CLUB and TM are white on navy background *BASEBALL CLUB and TM are navy on white/light background
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://img.mlbstatic.com/milb-images/image/upload/t_16x9/t_w640/v1780636824/milb/u4o8naurnfxbeqhlugvn.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baseball player swings a bat during a game, with a catcher and blurred stadium background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, pattern, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, negative space
+
+#### Image 2
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w372/mlb/r5isxbhfinardsg8snyc.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children and adults participate in a baseball-themed event on a field, with one child pitching and others watching.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, textured, blurred, bright colors, complementary colors, analogous colors, candid, action, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high saturation, high contrast, motion capture
+
+#### Image 3
+
+<img src="https://travelnevada.com/wp-content/uploads/2025/10/group-dancing-at-national-basque-festival-in-elko-300x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of dancers in traditional red and black costumes perform an energetic folk dance outdoors, holding hoops and flags.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, action, group, live stage, photorealism, staged, historical, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, motion capture
+
+#### Image 4
+
+<img src="https://img.mlbstatic.com/milb-images/image/private/f_auto,q_auto/t_16x9/t_w2208/milb/cksf8adalxv9suapdcgc.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowded baseball stadium during a game, with fans in patriotic attire, viewed from a high angle in the evening light.
+- Keywords: natural, moderate, soft, high angle photo, audience perspective, panorama view, textured, blurred, gradient, bright colors, complementary colors, sunset colors, candid, live stage, amateur, photorealism, text heavy, vintage, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 5
+
+<img src="https://img.mlbstatic.com/milb-images/image/upload/t_16x9/t_w2208/milb/adxtqgvdbiohldmolycq.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baseball game in progress with pitcher throwing, batter swinging, and umpire behind home plate under bright daylight.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, textured, blurred, solid, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, motion capture, negative space
+
+#### Image 6
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_5x2/t_w1024/mlb/vyeqibwc6vctdbc7bdix.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of baseball players in action, framed against a blue background with 'Game of the Day' branding.
+- Keywords: bright, natural, light on subject, centered composition, framed image, vertical composition, solid, blurred, gradient, bright colors, complementary colors, analogous colors, portrait, action, sports, graphic design, typography, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, high saturation, cut-out
+
+#### Image 7
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w372/mlb/mhishuwghbewvmgx0zbt.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in black caps and shirts sit in a dugout, gesturing, with sports equipment and branded boxes in the background.
+- Keywords: natural, moderate, light on subject, rule of third, point of view shot, audience perspective, textured, solid, dark, monotone, two tone, candid, portrait, amateur, photorealism, text heavy, incomplete art, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w640/mlb/a4ca6rwhlvgq8z5ig7iy.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white action shot of a baseball player being carried off the field by teammates and officials during a game.
+- Keywords: natural, bright, light on subject, audience perspective, low angle photo, centered composition, textured, blurred, dark, grayscale, monotone, two tone, action, historical, candid, vintage, photorealism, text heavy, multiple focal points, partly focused subject, wide angle shot, high contrast, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://img.mlbstatic.com/mlb-images/image/upload/t_w372/mlb/fggnqjqn6pq5pq8u5wpe.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black-and-white portrait of Candy Jim Taylor in a baseball uniform, framed with red border and text overlay.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, framed image, textured, blurred, dark, grayscale, monotone, two tone, portrait, historical, candid, vintage, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://img.mlbstatic.com/milb-images/image/upload/f_auto,q_auto/t_w2208/milb/gddkdd6qn1f3odtinbyg.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Bold white and red text 'KNOW BEFORE YOU GO' on a solid dark blue background, centered and typographically emphasized.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, solid, dark, two tone, complementary colors, high contrast, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

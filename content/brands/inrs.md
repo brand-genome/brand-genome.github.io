@@ -345,6 +345,91 @@ visual_term_image_urls: {}
 - Metropolis a été retenue comme typographie officielle de l’INRS. Elle caractérise l’ensemble des communications visuelles. Grâce à sa large gamme de graisses, elle crée une hiérarchie d’informations claire et une lisibilité optimale pour les textes de petite et grande taille.
 - En version traditionnelle (imprimé) Metropolis - Light Metropolis - Light Italic Metropolis - Bold
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://en.inrs.fr/dam/jcr:3043bd4b-3f21-4b1b-9cf2-7473a4c1c06f/2014_118_031.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in an orange vest and helmet operates machinery at night under artificial lighting.
+- Keywords: dark, light on subject, hard, low angle photo, worm eye view, point of view shot, solid, blurred, two tone, monotone, candid, action, portrait, photorealism, incomplete art, asymmetry, close up shot, fully focused subject, shallow depth of field, high contrast, negative space
+
+#### Image 2
+
+<img src="https://en.inrs.fr/dam/jcr:c40a8786-db30-4f41-80c9-c00019accb94/illustration-chemical.2024-11-29-13-25-42.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized world map in yellow and cream with EU flag and outlined regions, emphasizing geographic focus.
+- Keywords: bright, colored, light on subject, bird eye view, centered composition, panorama view, solid, two tone, bright colors, analogous colors, abstract, graphic design, illustration, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://en.inrs.fr/dam/jcr:747e809b-4a5c-488e-a055-eb9559593c3e/HAV%20Conference.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional banner for a Hand Arm Vibration event in Nancy, France, featuring a hand skeleton, silhouetted workers, and event details.
+- Keywords: bright, soft, light on subject, centered composition, panorama view, rule of third, gradient, solid, light, pastel colors, two tone, aquatic colors, graphic design, illustration, abstract, typography, fully focused subject, multiple focal points, isolated focal point, silhouette, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://en.inrs.fr/dam/jcr:724ff6f8-5856-48fe-aabb-de1f8e950af9/a800.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A safety poster illustrating a forklift accident with a worker falling, emphasizing safety gear and secure operation.
+- Keywords: bright, colored, light on subject, vertical composition, centered composition, high angle photo, solid, bright colors, complementary colors, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, silhouette, high contrast
+
+#### Image 5
+
+<img src="https://en.inrs.fr/dam/jcr:fbee5a3e-9f7a-4a60-acaa-c77b59eba271/Bandeau%20web%20GB%201920x480.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for an INRS science conference on occupational risks in rapidly changing industrial processes, featuring illustrated scientists and eco-friendly industry elements.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, high angle photo, solid, pattern, light, bright colors, complementary colors, analogous colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://en.inrs.fr/dam/jcr:c96132da-d4f8-4325-b132-00df82a4efcb/pccm1.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat and green gloves uses a pipette to transfer liquid into a multi-well plate in a laboratory setting.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, textured, light, two tone, analogous colors, bright colors, candid, still-life, product, photorealism, incomplete art, staged, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://en.inrs.fr/dam/jcr:f8f6b10e-2ec1-46a2-b4d8-a5238c045de6/Fosh2024.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for an international occupational safety and health conference in Paris, featuring gradient background and partner logos.
+- Keywords: bright, colored, soft, centered composition, vertical composition, rule of third, gradient, solid, two tone, complementary colors, analogous colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://en.inrs.fr/dam/jcr:27d501ca-fcc3-4fca-9aa9-373e19bc3522/Signature%20mail_INRS_TMS_520px_254px_EN.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic design poster for a 2026 conference on sustainable MSDs prevention, featuring a digital globe, silhouetted figures, and bold text.
+- Keywords: colored, bright, light on subject, centered composition, vertical composition, altered perspective, gradient, pattern, textured, galaxy colors, bright colors, complementary colors, abstract, graphic design, typography, illustration, fully focused subject, multiple focal points, isolated focal point, high contrast, silhouette, negative space
+
+#### Image 9
+
+<img src="https://en.inrs.fr/dam/jcr:8317951a-661a-43ab-bc92-ea80cbfc4f23/2010_119_001.JPG" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern campus with buildings, green lawns, and trees under overcast lighting.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, textured, blurred, dark, autumnal colors, analogous colors, bright colors, architectural, landscape, amateur, photorealism, graphic design, typography, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://en.inrs.fr/dam/jcr:8d15a8b5-dc31-49a9-8be9-eb63cd78fbba/2016_086_019.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals collaborates around a table, discussing ideas on large sheets of paper in a modern office setting.
+- Keywords: bright, natural, light on subject, audience perspective, rule of third, centered composition, transparent, pattern, light, bright colors, complementary colors, analogous colors, candid, group, interior, text heavy, photorealism, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

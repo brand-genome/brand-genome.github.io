@@ -192,6 +192,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://store.artlebedev.com/products/images/1m72lwp4.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book cover with a red illustration of a rider on a horse, featuring Russian text on a light beige background.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, high angle photo, solid, light, transparent, monotone, two tone, pastel colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://store.artlebedev.com/products/images/3riyhult.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glossy red pear-shaped object with white text 'ARTZOBED&V' on a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, transparent, monotone, bright colors, product, still-life, photorealism, graphic design, fully focused subject, isolated focal point, high saturation, negative space, symmetric
+
+#### Image 3
+
+<img src="https://store.artlebedev.com/products/images/mjbdp4xv.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a person's wrist wearing a minimalist black watch, with a hand adjusting it, against a denim sleeve and yellow garment.
+- Keywords: dark, soft, light on subject, point of view shot, close up shot, vertical composition, textured, blurred, two tone, analogous colors, product, fashion, still-life, photorealism, graphic design, typography, isolated focal point, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://store.artlebedev.com/products/images/ojzm5mzu.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a light blue oversized t-shirt with Cyrillic letters, standing against a white background in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, pastel colors, two tone, fashion, product, portrait, typography, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, negative space, cut-out, symmetric
+
+#### Image 5
+
+<img src="https://www.artlebedev.com/svalka/images/patterns_full.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a book cover featuring red floral patterns with blue and yellow accents, titled 'Паттерны' in Russian and English.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://store.artlebedev.com/products/images/wjpcz4mf.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A small Russian flag on a black stand, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, high contrast
+
+#### Image 7
+
+<img src="https://store.artlebedev.com/products/images/xdrw61wj.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated jigsaw puzzle of a forest scene with scattered pieces in the foreground, depicting trees and a figure in nature.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, high angle photo, textured, blurred, pattern, autumnal colors, analogous colors, bright colors, landscape, still-life, abstract, incomplete art, illustration, pixelated image, partly focused subject, multiple focal points, shallow depth of field, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://store.artlebedev.com/products/images/9mmvur76.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with text 'Bingley charity амелия произведение' on an orange patterned background, framed in white.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, two tone, bright colors, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://store.artlebedev.com/products/images/jrsjaggf.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red heart-shaped tags and a black embroidered strap with colorful text arranged on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, bright colors, two tone, analogous colors, product, still-life, staged, graphic design, text heavy, incomplete art, fully focused subject, isolated focal point, close up shot, artificial shadow, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://store.artlebedev.com/products/images/bkd98gs8_m.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright red, vertically oriented product with cut-out patterns, isolated on a white background, photographed in studio lighting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, bright colors, two tone, product, still-life, staged, graphic design, illustration, photorealism, fully focused subject, isolated focal point, close up shot, high saturation, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

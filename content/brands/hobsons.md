@@ -254,6 +254,91 @@ visual_term_image_urls: {}
 - Do not scale elements of the logo independently.
 - Do not move text below arrow icon or break the text apart from the approved logo.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://psu.powerschool.com/wp-content/uploads/2025/12/Chicago_Marriott-1024x682.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle cityscape at dusk featuring illuminated skyscrapers, including a prominent Marriott hotel, under a colorful sunset sky.
+- Keywords: natural, moderate, colored, bird eye view, high angle photo, centered composition, gradient, textured, dark, sunset colors, analogous colors, bright colors, architectural, landscape, sky, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://psu.powerschool.com/wp-content/uploads/2026/05/San-Diego-600x400.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic view of a modern city skyline along a waterfront under a clear blue sky.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, low angle photo, solid, gradient, bright colors, analogous colors, aquatic colors, architectural, landscape, sky, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://psu.powerschool.com/wp-content/uploads/2026/05/Campus_2026-268x300.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of a blue owl in a graduation cap perched above a campus building with a tree and pathway, under a bright sky.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, gradient, solid, bright colors, complementary colors, aquatic colors, illustration, landscape, still-life, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://embed-ssl.wistia.com/deliveries/b1f6a5534514ecba8eb17ba3066423c6a475bb66.webp?image_crop_resized=640x360" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Split-screen video call featuring Joanna Brailer from Billings Catholic School and Steven Anderson from PowerSchool, with blue graphic overlay.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, textured, bright colors, analogous colors, aquatic colors, portrait, candid, amateur, graphic design, text heavy, photorealism, shallow depth of field, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://psu.powerschool.com/wp-content/uploads/2022/10/psu-fall-promo-300x143.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for PSU Fall with a 'Buy 3 Seats Get 1 FREE' offer, featuring autumn leaves and a list of programs.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, corner shot, gradient, solid, bright colors, autumnal colors, complementary colors, graphic design, typography, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www1.powerschool.com/wp-content/uploads/2023/07/Asia-Pacific_Personalized-Learning-1024x854.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl focuses on a tablet in a classroom, with a Schoology interface overlay showing algebra content.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, dark, two tone, analogous colors, bright colors, portrait, candid, staged, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, cut-out
+
+#### Image 7
+
+<img src="https://psu.powerschool.com/wp-content/uploads/2026/03/MTSS_banner-Anaheim-300x200.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a resort with water park and modern buildings, overlaid with text promoting a new PSU Express MTSS Workshop.
+- Keywords: natural, moderate, soft, bird eye view, high angle photo, centered composition, blurred, textured, transparent, aquatic colors, bright colors, analogous colors, architectural, landscape, staged, typography, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://embed-ssl.wistia.com/deliveries/214f79ec4ddf4e4ee3fec366f4bf7a20.webp?image_crop_resized=640x336" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop displaying a student dashboard with grades and schedules against a solid blue background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, altered perspective, solid, colored, bright colors, monotone, two tone, product, staged, still-life, graphic design, text heavy, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://psu.powerschool.com/wp-content/uploads/2022/10/psu-classroom-experience-06-300x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large conference banquet with attendees seated at round tables, facing a presentation screen in a well-lit ballroom.
+- Keywords: bright, soft, light on subject, high angle photo, audience perspective, centered composition, textured, solid, blurred, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, asymmetry
+
+#### Image 10
+
+<img src="https://www1.powerschool.com/wp-content/uploads/2023/07/Asia-Pacific_Comprehensive-Information--300x250.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children in a classroom using a tablet, with a school dashboard overlay showing student data and analytics.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, point of view shot, blurred, wood, textured, bright colors, complementary colors, analogous colors, group, candid, staged, graphic design, photorealism, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -289,6 +289,91 @@ visual_term_image_urls: {}
 - Vehicles play a functional role while also serving as a moving advertising medium which externally delivers the corporate image of HYUNDAI WIA.
 - Add Advertisement Contents
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://en.hyundai-wia.com/img/business/defense_maritime03_1.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a gray naval gun turret with geometric background elements, isolated on a light background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, staged, still-life, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space
+
+#### Image 2
+
+<img src="https://www.hyundai.com/content/dam/hyundai/ww/en/images/company/metaverse/index/roblox-shuffle-1-pc.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic, brightly lit interior space with floating tech elements, modern furniture, and a large window showing a sky view.
+- Keywords: bright, colored, light on subject, point of view shot, corner shot, altered perspective, transparent, gradient, bright colors, aquatic colors, analogous colors, interior, staged, architectural, illustration, graphic design, cartoon, wide angle shot, multiple focal points, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.hyundai.com/content/dam/hyundai/ww/en/images/brand/47-cnn-clean-mobility/brand-ioniq-cnn-clean-mobility-david-pc.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up side profile of a bearded man wearing a beanie, gazing upward against a clear blue sky.
+- Keywords: natural, light on subject, soft, rule of third, vertical composition, point of view shot, blurred, solid, light, monotone, analogous colors, grayscale, portrait, candid, sky, photorealism, incomplete art, text heavy, close up shot, fully focused subject, shallow depth of field, negative space, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.hyundai.com/content/dam/hyundai/ww/en/images/company/sustainability/sustainable-management-value-chain-pc.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a gradient card with 'Welcome to Hyundai, Gidong!' text, emerging from a white box with Korean text, in a clean, minimalist product shot.
+- Keywords: soft, bright, light on subject, high angle photo, point of view shot, centered composition, solid, light, textured, monotone, two tone, grayscale, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.hyundai.com/content/dam/hyundai/ww/en/images/brand-journal/lifestyle/250526-asean-hyundai-cup/hyundai-asean-cup-02-pc-544x400.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children and an adult read books inside a Hyundai Kids Mobile Library, surrounded by colorful toys and a soccer-themed backdrop.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, dark, textured, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://en.hyundai-wia.com/img/business/auto_module_detail_img_12.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two car tires with white rims displayed against a clean white background, one upright and one lying down.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, rule of third, solid, bright, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://cn.hyundai-wia.com/img/common/sub_01_business_2_1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern industrial building with Hyundai WIA signage, parking lot, and high-rise in background under bright daylight.
+- Keywords: natural, bright, soft, corner shot, high angle photo, centered composition, solid, blurred, light, monotone, two tone, bright colors, architectural, landscape, interior, photorealism, typography, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 8
+
+<img src="https://en.hyundai-wia.com/img/business/defense_ground_img_5_s_1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Soldiers operating a mortar in a rocky desert terrain, with smoke rising from the weapon.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, textured, solid, dark, monotone, analogous colors, action, candid, historical, photorealism, incomplete art, live stage, fully focused subject, wide angle shot, multiple focal points, high contrast, motion capture, asymmetry
+
+#### Image 9
+
+<img src="https://www.hyundai.com/content/dam/hyundai/ww/en/images/brand/41-h2u-alexibexi/brand-hyundai-alexibexi-nexo-fcev-hydrogen-powered-eco-system-pc.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man charges an electric car at a station under a clear sky, with urban buildings in the background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright colors, analogous colors, two tone, candid, product, street, photorealism, staged, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.hyundai.com/content/dam/hyundai/ww/en/images/ioniq/02-5min-charge/ioniq-02-ioniq5-side-view-pc.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek silver electric car is shown in profile against a textured concrete wall under bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, horizontal composition, textured, solid, light, monotone, two tone, pastel colors, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, natural lighting, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

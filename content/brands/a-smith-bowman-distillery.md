@@ -253,6 +253,91 @@ visual_term_image_urls: {}
 - Pantone : 186 CP HTML : #C92A39 sRGB : 201 42 57 CMYK : 02 100 85 06
 - Pantone : 186 CP sRGB : 137 118 75 HTML : #89764B
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://asmithbowman.com/wp-content/uploads/hair-ties_lr-1.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of three red and white patterned hair ties on a red card with 'J. Smith Bowman Collection' branding.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, bright colors, two tone, analogous colors, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://asmithbowman.com/wp-content/uploads/2021/03/A.-Smith-Bowman_Classic-Manhattan.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A classic Manhattan cocktail in a coupe glass with a cherry garnish, set on a textured surface with soft studio lighting.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, high angle photo, blurred, dark, textured, monotone, autumnal colors, analogous colors, still-life, product, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://asmithbowman.com/wp-content/uploads/2020/11/A.-Smith-Bowman-Distillery-Product-1.5-Liter-Barrel-Side-300x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden barrel with black metal bands and a spigot, displayed on a wooden stand against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, two tone, analogous colors, bright colors, product, still-life, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://asmithbowman.com/wp-content/uploads/2022/01/ASB_Bittermens-Products_Tiki-Bitters-400x400.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a blue glass bottle with a dropper cap and white label, featuring 'Bittermens' brand tiki bitters against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, monotone, bright colors, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://asmithbowman.com/wp-content/uploads/2020/11/A.-Smith-Bowman-Distillery_Products_Cigar-Holder.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden tray with a metal clasp and a glass of amber liquid, viewed from above against a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, wood, textured, two tone, analogous colors, autumnal colors, product, still-life, staged, photorealism, vintage, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://asmithbowman.com/wp-content/uploads/John-J-Bowman-Single-Barrel-Detail-700x1282.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a John J. Bowman Single Barrel Virginia Straight Bourbon Whiskey bottle with a wooden cap and detailed label.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, autumnal colors, analogous colors, bright colors, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://asmithbowman.com/wp-content/uploads/Untitled-design-34-700x700.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged product photo of Isaac Bowman Port Barrel bourbon with cocktails, set against a textured background with overlaid text.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, framed image, textured, solid, light, analogous colors, autumnal colors, warm tones, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://asmithbowman.com/wp-content/uploads/2020/05/A.-Smith-Bowman-Distillery_Products_High-Ball-Glass-300x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clear glass tumbler with etched branding and a distillery illustration, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 9
+
+<img src="https://asmithbowman.com/wp-content/uploads/2019/06/3-_-A-Smith-Bowman-_-Bourbon-Whiskey-HazMat-700x1282.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a limited edition Abraham Bowman Virginia whiskey bottle with detailed label and wooden cap.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, front view, solid, transparent, light, autumnal colors, analogous colors, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://asmithbowman.com/wp-content/uploads/2019/06/5-A-Smith-Bowman-Last-Millennium-Bourbon-Whiskey-700x1282.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a limited edition Abraham Bowman Virginia whiskey bottle with detailed label and wooden cap.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, front view, solid, transparent, autumnal colors, analogous colors, two tone, product, still-life, staged, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

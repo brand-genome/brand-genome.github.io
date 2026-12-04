@@ -185,3 +185,88 @@ visual_term_image_urls: {}
 - The Benediktiner droplet background is used together with the logo in landscape format for the bar design. The upper side of the bar includes a gold edge, as illustrated in the diagram above. The dimensions demonstrated above must always be complied with.
 - THE BENEDIKTINER WEISSBIER BAR
 - THE BENEDIKTINER WEISSBIER REFRIGERATOR
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.xn--benediktiner-weissbru-p2b.de/fileadmin/user_upload/das-gute-erleben/das-gute-erleben-gastro-02.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior of a warmly lit bar with arched ceilings, wooden counters, and modern lighting fixtures.
+- Keywords: moderate, soft, colored, audience perspective, rule of third, centered composition, textured, wood, dark, monotone, pastel colors, analogous colors, interior, architectural, still-life, photorealism, vintage, text heavy, wide angle shot, multiple focal points, fully focused subject, asymmetry, vanishing point, high contrast
+
+#### Image 2
+
+<img src="https://www.xn--benediktiner-weissbru-p2b.de/fileadmin/user_upload/unsere-biere/benediktiner-hell/produktdetail-desktop-hell-2022_1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chilled bottle and glass of Benediktiner Hell beer with frothy head, set against a bright, blurred outdoor background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright colors, analogous colors, aquatic colors, product, still-life, staged, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.benediktiner-weissbier.de/fileadmin/user_upload/engagement/engagement-sommerlauf-01.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowd of runners gathers at a race start line in front of a grand white church with domes and towers, set against a mountainous backdrop.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, group, candid, architectural, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, vanishing point
+
+#### Image 4
+
+<img src="https://www.benediktiner-weissbier.de/fileadmin/user_upload/unsere-biere/benediktiner-hell/unsere-biere-hell-2023.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chilled bottle and glass of Benediktiner Hell beer on a wooden surface with a blurred green outdoor background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, wood, bright colors, analogous colors, aquatic colors, product, still-life, staged, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.xn--benediktiner-weissbru-p2b.de/fileadmin/user_upload/unsere-biere/hell-alkoholfrei/produktdetail-hell-alkoholfrei.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle and glass of Benediktiner Hell Alkoholfrei beer, with condensation, set against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, analogous colors, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.benediktiner-weissbier.de/fileadmin/user_upload/unsere-biere/benediktiner-hell/produktdetail-hell.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chilled bottle and glass of Benediktiner Hell beer with condensation, set against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, analogous colors, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.xn--benediktiner-weissbru-p2b.de/fileadmin/user_upload/unsere-biere/unsere-biere-weissbier-dunkel.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A chilled bottle and glass of Benediktiner Weissbier Dunkel with frothy head, set on a dark wooden surface against a blurred background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, low angle photo, blurred, dark, textured, analogous colors, autumnal colors, bright colors, product, still-life, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.benediktiner-weissbier.de/fileadmin/user_upload/unsere-biere/festbier/benediktiner_festbier_ourbeers_700x850px.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glass of Benediktiner Festbier with foam sits on a wooden table beside a festive sign, set against a blurred green landscape under a blue sky.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, gradient, blurred, textured, bright colors, complementary colors, analogous colors, product, still-life, staged, graphic design, typography, illustration, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, cut-out
+
+#### Image 9
+
+<img src="https://www.xn--benediktiner-weissbru-p2b.de/fileadmin/user_upload/meta/intro-desktop-meta.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene mountain valley at sunrise with soft light, lush green trees, and distant peaks under a clear sky.
+- Keywords: natural, soft, light on subject, panorama view, centered composition, rule of third, gradient, blurred, textured, pastel colors, analogous colors, bright colors, landscape, sky, botanical, photorealism, illustration, graphic design, wide angle shot, multiple focal points, partly focused subject, vanishing point, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.xn--benediktiner-weissbru-p2b.de/fileadmin/user_upload/startseite/mainteaser-desktop-kloster-01.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a historic monastery nestled in a lush green valley surrounded by forested mountains under bright natural light.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, blurred, textured, gradient, bright colors, analogous colors, landscape, architectural, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+

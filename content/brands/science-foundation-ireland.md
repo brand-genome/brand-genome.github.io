@@ -70,6 +70,59 @@ visual_term_image_urls: {}
 - [http://www.sciencefoundationireland.ie](http://www.sciencefoundationireland.ie)
 - [http://www.smartfutures.ie](http://www.smartfutures.ie)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.researchireland.ie/assets/images/videoblock.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man with glasses, illuminated by blue screen light, gazing intently at a computer in a dark, blurred environment.
+- Keywords: colored, dark, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, monotone, aquatic colors, portrait, candid, abstract, photorealism, incomplete art, text heavy, shallow depth of field, close up shot, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.sfi.ie/__uuid/250c1a7e-194e-4203-ba3b-0d64b0056d3c/iStock-542712546_resize.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A winding path lined with newly planted trees supported by stakes, surrounded by greenery and houses in the distance under a cloudy sky.
+- Keywords: natural, bright, soft, rule of third, centered composition, audience perspective, textured, blurred, bright colors, analogous colors, landscape, botanical, amateur, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, high saturation
+
+#### Image 3
+
+<img src="https://www.sfi.ie/__uuid/12046378-85b2-4898-9577-e6ce2704dd15/iStock-1055265118.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a chaotic, colorful pile of tangled synthetic fibers and ropes, resembling discarded fishing nets or industrial waste.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, high angle photo, textured, pattern, solid, bright colors, complementary colors, analogous colors, still-life, abstract, street, photorealism, incomplete art, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.sfi.ie/__uuid/22a877fc-7a4b-47f2-b59c-0b076c65c652/iStock-505307313.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view inside a greenhouse with rows of green lettuce under a transparent arched roof.
+- Keywords: bright, natural, light on subject, centered composition, worm eye view, vanishing point, transparent, textured, bright colors, analogous colors, complementary colors, botanical, landscape, interior, photorealism, symmetric, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast
+
+#### Image 5
+
+<img src="https://www.sfi.ie/__uuid/a11c9e88-e44e-4884-a464-0cfe6767a12f/iStock-144188476.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A coastal railway track winds along a cliffside, leading into a tunnel, with the sea stretching to the horizon.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, solid, aquatic colors, analogous colors, bright colors, landscape, architectural, historical, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://www.sfi.ie/__uuid/6873431e-eaee-4c66-bb29-282d296d9497/iStock-1316675881.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding fertilizer in the foreground with rows of green crops stretching into the distance under a clear sky.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, worm eye view, textured, blurred, bright colors, analogous colors, complementary colors, landscape, botanical, candid, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

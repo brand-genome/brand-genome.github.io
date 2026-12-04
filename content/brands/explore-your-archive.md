@@ -241,3 +241,88 @@ visual_term_image_urls: {}
 - The alignment of these logos varies depending on the material being produced. The two templates provide here give advice on how to position additional partner logos.
 - Unless it is absolutely necessary to use an additional partner logo please keep the number of partner logos to a total of 3, including the primary partner logos.
 - Too many logos will clutter campaign materials and may confuse your audience.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i0.wp.com/www.exploreyourarchive.org/wp-content/uploads/2023/05/Gamble-Building-watermarked.jpg?resize=1024%2C683&amp;ssl=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, detailed architectural photograph of a red brick building with ornate features and a clear blue sky background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, low angle photo, textured, gradient, solid, analogous colors, bright colors, autumnal colors, architectural, historical, street, photorealism, vintage, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://i2.wp.com/www.exploreyourarchive.org/wp-content/uploads/2024/04/Screenshot-2024-04-27-at-13.13.00-756x1024.png?strip=info&amp;w=600&amp;ssl=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in traditional attire performs a dance on stage, captured in a vintage black-and-white photograph.
+- Keywords: moderate, light on subject, soft, vertical composition, rule of third, centered composition, dark, textured, solid, grayscale, monotone, live stage, historical, staged, vintage, photorealism, illustration, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.nationalarchives.gov.uk/media/images/WLA_otr_we.7472e147.fill-600x400.format-jpeg.jpegquality-60.bgcolor-fff.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white portrait of a historical figure with a ruffled collar, framed by pink borders and overlaid with bold text 'ON THE RECORD' and a soundwave graphic.
+- Keywords: light on subject, soft, moderate, centered composition, vertical composition, framed image, solid, dark, textured, grayscale, two tone, pastel colors, portrait, historical, staged, typography, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+#### Image 4
+
+<img src="https://i0.wp.com/www.exploreyourarchive.org/wp-content/uploads/2022/10/usiness-people-meeting-discuss-situation-marketing.jpg?resize=712%2C433&amp;ssl=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands typing on laptops in a bright, collaborative office setting with blurred background.
+- Keywords: bright, natural, soft, point of view shot, audience perspective, rule of third, blurred, wood, pastel colors, analogous colors, bright colors, candid, group, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://i0.wp.com/www.exploreyourarchive.org/wp-content/uploads/2024/09/Picture2.jpg?resize=1024%2C770&amp;ssl=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An open vintage book titled 'Told After Supper' by Jerome K. Jerome, with an illustration and text on the pages, placed on a textured gray surface with a white rope framing it.
+- Keywords: moderate, soft, light on subject, centered composition, high angle photo, framed image, textured, solid, dark, monotone, two tone, grayscale, still-life, historical, product, vintage, text heavy, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://i0.wp.com/www.exploreyourarchive.org/wp-content/uploads/2024/02/13.-GPI-Outside-Isaac-Pye.jpg?resize=750%2C1334&amp;ssl=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front door of George Padmore Institute with signage, glass panels, and checkered floor visible inside.
+- Keywords: natural, moderate, light on subject, vertical composition, centered composition, framed image, transparent, textured, pattern, monotone, two tone, dark, architectural, street, interior, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.nationalarchives.gov.uk/media/images/love-letters-di.2e16d0ba.fill-600x400.format-jpeg.jpegquality-60.bgcolor-fff.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A museum exhibit featuring a large 'Love Letters' sign with text and background displays under colored lighting.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, audience perspective, gradient, textured, monotone, two tone, historical, still-life, interior, typography, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://i0.wp.com/www.exploreyourarchive.org/wp-content/uploads/2025/09/Samuel-Pepys-signature-scaled.jpg?resize=625%2C1024&amp;ssl=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage handwritten letter on aged paper, dated May 22, 1669, with cursive script and official seals.
+- Keywords: moderate, natural, light on subject, vertical composition, centered composition, point of view shot, solid, textured, light, monotone, grayscale, two tone, historical, still-life, documentary, vintage, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, low saturation, negative space
+
+#### Image 9
+
+<img src="https://i0.wp.com/www.exploreyourarchive.org/wp-content/uploads/2026/04/Bella-Elm3.jpg?resize=686%2C844&amp;ssl=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photograph of a leafless bush in a wooded area with a blurred foreground and background.
+- Keywords: natural, soft, moderate, low angle photo, centered composition, vertical composition, textured, blurred, dark, grayscale, monotone, two tone, botanical, landscape, amateur, vintage, photorealism, incomplete art, partly focused subject, shallow depth of field, multiple focal points, low contrast, asymmetry, motion blur
+
+#### Image 10
+
+<img src="https://i0.wp.com/www.exploreyourarchive.org/wp-content/uploads/2023/07/18876%C2%A9MatthewAndrews.jpg?resize=768%2C512&amp;ssl=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a stained glass window featuring a black and white checkered shield with ornate golden scrollwork.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, pattern, textured, transparent, two tone, complementary colors, high contrast, historical, still-life, architectural, vintage, graphic design, illustration, fully focused subject, close up shot, isolated focal point, symmetric, negative space
+

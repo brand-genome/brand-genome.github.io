@@ -188,3 +188,88 @@ visual_term_image_urls: {}
 - In general, solid colours should be used-especially for print applications and text.
 - Neither the Word mark nor the Logo should be placed directly on photographs, but instead within a red rectangle, (or square when using the Logo) ensuring that minimum clear space rules are respected.
 - Text may be added on top of the photos, either directly, or on a solid, straight-edged shape. This shape should be Liberal Red or White, and may be as low as 90% opacity to allow the image to show through.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://s31184.pcdn.co/wp-content/uploads/sites/292/2025/02/LPC-Training-BG.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people engaged in a collaborative activity at a table, smiling and interacting in a bright, modern indoor setting.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, graphic design, text heavy, shallow depth of field, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://boutique.liberal.ca/assets/Stores/6017d6886470834d13c6ffbaddbd01bf/Products/300/2e495ef2ccdc04b80a6b6c72e106d762.JPG" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A fluffy dog eats from a red bowl labeled 'Positively Liberal' on a paved surface, viewed from a low angle.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, centered composition, textured, pattern, light, bright colors, analogous colors, two tone, candid, still-life, amateur, photorealism, text heavy, typography, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://boutique.liberal.ca/assets/Stores/6017d6886470834d13c6ffbaddbd01bf/Products/300/b719c1dd36b41c1d4b7ba3655648b3b1.JPG" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wearing a white t-shirt with bold red and black text and a red Canada map graphic on the back.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, light, two tone, bright colors, complementary colors, product, staged, fashion, typography, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://boutique.liberal.ca/assets/Stores/6017d6886470834d13c6ffbaddbd01bf/Products/300/db1b83ec554b5c934c911e23818c1b6f.JPG" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red water bottle with a silver cap and 'Liberal' text with a maple leaf, photographed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, bright colors, monotone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://boutique.liberal.ca/assets/Stores/6017d6886470834d13c6ffbaddbd01bf/Products/300/fd80f6c2a4dd3d7abd045cb50416cf15.JPG" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden phone stand with a monogrammed 'L' and maple leaf, shown with and without a red-cased phone, against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, two tone, bright colors, analogous colors, product, still-life, staged, graphic design, typography, photorealism, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://boutique.liberal.ca/assets/Stores/6017d6886470834d13c6ffbaddbd01bf/Products/300/1b234c417bfd9468bae46235316cdd13.JPG" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray backpack with a circular white sticker featuring a red 'I' and maple leaf, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://liberal.ca/legacy-uploads/Canada_Strong/Colour-BIL-EN.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold typographic design featuring 'CANADA STRONG' and 'UN CANADA FORT' with a red maple leaf and horizontal lines on a white background.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, monotone, bright colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 8
+
+<img src="https://boutique.liberal.ca/assets/Stores/6017d6886470834d13c6ffbaddbd01bf/Products/300/52817fcaf29796b7a50af072e315e373.JPG" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Back view of a red long-sleeve shirt with white text 'JAMAIS 51' in bold, block letters.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, light, bright colors, two tone, monotone, product, fashion, staged, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://liberal.ca/legacy-uploads/Canada_Strong/Colour-BIL-FR.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold typographic design with 'UN CANADA FORT' and 'CANADA STRONG' in black text, separated by a red maple leaf and horizontal lines on a white background.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, monotone, complementary colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 10
+
+<img src="https://s31184.pcdn.co/wp-content/uploads/sites/292/2024/12/EN-IG-2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Political graphic showing three Conservative MPs with text about Liberal housing fund and Pierre Poilievre's proposed cuts.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, gradient, monotone, two tone, grayscale, portrait, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+

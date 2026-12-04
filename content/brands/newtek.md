@@ -263,6 +263,91 @@ visual_term_image_urls: {}
 - Solutions News &Events Support NewTek VMO" The Ultimate Production Software No compromises. No boundaries Create and deliver anywhere, all in 4k UHD 60p For today's productions. And tomorrow's changing demands. VMC merges NewTek's proven software-driven live production approach with powerefficiency, and , flexibility -enabling you to create for all types of digital media programs and platforms Easily cross the lines between television, Internet, and mobile screens • Send streams, clips, active recordings to social media, and Web-based destinations •Package content to non-linear editing systems for fluid, file-based workflows • Use instant replay for live events coverage and highlights production Transform content into a wide array of formats, resolutions, aspect ratios, and frame rates • Use non-standard aspect ratios, like 9:16 and square video •Rotate and flip video on all inputs and outputs to conform to session aspect ratio
 - LiveGraphics" NewTek LiveGraphics** Real-Time Motion Graphics for Live Production with Tri©aster* TC1 and NewTek IP Series. Create and present spectacular real-time motion graphics that enhance your production and emphasize your brand with NewTek LiveGraphics". Available exclusively through Premium Access ll 1 : From author to air-faster and easier than ever before. Get the look you've always wanted for your production, using the workflow that works for you-from editing the included motion templates, to importing your own graphics from Adobe" Photoshop*, to creating custom animations with Adobe* After Effects"
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cms.vizrt.com/wp-content/uploads/2025/01/20241119_074625-1-scaled-2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional broadcast control room with multiple monitors, audio mixers, and technical equipment in a dimly lit environment.
+- Keywords: moderate, artificial, light on subject, centered composition, high angle photo, audience perspective, blurred, dark, textured, monotone, high contrast, interior, still-life, candid, text heavy, graphic design, photorealism, multiple focal points, fully focused subject, wide angle shot, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.vizrt.com/wp-content/uploads/2025/03/Vizrt-Image-for-Partner-PR-Guidelines.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop with a megaphone and speech bubbles on screen, set against a solid orange background, symbolizing digital communication.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, altered perspective, solid, gradient, bright colors, complementary colors, two tone, product, still-life, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, artificial shadow, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.vizrt.com/wp-content/uploads/2023/09/Viztimage.HP_.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue background with orange and blue crosses and text 'VIZRT IS THERE FOR YOU' in bold, modern typography.
+- Keywords: dark, moderate, colored, centered composition, corner shot, vertical composition, solid, textured, two tone, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.vizrt.com/wp-content/uploads/2026/02/1-Harvard-Broadcast-Booth-2-Sailing-2-scaled.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in a control room monitor sailboat races on large screens, using laptops and headsets for commentary or coordination.
+- Keywords: moderate, light on subject, soft, point of view shot, corner shot, audience perspective, solid, light, textured, aquatic colors, analogous colors, bright colors, interior, candid, amateur, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.vizrt.com/wp-content/uploads/beachrt-video-cvr1-small.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of men gathered around a control console in a well-lit room, observing a man operating the equipment.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, solid, light, textured, monotone, analogous colors, bright colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://cms.vizrt.com/wp-content/uploads/case-studies/2025/07/IMG_0699_Blinx-new.jpg?w=460&amp;quality=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional broadcast control room with multiple monitors, control panels, and live video feeds displayed.
+- Keywords: dark, moderate, colored, high angle photo, centered composition, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, interior, live stage, candid, text heavy, graphic design, photorealism, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.vizrt.com/wp-content/uploads/2025/02/Case_Technical_Discussion_1920x1080_v1.jpg?resize=1024,576" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse business team collaborates in a meeting, discussing documents around a conference table in a bright office setting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, solid, monotone, analogous colors, bright colors, group, candid, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.vizrt.com/wp-content/uploads/2025/09/Viaplay-PR_8.png?resize=300" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional in a control room monitors multiple screens with video feeds and editing software, focusing on live production.
+- Keywords: moderate, colored, light on subject, point of view shot, rule of third, corner shot, blurred, dark, textured, bright colors, complementary colors, analogous colors, candid, interior, live stage, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.vizrt.com/wp-content/uploads/2026/05/Stage_Design_ESC_Vienna_2026_00.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic live stage event with glowing circular lights, a curved runway, and a crowd holding up illuminated devices.
+- Keywords: dark, colored, light on subject, audience perspective, centered composition, high angle photo, gradient, blurred, two tone, complementary colors, aquatic colors, live stage, staged, abstract, illustration, graphic design, wave pattern, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.vizrt.com/wp-content/uploads/2026/02/PR_Zoom-and-Vizrt-InteractifAI-2.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with a blurred background and overlaid text identifying her role and location.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, audience perspective, blurred, solid, light, monotone, grayscale, two tone, portrait, staged, professional, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, low saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

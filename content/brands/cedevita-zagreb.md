@@ -184,3 +184,88 @@ visual_term_image_urls: {}
 - Photography that shows visitor experiences within the context of land are encouraged.
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cedevita.olimpija.com/app/uploads/2024/11/cedevita-olimpia.1080x1920-copy-2-1-e1731747286224-1024x1024.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for an exclusive event at Cedevita Olimpija, featuring a blurred crowd background and bold text overlay.
+- Keywords: dark, colored, vignette, centered composition, audience perspective, vertical composition, gradient, blurred, textured, two tone, analogous colors, monotone, graphic design, typography, staged, text heavy, shallow depth of field, partly focused subject, blurred background, high contrast, negative space
+
+#### Image 2
+
+<img src="https://cedevita.olimpija.com/app/uploads/2020/10/DavorUzbinec-200x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man smiling in a studio portrait with a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://cedevita.olimpija.com/app/uploads/2025/09/17-Maks-Ciperle_1000x1000px_2025-26-900x900.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a green jersey with number 17, holding a ball, against a fiery background with text overlays.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, transparent, solid, bright colors, analogous colors, sunset colors, portrait, staged, sports, graphic design, photorealism, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 4
+
+<img src="https://cedevita.olimpija.com/app/uploads/2025/09/5-Aleksej-Nikolic_1000x1000px_2025-26-900x900.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a green jersey holding a Spalding ball, with flames behind him, posing against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, analogous colors, two tone, portrait, staged, product, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 5
+
+<img src="https://cedevita.olimpija.com/app/uploads/2025/06/24-David-Skara_1000x1000px_2025-26-900x900.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a green jersey with number 24 holds a ball, surrounded by flames against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, analogous colors, complementary colors, portrait, staged, sports, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 6
+
+<img src="https://cedevita.olimpija.com/app/uploads/2025/09/Grega-Nachbar-900x900.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green polo shirt with orange stripes stands with arms crossed against a white background.
+- Keywords: studio, bright, light on subject, rule of third, vertical composition, corner shot, solid, transparent, two tone, bright colors, analogous colors, portrait, staged, product, photorealism, cut-out, graphic design, fully focused subject, isolated focal point, mid shot, negative space, high contrast
+
+#### Image 7
+
+<img src="https://cedevita.olimpija.com/app/uploads/2024/06/Dorde-Adzic-900x900.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green polo shirt with orange accents stands against a white background, posing for a studio portrait.
+- Keywords: bright, studio, light on subject, rule of third, vertical composition, corner shot, solid, transparent, bright colors, analogous colors, two tone, portrait, staged, product, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, mid shot, cut-out, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://cedevita.olimpija.com/app/uploads/2025/11/Matjaz-Han-www-1024x546.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a navy suit and glasses stands with arms crossed outdoors, with a blurred urban background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, solid, monotone, analogous colors, dark, portrait, staged, candid, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://cedevita.olimpija.com/app/uploads/2025/07/7-Luka-Brajkovic_1000x1000px_2025-26-900x900.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a green jersey holding a Spalding ball, posing against a white background with flame graphics.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, analogous colors, two tone, portrait, staged, product, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 10
+
+<img src="https://cedevita.olimpija.com/app/uploads/2025/09/11-Jaka-Blazic_1000x1000px_2025-26-900x900.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A basketball player in a green jersey holding a ball, with flames in the background, against a white backdrop.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, altered perspective, transparent, solid, bright colors, analogous colors, autumnal colors, portrait, staged, sports, graphic design, photorealism, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+

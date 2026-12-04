@@ -191,6 +191,67 @@ visual_term_image_urls: {}
 - O campo de resguardo visual é um elemento invisível configurando uma área mínima que deve existir entre a marca e qualquer elemento alheio a ela. Essa área é definida usando módulos que tem como medida a sigla CAP da marca. A redução máxima da marca CLUB ATHLETICO PARANAENSE deve ser respeitada para garantir sua total legibilidade. Para uso da versão síntese em material impresso respeitar a redução da altura do escudo em 9 mm e para a utilização em meios eletrônicos não aplicá-lo menor que 25 px.
 - Ao utilizar a marca CLUB ATHLETICO PARANAENSE e suas submarcas, é fundamental preservar e garantir sua leitura. Não altere qualquer elemento gráfico de sua composição que prejudique sua forma, proporção, estrutura e identidade. Nunca faça uma aplicação que não esteja de acordo com os padrões estabelecidos nesse manual.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://atleticoparanaense.com/promosociofuracao/assets/img/banner.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red-tinted crowd scene with bold white text promoting exclusive member offers, capturing energetic audience engagement.
+- Keywords: colored, dark, light on subject, audience perspective, centered composition, panorama view, blurred, textured, monotone, two tone, candid, group, live stage, text heavy, graphic design, typography, shallow depth of field, partly focused subject, blurred background, high contrast, silhouette
+
+#### Image 2
+
+<img src="https://lanchonete.athletico.com.br/imagens/pernil.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two pulled meat sandwiches on buns, presented on white paper trays against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, analogous colors, autumnal colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, cut-out, negative space, high contrast
+
+#### Image 3
+
+<img src="https://atleticoparanaense.com/public/uploads/players/370.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man in a red and black striped football jersey with 'CAIXA' text, photographed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, two tone, bright colors, complementary colors, portrait, staged, product, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://atleticoparanaense.com/promosociofuracao/assets/img/promo2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image showcasing a club membership card and benefits with bold text and a hand holding the card in focus.
+- Keywords: bright, light on subject, soft, point of view shot, centered composition, vertical composition, blurred, dark, textured, bright colors, two tone, complementary colors, product, staged, still-life, graphic design, text heavy, typography, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, cut-out
+
+#### Image 5
+
+<img src="https://lanchonete.athletico.com.br/imagens/pipoca.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two red popcorn bags with spilled popcorn, featuring bold text and bright colors against a clean white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://atleticoparanaense.com/public/uploads/news/banner_home_42231.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage-style graphic promoting a new concept with passion, featuring red and black textures, wood, and text elements for a sports team.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, framed image, textured, wood, pattern, two tone, bright colors, complementary colors, product, graphic design, abstract, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://atleticoparanaense.com/public/uploads/history/173.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group photo of a football team in red and black jerseys posing on a stadium field with spectators in the background, taken in 2001.
+- Keywords: natural, moderate, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, bright, two tone, analogous colors, bright colors, group, amateur, staged, vintage, photorealism, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, low saturation
+
+
 ## Additional Properties
 
 | Property | Value |

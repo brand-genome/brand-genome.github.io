@@ -260,6 +260,91 @@ visual_term_image_urls: {}
 - With dark background colors, if it is difficult to see the logo, the NAGASE Group with white lettering can be used as a special case.
 - If it is difficult to see the “NAGASE Group” logo because of the background color, white lettering can be used as an exception.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nagase.co.jp/company/organogram/images/pic_company_organogram_20260526.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured organizational chart with Japanese text, displaying company departments and divisions in a clean, hierarchical layout.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, rule of third, solid, transparent, light, monotone, grayscale, two tone, graphic design, typography, abstract, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://www.nagase.com/content/dam/nagase-www/ja/industries/healthcare-pharmaceuticals/images/healthcare-pharmaceuticals-medical-device-materials-highlight-thumbnail.jpg/jcr:content/renditions/nagase.2x.landscape.2800w.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of medical syringes and gloves on a bright surface with blurred background, emphasizing clinical and sterile environment.
+- Keywords: bright, soft, light on subject, low angle photo, rule of third, corner shot, blurred, solid, pastel colors, aquatic colors, two tone, still-life, product, staged, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.nagase.com/content/dam/nagase-www/ja/industries/personalcare/images/personalcare_hightlight_2.jpg/jcr:content/renditions/nagase.2x.landscape.2800w.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Fresh red palm fruits and a glass bottle of palm oil arranged on green palm leaves over a wooden surface.
+- Keywords: natural, bright, light on subject, corner shot, rule of third, high angle photo, wood, textured, solid, bright colors, analogous colors, autumnal colors, still-life, product, botanical, photorealism, staged, illustration, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.nagase.com/content/dam/nagase-www/ja/products/tornare/images/tornare.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands covered in white foam, showcasing texture and movement against a bright, solid background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, vertical composition, solid, light, monotone, bright colors, two tone, product, beauty, staged, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.nagase.co.jp/enterprise/electronics-dept/images/closeup5.jpg?ver2" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and black VR headset with a black strap, photographed against a clean white background in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, transparent, two tone, monotone, grayscale, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.nagase.com/content/dam/nagase-www/en/eastman/images/img01.jpg/jcr:content/renditions/nagase.2x.landscape.2800w.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Cuisinart blender with a clear pitcher and silver base, centered against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://www.nagase.com/content/dam/nagase-www/ja/company/global-network/images/card_global-network.jpg/jcr:content/renditions/nagase.2x.landscape.2800w.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in safety gear holds a tablet, standing before stacked shipping containers under warm, natural light.
+- Keywords: natural, light on subject, soft, low angle photo, centered composition, vertical composition, textured, pattern, blurred, sunset colors, analogous colors, bright colors, portrait, candid, staged, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.nagase.com/content/dam/nagase-www/ja/company/global-network/images/global-network-americas.jpg/jcr:content/renditions/nagase.2x.landscape.2800w.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle cityscape at dusk with illuminated skyscrapers and a gradient sunset sky.
+- Keywords: natural, moderate, colored, bird eye view, high angle photo, panorama view, gradient, blurred, dark, sunset colors, analogous colors, pastel colors, architectural, landscape, sky, photorealism, vintage, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 9
+
+<img src="https://www.nagase.com/content/dam/nagase-www/en/resources/images/GettyImages-1297659745.jpg/jcr:content/renditions/nagase.xl.landscape.1600w.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a 3D printer in action, creating blue objects with focused lighting and blurred background.
+- Keywords: colored, light on subject, soft, low angle photo, centered composition, framed image, blurred, dark, textured, two tone, bright colors, analogous colors, product, still-life, technical, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.nagase-foods.com/global/treha/assets/img/contentful/1s9K6talYwUpcsTFQIQvG6-1.jpeg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plate of stuffed tortilla cups with rice, olives, and cheese, served with a side of orange sauce on a textured surface.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, textured, wood, pattern, bright colors, analogous colors, autumnal colors, still-life, product, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

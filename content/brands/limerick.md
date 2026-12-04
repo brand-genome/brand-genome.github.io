@@ -169,6 +169,91 @@ visual_term_image_urls: {}
 - Secondary colours are used to add interest and variety to the brand.They should never be used to replace the colours of the logo. These are better suited as background colours or in separate decorative elements.
 - The single coloured logo should only be used in print.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.limerick.ie/sites/default/files/media/images/2025-05/limerick_greenway_family-with-kids_barnagh-tunnel_cycle_2021_0024-533x311.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family rides bicycles along a forest path toward a tunnel, surrounded by lush greenery and natural light.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, dark, background as frame, bright colors, analogous colors, complementary colors, candid, action, landscape, photorealism, staged, amateur, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 2
+
+<img src="https://www.limerick.ie/sites/default/files/styles/panel_image/public/media/images/2025-01/jp-paul-helen-810x456.jpg?itok=1YGBVh1m" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people pose outdoors with a large trash bag, smiling, during a community clean-up event on a sunny day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, complementary colors, group, candid, portrait, photorealism, text heavy, graphic design, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.limerick.ie/sites/default/files/styles/panel_image/public/media/images/2024-12/image00001-810x456.jpg?itok=VW3xcT2F" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A weathered man sits in a red vehicle, gazing thoughtfully, with a blurred natural background visible through the window.
+- Keywords: natural, soft, light on subject, framed image, point of view shot, centered composition, blurred, transparent, textured, monotone, analogous colors, dark, portrait, candid, staged, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.limerick.ie/sites/default/files/styles/panel_image/public/media/images/2026-04/the-climax-party-540-x-460.jpg?itok=l4KVyFyF" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five drag performers in vibrant, colorful costumes posing together in front of a textured brick wall.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, textured, solid, dark, bright colors, complementary colors, pastel colors, group, fashion, portrait, photorealism, staged, graphic design, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.limerick.ie/sites/default/files/styles/get/public/media/images/2023-11/Louise%20Cooney_Kayak_50%20Days%20of%20Summer_2020_0422%201600x824.jpg?itok=NC5rNnhL" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue kayak paddles on calm water with a cityscape blurred in the background.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, rule of third, blurred, textured, bright colors, complementary colors, aquatic colors, action, portrait, candid, photorealism, illustration, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.limerick.ie/sites/default/files/styles/panel_image/public/media/images/2020-07/ballycannon-lodge-810x456_0.jpg?itok=hrNYjS_F" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Exterior of Ballycannon Lodge, a beige building with dark roof, flower baskets, and large windows under overcast sky.
+- Keywords: natural, moderate, light on subject, corner shot, centered composition, audience perspective, textured, solid, light, pastel colors, analogous colors, two tone, architectural, still-life, botanical, photorealism, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.limerick.ie/sites/default/files/styles/tiled_block_image/public/media/images/2018-05/Riverfest-550x550.jpg?itok=OsinA4gR" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman and child with face paint ride a colorful carousel, captured in bright, vibrant lighting.
+- Keywords: bright, light on subject, colored, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, candid, portrait, amateur, photorealism, text heavy, incomplete art, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.limerick.ie/sites/default/files/styles/get/public/media/images/2017-06/Retail%2011%201600x824.jpg?itok=MqYfitE5" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white coat examines sparkly high heels in a well-lit shoe store with shelves of shoes and handbags in the background.
+- Keywords: bright, light on subject, soft, rule of third, audience perspective, centered composition, solid, light, textured, bright colors, analogous colors, two tone, fashion, product, candid, photorealism, staged, illustration, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.limerick.ie/sites/default/files/styles/panel_image/public/media/images/2017-09/Limerick%20Museum%20004%20810x456.jpg?itok=_aTovA_d" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a museum takes a photo of a scientific instrument displayed in a glass case.
+- Keywords: moderate, light on subject, soft, rule of third, vertical composition, framed image, dark, solid, textured, monotone, two tone, candid, historical, still-life, photorealism, text heavy, vintage, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.limerick.ie/sites/default/files/styles/landing_page_hero_image/public/media/images/2023-11/059%20Limerick%20Edge%20embrace%20photography%20comp%201920x768.jpg?itok=o1KlCy5Y" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic cityscape at sunset with a river flowing through, modern buildings, and text on the riverbank.
+- Keywords: natural, soft, bright, panorama view, centered composition, rule of third, gradient, textured, blurred, sunset colors, analogous colors, pastel colors, landscape, architectural, sky, photorealism, typography, text heavy, long exposure, motion blur, multiple focal points, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

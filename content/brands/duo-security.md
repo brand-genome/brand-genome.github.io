@@ -226,3 +226,88 @@ visual_term_image_urls: {}
 - Thought leadership that provides valuable insights to the security community at large (our website and other content marketing pieces).
 - You'll also find us giving back to the community, speaking on panels and delivering presentations that showcase Duo's thought leadership.
 - Duo conducts cutting-edge research on many important subjects, including vulnerabilities, user behaviors and security philosophy (yes, that's a thing). Reports and eBooks include the Trusted Access Report (2016), Securing Remote Access (2016 pictured above), and the Interactive Intelligence Case Study. Other topics include Duo guides for Healthcare, Federal and Education.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://embed-ssl.wistia.com/deliveries/6952a59b0bcd71e512c9f1fba751e91e37e04e6b.webp?image_crop_resized=640x360" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bald man in glasses and a blue shirt gestures while speaking, with wooden doors in the background and a text overlay identifying him as TK Keanini (Cisco).
+- Keywords: natural, light on subject, moderate, centered composition, point of view shot, audience perspective, wood, solid, textured, analogous colors, pastel colors, bright colors, portrait, candid, amateur, photorealism, text heavy, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://duo.com/assets/img/healthcaresolutionspage_body1.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a lab coat works on a laptop in a modern, softly lit lab with blurred background activity.
+- Keywords: soft, light on subject, light glare, rule of third, point of view shot, vertical composition, blurred, gradient, light, aquatic colors, analogous colors, bright colors, portrait, staged, candid, photorealism, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://duo.com/assets/img/cisco-testimonial-image-400x400.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, sunny day at Cisco Building 10, with a clear view of the modern office building and surrounding greenery.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, centered composition, textured, blurred, bright colors, analogous colors, two tone, architectural, landscape, still-life, typography, text heavy, photorealism, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://duo.com/assets/img/duo-cares-illo.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a striped shirt sits at a desk with a computer displaying code, surrounded by sticky notes and charts on a wooden board.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, audience perspective, wood, textured, blurred, bright colors, analogous colors, pastel colors, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://duo.com/assets/img/device-trust-duo.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a mobile interface with a trust status chart, set against a green gradient background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, gradient, pastel colors, analogous colors, monotone, product, graphic design, abstract, illustration, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://duo.com/assets/img/security-first-iam-solutions-hero-v2.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage showing passwordless authentication with a man using a phone and identity verification, featuring text overlays and blurred backgrounds.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, dark, two tone, monotone, bright colors, candid, portrait, product, graphic design, typography, text heavy, shallow depth of field, bokeh effect, isolated focal point, cut-out, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://embed-ssl.wistia.com/deliveries/d6042889b8cbc59e5de215670fd6f46f.webp?image_crop_resized=640x360" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A presentation slide on MFA attack vectors and mitigation with a climbing image and Cisco branding.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, solid, dark, gradient, two tone, analogous colors, aquatic colors, action, landscape, sky, graphic design, text heavy, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://duo.com/assets/img/government-agency-security-duo.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showing a 'Policy Updated' notification over an 'Edit Policy' screen with green and gray tones.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, gradient, pastel colors, analogous colors, two tone, graphic design, illustration, abstract, text heavy, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://duo.com/assets/img/support-overview-helpfulresource3.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands holding a smartphone, with blurred background, natural lighting, and focus on the device.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, light, monotone, pastel colors, two tone, candid, still-life, product, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://duo.com/assets/img/access-management-solutions.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person works at a wooden desk with a computer, keyboard, phone, and plant, bathed in warm natural light.
+- Keywords: natural, soft, light on subject, high angle photo, point of view shot, corner shot, wood, textured, blurred, analogous colors, sunset colors, bright colors, candid, interior, still-life, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, shallow depth of field, high contrast, negative space, asymmetry
+

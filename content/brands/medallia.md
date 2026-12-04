@@ -77,6 +77,67 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://play.vidyard.com/h6GShpUgevX7zdcHXeM1Z7.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showcasing a root cause analysis tool with a circular portrait of a man and data visualizations.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, solid, transparent, light, pastel colors, bright colors, two tone, product, staged, portrait, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, high contrast
+
+#### Image 2
+
+<img src="https://www.medallia.com/wp-content/uploads/2024/08/Medallia-Thunderhead-Asset-Recreation_3-768x406.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A directional mapping diagram showing user goals, conversational content, and company goals with connecting dotted lines.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, bright colors, complementary colors, graphic design, abstract, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 3
+
+<img src="https://play.vidyard.com/sMzaiCJ7pDMv1hjfbr2ri7.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface displaying recommended coaching topics with a circular portrait of a man in glasses, set against a clean, light background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, monotone, pastel colors, two tone, portrait, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, negative space, cut-out, high contrast
+
+#### Image 4
+
+<img src="https://www.medallia.com/wp-content/uploads/2024/08/Medallia-Thunderhead-Asset-Recreation_2-300x100.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design illustration showing a three-step customer journey analysis process with text and numbered boxes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, light, transparent, monotone, analogous colors, bright colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://play.vidyard.com/oMTfTMVumY4WFQ1swHWTV9.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface displaying a customer service summary with a circular portrait of a smiling woman, surrounded by UI elements and text.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, framed image, solid, transparent, light, monotone, pastel colors, two tone, product, portrait, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://play.vidyard.com/sEZhKQYHm9giMw92TPpAF9.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital interface showcasing a 'Theme Explorer' with circular data themes and a user profile photo, set against a clean, light background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, point of view shot, solid, transparent, light, bright colors, pastel colors, complementary colors, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, asymmetry
+
+#### Image 7
+
+<img src="https://play.vidyard.com/AxiqtoFWgQ5o6nSSEueUeF.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A user interface screenshot showing a 'Respond' dropdown with email templates and a circular profile photo of a smiling woman.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, point of view shot, solid, blurred, transparent, pastel colors, bright colors, monotone, product, staged, portrait, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, cut-out, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

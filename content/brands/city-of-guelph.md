@@ -308,3 +308,88 @@ visual_term_image_urls: {}
 - one colour black – 100% White – 100%
 - As long as the vector-based versions of the City of Guelph logo are used, they can be reproduced as large as desired while still retaining print quality. Whether using vector-based art or a .tif, .eps, or .jpg, the logo should not appear smaller than one-and-a-half inches in width on printed materials unless otherwise approved by your department's Communications Co-ordinator.
 - As shown in the example, there is a minimum amount of clear space that must be left around the corporate logo to maintain its integrity. Do not allow any other elements, such as type, graphics or photography to interfere with the visual impact of the logo by violating this clear space.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://guelph.ca/wp-content/uploads/swimmingpool-Dudek-Photography-281.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A swimmer glides through a brightly lit indoor pool with colorful bunting, captured from a low angle emphasizing the lane lines and reflections.
+- Keywords: bright, light on subject, colored, low angle photo, centered composition, framed image, pattern, textured, aquatic colors, bright colors, analogous colors, action, interior, candid, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, high saturation, symmetric
+
+#### Image 2
+
+<img src="https://guelph.ca/wp-content/uploads/landing-inspections.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: 3D architectural model of a house placed over scattered blueprints, showcasing design and planning stages.
+- Keywords: bright, soft, light on subject, bird eye view, high angle photo, corner shot, solid, transparent, light, grayscale, monotone, two tone, architectural, interior, still-life, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, vanishing point, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://guelph.ca/wp-content/uploads/Exhibition-Street-reconstruction-map-Phase-1-300x186.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial map view showing construction limits on Exhibition St and Robertson Dr, with surrounding streets labeled.
+- Keywords: natural, moderate, bright, bird eye view, high angle photo, centered composition, textured, pattern, grayscale, monotone, two tone, architectural, historical, abstract, graphic design, text heavy, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 4
+
+<img src="https://guelph.ca/wp-content/uploads/Dudek-Photography-092-1024x683.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Passengers on a bus, one using a laptop, others seated or standing, with yellow poles and blue seats visible.
+- Keywords: natural, moderate, light on subject, point of view shot, framed image, centered composition, blurred, textured, dark, monotone, analogous colors, aquatic colors, candid, street, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, motion blur, motion capture, asymmetry, low saturation
+
+#### Image 5
+
+<img src="https://guelph.ca/wp-content/uploads/landing-drive.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red vintage car drives past a city street with storefronts, awnings, and flower planters under bright daylight.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, solid, bright colors, complementary colors, two tone, street, candid, historical, vintage, photorealism, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://guelph.ca/wp-content/uploads/landing-finance.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a suit holds a tablet displaying a bar chart, with printed reports and a laptop on a wooden desk.
+- Keywords: bright, natural, light on subject, point of view shot, high angle photo, corner shot, wood, textured, blurred, monotone, analogous colors, pastel colors, staged, still-life, product, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://guelph.ca/wp-content/uploads/family-swimming-pool.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of four smiling in a swimming pool, with life jackets and poolside equipment in the background.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, audience perspective, blurred, textured, bright colors, aquatic colors, complementary colors, group, portrait, candid, photorealism, staged, illustration, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://guelph.ca/wp-content/uploads/ConstructionMap-292ElizabethStreet.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed map showing the subject area at 292 Elizabeth Street, Guelph, with surrounding streets, buildings, and a legend.
+- Keywords: bright, moderate, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, architectural, historical, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://guelph.ca/wp-content/uploads/mayor_guthrie-256x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a suit and glasses wearing a ceremonial chain, photographed in a studio setting with a blurred background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, two tone, complementary colors, analogous colors, portrait, staged, historical, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://guelph.ca/wp-content/uploads/2024-05-29-Speedvale-Avenue-corridor-map.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed map of the Speedvale Corridor Project Phasing in Guelph, showing construction phases, road networks, and project timelines.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, architectural, abstract, historical, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, vanishing point, symmetric, high contrast
+

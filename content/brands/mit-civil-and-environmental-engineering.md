@@ -198,3 +198,88 @@ visual_term_image_urls: {}
 - The sum of the parts can be used as a graphic element in certain layouts without the word mark, as shown below. When used effectively, they can become an extension of the department. However, they should be used on a limited basis so as to not detract from the integrity of the primary lockup.
 - Common Usage: The sum of the parts in color gray-scale, black and knock-out white. These would be the most commonly used colors.
 - Minimum Sizes: To maintain full legibility, never reproduce the parentheses smaller than .25 inches high for print and 30 pixels high for digital. There is no maximum size limit, but use discretion when sizing the parentheses.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://oge.mit.edu/wp-content/uploads/2024/09/GradDiversityTeam-092024-300x109.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professional headshots of women with blurred green backgrounds, circular frames, and text labels below each photo.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, bright, background as frame, bright colors, complementary colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, cut-out, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://engineering.mit.edu/app/uploads/2025/11/goldwater-2025.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of four individual portraits with varied backgrounds, natural lighting, and centered compositions.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, solid, textured, bright colors, analogous colors, portrait, candid, amateur, photorealism, graphic design, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://engineering.mit.edu/app/uploads/2025/12/Jennifer-Fang-e1764699813121.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up portrait of a smiling woman with long dark hair, softly lit with a blurred dark background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, dark, solid, monotone, low saturation, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, fully focused subject, isolated focal point, bokeh effect, low contrast, asymmetry
+
+#### Image 4
+
+<img src="https://engineering.mit.edu/app/uploads/2025/11/brass-rat_54884195423_o-512x341.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a hand wearing a detailed silver ring with engraved text and imagery, set against a blurred background.
+- Keywords: natural, bright, light on subject, close up shot, centered composition, point of view shot, blurred, gradient, dark, monotone, two tone, analogous colors, candid, portrait, still-life, photorealism, text heavy, vintage, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://engineering.mit.edu/app/uploads/2016/12/stefanie-mueller-512x340.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a lab setting interacts with a robotic arm holding a glass sphere, surrounded by cameras and equipment against a blue backdrop.
+- Keywords: studio, colored, light on subject, centered composition, point of view shot, audience perspective, solid, dark, monotone, aquatic colors, analogous colors, portrait, staged, product, photorealism, illustration, shallow depth of field, isolated focal point, partly focused subject, high contrast, artificial shadow, negative space
+
+#### Image 6
+
+<img src="https://engineering.mit.edu/app/uploads/2025/12/MIT-aerial-4-EmilyDahl_0-512x341.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a riverside park with a domed building, lush green trees, and a sailboat on the water under a partly cloudy sky.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, blurred, gradient, analogous colors, bright colors, landscape, architectural, street, photorealism, historical, botanical, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, high contrast
+
+#### Image 7
+
+<img src="https://engineering.mit.edu/app/uploads/2026/02/6R6A6093-2-512x341.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight women posing in front of a winter-themed backdrop with blue balloons, snowflakes, and a 'Winter Wellnessfest' sign.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, textured, pattern, background as frame, bright colors, analogous colors, pastel colors, group, portrait, staged, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://engineering.mit.edu/app/uploads/2025/12/greens-512x384.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat examines plants in a greenhouse, surrounded by green foliage and glass enclosures.
+- Keywords: natural, soft, light on subject, framed image, rule of third, centered composition, transparent, blurred, textured, analogous colors, bright colors, botanical, portrait, candid, photorealism, illustration, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://engineering.mit.edu/app/uploads/2025/11/Sangeeta-Bhatia-768x512.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue shirt stands confidently in a well-lit laboratory with shelves of scientific supplies in the background.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, textured, blurred, bright, bright colors, complementary colors, analogous colors, portrait, staged, interior, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://engineering.mit.edu/app/uploads/2016/10/54521304181_0066a99521_o-512x341.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a person meticulously working on a small electronic component with tweezers and a soldering tool, under focused lighting.
+- Keywords: dark, light on subject, vignette, point of view shot, framed image, altered perspective, blurred, background as frame, monotone, two tone, portrait, still-life, candid, photorealism, incomplete art, abstract, shallow depth of field, isolated focal point, partly focused subject, high contrast, negative space, asymmetry
+

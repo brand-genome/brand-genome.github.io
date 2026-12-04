@@ -188,3 +188,88 @@ visual_term_image_urls: {}
 - Picking out the vibrant colours from the images reflects Karuna's legacy of focusing on the positive aspects of Indian and Nepali culture. We believe hope is a more powerful tool than guilt so expanding Karuna's core colour palette with positive bright colours is important to our values.
 - The company typeface is FF DIN. Ifs a contemporary and highly legible sans serif typeface that allows an attractive, clean typographic style. FF DIN is available in a variety of weights that can be used to create graphic emphasis and visual hierarchy.
 - FF DIN may not always be available for certain applications, shared documents or the web. In these instances the typographic choice is Verdana. It has excellent legibility on screen and is widely available so can be found on most computers.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://karuna.org/wp-content/uploads/2023/10/f6fyJlv7QqzTIkRd9qErhjMjHfe858nnrZ4ydFqe-300x169.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two young women in red and white traditional attire pose against a bright orange patterned background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, pattern, bright colors, analogous colors, sunset colors, portrait, group, staged, photorealism, graphic design, cut-out, fully focused subject, close up shot, isolated focal point, high saturation, symmetric
+
+#### Image 2
+
+<img src="https://karuna.org/wp-content/uploads/2023/10/anusaya-large-300x150.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of Indian women in traditional attire, showing close-ups and group interactions in natural, bright lighting.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, textured, solid, blurred, bright colors, analogous colors, complementary colors, portrait, candid, group, photorealism, incomplete art, vintage, fully focused subject, close up shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://karuna.org/wp-content/uploads/2023/10/jp8v5b0RXEBwprtFTj4HgjRzFXGI0EnVybdk8eOK-300x225.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals, including a child, engage in a hands-on activity with a wooden puzzle, clapping and smiling in a warmly lit indoor setting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, incomplete art, text heavy, fully focused subject, shallow depth of field, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://karuna.org/wp-content/uploads/2025/04/pngwing.com_-768x966.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden and metal school desk chair with attached writing surface, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, two tone, analogous colors, monotone, product, still-life, staged, photorealism, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, negative space, symmetric
+
+#### Image 5
+
+<img src="https://karuna.org/wp-content/uploads/2023/10/anita-naskar-womens-leader-300x150.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red sari stands in front of a large group of seated women in colorful traditional attire in a rural outdoor setting.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, centered composition, blurred, textured, bright colors, analogous colors, complementary colors, portrait, group, candid, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://karuna.org/wp-content/uploads/2026/01/IMG_1417-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female doctor in a white coat with a stethoscope, standing in a clinic with a light blue wall and medical equipment nearby.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, solid, light, blurred, analogous colors, pastel colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://karuna.org/wp-content/uploads/2024/04/0402-Karuna-Menstrual-Health-Campaign-Website-Banner-300x240.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration of a woman with a red bindi and tear, set against a red patterned background, conveying emotion and cultural symbolism.
+- Keywords: moderate, colored, light on subject, centered composition, vertical composition, point of view shot, pattern, textured, dark, two tone, complementary colors, sunset colors, portrait, staged, abstract, illustration, graphic design, cartoon, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://karuna.org/wp-content/uploads/2023/10/KHI-Bihar-Sunset-01-1-300x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouettes of four children standing against a warm sunset sky, framed by tree branches.
+- Keywords: natural, dark, light on subject, centered composition, audience perspective, framed image, gradient, solid, bright, sunset colors, monotone, analogous colors, candid, group, landscape, photorealism, silhouette, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space
+
+#### Image 9
+
+<img src="https://karuna.org/wp-content/uploads/2024/07/Quotation-Mark-1-Cream-copia-300x235.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist, light-colored graphic of two large quotation marks with a textured, soft appearance on a transparent background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, pastel colors, grayscale, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, low contrast, negative space
+
+#### Image 10
+
+<img src="https://karuna.org/wp-content/uploads/2025/08/markus-winkler-1LONa51lqFI-unsplash-scaled-e1756339684841-300x213.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful handprints in various hues on a light textured surface, arranged in a scattered, artistic pattern.
+- Keywords: natural, moderate, soft, centered composition, vertical composition, high angle photo, solid, textured, light, bright colors, complementary colors, analogous colors, amateur, still-life, abstract, incomplete art, graphic design, illustration, fully focused subject, close up shot, multiple focal points, high saturation, asymmetry, negative space
+

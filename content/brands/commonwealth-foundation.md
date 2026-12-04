@@ -398,6 +398,91 @@ visual_term_image_urls: {}
 - Share all audio and video material (including podcasts) related to the partnership for use by the Foundation in publicity.
 - We will reciprocate this arrangement by sharing audio and video material related to the partnership.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2021/03/CSSP-Hero-min.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, wave-patterned background with vibrant blue and purple splashes, featuring bold white and blue text celebrating 10 years of the Commonwealth Short Story Prize.
+- Keywords: dark, colored, soft, centered composition, vertical composition, altered perspective, pattern, textured, aquatic colors, complementary colors, two tone, abstract, graphic design, typography, wave pattern, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2025/05/Ilke-Dagli-Hustings.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with dark hair in a white sweater, captured in a softly lit indoor setting with a blurred background.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, point of view shot, blurred, textured, wood, bright colors, analogous colors, monotone, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2026/01/yumu-iNVY0hQvgCE-unsplash-1-300x150.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D abstract composition of stacked blocks with one open, illuminated by soft colored lighting, creating a patterned, textured background.
+- Keywords: colored, soft, moderate, bird eye view, centered composition, altered perspective, pattern, textured, dark, analogous colors, two tone, autumnal colors, abstract, still-life, staged, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, vanishing point
+
+#### Image 4
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2021/03/CSSP-Author-Page-Preview3-1536x768.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design portrait of a 2018 Commonwealth Short Story Prize winner, set against a blue and dark wave-patterned background with celebratory text.
+- Keywords: soft, light on subject, moderate, centered composition, framed image, vertical composition, solid, gradient, bright, two tone, bright colors, aquatic colors, portrait, staged, graphic design, typography, wave pattern, fully focused subject, isolated focal point, close up shot, cut-out, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2017/01/Pattern-Banner-300x233.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist abstract design with pale yellow spikes radiating from the bottom right corner against a dark blue background.
+- Keywords: dark, moderate, colored, corner shot, vertical composition, centered composition, solid, pattern, two tone, monotone, pastel colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2025/04/CSSP-web-banner-1024x569.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of 20 diverse portrait photos arranged in a grid, with 'Commonwealth Short Story Prize' text over a green mossy background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, blurred, textured, gradient, bright colors, analogous colors, grayscale, portrait, group, staged, graphic design, typography, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2025/01/Commonwealth-Foundation24_6_25Chilvers_20250624016-1024x683.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An elderly woman in a beige blazer stands on a grand staircase, holding the railing, with warm lighting and a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, wood, blurred, monotone, analogous colors, pastel colors, portrait, staged, interior, photorealism, vintage, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, vanishing point
+
+#### Image 8
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2023/07/charter-image2-238x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in vibrant traditional attire with a floral crown speaks into a microphone at a live cultural event.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, audience perspective, blurred, textured, solid, bright colors, complementary colors, analogous colors, live stage, portrait, candid, photorealism, wave pattern, incomplete art, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2019/09/Featured-image-_blog-1-1024x683.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women seated around a wooden table in a library, engaged in discussion with books and water bottles visible.
+- Keywords: moderate, natural, light on subject, point of view shot, audience perspective, corner shot, wood, textured, solid, analogous colors, neutral colors, monotone, candid, group, interior, photorealism, text heavy, incomplete art, multiple focal points, partly focused subject, mid shot, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://commonwealthfoundation.com/wp-content/uploads/2025/06/Razmi-Farook-Director-General-Commonwealth-Foundation-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue blouse against a dark background, wearing earrings and a necklace, captured in a studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, bright colors, analogous colors, two tone, portrait, staged, beauty, photorealism, graphic design, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

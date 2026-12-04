@@ -187,6 +187,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ayuntamiento.es/sites/default/files/images_old/wp-content/uploads/2011/12/800px-Ayuntamiento_2-300x225.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A historic stone archway building in a sunlit European town square, flanked by colorful buildings and outdoor seating.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, textured, solid, monotone, analogous colors, bright colors, architectural, historical, street, photorealism, vintage, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 2
+
+<img src="https://www.ayuntamiento.es/imagenes/caizal.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful heraldic coat of arms with a crown, divided shield featuring a red circle, white star, and green grapes on a white field.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, analogous colors, still-life, historical, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://www.ayuntamiento.es/imagenes/a-mezquita.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful heraldic coat of arms with a crown, shield, keys, padlock, and decorative elements on a solid background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, background as frame, bright colors, complementary colors, analogous colors, still-life, historical, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, high saturation
+
+#### Image 4
+
+<img src="https://www.ayuntamiento.es/imagenes/800px-Escudo_de_Navalpino.svg.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful heraldic coat of arms with a crown, divided shield featuring a tree, flowers, a stump, and bees.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, analogous colors, still-life, historical, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high saturation, high contrast
+
+#### Image 5
+
+<img src="https://www.ayuntamiento.es/wp-content/uploads/2021/09/murcia-bandera-200px.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red flag with four golden towers arranged in two rows and a smaller cluster of towers in the bottom right corner.
+- Keywords: bright, colored, light on subject, centered composition, corner shot, vertical composition, solid, dark, textured, monotone, two tone, high saturation, graphic design, historical, still-life, typography, illustration, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.ayuntamiento.es/imagenes/l-ametlla-de-mar.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful heraldic shield with a crown, featuring stripes, a cross, a tree, a boat, and wavy water, symbolizing a coat of arms.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, bright colors, complementary colors, analogous colors, still-life, historical, graphic design, illustration, wave pattern, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, high saturation
+
+#### Image 7
+
+<img src="https://www.ayuntamiento.es/imagenes/Escudo_de_Aribe.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A heraldic shield with a red border, white scalloped background, green tree, and black boar with exposed roots.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, framed image, solid, background as frame, bright colors, two tone, complementary colors, still-life, historical, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.ayuntamiento.es/sites/default/files/images_old/wp-content/uploads/2011/12/758px-Catedral_de_Segovia-300x237.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A nighttime illuminated view of a grand cathedral with golden lighting and intricate spires against a dark sky.
+- Keywords: colored, light on subject, bright, low angle photo, centered composition, vertical composition, dark, solid, blurred, monotone, sunset colors, analogous colors, architectural, historical, landscape, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, long exposure
+
+#### Image 9
+
+<img src="https://www.ayuntamiento.es/imagenes/bayubas-de-abajo.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful heraldic coat of arms with a crown, divided shield featuring a tower, church, tree, and axe, on a solid background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, bright colors, complementary colors, analogous colors, historical, still-life, graphic design, illustration, symmetric, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.ayuntamiento.es/imagenes/instincin.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful heraldic coat of arms with a crown, purple field, grape cluster, wavy blue and white bands, and a white flower.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, bright colors, complementary colors, analogous colors, still-life, historical, graphic design, illustration, wave pattern, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

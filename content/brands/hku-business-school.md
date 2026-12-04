@@ -185,6 +185,91 @@ visual_term_image_urls: {}
 - For items with specific logo size limitation such as souvenirs or backdrop.
 - Minimum Size 最少尺寸: for print 10mm for online 60px 244px
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://mba.hkubs.hku.hk/wp-content/uploads/2024/01/ZAR_4630-scaled-1-1024x683.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four diverse professionals walking and smiling in a sunlit architectural corridor, engaging in friendly conversation.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, background as frame, analogous colors, bright colors, two tone, candid, group, portrait, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 2
+
+<img src="https://msc.hkubs.hku.hk/uploads/image/202205/48fc7fe725e2787e9203d769932a2c3b.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person typing on a laptop at a table with papers and a phone, in a softly lit, blurred background setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, dark, textured, monotone, analogous colors, candid, still-life, amateur, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, low saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://msc.hkubs.hku.hk/uploads/image/202602/33277ba99562acba76881e617ecbbec8.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of eight people in matching blue shirts pose on a red carpet at ACCA Community Day 2026, holding medals, trophies, and props in front of a colorful backdrop.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, gradient, solid, bright colors, complementary colors, analogous colors, group, staged, portrait, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://mba.hkubs.hku.hk/wp-content/uploads/2025/01/1-300x200.jpeg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in winter gear holds a penguin-themed towel at a polar race finish line with flags and icy landscape in the background.
+- Keywords: bright, natural, light on subject, centered composition, eye level, audience perspective, textured, blurred, bright colors, aquatic colors, complementary colors, portrait, action, candid, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, natural lighting, asymmetry
+
+#### Image 5
+
+<img src="https://msc.hkubs.hku.hk/uploads/image/202205/5ebc88eef5b34de8b03a64f727d12673.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a camouflage blazer against a plain light background, with soft studio lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, bright, monotone, two tone, grayscale, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://mba.hkubs.hku.hk/wp-content/uploads/2024/02/UPS_VibhavVarshney.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a gray suit and pink shirt stands in a bright, modern office with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, bright, transparent, pastel colors, two tone, analogous colors, portrait, staged, professional, photorealism, illustration, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.hkubs.hku.hk/wp-content/uploads/2020/09/WhatsApp-Image-2020-09-14-at-15.51.50-768x564.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four students sitting on grass outdoors, laughing and studying together with a laptop and books.
+- Keywords: bright, natural, light on subject, low angle photo, framed image, rule of third, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, incomplete art, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://msc.hkubs.hku.hk/uploads/image/202206/202f4d7af0bc78bd22a851a1a099907c.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowded indoor event with attendees wearing masks, interacting at booths under bright lighting and colorful banners.
+- Keywords: bright, soft, light on subject, high angle photo, audience perspective, point of view shot, textured, blurred, wood, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 9
+
+<img src="https://www.hkubs.hku.hk/wp-content/uploads/2020/09/1652_HKU-Pokfield-Road-Aerial-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern cityscape with green-roofed buildings, surrounded by dense forests and tall skyscrapers under bright natural light.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, altered perspective, textured, gradient, monotone, analogous colors, bright colors, architectural, landscape, abstract, illustration, photorealism, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://dba.hkubs.hku.hk/wp-content/uploads/2024/05/dba-20240522-featured-img-300x252.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men unveiling a red-covered stone with 'Hong Kong University Business School' text, confetti falling, modern building in background.
+- Keywords: natural, bright, light on subject, centered composition, eye level, vertical composition, textured, transparent, bright colors, complementary colors, analogous colors, architectural, staged, group, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -76,6 +76,75 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.forbusiness.viber.com/images/hero/business-account/desktop.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in an apron holding a phone, with a business app interface overlay, set against a clean white background.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, vertical composition, solid, transparent, light, pastel colors, bright colors, analogous colors, portrait, staged, product, photorealism, text heavy, graphic design, fully focused subject, isolated focal point, mid shot, cut-out, high contrast, negative space
+
+#### Image 2
+
+<img src="https://v.fastcdn.co/t/5d353f70/670d97c9/1749329001-65042375-200x204-Lignt.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of a person leaning out of a smartphone screen, pulling a gradient rectangle, with a ball on the ground.
+- Keywords: bright, soft, light on subject, altered perspective, centered composition, vertical composition, solid, transparent, light, pastel colors, two tone, sunset colors, abstract, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, cut-out
+
+#### Image 3
+
+<img src="https://www.forbusiness.viber.com/images/redesign/labelSilver.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagonal silver gradient banner with the word 'Silver' in bold black text on a white background.
+- Keywords: bright, soft, light on subject, corner shot, centered composition, vertical composition, gradient, solid, light, monotone, grayscale, two tone, abstract, product, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.forbusiness.viber.com/images/hero/advertising-solutions/desktop.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman standing back-to-back, smiling while using their smartphones against a white background.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, audience perspective, solid, transparent, pastel colors, bright colors, analogous colors, portrait, staged, group, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.forbusiness.viber.com/images/hero/business-account/mobile.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in an apron holding a phone, with a digital overlay of a restaurant app interface.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, blurred, transparent, bright colors, analogous colors, two tone, portrait, staged, product, graphic design, text heavy, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.forbusiness.viber.com/images/redesign/labelGold.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagonal golden ribbon with the word 'Gold' in black text on a white background.
+- Keywords: bright, light on subject, soft, corner shot, centered composition, vertical composition, solid, transparent, monotone, two tone, bright colors, product, abstract, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.forbusiness.viber.com/images/hero/advertising-solutions/mobile.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman standing back-to-back, both smiling while using their smartphones against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, rule of third, vertical composition, solid, transparent, pastel colors, bright colors, analogous colors, portrait, staged, group, photorealism, graphic design, cut-out, fully focused subject, isolated focal point, mid shot, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.forbusiness.viber.com/images/redesign/labelPlatinum.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagonal metallic ribbon with the word 'Platinum' in black text on a white background.
+- Keywords: bright, soft, light on subject, corner shot, vertical composition, centered composition, solid, transparent, light, grayscale, monotone, two tone, product, abstract, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

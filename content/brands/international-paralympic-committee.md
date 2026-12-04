@@ -548,6 +548,91 @@ visual_term_image_urls: {}
 - The white or a light silver version of the Paralympic symbol may be used on dark backgrounds. For white or trans­parent backgrounds the coloured ver­sion is preferred.
 - Written approval from the IPC is required to use the Paralympic symbol. Applications for approval must be made prior to the start of production or printing.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.paralympic.org/sites/default/files/styles/image_crop_16_9_800_450/public/2026-06/LA28%20Games%20plan%20update.webp?itok=7nRmlyxe" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Split image showing Griffith Observatory and Los Angeles Zoo entrance with people, under bright daylight and clear skies.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, corner shot, gradient, textured, blurred, bright colors, complementary colors, analogous colors, architectural, candid, landscape, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 2
+
+<img src="https://www.paralympic.org/static-assets/images/microsite/Vancouver_hero_image.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people holding torches in a dark, open space, illuminated by colored lights, creating a dramatic and ceremonial atmosphere.
+- Keywords: colored, dark, light on subject, bird eye view, panorama view, high angle photo, blurred, textured, monotone, two tone, group, live stage, candid, photorealism, staged, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, symmetric, asymmetry
+
+#### Image 3
+
+<img src="https://www.paralympic.org/sites/default/files/styles/image_crop_3_4_800_1067/public/2026-06/Local%20Leaders%20IPC.webp?itok=urxeKvWk" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women holding certificates in front of a screen displaying 'Local Leaders Course' by IPC, smiling for the camera.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright colors, complementary colors, sunset colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://www.paralympic.org/sites/default/files/styles/image_crop_16_9_800_450/public/images/120629143229728_532675_427808677240201_1252258475_n.webp?itok=sLatl_aL" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue graphic design featuring white text and logos for the 2012 Paralympic Ball with sparkling star effects.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, dark, light, monotone, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.paralympic.org/sites/default/files/2021-06/Ibrahim%20Al%20Hussein%20mugshot.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A swimmer in a pool wearing a cap and goggles, mid-breaststroke, with water splashing around, captured from a low angle.
+- Keywords: natural, light on subject, bright, centered composition, low angle photo, point of view shot, blurred, textured, aquatic colors, bright colors, analogous colors, action, sport, candid, photorealism, wave pattern, motion capture, shallow depth of field, fully focused subject, isolated focal point, high contrast
+
+#### Image 6
+
+<img src="https://www.paralympic.org/static-assets/images/games/french_alps.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring the Olympic and Paralympic logos with text announcing French Alps 2030 as Winter Games host.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, transparent, bright colors, complementary colors, two tone, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.paralympic.org/sites/default/files/styles/image_crop_16_9_800_450/public/2024-09/GettyImages-2169723614.webp?h=5193bf5a&amp;itok=xpXiYRGV" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two athletes in a green rowing boat during a competition, wearing yellow uniforms, with water and a buoy in the background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, centered composition, blurred, solid, bright colors, analogous colors, complementary colors, action, candid, sports, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.paralympic.org/static-assets/images/microsite/MiCO_banner.jpg?v=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of snow-covered mountain peaks under a clear blue sky with scattered clouds and forested slopes below.
+- Keywords: bright, natural, light on subject, panorama view, low angle photo, rule of third, textured, gradient, bright colors, complementary colors, analogous colors, landscape, sky, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 9
+
+<img src="https://www.paralympic.org/sites/default/files/styles/image_crop_16_9_800_450/public/2025-12/Starten%202...webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Swimmers in bright caps race through blue ocean water, with blurred rocks and boat in background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, audience perspective, blurred, textured, bright colors, aquatic colors, complementary colors, action, candid, sports, photorealism, motion capture, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, high saturation
+
+#### Image 10
+
+<img src="https://www.paralympic.org/sites/default/files/styles/image_crop_16_9_800_450/public/2023-03/Saori%20Ishii%2C%20Japan%20Alpine%20skiing%20coach.jpg?h=e4c19a53&amp;itok=ZrvPYI2c" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people in ski gear stand on snow near a 'Morzine Avoriaz' banner with trees in the background.
+- Keywords: bright, natural, light on subject, rule of third, low angle photo, corner shot, blurred, textured, dark, bright colors, complementary colors, analogous colors, candid, landscape, action, photorealism, text heavy, typography, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

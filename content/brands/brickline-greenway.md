@@ -374,3 +374,88 @@ visual_term_image_urls: {}
 ##### Print Guidelines
 
 - When choosing paper stock for printed applications, avoid glossy papers and finishes. Instead, opt for rougher looking uncoated or recycled papers.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2024/08/DJI_0464-1-300x225.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, high-angle view of the Mississippi Greenway entrance with a cyclist, green lawns, and a clear blue sky.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, rule of third, textured, gradient, bright colors, analogous colors, complementary colors, landscape, architectural, candid, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 2
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2024/07/Hero_Get-Involved@2x-300x87.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant urban park scene with people walking and cycling along a tree-lined path, featuring greenery, flowers, and modern signage.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, textured, pattern, background as frame, bright colors, analogous colors, complementary colors, architectural, candid, landscape, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high saturation, high contrast
+
+#### Image 3
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2025/01/1V0A1504-768x512.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in blue uniforms and jackets pose together outdoors, smiling, with a blurred green background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, analogous colors, monotone, group, portrait, staged, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2024/05/Busch-417-300x200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cyclist rides along a paved path in a green park with trees and grass, under natural daylight.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, centered composition, textured, blurred, analogous colors, bright colors, autumnal colors, candid, action, landscape, photorealism, amateur, live stage, fully focused subject, wide angle shot, multiple focal points, asymmetry, negative space, vanishing point
+
+#### Image 5
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2024/05/BricklineHomepageHero@2x-4-300x186.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a city at dusk with a greenway highlighted, showcasing urban planning and natural integration.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, gradient, textured, blurred, sunset colors, analogous colors, bright colors, landscape, architectural, staged, illustration, photorealism, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 6
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2024/07/dardenne-30-1024x683.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A winding paved path through a lush green park with trees and autumn foliage in the background.
+- Keywords: natural, soft, moderate, rule of third, framed image, audience perspective, blurred, textured, autumnal colors, analogous colors, bright colors, landscape, botanical, amateur, photorealism, incomplete art, wide angle shot, multiple focal points, fully focused subject, asymmetry, negative space, vanishing point
+
+#### Image 7
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2025/05/IMG_8148-225x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman pose together holding an award in front of an MPRA banner at an indoor event.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, pattern, textured, solid, bright colors, complementary colors, analogous colors, portrait, group, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 8
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2025/11/10x-Maps-for-ITI-H-602-Centennial-300x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map showing existing and future greenway trails in Creve Coeur Park and surrounding areas, with labeled roads and landmarks.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, light, bright colors, pastel colors, analogous colors, landscape, abstract, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2025/01/Across-the-Street-from-CAB-Copy-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, photorealistic rendering of a tree-lined urban sidewalk with pedestrians, colorful flowers, and a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, textured, gradient, bright colors, analogous colors, complementary colors, architectural, street, botanical, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high saturation, high contrast
+
+#### Image 10
+
+<img src="https://greatriversgreenway.org/wp-content/uploads/2024/07/Chris-Peoples-4168-683x1024-1-200x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-dressed man in a tan suit and bow tie stands confidently on a balcony with a blurred city background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, analogous colors, pastel colors, two tone, portrait, fashion, staged, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, high contrast, negative space
+

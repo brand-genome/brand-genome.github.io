@@ -83,6 +83,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.grupbancsabadell.com/corp/files/1454348809408/participaccionac_en.png?bsb=RmlsZV9DLTE0NTQzNDg4MDk0MDgtMTM3NDA5ODA3OTg5NQ" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale table listing directors' share holdings and financial instruments with numerical data in a structured format.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.grupbancsabadell.com/corp/files/1454344895018/31.12.2025_fsv_en.jpg?bsb=RmlsZV9DLTE0NTQzNDQ4OTUwMTgtMTM3NDA5ODA3OTg5NQ" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic showing household characteristics and property distribution by province with map and data.
+- Keywords: bright, light on subject, soft, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.grupbancsabadell.com/corp/files/1454352350321/gobernanza_ca.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertical organizational chart in Catalan showing four levels of governance with blue and gray boxes and connecting lines.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, pastel colors, two tone, aquatic colors, graphic design, abstract, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.grupbancsabadell.com/corp/files/1433949015754/rosco_cast.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A donut chart with three segments labeled Neutral (50%), Comprar (37%), and Vender (13%) in blue tones on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, bright colors, complementary colors, analogous colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.grupbancsabadell.com/StaticFiles/corp/images/modules/restyle/timeline.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A horizontal blue line with a hollow circle at the end on a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, horizontal composition, point of view shot, solid, transparent, light, monotone, two tone, bright colors, abstract, product, still-life, typography, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://www.grupbancsabadell.com/StaticFiles/corp/images/modules/restyle/sabadell-xs.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.grupbancsabadell.com/corp/files/1454348808233/participaccionac_cat.png?bsb=RmlsZV9DLTE0NTQzNDg4MDgyMzMtMTM3NDA5ODA3OTg5NQ" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A table displaying council members' shareholdings and financial instruments in a structured, text-heavy format.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.grupbancsabadell.com/corp/files/1454350133542/productos_servicios_en.png?bsb=RmlsZV9DLTE0NTQzNTAxMzM1NDItMTM3NDA5ODA3OTg5NQ" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A structured organizational chart of Urquijo Gestión's services, including discretionary portfolio management and consultancy, displayed in blue boxes on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.grupbancsabadell.com/corp/files/1454350125706/pantalla.jpg?bsb=RmlsZV9DLTE0NTQzNTAxMjU3MDYtMTM3NDA5ODA3OTg5NQ" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white photo of a trader's desk with multiple monitors displaying financial data and chat logs, with a blurred person in the foreground.
+- Keywords: dark, moderate, light on subject, point of view shot, corner shot, rule of third, blurred, solid, grayscale, monotone, two tone, candid, still-life, interior, text heavy, photorealism, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, low saturation, asymmetry
+
+#### Image 10
+
+<img src="https://www.grupbancsabadell.com/corp/files/1454351826453/governance_en.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vertical organizational chart showing four committees under the Board of Directors with blue and gray boxes and white text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, two tone, bright colors, aquatic colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -332,6 +332,91 @@ visual_term_image_urls: {}
 - Lone Star Corporate College is the designation given the system’s customized workforce training initiative. There is no hyphen in this name.
 - Do not abbreviate system office as SO, SOTW or SOUP on any outgoing communications. The abbreviation for each location is LSC-System Office, The Woodlands and LSC-System Office, University Park.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.lonestar.edu/giving/images/188725787_xl_dramaticlighting%20copy.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, red-lit row of theater seats with armrests and cup holders, viewed from the audience perspective.
+- Keywords: dark, colored, light on subject, centered composition, audience perspective, vertical composition, solid, textured, monotone, interior, still-life, staged, photorealism, graphic design, illustration, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, vignette
+
+#### Image 2
+
+<img src="https://www.lonestar.edu/giving/images/iPad3DvisualizationDrDesai_250x250.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals study anatomy using a skeleton, brain model, and digital tablets in a well-lit educational setting.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, light, blurred, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.lonestar.edu/images/Library%20Card%20thumbnails-2-Public%20Library%20card%20small.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue library card on a wooden desk with blurred bookshelves in the background, featuring clear text and soft lighting.
+- Keywords: soft, natural, light on subject, centered composition, framed image, audience perspective, blurred, wood, textured, bright colors, analogous colors, aquatic colors, still-life, product, interior, graphic design, typography, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://www.lonestar.edu/departments/webservices/students-and-teacher-color.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of students collaborates around a laptop in a bright, natural setting with a blurred green background.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, centered composition, blurred, transparent, bright, bright colors, pastel colors, complementary colors, candid, group, amateur, photorealism, incomplete art, wave pattern, shallow depth of field, bokeh effect, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.lonestar.edu/departments/studentservices/food-pantry-cropped-2.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people stand in front of a food pantry display at LSC-Cyprus Center Empowerment Corner, with shelves of canned goods and a sign in the background.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, bright colors, analogous colors, complementary colors, group, candid, portrait, text heavy, photorealism, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.lonestar.edu/departments/studentservices/daapp-4.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stack of colorful hardcover books against a blurred teal background, captured in soft, natural lighting.
+- Keywords: soft, light on subject, moderate, vertical composition, corner shot, centered composition, solid, blurred, dark, pastel colors, analogous colors, aquatic colors, still-life, product, staged, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://www.lonestar.edu/departments/academicaffairsstusuccess/Mag%20Center%20Lobby.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern interior lobby with wooden ceiling, glass walls, staircase, and blue seating, illuminated by natural and ambient lighting.
+- Keywords: bright, natural, soft, centered composition, high angle photo, vertical composition, textured, wood, transparent, analogous colors, monotone, two tone, architectural, interior, staged, photorealism, graphic design, asymmetry, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.lonestar.edu/departments/studentservices/StudentComplaint7.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse students studying together in a library, engaged in discussion with books and notes.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, wood, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, incomplete art, shallow depth of field, multiple focal points, partly focused subject, asymmetry, high saturation, high contrast
+
+#### Image 9
+
+<img src="https://www.lonestar.edu/departments/libraries/atascocita-library-1.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of Lone Star College-Kingwood Library with service desk, computers, and seating area under bright lighting.
+- Keywords: bright, natural, soft, audience perspective, centered composition, point of view shot, textured, solid, light, pastel colors, analogous colors, bright colors, interior, candid, architectural, text heavy, typography, photorealism, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.lonestar.edu/departments/webservices/dualcredit.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young man sits on a park bench reading a book, with a blurred green background and his cap beside him.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, textured, wood, analogous colors, autumnal colors, bright colors, portrait, candid, staged, photorealism, incomplete art, vintage, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

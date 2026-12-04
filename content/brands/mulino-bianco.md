@@ -193,6 +193,91 @@ visual_term_image_urls: {}
 - NON È ASSOLUTAMENTE CONSENTITO posizionarlo su: > fondi con colori troppo simili al marchio MB; > fondi molto scuri o neri; > oggetti o persone; > 2 fondi differenti posizionandolo a metà e con elementi che disturbano la corretta emersione del marchio; > fondi complessi; > fondi con texture troppo invasive.
 - L'area grafica del colore Giallo Mulino (Pant. 1205), necessaria per promuove l'emersione del marchio MB (vedi pagina precedente) non dovrà MAI ESSERE UN CONTENITORE CON UNA FORMA PROPRIA.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/product/16_pancarre_fronte.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A packaged loaf of Mulino Bianco Pan Carrè bread, ideal for toasting, shown against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, analogous colors, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/editorialRecipe/preview-BI5-Bouquet_di_Pan_Bauletto_Integrale.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of baked bread bites topped with feta, olives, and tomatoes, served in a white dish with blurred background elements.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, rule of third, blurred, textured, wood, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/editorialRecipe/millefoglie_cover.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A layered vegetable sandwich on a blue plate, set on a wooden board with a checkered napkin and fork in the background.
+- Keywords: bright, natural, soft, high angle photo, centered composition, framed image, wood, textured, pattern, bright colors, complementary colors, pastel colors, still-life, product, staged, photorealism, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/editorialRecipe/cover%20-%20Copy%20(4).jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful stuffed bell peppers on a wooden board with olive oil, spices, and olives arranged around.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, bird eye view, textured, wood, dark, bright colors, complementary colors, analogous colors, still-life, product, staged, photorealism, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/editorialRecipe/cover-min%20-%20Copy%20(17).jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand places mint on a scoop of mint chocolate chip ice cream atop a slice of pound cake, with another slice beside it on a green plate.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, point of view shot, blurred, wood, textured, pastel colors, analogous colors, bright colors, still-life, product, staged, photorealism, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/editorialRecipe/cover-min_vellu.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bowl of green soup topped with croutons, kale, and yogurt, garnished with seeds, set on a wooden surface with oil and herbs nearby.
+- Keywords: soft, natural, light on subject, high angle photo, centered composition, framed image, textured, wood, blurred, analogous colors, bright colors, autumnal colors, still-life, product, staged, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/editorialRecipe/cover-new_senza_uova.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand placing an almond on a stack of pancakes topped with yogurt, honey, and nuts, on a gray plate with a textured cloth background.
+- Keywords: soft, natural, light on subject, high angle photo, centered composition, point of view shot, textured, blurred, wood, pastel colors, analogous colors, bright colors, still-life, product, staged, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/product/Sfilatinipackfrontale.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a Mulino Bianco Sfilatini bread package, showcasing the product with clear branding and a sandwich image on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, bright colors, two tone, analogous colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/product/FB_AW_1297_NEW_MB_PANBAULETTO_INTEGRALI_400g_v2_MORSO_FELICITA.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A neatly arranged sandwich with turkey, tomatoes, spinach, and cream cheese on whole grain bread, presented against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, cut-out, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.mulinobianco.it/origin0/v3/upl/entities/productPackaging/Senza_glutine_fiori_mono.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A packaged gluten-free and lactose-free corn and honey biscuit by Mulino Bianco, shown against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, high angle photo, solid, transparent, two tone, pastel colors, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, negative space, cut-out, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

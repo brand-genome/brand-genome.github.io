@@ -292,6 +292,91 @@ visual_term_image_urls: {}
 - Whether used on a panel area in the header or footer, if there are any logo hierarchy rules, then they should be adhered to, i.e. Government, then Donor, then Implementing Partner
 - TOP 7 things to remember 1. Always use correct logo artwork 2. Never modify or recreate the logo 3. Maintain proper exclusion zone while using logo 4. Always use BRAC fonts 5. Always use BRAC colour palette 6. Do not use country name or programme name next to the BRAC logo 7. When in doubt, ask branding team Unfortunately, these rules are not flexible
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ineco.it/cdn/shop/files/4747600115_web_930x.png?v=1725890102" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 115mm wet-cutting diamond blade with 10mm width, labeled 'TOTAL Universal', shown with packaging and product details.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, aquatic colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.ineco.com/ineco/sites/default/files/2024-02/01_fin-de-la-pobreza_ES.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Red background with white text '1 FIN DE LA POBREZA' and silhouettes of a diverse family, symbolizing poverty eradication.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, high angle photo, solid, two tone, bright colors, monotone, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://ineco.it/cdn/shop/products/4721601050_170x.png?v=1626257722" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A teal and silver TOTAL brand electric planer with black accents, shown against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, bright colors, analogous colors, aquatic colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://ineco.it/cdn/shop/files/4702900020_web_775x.png?v=1725374684" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product image of a TOTAL P20S 185mm cordless circular saw with brushless motor, shown with packaging and text overlays.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, complementary colors, aquatic colors, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.ineco.com/ineco/sites/default/files/2023-11/agenda_2030_0.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of two people planting a tree in front of a colorful globe with SDG wheel, symbolizing global sustainability efforts.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, bright colors, complementary colors, analogous colors, illustration, abstract, botanical, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.ineco.com/ineco/sites/default/files/styles/equipo_directivo/public/2026-04/Chema_Llorente_br.jpg.webp?itok=YOJG4CGt" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a suit against a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.ineco.com/ineco/sites/default/files/2024-07/CARRETERA%20-%20Guadalajara%20Colima.JPG" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a newly paved highway with a stone wall on the left and open fields on the right under an overcast sky.
+- Keywords: natural, soft, moderate, centered composition, high angle photo, bird eye view, textured, pattern, solid, monotone, grayscale, two tone, architectural, landscape, street, photorealism, incomplete art, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.ineco.com/ineco/sites/default/files/2025-12/a9063c6c30dcea6e097f9597156470be23a46f6d_0.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a man in a blue suit shaking hands with a woman in a bright office setting near a window.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, vertical composition, blurred, transparent, two tone, analogous colors, bright colors, staged, portrait, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://ineco.it/cdn/shop/files/4720200850_web_570x.png?v=1726222333" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, studio-lit product shot of a teal and red 850W TOTAL electric drill with side handle, on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, bright colors, analogous colors, aquatic colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://ineco.it/cdn/shop/files/4861800001_web_870x.png?v=1725873240" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 12-inch TOTAL chainsaw bar with branding, shown with its packaging against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, corner shot, solid, transparent, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

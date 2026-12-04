@@ -285,6 +285,91 @@ visual_term_image_urls: {}
 - -Story Specific
 - ### EASTBAY VIDEOS FOR MUSIC EXAMPLES Eastbay YouTube Channel Ashton Eaton DeAndre Yedlin Randall Cobb Xander Bogaerts (not yet linked) Stephen Curry (not yet linked) Ajee Wilson (not yet linked)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/2739ddda3bc1e10213edd581a80a7254.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=1280,type=normal" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a black sweatshirt with white 'EASTBAY DON'T TRY TOO HARD' text, showcasing bold typography and textured fabric.
+- Keywords: moderate, soft, light on subject, close up shot, centered composition, vertical composition, solid, dark, textured, monotone, two tone, grayscale, product, fashion, still-life, typography, text heavy, graphic design, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/79c93c96db0eee7f75d862435b4dea41.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=1280,type=normal" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A maroon T-shirt laid flat with small black text on the back reading 'Don't let me down, Keep on rolling'.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, autumnal colors, dark, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/f8de3d9a3fd607315690f33006c31020.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=1280,type=normal" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of zombie musicians performing on a cracked urban backdrop with bold red text and a crowd of red zombies below.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, framed image, textured, pattern, bright colors, complementary colors, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, cut-out
+
+#### Image 4
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/82bb22091ef1e10b5e8eefe9f3335d08.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=1280,type=normal" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style illustration of a zombie rock band performing under a yellow moon, with bold red and white text overlay.
+- Keywords: colored, dark, moderate, centered composition, vertical composition, framed image, textured, background as frame, bright colors, complementary colors, two tone, illustration, graphic design, group, cartoon, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, artificial shadow
+
+#### Image 5
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/0058bc52e8ce00025d6329515619668b.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=1280,type=normal" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gray T-shirt with a black graphic print featuring a cartoon character, text, and Chinese characters, displayed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, dark, grayscale, monotone, product, still-life, graphic design, typography, illustration, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/7f269d329c2ef7cad886a5409c65b7fb.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=1280,type=normal" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Black long-sleeve t-shirt with white graphic of a guitar and vertical text 'EASTBAY' on a plain background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, dark, monotone, two tone, grayscale, product, fashion, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/4dc075b894899c91dcc3484a094cb754.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=1280,type=normal" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of colorful tattoo flash designs with bold text and illustrations arranged in a grid on a white background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, rule of third, solid, transparent, bright colors, complementary colors, analogous colors, still-life, product, graphic design, illustration, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/afa573cffb5be6bd4bc5f2ccd570aa44.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gray t-shirt with a yellow 'EASTBAY' star graphic, displayed flat against a white background.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, solid, dark, transparent, two tone, monotone, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+#### Image 9
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/eb9bf22b164dbff2551401240b1324a3.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=1280,type=normal" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a hat and blue shirt with text on the back stands against a dark textured wall, viewed from behind.
+- Keywords: dark, studio, light on subject, centered composition, vertical composition, audience perspective, textured, solid, monotone, two tone, fashion, staged, portrait, typography, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, artificial shadow
+
+#### Image 10
+
+<img src="https://baseec-img-mng.akamaized.net/images/item/origin/b780b7ad4b3f07b821f67ca3c03da930.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=1280,type=normal" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon-style line drawing of a humanoid cat riding a bear while playing a horn, signed by Ian Stevenson.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, illustration, abstract, staged, cartoon, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, negative space, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -569,6 +569,91 @@ visual_term_image_urls: {}
 - Using B&W imagery can be refreshing when everything else is bold color. Use it sparingly to add a different style.
 - No document looks good when all pictures look like they were taken from four feet away. Mix it up. Get very close. Pull back for an interesting angle. Use a drone shot for the 500-foot perspective. Keep it varied.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nyit.edu/wp-content/uploads/new-york-tech-dining-hero-1024x427.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of friends smiling at the camera while eating at a casual restaurant with warm lighting and a wooden table.
+- Keywords: soft, light on subject, moderate, audience perspective, centered composition, rule of third, textured, solid, blurred, analogous colors, bright colors, pastel colors, group, candid, portrait, photorealism, incomplete art, graphic design, shallow depth of field, multiple focal points, partly focused subject, asymmetry, high saturation, high contrast
+
+#### Image 2
+
+<img src="https://www.nyit.edu/wp-content/uploads/NYIT_Web_HighSchoolDualEnrollment_Hero-300x125.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women collaborate on a project at a workbench in a bright, open workshop with others working in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, solid, monotone, analogous colors, bright colors, candid, interior, amateur, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.nyit.edu/wp-content/uploads/research-facilities-resources-architecture-and-design.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women work with orange KUKA robotic arms in a bright, modern lab setting, handling equipment with focus and collaboration.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, candid, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.nyit.edu/wp-content/uploads/long-island-campus-career-services-and-experiential-learning.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child wearing a VR headset smiles while navigating a netted obstacle course, illuminated by bright light from above.
+- Keywords: bright, light glare, light on subject, low angle photo, centered composition, point of view shot, pattern, textured, background as frame, bright colors, complementary colors, two tone, action, candid, portrait, photorealism, graphic design, incomplete art, fully focused subject, wide angle shot, isolated focal point, high contrast, symmetric, vignette
+
+#### Image 5
+
+<img src="https://www.nyit.edu/wp-content/uploads/our-campuses-architecture-students-working-in-front-of-robot-300x169.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two individuals collaborate in a robotics lab, surrounded by orange KUKA robotic arms, examining a device together.
+- Keywords: bright, natural, light on subject, framed image, rule of third, centered composition, solid, blurred, light, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.nyit.edu/wp-content/uploads/health-professions-interdisciplinary-health-sciences.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A doctor consults with a patient, surrounded by healthy food, fitness tools, and medical equipment on a bright, clean table.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, point of view shot, textured, blurred, light, bright colors, analogous colors, complementary colors, staged, still-life, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.nyit.edu/wp-content/uploads/tuition-and-financial-aid-hero-1024x427.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman sits outdoors on a sunny day, using a laptop with green trees in the blurred background.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, horizontal composition, blurred, textured, bright colors, analogous colors, complementary colors, candid, portrait, street, photorealism, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://www.nyit.edu/wp-content/uploads/general-cta-300x125.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-toned architectural dome with a geometric lattice pattern, backlit by bright natural light creating a silhouette effect.
+- Keywords: natural, bright, light glare, bird eye view, centered composition, panorama view, pattern, transparent, monotone, grayscale, two tone, architectural, abstract, interior, photorealism, symmetric, silhouette, fully focused subject, wide angle shot, multiple focal points, high contrast
+
+#### Image 9
+
+<img src="https://www.nyit.edu/wp-content/uploads/ai-lp-building-career-ready-leaders.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in glasses stands in front of a blue-lit patterned background, with colored light reflecting on his face and shirt.
+- Keywords: colored, light on subject, dark, centered composition, vertical composition, audience perspective, pattern, blurred, monotone, aquatic colors, portrait, staged, abstract, photorealism, graphic design, wave pattern, fully focused subject, shallow depth of field, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.nyit.edu/wp-content/uploads/news-name-of-story-digital-inline-300x100.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four U.S. News & World Report 'Best Colleges' badges for 2025, featuring regional, engineering, social mobility, and veterans categories.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, two tone, monotone, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

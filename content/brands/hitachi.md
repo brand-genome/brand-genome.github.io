@@ -195,6 +195,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dynamicassets.hitachienergy.com/adobe/assets/urn:aaid:aem:eeff8df3-ddd7-495c-83c4-750f5341918e/as/naftogaz-1920x750.jpg?width=1200&amp;height=514&amp;smartcrop=21-9" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A drilling rig stands in a green field with yellow flowers in the foreground under a clear sky.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, framed image, blurred, textured, gradient, bright colors, complementary colors, analogous colors, landscape, architectural, botanical, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://dynamicassets.hitachienergy.com/adobe/assets/urn:aaid:aem:a870af3a-28e6-43c7-9102-e49160970efd/as/relcare-homepage-shutterstock-7619073311.jpg?width=1920&amp;height=400&amp;smartcrop=Medium" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two industrial workers in safety gear review a tablet in a factory setting, focused on technical work.
+- Keywords: moderate, light on subject, soft, rule of third, point of view shot, audience perspective, blurred, dark, textured, bright colors, complementary colors, two tone, candid, portrait, staged, photorealism, illustration, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://dynamicassets.inside.hitachienergy.com/adobe/assets/urn:aaid:aem:34551b16-9e41-4a48-9d9c-add78ed6fe9f/as/sustainability-report-thumbnail.jpg?width=1920&amp;height=400&amp;smartcrop=Medium" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Side profile of a woman wearing a white hard hat, smiling against a soft gradient sunset background.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, vertical composition, gradient, blurred, light, sunset colors, pastel colors, analogous colors, portrait, candid, staged, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high saturation
+
+#### Image 4
+
+<img src="https://dynamicassets.hitachienergy.com/adobe/assets/urn:aaid:aem:9b1fd04e-adc9-427b-897f-14054d1bf422/as/acierie-de-l-39-atlantique-new-1183-353.jpg?width=1200&amp;height=514&amp;smartcrop=21-9" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An industrial outdoor scene with rows of white cylindrical tanks and electrical boxes under bright natural light.
+- Keywords: natural, bright, hard, high angle photo, centered composition, bird eye view, textured, solid, dark, monotone, grayscale, two tone, architectural, still-life, industrial, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 5
+
+<img src="https://www.hitachi.com/adobe/dynamicmedia/deliver/dm-aid--00a6fbd2-6875-41f1-9c10-58e41ee8ef02/ce-diagram3-en.png?quality=82&amp;preferwebp=true" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular diagram illustrating a company's transition to a circular economy through material, processing, and use phases with innovation in design, manufacturing, and business model.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, gradient, transparent, two tone, monotone, aquatic colors, graphic design, illustration, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://dynamicassets.hitachienergy.com/adobe/assets/urn:aaid:aem:22d545c9-bb8f-4034-8cd9-9f65371e3376/as/service-replace-decomission.jpg?width=1920&amp;height=400&amp;smartcrop=Medium" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two workers in safety gear observe a power transmission tower under a bright sky.
+- Keywords: natural, bright, light glare, low angle photo, point of view shot, rule of third, gradient, blurred, bright colors, complementary colors, analogous colors, candid, landscape, sky, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, silhouette, high contrast, negative space
+
+#### Image 7
+
+<img src="https://dynamicassets.hitachienergy.com/adobe/assets/urn:aaid:aem:aee2daeb-1b41-4c34-ab44-5a6b44ceb72c/as/service-energy-consulting.jpg?width=1920&amp;height=400&amp;smartcrop=Medium" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three construction workers in hard hats monitor data on screens, one using a walkie-talkie, in a dimly lit control room.
+- Keywords: dark, light on subject, soft, point of view shot, rule of third, framed image, blurred, transparent, monotone, analogous colors, candid, group, action, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://dynamicassets.hitachienergy.com/adobe/assets/urn:aaid:aem:a6e2b2c6-a209-4c62-8dd1-c9f84c6fc5e4/as/service-upgrade-repair-extend.jpg?width=1920&amp;height=400&amp;smartcrop=Medium" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a hard hat and orange shirt inspects industrial equipment in a bright yellow and white facility.
+- Keywords: bright, natural, light glare, rule of third, panorama view, point of view shot, blurred, textured, bright colors, complementary colors, two tone, candid, portrait, architectural, photorealism, staged, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.hitachi.com/content/dam/hitachi/global/ja_jp/insights/image/articles/colors-oussouby-sacko00.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man with a colorful 'COLORS' text overlay, set against a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, gradient, light, bright colors, complementary colors, aquatic colors, portrait, candid, street, typography, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.hitachi.com/adobe/dynamicmedia/deliver/dm-aid--2f74a4f2-871c-4775-8bae-3937d814c003/quality.jpg?quality=82&amp;preferwebp=true" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A factory assembly line with electronic components in focus, workers in the background, under bright industrial lighting.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, rule of third, blurred, transparent, light, monotone, pastel colors, aquatic colors, candid, interior, product, photorealism, incomplete art, staged, shallow depth of field, partly focused subject, isolated focal point, vanishing point, low saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

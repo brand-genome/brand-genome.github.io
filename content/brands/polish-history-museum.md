@@ -75,6 +75,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://muzhp.pl/uploads/thumbs/2026-05/6a070a4be79e0709310177.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children drawing and coloring at a table outdoors, surrounded by art supplies and paper under bright natural light.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, wood, textured, solid, bright colors, complementary colors, analogous colors, candid, amateur, group, incomplete art, illustration, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://muzhp.pl/uploads/thumbs/2023-08/64cd083a62cb8786204313.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of an ornate vintage textile with floral patterns and fringes, showcasing intricate embroidery and warm, earthy tones.
+- Keywords: soft, moderate, light on subject, corner shot, vertical composition, centered composition, pattern, textured, solid, autumnal colors, analogous colors, pastel colors, still-life, historical, product, vintage, illustration, incomplete art, fully focused subject, close up shot, multiple focal points, asymmetry, low saturation, neutral density filter
+
+#### Image 3
+
+<img src="https://muzhp.pl/uploads/thumbs/2023-06/64897cac03d3f950979494.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a marble hand making a peace sign against a neutral gray background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, grayscale, two tone, still-life, product, abstract, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://muzhp.pl/uploads/thumbs/2023-07/64b7a0f1ea8fb758515161.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A classical portrait of a man in 18th-century attire with powdered hair, wearing armor and a sash, set against a dark background.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, framed image, dark, solid, blurred, monotone, pastel colors, analogous colors, portrait, historical, staged, vintage, illustration, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://muzhp.pl/uploads/thumbs/2026-06/6a2289657682c502387388.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tribute to Jerzy Giedroyc featuring a black-and-white portrait and four colorful covers of the magazine 'Kultura' from different years.
+- Keywords: soft, natural, light on subject, centered composition, framed image, vertical composition, textured, solid, pattern, pastel colors, grayscale, analogous colors, portrait, historical, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://muzhp.pl/uploads/thumbs/2023-06/649c1d1684b6d743138538.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage black-and-white photo of women in swimsuits playing a game on a beach, forming a human chain in shallow water.
+- Keywords: natural, moderate, light on subject, audience perspective, centered composition, rule of third, textured, gradient, blurred, grayscale, monotone, two tone, group, historical, action, vintage, photorealism, illustration, multiple focal points, fully focused subject, wide angle shot, high contrast, asymmetry, low saturation
+
+#### Image 7
+
+<img src="https://muzhp.pl/uploads/thumbs/2023-08/66698bc62019e466015831.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collection of historical documents, medals, and photographs arranged on a dark surface, showcasing personal and official memorabilia.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, dark, textured, grayscale, monotone, two tone, still-life, historical, product, vintage, text heavy, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://muzhp.pl/uploads/thumbs/2025-06/6848010b69ee6798748471.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden historical medallion with intricate relief depicting a central figure under a canopy, surrounded by text and symbolic elements.
+- Keywords: bright, light on subject, hard, centered composition, vertical composition, framed image, solid, textured, dark, monotone, bright colors, high saturation, historical, still-life, product, vintage, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, cut-out
+
+#### Image 9
+
+<img src="https://muzhp.pl/uploads/thumbs/2024-04/661e90e482896546307059.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white display board with coins arranged in a grid and text labels, placed on a light blue pedestal against a neutral background.
+- Keywords: studio, soft, light on subject, bird eye view, high angle photo, centered composition, solid, light, gradient, monotone, pastel colors, two tone, still-life, product, staged, text heavy, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://muzhp.pl/uploads/thumbs/2026-05/6a0d76e51930f433629084.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A book titled 'Jedyna' by Marcin Wilk stands on a wooden table with a bookshelf in the background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, textured, wood, background as frame, analogous colors, autumnal colors, two tone, product, still-life, interior, text heavy, graphic design, vintage, fully focused subject, isolated focal point, shallow depth of field, natural lighting, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

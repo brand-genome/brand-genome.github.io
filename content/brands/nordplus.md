@@ -247,6 +247,75 @@ visual_term_image_urls: {}
 - The Nordplus programme brand marks should only be repro­duced from master artworks and should not be redrawn or altered in any way. The master artworks have been created in various electronic formats, for both Mac and PC, and are avail­able from Nordplus / The Norwegian Centre for International Cooperation in Higher Education (SIU).
 - The Nordplus Programmes brand marks exist in a English lan­guage version as shown in figure 1 and in a Scandinavian lan­guage version shown in figure 2, except from the Nordplus programme brand mark "Sprog og kultur".
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.nordplus.lt/wp-content/uploads/2026/02/nordic_flags-585x348.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Small flags of Nordic countries in focus with blurred people in the background, suggesting a formal or diplomatic setting.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, audience perspective, blurred, dark, solid, bright colors, complementary colors, analogous colors, still-life, candid, product, photorealism, graphic design, incomplete art, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://en.rannis.is/media/nyskopunarthing-og-nyskopunarverdlaun/medium/magnsr-1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four men posing together, holding a white figurine, in a well-lit indoor setting with a plain background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, blurred, light, monotone, two tone, analogous colors, group, staged, portrait, photorealism, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://en.rannis.is/media/nyskopunarthing-og-nyskopunarverdlaun/medium/_gsf2621-web.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a pink blazer speaks at a podium during a live event, with a large screen displaying event details in the background.
+- Keywords: light on subject, colored, moderate, rule of third, vertical composition, audience perspective, gradient, solid, blurred, pastel colors, two tone, complementary colors, live stage, portrait, staged, text heavy, typography, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://en.rannis.is/media/arctic-studies/medium/arctic_studies.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene arctic landscape with rippling water, floating icebergs, and a calm sky reflecting in the still surface.
+- Keywords: natural, soft, moderate, centered composition, low angle photo, horizontal composition, gradient, textured, light, monotone, aquatic colors, analogous colors, landscape, still-life, sky, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, long exposure, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.nordplus.lt/wp-content/uploads/2026/06/hear-the-children-group2-1-585x333.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people posing in front of a historic brick tower and stone walls on a bright, partly cloudy day.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, rule of third, textured, solid, bright, monotone, analogous colors, pastel colors, group, portrait, historical, photorealism, vintage, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://en.rannis.is/media/skreytimyndir/medium/ran00956.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a document titled 'Rannis Strategy 2025' on a wooden surface with blurred green plants in the background.
+- Keywords: natural, soft, light on subject, low angle photo, corner shot, audience perspective, wood, blurred, textured, grayscale, monotone, two tone, still-life, product, staged, typography, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://en.rannis.is/media/bannerar/banners/ordakula4.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A typographic design in Icelandic words arranged in a circular pattern on a red background with subtle text overlay.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, pattern, textured, monotone, two tone, autumnal colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.nordplus.lt/wp-content/uploads/2025/12/pexels-olly-3756679-585x390.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a white blazer and glasses sits at a desk with a laptop, bathed in natural light from a window with a blurred green background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright colors, analogous colors, monotone, portrait, staged, candid, photorealism, illustration, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

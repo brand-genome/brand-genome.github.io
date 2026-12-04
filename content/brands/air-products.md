@@ -463,6 +463,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.airproducts.com/-/media/images/1440x810/masthead/509098228-gears-16x9.jpg?as=0&amp;w=1439&amp;hash=728C183EEF2DF717A787DD49309F481E" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of interlocking metallic gears with blue lighting, showcasing precision engineering and mechanical motion.
+- Keywords: bright, hard, light glare, low angle photo, corner shot, altered perspective, solid, dark, gradient, monotone, analogous colors, aquatic colors, product, still-life, abstract, illustration, graphic design, photorealism, close up shot, fully focused subject, isolated focal point, high contrast, high saturation, symmetric
+
+#### Image 2
+
+<img src="https://www.airproducts.com/-/media/images/370x370/content/thumbnail-images/ap011392-apex-truck-1x1.jpg?as=0&amp;w=277&amp;hash=33E03748A6A0C5A2ADAE924BAC10C35F" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green and white cement mixer truck parked on a street, viewed from a low angle with visible text and equipment details.
+- Keywords: natural, bright, light on subject, low angle photo, corner shot, rule of third, blurred, solid, light, two tone, bright colors, analogous colors, street, product, candid, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.airproducts.com/-/media/images/1440x810/masthead/nitrogen-pumping-services-1440x810.jpg?as=0&amp;w=1439&amp;hash=6EA4FF04B5A33EC7A0E7182886E7FA68" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white and green industrial gas delivery truck with equipment and tank, parked on a concrete lot under a partly cloudy sky.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, textured, solid, light, two tone, bright colors, analogous colors, product, staged, architectural, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.airproducts.com/-/media/images/1440x810/masthead/ap012775-cryoease-16x9.jpg?as=0&amp;w=1439&amp;hash=032021B56FE806E47520953990FC7260" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green and white Air Products CryoEase gas tanker truck parked outdoors on a sunny day, displaying safety labels and branding.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, corner shot, textured, blurred, solid, bright colors, two tone, complementary colors, product, staged, still-life, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.airproducts.com/-/media/images/1440x810/masthead/170616600-flat-panel-16x9.jpg?as=0&amp;w=1439&amp;hash=3026CABAB4A6DA029F49A1800E9DD887" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Multiple flat-screen monitors displayed in a blue-lit showroom, arranged in a staggered, modern composition.
+- Keywords: colored, bright, light on subject, low angle photo, corner shot, altered perspective, solid, transparent, monotone, aquatic colors, analogous colors, product, staged, interior, photorealism, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.airproducts.com/-/media/images/1440x810/masthead/510418273-campylobacter-16x9.jpg?as=0&amp;w=1439&amp;hash=5A61939486F34703FF8F6C6E4348B0DE" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A 3D illustration of blue, textured, snake-like bacteria with flagella floating in a deep blue aquatic environment.
+- Keywords: colored, light on subject, soft, centered composition, altered perspective, high angle photo, solid, gradient, dark, monotone, aquatic colors, analogous colors, abstract, still-life, underwater, illustration, graphic design, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.airproducts.com/-/media/images/1440x810/masthead/ap008316-gen-gas-plant-16x9.jpg?as=0&amp;w=1439&amp;hash=140B80CCD3C62E84689C13CDBFFCDB6A" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of an industrial facility with white tanks, a tall chimney, and a modern building under a blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, textured, bright colors, analogous colors, monotone, architectural, landscape, still-life, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.airproducts.com/-/media/images/1440x810/masthead/sulphur-mountain-in-banff-alberta-canada.jpg?as=0&amp;w=1439&amp;hash=8BDBD0BD2388F357ED5CD3FAB05F5608" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lush green forest in the foreground with snow-capped mountains in the background under a soft, natural light.
+- Keywords: natural, moderate, soft, high angle photo, panorama view, centered composition, textured, blurred, gradient, analogous colors, bright colors, landscape, botanical, nature, photorealism, illustration, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.airproducts.com/-/media/images/969x646/pox-technology-schematic-3x2.jpg?as=0&amp;w=969&amp;hash=2A003F74662EE953F19B186B9EE268EA" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A schematic diagram of a syngas production process using natural gas and oxygen in a POx reactor, showing inputs, outputs, and end products.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, graphic design, text heavy, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.airproducts.com/-/media/images/1440x810/masthead/46593-sustainability-report-cover-image-2025-16x9.jpg?as=0&amp;w=1439&amp;hash=D746108859E13C26764076C8C131FB95" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of delicate grass blades swaying in the wind against a soft blue sky with white clouds.
+- Keywords: natural, bright, soft, low angle photo, corner shot, point of view shot, blurred, gradient, pastel colors, analogous colors, bright colors, botanical, landscape, abstract, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, motion blur, negative space, low contrast
+
+
 ## Additional Properties
 
 | Property | Value |

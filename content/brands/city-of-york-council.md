@@ -362,3 +362,88 @@ visual_term_image_urls: {}
 - The council works with a huge range of partners. Certain principles must be adhered to when using the CYC logo with other brands: 1. The CYC logo should explain the relationship, for example: Working together to improve health and wellbeing 2. The CYC logo should appear top or bottom right unless shown alphabetically 3. Logos should appear in a straight line or grid so they don't 'float' on a page. If a new logo is required, this should be discussed with the communications team with a clear reason to differentiate. For example, the Register Office logo is also the official stamp.
 - The Show Me That I Matter logo represents the voice of young people in care or the Live Well York logo represents a partnership of community-led services
 - It is critical the council is accountable and visible for delivering services. This means promoting the council as a single body rather than series of teams or services. (The exception to this is if a service is commercial or delivered in partnership -see page 19) The logo can also be used to indicate the council contribution is being recognised by another body -eg. when funding a project or endorsing an approach.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.york.gov.uk/images/pig_new_nov_25.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white piggy bank with a pound coin above it, set against a navy blue circle on a yellow background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, bird eye view, solid, dark, two tone, bright colors, complementary colors, still-life, graphic design, abstract, illustration, typography, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.york.gov.uk/images/cllr_bob_webb.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a full beard in a suit stands outdoors in front of a building and a sign for York City of York Council.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, dark, autumnal colors, analogous colors, two tone, portrait, candid, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://support.content.office.net/en-us/media/b2df7d93-82d7-462b-8dea-ef80fecbdc80.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist graphic with 'Join Microsoft Teams Meeting' text and gray bars on a light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, low contrast
+
+#### Image 4
+
+<img src="https://www.york.gov.uk/yorkfostering/images/foster_events_in_york.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young girl in a yellow floral dress hugs a man from behind in a warm, natural outdoor setting.
+- Keywords: natural, bright, light on subject, centered composition, point of view shot, audience perspective, blurred, dark, background as frame, bright colors, analogous colors, autumnal colors, candid, portrait, amateur, photorealism, graphic design, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 5
+
+<img src="https://www.york.gov.uk/images/website_sized_images_12.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue jacket stands with a bicycle on a sidewalk next to a utility box, under a partly cloudy sky.
+- Keywords: natural, moderate, light on subject, centered composition, eye level, audience perspective, textured, solid, bright, bright colors, analogous colors, complementary colors, street, candid, portrait, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.york.gov.uk/images/york_city_walls_baile_hill_tower.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone tower and wall in a wooded area, viewed from a roadside, with natural lighting and autumnal tones.
+- Keywords: natural, moderate, soft, rule of third, centered composition, audience perspective, textured, dark, blurred, monotone, analogous colors, autumnal colors, architectural, historical, landscape, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, asymmetry, negative space, low saturation
+
+#### Image 7
+
+<img src="https://www.york.gov.uk/images/millennium_bridge_aerial_photo.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a modern arched bridge crossing a river surrounded by lush green fields and trees, with residential houses in the background.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, textured, dark, bright colors, analogous colors, aquatic colors, landscape, architectural, botanical, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 8
+
+<img src="https://www.york.gov.uk/images/YorkCrematorium_CandlesAndCatafalque.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A centered still-life setup with a draped table, floral arrangement, and candles, framed by curtains in a softly lit indoor space.
+- Keywords: soft, moderate, light on subject, centered composition, framed image, audience perspective, solid, textured, background as frame, monotone, pastel colors, analogous colors, still-life, interior, staged, photorealism, symmetric, fully focused subject, wide angle shot, multiple focal points, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.york.gov.uk/images/cllr_margaret_wells_lord_mayor.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of formally dressed individuals, including a woman in a black and gold robe, walk in a procession on a cobblestone street.
+- Keywords: natural, moderate, light on subject, vertical composition, centered composition, audience perspective, textured, blurred, dark, bright colors, complementary colors, analogous colors, candid, group, historical, photorealism, vintage, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.york.gov.uk/images/council_plan_montage_one_city_for_all.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant collage of city life scenes with diverse people, architecture, and events, unified by the text 'One City, for all'.
+- Keywords: natural, bright, light on subject, centered composition, panorama view, altered perspective, pattern, textured, transparent, bright colors, complementary colors, analogous colors, street, candid, group, graphic design, typography, text heavy, multiple focal points, fully focused subject, wide angle shot, asymmetry, high saturation, high contrast
+

@@ -285,3 +285,88 @@ visual_term_image_urls: {}
 - The vector eps versions of the registered Logo, Wordmark, Motto and Pledge should be used for most electronic files . (Jpgs or png versions can be used for web displays .) Output resolution should ensure high-quality reproductionwhen printed or displayed on-screen . When resizing the logo, you must maintain the aspect ratio between the width and the height to prevent a skewed or ‘squashed’ appearance .
 - The 4-H Logo, Wordmark, Motto and Pledge are registered trade marks and copyrights of 4-H Canada .
 - When brought to its attention, 4-H Canada will notify the Canadian Trademarks Office of all trademark violations; violators will be notified in writing to cease use of the registered wordmark and/or logo . Failure to comply may result in legal action .
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2024/04/Olivia-Taylor-300x248.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional studio portrait of a smiling young woman with long dark hair, wearing a white top against a light gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, monotone, pastel colors, bright colors, portrait, beauty, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2025/03/MNP-scholarship-webpic-300x251.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blurred wheat field background with green MNP and 4-H Canada logos overlaid in the center.
+- Keywords: bright, natural, soft, centered composition, vertical composition, audience perspective, blurred, textured, transparent, monotone, two tone, pastel colors, landscape, still-life, botanical, graphic design, typography, text heavy, shallow depth of field, partly focused subject, blurred background, low contrast, negative space, soft focus
+
+#### Image 3
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2026/03/IMG_1378-1152x1536.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a white beekeeping suit stands in a wooden-floored room with others seated at tables in the background.
+- Keywords: moderate, natural, light on subject, centered composition, vertical composition, audience perspective, wood, textured, solid, monotone, two tone, light, portrait, candid, amateur, photorealism, incomplete art, vintage, fully focused subject, mid shot, isolated focal point, low saturation, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2024/02/2023-Members-Forum-Mentorship-Circles-by-4-H-Canada-1-300x159.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people wearing lanyards sit at a table with food and drinks, smiling at the camera in a warmly lit indoor setting.
+- Keywords: moderate, natural, light on subject, centered composition, audience perspective, high angle photo, textured, wood, blurred, pastel colors, analogous colors, bright colors, group, candid, amateur, photorealism, text heavy, graphic design, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2023/12/4-h_proud-to-bee-a-4-her_1024x512_2023-07-26-133844_ygkl-1-300x150.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful cartoon illustration of a meadow with flowers, a bee, and a butterfly, promoting 4-H with text and logos.
+- Keywords: bright, natural, light on subject, worm eye view, low angle photo, centered composition, gradient, textured, bright colors, complementary colors, analogous colors, botanical, still-life, staged, illustration, graphic design, cartoon, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2024/01/Olivia-Taylor-1-768x613.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a sash kneels in a vibrant yellow canola field, pointing at the flowers under a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, rule of third, textured, solid, bright colors, complementary colors, analogous colors, portrait, candid, botanical, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 7
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2025/06/Untitled-2048-x-1637-px-3-300x248.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a black and white striped blazer against a transparent background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, transparent, solid, two tone, monotone, bright colors, portrait, staged, professional, photorealism, cut-out, graphic design, fully focused subject, close up shot, isolated focal point, negative space, high contrast
+
+#### Image 8
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2024/05/Post-1-Announcement-FR.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated scene of diverse people navigating career paths with directional signs, logos of 4-H Canada, CNH, and Cargill.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, high angle photo, gradient, solid, bright colors, pastel colors, complementary colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, wide angle shot, high saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2024/01/About-4-H-Canada-Our-Mission-300x225.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five joyful young adults jumping together outdoors under a clear blue sky, captured from a low angle.
+- Keywords: bright, natural, light on subject, worm eye view, low angle photo, altered perspective, solid, blurred, bright colors, pastel colors, complementary colors, group, action, candid, photorealism, staged, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, motion capture
+
+#### Image 10
+
+<img src="https://4-h-canada.ca/wp-content/uploads/2023/11/Kids-running-through-field.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children running across a grassy field at sunset, captured in warm, natural light with motion blur.
+- Keywords: natural, soft, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, bright, sunset colors, bright colors, pastel colors, candid, action, group, photorealism, vintage, illustration, shallow depth of field, partly focused subject, motion blur, motion capture, high contrast, negative space
+

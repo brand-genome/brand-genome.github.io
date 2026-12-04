@@ -244,6 +244,91 @@ visual_term_image_urls: {}
 - Body copy should be presented in Helvetica Regular, 1 Opt with 1.5 line spacing
 - Footer copy should be presented in Helvetica Regular, Bpt
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://embed-ssl.wistia.com/deliveries/fb1e2098fa9ac75ef64e7cc0c95ffb2f1559951f.webp?image_crop_resized=640x360" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with long dark hair smiles softly in a studio setting with blurred musical instruments and blue curtains in the background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, audience perspective, blurred, dark, solid, monotone, analogous colors, portrait, staged, live stage, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://nashville.mi.edu/wp-content/uploads/tim-venerosa.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A musician plays an electric guitar on stage under colorful stage lights, wearing a leather jacket with a skull patch.
+- Keywords: colored, light on subject, dark, low angle photo, vertical composition, rule of third, blurred, gradient, complementary colors, bright colors, live stage, action, portrait, photorealism, text heavy, vintage, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://nashville.mi.edu/wp-content/uploads/ryan-madora.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a green shirt plays a white bass guitar against a dark background in a studio portrait setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, analogous colors, two tone, monotone, portrait, staged, live stage, photorealism, vintage, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://embed-ssl.wistia.com/deliveries/7629dbdd93d52f435cced6fecb65a0eeb2854834.webp?image_crop_resized=640x360" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks in an office setting with iMacs in the background; text overlay identifies her as an alumnus of Spanish rock band Juanes.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, blurred, light, bright colors, analogous colors, two tone, portrait, candid, staged, photorealism, text heavy, graphic design, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://embed-ssl.wistia.com/deliveries/9d13e363e6fdf990b8aa894b5d891cf9dd099a1f.webp?image_crop_resized=640x360" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A conductor leads an orchestra during a recording session in a studio with microphones and digital displays visible.
+- Keywords: moderate, light on subject, soft, audience perspective, centered composition, rule of third, textured, wood, solid, analogous colors, autumnal colors, live stage, candid, group, photorealism, text heavy, multiple focal points, fully focused subject, mid shot, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://embed-ssl.wistia.com/deliveries/e99fcc5f90348d570f32d2b98a916c637a64f6d8.webp?image_crop_resized=640x360" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four-panel split screen showing musicians performing in studios and a live audience at a music event.
+- Keywords: studio, light on subject, moderate, centered composition, audience perspective, high angle photo, textured, wood, blurred, monotone, analogous colors, dark, live stage, candid, group, photorealism, graphic design, wave pattern, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://embed-ssl.wistia.com/deliveries/cb9b3e5ec3df5fd8a2607cf9a7093be9fd903bfb.webp?image_crop_resized=640x360" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle shot of the Musicians Institute building with palm trees and a vintage sign in the background.
+- Keywords: bright, natural, light glare, low angle photo, vertical composition, corner shot, textured, solid, bright colors, complementary colors, analogous colors, architectural, street, interior, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://embed-ssl.wistia.com/deliveries/3407bc75aee9e21c19f1524b4f922210.webp?image_crop_resized=640x360" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dimly lit room with colorful lighting, showing a person at a desk with text overlay 'Study Music from Anywhere'.
+- Keywords: dark, colored, light on subject, framed image, centered composition, audience perspective, gradient, textured, two tone, complementary colors, aquatic colors, interior, staged, abstract, typography, graphic design, text heavy, shallow depth of field, partly focused subject, dark focal point, silhouette, high contrast, negative space
+
+#### Image 9
+
+<img src="https://nashville.mi.edu/wp-content/uploads/summer-shot-03-300x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand guides a wooden guitar body under a CNC machine, with cut lines and text marked on the surface.
+- Keywords: natural, soft, light on subject, high angle photo, centered composition, point of view shot, textured, wood, blurred, monotone, analogous colors, still-life, product, candid, incomplete art, text heavy, photorealism, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://embed-ssl.wistia.com/deliveries/22ff9054cce60609057ebbc20daf3fc6.webp?image_crop_resized=960x540" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and gold graphic design announcement for MI College of Contemporary Music's online graduation for the Class of 2021.
+- Keywords: dark, moderate, light on subject, centered composition, framed image, vertical composition, textured, solid, two tone, monotone, high contrast, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

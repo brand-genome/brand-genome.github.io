@@ -166,3 +166,88 @@ visual_term_image_urls: {}
 
 - Source One Vodka, and Juniper Grove American Dry Gin single-estate vodka distilled from oats and grains that were grown on our ranch in Minden, Nevada.
 - Product List: 1. Source One Vodka. 2. Source One Vodka Rested in Sherry Casks. 3. Juniper Grove American Dry Gin.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mindenmill.com/wp-content/uploads/sites/36/2026/04/home-visit.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bartender in a hat and apron prepares a drink behind a dark bar with bottles and warm lighting.
+- Keywords: dark, soft, light on subject, rule of third, centered composition, audience perspective, textured, wood, monotone, analogous colors, interior, staged, portrait, photorealism, vintage, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.ffws.com/wp-content/uploads/sites/56/2025/10/2winemakers.webp?w=1024" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women walking down a gravel path lined with tall cypress trees, smiling at the camera in a natural outdoor setting.
+- Keywords: natural, soft, light on subject, centered composition, framed image, audience perspective, background as frame, textured, blurred, analogous colors, monotone, two tone, portrait, group, landscape, photorealism, staged, vintage, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 3
+
+<img src="https://www.mindenmill.com/wp-content/uploads/sites/36/2026/04/visit-02.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A polished copper still with a curved neck, set against a dark textured background, illuminated to highlight its reflective surface.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, low angle photo, textured, solid, monotone, analogous colors, autumnal colors, still-life, product, interior, photorealism, vintage, staged, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.ffws.com/wp-content/uploads/sites/56/2026/03/Women-Raise-a-Toast-While-Presenting-Donation-Check.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women posing outdoors with a large check, surrounded by olive trees and a clear blue sky.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, textured, blurred, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.mindenmill.com/wp-content/uploads/sites/36/2026/05/cocktail-amaretto-sour.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cocktail in a stemmed glass with a lemon garnish, set on a wooden surface against a dark background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, high angle photo, solid, dark, blurred, autumnal colors, analogous colors, two tone, still-life, product, staged, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.ffws.com/wp-content/uploads/sites/56/2025/10/ChalkHillChardonnay.jpg?w=1024" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle of Chalk Hill Chardonnay on a marble tray with wine glasses, cheese, and nuts, styled for a sophisticated product presentation.
+- Keywords: bright, soft, light on subject, centered composition, high angle photo, framed image, blurred, textured, light, analogous colors, pastel colors, monotone, still-life, product, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.ffws.com/wp-content/uploads/sites/56/2026/03/Bar-Dog-Puppy-at-Picnic_Cabernet-Sauvignon.jpg?w=768" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A picnic scene with a Boston Terrier, wine, cheese, and charcuterie, set outdoors with people in the background.
+- Keywords: natural, soft, light on subject, centered composition, high angle photo, audience perspective, blurred, textured, wood, analogous colors, autumnal colors, bright colors, still-life, staged, product, photorealism, vintage, text heavy, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.ffws.com/wp-content/uploads/sites/56/2025/10/featured-homepage-roth.jpg?w=1024" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern interior space with wooden floors, curved gray tile bar, black leather chairs, and warm ambient lighting.
+- Keywords: bright, soft, natural, corner shot, centered composition, audience perspective, textured, wood, solid, analogous colors, autumnal colors, two tone, interior, architectural, staged, photorealism, graphic design, symmetric, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.ffws.com/wp-content/uploads/sites/56/2026/03/Gambit-No-6-Bottle-and-Rocks.jpg?w=768" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle of Gambit whiskey and a glass with ice sit on a textured copper table, with a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, high angle photo, blurred, dark, textured, autumnal colors, analogous colors, warm tones, product, still-life, staged, photorealism, text heavy, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.ffws.com/wp-content/uploads/sites/56/2025/10/properties.webp?w=1024" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene sunrise over rolling vineyards with distant mountains, framed by trees and golden light.
+- Keywords: natural, soft, light on subject, high angle photo, rule of third, panorama view, blurred, textured, gradient, sunset colors, analogous colors, bright colors, landscape, botanical, photorealism, vintage, illustration, wide angle shot, multiple focal points, partly focused subject, high contrast, vanishing point, negative space
+

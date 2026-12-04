@@ -227,6 +227,91 @@ visual_term_image_urls: {}
 - ne pas modifier les couleurs
 - ne pas ajouter d'éléments
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.france-services.gouv.fr/files/styles/ds_cartes_image_illustrative/public/files/Actualit%C3%A9s/carte-JPO.PNG?h=1ba7aec0&amp;itok=0LX_3WNg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A map of Europe with numerous blue location pins concentrated over France, showing geographical data points.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, textured, transparent, gradient, two tone, bright colors, analogous colors, abstract, graphic design, illustration, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, asymmetry
+
+#### Image 2
+
+<img src="https://www.france-services.gouv.fr/files/styles/ds_image_paragraphe/public/files/Actualit%C3%A9s/au%20coeur%20des%20territoires%20%282%29.png?itok=Wxupba9y" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a European city with rooftops and historic buildings, overlaid with France Services branding and text.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, centered composition, blurred, textured, pastel colors, analogous colors, bright colors, architectural, landscape, historical, typography, graphic design, text heavy, wide angle shot, partly focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 3
+
+<img src="https://www.france-services.gouv.fr/files/2024-12/CNIL%20%281%29.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two indoor scenes showing people interacting in a modern office or information center with brochures and displays.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, solid, light, blurred, bright colors, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.france-services.gouv.fr/files/files/Actualit%C3%A9s/Accueil%20%284%29.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three promotional posters featuring historical figures using modern devices, encouraging cyber safety with a dark teal background and bold text.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, altered perspective, solid, dark, gradient, monotone, two tone, historical, staged, graphic design, text heavy, vintage, fully focused subject, isolated focal point, multiple focal points, high contrast, cut-out, negative space
+
+#### Image 5
+
+<img src="https://www.france-services.gouv.fr/files/styles/ds_pleine_largeur_xl/public/2024-10/COVER_FOOTER.jpg?itok=qxt_pTWF" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly hair wearing a name tag labeled 'France services' engages in conversation in a bright, blurred office setting.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, bright, textured, autumnal colors, bright colors, analogous colors, portrait, staged, candid, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.france-services.gouv.fr/files/styles/ds_image_paragraphe/public/files/Actualit%C3%A9s/Au%20coeur%20des%20territoires_0.png?itok=MT_us1xQ" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scenic landscape with a river, sky, and buildings, overlaid with bold text promoting France Services in the territories.
+- Keywords: natural, bright, light glare, centered composition, panorama view, rule of third, blurred, textured, bright colors, aquatic colors, complementary colors, landscape, sky, architectural, typography, graphic design, text heavy, wide angle shot, multiple focal points, partly focused subject, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.france-services.gouv.fr/files/styles/ds_image_paragraphe/public/files/Articles/FS_ancrage%20%282%29.png?itok=HJvJHgZE" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A street scene in a French town with people walking, parked cars, and a 'France services' sign, set against a backdrop of green hills.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, corner shot, textured, blurred, solid, bright colors, analogous colors, complementary colors, street, candid, architectural, photorealism, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://www.france-services.gouv.fr/files/styles/ds_image_paragraphe/public/files/Actualit%C3%A9s/Vignette_16-9_FS_JPO_2024_v1.jpg?itok=h83eZzya" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Promotional graphic for France services events featuring two smiling counselors against a pastel background with text details.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, gradient, light, pastel colors, bright colors, complementary colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.france-services.gouv.fr/files/files/Articles/FS-article-usagere.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people interact at a computer station in a modern, well-lit office space with wooden paneling and digital displays.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, wood, textured, solid, bright colors, complementary colors, analogous colors, interior, candid, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.france-services.gouv.fr/files/styles/ds_image_paragraphe/public/files/Actualit%C3%A9s/ANCT_SMCL_2025_CarteFS_16-9_RS.jpg?itok=jFhEORX_" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Infographic map of France showing 61 new France services locations by November 2025, with total targets of 2,865 and 3,000 by 2027.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, light, transparent, two tone, pastel colors, complementary colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, negative space, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

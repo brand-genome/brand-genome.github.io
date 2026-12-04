@@ -193,3 +193,88 @@ visual_term_image_urls: {}
 - Use PANTONE® 199 (CMYK: 0C -100M -72Y -0K) (RGB: 220R -0G -50B) (MADEIRA® Rayon: 1147) (MADEIRA® Polyneon: 1747)
 - Use PANTONE® 137 (CMYK: 0C -35M -90Y -0K) (RGB: 252R -176G -52B) (MADEIRA® Rayon: 1137) (MADEIRA® Polyneon: 1763)
 - Use PANTONE® 374 (CMYK: 24C -0M -57Y -0K) (RGB: 200R -223G -142B) (MADEIRA® Rayon: 1248) (MADEIRA® Polyneon: 1748)
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://luhub.lamar.edu/upload/lamar/2024/r2_image_upload_3885178_DJI_0572_1jpg_122123126.jpeg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a campus plaza with a central sculpture, surrounded by trees, pathways, and green lawns under bright natural light.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, bright colors, analogous colors, landscape, architectural, botanical, photorealism, historical, illustration, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.lamar.edu/education/_files/images/teacher-education/curriculum-instruction-ashlin.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a red shirt leans against a column, holding a large yellow pencil, in a bright outdoor setting.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, textured, solid, blurred, bright colors, complementary colors, two tone, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lamarcardinals.com/images/2026/2/5/Lamar_WBB_vs_NWS_134234_Jd8AE.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female basketball player in black and red dribbles the ball while being defended by an opponent in white and purple during a game.
+- Keywords: bright, light on subject, hard, rule of third, audience perspective, centered composition, blurred, dark, textured, bright colors, complementary colors, two tone, action, candid, sports, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 4
+
+<img src="https://www.lamar.edu/advancement/_files/images/development/spindletop.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A landscape view of a tall metal tower and a stone obelisk in a park, framed by flowering bushes under a bright sky.
+- Keywords: natural, bright, light on subject, low angle photo, vertical composition, centered composition, textured, blurred, bright colors, analogous colors, natural colors, landscape, historical, architectural, photorealism, vintage, wide angle shot, multiple focal points, partly focused subject, high contrast, natural lighting, asymmetry
+
+#### Image 5
+
+<img src="https://www.lamar.edu/admissions/_files/images/recruitment/chemistry.JPG" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two scientists in a lab handling test tubes and placing them into a centrifuge rotor.
+- Keywords: bright, light on subject, soft, high angle photo, centered composition, audience perspective, solid, light, blurred, monotone, bright colors, analogous colors, candid, staged, interior, photorealism, incomplete art, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.lamar.edu/advancement/_files/images/development/presidents-circle.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold red typographic design of intertwined letters 'B' and 'C' on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, monotone, two tone, high saturation, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, negative space, cut-out
+
+#### Image 7
+
+<img src="https://www.lamar.edu/arts-sciences/_files/images/arts-sciences-departments.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female scientist in a lab coat and gloves uses a pipette, with a colleague working in the background.
+- Keywords: bright, soft, light on subject, rule of third, centered composition, audience perspective, blurred, light, transparent, pastel colors, bright colors, analogous colors, candid, portrait, interior, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.lamar.edu/_files/images/about-lu/lu-athletics.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three action shots of athletes: basketball, football, and softball players in motion during games or events.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, audience perspective, blurred, textured, solid, bright colors, complementary colors, analogous colors, action, candid, group, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, negative space
+
+#### Image 9
+
+<img src="https://www.lamar.edu/financial-aid/_files/images/veterans/compare-va-benefits.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white graphic design featuring bold letters A and B in circular frames with geometric layout and minimalistic style.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, bird eye view, solid, dark, background as frame, monotone, two tone, grayscale, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.lamar.edu/_files/images/prez-search/football-shotC.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle view of a football stadium at dusk, filled with fans in red, during a halftime performance by a marching band.
+- Keywords: bright, natural, light on subject, high angle photo, audience perspective, bird eye view, textured, blurred, gradient, bright colors, two tone, analogous colors, live stage, group, candid, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, symmetric, vanishing point
+

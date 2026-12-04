@@ -350,6 +350,91 @@ visual_term_image_urls: {}
 - When it comes to casing, the grey color speaks to the rugged durability of our product, while contrasting nicely with both chrome & black tools.
 - The Mateo logo should be embossed on the case parenthesis maintaining area of isolation and proportions while scaling.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://franchise.matcotools.com/hs-fs/hubfs/DSC05827.jpg?width=2000&amp;name=DSC05827.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in an orange cap and black jacket sits at a desk in a training room, focused on a laptop with a large screen behind him.
+- Keywords: bright, natural, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, interior, amateur, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://images.contentstack.io/v3/assets/bltab8525fe5f7bb21b/blt0178a6f0d49393eb/63bf6b1f417f263b148feead/TS16M_ProductImage_PrimaryImage_1500.jpg?width=436&amp;quality=75&amp;auto=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black socket wrench with engraved text, photographed against a plain white background in a studio setting.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://images.contentstack.io/v3/assets/bltab8525fe5f7bb21b/blt107cd758a2b04c8a/6457d9781c2220102b6e2726/MDMAXDOIP_ProductImage_PrimaryImage_1500.jpg?width=750&amp;quality=75&amp;auto=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A coiled black cable with a yellow connector and black multi-pin connectors, displayed against a solid green background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, dark, transparent, two tone, monotone, complementary colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, cut-out, high contrast, negative space
+
+#### Image 4
+
+<img src="https://images.contentstack.io/v3/assets/bltab8525fe5f7bb21b/blt7285d2eac4bd2ef1/63bf4c70d3257842d5145673/MDFLEXPROSCN_AlternateImage_01_1500.jpg?width=436&amp;quality=75&amp;auto=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black screen protector package with white text and barcode, displayed against a white background in a clean, minimalist product shot.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, bird eye view, solid, dark, transparent, monotone, two tone, grayscale, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://images.contentstack.io/v3/assets/bltab8525fe5f7bb21b/blt3a9f6458c58b806b/63beef1751de2f18e166e367/ACK6_ProductImage_PrimaryImage_1500.jpg?width=436&amp;quality=75&amp;auto=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white tube of Matco Tools Super Duty Synthetic Impact Wrench Grease against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://images.contentstack.io/v3/assets/bltab8525fe5f7bb21b/blt726145cbd1a0ba86/63bf515c73e16e380295f6d3/MT1415K_ProductImage_PrimaryImage_1500.jpg?width=436&amp;quality=75&amp;auto=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of a red and black Matco Tools power tool with three beige cutting discs on a white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, two tone, bright colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://images.contentstack.io/v3/assets/bltdf4c33e6665b67cb/blt973d164820596c6e/63bc9613b549b64ddba61944/Website_2212434_New-Category-Banners_PowerTools_mobile.jpg?branch=commerce_mvp1&amp;width=640&amp;quality=75&amp;auto=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of red and black power tools and battery packs arranged on a blue background with white borders.
+- Keywords: bright, studio, light on subject, corner shot, bird eye view, high angle photo, solid, transparent, bright colors, two tone, complementary colors, product, still-life, staged, graphic design, photorealism, incomplete art, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, cut-out
+
+#### Image 8
+
+<img src="https://franchise.matcotools.com/hs-fs/hubfs/Motorsports_Sponsorships.webp?width=314&amp;height=255&amp;name=Motorsports_Sponsorships.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four men in racing team uniforms pose together with a trophy at an NHRA event, standing behind a branded table.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, audience perspective, blurred, solid, dark, monotone, two tone, group, staged, portrait, text heavy, graphic design, photorealism, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 9
+
+<img src="https://images.contentstack.io/v3/assets/bltab8525fe5f7bb21b/blt78b901b6970bcbf9/67085cbe9165d15be1bd09b4/MTCGTOL_ProductImage_PrimaryImage_1500.jpg?width=436&amp;quality=75&amp;auto=webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange and black work glove with 'MATCO TOOLS' branding, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, two tone, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://images.contentstack.io/v3/assets/bltab8525fe5f7bb21b/bltb47e5840137d54b9/63bf65e53001941bad9ec363/SE730_ProductImage_PrimaryImage_1500.jpg?width=436&amp;quality=75&amp;auto=webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a red and silver pneumatic sander with a black sanding disc, isolated on a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, bright colors, complementary colors, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

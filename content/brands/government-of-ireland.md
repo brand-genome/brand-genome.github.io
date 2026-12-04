@@ -365,6 +365,91 @@ visual_term_image_urls: {}
 - Adobe InDesign (CC version) templates are available for the creation of business cards. The typeface Quadraat OT is required. Please do not change the size or style of typography specified.
 - Please take note of how telephone numbers are created. No brackets or full stops are used.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.gov.ie/static/images/52f856734411-a3cfe220-28e2-4aa0-bd9c-01c0796675.2e16d0ba.fill-720x480.png.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of a collaborative workspace with laptops, tablets, notebooks, and coffee on a wooden table.
+- Keywords: natural, soft, light on subject, bird eye view, high angle photo, centered composition, wood, textured, solid, monotone, analogous colors, two tone, candid, still-life, interior, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://assets.gov.ie/static/images/a1fa7c9f3807-infrastructure_report.2e16d0ba.fill-607x303.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design cover for an infrastructure report featuring a low-angle view of a blue-lit bridge with bold white text and a dark gradient background.
+- Keywords: dark, colored, light on subject, low angle photo, vertical composition, corner shot, gradient, solid, two tone, analogous colors, aquatic colors, architectural, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, vanishing point, negative space, high contrast
+
+#### Image 3
+
+<img src="https://assets.gov.ie/static/images/a80bb5950270-434b7de3d684-Main_story_Tile_Gov.2e16d0ba.fill-607x303.png.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image showing CLÁR 2026 eligibility expansion with a map of Ireland and text on a gradient background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, gradient, solid, textured, two tone, analogous colors, aquatic colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://assets.gov.ie/static/images/c2efb25b2dd4-220b196e76df-WhatsApp_Image_2026-0.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of military personnel and civilians inside a ship's control room, interacting with equipment and monitors.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, textured, blurred, dark, monotone, two tone, aquatic colors, candid, group, interior, photorealism, staged, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://assets.gov.ie/static/images/6e770e8e9c64-1fd620f4-3e15-47df-a9de-713f0aaee4.2e16d0ba.fill-720x480.png.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized map of Ireland with numbered ICT strategy points and a tagline, presented in a clean, text-heavy graphic design format.
+- Keywords: bright, light on subject, soft, bird eye view, centered composition, vertical composition, solid, transparent, light, monotone, grayscale, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://assets.gov.ie/static/images/094ee0f8911a-Publications.2e16d0ba.fill-720x480.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white paper house model sits beside a stack of papers on a wooden surface with a blurred warm background.
+- Keywords: soft, light on subject, moderate, centered composition, low angle photo, rule of third, blurred, wood, textured, monotone, two tone, grayscale, still-life, product, staged, photorealism, graphic design, illustration, shallow depth of field, bokeh effect, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://assets.gov.ie/static/images/1a727b65f94c-72b8e1d4-c7d2-4fbf-84f8-7011058a9f.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people outdoors in autumn, casually conversing, with warm sunlight and blurred greenery in the background.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, autumnal colors, analogous colors, bright colors, candid, group, amateur, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://assets.gov.ie/static/images/000554b09603-5138a54c-f583-4895-a1a6-3078e60b88.2e16d0ba.fill-720x480.jpg.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow and white school bus with 'bus scoile' and 'Bus Éireann' text, captured in natural daylight from a low angle.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, corner shot, blurred, solid, bright colors, two tone, analogous colors, product, amateur, still-life, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 9
+
+<img src="https://assets.gov.ie/static/images/0b945504f9fd-Jump_1_.2e16d0ba.fill-720x480.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image featuring the Irish government building with a pink overlay and 'Budget 2026' text.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, corner shot, gradient, solid, two tone, bright colors, complementary colors, architectural, historical, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://assets.gov.ie/static/images/ae34bc806a33-ff7d934f-668d-4cdb-bfa3-2a9c60cb6232.width-635.png.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A golden caduceus with balanced scales on a gradient background, symbolizing justice and medicine.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, gradient, solid, light, monotone, two tone, analogous colors, still-life, product, staged, illustration, graphic design, photorealism, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -316,6 +316,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://i.ytimg.com/vi/w_PY_V7xmCg/oar2.jpg?sqp=-oaymwEsCJUDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC9xg=&amp;rs=AOn4CLAxLhU5T8jz0RsSTNgbnmiVsQXKgA&amp;usqp=CCk" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand gestures over a collage of product images and dollar bills with overlaid text, creating a layered, text-heavy still-life composition.
+- Keywords: bright, natural, light on subject, high angle photo, vertical composition, point of view shot, solid, light, textured, bright colors, two tone, analogous colors, still-life, product, amateur, graphic design, text heavy, incomplete art, close up shot, partly focused subject, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 2
+
+<img src="https://i.ytimg.com/vi/o74oLg-yqJU/oar2.jpg?sqp=-oaymwEsCJUDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC9xg=&amp;rs=AOn4CLCCCDI0_Te_fs1_KJ6JqRSu6r2ffA&amp;usqp=CCk" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three giraffes in an indoor enclosure at Edinburgh Zoo, with one facing the camera and feeding baskets visible in the background.
+- Keywords: moderate, natural, light on subject, high angle photo, centered composition, audience perspective, textured, solid, light, monotone, analogous colors, candid, animal, amateur, photorealism, text heavy, typography, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://i.ytimg.com/vi/xj4g2P1QBuw/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBUka_0j4rufTAuaOxSCOIqEXTv2g" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in colorful costumes rest on a couch in a dimly lit, decorated room with red ribbons and lanterns.
+- Keywords: moderate, natural, soft, centered composition, high angle photo, audience perspective, textured, wood, dark, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, vintage, graphic design, mid shot, multiple focal points, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://i.ytimg.com/vi/eKf1zvswZsQ/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLCroaUaz790dj-ILjT1Ez5typ-hqQ&amp;usqp=CCk" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of seven people posing together indoors, arms crossed or linked, in a brightly lit office-like space with blue walls and modern ceiling.
+- Keywords: moderate, light on subject, soft, centered composition, vertical composition, audience perspective, solid, textured, light, pastel colors, bright colors, analogous colors, group, candid, amateur, photorealism, incomplete art, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 5
+
+<img src="https://i.ytimg.com/vi/Mp075vVSUGc/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLB26IJX7dsDetoVyPiRCrXCQgqqWA&amp;usqp=CCk" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman in a green hijab and blazer against a solid green background with overlaid university branding.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, light, bright colors, complementary colors, analogous colors, portrait, staged, fashion, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, cut-out
+
+#### Image 6
+
+<img src="https://i.ytimg.com/vi/t2yhPnQkF7c/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLBMssraG20dPUw0m0ZbcEhJK9WnBw&amp;usqp=CCk" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a bright green outfit performs a high kick by a pool, with a row of celebrity faces overlaid at the top.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, high angle photo, textured, wood, solid, bright colors, complementary colors, aquatic colors, action, fashion, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, cut-out
+
+#### Image 7
+
+<img src="https://i.ytimg.com/vi/LlU8mmMXTjU/oar2.jpg?sqp=-oaymwEsCJQDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC9xg=&amp;rs=AOn4CLCgUhuD34kT_CvtyybucSEkepPWtA&amp;usqp=CCk" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hands holding a colorful grid of weather-themed cartoon stickers with rainbows, suns, clouds, and lightning on a wooden background.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, high angle photo, blurred, wood, textured, bright colors, pastel colors, complementary colors, product, still-life, staged, cartoon, graphic design, illustration, fully focused subject, shallow depth of field, isolated focal point, high saturation, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://i.ytimg.com/vi/gHrVM9VUQvA/oar2.jpg?sqp=-oaymwEsCJUDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC9xg=&amp;rs=AOn4CLCjZ0nikOnstc5xCy8yql_JtAeMqw&amp;usqp=CCk" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A slice of pizza and a green soda can on a checkered tablecloth at Portobello Beach, with a blurred beach scene in the background.
+- Keywords: natural, bright, light on subject, point of view shot, audience perspective, corner shot, blurred, textured, pattern, bright colors, complementary colors, analogous colors, still-life, candid, amateur, photorealism, text heavy, typography, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://i.ytimg.com/vi/vqBveK7XZg8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBb8CVsobJlZDIMuF4V17UU2kBCgQ" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three musicians perform on a dimly lit stage with yellow ramps, under colored lights, creating a dynamic live performance scene.
+- Keywords: dark, colored, light on subject, centered composition, low angle photo, audience perspective, textured, solid, two tone, complementary colors, live stage, group, action, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://i.ytimg.com/vi/Xbp75fWEkmw/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLCv85vw2swCLkE7vfXZ7t3ASmHuoA&amp;usqp=CCk" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a maroon top sits at a wooden desk with a laptop, bookshelves behind her, and overlaid text about alumni awards.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, wood, solid, bright colors, analogous colors, complementary colors, portrait, interior, amateur, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

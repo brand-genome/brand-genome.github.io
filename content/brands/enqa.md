@@ -148,6 +148,67 @@ visual_term_image_urls: {}
 
 - Powerpoint template
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.enqa.eu/wp-content/uploads/ENQA-LDP-report-2025-211x300.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue textured background with a stylized white figure holding a telescope, above text for a leadership development program report.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, high angle photo, textured, solid, dark, monotone, two tone, aquatic colors, abstract, graphic design, still-life, illustration, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.enqa.eu/wp-content/uploads/review-guidelines-cover-768x1086.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract cover design with geometric shapes and text for ENQA Agency Reviews guidelines.
+- Keywords: bright, soft, colored, centered composition, vertical composition, corner shot, solid, gradient, bright colors, complementary colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.enqa.eu/wp-content/uploads/LDP2019-1-300x100.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, centered typographic image displaying 'LP2018' in blue serif font on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, bright colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 4
+
+<img src="https://www.enqa.eu/wp-content/uploads/ENQA-LDP-2026-300x100.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, centered typographic design featuring 'LDP2026' in bold blue letters on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, bright colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.enqa.eu/wp-content/uploads/LDP2024-1-300x100.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Blue text 'LDP2024' centered on a plain white background, clean and minimalist typography design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, bright colors, typography, graphic design, abstract, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.enqa.eu/wp-content/uploads/LDP2025--300x100.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, centered typographic design displaying 'LDP2023' in bold blue letters on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, bright colors, abstract, typography, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.enqa.eu/wp-content/uploads/LDP2021-1-300x100.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clean, centered typographic image displaying 'LP2021-22' in dark blue on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, transparent, light, monotone, two tone, grayscale, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

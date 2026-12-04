@@ -182,6 +182,83 @@ visual_term_image_urls: {}
 - Size (print) W: 23 mm H: 10 mm
 - Size (web) W: 65 px H: 28 px
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://accounts.esn.org/sites/default/files/styles/large/public/platforms/egportal.png?itok=GXyOJ_-Q" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue rectangular window with three white dots at the top and three white horizontal bars below, resembling a simplified web browser or app interface.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, monotone, bright colors, two tone, abstract, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://accounts.esn.org/themes/custom/accounts/img/coe.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue rectangular flag with a white stylized 'e' and twelve yellow stars arranged in a circle, resembling the European Union flag design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, blue, two tone, monotone, complementary colors, graphic design, abstract, still-life, typography, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://accounts.esn.org/sites/default/files/styles/large/public/platforms/esnwebshop0.png?itok=pn32C1lu" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful illustration of a shopping cart with a blue handle and orange basket on a white background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, point of view shot, solid, transparent, bright colors, complementary colors, two tone, product, still-life, graphic design, illustration, cartoon, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, high saturation
+
+#### Image 4
+
+<img src="https://accounts.esn.org/themes/custom/accounts/img/star.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, symmetrical starburst graphic with eight vibrant arms radiating from a central white circle on a transparent background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, bird eye view, solid, transparent, bright colors, complementary colors, analogous colors, abstract, still-life, product, graphic design, illustration, symmetric, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast
+
+#### Image 5
+
+<img src="https://accounts.esn.org/sites/default/files/styles/large/public/platforms/esncard.png?itok=WYLvnjim" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital mockup of an ESNcard with blue gradient and text fields, representing membership in the Erasmus Generation.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, pattern, transparent, two tone, pastel colors, aquatic colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://accounts.esn.org/themes/custom/accounts/img/eyf.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://accounts.esn.org/sites/default/files/styles/large/public/platforms/esndictionary.png?itok=Y-aQmB5H" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright blue, stylized illustration of an open book with white outlines, set against a transparent background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, monotone, bright colors, aquatic colors, abstract, graphic design, still-life, illustration, typography, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://accounts.esn.org/themes/custom/accounts/img/eu_cofunded.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue rectangular flag with twelve yellow stars arranged in a circle, representing the European Union.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, two tone, bright colors, complementary colors, still-life, product, graphic design, illustration, symmetric, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space
+
+#### Image 9
+
+<img src="https://accounts.esn.org/sites/default/files/styles/large/public/platforms/esnstar.png?itok=pKJHIM-n" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, symmetrical starburst graphic with eight rounded rectangular arms in bright, complementary colors on a white background.
+- Keywords: bright, light on subject, colored, centered composition, vertical composition, symmetric, solid, transparent, bright colors, complementary colors, analogous colors, abstract, still-life, graphic design, illustration, fully focused subject, isolated focal point, multiple focal points, high saturation, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.lindenwood.edu/wp-content/uploads/2026/05/20260519-dr-aaron-voyles-named-vice-president-of-student-affairs-300x200.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling bearded man in a suit and tie stands outdoors with a blurred green background, captured in natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, green, analogous colors, bright colors, two tone, portrait, staged, candid, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.lindenwood.edu/wp-content/uploads/2026/02/feature-academic-colleges-300x200.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students collaborate at a library table with a laptop and textbooks, surrounded by bookshelves.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, rule of third, textured, blurred, wood, analogous colors, bright colors, two tone, group, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, multiple focal points, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.lindenwood.edu/wp-content/uploads/2024/06/mba-career-opportunities.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional team of four smiling colleagues in a bright office, gathered around a table with laptops and documents.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, transparent, bright colors, analogous colors, monotone, group, portrait, staged, photorealism, graphic design, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lindenwoodlions.com/images/2026/4/25/processed-6BE725EB-CBDC-4257-9C79-BF342F170501_copy.jpg?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling athlete stands beside a digital scoreboard at an outdoor track event, with spectators and greenery in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, blurred, bright colors, analogous colors, complementary colors, portrait, candid, amateur, text heavy, photorealism, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, pixelated image, asymmetry
+
+#### Image 5
+
+<img src="https://www.lindenwood.edu/wp-content/uploads/2025/11/lindenwood-student-working.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young woman with curly hair works on a laptop in a bright, modern indoor setting with large windows in the background.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright, monotone, two tone, analogous colors, portrait, candid, interior, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.lindenwood.edu/wp-content/uploads/2026/02/feature-graduation-1024x683.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduates in caps and gowns clap during a ceremony, with audience in the blurred background.
+- Keywords: natural, soft, light on subject, audience perspective, rule of third, horizontal composition, blurred, textured, dark, monotone, two tone, candid, group, live stage, photorealism, shallow depth of field, partly focused subject, multiple focal points, high contrast, asymmetry, natural lighting
+
+#### Image 7
+
+<img src="https://www.lindenwood.edu/wp-content/uploads/2026/05/20260514-service-and-scholarship-lindenwood-announces-2026-faculty-awards-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman pose on stage at Lindenwood University, holding an Excellence in Teaching Award plaque for Trent Olsen.
+- Keywords: light on subject, soft, moderate, centered composition, audience perspective, vertical composition, textured, dark, solid, monotone, two tone, analogous colors, portrait, staged, group, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.lindenwood.edu/wp-content/uploads/2026/02/feature-about-300x200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students cheer with pom-poms and a banner for Lindenwood University's 'The Up Roar' at an outdoor event.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, audience perspective, blurred, solid, bright colors, analogous colors, two tone, candid, group, action, text heavy, graphic design, photorealism, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.lindenwood.edu/wp-content/uploads/2025/11/heritage-aerial-02-300x169.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a brick campus at sunset, surrounded by autumn trees and a vibrant orange sky.
+- Keywords: natural, bright, colored, bird eye view, high angle photo, panorama view, textured, gradient, sunset colors, autumnal colors, bright colors, landscape, architectural, sky, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, vanishing point
+
+#### Image 10
+
+<img src="https://www.lindenwood.edu/wp-content/uploads/2026/02/feature-library-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two students browse books in a library aisle, one reading while the other reaches for a book on a shelf.
+- Keywords: moderate, natural, light on subject, rule of third, centered composition, audience perspective, textured, solid, pattern, analogous colors, two tone, candid, amateur, interior, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, vanishing point
+
+
 ## Additional Properties
 
 | Property | Value |

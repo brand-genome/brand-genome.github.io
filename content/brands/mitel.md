@@ -294,6 +294,91 @@ visual_term_image_urls: {}
 
 - A typical day at Mitel? Who is the only firm to appear in Powering 2 billion business connections all five of Gartner's Magic Quadrants and more than 3 million cloud subscribers. for communications? The world wants to be more connected. More collaborative. More seamless. More mobile The answer is Mitel. From corporate telephony to unified communications to contact At Mitel, we power connections. Because our customers need it to be simpler. More center infrastructure, Mitel is powering the connections that matter. We're making modern. More secure. Find out more at mitel.com. connecting simpler and more seamless for companies across the globe Find out more at mitel.com/poweringconnections Mitel Mitel Powering connections Powering connections
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.mitel.com/sites/default/files/styles/large/public/2025-03/Contententryphotovoip3.jpg?h=bfb58b9a&amp;itok=LMzdrKO-" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses talks on the phone while working at a desk in a bright, modern home office.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, wood, bright, pastel colors, bright colors, analogous colors, portrait, candid, interior, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://www.mitel.com/sites/default/files/styles/featured/public/2025-11/shutterstock_2149633987.jpg?h=6ba1860a&amp;itok=aMju6kIl" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three professionals in a meeting, reviewing documents at a wooden table in a bright, modern office setting.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright, monotone, analogous colors, two tone, staged, group, portrait, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.mitel.com/sites/default/files/2025-03/Mitel%20Performance%20Analytics%20UC%20Security%20header.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person works at a computer with multiple monitors displaying code and data in a dimly lit, tech-focused environment.
+- Keywords: dark, colored, light on subject, point of view shot, rule of third, corner shot, blurred, gradient, monotone, aquatic colors, analogous colors, portrait, staged, interior, text heavy, graphic design, photorealism, shallow depth of field, partly focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.mitel.com/sites/default/files/2025-02/Image%20F4_mass%20notification%20shutterstock_709238470_Optimize_resized.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a yellow shirt stands on a train platform, holding a tablet and coffee, with trains visible in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, two tone, candid, portrait, street, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.mitel.com/sites/default/files/2025-04/MUG-members-660x240.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of ten people posing together outdoors on a bridge with trees and stone wall in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, horizontal composition, textured, blurred, solid, bright colors, analogous colors, pastel colors, group, portrait, amateur, photorealism, staged, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://www.mitel.com/sites/default/files/styles/medium/public/2025-04/MX%20One%20Admin%20Image.png?h=a7d47b0b&amp;itok=wah0ZsCq" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the Mitel Service Node Manager and Provisioning Manager interfaces showing successful admin user addition.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, product, abstract, still-life, text heavy, graphic design, typography, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.mitel.com/sites/default/files/styles/large/public/2025-03/Advise_Header_A3-690x360.png?h=c2c19c39&amp;itok=kVB3dRJK" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a meeting around a table in a modern office with large windows and natural light.
+- Keywords: natural, soft, light on subject, framed image, audience perspective, rule of third, blurred, transparent, bright, monotone, analogous colors, low saturation, candid, group, interior, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, multiple focal points, negative space, asymmetry, silhouette
+
+#### Image 8
+
+<img src="https://www.mitel.com/sites/default/files/2025-03/Healthcare_Masked%20581x409.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man sits on a couch, holding a tablet showing a doctor during a video call, in a cozy home setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, high angle photo, blurred, textured, wood, bright colors, analogous colors, candid, portrait, interior, photorealism, live stage, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.mitel.com/sites/default/files/2026-04/MiCC%20Header%20500x500.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three call center agents wearing headsets work at desks in a bright, modern office environment.
+- Keywords: bright, soft, light on subject, rule of third, audience perspective, vertical composition, blurred, solid, light, pastel colors, analogous colors, bright colors, candid, group, portrait, photorealism, staged, graphic design, shallow depth of field, partly focused subject, multiple focal points, asymmetry, high saturation, negative space
+
+#### Image 10
+
+<img src="https://play.vidyard.com/g2dLz4T6T3VNBdS2opKgCa.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of professionals interact in a bright, modern office with plants, desks, and data displays, conveying collaboration and positivity.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, transparent, blurred, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, graphic design, text heavy, multiple focal points, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

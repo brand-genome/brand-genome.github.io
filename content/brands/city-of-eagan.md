@@ -323,3 +323,88 @@ visual_term_image_urls: {}
 ##### Name Badge Guidelines
 
 - Name badges are typically set on a white or light metallic background utilizing the two color logo in a vertical orientation (for staff) or a horizontal orientation (for City Council and Mayor).
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/11/Image-0182-1280x645.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle view of a modern sports complex with people walking, directional signs, and a large Miller Lite can under a partly cloudy sky.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, audience perspective, textured, solid, bright colors, analogous colors, complementary colors, architectural, candid, street, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 2
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/11/NSA-Nov-MOA-Still-1-1280x647.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of the Mall of America entrance featuring a colorful star sculpture, modern glass buildings, and large retail billboards.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, audience perspective, textured, transparent, bright colors, complementary colors, analogous colors, architectural, street, candid, typography, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/08/Vikings-Training-Camp-1280x591.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Fans in purple jerseys watch a football practice on a sunny day at a stadium with a modern building in the background.
+- Keywords: bright, natural, light on subject, panorama view, audience perspective, high angle photo, textured, solid, bright colors, complementary colors, analogous colors, candid, amateur, group, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, high saturation, asymmetry
+
+#### Image 4
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/10/Arb-4-300x199.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stone-framed sign for the University of Minnesota Landscape Arboretum with pumpkins and autumn trees in the background.
+- Keywords: natural, bright, light on subject, centered composition, framed image, low angle photo, textured, blurred, background as frame, autumnal colors, bright colors, analogous colors, landscape, botanical, still-life, text heavy, typography, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/11/Play-Area_TCPO-2022-Credit-@MinneMama-Adventures-1280x734.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children play on a log structure in a plaza outside Market Hall, with adults nearby and outdoor seating under umbrellas.
+- Keywords: natural, moderate, soft, audience perspective, rule of third, centered composition, textured, solid, bright, bright colors, analogous colors, complementary colors, candid, street, amateur, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/09/130727516_10157297206677237_7477525648751507276_n-1280x853.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A well-lit hotel room with a king bed, desk, TV, and sunset-themed wall art, showcasing modern interior design.
+- Keywords: bright, soft, light on subject, corner shot, audience perspective, centered composition, textured, solid, light, sunset colors, analogous colors, bright colors, interior, staged, architectural, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/08/MOA-Rollercoaster_Credit-Mall-of-America-2-480x480.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people joyfully riding a roller coaster with arms raised, captured in a circular frame with a blurred amusement park background.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, group, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, motion capture, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/09/MOA-Kids-Shopping-Replacement_Credit-Mall-of-America-1280x934.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A family of four walks together in a colorful indoor amusement park, smiling and enjoying the vibrant surroundings.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, rule of third, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/10/Pizza-Box-768x576.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a Football Pizza box featuring a football-shaped pizza, bold text, and social media details.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, light, textured, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 10
+
+<img src="https://enjoyeagan.com/wp-content/uploads/2025/09/Vikings-HQ-2-1280x828.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern architectural building with large glass windows and a blue mural, surrounded by landscaping and parking area.
+- Keywords: bright, natural, light on subject, low angle photo, corner shot, centered composition, solid, textured, transparent, monotone, two tone, analogous colors, architectural, interior, still-life, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, cut-out, high contrast, asymmetry
+

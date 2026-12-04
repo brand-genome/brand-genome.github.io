@@ -79,6 +79,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2015/06/core_and_crust_from_swarm/15466756-1-eng-GB/Core_and_crust_from_Swarm_card_medium.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful abstract illustration of Earth surrounded by orbiting satellites and magnetic field lines against a dark background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, solid, dark, transparent, bright colors, complementary colors, galaxy colors, abstract, illustration, graphic design, asymmetry, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2025/07/earth_from_space_as_seen_by_slawosz_uznanski-wisniewski/26792392-1-eng-GB/Earth_from_space_as_seen_by_Slawosz_Uznanski-Wisniewski_article.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A breathtaking view of Earth from space, showcasing the planet's curvature, clouds, and sunlight glare against the dark void.
+- Keywords: bright, natural, light glare, bird eye view, fish eye view, point of view shot, dark, textured, gradient, aquatic colors, analogous colors, bright colors, landscape, sky, abstract, photorealism, incomplete art, wave pattern, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2025/10/hu_infoter_50y/26936968-1-eng-GB/HU_Infoter_50Y_pillars.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals on stage during a ceremony celebrating the 50th anniversary of the European Space Agency, with one receiving a document.
+- Keywords: bright, light on subject, studio, centered composition, audience perspective, vertical composition, gradient, blurred, solid, bright colors, analogous colors, galaxy colors, group, staged, live stage, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2025/10/ariane_6_fairing_getting_its_sentinel-1d_sticker/26945874-2-eng-GB/Ariane_6_fairing_getting_its_Sentinel-1D_sticker_card_medium.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Technicians in clean suits inspect a large white rocket in a bright, clean assembly hall with visible ESA branding.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, framed image, solid, textured, monotone, bright colors, two tone, architectural, product, interior, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2012/12/mars/12175122-1-eng-GB/Mars_card_medium.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A photorealistic image of Mars against a dark background, showcasing its surface features and polar ice caps.
+- Keywords: natural, light on subject, moderate, centered composition, vertical composition, bird eye view, solid, dark, transparent, monotone, autumnal colors, analogous colors, landscape, sky, abstract, photorealism, illustration, graphic design, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/05/2026_2028_solar_eclipses_crossing_spain/27267175-1-eng-GB/2026_2028_solar_eclipses_crossing_Spain_card_medium.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic map showing paths of total and annular solar eclipses in North America in 2026, 2027, and 2028, with text overlays and ESA branding.
+- Keywords: dark, moderate, natural, bird eye view, centered composition, vertical composition, solid, textured, monotone, two tone, landscape, sky, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/06/earth_from_space_baku_azerbaijan/27309506-1-eng-GB/Earth_from_Space_Baku_Azerbaijan_pillars.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Satellite view of a coastal region with vibrant blue waters and reddish landmass, showing natural patterns and textures.
+- Keywords: natural, bright, moderate, bird eye view, vertical composition, high angle photo, gradient, textured, dark, aquatic colors, complementary colors, bright colors, landscape, abstract, historical, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2019/10/esa_shop/21094027-5-eng-GB/ESA_Shop_card_medium.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two people modeling ESA-branded t-shirts against a starry galaxy background in a studio setting.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, dark, galaxy colors, bright colors, complementary colors, staged, portrait, product, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2020/02/water_bed_for_dry_immersion_at_medes/21848699-3-eng-GB/Water_bed_for_dry_immersion_at_Medes_card_medium.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hospital scene with a patient resting in bed, medical staff attending to another bed, and blue linens covering the beds.
+- Keywords: bright, light on subject, soft, high angle photo, centered composition, vertical composition, solid, light, textured, monotone, aquatic colors, two tone, candid, interior, staged, photorealism, incomplete art, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2004/04/europa_at_euro_space_centre_belgium/9539134-4-eng-GB/Europa_at_Euro_Space_Centre_Belgium_pillars.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large rocket on display outside the Euro Space Center building under a cloudy sky.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, rule of third, solid, textured, light, monotone, two tone, grayscale, architectural, historical, still-life, photorealism, vintage, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

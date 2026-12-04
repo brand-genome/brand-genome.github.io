@@ -330,3 +330,88 @@ visual_term_image_urls: {}
 - • The Trademark symbol (™) belonging to product names is only used in headings and product labelling, never in body text.
 - • Headings are written with the first letter in upper case and the remainder in lower case, never all in upper case.
 - • We do not use full stops in headings.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://interspiro.com/Files/Images/Spirocom/spirocom_specifications_interspiro.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up studio shot of a black and red Interspiro respirator mask with labeled features against a dark background.
+- Keywords: studio, soft, light on subject, close up shot, centered composition, vertical composition, solid, dark, blurred, monotone, two tone, complementary colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://interspiro.com/Files/Images/Ecom/Products/tools-reg-reserve_1.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technical illustration of various tools and components, numbered and color-coded for different product variants and applications.
+- Keywords: bright, light on subject, studio, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, illustration, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://interspiro.com/Files/Images/Pyramid_EN.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful pyramid diagram with three labeled layers: Tools, Routines and flows, Knowledge and insight.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, bright colors, analogous colors, autumnal colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 4
+
+<img src="https://interspiro.com/Files/Images/Ecom/Products/M-40_1.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A disassembled safety or rescue device with yellow straps, orange bag, clear components, and a red-labeled part, laid out on a white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, bright colors, complementary colors, analogous colors, product, still-life, staged, photorealism, incomplete art, graphic design, fully focused subject, isolated focal point, wide angle shot, cut-out, high contrast, negative space
+
+#### Image 5
+
+<img src="https://interspiro.com/Files/Images/Ecom/Products/Respire-filter_1.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black full-face respirator mask with a clear visor and blue connector, shown against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 6
+
+<img src="https://interspiro.com/Files/Images/Ecom/Products/40000-01_2.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An open cardboard box filled with silver packets, photographed against a white background in a studio setting.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, light, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, cut-out, negative space, high contrast
+
+#### Image 7
+
+<img src="https://interspiro.com/Files/Images/Divator/divator_top_right_interspiro2.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Underwater scene with diver silhouetted against ice ceiling, illuminated by natural light filtering through blue water.
+- Keywords: natural, soft, light on subject, worm eye view, low angle photo, point of view shot, gradient, blurred, dark, aquatic colors, monotone, analogous colors, underwater, action, landscape, photorealism, silhouette, negative space, wide angle shot, partly focused subject, multiple focal points, low contrast
+
+#### Image 8
+
+<img src="https://interspiro.us/wp-content/uploads/2023/09/4H8A3955-480x320.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a scuba diving helmet and gear resting on a rocky cave surface, illuminated by artificial light in a dark, textured environment.
+- Keywords: dark, light on subject, colored, low angle photo, centered composition, point of view shot, textured, blurred, monotone, analogous colors, still-life, underwater, product, photorealism, incomplete art, staged, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://interspiro.com/Files/Images/Ecom/Products/tools-mask_1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A technical diagram illustrating tools and components for Inspire, Respire, S, Divator, and Spiromatic models with color-coded variant indicators.
+- Keywords: bright, light on subject, studio, centered composition, vertical composition, bird eye view, solid, transparent, light, grayscale, monotone, two tone, product, still-life, graphic design, illustration, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://interspiro.com/Files/Images/Ecom/Products/PAC_2.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Interspiro diving regulator with a pressure gauge, green indicator lights, and a metallic connector, photographed against a white background.
+- Keywords: studio, bright, light on subject, high angle photo, centered composition, point of view shot, solid, transparent, monotone, two tone, dark, product, still-life, staged, photorealism, vintage, text heavy, fully focused subject, close up shot, isolated focal point, cut-out, high contrast, negative space
+

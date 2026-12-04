@@ -73,6 +73,83 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.unicefusa.org/sites/default/files/styles/card_teaser_600_x_338/public/2023-07/gala2023smilingakimbo.jpg.webp?itok=cAYSpArw" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling child in a red traditional outfit stands confidently with hands on hips, against a blurred outdoor background.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, blurred, textured, dark, bright colors, analogous colors, complementary colors, portrait, candid, street, photorealism, vintage, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.unicefusa.org/sites/default/files/styles/card_teaser_600_x_338/public/2026-06/MADAGASCAR.jpg.webp?itok=4EEiXeI0" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young girl in a white dress holds a soccer ball in a sandy outdoor setting with simple structures in the background.
+- Keywords: natural, bright, light on subject, centered composition, eye level, audience perspective, textured, blurred, solid, monotone, pastel colors, low saturation, portrait, candid, street, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.unicefusa.org/sites/default/files/styles/card_teaser_600_x_338/public/2025-06/UN0852950.jpg.webp?itok=K60gFe8x" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A baby wearing a light blue bib is held by an adult, looking up with a gentle smile, in a softly lit, intimate setting.
+- Keywords: natural, soft, light on subject, centered composition, point of view shot, vertical composition, blurred, dark, textured, pastel colors, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.unicefusa.org/sites/default/files/styles/card_teaser_600_x_338/public/UN0399483.jpg.900w_0.jpg.webp?itok=qifTqKNp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A child receives oral medicine from an adult's hand, with a blue cooler and wooden furniture in the background.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, high angle photo, textured, wood, blurred, bright colors, analogous colors, candid, portrait, street, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, fully focused subject, asymmetry, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.unicefusa.org/sites/default/files/styles/card_teaser_600_x_338/public/2026-06/UNI1001024.jpg.webp?itok=URcNjpFV" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: UNICEF aid packages being loaded onto a cargo plane at an airport under a bright sky.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, blurred, textured, bright colors, analogous colors, two tone, candid, action, documentary, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.unicefusa.org/sites/default/files/styles/card_teaser_600_x_338/public/2026-06/IDOP_carousel_small_04.jpg.webp?itok=B04UdxGb" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young girl in a vibrant orange and red sari jumps rope outdoors under a clear blue sky, with another child in the background.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, solid, blurred, bright colors, analogous colors, autumnal colors, candid, action, portrait, photorealism, incomplete art, asymmetry, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.unicefusa.org/sites/default/files/styles/card_teaser_600_x_338/public/2026-06/UNI946674.jpg.webp?itok=IO3gvxQv" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A young boy holds a baby in a green hoodie, both smiling, in a simple room with supplies and posters in the background.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, textured, solid, light, bright colors, analogous colors, two tone, candid, portrait, amateur, photorealism, incomplete art, text heavy, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.unicefusa.org/sites/default/files/styles/homepage_hero_1600_x_1066/public/2026-03/UNI901340.jpg.webp?itok=ToLPedy7" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in black holds a child in a pink hoodie outside a tent, conveying a moment of quiet intimacy in a modest setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, dark, monotone, pastel colors, analogous colors, portrait, candid, street, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, asymmetry, low saturation, negative space
+
+#### Image 9
+
+<img src="https://www.unicefusa.org/sites/default/files/styles/card_teaser_600_x_338/public/2024-06/UNI535986.JPG.BetterBanner.JPG.webp?itok=DPN7gaYO" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling women in a classroom, one holding a ruler, standing before a chalkboard with writing.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, audience perspective, textured, dark, solid, bright colors, complementary colors, analogous colors, portrait, group, candid, photorealism, text heavy, typography, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

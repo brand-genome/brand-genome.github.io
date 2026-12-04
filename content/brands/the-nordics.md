@@ -240,3 +240,64 @@ visual_term_image_urls: {}
 - Sticker Kich co duong kinh = 50mm Be tron Nguoi uoc tang: Khach hang Vi tri: at tai quay le tan, ban cho.
 - Decal dan Kich co 120x170 mm Bo tron 4 goc Nguoi xem: oi tac Vi tri: Dan tai quay le tan Khi co khach hang, oi tac se quet ma QR vao Zalo OA de day thong tin cho HENO.
 - Brochure gap 3 Kich co 200 x 113,5 mm Bia in C200
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.cornersun.com/wp-content/uploads/2022/04/finland.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic night sky with vibrant green aurora borealis over a snow-covered tree and dark landscape.
+- Keywords: natural, colored, soft, panorama view, rule of third, low angle photo, gradient, textured, dark, analogous colors, aquatic colors, monotone, landscape, sky, photorealism, illustration, incomplete art, wide angle shot, partly focused subject, multiple focal points, long exposure, high contrast, negative space
+
+#### Image 2
+
+<img src="http://www.cornersun.com/wp-content/uploads/2022/04/denmark.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a busy marina with boats docked on both sides and people enjoying the water on a sunny day.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, audience perspective, textured, blurred, bright colors, aquatic colors, analogous colors, candid, landscape, street, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, partly focused subject, vanishing point, high contrast, asymmetry
+
+#### Image 3
+
+<img src="http://www.cornersun.com/wp-content/uploads/2022/04/sweden.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic sunset view of a historic cityscape with prominent spires, waterways, and warm golden lighting.
+- Keywords: natural, soft, colored, bird eye view, panorama view, high angle photo, textured, blurred, gradient, sunset colors, analogous colors, warm tones, landscape, architectural, historical, photorealism, vintage, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, vanishing point, symmetric
+
+#### Image 4
+
+<img src="http://www.cornersun.com/wp-content/uploads/2022/04/faroes.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic view of a grassy hillside overlooking a calm body of water with distant mountains under a soft, overcast sky.
+- Keywords: natural, soft, moderate, panorama view, centered composition, high angle photo, textured, gradient, blurred, pastel colors, analogous colors, sunset colors, landscape, sky, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, long exposure, low contrast, negative space
+
+#### Image 5
+
+<img src="http://www.cornersun.com/wp-content/uploads/2022/04/norway.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mirrored landscape of boats on calm water, reflecting mountains and sky, with stone walls on the right.
+- Keywords: natural, soft, moderate, altered perspective, panorama view, bird eye view, textured, gradient, blurred, aquatic colors, analogous colors, complementary colors, landscape, still-life, abstract, photorealism, incomplete art, wide angle shot, multiple focal points, fully focused subject, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="http://www.cornersun.com/wp-content/uploads/2022/04/iceland.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view through textured rock formations framing a distant mountain peak under a bright sky.
+- Keywords: natural, soft, moderate, framed image, low angle photo, centered composition, textured, background as frame, dark, monotone, aquatic colors, grayscale, landscape, architectural, abstract, photorealism, incomplete art, wide angle shot, multiple focal points, partly focused subject, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="http://www.cornersun.com/wp-content/uploads/2022/04/greenland.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A snowy landscape with colorful houses scattered across a hillside, viewed from above in a panoramic shot.
+- Keywords: natural, bright, soft, bird eye view, panorama view, high angle photo, solid, textured, light, bright colors, complementary colors, two tone, landscape, architectural, still-life, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+

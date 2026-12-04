@@ -307,3 +307,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://shopjura.ca/cdn/shop/products/IMG-20200204-091025.jpg?v=1580825448&amp;width=900" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek, curved black-framed object with a minimalist leaf design on a white surface, photographed in bright studio lighting.
+- Keywords: bright, studio, soft, high angle photo, corner shot, centered composition, solid, light, monotone, grayscale, two tone, product, still-life, staged, graphic design, illustration, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://shopjura.ca/cdn/shop/products/Kaffee_loffel_packshot.jpg?v=1569869834&amp;width=1080" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek stainless steel spoon with engraved text on a plain white background, photographed in studio lighting.
+- Keywords: studio, light on subject, bright, centered composition, horizontal composition, point of view shot, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://shopjura.ca/cdn/shop/products/PJU73304.jpg?v=1738802398&amp;width=900" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark gray cylindrical object with a flared base, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, cut-out
+
+#### Image 4
+
+<img src="https://shopjura.ca/cdn/shop/products/62212-00-1.jpg?v=1579278421&amp;width=900" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black, curved rectangular object with a cutout, photographed against a white background in a studio setting.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, high angle photo, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://shopjura.ca/cdn/shop/files/W8_1.jpg?v=1736987550&amp;width=900" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek, modern coffee machine with a digital display and two filled glasses, set against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://cam.jura.com/-/media/global/images/professional-products/navigation-menue-overview-prof/nav_menue_overview_accessories_prof.jpg?h=300&amp;hash=DD73FC2E017FBB279141FE5A1E1C88AE" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek coffee machine with accessories and a latte, displayed on a white surface against a neutral background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 7
+
+<img src="https://cee.jura.com/-/media/global/images/professional-products/navigation-menue-overview-prof/nav_menue_overview_accessories_prof.webp?mw=420&amp;hash=BE98236B1C6045B0F4BBF1F0C3D938A6" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black coffee machine with a latte on a saucer, displayed against a clean white background in a studio setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, symmetric, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast
+
+#### Image 8
+
+<img src="https://shopjura.ca/cdn/shop/products/giga6_alu_us_image_12_4c2f72da-9fe0-4c60-8660-968c6abcf227.jpg?v=1639772871&amp;width=1080" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black coffee machine with a glass of espresso and coffee beans on top, set against a minimalist light gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, gradient, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://www.jura.fr/wp-content/uploads/2021/07/210701101922-225x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man smiles at the camera against a branded patterned backdrop in a studio portrait setting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, solid, light, monotone, two tone, grayscale, portrait, staged, professional, text heavy, graphic design, typography, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://tr.jura.com/-/media/global/images/home-products/j-line-2022/j8-piano-black/image-gallery/j8_piano_black_ea_image10.webp?mw=700&amp;hash=4865A8938E3ABE4BE71EB34BAAAC60AF" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek black and silver Jura coffee machine with a digital display, shown in a studio setting with soft lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, gradient, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+

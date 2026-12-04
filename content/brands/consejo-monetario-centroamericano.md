@@ -258,3 +258,88 @@ visual_term_image_urls: {}
 - La Identidad Visual (IV) se define como la manifestación física de una institución y se expresa a través de un imagotipo, diseño, tipografía y colores. A su vez esta permite reflejar la filosofía y valores de la entidad.
 - La IV implica per se la uniformidad visual facilitando el reconocimiento de una institución, su diferenciación y memorización en la conciencia del público. Asimismo, ayuda a que los miembros de una institución refuercen su sentido de pertenencia.
 - A partir del imagotipo original, se rescata el sol emblemático de la moneda conmemorativa centroamericana e integra 6 estrellas de color azul que representan a los países miembros del CMCA, asimismo el concepto de integración regional. El sol se asocia a la vitalidad de un organismo que contribuye a movilizar los esfuerzos de integración monetaria y financiera. Además se vincula a la claridad y confianza, elementos fundamentales en la gestión de los bancos centrales. Cabe señalar que el sol naciente en otras culturas como la japonesa, es un signo de buen augurio, que también puede asociarse a la esperanza del crecimiento económico y mejores condiciones de vida para los ciudadanos de Centroamérica y República Dominicana. Adicionalmente, el color oro del sol evoca el prestigio. Por su parte, el azul de las estrellas se asocia también al concepto de estabilidad. El nombre del CMCA está ubicado en la parte inferior del imagotipo. Se usa la tipografía Futura Md BT porque esta proyecta una identidad fuerte y sugiere confianza.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.secmca.org/wp-content/uploads/2019/02/PS_5915-2-683x1024.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a blue suit poses confidently against a dark background in a studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, dark, blurred, monotone, analogous colors, portrait, staged, professional, photorealism, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, artificial shadow
+
+#### Image 2
+
+<img src="https://www.secmca.org/wp-content/uploads/2026/06/03062026w-300x222.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Line graph showing Nicaragua's monthly economic activity index variation from 2021 to 2026, with original and trend-cycle series.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.secmca.org/wp-content/uploads/2026/05/18052026w-300x213.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Line graph showing Honduras' monthly economic activity index with original and trend-cycle series from 2021 to 2026.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, grayscale, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.secmca.org/wp-content/uploads/2019/02/Notas-economicas-300x200.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized abstract graphic with layered line charts, bar graphs, and wave patterns on a teal gradient background.
+- Keywords: bright, soft, colored, centered composition, vertical composition, altered perspective, gradient, pattern, textured, monotone, analogous colors, aquatic colors, abstract, graphic design, still-life, illustration, wave pattern, fully focused subject, multiple focal points, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.secmca.org/wp-content/uploads/2026/04/Foto-1-e1776264781577-1024x399.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal group photo of professionals in suits with flags, alongside a video call inset and text about technology and innovation.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, textured, pattern, solid, bright colors, complementary colors, analogous colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.secmca.org/wp-content/uploads/2026/04/04-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman speaks at a podium during a formal event with multiple flags and a presentation screen in the background.
+- Keywords: light on subject, moderate, soft, audience perspective, centered composition, point of view shot, blurred, solid, textured, bright colors, complementary colors, analogous colors, candid, live stage, group, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.secmca.org/wp-content/uploads/2026/05/01-300x225.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of formally dressed men posing in front of national flags in a well-lit indoor setting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, monotone, analogous colors, bright colors, group, portrait, staged, photorealism, symmetric, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.secmca.org/wp-content/uploads/2026/03/P1000620-scaled.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men in suits seated at a conference table with laptops, microphones, and nameplates, attentively listening during a formal meeting.
+- Keywords: moderate, natural, light on subject, audience perspective, rule of third, horizontal composition, solid, textured, light, monotone, two tone, analogous colors, group, candid, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, asymmetry, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.secmca.org/wp-content/uploads/2026/03/4-1-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional meeting in a conference room with attendees seated at long tables, laptops, and floral arrangements.
+- Keywords: moderate, natural, light on subject, audience perspective, high angle photo, rule of third, solid, textured, light, monotone, analogous colors, pastel colors, candid, group, interior, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, asymmetry, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.secmca.org/wp-content/uploads/2026/03/Resultados-macroeconomicos-300x166.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A table displaying macroeconomic results and forecasts for Central American countries for 2025 and 2026, including growth and inflation data.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, light, transparent, monotone, grayscale, two tone, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+

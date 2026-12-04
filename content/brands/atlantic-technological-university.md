@@ -398,6 +398,91 @@ visual_term_image_urls: {}
 - A .mov file with an alpha channel (transparency), and a number of worked examples are in the Brand Assets folder.
 - Profile icons and backgrounds have been created for use on social, supplied along with original files so that they can be developed further over time.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.atu.ie/app/uploads/2024/11/maura-mcnally-640x0-c-default.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a pinstripe suit and white legal collar stands in front of a wooden wall with engraved text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, wood, textured, blurred, two tone, monotone, analogous colors, portrait, staged, professional, photorealism, text heavy, typography, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.atu.ie/app/uploads/2024/10/ofpd-student-on-train-640x0-c-default.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman works on a laptop inside a modern train, surrounded by empty seats and large windows showing greenery outside.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, transparent, textured, analogous colors, bright colors, two tone, candid, portrait, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.atu.ie/app/uploads/2024/10/ofpd-students-working-at-laptop-in-cafe-2850x0-c-default.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women collaborate on a laptop in a bright, modern café with plants and warm seating.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, solid, bright colors, analogous colors, autumnal colors, candid, interior, group, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high saturation, negative space
+
+#### Image 4
+
+<img src="https://www.atu.ie/app/uploads/2024/10/general-students-walking-by-trees-e1763740401390-640x0-c-default.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four smiling students walk outdoors under green trees, wearing casual clothes and backpacks, with one in a purple ATU hoodie.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, group, candid, portrait, photorealism, text heavy, typography, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.atu.ie/app/uploads/2024/11/ofpd-study-room-640x0-c-default.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people collaborating at a table with a laptop and notebooks, near a large window with a view of buildings and greenery.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, transparent, analogous colors, bright colors, monotone, candid, group, interior, photorealism, staged, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.atu.ie/app/uploads/2024/11/1916-busary-students-walking-campus-640x0-c-default.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young adults walking outdoors on a sunny day, surrounded by green trees and modern architecture.
+- Keywords: natural, bright, light on subject, rule of third, panorama view, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.atu.ie/app/uploads/2024/09/52136188694_56de6e5531_k-640x0-c-default.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young adults walking together on a sunny day along a paved path surrounded by green trees and shrubs.
+- Keywords: natural, bright, light on subject, rule of third, framed image, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://staffhub.atu.ie/assets/staffhub_newsimage.7ef2395c.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design image with 'IT Services Security' text over a blurred, colorful laptop background.
+- Keywords: colored, dark, light on subject, corner shot, centered composition, high angle photo, blurred, gradient, sunset colors, bright colors, complementary colors, product, abstract, still-life, typography, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.atu.ie/app/uploads/2024/12/52791935727_f081411350_6k-scaled-e1757599353262-640x0-c-default.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in an orange beanie and denim jacket sits on a couch with a laptop, holding a pen, in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, solid, bright colors, analogous colors, autumnal colors, portrait, candid, interior, photorealism, incomplete art, wave pattern, fully focused subject, shallow depth of field, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.atu.ie/app/uploads/2024/11/54088173648_3817a479e3_k-640x0-c-default.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with dreadlocks and glasses sits on a blue chair, engaging in conversation with two others in a brightly lit, modern indoor setting.
+- Keywords: natural, soft, light on subject, point of view shot, audience perspective, rule of third, blurred, solid, bright, bright colors, analogous colors, complementary colors, candid, group, portrait, photorealism, illustration, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

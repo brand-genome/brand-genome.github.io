@@ -164,3 +164,88 @@ visual_term_image_urls: {}
 ##### Photography Style
 
 - Emotive | Subject | Style Trustworthy Approachable Authentic Lively | Lifestyle Not Camera Aware | Bright & Bold Color Contrast faces not important. human presence is. | True to Color
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/az3stxsro5h5/6YwPG36m1ieyxTVxf1MCCb/5bd5b06b28124b8745152f7a8bb4864e/World_Cup.png?w=900&amp;h=800&amp;q=50&amp;fm=webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four men celebrating enthusiastically at a bar, waving flags, with drinks and snacks on the table, set against a vibrant gradient background.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, framed image, gradient, solid, blurred, bright colors, complementary colors, sunset colors, group, candid, action, photorealism, graphic design, cut-out, fully focused subject, mid shot, multiple focal points, high saturation, high contrast
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/az3stxsro5h5/4XQs4Bejf68QR3bfn92II4/4dd53109c353bc1bb370c9310f93dcdd/Dec15-An_Influencers_Guide_to_Working_with_Brands-Horizontal.png?w=920&amp;h=800&amp;q=50&amp;fm=webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a smartphone displaying an Instagram post featuring a skincare product against a green, sunlit background.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, vertical composition, blurred, textured, light, pastel colors, bright colors, analogous colors, product, candid, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/nfpsrlop6sws/3FN2J192MMAaHer9rH1xGi/af755fac56cf5c9e9e1533c28ebfd349/dallas-mavericks-hero.png?w=1136&amp;h=960&amp;q=80&amp;fm=webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a Dallas Mavericks t-shirt with number 88, set against a bright yellow background with a blue text label.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, corner shot, solid, transparent, bright colors, complementary colors, aquatic colors, portrait, fashion, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, mid shot, cut-out, high saturation, negative space
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/nfpsrlop6sws/5x2nqQ8wLZJoqxkrj5s4mO/4d3839c74909ab0ff721c505f910defb/Matthew_Anger_1__1_.png?w=240&amp;h=240&amp;q=50&amp;fm=webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands by a lake in a park, wearing a gray sweater and jeans, with trees and a bridge in the blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, light, monotone, two tone, autumnal colors, portrait, candid, amateur, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, low saturation, low contrast, negative space
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/nfpsrlop6sws/1wwsZj4PRQwbClss547h7g/f4acb975b0e86a8183b8e9130036d20f/Leah-Hydzik.png?w=300&amp;h=301&amp;q=50&amp;fm=webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with blonde hair in a blue top, framed in a circular crop against a brick wall background.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, textured, pattern, background as frame, bright colors, complementary colors, analogous colors, portrait, staged, beauty, photorealism, graphic design, cut-out, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/nfpsrlop6sws/3JsDRfFIyCg57MB3YTGNax/cfab6a0c4ade2d865d3dd8df5f8f8568/mondele_z-campaign-post.jpg?w=720&amp;h=900&amp;q=50&amp;fm=webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a snowy landscape enjoys Oreo Thins Bites, holding the product while snow falls around her.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, blurred, textured, light, monotone, two tone, bright colors, candid, portrait, product, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/nfpsrlop6sws/6MQ9fmEy4Jiee1wSWdsy57/28f87eeb6736a97e2b753afd2258843e/rosefield-hero.png?w=1136&amp;h=960&amp;q=80&amp;fm=webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylish woman with curly hair poses against a bright yellow background, wearing a watch and layered sleeves, with the brand 'ROSEFIELD' overlaid.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, corner shot, solid, transparent, bright colors, autumnal colors, complementary colors, portrait, fashion, beauty, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, cut-out
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/nfpsrlop6sws/qiCbxkipeARvkstoUd3FE/af9adb3e6306da933040260a0c80a1a9/goldilocks-steph-snelling.jpeg?w=800&amp;h=800&amp;q=50&amp;fm=webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long brown hair in a floral dress stands in a garden with a wooden fence and greenery, softly lit by natural light.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, textured, wood, analogous colors, bright colors, autumnal colors, portrait, candid, botanical, photorealism, vintage, illustration, shallow depth of field, bokeh effect, fully focused subject, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/nfpsrlop6sws/4PLKalQ2qPAK9uM2R0nKjC/3f3364f20c687ccace7ca413334f9225/Pinterest_Predicts_-_Horizontal.png?w=920&amp;h=800&amp;q=80&amp;fm=png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant collage of fashion portraits featuring bold jewelry, colorful backgrounds, and expressive styling.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, corner shot, solid, gradient, bright colors, complementary colors, pastel colors, fashion, portrait, beauty, graphic design, photorealism, incomplete art, close up shot, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://later.com/static/ea7fe11b228ef21b73158040599b7b68/948e4/avocado-pattern.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in an avocado-patterned top holds avocado halves over her eyes, smiling playfully in a bright, modern indoor setting.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, dark, textured, bright colors, complementary colors, analogous colors, portrait, fashion, candid, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+

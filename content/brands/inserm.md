@@ -213,6 +213,91 @@ visual_term_image_urls: {}
 - Le logo Inserm s’appuie toujours sur l’axe médian.
 - Le logo Inserm s’appuie sur l’axe médian.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/2024/11/Inserm_FGuenet_Prix2024_JonathanBernard-300x300.jpg.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a blue shirt stands in a hallway, looking over his shoulder, with a blurred background and soft natural lighting.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, vertical composition, blurred, textured, light, monotone, analogous colors, portrait, candid, staged, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, vanishing point, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/2017/07/Inserm_HepatiteB_EBref3-288x206.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based graphic with a light blue background listing prevention methods: vaccination, screening, and contamination risk reduction.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, light, pastel colors, monotone, two tone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/inserm-51320-300x200.jpg.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of organized rows of white and transparent labeled components on a dark surface, creating a structured, industrial aesthetic.
+- Keywords: soft, light on subject, moderate, high angle photo, corner shot, altered perspective, blurred, textured, dark, grayscale, monotone, two tone, product, still-life, abstract, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, vanishing point, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/2025/07/Inserm_FGuenet_MCPloy-630x630.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with curly blonde hair and red glasses, wearing a denim shirt, captured in natural light with a blurred background.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, bright colors, analogous colors, complementary colors, portrait, candid, amateur, photorealism, vintage, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 5
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/2025/10/Inserm_FGuenet_SarahZohar-630x630.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with glasses and wavy hair poses against a solid blue background in a studio portrait with soft lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, bright, two tone, complementary colors, bright colors, portrait, staged, beauty, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/2026/03/Inserm_magazine68_couv-630x810.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A magazine cover illustrating space as a health laboratory, featuring a petri dish with Earth and a satellite, set against a green gradient background with text highlights.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, textured, pattern, bright colors, complementary colors, galaxy colors, illustration, graphic design, abstract, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/inserm-fguenet-equipevgabelica-300x300.jpg.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six individuals posed against a solid red background in a grid layout, each in a studio-style portrait with even lighting.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, colored, monotone, bright colors, complementary colors, portrait, staged, group, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/2025/10/Inserm_FGuenet_GuillaumeFusai-630x630.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man in a suit and glasses stands with arms crossed against a light blue textured background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, light, pastel colors, analogous colors, bright colors, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/2024/11/Inserm_FGuenet_Prix2024_DariaJulkowska-300x300.jpg.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally lit portrait of a woman with short blonde hair, wearing a dark sweater, typing on a laptop against a neutral background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, blurred, monotone, two tone, complementary colors, portrait, staged, fashion, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://inserm.b-cdn.net/wp-content/uploads/2025/10/Inserm_FGuenet_MarcHumbert-630x630.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling male doctor in a white coat with a stethoscope, standing against a solid blue background, wearing name and institutional badges.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright colors, two tone, analogous colors, portrait, staged, professional, photorealism, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -165,6 +165,83 @@ visual_term_image_urls: {}
 - As much as possible, place the logo on a white background.
 - Make sure to use the provided white-space element in the logo file when placing on a colored, photographic, or patterned background.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://designintools.intel.com/media/wysiwyg/topmarquee.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic circuit board with glowing chips receding into a bright blue horizon, creating a digital landscape.
+- Keywords: colored, dark, light on subject, centered composition, altered perspective, point of view shot, blurred, gradient, two tone, complementary colors, aquatic colors, abstract, still-life, product, illustration, graphic design, photorealism, shallow depth of field, isolated focal point, partly focused subject, vanishing point, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-23-000103/intc-20230930_g4.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing Q3 2022 and Q3 2023 data with two blue bars per quarter and percentage labels.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, bright colors, complementary colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-23-000069/intc-20230701_g25.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing YTD 2022 ($6.7) and YTD 2023 ($1.0) with gray and blue bars on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, grayscale, monotone, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-24-000010/intc-20231230_g31.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a hard hat and high-vis jacket faces a control room with digital displays and overlaid technical schematics, emphasizing data center and AI themes.
+- Keywords: moderate, light on subject, colored, point of view shot, centered composition, framed image, blurred, transparent, dark, bright colors, complementary colors, two tone, staged, abstract, interior, graphic design, typography, text heavy, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-23-000028/intc-20230401_g11.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing Q1 2022 ($2.1) and Q1 2023 ($1.5) with gray and blue bars on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, grayscale, monotone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 6
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-20-000017/cashtosh.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stacked bar chart comparing Q1 2019 and Q1 2020 financial data with two-tone blue bars and labeled values.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, bright colors, analogous colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://designintools.intel.com/media/wysiwyg/platformtesting.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue clipboard with a checklist featuring three checked items and blank lines, rendered in a clean, flat design style.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, two tone, bright colors, complementary colors, product, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-23-000103/intc-20230930_g12.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing financial figures for Q3 and YTD 2022 and 2023, with gray and blue bars on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, two tone, monotone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-23-000069/intc-20230701_g10.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing financial figures for Q2 and YTD 2022 and 2023, with positive and negative values shown in gray and blue bars.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, two tone, monotone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

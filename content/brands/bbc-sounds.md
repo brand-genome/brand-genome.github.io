@@ -137,6 +137,91 @@ visual_term_image_urls: {}
 - Producers often source images relevant to a specific episode for example when a guest is on air or there's a specific theme to the show Images created for - Schedule page thumbnails when episodes are listed together - BBC Sounds station picker - BBC Sounds on demand listening - Social Media links
 - Images created for - 3rd party pod cast sites - The 16:9 square cropped clean (no logo) version of the podcast image is used in BBC Sounds
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ichef.bbci.co.uk/images/ic/432x243/p0g6ns2l.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a dark blazer and checkered shirt stands in front of a blurred, brightly lit background, likely at a live event or stage.
+- Keywords: soft, light on subject, moderate, centered composition, vertical composition, audience perspective, blurred, textured, bright, bright colors, analogous colors, two tone, portrait, staged, live stage, photorealism, graphic design, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://ichef.bbci.co.uk/images/ic/480xn/p05xj9pr.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a hand using a calculator with highlighted text and dashed circles, set against a blurred background with red sketches.
+- Keywords: bright, soft, light on subject, high angle photo, centered composition, vertical composition, blurred, textured, light, two tone, monotone, grayscale, still-life, product, staged, graphic design, text heavy, typography, close up shot, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://ichef.bbci.co.uk/images/ic/400xn/p099dn16.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person typing on a laptop with a digital agreement screen, papers floating nearby, on a solid blue background.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, solid, light, bright colors, two tone, complementary colors, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://ichef.bbci.co.uk/images/ic/608xn/p06p5d2t.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale illustration of a laptop displaying an 'Item Chooser' menu with text elements and signal waves on both sides.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, transparent, light, grayscale, monotone, two tone, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.bbc.co.uk/appeal/sites/default/files/styles/408x204_scale_crop/public/2022-05/p07ccsvk.png?itok=IFHzFXdu" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design with bold text 'BE A REGULAR GIVER' on a light blue background with red speech bubbles.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, pattern, light, two tone, bright colors, pastel colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://ichef.bbc.co.uk/images/ic/raw/p0nnqnsg.png?v=4&amp;desktop-default" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A line graph showing global temperature anomalies from 1980 to 2020 relative to pre-industrial average, with increasing trends over time.
+- Keywords: bright, moderate, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://ichef.bbci.co.uk/images/ic/432x243/p0g7xv4c.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold, high-contrast graphic with BBC Creator Lab text in bright green and white on a black background.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, dark, two tone, bright colors, high contrast, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, negative space, symmetric
+
+#### Image 8
+
+<img src="https://ichef.bbci.co.uk/images/ic/400xn/p0dc9dnd.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A digital illustration showing a desktop monitor connected to two mobile devices with dashed lines, set against a blue gradient background.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, rule of third, solid, gradient, bright colors, monotone, complementary colors, illustration, graphic design, abstract, typography, fully focused subject, isolated focal point, multiple focal points, artificial shadow, symmetric, negative space
+
+#### Image 9
+
+<img src="https://ichef.bbci.co.uk/images/ic/480x270/p0jr0hyt.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon astronaut in a space station with planets, computers, and a telescope, labeled 'KS2' in bold text.
+- Keywords: bright, light on subject, colored, centered composition, framed image, audience perspective, gradient, solid, dark, bright colors, galaxy colors, complementary colors, illustration, staged, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://ichef.bbci.co.uk/images/ic/480xn/p0d9cqpk.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist illustration of lab glassware with bubbles on a solid purple background, featuring white outlines and decorative sparkles.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, audience perspective, solid, monotone, pastel colors, bright colors, abstract, still-life, graphic design, illustration, incomplete art, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

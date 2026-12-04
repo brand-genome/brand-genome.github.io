@@ -190,3 +190,88 @@ visual_term_image_urls: {}
 - There is a clear zone for the logo. The clear zone is the area surrounding the logo that must be kept free of other graphic elements. The minimum clear zone is defined by half the height of the logo. See example below.
 - To ensure the logo is clearly reproduced a minimum size has been specified. The minimum size is determined by the height of the logo which is 12mm. See example below.
 - When the COVID-19 Public Health Advice OR Coronavirus COVID-19 logos are being used by third parties as an endorsement logo they should appear either top or bottom right hand side, or along side your logo appearing last in the running order. Where possible the COVID-19 signature yellow (see page 6) should be used as the background colour. See examples below and on the following page.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.gov.ie/static/images/f1a1631bee62-Box_6_005_HQ.cf764a60.fill-607x303.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two black and white cows grazing in a sunlit green field, captured from a low angle with natural lighting.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, rule of third, textured, blurred, two tone, bright colors, complementary colors, candid, landscape, botanical, photorealism, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space
+
+#### Image 2
+
+<img src="https://assets.gov.ie/static/images/31f0165670bf-Two_Ministers_2025_We.2e16d0ba.fill-720x480.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in suits stand side by side holding colorful folders with building graphics, in front of a wooden windowed background.
+- Keywords: natural, light on subject, bright, centered composition, vertical composition, audience perspective, wood, textured, solid, bright colors, complementary colors, analogous colors, portrait, staged, group, graphic design, typography, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://assets.gov.ie/static/images/e7a5a8e2ee9b-26bf5061-818f-471f-a125-b262f5d3d5.2e16d0ba.fill-720x480.png.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A split image showing fluffy white flowers on the left and a coastal stone lighthouse on the right under a blue sky, with 'Heritage Ireland 2030' text.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, vertical composition, blurred, textured, bright colors, aquatic colors, complementary colors, landscape, architectural, botanical, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://assets.hse.ie/media/images/condition_bunions_3.width-320.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a human foot against a black background, showing skin texture and toe details.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, high angle photo, solid, dark, textured, monotone, two tone, pastel colors, still-life, product, amateur, photorealism, incomplete art, graphic design, close up shot, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://assets.gov.ie/static/images/31f000df73ab-ee0757c0-7a2c-446b-a268-a32d17e44e.2e16d0ba.fill-720x480.png.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A modern conference room with wooden flooring, black leather chairs, and recessed lighting, viewed from the center of the table.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, textured, wood, solid, monotone, analogous colors, two tone, interior, architectural, staged, photorealism, graphic design, symmetric, fully focused subject, wide angle shot, multiple focal points, vanishing point, negative space
+
+#### Image 6
+
+<img src="https://assets.hse.ie/media/images/condition_cellulitis_5.width-320.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a person's lower leg and foot showing red, inflamed skin with visible hair, resting on a light-colored surface.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, solid, textured, light, monotone, two tone, bright colors, candid, amateur, still-life, photorealism, incomplete art, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://assets.gov.ie/static/images/e9fb8f6cad44-b364d6e7-df47-4f28-a052-44d7216bf4.2e16d0ba.fill-720x480.png.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A glowing padlock on a blue circuit board with blurred code, symbolizing digital security and encryption.
+- Keywords: colored, light on subject, light glare, centered composition, high angle photo, vertical composition, blurred, textured, pattern, monotone, aquatic colors, two tone, abstract, still-life, product, graphic design, typography, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://assets.gov.ie/static/images/1dd40162-33a8-4af6-8f69-699032fae6.2e16d0ba.fill-607x303.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, wide-angle architectural shot of a grand classical building with a dome, flag, and fountain in the foreground under a blue sky.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, vertical composition, textured, solid, monotone, bright colors, analogous colors, architectural, historical, landscape, photorealism, vintage, symmetric, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://assets.gov.ie/static/images/11d36bc89a1b-64e7eefe22dc-uniforms.2e16d0ba.fill-720x480.png.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Soldiers in camouflage uniforms with Irish flags on their sleeves, standing in formation, viewed from behind.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, pattern, monotone, analogous colors, two tone, group, candid, historical, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://assets.gov.ie/static/images/1a825d6cc113-c28682606b2442b89137b6e8f1be8fc5.a9a11010.fill-304x380.png.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a man with glasses, wearing a suit and tie, against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, cut-out, text heavy, fully focused subject, close up shot, isolated focal point, neutral density filter, high contrast
+

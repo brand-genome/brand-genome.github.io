@@ -554,6 +554,91 @@ visual_term_image_urls: {}
 
 - This example demonstrates an environment that can be created within our graphic system.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://worldwide.kia.com/asset/image/design-exhibition/design-exhibition-slide-2-m.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A minimalist interior space with a black wall, white ceiling lights, and a mosaic emblem on the tiled floor.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, vertical composition, solid, dark, textured, monotone, two tone, bright colors, architectural, interior, still-life, photorealism, graphic design, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://worldwide.kia.com/asset/image/investor-relations/financial/financial_banner_18.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white electric SUV is charging at a modern station against a concrete wall, showcasing clean lines and futuristic design.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, textured, solid, dark, two tone, monotone, grayscale, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, artificial shadow, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.kia.ca/content/dam/marketing/content/vehicles/vmp/overview/2025/sorento/fading-carousel-3.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver SUV with black wheels is parked on a road, framed by a dense green hedge in the background.
+- Keywords: natural, moderate, light on subject, centered composition, rule of third, audience perspective, textured, solid, dark, monotone, two tone, analogous colors, product, staged, automotive, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.kia.ca/content/dam/marketing/content/vehicles/ev-road-trip/qc/hero.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red Kia EV6 parked in snow near a stacked woodpile, with evergreen trees in the background under a partly cloudy sky.
+- Keywords: natural, moderate, light on subject, rule of third, low angle photo, corner shot, textured, wood, solid, bright colors, two tone, complementary colors, landscape, product, still-life, photorealism, staged, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://worldwide.kia.com/asset/image/ice/ice-outro-m.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two Kia SUVs, one white and one gray, positioned on a concrete platform with a mountainous horizon under a gradient sky.
+- Keywords: natural, soft, light on subject, vertical composition, centered composition, low angle photo, gradient, textured, solid, monotone, two tone, grayscale, product, staged, architectural, photorealism, graphic design, fully focused subject, wide angle shot, multiple focal points, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://worldwide.kia.com/ko/brand/our-brand/heritage/desktop/images/vehicle/ev6/kia-brandweb-movement-ev6-KV-1920x1080.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek gray Kia EV6 electric vehicle is showcased in a studio setting with a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, high angle photo, solid, transparent, monotone, grayscale, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, cut-out
+
+#### Image 7
+
+<img src="https://www.kia.ca/content/dam/marketing/content/owners/maintenance-and-service/promise-to-care/Garage%20Centennial-31_edit.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a car, viewed from the side, using a tablet with a pen, in a dimly lit interior setting.
+- Keywords: dark, soft, light on subject, point of view shot, framed image, rule of third, blurred, background as frame, monotone, grayscale, two tone, portrait, candid, interior, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, partly focused subject, high contrast, vignette, negative space
+
+#### Image 8
+
+<img src="https://www.kia.com/us/en/kia-collective/accelerate-the-good/one-warm-coat/_jcr_content/root/responsivegrid/visionarticle/main_article/image_1250891452.coreimg.jpeg/1752698611792/kia-brand-hub-p3-one-warm-coat-2.jpeg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person wrapped in a blanket walks in the rain near a chain-link fence with clothes hanging, under overcast lighting.
+- Keywords: natural, soft, dark, centered composition, framed image, audience perspective, blurred, textured, monotone, grayscale, two tone, street, candid, portrait, photorealism, incomplete art, vintage, fully focused subject, shallow depth of field, multiple focal points, low saturation, low contrast, negative space
+
+#### Image 9
+
+<img src="https://www.kia.ca/content/dam/marketing/content/owners/maintenance-and-service/vehicle-care-and-maintenance/kia-service-tips-videos/Chargeport_EN_1x1.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front view of a modern EV service center with large glass windows and overlaid safety tip text.
+- Keywords: natural, moderate, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, textured, monotone, two tone, grayscale, architectural, interior, product, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://cdn.kia.ru/resize/375x188/master-data/models/k9_new.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark green Kia K9 luxury sedan showcased in a studio setting with clean, bright lighting and a solid white background.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, corner shot, solid, transparent, monotone, analogous colors, aquatic colors, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, cut-out, symmetric, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

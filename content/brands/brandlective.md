@@ -255,3 +255,88 @@ visual_term_image_urls: {}
 ##### Trademark
 
 - TRADEMARK INFORMATION UK00003068833 STATUS Registered MARK TEXT Brandlective FILE DATE 15 August 2014 Classes 35
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://new.brandlective.com/wp-content/uploads/2022/04/PackagesDesigns_Service-GD-300x249.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of people collaborating on a digital design project around a large screen with tools and gears.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, high angle photo, gradient, transparent, light, bright colors, pastel colors, complementary colors, abstract, staged, illustration, graphic design, typography, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, artificial shadow
+
+#### Image 2
+
+<img src="https://www.brandlective.com/wp-content/uploads/2024/08/Case-Studies_5.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A happy family of three sitting together on a couch in a bright, cozy living room, smiling warmly at the camera.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, blurred, light, pastel colors, analogous colors, bright colors, portrait, group, candid, photorealism, staged, illustration, fully focused subject, mid shot, shallow depth of field, high saturation, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.brandlective.com/wp-content/uploads/2025/04/Luke-Sherran-400x252.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks on stage at TubeFest, surrounded by branded panels and red-lit wooden structures.
+- Keywords: colored, light on subject, moderate, centered composition, audience perspective, framed image, wood, pattern, textured, bright colors, two tone, analogous colors, live stage, candid, staged, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.brandlective.com/wp-content/uploads/2022/02/Stacey-kehoe-author-728x672-1-600x554.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with shoulder-length hair, wearing a black blazer over a white top, set against a neutral background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, framed image, solid, blurred, light, two tone, bright colors, analogous colors, portrait, staged, beauty, photorealism, graphic design, cut-out, close up shot, fully focused subject, shallow depth of field, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.brandlective.com/wp-content/uploads/2024/08/Case-Study-images_-Recovered-02-scaled.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of two people working on SEO for Onebright mental health, with digital interface elements and a clean, modern design.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, two tone, analogous colors, bright colors, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, cut-out
+
+#### Image 6
+
+<img src="https://www.brandlective.com/wp-content/uploads/2026/03/Disruptor_NewStyle-2026_April_Feature-1-scaled.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in glasses uses her phone with floating image thumbnails in the background, promoting Instagram's carousel reordering feature.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, pattern, transparent, bright colors, analogous colors, sunset colors, portrait, staged, candid, graphic design, text heavy, photorealism, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="http://new.brandlective.com/wp-content/uploads/2022/04/PackagesDesigns_Service-Rep-Man-scaled.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon illustration of a person in a smartphone screen holding a megaphone, surrounded by cheering people and speech bubbles.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, audience perspective, solid, gradient, bright colors, complementary colors, analogous colors, illustration, group, staged, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.brandlective.com/wp-content/uploads/2025/04/popular-2025-03-18-18-49-10-utc-600x365.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a white shirt tosses wooden cubes spelling 'TREND' into the air above a wooden table.
+- Keywords: soft, light on subject, studio, point of view shot, centered composition, audience perspective, blurred, dark, solid, monotone, two tone, high contrast, staged, still-life, product, typography, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, motion capture, negative space
+
+#### Image 9
+
+<img src="http://new.brandlective.com/wp-content/uploads/2022/04/PackagesDesigns_Service-Web-Development-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of people collaborating on a large computer screen with gears and a giant pencil, symbolizing digital design and teamwork.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, audience perspective, solid, transparent, bright colors, complementary colors, analogous colors, illustration, graphic design, abstract, cartoon, fully focused subject, multiple focal points, isolated focal point, negative space, asymmetry, high saturation
+
+#### Image 10
+
+<img src="https://www.brandlective.com/wp-content/uploads/2023/03/maxim-hopman-IayKLkmz6g0-unsplash.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, abstract installation with multiple screens displaying monochrome video footage, viewed from an audience perspective in a dimly lit space.
+- Keywords: dark, colored, light on subject, audience perspective, centered composition, altered perspective, blurred, transparent, monotone, two tone, aquatic colors, abstract, live stage, candid, graphic design, typography, incomplete art, shallow depth of field, partly focused subject, multiple focal points, silhouette, asymmetry, low saturation
+

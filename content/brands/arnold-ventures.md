@@ -325,6 +325,91 @@ visual_term_image_urls: {}
 - DOTS & DIAGONALS Use small black and white patterns to add texture to charts and graphs. Use larger yellow dots on top of photos or video. Cut into the circles with text or the Arnold Ventures logo.
 - ARROWS Use the "A" and "V" from our icon to create a wide variety of textures and backgrounds.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.arnoldventures.org/uploads/_1600x1200_crop_top-center_none/312623/GettyImages-1343769556.webp" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Low-angle view of the U.S. Capitol dome with American flag waving against a clear blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, monotone, bright colors, analogous colors, architectural, historical, sky, photorealism, incomplete art, vintage, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://assets.arnoldventures.org/uploads/_1920x1080_crop_top-center_none/2263/Surgery.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Surgeons in an operating room passing surgical scissors, with a blue-toned, focused foreground and blurred background.
+- Keywords: colored, light on subject, soft, point of view shot, centered composition, audience perspective, blurred, gradient, light, monotone, aquatic colors, analogous colors, action, staged, candid, photorealism, incomplete art, illustration, shallow depth of field, isolated focal point, bokeh effect, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://assets.arnoldventures.org/uploads/Headshots/_300x400_crop_bottom-center_none/381930/Anderson_Charlie_888-5363.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a blue blazer and glasses poses with hands on a white table against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, light, monotone, two tone, analogous colors, portrait, staged, professional, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://assets.arnoldventures.org/pdf-previews/_400xAUTO_fit_center-center_none/450210/AV_Brief-CJ_Improving-Investigations.pdf-450209.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy document with a clean layout, featuring a title, sections, and logos, presented on a light background with minimal visual elements.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, two tone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://assets.arnoldventures.org/uploads/Feature-Images/_1280x720_crop_top-center_none/434993/Arnold-Ventures_Higher-Education_Career-Pathways.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two scientists in lab coats and blue gloves examine a monitor in a modern laboratory setting.
+- Keywords: bright, soft, light on subject, rule of third, framed image, point of view shot, blurred, solid, light, monotone, two tone, bright colors, candid, group, staged, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://assets.arnoldventures.org/pdf-previews/_400xAUTO_fit_center-center_none/447315/202603-AV_Brief-CP_Research-Agenda.pdf-447314.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional document with text-heavy layout, featuring a purple and white gradient header and structured sections.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, corner shot, solid, gradient, light, two tone, monotone, bright colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://assets.arnoldventures.org/pdf-previews/_600xAUTO_fit_center-center_none/414826/AV_Public-Finance_CreditUnions_Digital_2025.pdf-414825.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy document with a clean white background, featuring bold headings and structured paragraphs, resembling an article or report.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, still-life, product, abstract, typography, text heavy, graphic design, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://assets.arnoldventures.org/pdf-previews/_600xAUTO_fit_center-center_none/448135/202604-AV_Brief-HC_State-Affordability-Agenda.pdf-447720.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy document with a gradient background, featuring a state affordability agenda for healthcare costs.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, gradient, solid, transparent, two tone, monotone, complementary colors, product, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://assets.arnoldventures.org/pdf-previews/_600xAUTO_fit_center-center_none/437888/202511-AV_1P_Public-Finance_2025-11-07-152337_pumc.pdf-385941.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy graphic design document with a clean layout, featuring blue and white color scheme and structured sections.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, corner shot, solid, transparent, light, two tone, monotone, grayscale, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://assets.arnoldventures.org/uploads/Headshots/_900x1200_crop_bottom-center_none/398059/Lowe_Justin_063-2317.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a gray suit and light blue tie poses with hands clasped on a white table against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, bright, light, monotone, two tone, pastel colors, portrait, staged, professional, photorealism, graphic design, symmetric, fully focused subject, mid shot, isolated focal point, negative space, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

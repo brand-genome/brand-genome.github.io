@@ -357,6 +357,91 @@ visual_term_image_urls: {}
 - FJ_BRANDMARK_HZ_WHITE (background colour not included in artwork)
 - FJ_BRANDMARK_HZ_BLACK
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://tours.fijiairways.com/sites/ancillary-fiji.1xinternet.de/files/styles/landscape_small/public/2026-04/bailey-rytenskild-gti-yzmw1yq-unsplash.jpg.webp?itok=wFCnwWwS" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a coastal city skyline at dusk with beach, waves, and illuminated high-rise buildings along the shore.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, panorama view, textured, gradient, blurred, sunset colors, pastel colors, analogous colors, landscape, architectural, sky, photorealism, wave pattern, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, negative space
+
+#### Image 2
+
+<img src="https://assets.airtrfx.com/cdn-cgi/image/width=1200,quality=80,fit=crop,format=auto/https://media.jtdwjcwq6f4wp4ce.com/library/countries/united-states-US.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Statue of Liberty stands tall with Manhattan skyline in the background under a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, panorama view, rule of third, audience perspective, blurred, textured, bright colors, complementary colors, aquatic colors, landscape, architectural, historical, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://assets.airtrfx.com/cdn-cgi/image/width=1200,quality=80,fit=crop,format=auto/https://fijiairways.prod.acquia-sites.com/sites/default/files/2025-12/1GOLD%20COAST_1200%20x%20400%20%281%29.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic sunset view of a coastal city skyline with modern skyscrapers along a sandy beach and ocean waves.
+- Keywords: natural, bright, light on subject, panorama view, bird eye view, high angle photo, gradient, textured, sunset colors, bright colors, analogous colors, landscape, architectural, sky, photorealism, wave pattern, symmetric, wide angle shot, fully focused subject, multiple focal points, long exposure, vanishing point, high saturation
+
+#### Image 4
+
+<img src="https://tours.fijiairways.com/sites/ancillary-fiji.1xinternet.de/files/styles/hero_extra_large/public/2024-03/1497076956.jpeg.webp?itok=y1Gi4RS2" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A tropical beach with clear turquoise water, white sand, and lush palm trees under a bright blue sky.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, low angle photo, textured, gradient, bright colors, aquatic colors, complementary colors, landscape, botanical, sky, photorealism, natural scene, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://tours.fijiairways.com/sites/ancillary-fiji.1xinternet.de/files/styles/landscape_small/public/2025-06/auckland_adobestock_358198834.jpeg.webp?itok=30qryAOv" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene beach at sunset with a rocky outcrop, reflecting golden light on wet sand under dramatic clouds.
+- Keywords: natural, colored, light on subject, low angle photo, rule of third, centered composition, gradient, textured, blurred, sunset colors, analogous colors, bright colors, landscape, sky, still-life, photorealism, wave pattern, incomplete art, wide angle shot, multiple focal points, motion blur, long exposure, high contrast, negative space
+
+#### Image 6
+
+<img src="https://tours.fijiairways.com/sites/ancillary-fiji.1xinternet.de/files/styles/landscape_small/public/2026-02/colton-sturgeon-mnbhyqlf-lw-unsplash.jpg.webp?itok=stti7QZt" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green 'Rodeo Dr' street sign with palm trees and a pastel sky at dusk, captured from a low angle.
+- Keywords: natural, soft, light on subject, low angle photo, vertical composition, centered composition, gradient, solid, light, pastel colors, sunset colors, two tone, street, landscape, sky, typography, text heavy, vintage, fully focused subject, wide angle shot, multiple focal points, negative space, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://tours.fijiairways.com/sites/ancillary-fiji.1xinternet.de/files/styles/landscape_small/public/2025-03/san_francisco-unsplash.jpg.webp?itok=3st1DrCR" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of the Golden Gate Bridge at sunset with city skyline and water in the background.
+- Keywords: natural, soft, light on subject, bird eye view, centered composition, high angle photo, gradient, blurred, bright, sunset colors, analogous colors, bright colors, landscape, architectural, sky, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, vanishing point, high saturation, high contrast
+
+#### Image 8
+
+<img src="https://tours.fijiairways.com/sites/ancillary-fiji.1xinternet.de/files/styles/squared_medium/public/2024-03/1497076956.jpeg.webp?itok=QJM8M4mT" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Crystal-clear turquoise water meets a white sandy beach lined with tall palm trees under a bright blue sky.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, solid, textured, bright colors, aquatic colors, complementary colors, landscape, botanical, sky, photorealism, natural scene, illustration, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://tours.fijiairways.com/sites/ancillary-fiji.1xinternet.de/files/styles/landscape_small/public/2025-04/fiji_adobestock_284426444.jpeg.webp?itok=4vZ0HLuS" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sunny tropical beach with palm trees, turquoise water, and a wooden lounge chair under a clear blue sky.
+- Keywords: bright, natural, light on subject, rule of third, framed image, low angle photo, gradient, textured, bright colors, aquatic colors, complementary colors, landscape, sky, botanical, photorealism, natural scene, staged, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://tours.fijiairways.com/sites/ancillary-fiji.1xinternet.de/files/styles/landscape_small/public/2025-03/sydney_adobestock_129129247.jpeg.webp?itok=2KdtUiPf" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Sunset view of Sydney Harbour with Opera House and Harbour Bridge, people relaxing on rocks in foreground.
+- Keywords: natural, bright, light glare, rule of third, framed image, low angle photo, blurred, textured, gradient, sunset colors, bright colors, analogous colors, landscape, candid, architectural, photorealism, incomplete art, wave pattern, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

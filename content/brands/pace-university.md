@@ -78,6 +78,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.pace.edu/sites/default/files/styles/16_9_1600x900/public/2025-03/admission-aid-interior-hero-visit-pleasantville.webp?h=993b43e0&amp;itok=HG1ajnfc" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students wearing Pace University apparel walk along a campus path in autumn, smiling and engaged in conversation.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, audience perspective, blurred, textured, bright, bright colors, autumnal colors, complementary colors, candid, group, portrait, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.pace.edu/sites/default/files/styles/16_9_1600x900/public/2024-10/financial-aid-interior-hero.webp?h=854a7be2&amp;itok=JpNMm8mv" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four students walking outdoors on a sunny autumn day, laughing and holding a football near a modern building with yellow foliage.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, textured, autumnal colors, bright colors, analogous colors, candid, group, amateur, photorealism, incomplete art, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.pace.edu/sites/default/files/styles/16_9_1600x900/public/2022-04/academics-graduate-experience-interior-hero.webp?h=993b43e0&amp;itok=nGmK-qov" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a suit stands on a balcony overlooking a blurred cityscape, captured in natural light with a shallow depth of field.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, framed image, blurred, textured, pattern, two tone, complementary colors, pastel colors, portrait, staged, fashion, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://www.pace.edu/sites/default/files/styles/16_9_1600x900/public/2026-04/aspire-interior-hero.webp?h=993b43e0&amp;itok=d9xHS5iv" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diverse group of college students poses joyfully outdoors, wearing university apparel, with trees and sunlight in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, blurred, textured, wood, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, typography, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.pace.edu/sites/default/files/styles/16_9_1600x900/public/2022-05/cps-interior-hero.webp?h=993b43e0&amp;itok=YPG5pCej" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four smiling colleagues interact in an office setting, one holding a tablet, with natural light and vibrant colors.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, solid, dark, textured, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, staged, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://www.pace.edu/sites/default/files/styles/16_9_1600x900/public/2023-12/why-pace-video-with-text-dna.jpg?h=854a7be2&amp;itok=NoCG03Bw" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a Pace University t-shirt stands outdoors, carrying a tote bag, with glass building reflections in the background.
+- Keywords: natural, light on subject, soft, rule of third, framed image, vertical composition, transparent, blurred, textured, bright colors, complementary colors, two tone, portrait, candid, street, photorealism, text heavy, typography, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.pace.edu/sites/default/files/styles/1600_width/public/2024-05/article-inline-renewing-oceans.webp?itok=jmUVOS6x" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man holds a $15,000 check in front of a Pace University backdrop at an entrepreneurship event.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, pattern, textured, monotone, two tone, high contrast, portrait, staged, amateur, text heavy, graphic design, photorealism, fully focused subject, isolated focal point, mid shot, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.pace.edu/sites/default/files/styles/1_1_1600x1600/public/2026-04/admission-and-aid-5050-value-pace-financial-aid.webp?h=ba226ffe&amp;itok=FzoHjEgD" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women chatting at a cafe, one using a laptop, with drinks and others in the background.
+- Keywords: bright, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, candid, interior, group, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.pace.edu/sites/default/files/styles/1_1_1600x1600/public/2026-04/housing-5050-nyc-residence-halls.webp?h=ba226ffe&amp;itok=AOvSM5wa" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern interior space with wooden staircase, geometric ceiling, and people relaxing near large windows overlooking a city street.
+- Keywords: bright, natural, soft, high angle photo, rule of third, corner shot, transparent, textured, wood, analogous colors, two tone, monotone, architectural, interior, candid, photorealism, asymmetry, text heavy, wide angle shot, multiple focal points, fully focused subject, motion capture, negative space
+
+#### Image 10
+
+<img src="https://www.pace.edu/sites/default/files/styles/16_9_1600x900/public/2021-09/homepage-hero-open-house.webp?h=854a7be2&amp;itok=lbVnhAoD" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young women stand by a railing overlooking the Brooklyn Bridge and city skyline, smiling and enjoying the view.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, background as frame, bright colors, analogous colors, autumnal colors, candid, group, landscape, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -316,6 +316,91 @@ visual_term_image_urls: {}
 - Social media handles/URLs cannot contain the word GoTo, GT or any other product brand names or Trademarks.
 - Do not use the GoTo name or the name of our products in any part of your company’s name or your product/service names.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/company/leadership/olga-lagunova.png?h=836&amp;iar=0&amp;w=1110" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses in a blue blazer, set against a blurred green background, framed in a circular cut-out.
+- Keywords: bright, natural, light on subject, centered composition, framed image, vertical composition, blurred, background as frame, bright colors, complementary colors, two tone, portrait, staged, professional, photorealism, graphic design, cut-out, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast
+
+#### Image 2
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/connect/contact-center/features/automatic-call-distribution/call-routing.png?h=1432&amp;iar=0&amp;w=2506" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional graphic for GoTo Connect showing call interface features with highlighted buttons and contact list.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, point of view shot, solid, transparent, light, bright colors, two tone, complementary colors, product, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/connect/customer-experience-platform/finalized-goto-connect-cxc-contact-page-imagery.png?h=1346&amp;iar=0&amp;w=2396" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A laptop screen displaying a customer service dashboard with AI-powered sentiment analysis and various feature labels around it.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, altered perspective, solid, transparent, bright colors, pastel colors, grayscale, product, staged, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, negative space, high contrast
+
+#### Image 4
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/partners/story-card-1-1.png?h=225&amp;iar=0&amp;w=360" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bold black number '1' overlaid on a slanted yellow bar against a white background, creating a minimalist graphic design.
+- Keywords: bright, light on subject, soft, centered composition, altered perspective, vertical composition, solid, transparent, two tone, bright colors, high contrast, abstract, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/connect/contact-center/ai-quality-management-software/story-text-image-3.jpg?h=740&amp;iar=0&amp;w=1110" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman wearing a headset works at her desk in a bright, colorful office with plants and decorative elements.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, blurred, bright colors, complementary colors, analogous colors, portrait, candid, interior, photorealism, graphic design, incomplete art, mid shot, fully focused subject, shallow depth of field, high saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/solutions/subcontent/story-card-2.jpg?h=600&amp;iar=0&amp;w=1200" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A healthcare professional in blue scrubs conducts a telehealth consultation, holding a medication bottle while interacting with a patient on screen.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, staged, portrait, interior, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/ucaas/features/virtual-fax/go-story-text-image.png?h=1197&amp;iar=0&amp;w=1348" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen showing a fax app next to a smiling woman in a yellow cardigan, framed by a green arc.
+- Keywords: natural, soft, light on subject, centered composition, framed image, vertical composition, solid, blurred, transparent, bright colors, analogous colors, complementary colors, portrait, staged, product, graphic design, photorealism, text heavy, fully focused subject, shallow depth of field, isolated focal point, cut-out, negative space, high contrast
+
+#### Image 8
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/ucaas/features/conference-call-bridging/accordion-tab-1.png?h=1596&amp;iar=0&amp;w=1919" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smartphone screens displaying a video call interface with participant management options and meeting controls.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, transparent, monotone, two tone, grayscale, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/ucaas/features/custom-auto-attendant/story-text-image-2.png?h=1068&amp;iar=0&amp;w=555" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman on a phone call at a desk, overlaid with colorful UI elements for a call dial plan interface.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, portrait, candid, interior, graphic design, text heavy, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/images/url/company/careers/be-real.png?h=1248&amp;iar=0&amp;w=2220" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a yellow rainbow shirt raises her arms amidst colorful balloons, framed in a circular cut-out with a light blue banner below.
+- Keywords: bright, natural, light on subject, centered composition, framed image, audience perspective, transparent, background as frame, bright colors, complementary colors, analogous colors, candid, portrait, amateur, graphic design, cut-out, incomplete art, fully focused subject, isolated focal point, mid shot, high saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

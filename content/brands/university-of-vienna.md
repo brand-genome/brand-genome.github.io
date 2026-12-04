@@ -196,6 +196,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://bibliothek.univie.ac.at/files/17096657021_b2114e65ee_c.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women collaborate on a computer in a bright, modern classroom with others working in the background.
+- Keywords: bright, natural, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, bright colors, analogous colors, complementary colors, candid, group, interior, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.univie.ac.at/fileadmin/_processed_/9/a/csm_unisretten-schuetze-wien-heute_babda5e948.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a suit speaks on a blue-lit stage, identified as rector of the University of Vienna, with overlaid text and a studio setup.
+- Keywords: studio, light on subject, soft, centered composition, vertical composition, audience perspective, solid, gradient, dark, monotone, analogous colors, portrait, live stage, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://sprachenzentrum.univie.ac.at/fileadmin/_processed_/4/b/csm_DE_Co-fundedbytheEU_RGB_POS_e6c752285d.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: European Union flag with text 'Kofinanziert von der Europäischen Union' in blue and white, centered and clean design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, dark, transparent, monotone, two tone, complementary colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.univie.ac.at/fileadmin/_processed_/5/5/csm_what_if_machine_c_iStock_7db7335e44.webp" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two figures walk through a futuristic corridor with glowing circuit patterns and digital light trails, symbolizing technology and connectivity.
+- Keywords: colored, light on subject, moderate, centered composition, altered perspective, point of view shot, pattern, dark, textured, monotone, two tone, complementary colors, abstract, staged, architectural, graphic design, illustration, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.univie.ac.at/fileadmin/_processed_/a/a/csm_Boch-Magdalena-web_925e0b3f2d.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a black blazer stands in a bright, blurred hallway, looking directly at the camera in a professional portrait.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, bright, solid, monotone, two tone, grayscale, portrait, staged, professional, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, negative space, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://international.univie.ac.at/fileadmin/_processed_/5/8/csm_20230929_HG_UB_Grosser_Lesesaal_C_derknopfdruecker_com_024_a489fb3d4c.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of hands typing on a laptop at a wooden table, with blurred people working in the background.
+- Keywords: soft, natural, light on subject, point of view shot, audience perspective, rule of third, blurred, wood, textured, autumnal colors, analogous colors, warm tones, candid, interior, amateur, photorealism, incomplete art, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://aufnahmeverfahren.univie.ac.at/fileadmin/_processed_/d/f/csm_20250228_HG_Audimax_C_Ian_Ehm_14_f8caf17c4d.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Students studying in a lecture hall with red seats, using laptops and notebooks, captured from a high angle.
+- Keywords: bright, soft, light on subject, high angle photo, centered composition, audience perspective, textured, dark, solid, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, staged, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.univie.ac.at/fileadmin/_processed_/d/6/csm_Together_we_grow.___Universitaet_Wien_d358e9ed69.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of diverse students pose together in a university hallway with lockers, promoting unity and growth at Universität Wien.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, solid, textured, bright colors, complementary colors, pastel colors, group, portrait, staged, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.univie.ac.at/fileadmin/_processed_/5/8/csm_boettcher-thomas_c_derknopfdruecker_com_7bde690833.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a blue suit and glasses smiles at the camera against a blurred stone background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, textured, blurred, solid, monotone, analogous colors, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://careers.univie.ac.at/fileadmin/_processed_/8/2/csm_20250728_PE_Collage_Employer-Branding_16_9_60421976dd.webp" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four individuals in stylized portraits, each holding unusual objects, against distinct backgrounds, blending realism with surreal elements.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, altered perspective, solid, pattern, textured, monotone, analogous colors, dark, portrait, staged, fashion, photorealism, vintage, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, cut-out
+
+
 ## Additional Properties
 
 | Property | Value |

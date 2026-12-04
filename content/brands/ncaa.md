@@ -504,6 +504,91 @@ visual_term_image_urls: {}
 - The venue is not permitted to claim to be “the home,” a host or co-host of any session of the NCAA championship.
 - The logo provided by the NCAA championship staff cannot be modified in any way.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ncaa.com/_flysystem/public-s3/styles/stax_medium_content_tile/public-s3/images/2022-08/george-mason-t%26f.jpg?h=cc032e6b&amp;itok=vN7ej7ye" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Athletes running in a track race, wearing numbered uniforms, captured mid-stride on a red track with blurred background.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, low angle photo, blurred, textured, solid, bright colors, complementary colors, analogous colors, action, candid, amateur, photorealism, text heavy, vintage, mid shot, partly focused subject, shallow depth of field, motion capture, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.ncaa.com/_flysystem/public-s3/styles/large_16x9/public-s3/thumbnails/2026-04/richard-pbars.jpg?h=d1cb525d&amp;itok=A0yrIxAR" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male gymnast performs on parallel bars in a brightly lit arena with spectators and blue stage lighting in the background.
+- Keywords: colored, light on subject, bright, low angle photo, centered composition, audience perspective, blurred, dark, textured, bright colors, complementary colors, two tone, action, live stage, candid, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 3
+
+<img src="https://www.ncaa.com/sites/default/files/public/thumbnails/2026-06/web-gems-thumb2.jpg?crop=ar&amp;aw=1280&amp;ah=720&amp;ax=0.5&amp;ay=0.5" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Split image of two softball players in action, with bold yellow text 'WEB GEMS 2026 WCWS' overlaid.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, rule of third, blurred, textured, solid, bright colors, complementary colors, two tone, action, sports, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, high saturation, cut-out
+
+#### Image 4
+
+<img src="https://www.ncaa.com/_flysystem/public-s3/styles/large_16x9/public-s3/thumbnails/2026-04/flores-vault.jpg?h=03b88dfa&amp;itok=JtnkDnw9" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A male gymnast in a red and white uniform stands with arms outstretched on a blue mat, celebrating after a routine.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, solid, textured, light, bright colors, complementary colors, two tone, action, sport, candid, photorealism, staged, live stage, fully focused subject, mid shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.ncaa.com/_flysystem/public-s3/styles/large_16x9/public-s3/thumbnails/2026-03/ELITEEIGHT_uofsc_tcu.jpg?h=d1cb525d&amp;itok=iKhc9Mei" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dynamic women's basketball game moment during March Madness Elite Eight, featuring TCU vs. South Carolina with players in action on court.
+- Keywords: bright, light on subject, hard, audience perspective, centered composition, rule of third, blurred, wood, textured, bright colors, complementary colors, two tone, action, sports, candid, graphic design, typography, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion capture, asymmetry
+
+#### Image 6
+
+<img src="https://www.ncaa.com/sites/default/files/public/tile-images/content/OKGL38156.JPG?crop=ar&amp;aw=1280&amp;ah=720&amp;ax=0.51&amp;ay=0.55" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of athletes and coaches celebrate with NCAA championship trophies and signs amidst confetti in an indoor arena.
+- Keywords: bright, light on subject, soft, centered composition, low angle photo, audience perspective, solid, textured, light, bright colors, two tone, complementary colors, group, candid, staged, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://www.ncaa.com/_flysystem/public-s3/styles/stax_medium_content_tile/public-s3/thumbnails/2023-12/WP%20TN.png?h=c673cd1c&amp;itok=0v6lQVbq" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A swimmer in a pool celebrates with a clenched fist, wearing a cap, with water sparkling in the background.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, audience perspective, blurred, textured, aquatic colors, bright colors, analogous colors, action, portrait, underwater, photorealism, incomplete art, wave pattern, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, motion capture
+
+#### Image 8
+
+<img src="https://www.ncaa.com/_flysystem/public-s3/styles/stax_large_content_tile/public-s3/images/2026-03/caroline-harvey-2023-championship.jpeg?h=b69e0e0e&amp;itok=RfVpiAqd" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hockey player in a red jersey cuts a net after a championship win, wearing a 'Champions' cap, with teammates and fans in the background.
+- Keywords: bright, light on subject, soft, framed image, point of view shot, centered composition, blurred, textured, background as frame, bright colors, two tone, complementary colors, candid, action, group, photorealism, text heavy, graphic design, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.ncaa.com/_flysystem/public-s3/styles/stax_large_content_tile/public-s3/images/2026-04/johnny-hicks-denver.jpg?h=10d202d3&amp;itok=3vxGFc2g" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hockey player celebrates with a championship plaque, wearing a Denver jersey, surrounded by cheering fans in a bright, energetic scene.
+- Keywords: bright, natural, light on subject, centered composition, low angle photo, point of view shot, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, group, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, high saturation, asymmetry
+
+#### Image 10
+
+<img src="https://www.ncaa.com/_flysystem/public-s3/styles/large_16x9/public-s3/thumbnails/2026-05/walkoffthumb-nobug.jpg?h=c673cd1c&amp;itok=jTqyI-5O" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A softball team celebrates a walk-off win in the 10th inning with players and coaches cheering on the field.
+- Keywords: bright, light on subject, natural, audience perspective, centered composition, low angle photo, solid, dark, blurred, bright colors, complementary colors, high saturation, action, group, candid, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, motion capture, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

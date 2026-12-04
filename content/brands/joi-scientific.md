@@ -202,3 +202,88 @@ visual_term_image_urls: {}
 - Joi Scientific uses imagery to humanize the nature of the problem we solve and the solutions we provide.
 - Photography plays a central role in our overall brand identity. We use impactful images that reflect the natural world we are working to protect and the people we are empowering on a global basis.
 - Black, white and blue are core colors within our brand image; and our photography will incorporate these hues. The images we use should contain clean, fresh and dynamic movement (energy) to communicate our story. Bubbles in water represent another key element to our visual identity.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/KSC-20251113-PH-BLU01_0001large-1-681x1024.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A rocket launches upward, emitting vibrant blue and pink flames against a dark blue sky, viewed from below.
+- Keywords: bright, natural, colored, worm eye view, vertical composition, centered composition, solid, dark, gradient, bright colors, complementary colors, galaxy colors, action, sky, abstract, photorealism, symmetric, motion capture, fully focused subject, close up shot, isolated focal point, high saturation, high contrast
+
+#### Image 2
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/Wenstrand_Andy_082717-1-681x1024.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man with a beard, glasses, and a blue suit against a gradient gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, complementary colors, bright colors, analogous colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/Bill-McGill.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling man in a light green blazer and glasses against a dark gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, analogous colors, pastel colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 4
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/Sequence-01.00_00_22_14.Still002-2.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a lab adjusts wires on a complex scientific apparatus with labeled reaction chambers and tubing.
+- Keywords: moderate, light on subject, soft, rule of third, point of view shot, vertical composition, blurred, solid, light, monotone, grayscale, analogous colors, candid, portrait, interior, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, isolated focal point, asymmetry, low saturation, negative space
+
+#### Image 5
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/lightbulb-3.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a glowing light bulb against a dark, blurred background, symbolizing an idea or innovation.
+- Keywords: light on subject, soft, vignette, centered composition, vertical composition, point of view shot, blurred, dark, textured, monotone, sunset colors, analogous colors, still-life, product, staged, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space
+
+#### Image 6
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/ocean_wave-3.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dynamic, close-up view of a curling ocean wave, showcasing vibrant blue hues and a tunnel-like perspective.
+- Keywords: natural, bright, light on subject, fish eye view, point of view shot, framed image, gradient, textured, transparent, aquatic colors, bright colors, analogous colors, action, underwater, landscape, photorealism, wave pattern, incomplete art, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 7
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/IMG_20200418_154216-1.webp" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling man with glasses wearing a green polo shirt, photographed outdoors in natural light with a blurred background.
+- Keywords: natural, light on subject, soft, centered composition, vertical composition, point of view shot, textured, blurred, solid, monotone, analogous colors, portrait, candid, amateur, photorealism, incomplete art, text heavy, close up shot, fully focused subject, shallow depth of field, asymmetry, low contrast
+
+#### Image 8
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/sindre_lab_2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist works with complex laboratory equipment in a well-lit lab, surrounded by metallic apparatus and electronic devices.
+- Keywords: moderate, light on subject, light glare, low angle photo, framed image, rule of third, solid, textured, light, monotone, grayscale, two tone, candid, interior, still-life, photorealism, incomplete art, asymmetry, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 9
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/Sequence-01.00_00_56_21.Still010-1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a Binary Gas Analyzer displaying hydrogen concentration in air, with a blurred industrial background.
+- Keywords: bright, light on subject, soft, corner shot, high angle photo, altered perspective, blurred, light, solid, monotone, bright colors, analogous colors, product, still-life, staged, text heavy, photorealism, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="http://joiscientific.com/wp-content/uploads/2026/01/Bay-Elliott-3.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling man with glasses, slightly pixelated, in soft, moderate lighting with a dark blurred background.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, point of view shot, blurred, dark, solid, grayscale, monotone, two tone, portrait, candid, amateur, photorealism, vintage, incomplete art, close up shot, fully focused subject, shallow depth of field, pixelated image, low saturation, low contrast
+

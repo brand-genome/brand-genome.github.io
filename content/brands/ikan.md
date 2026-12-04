@@ -264,3 +264,88 @@ visual_term_image_urls: {}
 - E:nvelopes
 - ID Card
 - Email Signature
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://framerusercontent.com/images/4voozYq3lHbdvQZrE0jH3OT6c.webp?scale-down-to=2048" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people posing together at a dimly lit indoor event, dressed formally, with a wooden textured background and ambient lighting.
+- Keywords: moderate, light on subject, colored, centered composition, vertical composition, audience perspective, textured, wood, dark, monotone, analogous colors, group, portrait, amateur, photorealism, text heavy, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, motion blur
+
+#### Image 2
+
+<img src="https://framerusercontent.com/images/C0HHIz2B7jROJf4W20Abxg6OP8.webp?width=640&amp;height=960" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of an ancient stone temple under a blue sky, framed by tree branches, with visitors on steps and a dustbin in the foreground.
+- Keywords: bright, natural, light on subject, low angle photo, framed image, centered composition, textured, solid, bright colors, analogous colors, complementary colors, architectural, historical, landscape, photorealism, text heavy, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://framerusercontent.com/images/sfcXLQXEgtGe2mVXrbDy4xzbluM.webp?scale-down-to=512" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling couple carries ikan-branded boxes in a bright, modern living room with a sofa and wooden floor.
+- Keywords: bright, natural, light on subject, rule of third, centered composition, audience perspective, blurred, solid, light, pastel colors, analogous colors, bright colors, staged, interior, candid, photorealism, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://framerusercontent.com/images/XjXMOjTs9PrGJQ30LFJMYtR4I8.webp?scale-down-to=512&amp;width=1024&amp;height=683" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green fishing boat sails on calm waters with a large cargo ship and port cranes in the blurred background.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, blurred, textured, gradient, aquatic colors, analogous colors, two tone, landscape, action, amateur, photorealism, incomplete art, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://framerusercontent.com/images/n3IU26mFUrnQPK4KiZVt2cIRYQw.webp?scale-down-to=512&amp;width=1344&amp;height=756" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant graphic of India's tricolor flag with Ashoka Chakra, celebrating 77th Independence Day, featuring flowing fabric and bold text.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, analogous colors, complementary colors, still-life, graphic design, staged, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://framerusercontent.com/images/E613CajFxbpR1qFLpQRV2pHfLI.webp?scale-down-to=1024" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people in matching shirts pose with a framed award at night, illuminated by warm lights with bottles and furniture in the background.
+- Keywords: dark, light on subject, colored, centered composition, audience perspective, vertical composition, blurred, textured, monotone, low saturation, group, portrait, candid, photorealism, vintage, text heavy, fully focused subject, shallow depth of field, isolated focal point, low contrast, artificial shadow
+
+#### Image 7
+
+<img src="https://framerusercontent.com/images/sv9nh2H7eIHXwCl7b4zCjO9S7A.jpg?scale-down-to=512&amp;width=1200&amp;height=700" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant street view leading to a colorful temple gopuram, flanked by shops, trees, and auto-rickshaws under clear skies.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, framed image, textured, gradient, solid, bright colors, complementary colors, analogous colors, architectural, street, historical, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, high saturation, symmetric
+
+#### Image 8
+
+<img src="https://framerusercontent.com/images/OWhGXnVgSrXG2pD7Q0dP10iISo.webp?scale-down-to=1024" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of six professionals posing together at a conference, flanked by promotional banners for VirtualRelo and IKAN Group.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, solid, pattern, textured, monotone, two tone, bright colors, group, portrait, staged, text heavy, graphic design, typography, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://framerusercontent.com/images/33CtRLEuS1KGOP3ulIWZbDLUA.webp?scale-down-to=1024" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A candid group photo of attendees at a formal event, seated at round tables with drinks, laughing and engaging in conversation.
+- Keywords: moderate, soft, light on subject, audience perspective, centered composition, rule of third, wood, textured, blurred, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, vintage, incomplete art, multiple focal points, partly focused subject, shallow depth of field, asymmetry, high contrast, negative space
+
+#### Image 10
+
+<img src="https://framerusercontent.com/images/MVTpqarXW0cc9ZsBU5Ga9SSKEO0.png?scale-down-to=1024&amp;width=1200&amp;height=627" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Nighttime panoramic view of Jamshedpur Steel City with illuminated industrial structures reflected in water.
+- Keywords: dark, colored, light on subject, panorama view, centered composition, horizontal composition, gradient, textured, two tone, complementary colors, sunset colors, architectural, landscape, historical, photorealism, typography, text heavy, wide angle shot, multiple focal points, fully focused subject, long exposure, high contrast, negative space
+

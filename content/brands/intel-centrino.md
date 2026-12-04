@@ -150,6 +150,83 @@ visual_term_image_urls: {}
 - As much as possible, place the logo on a white background.
 - Make sure to use the provided white-space element in the logo file when placing on a colored, photographic, or patterned background.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://designintools.intel.com/media/wysiwyg/platformvalidation.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue and light blue abstract geometric design resembling a stylized pen or tool on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, corner shot, solid, transparent, light, two tone, aquatic colors, monotone, abstract, graphic design, still-life, illustration, incomplete art, fully focused subject, isolated focal point, wide angle shot, negative space, symmetric, cut-out
+
+#### Image 2
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-25-000074/intc-20250329_g5.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing Q1 2025 and Q1 2024 financial data with percentages and dollar values, using blue and gray bars with an orange line connecting data points.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, complementary colors, bright colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-25-000109/intc-20250628_g8.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing YTD 2025 and YTD 2024 with values and percentages, using gray and blue bars and an orange line connecting data points.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, complementary colors, bright colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-25-000179/intc-20250927_g5.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing Q3 2025 and Q3 2024 with values $5.2 and $2.0, and percentages 38.2% and 15.0%, connected by a line.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, complementary colors, monotone, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-24-000076/intc-20240330_g21.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing Q1 2024 and Q1 2023 data with values $4.4 and $4.1, and percentages 34.4% and 35.1%.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, transparent, light, two tone, monotone, grayscale, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-24-000124/intc-20240629_g6.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing YTD 2024 and YTD 2023 financial data with positive and negative values, using blue and dark blue bars on a white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, bright colors, monotone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-21-000010/intc-20201226_g9.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bar chart comparing two years with dark blue and light blue bars, labeled with dollar values and years.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, complementary colors, bright colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-25-000009/intc-20241228_g12.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stacked bar chart showing financial data from 2020 to 2024 with blue bars and dollar values labeled on each segment.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, monotone, bright colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://designintools.intel.com/media/wysiwyg/topmarquee.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic circuit board with glowing chips receding into a blue-lit horizon, creating a digital landscape.
+- Keywords: colored, dark, light on subject, centered composition, altered perspective, point of view shot, blurred, gradient, two tone, complementary colors, aquatic colors, abstract, still-life, product, illustration, graphic design, photorealism, shallow depth of field, isolated focal point, partly focused subject, vanishing point, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

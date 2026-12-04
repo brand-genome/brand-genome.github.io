@@ -284,3 +284,88 @@ visual_term_image_urls: {}
 - Do not replace the approved wording.
 - Do not apply the ENERGY STAR marks in an unapproved color.
 - Do not let text run into the mark.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.energystar.gov/sites/default/files/styles/square_medium/public/2024-10/Builder-framing-cropped.jpg.webp?itok=LKncJ42M" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A construction worker in safety gear stands on wooden roof beams, reaching upward during a building project.
+- Keywords: natural, bright, light on subject, low angle photo, framed image, centered composition, wood, textured, background as frame, bright colors, analogous colors, action, architectural, candid, photorealism, staged, incomplete art, fully focused subject, wide angle shot, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 2
+
+<img src="https://www.epa.gov/system/files/styles/gallery_medium/private/images/2023-08/News%20Paper.jpg?h=9e499333&amp;itok=bvWXR9P4" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a newspaper titled 'Science & Technology' with glasses and a pen, emphasizing information and learning.
+- Keywords: natural, soft, light on subject, high angle photo, corner shot, centered composition, textured, blurred, light, grayscale, monotone, two tone, still-life, staged, product, text heavy, typography, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.epa.gov/sites/default/files/styles/medium/public/2019-11/broken_cfl_green_0.jpg?itok=k0ZBTEPt" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A broken compact fluorescent light bulb lies on a bright green background with shattered pieces scattered nearby.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, light, monotone, bright colors, analogous colors, still-life, product, staged, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, artificial shadow, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.energy.gov/sites/default/files/styles/collection_wide/public/2026-04/55195614139_988e91030a_o.jpg?h=c6980913&amp;itok=uz-_nnNJ" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people posing for a photo in front of a modern stone and glass building entrance on a bright day.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, textured, solid, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, neutral density filter
+
+#### Image 5
+
+<img src="https://www.energystar.gov/sites/default/files/styles/wysiwyg_full_width/public/assets/images/Treasure_Hunt_pagetop_banner_0.png.webp?itok=D40ItueZ" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated graphic of ENERGY STAR Treasure Hunts with buildings, a dotted path, and a compass on a crumpled paper background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, altered perspective, textured, pattern, light, grayscale, two tone, monotone, illustration, graphic design, staged, text heavy, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, vanishing point
+
+#### Image 6
+
+<img src="https://www.epa.gov/system/files/styles/medium/private/images/2025-10/regions_map_clickable.png?itok=91PPMcDu" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, labeled map of the United States divided into regions with numbered zones and text annotations.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, solid, transparent, light, bright colors, analogous colors, pastel colors, illustration, graphic design, abstract, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.energy.gov/sites/default/files/styles/collection_square/public/2025-01/HERNAN-CORTES-PORTRAIT%202025.jpg?itok=nVwt02SN" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional headshot of a smiling man in a suit and tie against a blurred blue gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, blurred, gradient, textured, analogous colors, two tone, bright colors, portrait, staged, professional, photorealism, graphic design, text heavy, close up shot, fully focused subject, shallow depth of field, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.energy.gov/sites/default/files/styles/collection_square/public/2021-12/Veterans%20and%20Military%20Spouses_banner_1.jpg?itok=ioV_CSbK" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silhouette of a saluting figure against a weathered, cracked American flag painted on a textured wall.
+- Keywords: dark, hard, light on subject, centered composition, vertical composition, point of view shot, textured, pattern, solid, complementary colors, bright colors, two tone, abstract, historical, staged, graphic design, silhouette, incomplete art, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.epa.gov/system/files/styles/gallery_medium/private/images/2024-03/general-public-hiring_0.png?h=fb05e968&amp;itok=ilOWVqZ_" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with long curly hair stands indoors, wearing a floral top, with blurred wooden doors in the background.
+- Keywords: soft, natural, light on subject, centered composition, vertical composition, audience perspective, blurred, wood, textured, autumnal colors, analogous colors, moderate, portrait, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, fully focused subject, isolated focal point, low saturation, low contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.epa.gov/system/files/styles/medium/private/images/2025-05/pcbslabel_v4.jpg?itok=izEtVSL7" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright yellow caution sign with black text and border warning of PCBs (Polychlorinated Biphenyls).
+- Keywords: bright, light on subject, colored, centered composition, framed image, vertical composition, solid, background as frame, two tone, bright colors, high contrast, still-life, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space
+

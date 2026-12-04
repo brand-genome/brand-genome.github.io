@@ -132,6 +132,91 @@ visual_term_image_urls: {}
 - The Chrysler Brand Mark is Not to be Displayed: • Altered with a drop shadow • As a repeated pattern or decorative device • As a screen or tint • Combined with a model nameplate • Combined with elements other than an approved marketing theme line • In poor contrast with the background • Obscured by an overprint • On a background which has texture, pattern or gradation • Outlined • Reversed incorrectly • Rotated or vertical • With altered colors • With modified proportions or positions of the brand logotype or brand badge • With other elements within its area of isolation • In close proximity with the Chrysler Group LLC brand mark • Within a confined shape border or space
 - The brand mark must be used in its original form without modification.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/uconnect/2026/overview/desktop/my26-uconnect-chrysler-overview-featurepanel-02-desktop.jpg.image.1440.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a smartphone displaying a Chrysler Pacifica app interface with vehicle controls and alerts, against a blurred car background.
+- Keywords: bright, light on subject, studio, centered composition, point of view shot, vertical composition, blurred, dark, background as frame, monotone, two tone, bright colors, product, staged, still-life, graphic design, text heavy, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/seo/pacifica-hybrid/imagewithdescription/mopar-dealership-image-with-description-desktop.jpg.image.1000.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman in a car showroom smiling while looking at a tablet, with vehicles and windows in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright colors, analogous colors, two tone, staged, portrait, group, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/uconnect/services/desktop/ch-services-landing-page-blurb-rail-mopar-desktop.jpg.image.1440.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black SUV with a roof box and rear bike rack carrying an orange bicycle, parked on grass near a path with green foliage in the background.
+- Keywords: natural, bright, light on subject, rule of third, corner shot, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, product, staged, landscape, photorealism, graphic design, illustration, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/uconnect/2026/app/desktop/my26-uconnect-chrysler-apps-featurepanel-01-desktop.jpg.image.1440.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a smartphone displaying a Chrysler vehicle app interface, with a blurred car in the background.
+- Keywords: studio, light on subject, soft, centered composition, point of view shot, vertical composition, blurred, dark, background as frame, monotone, two tone, product, staged, still-life, graphic design, text heavy, photorealism, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/sundown/town-country/desktop/image-with-description/mopar-parts-and-accessories-image-with-description-desktop.jpg.image.1000.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mechanic works under a raised vehicle, using a tool with focused attention, captured from a low angle with a blurred background.
+- Keywords: natural, soft, light on subject, low angle photo, point of view shot, centered composition, blurred, bright, solid, grayscale, monotone, two tone, candid, action, portrait, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/seo/300/imagewithdescription/mopar-parts-and-accessories-image-with-description-desktop.jpg.image.1000.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A mechanic works under a raised vehicle, using a tool with focused attention, captured from a low angle with a blurred background.
+- Keywords: natural, soft, light on subject, low angle photo, point of view shot, centered composition, blurred, bright, solid, grayscale, monotone, two tone, candid, action, portrait, photorealism, staged, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/2027/pacifica/vlp/desktop/my27-chrysler-pacifica-mca-hero-signforupdates-desktop.jpg.image.1440.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek blue electric minivan drives along a winding mountain road with rocky cliffs in the background.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, rule of third, blurred, textured, dark, analogous colors, aquatic colors, monotone, action, product, staged, photorealism, illustration, graphic design, motion blur, fully focused subject, shallow depth of field, motion capture, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/segment-page/desktop/poromo/chrysler-accessories-we-have-got-you-covered-desktop.jpg.image.1000.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman cleans the car trunk with a handheld vacuum, surrounded by baskets of fruit and flowers under bright daylight.
+- Keywords: natural, bright, light on subject, worm eye view, point of view shot, corner shot, blurred, textured, bright colors, analogous colors, pastel colors, candid, product, still-life, photorealism, staged, illustration, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/uconnect/services/desktop/ch-services-landing-page-blurb-rail-financing-desktop.jpg.image.1440.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a dark blazer uses her smartphone in a dimly lit, yellow-lit urban environment, with blurred background lights.
+- Keywords: colored, light on subject, soft, centered composition, point of view shot, vertical composition, blurred, dark, textured, analogous colors, two tone, portrait, candid, street, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, motion blur, asymmetry
+
+#### Image 10
+
+<img src="https://www.chrysler.com/content/dam/fca-brands/na/chrysler/en_us/sundown/town-country/desktop/image-with-description/mopar-dealership-image-with-description-desktop.jpg.image.1000.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man and woman in a car showroom smiling while looking at a tablet, with vehicles and windows in the background.
+- Keywords: natural, bright, light on subject, rule of third, centered composition, audience perspective, blurred, transparent, bright colors, analogous colors, two tone, staged, portrait, group, photorealism, graphic design, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

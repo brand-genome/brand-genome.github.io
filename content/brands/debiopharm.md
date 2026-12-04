@@ -358,6 +358,91 @@ visual_term_image_urls: {}
 
 - The design of infographic elements for Debiopharm" booths must comply with indications listed on previous pages. Furniture choice is left to the discretion of specialists, provided colors and shapes are in line with the rest of the graphic wrapping.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2023/02/Debiopharm_video_presentation-320x0-c-default.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a DebioPharm building with trees and cityscape, featuring bold text emphasizing patient support.
+- Keywords: bright, soft, natural, centered composition, high angle photo, vertical composition, solid, textured, bright colors, two tone, complementary colors, architectural, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2023/04/Yonalink-video-screen-320x0-c-default.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a man in a gray blazer with text overlay identifying him as CEO and co-founder of Yonalink.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, pastel colors, two tone, monotone, portrait, staged, professional, text heavy, graphic design, photorealism, fully focused subject, mid shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2023/04/MicrosoftTeams-image-6-768x0-c-default.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling outdoors on a sunny day, dressed professionally, standing on a sidewalk with greenery and buildings in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, bright colors, pastel colors, complementary colors, portrait, group, staged, photorealism, graphic design, typography, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2024/06/Debio-ADC-292x0-c-default.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful, abstract 3D molecular structure with orange, yellow, and purple elements on a white background.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, altered perspective, solid, transparent, bright colors, analogous colors, sunset colors, abstract, still-life, product, illustration, graphic design, fully focused subject, isolated focal point, close up shot, high saturation, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2021/02/Debiopharm-AbYlink-Concept-292x0-c-default.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A schematic diagram illustrating ADC preparation from commercial antibodies and GMP, followed by administration to a human subject for diagnostic imaging.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, grayscale, illustration, graphic design, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2021/07/ACROMEGALY-1-320x0-c-default.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of a human head in profile with brain anatomy highlighted, featuring a red area in the brain against a soft pink background.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, point of view shot, solid, light, pastel colors, two tone, monotone, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, negative space, cut-out, symmetric
+
+#### Image 7
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2024/09/DEB-Team-5-292x0-c-default.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two professionals discuss a whiteboard with handwritten study plans in a bright, modern office setting.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, centered composition, blurred, transparent, analogous colors, bright colors, two tone, candid, staged, interior, photorealism, text heavy, incomplete art, fully focused subject, mid shot, shallow depth of field, asymmetry, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2018/07/pamorelin-292x0-c-default.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a white and purple PAMORELIN LA 3.75 mg medication box with geometric pattern and text details.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, pattern, light, monotone, two tone, pastel colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, artificial shadow, negative space, symmetric
+
+#### Image 9
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2024/01/Dr-Hoffmans-512x0-c-default.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of Dr. Michael Hofman in an office setting with bookshelves, sofa, and artwork in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, textured, pattern, solid, monotone, analogous colors, pastel colors, portrait, interior, candid, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.debiopharm.com/wp-content/uploads/2021/12/Debiopharm_headquarter-Lausanne-542x0-c-default.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized red and white illustration of a modern building with clouds, rendered in a clean, graphic design style.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, vertical composition, transparent, solid, light, monotone, two tone, pastel colors, architectural, abstract, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

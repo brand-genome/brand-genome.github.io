@@ -295,3 +295,88 @@ visual_term_image_urls: {}
 - When BRAG is co­organising an event or activity, the following descriptor should be used: Organised by (LOGO). In terms of placement, BRAG logo should, wherever possible, be placed extreme left (if there are more than one partners).
 - Whether used on a panel area in the header or footer, if there are any logo hierarchy rules, then they should be adhered to, i.e. Government, then Donor, then Implementing Partner
 - TOP 7 things to remember 1. Always use correct logo artwork 2. Never modify or recreate the logo 3. Maintain proper exclusion zone while using logo 4. Always use BRAC fonts 5. Always use BRAC colour palette 6. Do not use country name or programme name next to the BRAC logo 7. When in doubt, ask branding team Unfortunately, these rules are not flexible
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://dgikh81ssvyrj.cloudfront.net/media/images/Annual-Report-2025-thumb.width-600.avifquality-50.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals pose on stage holding books, with a presentation screen in the background displaying text and a tree image.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, solid, bright colors, analogous colors, complementary colors, group, staged, portrait, typography, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, neutral density filter
+
+#### Image 2
+
+<img src="https://dgikh81ssvyrj.cloudfront.net/media/images/brac-image_8.width-1174.avifquality-50.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a sari works on a red textile in a workshop, viewed from a low angle with natural light.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, corner shot, textured, solid, dark, bright colors, analogous colors, two tone, candid, portrait, street, photorealism, vintage, incomplete art, fully focused subject, shallow depth of field, isolated focal point, vanishing point, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://dgikh81ssvyrj.cloudfront.net/media/images/administrator_20211009154619.width-600.avifquality-50.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of smiling interns holds signs promoting empathy, ability, and inclusion in front of a pink 'Internship Programme' banner outdoors.
+- Keywords: natural, bright, light on subject, centered composition, panorama view, audience perspective, textured, blurred, bright colors, complementary colors, analogous colors, group, staged, portrait, typography, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://explore.brac.net/program/wp-content/uploads/2025/02/salma-akhter-thumb-300x200.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in colorful saris interact at a small roadside shop with snacks displayed behind a corrugated metal counter.
+- Keywords: natural, moderate, light on subject, rule of third, audience perspective, framed image, textured, pattern, transparent, bright colors, complementary colors, analogous colors, street, candid, amateur, photorealism, vintage, incomplete art, mid shot, fully focused subject, multiple focal points, high saturation, asymmetry
+
+#### Image 5
+
+<img src="https://dgikh81ssvyrj.cloudfront.net/media/images/Children_running_for_Lunch_in_t.width-600.avifquality-50.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children collect water from a bamboo pipeline in a crowded refugee camp under bright daylight.
+- Keywords: natural, bright, light on subject, high angle photo, rule of third, framed image, textured, wood, background as frame, bright colors, analogous colors, complementary colors, street, candid, action, photorealism, historical, amateur, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, asymmetry
+
+#### Image 6
+
+<img src="https://dgikh81ssvyrj.cloudfront.net/media/images/brac-image_14.2e16d0ba.format-jpeg.fill-600x400-c100.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue headscarf smiles while holding a sheep outside a mud-brick shelter with two goats inside.
+- Keywords: natural, moderate, light on subject, rule of third, centered composition, audience perspective, textured, solid, dark, analogous colors, two tone, earth tones, candid, portrait, amateur, photorealism, vintage, incomplete art, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://dgikh81ssvyrj.cloudfront.net/media/images/Tanzania-Approach-4-Digital-innova.format-jpeg.width-500.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a blue headscarf looks at her phone, standing in front of a rustic wooden hut in a rural setting.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, point of view shot, blurred, textured, wood, bright colors, analogous colors, complementary colors, portrait, candid, street, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://explore.brac.net/program/wp-content/uploads/2025/10/return-from-Kyrgyzstan-thumb-300x200.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowded indoor event with people gathered, some wearing pink vests with text, in a well-lit hall with visible signage and counters.
+- Keywords: bright, light on subject, natural, high angle photo, audience perspective, centered composition, textured, solid, bright colors, analogous colors, complementary colors, candid, group, street, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 9
+
+<img src="https://dgikh81ssvyrj.cloudfront.net/media/images/cage-aqua-culture-banner.width-600.avifquality-50.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide river scene with blue floating barriers, birds, a boat, and distant trees under a clear blue sky.
+- Keywords: bright, natural, light on subject, high angle photo, panorama view, centered composition, gradient, textured, blurred, aquatic colors, analogous colors, bright colors, landscape, candid, amateur, photorealism, incomplete art, asymmetry, wide angle shot, multiple focal points, fully focused subject, high contrast, negative space, vanishing point
+
+#### Image 10
+
+<img src="https://dgikh81ssvyrj.cloudfront.net/media/images/Photo_2.width-600.avifquality-50.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four panelists seated on stage during a live discussion, with a large screen displaying colorful cultural imagery in the background.
+- Keywords: light on subject, moderate, soft, centered composition, audience perspective, rule of third, blurred, textured, bright, bright colors, complementary colors, analogous colors, live stage, group, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, shallow depth of field, high contrast, asymmetry, negative space
+

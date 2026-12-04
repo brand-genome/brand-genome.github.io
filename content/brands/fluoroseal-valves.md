@@ -384,3 +384,88 @@ visual_term_image_urls: {}
 - ANSI -#10 Envelopes Dimensions: - Imperial -4 1/8" by 9 1/2" (inches) - Metric -104.78 x 241.3 mm DIN -DL Envelopes Dimensions: - Imperial -4 5/16 x 8 5/8 (inches) - Metric -109.54 x 219.08 mm Paper type: Surfaced enhanced white wove paper, used with offset lithographic printing, which is smooth and ideal for heavy ink designs. 80gsm and above. Color: Bright white Sealing method: Moistened glue, or peel-off-sticker.
 - ANSI -#10 Left Window Envelopes Dimensions: -Imperial -4 1 /8 x 9 1 /2 (inches) -Metric -104.78 x 241.3 mm Window Size: 1 1 /8 x 4 3/4 (inches) 28.58 x 120.65 mm Window Placement: From Left: 7/8" (22.23 mm) From Bottom: 1/2" (12.7 mm) Paper type: Surfaced enhanced white wove paper, used with offset lithographic printing, which is smooth and ideal for heavy ink designs. 80gsm and above. Color: Bright White. Sealing method: Moistened glue, or peel-off sticker.
 - ANSI -9x12 Catalog Envelopes Dimensions: - Imperial -9 x 12 (inches) - Metric -228.6 x 304.8 mm DIN -C4 Catalog Envelopes Dimensions: - Imperial -9 1 /64 x 12 3/4 (inches) - Metric -229 x 324 mm Paper type: Surfaced enhanced white wove paper, used with offset lithographic printing, which is smooth and ideal for heavy ink designs. 80gsm and above. Color: Bright white Sealing method: Moistened glue, or peel-off-sticker.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2020/04/Floating-ball-valve-FluoroSeal-300x300.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue-handled industrial butterfly valve with flanged ends, shown against a white background in a studio product shot.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2020/04/Severe-service-FE-plug-valve-FluoroSeal-210x300.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a blue and silver industrial valve with flanged ends, isolated on a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 3
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2020/04/HF-plug-valve-FluoroSeal-chemical-facility-300x225.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of industrial piping with a blue valve wheel and control mechanism on a metal grating platform.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, vertical composition, textured, pattern, bright colors, two tone, analogous colors, architectural, still-life, product, photorealism, text heavy, incomplete art, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2020/12/FS_HIstory_p07.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern multi-story building with glass windows and balconies, captured from a low angle corner view under overcast lighting.
+- Keywords: natural, moderate, soft, corner shot, vertical composition, low angle photo, solid, textured, light, monotone, two tone, aquatic colors, architectural, still-life, abstract, photorealism, graphic design, asymmetry, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, negative space
+
+#### Image 5
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2020/04/Jumper-valve-FluoroSeal-custom-valve-300x263.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A metallic mechanical component with multiple tools and bolts, photographed in a studio setting against a white background.
+- Keywords: studio, bright, light on subject, high angle photo, centered composition, corner shot, solid, transparent, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2020/04/Lined-ball-valve-FluoroSeal-233x300.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue industrial ball valve with a white interior and lever handle, photographed against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, bright colors, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2019/08/TA-Luft-2002-certificate-FluoroSeal-214x300.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A certificate document with text and seals, detailing technical compliance for a non-lubricated plug valve.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, grayscale, monotone, two tone, product, still-life, documentary, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2019/08/Manufacturing-Plant-FluoroSeal-China-300x187.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a well-lit industrial warehouse with tall shelving, machinery, and a person walking down the aisle.
+- Keywords: bright, light on subject, hard, centered composition, point of view shot, audience perspective, solid, textured, grayscale, monotone, two tone, architectural, interior, candid, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 9
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2020/04/High-performance-butterfly-valve-FluoroSeal-1-300x300.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a metallic butterfly valve with a handwheel, set against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 10
+
+<img src="https://fluorosealvalves.com/wp-content/uploads/2021/03/Multiport-plug-valve-wrench-FluoroSeal-2in-210x300.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a gray industrial valve with a blue handle, isolated on a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, bright colors, monotone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+

@@ -441,3 +441,88 @@ visual_term_image_urls: {}
 - This zone offers opportunities to engage on social channels, view recent content from the social community, and purchase specific products. It's flexible however should always include rich content that's relevant to the season, special occasions, or promotional campaign.
 - Forms, icons, and buttons are displayed to scale in black and grey here. On our website, they sometimes appear in Dooney Blue. We also explore seasonal color shifts.
 - The layout should use bright engaging imagery and seasonal elements for consistency across platforms. Special occasion emails can introduce new elements in the main photo area.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/B1920G_XDSBPANA_ALT1.jpg?v=1773856740&amp;width=640" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A floral-patterned crossbody bag with blue hydrangeas and green leaves on a light background, featuring tan leather straps and a brand plaque.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, light, bright colors, analogous colors, pastel colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/B2375G_9PELPATN.jpg?v=1770067798&amp;width=640" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Dooney & Bourke handbag with gold hardware and tan stitching, displayed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, dark, product, fashion, still-life, photorealism, vintage, graphic design, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/W3155G_AWBLPABL.jpg?v=1750871233&amp;width=640" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A maroon and orange Dooney & Bourke wallet with a textured surface and brand plaque, photographed against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, two tone, autumnal colors, bright colors, product, still-life, fashion, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, negative space, symmetric, high contrast
+
+#### Image 4
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/B2502G_AWBLPABL.jpg?v=1772196027&amp;width=640" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black textured handbag with gold hardware and a brand plaque, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, transparent, monotone, two tone, dark, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 5
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/B1905G_BZWHPANA_ALT4.jpg?v=1773856666&amp;width=640" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A floral-patterned handbag displayed on a mannequin against a plain white background, showcasing its design and straps.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, pastel colors, bright colors, analogous colors, product, fashion, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/ZR298_ILD_lifestyle.jpg?crop=center&amp;height=1837&amp;v=1749847691&amp;width=1500" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a white jacket and jeans poses with a navy crossbody bag against a light solid background.
+- Keywords: soft, studio, light on subject, vertical composition, centered composition, rule of third, solid, light, bright, two tone, analogous colors, bright colors, fashion, product, portrait, photorealism, staged, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 7
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/B2321G_GJHPSVNA.jpg?v=1775575564&amp;width=640" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pink and white checkered tote bag with tan leather handles, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, light, bright colors, two tone, complementary colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 8
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/B1190G_AWBLPATN.jpg?v=1771298106&amp;width=640" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black textured leather handbag with gold hardware and a front zip pocket, displayed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, bright, transparent, monotone, two tone, dark, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, symmetric, negative space, high contrast
+
+#### Image 9
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/B1954G_8DBXPABM_ALT1.jpg?v=1762460302&amp;width=640" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A maroon crocodile-textured handbag with gold hardware and dual handles, photographed against a clean white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, transparent, light, monotone, analogous colors, autumnal colors, product, fashion, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, shallow depth of field, cut-out, negative space, high contrast
+
+#### Image 10
+
+<img src="https://www.ilovedooney.com/cdn/shop/files/B1905G_9DWHSVNA.jpg?v=1750866298&amp;width=640" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful handbag with a playful geometric and typographic pattern, featuring pastel and bright hues, displayed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, solid, light, bright colors, complementary colors, pastel colors, product, fashion, still-life, typography, graphic design, text heavy, fully focused subject, isolated focal point, high saturation, symmetric, high contrast
+

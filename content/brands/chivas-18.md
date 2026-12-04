@@ -64,3 +64,88 @@ visual_term_image_urls: {}
 ### 2012
 
 *Guidelines data not available*
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2025/11/Chivas_CrystalGold_byAntoineTruchet-8920-scaled-aspect-ratio-375-620-scaled.jpg?tr=q-80,w-1547" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a stylish outfit sits at an ornate table with a chess set, filmed by a large camera against a geometric, crystalline backdrop.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, light, monotone, two tone, pastel colors, staged, fashion, portrait, photorealism, graphic design, vintage, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2024/10/CHIVAS_SHOT-29_0233_SHAHNAVAZ-f5-RGB-1-scaled-aspect-ratio-815-713-scaled.jpg?tr=q-80,w-2560" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylishly dressed couple poses with cocktails and a bottle of Chivas Regal 18 in a luxurious, warmly lit interior setting.
+- Keywords: soft, studio, light on subject, centered composition, point of view shot, audience perspective, textured, solid, blurred, bright colors, complementary colors, autumnal colors, fashion, staged, portrait, photorealism, vintage, graphic design, fully focused subject, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2024/12/16.9-HERO.jpg?tr=q-80,w-1920" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of stylishly dressed individuals in a vintage-themed bar, wearing tartan skirts and Ferrari-themed accessories, posing around a table with drinks.
+- Keywords: soft, light on subject, colored, centered composition, audience perspective, vertical composition, textured, pattern, dark, bright colors, complementary colors, analogous colors, fashion, group, staged, photorealism, vintage, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, high saturation
+
+#### Image 4
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2022/05/Chivas-Regal-XVIII-Bottle-front-75cl-with-emblem.png?tr=q-80" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bottle of Chivas Regal 18 Year Old Scotch Whisky centered against a blue silhouette background, with prominent branding and text.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, transparent, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, symmetric, negative space
+
+#### Image 5
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2026/04/CHIVAS_2025_1479_v5_EXT-scaled-aspect-ratio-375-620-1-scaled.jpg?tr=q-80,w-1548" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a cream embellished cardigan sits in a velvet chair, holding a glass of whiskey against ornate gold and black wallpaper.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, audience perspective, pattern, textured, dark, analogous colors, autumnal colors, two tone, fashion, portrait, staged, photorealism, vintage, graphic design, fully focused subject, isolated focal point, mid shot, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2025/09/Chivas_CrystalGold_byAntoineTruchet-8692-scaled-aspect-ratio-16-9-1-scaled.jpg?tr=q-80,w-2560" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a patterned jacket sits at an ornate table with a bottle and chess pieces, against a geometric, crystalline background.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, high angle photo, pattern, blurred, bright colors, complementary colors, aquatic colors, portrait, staged, fashion, photorealism, graphic design, textured, fully focused subject, shallow depth of field, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2026/04/Image-aspect-ratio-375-620.png?tr=q-80,w-653" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a man with braided hair, wearing a red Puma jersey, gold chain, and earring, against a blurred dark background.
+- Keywords: soft, light on subject, studio, close up shot, centered composition, vertical composition, blurred, solid, dark, bright colors, analogous colors, two tone, portrait, fashion, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, high contrast, high saturation, asymmetry
+
+#### Image 8
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2025/09/Chivas_CR_ICE_GE_383733.png?tr=q-80,w-680" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A clear bottle of Chivas Regal Crystal Gold spirit drink with gold accents, set against a dark, symmetrical silhouette background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, framed image, solid, dark, background as frame, monotone, two tone, high contrast, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, silhouette, cut-out, symmetric, negative space
+
+#### Image 9
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2025/09/website-banner2-scaled-aspect-ratio-16-9-scaled.jpg?tr=q-80,w-2560" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, text-heavy graphic showcasing Chivas Regal as a team partner of Scuderia Ferrari HP Formula One Team with logos and branding.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, framed image, solid, pattern, monotone, two tone, graphic design, product, still-life, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://ik.imagekit.io/cvygf2xse/chivas/wp-content/uploads/2025/02/Blending-v2-1650x900-1-aspect-ratio-815-713.jpg?tr=q-80,w-1029" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of moody, dimly lit scenes including a music studio, a hand holding a glass, and close-ups with blurred backgrounds.
+- Keywords: dark, colored, soft, point of view shot, framed image, altered perspective, blurred, textured, monotone, two tone, aquatic colors, still-life, candid, abstract, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low saturation, negative space
+

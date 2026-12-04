@@ -284,6 +284,91 @@ visual_term_image_urls: {}
 - As an entity of the Fraternity, Properties carries the same look and feel in this sub-brand, but with the "Properties" script visible below both the primary and Greek letter marks. The same usage guidelines and violations for the Fraternity apply to the Properties sub-brand.
 - To maintain a professional appearance, it is vital that the Alpha Omicron Pi Properties brand follows similar usage guidelines to the Fraternity to ensure consistency and create brand recognition across all branches of the organization. The following is a list of incorrect usage that must be avoided.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://voyd-aoii.chapterspot.com/group_website/templates/collegiate_template/home_Photo_2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in pink AOP hats hug joyfully at a sorority event, surrounded by a crowd in pink and white under a sunny sky.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, textured, blurred, bright colors, pastel colors, two tone, candid, group, amateur, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.alphaomicronpi.org/wp-content/uploads/2026/04/FrontCover_Spring2026-793x1024.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Six women in white dresses and red sashes pose outdoors for a sorority magazine cover with text overlay.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, bright colors, complementary colors, two tone, group, portrait, staged, typography, graphic design, text heavy, fully focused subject, shallow depth of field, bokeh effect, high saturation, high contrast, symmetric
+
+#### Image 3
+
+<img src="https://www.alphaomicronpi.org/wp-content/uploads/2026/05/Carson-Mental-Health-Awareness-Carousel-819x1024.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a red shirt stands beside a Mental Health First Aid banner on a tiled porch with greenery in the background.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, rule of third, textured, pattern, blurred, bright colors, complementary colors, analogous colors, portrait, candid, amateur, text heavy, graphic design, photorealism, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.alphaomicronpi.org/wp-content/uploads/2023/09/IMG_0098-3-scaled.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women in professional attire pose together against a light pink patterned background, smiling for a group portrait.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, light, bright colors, pastel colors, complementary colors, group, portrait, staged, photorealism, wave pattern, graphic design, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.alphaomicronpi.org/wp-content/uploads/2020/06/2-768x644.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based graphic with pink text on a white background, framed in red, announcing a policy change by the AOII Executive Board.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, monotone, two tone, pastel colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.alphaomicronpi.org/wp-content/uploads/2024/07/hero-hug-photo-300x161.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in pink AOTI hats hug joyfully at a sunny outdoor event with balloons and a crowd in the background.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, blurred, textured, bright colors, pastel colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.alphaomicronpi.org/wp-content/uploads/2026/03/IMG_9970-Shokooh-683x1024.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with dark hair in a pink top, wearing pearls, against a neutral gradient background in a studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, bright colors, two tone, analogous colors, portrait, staged, beauty, photorealism, graphic design, vintage, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.alphaomicronpi.org/wp-content/uploads/2026/01/IMG_9985-Ally-R-683x1024.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman with wavy brown hair, wearing a colorful textured top against a neutral gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, bright colors, pastel colors, analogous colors, portrait, staged, beauty, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://voyd-aoii.chapterspot.com/group_website/templates/collegiate_template/leadership_Photo_1.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman holds a wooden gavel with engraved text, focused in the foreground against a blurred background.
+- Keywords: bright, natural, light on subject, point of view shot, centered composition, vertical composition, blurred, solid, light, pastel colors, monotone, bright colors, portrait, still-life, product, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, negative space, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://www.alphaomicronpi.org/wp-content/uploads/2026/04/DSC01392-768x1367.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a smiling woman in a purple blouse against a plain light background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, point of view shot, solid, light, blurred, monotone, analogous colors, bright colors, portrait, staged, amateur, photorealism, vintage, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

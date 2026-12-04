@@ -80,6 +80,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.setu.ie/imager/research/442795/South-East-Economic-Monitor-banner_fa91343311d004704fa3ce6a3567953a.webp?width=1440" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three men stand outside a modern building, smiling and holding 'South East' publications, with a clear sky and glass facade in the background.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, solid, textured, blurred, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.setu.ie/Craft/assets/banners/SE401-Business-Common-Entry-International-Business.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand points to a world map covered in colorful pins, highlighting travel destinations with a shallow depth of field.
+- Keywords: natural, soft, light on subject, point of view shot, corner shot, rule of third, blurred, textured, wood, bright colors, aquatic colors, complementary colors, candid, interior, still-life, photorealism, text heavy, incomplete art, shallow depth of field, isolated focal point, partly focused subject, asymmetry, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.setu.ie/imager/news/538180/Rex-Lalan_bc9e4c42e52fd22ff41eda620350ec20.webp?width=1000" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands smiling in front of the South East Technological University building on an overcast day.
+- Keywords: natural, moderate, light on subject, centered composition, audience perspective, vertical composition, textured, solid, light, two tone, monotone, analogous colors, portrait, architectural, amateur, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, asymmetry, neutral density filter, high contrast
+
+#### Image 4
+
+<img src="https://www.setu.ie/Craft/assets/banners/scienceaddon.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist pours purple liquid from a beaker into a flask in a lab setting with blurred background equipment.
+- Keywords: bright, light on subject, soft, point of view shot, centered composition, low angle photo, blurred, textured, wood, bright colors, complementary colors, two tone, still-life, candid, staged, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, motion capture
+
+#### Image 5
+
+<img src="https://www.setu.ie/imager/ctas/85217/FAQ_2024-01-16-105117_qgid_resize_bae9616341df40c8c33aa52af127c324.webp?width=1057" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white speech bubble with a teal question mark on a textured teal background.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, framed image, textured, solid, dark, monotone, two tone, aquatic colors, still-life, abstract, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, negative space, cut-out, symmetric
+
+#### Image 6
+
+<img src="https://www.setu.ie/imager/banners/111749/students-carlow-1_bc9e4c42e52fd22ff41eda620350ec20.webp?width=2000" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A crowded indoor event with people interacting at booths, under bright ceiling lights, with banners and promotional materials visible.
+- Keywords: moderate, natural, light on subject, audience perspective, rule of third, point of view shot, blurred, textured, bright, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, motion capture
+
+#### Image 7
+
+<img src="https://www.setu.ie/imager/banners/93541/land-management-forestry_bae9616341df40c8c33aa52af127c324.webp?width=1057" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a high-visibility vest examines a tree in a sunlit forest, surrounded by tall pine trees and green undergrowth.
+- Keywords: natural, bright, light on subject, rule of third, vertical composition, point of view shot, blurred, textured, wood, bright colors, analogous colors, landscape, candid, botanical, photorealism, staged, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.setu.ie/Craft/assets/general/international-sport-managemernt.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals wearing masks on a grass field, one in a white shirt and two in pink jerseys, interacting with a clipboard.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, centered composition, blurred, textured, solid, bright colors, analogous colors, two tone, candid, group, amateur, photorealism, incomplete art, text heavy, fully focused subject, mid shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.setu.ie/imager/ctas/140274/undergradfees_bae9616341df40c8c33aa52af127c324.webp?width=1057" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four young adults walking along a tree-lined path, casually dressed, engaged in conversation on a bright day.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, pastel colors, analogous colors, bright colors, candid, group, street, photorealism, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://www.setu.ie/imager/banners/391958/LDC-banner_bc9e4c42e52fd22ff41eda620350ec20.webp?width=2000" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An open book emits vibrant, colorful digital energy against a blurred, futuristic background with glowing particles and abstract patterns.
+- Keywords: bright, colored, light on subject, centered composition, altered perspective, audience perspective, blurred, gradient, textured, bright colors, complementary colors, galaxy colors, abstract, still-life, staged, illustration, graphic design, text heavy, bokeh effect, shallow depth of field, isolated focal point, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

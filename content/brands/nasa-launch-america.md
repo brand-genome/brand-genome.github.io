@@ -314,3 +314,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/06/man_and_meteorite_rock_on_ground.jpeg?w=1024&amp;h=846&amp;fit=clip&amp;crop=faces%2Cfocalpoint" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man stands in a vast desert landscape with rocks in the foreground under a clear blue sky.
+- Keywords: natural, bright, light on subject, worm eye view, low angle photo, rule of third, textured, gradient, solid, monotone, analogous colors, bright colors, landscape, candid, amateur, photorealism, incomplete art, vintage, wide angle shot, multiple focal points, partly focused subject, negative space, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2026/june/55129740863_8d1388b2d2_o.jpg?w=768&amp;h=432&amp;fit=crop&amp;crop=faces%2Cfocalpoint" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle night sky photograph featuring a glowing celestial object surrounded by stars and faint nebulae.
+- Keywords: dark, natural, colored, panorama view, centered composition, rule of third, textured, gradient, monotone, galaxy colors, sky, landscape, abstract, photorealism, incomplete art, wide angle shot, fully focused subject, multiple focal points, long exposure, high contrast, negative space
+
+#### Image 3
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/exo-explore/exoplanet-artists-concepts/e1-6000-exoplanets-artists-concept-web.jpg?w=400&amp;h=265&amp;fit=crop&amp;crop=faces%2Cfocalpoint" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An artist's concept of numerous colorful planets arranged in a grid against a dark background, resembling a cosmic display.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, altered perspective, solid, pattern, pastel colors, bright colors, galaxy colors, abstract, still-life, staged, illustration, graphic design, incomplete art, bokeh effect, multiple focal points, partly focused subject, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26649/PIA26649.jpg?w=225&amp;h=300&amp;fit=crop&amp;crop=faces%2Cfocalpoint" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A staged historical scene with a figure on a scaffold, another person nearby, and a dark textured background in a studio setting.
+- Keywords: studio, light on subject, moderate, centered composition, audience perspective, vertical composition, textured, dark, solid, monotone, grayscale, two tone, staged, live stage, historical, photorealism, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/hpd/key-documents/Helio-Fleet-DEC25.jpg?w=900&amp;h=506&amp;fit=crop&amp;crop=faces%2Cfocalpoint" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated diagram of heliophysics missions showing spacecraft orbiting the Sun, Earth, and Mars with labeled positions and solar wind patterns.
+- Keywords: bright, natural, light on subject, bird eye view, centered composition, panorama view, gradient, textured, dark, galaxy colors, bright colors, complementary colors, abstract, sky, illustration, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ciencia/sistema-solar/2026/art002e008487~large.jpg?w=1536&amp;h=1152&amp;fit=crop&amp;crop=faces%2Cfocalpoint" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouette of a person gazing at Earth from a spacecraft window, showcasing the planet's blue and white surface against the dark void of space.
+- Keywords: dark, natural, light on subject, point of view shot, framed image, rule of third, transparent, background as frame, aquatic colors, bright colors, two tone, portrait, candid, sky, photorealism, silhouette, incomplete art, close up shot, fully focused subject, isolated focal point, high contrast, negative space
+
+#### Image 7
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/universe/internal_resources/360/Universe_Pie_Chart.jpeg?w=1280&amp;h=720&amp;fit=clip&amp;crop=faces%2Cfocalpoint" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pie chart illustrating the composition of the universe with dark energy, dark matter, and visible matter, set against a starry cosmic background.
+- Keywords: dark, soft, colored, centered composition, framed image, vertical composition, textured, gradient, galaxy colors, bright colors, complementary colors, abstract, sky, still-life, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.nasa.gov/wp-content/uploads/2026/06/x59-first-supersonic-flight-m-1-077-clean-high.jpg?w=1024" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cockpit view of a landscape with a mountain ahead, overlaid with green flight data and targeting reticles.
+- Keywords: dark, natural, moderate, point of view shot, centered composition, high angle photo, gradient, textured, monotone, grayscale, landscape, sky, action, text heavy, graphic design, photorealism, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.nasa.gov/wp-content/uploads/2026/06/1-field-work-1.jpeg?w=1024" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Hikers ascend a rocky hill under a clear blue sky, with rugged terrain in the foreground and blurred figures in the background.
+- Keywords: bright, natural, light on subject, low angle photo, rule of third, point of view shot, blurred, solid, bright colors, analogous colors, autumnal colors, landscape, candid, action, photorealism, amateur, incomplete art, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 10
+
+<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/exo-explore/internal_resources/1773/artists_concept_of_the_James_Webb_Space_Telescope.jpeg?w=768&amp;h=761&amp;fit=clip&amp;crop=faces%2Cfocalpoint" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A detailed illustration of a space telescope with a hexagonal mirror and solar panels, set against a starry galaxy background.
+- Keywords: colored, light on subject, soft, high angle photo, centered composition, altered perspective, gradient, dark, textured, galaxy colors, complementary colors, bright colors, abstract, sky, staged, illustration, graphic design, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+

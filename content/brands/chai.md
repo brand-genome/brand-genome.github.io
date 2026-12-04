@@ -342,3 +342,88 @@ visual_term_image_urls: {}
 - Please use the Google Slides template whenever creating brand presentations.
 - These are examples of how to use the ChAI brand across roller banners for any events or exhibitions.
 - Please use supplied templates when creating any Case Study or White Paper documents to ensure consistency.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.chaione.com/hs-fs/hubfs/Future%20of%20Supply%20Chain%20Solutions.png?width=630&amp;name=Future%20of%20Supply%20Chain%20Solutions.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Isometric illustration of two workers in a futuristic warehouse with shelves, robots, and packages, set against a blue gradient background.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, altered perspective, gradient, solid, dark, two tone, analogous colors, aquatic colors, abstract, staged, illustration, graphic design, cartoon, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://www.chaione.com/hs-fs/hubfs/Complex%20and%20chaotic.png?width=1040&amp;height=600&amp;name=Complex%20and%20chaotic.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating five decision-making domains with a central 'Disorder' circle connected to four surrounding domains.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, symmetric, solid, dark, gradient, two tone, monotone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, high contrast
+
+#### Image 3
+
+<img src="https://www.chaione.com/hs-fs/hubfs/IT%20modernization.png?width=630&amp;name=IT%20modernization.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in business attire discussing something on a laptop in a bright, naturally lit indoor setting.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, bright, textured, analogous colors, bright colors, two tone, candid, portrait, group, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://www.chaione.com/hs-fs/hubfs/agentic%206.png?width=1200&amp;height=628&amp;name=agentic%206.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A humanoid robot walks toward a glowing circuit-board brain against a solid blue background.
+- Keywords: bright, studio, light on subject, rule of third, centered composition, audience perspective, solid, gradient, monotone, two tone, aquatic colors, staged, abstract, product, illustration, graphic design, photorealism, fully focused subject, isolated focal point, mid shot, negative space, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.chaione.com/hs-fs/hubfs/image-png-Jan-29-2025-12-05-53-8808-AM.png?width=358&amp;height=739&amp;name=image-png-Jan-29-2025-12-05-53-8808-AM.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A flowchart diagram showing steps for scheduling a delivery appointment with customer and carrier interactions.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, audience perspective, solid, transparent, light, pastel colors, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 6
+
+<img src="https://land.chaione.com/hs-fs/hubfs/ep5%20pp%20-%20Agentic%20ROI.png?width=702&amp;height=702&amp;name=ep5%20pp%20-%20Agentic%20ROI.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A futuristic robot stands behind a desk with floating data charts in a glowing, pastel-colored digital environment.
+- Keywords: colored, bright, light on subject, centered composition, audience perspective, framed image, gradient, transparent, pastel colors, bright colors, monotone, staged, abstract, product, illustration, graphic design, typography, fully focused subject, isolated focal point, shallow depth of field, high saturation, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.chaione.com/hs-fs/hubfs/Obvious%20and%20complicated.png?width=1040&amp;height=600&amp;name=Obvious%20and%20complicated.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A diagram illustrating five decision-making domains with a central 'Disorder' circle connected to four surrounding domains.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, solid, dark, light, two tone, monotone, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.chaione.com/hs-fs/hubfs/Software%20and%20Mobile%20Development.png?width=408&amp;height=260&amp;name=Software%20and%20Mobile%20Development.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated isometric view of DevOps, cloud computing, and tech infrastructure with a hand holding a smartphone.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, altered perspective, solid, light, transparent, pastel colors, two tone, analogous colors, abstract, still-life, staged, illustration, graphic design, typography, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, artificial shadow
+
+#### Image 9
+
+<img src="https://www.chaione.com/hs-fs/hubfs/MobileField_no_gradient.jpeg?width=1040&amp;height=600&amp;name=MobileField_no_gradient.jpeg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Silhouette of an engineer with wind turbines at sunset, holding documents, in a rural landscape.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, audience perspective, blurred, gradient, bright, sunset colors, analogous colors, warm tones, landscape, candid, staged, photorealism, silhouette, illustration, shallow depth of field, partly focused subject, bokeh effect, high contrast, negative space
+
+#### Image 10
+
+<img src="https://land.chaione.com/hs-fs/hubfs/A%20Strategic%20Guide%20for%20AI%20Adoption.png?width=400&amp;height=400&amp;name=A%20Strategic%20Guide%20for%20AI%20Adoption.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A humanoid robot in the foreground with a blurred background of two people in a softly lit, purple-toned indoor setting.
+- Keywords: colored, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, gradient, light, monotone, pastel colors, staged, product, portrait, photorealism, graphic design, illustration, shallow depth of field, partly focused subject, isolated focal point, low saturation, asymmetry
+

@@ -76,6 +76,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://ufmsecretariat.org/wp-content/uploads/2017/09/file.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A pixelated grayscale image with a centered, framed rectangular shape and a small dark mark in the top right corner.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, framed image, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, close up shot, high contrast, pixelated image, symmetric
+
+#### Image 2
+
+<img src="https://ufmsecretariat.org/wp-content/uploads/2023/04/ufm-alf-1024x162.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Logos of Union for the Mediterranean and Anna Lindh Foundation displayed side by side on a clean white background with text in multiple languages.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, pastel colors, analogous colors, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="http://www.ufmsecretariat.org/wp-content/uploads/2023/09/infocentre-02.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a professional video camera on a tripod, with blurred background, emphasizing technical details and controls.
+- Keywords: moderate, soft, light on subject, low angle photo, vertical composition, centered composition, blurred, gradient, dark, monotone, two tone, product, still-life, technical, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://ufmsecretariat.org/wp-content/uploads/2023/09/secondments-FR.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a dark keyboard with white text overlay reading 'Voir les opportunités de détachement'.
+- Keywords: dark, moderate, colored, bird eye view, centered composition, vertical composition, pattern, textured, monotone, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 5
+
+<img src="https://ufmsecretariat.org/wp-content/uploads/2017/12/secretariat-bio.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group portrait of formally dressed individuals with overlaid text promoting biographies and high-resolution portraits.
+- Keywords: dark, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, monotone, grayscale, two tone, group, portrait, staged, text heavy, graphic design, typography, shallow depth of field, partly focused subject, blurred background, low saturation, high contrast, negative space
+
+#### Image 6
+
+<img src="https://ufmsecretariat.org/wp-content/uploads/2012/09/transport-2.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red circular frame contains a stylized bridge illustration with a simple, symmetrical design on a light background.
+- Keywords: bright, light on subject, colored, centered composition, framed image, vertical composition, solid, transparent, light, monotone, two tone, bright colors, abstract, graphic design, illustration, typography, fully focused subject, isolated focal point, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 7
+
+<img src="https://ufmsecretariat.org/wp-content/uploads/2023/09/workwithus-02.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a meeting, working at a long table with laptops, notebooks, and water bottles, viewed from a participant's perspective.
+- Keywords: natural, moderate, light on subject, point of view shot, audience perspective, rule of third, blurred, textured, wood, monotone, analogous colors, low saturation, candid, group, amateur, photorealism, text heavy, incomplete art, shallow depth of field, partly focused subject, multiple focal points, asymmetry, negative space, low contrast
+
+#### Image 8
+
+<img src="https://ufmsecretariat.org/wp-content/uploads/2024/04/02_howtoproject-EN.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand writing with a pen under blue lighting, overlaid with bold white text about applying for UfM label.
+- Keywords: dark, colored, light on subject, centered composition, vertical composition, point of view shot, blurred, solid, monotone, staged, still-life, product, typography, text heavy, graphic design, shallow depth of field, partly focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://ufmsecretariat.org/wp-content/uploads/2023/09/secondments-EN.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark blue keyboard background with white text reading 'View Opportunities for Secondments' in a centered, typographic layout.
+- Keywords: dark, moderate, colored, bird eye view, centered composition, high angle photo, pattern, textured, monotone, two tone, still-life, abstract, product, typography, text heavy, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="http://www.ufmsecretariat.org/wp-content/uploads/2016/08/europe-footer.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blue rectangular flag with twelve yellow stars arranged in a circle, representing the European Union.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, symmetric, solid, dark, light, two tone, monotone, complementary colors, still-life, product, abstract, graphic design, typography, illustration, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

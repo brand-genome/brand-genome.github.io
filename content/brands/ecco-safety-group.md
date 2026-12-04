@@ -176,3 +176,88 @@ visual_term_image_urls: {}
 - Eurostile Bold Extended
 - Arial Regular
 - Arial Bold
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/5CXTN8fHJCYyeCkcwOuQ64/3757483b7f6dec1d3fcbd9ff668ce4d0/EW4000.png?w=505" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black U-shaped metal bracket with two silver screws, displayed against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, bird eye view, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 2
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/4bPlLOC65aigoisueoSGkW/fcd12f295f335e0534894db07f28effc/PC-1004.png?w=505" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A coiled black cable with multiple connectors, including DIN and RCA, against a plain white background.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/3ulZ4pyG1ycmmuoamii8iE/66aa7384522edc3c496b9daf63a894b5/A3510L.png?w=505" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black metal bracket with a circular cutout and mounting holes, photographed against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/1J4zLjSzQMGqEeKQg08Qcc/4942496e917efa9f2389cadaa7aab61b/A6600VDK.png?w=505" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A product shot of four black rubber bushings with metal screws arranged on a plain white background.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, high angle photo, solid, transparent, light, monotone, two tone, grayscale, product, still-life, staged, photorealism, incomplete art, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/5IdDwAcfq8GCY2I0GGwckG/c77fd48e99b58f68d0e871aded6f348e/A9894.png?w=505" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black, glossy, cube-shaped object with a circular cutout, photographed against a white background in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, negative space
+
+#### Image 6
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/5Cgig8CMVy8EmQgK2Yccog/7a43b0c7b34256269c425a6cd98d7347/A6600SLB.png?w=505" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A metallic circular bracket with mounting holes, supported by two vertical flanges, photographed against a plain white background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/4GdLN69RnaaiaSSmc4wGcS/c88437226fe3fcfe6d29bbfb22a7d33e/R5300LA.png?w=505" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange translucent plastic object with a curved front and flat top, photographed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, bright colors, analogous colors, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 8
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/2BZQcVbuw0uEogGk8OYism/3d8bbc9256229f3abdbd31dc74baf042/R5500LA.png?w=505" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright orange amber-colored Reflex light fixture with vertical ridges and embossed branding, photographed against a white background.
+- Keywords: bright, studio, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, monotone, bright colors, analogous colors, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, symmetric, negative space
+
+#### Image 9
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/2MXeArCErWZoj9xGZcCT9X/3978de0b01e52da4adec76743c1991e2/EZ3760-C_1500p.png?w=505" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three metallic L-shaped brackets arranged diagonally on a plain white background, showcasing clean product design.
+- Keywords: studio, bright, light on subject, centered composition, high angle photo, vertical composition, solid, transparent, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, negative space, symmetric, high contrast
+
+#### Image 10
+
+<img src="https://images.ctfassets.net/gzqlgif2244u/2cprEa1uJe4UwCGakk4e6A/30b25a779f3b9dceadde5483e757d44b/A9895.png?w=505" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black rectangular object with a central oval cutout and circular hole, photographed against a plain white background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, light, monotone, grayscale, two tone, product, still-life, staged, photorealism, graphic design, incomplete art, fully focused subject, close up shot, isolated focal point, symmetric, negative space, high contrast
+

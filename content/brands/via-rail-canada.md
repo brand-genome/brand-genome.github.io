@@ -89,6 +89,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.viarail.ca/sites/all/files/media/business-class/offre2-ete-2026.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women laughing together in a train cabin, bathed in warm natural light, with books and a laptop on the table.
+- Keywords: natural, soft, light on subject, framed image, rule of third, audience perspective, wood, textured, blurred, analogous colors, sunset colors, warm tones, candid, portrait, interior, photorealism, staged, illustration, mid shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://corpo.viarail.ca/sites/default/files/pages/Strategic%20Plan/Passager-noir.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A simple black and white line illustration of a train front on tracks, viewed head-on with a clean, minimal design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, audience perspective, solid, transparent, light, grayscale, monotone, two tone, abstract, still-life, product, illustration, graphic design, cartoon, fully focused subject, isolated focal point, close up shot, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://corpo.viarail.ca/sites/default/files/media/images/sustainability-hub/colleagues/hero-community.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant group of people in yellow shirts and rainbow accessories celebrate at a Pride parade, holding a banner that reads 'Keep moving your way' and 'Suivez votre voie'.
+- Keywords: bright, natural, light on subject, panorama view, centered composition, audience perspective, blurred, textured, bright colors, complementary colors, analogous colors, group, candid, street, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.viarail.ca/sites/all/files/2026-04/courts-sejours-ete-2026.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling women walking together in a modern indoor space, with blurred background and natural lighting.
+- Keywords: natural, bright, light on subject, centered composition, rule of third, audience perspective, blurred, wood, solid, analogous colors, monotone, bright colors, candid, portrait, street, photorealism, vintage, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 5
+
+<img src="https://corpo.viarail.ca/sites/default/files/media/images/company/governance-and-ethics/HERO_governance_ethics.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-speed train view of railway tracks curving into the distance, surrounded by autumn foliage and a glowing sunset.
+- Keywords: natural, bright, light glare, point of view shot, panorama view, centered composition, blurred, textured, autumnal colors, sunset colors, bright colors, landscape, action, candid, photorealism, motion capture, motion blur, radial blur, wide angle shot, vanishing point, long exposure
+
+#### Image 6
+
+<img src="https://www.viarail.ca/sites/all/files/2026-01/deals-and-discount-mobile-390x220.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, symmetrical graphic illustration with yellow price tags and dollar signs on a light background.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, symmetric, solid, light, bright colors, two tone, analogous colors, abstract, still-life, graphic design, illustration, typography, fully focused subject, isolated focal point, multiple focal points, high saturation, negative space
+
+#### Image 7
+
+<img src="https://www.viarail.ca/sites/all/files/media/current-season/trajets-ete/img-hub-trajets-ouest-canadien.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A train travels along a rocky riverbank with snow-capped mountains and evergreen forests in the background under a clear blue sky.
+- Keywords: natural, bright, light on subject, rule of third, horizontal composition, audience perspective, textured, blurred, gradient, analogous colors, bright colors, natural colors, landscape, action, historical, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, vanishing point
+
+#### Image 8
+
+<img src="https://corpo.viarail.ca/sites/default/files/media/images/project_infrastructure/trains/VIA_Renaissance_coach_car.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a vintage Canadian train car with teal and yellow livery, featuring the Canadian flag and 'Canada' text, on a railway track.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, horizontal composition, solid, blurred, light, pastel colors, analogous colors, aquatic colors, product, still-life, historical, photorealism, vintage, text heavy, fully focused subject, isolated focal point, shallow depth of field, negative space, asymmetry, high contrast
+
+#### Image 9
+
+<img src="https://corpo.viarail.ca/sites/default/files/media/directors/img/gail_stephens_small.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a woman with short red hair, wearing a black top and necklace, against a dark gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, gradient, monotone, two tone, portrait, staged, professional, photorealism, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://corpo.viarail.ca/sites/default/files/media/images/newfleet/02_21_VIA_Press_ECL_CabinOV_001.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior of a modern train with rows of gray seats, overhead lighting, and large windows showing greenery outside.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, textured, solid, dark, monotone, two tone, grayscale, interior, architectural, staged, photorealism, graphic design, illustration, fully focused subject, wide angle shot, multiple focal points, symmetric, vanishing point, high contrast
+
+
 ## Additional Properties
 
 | Property | Value |

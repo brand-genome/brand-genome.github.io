@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 - [https://haval.bg](https://haval.bg)
 - [https://www.haval.com.kw](https://www.haval.com.kw)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.haval.com.cn/dist/site/images/test-drive/close.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://gwmuae.com/Static/images/model/Tank/2.webp" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver Wingle 7 pickup truck is shown in a studio setting with a clean white background, highlighting its design and features.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, rule of third, solid, transparent, monotone, two tone, bright colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, cut-out, negative space
+
+#### Image 3
+
+<img src="https://www.gwmuae.com/Static/images/model/Tank/2.webp" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A silver Wingle 7 pickup truck is shown in a studio setting with a clean white background, highlighting its design and features.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, rule of third, solid, transparent, monotone, two tone, bright colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, cut-out, negative space
+
+#### Image 4
+
+<img src="https://gwmuae.com/Static/images/model/Haval/H6GT/exterior/gallery/blueAtlantis/02.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Haval H6 GT SUV is shown in a studio setting with a clean white background, highlighting its sleek design and sporty features.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, high angle photo, solid, transparent, monotone, grayscale, two tone, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, cut-out
+
+#### Image 5
+
+<img src="https://gwmuae.com/Static/images/model/mixPoster-1920w.webp" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lineup of GWM vehicles displayed in front of UAE and Saudi flags with city skylines, promoting 'Go With More' under bright, natural lighting.
+- Keywords: bright, natural, light on subject, centered composition, panorama view, low angle photo, blurred, gradient, textured, bright colors, sunset colors, complementary colors, product, staged, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.gwmuae.com/Static/images/model/Poer/1.webp" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Haval SUV is showcased in front of a traditional Chinese archway during golden hour, blending modern design with cultural heritage.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, framed image, blurred, textured, background as frame, monotone, sunset colors, analogous colors, product, staged, architectural, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, symmetric, vanishing point
+
+#### Image 7
+
+<img src="https://gwmuae.com/Static/images/model/Haval/H6GT/exterior/gallery/blueAtlantis/03.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A side view of a sleek, dark teal SUV with black accents, presented against a clean white background in a studio setting.
+- Keywords: studio, bright, light on subject, centered composition, rule of third, horizontal composition, solid, transparent, monotone, aquatic colors, analogous colors, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, mid shot, artificial shadow, cut-out, negative space
+
+#### Image 8
+
+<img src="https://gwmuae.com/Static/images/model/Poer/1.webp" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black Haval SUV is showcased in front of a traditional Chinese archway during golden hour, blending modern design with cultural heritage.
+- Keywords: natural, soft, light on subject, low angle photo, centered composition, framed image, blurred, textured, background as frame, monotone, sunset colors, analogous colors, product, staged, architectural, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, high contrast, vanishing point, symmetric
+
+#### Image 9
+
+<img src="https://www.gwmuae.com/Static/images/model/mixPoster-1920w.webp" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A lineup of GWM vehicles displayed against a backdrop of UAE and Saudi flags with city skylines, promoting 'Go With More'.
+- Keywords: bright, natural, light on subject, centered composition, panorama view, low angle photo, blurred, gradient, textured, bright colors, sunset colors, complementary colors, product, staged, group, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://gwmuae.com/Static/images/model/Haval/H6GT/exterior/gallery/blueAtlantis/05.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rear view of a dark blue Haval H6 GT SUV on a white background, showcasing its design and branding.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, monotone, two tone, aquatic colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, artificial shadow, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

@@ -127,3 +127,88 @@ visual_term_image_urls: {}
 - #cfb53b
 - #272f75
 - #d3d3d3
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ac6532e4-0dfe-4c26-9f32-f79d5814ac90/as/engage-2x.png?width=1200&amp;preferwebp=true" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of a LinkedIn message interface with AI writing assistance, featuring a professional outreach message to Phoebe Kwok.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, monotone, two tone, pastel colors, product, staged, graphic design, text heavy, illustration, fully focused subject, isolated focal point, close up shot, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:eb9054b3-31be-449a-86ec-ba1df5a19faf/as/LMS-home-ads-content-2x.png?width=640&amp;preferwebp=true" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smartphone screen displays a social media ad for 'Golden Phase' featuring a man with headphones and a microphone, promoting brand content creation.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, monotone, two tone, bright colors, portrait, candid, product, graphic design, text heavy, photorealism, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61dccd6f-1cea-4dd7-ba39-c4976dea338f/original/as/brandg-homepg-hero-mob-port-v05-2x.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with curly hair and colorful earrings sits in a blue chair, wearing headphones, with a softly blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, portrait, candid, staged, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 4
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1d353589-5ad3-4142-83cf-117e3c5564e7/as/learn-homepage-a-hero_-illustration-dsk-v03-2x.png?width=1200&amp;preferwebp=true" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated person sits at a desk using LinkedIn Learning, with a focus on career goals and learning plans displayed on screen.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, audience perspective, solid, transparent, bright colors, analogous colors, aquatic colors, illustration, graphic design, still-life, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9bcff76-16a2-41c3-8b3b-cfc4fbf682f1/as/Acct_IQ_2x.png?width=1199&amp;preferwebp=true" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design layout showcasing company insights, key people, and revenue estimates for Flexis with text-heavy elements and pastel tones.
+- Keywords: bright, soft, light on subject, centered composition, altered perspective, corner shot, solid, transparent, light, pastel colors, two tone, bright colors, product, graphic design, still-life, text heavy, illustration, fully focused subject, multiple focal points, isolated focal point, asymmetry, negative space, cut-out
+
+#### Image 6
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:3b4c0b05-6482-4a30-8296-ba271774e366/as/LMS-home-audience-2x.png?width=640&amp;preferwebp=true" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A network diagram with headshots of diverse professionals connected globally, highlighting skills and company affiliations.
+- Keywords: bright, natural, light on subject, centered composition, bird eye view, altered perspective, blurred, gradient, transparent, pastel colors, bright colors, analogous colors, portrait, staged, group, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, cut-out, symmetric, high saturation
+
+#### Image 7
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:56cd71a0-7d7f-4420-8e31-e02643e9cfdd/original/as/brandg-homepg-hero-dsk-v05-2x.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman with headphones sits in a blue chair, smiling softly, with natural light and a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, solid, light, two tone, bright colors, complementary colors, portrait, candid, interior, photorealism, graphic design, incomplete art, fully focused subject, shallow depth of field, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 8
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:546e986d-dcf1-4175-93c4-e0dcf3a9dfe7/as/stat-advanced-2x.png?width=1199&amp;preferwebp=true" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women smiling and conversing outdoors, one holding books, in a casual, brightly lit setting with a blurred background.
+- Keywords: natural, bright, light on subject, rule of third, point of view shot, audience perspective, textured, blurred, pattern, bright colors, complementary colors, analogous colors, candid, portrait, street, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9550cde5-7b11-46fd-9dbe-6ae6c558b8b4/as/LMS-home-quote-AudreyDeng-2x.jpg?width=1200&amp;preferwebp=true" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional portrait of a woman with short hair, set against a two-tone background with text highlighting a 3x lead gen form completion rate.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, corner shot, solid, light, bright, two tone, pastel colors, analogous colors, portrait, staged, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, negative space, asymmetry, cut-out
+
+#### Image 10
+
+<img src="https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:45848c24-a550-4c9f-908a-9ad60dd8a7a6/as/find-v2-2x.png?width=1200&amp;preferwebp=true" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of LinkedIn Sales Navigator's advanced search filters and persona creation interface with highlighted sections.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, solid, transparent, light, pastel colors, two tone, analogous colors, product, staged, graphic design, text heavy, typography, fully focused subject, isolated focal point, close up shot, negative space, asymmetry, high contrast
+

@@ -353,3 +353,88 @@ visual_term_image_urls: {}
 - Please Note: Homapal and the Homapal Logo are registered trademarks of Formica Group of companies.
 - © 2012 Homapal Plattenwerk GmbH & Co. KG
 - A Formica Group Company
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/500x659/products/3523/1079195/MH089_Lava_Coppertone_Homapal_6x6_Swatch__52217.1763497029.jpg?c=1" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abstract textured pattern in warm brown and cream tones with glossy, wavy surface resembling liquid or molten material.
+- Keywords: bright, soft, light glare, centered composition, altered perspective, vertical composition, pattern, textured, solid, monotone, analogous colors, autumnal colors, abstract, still-life, product, wave pattern, graphic design, illustration, fully focused subject, multiple focal points, close up shot, high contrast, symmetric, asymmetry
+
+#### Image 2
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/960w/products/252/520/06925-swatch__35107.1732114267.jpg?c=1" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A uniform light beige textured surface with subtle vertical lines, resembling fabric or paper, evenly lit and centered.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, textured, light, monotone, pastel colors, abstract, still-life, product, photorealism, graphic design, fully focused subject, wide angle shot, isolated focal point, low contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/960w/products/1362/2301/00927-swatch__58775.1732117189.jpg?c=1" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A plain, light gray solid background with no visible subjects or text, appearing uniform and minimalistic.
+- Keywords: moderate, soft, light on subject, centered composition, vertical composition, high angle photo, solid, light, transparent, grayscale, monotone, two tone, abstract, still-life, product, typography, graphic design, text heavy, fully focused subject, isolated focal point, wide angle shot, negative space, low saturation, low contrast
+
+#### Image 4
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/500x659/products/1030/880287/410-swatch__31729.1753869576.jpg?c=1" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale abstract pattern with scattered black and white specks on a light gray background, resembling terrazzo or speckled texture.
+- Keywords: bright, moderate, soft, centered composition, bird eye view, vertical composition, pattern, textured, solid, grayscale, monotone, two tone, abstract, still-life, product, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, low saturation
+
+#### Image 5
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/960w/products/588/951/08841-swatch__47893.1732115101.jpg?c=1" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a light-colored wood grain surface with vertical texture and soft, even lighting.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, wood, textured, pattern, monotone, pastel colors, grayscale, product, interior, still-life, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, low contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/500x659/products/1672/2669/06001-swatch__57364.1732191210.jpg?c=1" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, textured surface with a mottled pattern of white, gray, and dark brown, resembling granite or stone.
+- Keywords: bright, natural, soft, bird eye view, centered composition, vertical composition, pattern, textured, solid, grayscale, monotone, two tone, abstract, still-life, product, photorealism, fully focused subject, close up shot, macro shot, high contrast, asymmetry, neutral density filter
+
+#### Image 7
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/160w/products/1030/1743/410-swatch__31497.1732116282.jpg?c=1" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, evenly lit, textured surface with a speckled gray, black, and white pattern resembling terrazzo or concrete.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, pattern, textured, solid, grayscale, monotone, two tone, abstract, still-life, product, photorealism, graphic design, fully focused subject, close up shot, multiple focal points, high contrast, symmetric, low saturation
+
+#### Image 8
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/160w/products/1372/2339/08843-swatch__29342.1732117250.jpg?c=1" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up, evenly lit photograph of a smooth, light-colored wood grain surface with vertical texture.
+- Keywords: bright, natural, soft, centered composition, vertical composition, altered perspective, wood, textured, solid, monotone, pastel colors, analogous colors, product, still-life, interior, photorealism, graphic design, fully focused subject, close up shot, isolated focal point, symmetric, low contrast, neutral density filter
+
+#### Image 9
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/160w/products/853/709157/05015-swatch__08678.1751264846.jpg?c=1" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A dark, textured abstract image with flowing wave-like patterns in grayscale tones, resembling marble or stone.
+- Keywords: dark, soft, low contrast, centered composition, vertical composition, bird eye view, textured, pattern, grayscale, monotone, two tone, abstract, still-life, product, wave pattern, graphic design, fully focused subject, multiple focal points, close up shot, asymmetry, low saturation, negative space
+
+#### Image 10
+
+<img src="https://cdn11.bigcommerce.com/s-vudoqunhbu/images/stencil/960w/products/579/937/601-swatch__51522.1732115081.jpg?c=1" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a white textured surface with scattered light beige speckles, resembling a terrazzo or stone pattern.
+- Keywords: bright, soft, light on subject, centered composition, bird eye view, vertical composition, textured, pattern, solid, monotone, grayscale, pastel colors, abstract, still-life, product, photorealism, graphic design, textured surface, fully focused subject, close up shot, isolated focal point, low contrast, negative space, symmetric
+

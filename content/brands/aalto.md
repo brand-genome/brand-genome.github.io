@@ -223,6 +223,91 @@ visual_term_image_urls: {}
 - The Aalto University logo should be placed in the upper or lower left-hand corner of the page.
 - When placing the logo, allowance should be made for the exclusion area that surrounds it on all sides, as in the case of printed material. No other elements should be placed in the general vicinity of the logo outside this exclusion area either.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.aalto.fi/sites/default/files/styles/2_3_567w_247h_d/public/2020-11/Unto_Rautio_Aalto_UNT6742.jpg?h=ca5d94f6&amp;itok=91cChBIQ" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three scientists in lab coats collaborate in a laboratory, viewed through a blurred foreground, with soft natural lighting.
+- Keywords: soft, natural, light on subject, framed image, point of view shot, rule of third, blurred, transparent, light, monotone, pastel colors, bright colors, candid, group, portrait, photorealism, incomplete art, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high saturation, negative space
+
+#### Image 2
+
+<img src="https://www.aalto.fi/sites/default/files/styles/2_3_1380w_600h_n/public/2018-09/41661482_719875125040892_126740864247529472_n_6.jpg?h=1104ba3f&amp;itok=J9vXHhMC" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people gathered in a tented exhibition space, engaging with informational posters and brochures.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, point of view shot, transparent, textured, bright colors, complementary colors, analogous colors, candid, group, amateur, text heavy, graphic design, typography, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.aalto.fi/sites/default/files/styles/1_684w_684h_d/public/2026-03/Aalto_University_students_at_campus_26-09-2025_by_Matti_Ahlgren-02.jpg?itok=PmGs25R7" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: People descend an escalator in a modern subway station with a sign reading 'Aalto-yliopisto Aalto-universitetet'.
+- Keywords: moderate, soft, light on subject, high angle photo, bird eye view, framed image, textured, solid, dark, monotone, two tone, grayscale, street, candid, architectural, photorealism, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, high contrast
+
+#### Image 4
+
+<img src="https://shop.aalto.fi/media/filer_public_thumbnails/filer_public/66/16/66160a90-52d3-4552-966c-d391b5a7e98e/shop_sticker_v1.png__250x250_q85_subsampling-2.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black circular background with white text reading 'Aalto University Shop' in a clean, centered, typographic design.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, symmetric, solid, dark, black, monotone, two tone, grayscale, graphic design, typography, still-life, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.aalto.fi/sites/default/files/styles/2_3_567w_247h_d/public/2018-04/6_2.jpg?h=a6f82ae8&amp;itok=1iBEZAGw" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three students work on architectural models in a well-lit workshop, focused on design details with blurred background elements.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, blurred, wood, textured, analogous colors, monotone, bright colors, candid, group, interior, photorealism, incomplete art, staged, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high contrast, negative space
+
+#### Image 6
+
+<img src="https://www.aalto.fi/sites/default/files/styles/1_6_567w_354h_n/public/2019-04/alakerta_original.jpg?h=589f85a0&amp;itok=2pePSP2W" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, modern interior hallway with wooden ceilings, a central staircase, and people walking, showcasing architectural design and natural lighting.
+- Keywords: bright, natural, soft, centered composition, audience perspective, altered perspective, wood, textured, light, monotone, analogous colors, pastel colors, architectural, interior, candid, photorealism, graphic design, wide angle shot, multiple focal points, fully focused subject, vanishing point, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.aalto.fi/sites/default/files/styles/2_3_288w_125h_d/public/2018-11/probekuva-700x350_en.jpg?h=c4243e31&amp;itok=Rht8uhYm" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a complex scientific instrument with metallic components and wiring, set in a dimly lit lab environment.
+- Keywords: dark, moderate, light on subject, centered composition, high angle photo, vertical composition, textured, solid, monotone, grayscale, two tone, still-life, product, technical, photorealism, incomplete art, fully focused subject, close up shot, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.aalto.fi/sites/default/files/styles/2_3_567w_247h_d/public/2020-04/web_kuva_ioannis_koulousis.jpg?h=80f4b427&amp;itok=c90Go_L0" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial night view of a cityscape with illuminated buildings, streets, and a prominent church tower under a dark sky.
+- Keywords: dark, natural, colored, bird eye view, high angle photo, panorama view, textured, blurred, monotone, analogous colors, architectural, landscape, street, photorealism, vintage, graphic design, wide angle shot, multiple focal points, motion blur, long exposure, high contrast, vanishing point
+
+#### Image 9
+
+<img src="https://www.aalto.fi/sites/default/files/styles/2_3_1380w_600h_n/public/2021-03/Cybersecurity_illustration_Matti_Ahlgren_Aalto_University.png?h=f3e1135c&amp;itok=Z0P1MBc_" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated laptop with a padlock and binary code, set against a pastel orange background with binary patterns.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, solid, light, pattern, pastel colors, monotone, analogous colors, abstract, still-life, graphic design, illustration, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high saturation
+
+#### Image 10
+
+<img src="https://www.aalto.fi/sites/default/files/styles/2_3_567w_247h_d/public/2025-11/Aalto_University_Iivo_Vehvilainen_26-04-2024_by_Linda_Lehtovirta_I4C2009.jpg?h=0841cbf8&amp;itok=Fwad0wpM" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a green patterned hoodie stands by a wooden railing in a modern interior space, smiling at the camera.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, rule of third, solid, wood, light, analogous colors, monotone, two tone, portrait, interior, staged, photorealism, graphic design, textured, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

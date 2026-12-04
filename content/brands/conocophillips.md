@@ -96,6 +96,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://static.conocophillips.com/files/spiritnow/wide-lrg-christmas-train.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An older man and a child walk hand-in-hand along gravel beside railroad tracks in an industrial area on an overcast day.
+- Keywords: natural, soft, moderate, point of view shot, rule of third, centered composition, textured, solid, dark, monotone, grayscale, two tone, candid, street, amateur, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, low saturation, low contrast, negative space
+
+#### Image 2
+
+<img src="https://static.conocophillips.com/files/callouts/wide-lrg-copapme-qatarlngvessels-2-2.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a busy port with large ships docked at piers under a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, panorama view, gradient, textured, bright colors, aquatic colors, analogous colors, landscape, architectural, sky, photorealism, illustration, graphic design, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, vanishing point
+
+#### Image 3
+
+<img src="https://static.conocophillips.com/files/callouts/wide-lrg-dtf-2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people in blue shirts waving at the camera from a high-angle view inside a modern building with glass walls.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, transparent, textured, pattern, bright colors, two tone, analogous colors, group, candid, amateur, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, asymmetry
+
+#### Image 4
+
+<img src="https://static.conocophillips.com/files/callouts/wide-lrg-cpstakeholders046.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three people walking across a snowy landscape under a bright sun, casting long shadows on the snow.
+- Keywords: bright, natural, light on subject, rule of third, horizontal composition, audience perspective, solid, gradient, monotone, bright colors, analogous colors, candid, landscape, group, photorealism, natural scene, outdoor activity, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, light glare
+
+#### Image 5
+
+<img src="https://static.conocophillips.com/files/callouts/wide-lrg-20231209_china_csr_0001.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of adults and children playfully hold up newspapers on a schoolyard basketball court, smiling under bright daylight.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, centered composition, textured, solid, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, text heavy, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, natural shadow
+
+#### Image 6
+
+<img src="https://static.conocophillips.com/files/pages/portrait-full-sml-mohan_chahal_headshot.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Professional portrait of a bald man in a blue suit and light shirt, smiling against a neutral gray gradient background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, light, monotone, two tone, grayscale, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://static.conocophillips.com/files/spiritnow/wide-lrg-20240917_gastech_037.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two men in blue suits engage in a friendly conversation at a professional event, smiling and facing each other.
+- Keywords: bright, soft, light on subject, rule of third, centered composition, audience perspective, wood, textured, solid, monotone, analogous colors, two tone, candid, portrait, group, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://static.conocophillips.com/files/callouts/ultrawide-sml-jason-lalo-1.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in safety gear overlooks a large blue and white ship docked at a port under a bright blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, rule of third, point of view shot, panorama view, blurred, textured, bright colors, complementary colors, aquatic colors, portrait, landscape, candid, photorealism, text heavy, illustration, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://static.conocophillips.com/files/callouts/wide-lrg-blueberry059.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling worker in a blue safety jacket and white hard hat stands outdoors with a blurred natural background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, gradient, bright colors, complementary colors, analogous colors, portrait, staged, candid, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://static.conocophillips.com/files/media/wide-xsml-nuna_project_module_fabrication_june_2024b.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of workers in safety gear observes a large red industrial structure on a construction site under a bright sky.
+- Keywords: natural, bright, light on subject, audience perspective, rule of third, horizontal composition, textured, solid, bright colors, analogous colors, two tone, architectural, group, candid, photorealism, staged, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

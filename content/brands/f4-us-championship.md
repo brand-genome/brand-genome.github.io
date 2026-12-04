@@ -126,3 +126,88 @@ visual_term_image_urls: {}
 - The F4 logos must be given prominence and visibility, so they are not crowded by other text and graphics.
 - The clear space area of 2" is the minimum distance away from other graphics. We recommend that you increase this space whenever possible.
 - Whichever logo arrangement is in use, the width of the 'F4' icon should be at least 2" tall, and ideally larger when possible.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.connectsites.net/user_files/f4/photos/002/582/217/original.jpg?1743369409&amp;height=320&amp;width=320" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A motorsport driver in racing gear is being interviewed by a reporter holding a microphone, with sponsor logos in the background.
+- Keywords: bright, natural, light on subject, centered composition, point of view shot, audience perspective, solid, textured, bright colors, complementary colors, analogous colors, portrait, candid, action, photorealism, text heavy, graphic design, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 2
+
+<img src="https://cdn.connectsites.net/user_files/f4/articles/002/019/997/original.png?1760583301&amp;height=320&amp;width=320" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two formula race cars speeding on a track, one red and white, the other black and yellow, with blurred green background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, blurred, textured, dark, bright colors, complementary colors, analogous colors, action, sports, amateur, photorealism, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, motion capture, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://cdn.connectsites.net/user_files/f4/articles/002/020/363/original.JPG?1774553576&amp;height=320&amp;width=320" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three formula race cars speeding on a track with green grass and a bridge in the background.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, action, sports, amateur, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://cdn.connectsites.net/user_files/f4/articles/002/000/970/original.jpeg?1464204377&amp;height=320&amp;width=320" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young man in a pink shirt and dark vest, posed against a red patterned background.
+- Keywords: light on subject, moderate, soft, centered composition, vertical composition, point of view shot, pattern, dark, textured, two tone, analogous colors, bright colors, portrait, staged, amateur, photorealism, vintage, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, low saturation
+
+#### Image 5
+
+<img src="https://cdn.connectsites.net/user_files/f4/photos/002/567/490/original.jpg?1667677677&amp;height=320&amp;width=320" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four people stand at a podium in a presentation setting, with one speaking into a microphone.
+- Keywords: moderate, light on subject, soft, centered composition, audience perspective, vertical composition, solid, light, blurred, monotone, analogous colors, dark, group, staged, portrait, photorealism, text heavy, graphic design, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://cdn.connectsites.net/user_files/f4/photos/002/572/078/original.jpg?1690759584&amp;height=320&amp;width=320" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three racers stand on a podium with sponsor banners in the background, celebrating their race results.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, pattern, textured, solid, bright colors, complementary colors, high saturation, action, group, staged, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, motion capture
+
+#### Image 7
+
+<img src="https://cdn.connectsites.net/user_files/f3/site_assets/000/053/958/original.jpg?1759425781&amp;height=640&amp;width=640" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a road surface with white painted text 'NOLA MOTORSPORTS PARK' and a white line, captured from a low angle under natural light.
+- Keywords: natural, hard, dark, low angle photo, corner shot, high angle photo, textured, solid, grayscale, monotone, two tone, street, still-life, abstract, typography, text heavy, graphic design, fully focused subject, close up shot, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 8
+
+<img src="https://cdn.connectsites.net/user_files/f4/articles/002/020/139/original.png?1767308950&amp;height=320&amp;width=320" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man being interviewed outdoors with a camera crew, with text overlay indicating his name and lifespan.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, centered composition, blurred, textured, bright colors, analogous colors, candid, portrait, live stage, photorealism, text heavy, typography, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://cdn.connectsites.net/user_files/f4/site_assets/000/053/965/original.jpg?1759430063&amp;height=640&amp;width=640" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Formula racing cars speeding on a track, with orange car #29 leading, surrounded by competitors on a cloudy day.
+- Keywords: natural, moderate, light on subject, low angle photo, rule of third, centered composition, blurred, dark, textured, bright colors, complementary colors, analogous colors, action, sports, amateur, photorealism, live stage, shallow depth of field, partly focused subject, isolated focal point, motion capture, high contrast, asymmetry
+
+#### Image 10
+
+<img src="https://cdn.connectsites.net/user_files/f4/photos/002/566/758/original.jpg?1665410559&amp;height=320&amp;width=320" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three racers stand on a podium in front of a branded backdrop, celebrating victory with trophies and sponsor logos visible.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, audience perspective, pattern, textured, bright colors, complementary colors, analogous colors, staged, group, action, text heavy, graphic design, typography, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, high saturation
+

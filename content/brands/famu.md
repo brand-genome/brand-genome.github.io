@@ -470,6 +470,91 @@ visual_term_image_urls: {}
 - Individuals, groups and agencies producing marketing or media-related content or hosting marketing or media-related events on behalf of the University or using the University’s name must first obtain the expressed approval of the Office of Communications.
 - Request for review and approval of advertisements, videos, and media content or events should be submitted via the Office of Communications Service Request Form, which is available on the “Communications” page at www.FAMU.edu.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.famu.edu/info/faculty-staff/teaching-and-learning-center/img/teaching-and-learning-center.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a blue shirt holds a blue-capped marker in focus, with a blurred group of people in a bright room in the background.
+- Keywords: bright, soft, light on subject, point of view shot, audience perspective, centered composition, blurred, solid, light, bright colors, analogous colors, two tone, candid, group, interior, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, bokeh effect, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://www.famu.edu/students/commencement/img/1%20_%20Grad%20Send%20Off%20Graphic%20_%20smaller.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Graduation celebration photo of FAMU students in green caps and gowns, framed on lockers with congratulatory text and QR code.
+- Keywords: natural, bright, light on subject, centered composition, framed image, audience perspective, textured, solid, blurred, bright colors, analogous colors, two tone, group, portrait, candid, graphic design, typography, text heavy, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, cut-out
+
+#### Image 3
+
+<img src="https://www.famu.edu/students/international-education-and-development/img/Mentorship_640x480.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two smiling women posing together against a bright yellow textured wall, one with headphones and the other with a camera.
+- Keywords: bright, natural, light on subject, centered composition, rule of third, vertical composition, textured, solid, bright colors, complementary colors, analogous colors, portrait, group, candid, photorealism, vintage, graphic design, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.famu.edu/students/new-student-orientation/img/Student_Housing_Dorm_Room_640x480.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman with colorful braids sits on a bed using a laptop, surrounded by a green wall and personal decor.
+- Keywords: soft, light on subject, natural, centered composition, high angle photo, audience perspective, solid, textured, dark, bright colors, complementary colors, analogous colors, portrait, candid, interior, photorealism, graphic design, text heavy, fully focused subject, mid shot, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.famu.edu/about-famu/alumni-affairs/img/Alumni_Spotlight_640x480.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a green dress stands outdoors with arms crossed, against a blurred modern building and greenery background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, blurred, textured, bright, analogous colors, bright colors, two tone, portrait, fashion, candid, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.famu.edu/academics/continuing-education-and-professional-development/img/Medical%20Front%20Desk.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A female doctor in a white coat and blue scrubs sits at a desk with a laptop, stethoscope around her neck, in a bright, clean medical office.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, solid, light, bright colors, analogous colors, two tone, portrait, staged, interior, photorealism, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 7
+
+<img src="https://www.famu.edu/academics/all-programs/nursing/img/383x300_pre-nursing4.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman in a blue uniform holding books and a stethoscope, standing indoors with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, portrait, staged, interior, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.famu.edu/academics/continuing-education-and-professional-development/img/AI%20Child%20development.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling teacher engages with two young students in a colorful classroom setting.
+- Keywords: natural, soft, light on subject, rule of third, point of view shot, audience perspective, blurred, textured, bright, bright colors, complementary colors, analogous colors, candid, group, portrait, photorealism, illustration, incomplete art, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.famu.edu/academics/test-service-bureau/img/testing_center_lab_975x1315.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling young woman in a classroom setting, seated at a computer, looking over her shoulder at the camera.
+- Keywords: bright, natural, light on subject, framed image, rule of third, point of view shot, blurred, textured, wood, bright colors, analogous colors, complementary colors, portrait, candid, amateur, photorealism, incomplete art, graphic design, shallow depth of field, isolated focal point, partly focused subject, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/famuathletics.com/images/2026/5/7/KICKOFF.png?width=300&amp;height=168&amp;mode=crop&amp;anchor=topcenter&amp;quality=80" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic design featuring FAMU Football home kickoff times with bold orange text on a green background, set against a textured orange backdrop.
+- Keywords: moderate, colored, light on subject, centered composition, framed image, vertical composition, textured, gradient, solid, two tone, complementary colors, autumnal colors, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

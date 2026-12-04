@@ -85,6 +85,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/images/OpenDataPortal1600.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A screenshot of the City of Edmonton's Open Data Portal with a scenic cityscape background and interactive data features.
+- Keywords: natural, moderate, soft, centered composition, panorama view, high angle photo, blurred, textured, gradient, autumnal colors, analogous colors, landscape, architectural, still-life, graphic design, text heavy, typography, wide angle shot, multiple focal points, partly focused subject, high contrast, negative space, asymmetry
+
+#### Image 2
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/images/Lot-Grading-Main-Page_800x400.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Front view of a modern house with a porch, steps, and landscaping under bright daylight, with neighboring construction visible.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, wood, solid, analogous colors, two tone, bright colors, architectural, staged, amateur, photorealism, incomplete art, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/feature-images/1175960453-inspection-clipboard-800x494.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a white shirt writes on a clipboard with a pencil, hands in focus, background softly blurred.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, vertical composition, blurred, solid, light, pastel colors, analogous colors, two tone, candid, interior, still-life, photorealism, incomplete art, text heavy, shallow depth of field, isolated focal point, fully focused subject, negative space, asymmetry, low contrast
+
+#### Image 4
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/styles/size_feature_image_800_x_494/box/feature_images/Artwork-800x494.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A colorful geometric tapestry displayed in a modern interior space with bright lighting and clean architectural lines.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, framed image, solid, transparent, bright colors, pastel colors, complementary colors, interior, architectural, abstract, graphic design, wave pattern, incomplete art, fully focused subject, wide angle shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/styles/size_feature_image_800_x_494/box/images/FI_commercial_building.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Modern industrial building with glass facade and red accents under clear blue sky, featuring parking area and security barriers.
+- Keywords: bright, natural, light on subject, corner shot, rule of third, low angle photo, solid, gradient, monotone, bright colors, analogous colors, architectural, landscape, interior, photorealism, graphic design, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 6
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/styles/size_feature_image_800_x_494/box/images/JJNC_DropInPrograms_Feature.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children and adults explore pond life with nets and a container labeled 'EXHIBIT ROOM' near a shallow water area.
+- Keywords: natural, bright, light on subject, point of view shot, rule of third, centered composition, textured, blurred, bright colors, analogous colors, aquatic colors, candid, group, amateur, photorealism, incomplete art, text heavy, multiple focal points, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/styles/size_feature_image_800_x_494/box/images/Waste_Reuse-Centre_Group_Programs_800x494px.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women engaged in a craft activity at a table in a brightly lit community room with colorful decorations.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, rule of third, solid, textured, light, bright colors, complementary colors, analogous colors, candid, group, interior, photorealism, text heavy, incomplete art, fully focused subject, multiple focal points, mid shot, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/feature-images/downtown-chinese-garden-pagoda-summer_800x494.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A traditional Chinese pavilion in a park with city skyline in the background, under bright daylight.
+- Keywords: bright, natural, light on subject, centered composition, high angle photo, framed image, textured, blurred, bright colors, analogous colors, complementary colors, architectural, landscape, historical, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 9
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/feature-images/business-friendly-image-800.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bustling city street at dusk with pedestrians, storefronts, and festive lights, captured from a street-level perspective.
+- Keywords: natural, soft, moderate, audience perspective, rule of third, centered composition, textured, blurred, dark, autumnal colors, analogous colors, street, candid, architectural, photorealism, vintage, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, asymmetry, high contrast
+
+#### Image 10
+
+<img src="https://www.edmonton.ca/sites/default/files/public-files/styles/size_feature_image_800_x_494/box/feature_images/GreenShacksImg.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Children and adults painting colorful graffiti on a wooden wall outdoors on a sunny day.
+- Keywords: natural, bright, light on subject, rule of third, audience perspective, vertical composition, blurred, textured, wood, bright colors, complementary colors, analogous colors, candid, group, amateur, incomplete art, typography, text heavy, fully focused subject, multiple focal points, mid shot, high saturation, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

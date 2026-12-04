@@ -288,6 +288,91 @@ visual_term_image_urls: {}
 
 - When using the Arts Midwest logo with another logo, use the orientation that supports an equal visual representation between the two. When locking up the Arts Midwest logo with the National Endowment for the Ans logo, for example, use the Primary Logo (Logo_AM_Primary), since it's the best match for size and shape. Ensure that you apply the appropriate clear space (you can read more about clear space on page 19 of this document), and include a hairline in the middle to create distinction between the two logos.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://artsmidwest.org/wp-content/uploads/2025/10/Dawn-E-LeBeau-2021-LIFT-Application-Work-Sample-Gatherings-scaled-1-1024x767.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women laughing together at a wooden dining table in a warmly lit home setting.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, wood, solid, monotone, analogous colors, dark, candid, group, amateur, photorealism, vintage, incomplete art, mid shot, fully focused subject, multiple focal points, asymmetry, high contrast
+
+#### Image 2
+
+<img src="https://artsmidwest.org/wp-content/uploads/2022/11/GIG-Fund-Rushmore-Music-Festival-300x200.jpeg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cellist performs passionately on stage, illuminated by soft lighting, with a blurred audience and piano in the background.
+- Keywords: light on subject, soft, moderate, audience perspective, centered composition, point of view shot, blurred, dark, textured, analogous colors, autumnal colors, bright colors, live stage, portrait, candid, photorealism, staged, shallow depth of field, isolated focal point, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://artsmidwest.org/wp-content/uploads/2024/12/AmySpadafore-01-200x300.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with short dark hair, wearing a black top and gold jewelry, photographed against a dark background in a studio portrait.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, monotone, two tone, portrait, staged, beauty, photorealism, close up shot, fully focused subject, shallow depth of field, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://artsmidwest.org/wp-content/uploads/2022/09/World-Fest-Header-1024x512.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A triptych featuring a musical group, masked performers, and a guitarist, each in distinct lighting and settings.
+- Keywords: studio, light on subject, soft, centered composition, rule of third, vertical composition, solid, wood, blurred, bright colors, complementary colors, analogous colors, portrait, group, live stage, photorealism, staged, abstract, fully focused subject, multiple focal points, motion blur, long exposure, motion capture, high contrast
+
+#### Image 5
+
+<img src="https://artsmidwest.org/wp-content/uploads/2023/09/LF956-1024x683.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Colorful traditional dancers in motion, wearing vibrant costumes, captured from audience perspective in an indoor setting.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, centered composition, textured, solid, blurred, bright colors, complementary colors, analogous colors, candid, live stage, group, photorealism, incomplete art, vintage, mid shot, fully focused subject, multiple focal points, high saturation, high contrast, asymmetry
+
+#### Image 6
+
+<img src="https://artsmidwest.org/wp-content/uploads/2025/09/pexels-fotios-photos-175449-300x200.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand with red nail polish holds several black memory cards, including SanDisk and Kingston, against a blurred background.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, dark, solid, bright colors, complementary colors, two tone, product, still-life, staged, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://artsmidwest.org/wp-content/uploads/2024/10/Shakespeare-Classical-Theatre-of-Harlem-1-300x200.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two performers on stage, one wearing a paper mask, with an audience seated in the background under dim lighting.
+- Keywords: dark, soft, light on subject, audience perspective, rule of third, centered composition, blurred, solid, autumnal colors, analogous colors, live stage, staged, candid, photorealism, incomplete art, graphic design, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low saturation, negative space
+
+#### Image 8
+
+<img src="https://artsmidwest.org/wp-content/uploads/2025/09/DSC02119-1024x576.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Audience seated in rows at an event, viewed from above, engaged and holding materials, under colored stage lighting.
+- Keywords: moderate, colored, light on subject, bird eye view, high angle photo, audience perspective, textured, dark, blurred, bright colors, analogous colors, complementary colors, candid, group, live stage, photorealism, text heavy, graphic design, wide angle shot, multiple focal points, partly focused subject, high contrast, asymmetry, vanishing point
+
+#### Image 9
+
+<img src="https://artsmidwest.org/wp-content/uploads/2023/07/Untitled-design-1-1024x576.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of eight diverse artworks including portraits, abstract pieces, patterns, and text-based illustrations with varied styles and color palettes.
+- Keywords: bright, moderate, light on subject, centered composition, rule of third, vertical composition, solid, pattern, textured, bright colors, grayscale, two tone, portrait, abstract, still-life, illustration, photorealism, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, negative space, silhouette
+
+#### Image 10
+
+<img src="https://artsmidwest.org/wp-content/uploads/2025/08/514364890_1048192340735545_6848954209274708038_n-300x200.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a teal electric guitar and colorful effects pedals on stage, illuminated by vibrant stage lighting.
+- Keywords: colored, soft, light on subject, low angle photo, point of view shot, corner shot, blurred, textured, dark, bright colors, complementary colors, aquatic colors, live stage, still-life, candid, photorealism, incomplete art, abstract, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

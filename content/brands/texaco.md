@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 - [https://texaco.be](https://texaco.be)
 - [https://www.texacocontechron.com](https://www.texacocontechron.com)
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.texaco.com/content/texaco/en_us/home/compressed-natural-gas-faqs/_jcr_content/parsys/multi_column_181499619/parsys-pdisplay-1/adaptive_image_copy.img.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A cartoon boy stands beside a smiling green car promoting renewable diesel with bold text on a white background.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, rule of third, solid, transparent, bright colors, complementary colors, analogous colors, product, staged, illustration, cartoon, graphic design, text heavy, fully focused subject, isolated focal point, mid shot, artificial shadow, negative space, high saturation
+
+#### Image 2
+
+<img src="https://www.texaco.com/content/texaco/en_us/home/renewable-diesel-blend/b2b-business-solutions/_jcr_content/parsys/multi_column_135999283/parsys-pdisplay-1/multi_column_1733678227/parsys-pdisplay-1/adaptive_image_215429062.img.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red background with white text reading 'Watch Our Franchise Video' in a bold, centered, typographic design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, monotone, bright colors, two tone, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+
+#### Image 3
+
+<img src="https://www.texaco.com/content/texaco/en_us/home/star-attractions/_jcr_content/parsys/adaptive_image_1937767642.img.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a car takes a photo with a vintage camera while a man drives; the image is desaturated with a red star and border.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, audience perspective, blurred, dark, transparent, grayscale, monotone, two tone, candid, portrait, amateur, vintage, photorealism, graphic design, shallow depth of field, partly focused subject, isolated focal point, low saturation, low contrast, negative space
+
+#### Image 4
+
+<img src="https://www.texaco.com/content/texaco/en_us/home/quality-fuels/_jcr_content/parsys/multi_column/parsys-pdisplay-1/multi_column/parsys-pdisplay-0/adaptive_image_1313364778_copy.img.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red background with white text reading 'Injector with Lower Quality Fuel' in a bold, centered, typographic design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, monotone, bright colors, two tone, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://www.texaco.com/content/dam/external/texaco/en_us/marketing-support/web-images/Texaco-mobileapp-header.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle shot of a Texaco gas station sign with a red star and 'with TECHRON' text against a light blue sky.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, solid, gradient, light, bright colors, complementary colors, two tone, product, architectural, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, wide angle shot, high contrast, negative space, symmetric
+
+#### Image 6
+
+<img src="https://www.texaco.com/content/texaco/en_us/home/_jcr_content/parsys/multi_column/parsys-pdisplay-2/adaptive_image_copy.img.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman driving a car with sunlight streaming in, alongside a Chevron Rewards advertisement.
+- Keywords: bright, natural, light glare, point of view shot, centered composition, audience perspective, blurred, transparent, bright colors, sunset colors, analogous colors, candid, portrait, action, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, bokeh effect, high contrast, high saturation, negative space
+
+#### Image 7
+
+<img src="https://www.texaco.com/content/texaco/en_us/home/cards-and-gift-cards/_jcr_content/parsys/adaptive_image.img.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two metallic business fuel cards with Chevron and Textron logos, featuring a brushed metal texture and blue-red accents.
+- Keywords: bright, studio, light on subject, centered composition, corner shot, high angle photo, solid, textured, light, two tone, complementary colors, grayscale, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, high contrast, vanishing point
+
+#### Image 8
+
+<img src="https://www.texaco.com/etc/designs/cwt/images/open-map.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://www.texaco.com/content/texaco/en_us/home/compressed-natural-gas-faqs/_jcr_content/parsys/multi_column_181499619/parsys-pdisplay-0/adaptive_image.img.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, clear day at a Chevron gas station with multiple pumps under a large blue canopy.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, rule of third, solid, textured, bright colors, two tone, complementary colors, architectural, landscape, still-life, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 10
+
+<img src="https://www.texaco.com/content/texaco/en_us/home/renewable-diesel-blend/b2b-business-solutions/_jcr_content/parsys/multi_column_135999283/parsys-pdisplay-1/multi_column_1733678227/parsys-pdisplay-1/adaptive_image_1395021092_copy.img.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red background with white text reading 'Learn More About Our Quality Fuels' in a bold, centered, typographic design.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, solid, monotone, bright colors, high saturation, graphic design, typography, product, text heavy, fully focused subject, isolated focal point, close up shot, high contrast, symmetric
+
+
 ## Additional Properties
 
 | Property | Value |

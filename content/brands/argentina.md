@@ -301,3 +301,88 @@ visual_term_image_urls: {}
 - Contenedor circular enmascarando las imágenes.
 - El recorrido de la A de izquierda a derecha representa la rotación del globo terraqueo.
 - Cierra con el identificador.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/img/map-shadow-antartida.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A white outline map of the Philippines on a transparent background, showing islands and coastlines without labels or colors.
+- Keywords: bright, light on subject, natural, vertical composition, centered composition, bird eye view, transparent, solid, light, monotone, grayscale, two tone, abstract, graphic design, illustration, incomplete art, fully focused subject, wide angle shot, multiple focal points, negative space, cut-out, high contrast
+
+#### Image 2
+
+<img src="https://www.argentina.gob.ar/sites/default/files/vinedo-cafayate.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, panoramic view of a vineyard with lush green rows under a blue sky, framed by distant mountains.
+- Keywords: natural, bright, light on subject, panorama view, centered composition, low angle photo, textured, blurred, gradient, bright colors, analogous colors, complementary colors, landscape, botanical, sky, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, negative space
+
+#### Image 3
+
+<img src="https://www.argentina.gob.ar/sites/default/files/pato_deporte-2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two polo players on horses compete intensely for the ball during a match on a grass field.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, point of view shot, blurred, textured, bright colors, complementary colors, analogous colors, action, candid, sports, photorealism, live stage, shallow depth of field, partly focused subject, multiple focal points, motion capture, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.argentina.gob.ar/sites/default/files/kmmesafederalminera2026334.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal panel discussion with professionals seated at a table, speaking into microphones, with nameplates and water bottles, under bright natural light.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, point of view shot, solid, transparent, monotone, analogous colors, two tone, group, candid, staged, photorealism, text heavy, graphic design, multiple focal points, fully focused subject, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.argentina.gob.ar/sites/default/files/android-final-01.-wide.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image of the miArgentina app showcasing digital citizen services on a smartphone against a blue gradient background.
+- Keywords: bright, studio, light on subject, centered composition, vertical composition, point of view shot, gradient, solid, bright colors, analogous colors, two tone, product, staged, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.argentina.gob.ar/sites/default/files/acta.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white official document form titled 'Acta Única de Infracciones' with structured fields for traffic violation details.
+- Keywords: bright, light on subject, moderate, vertical composition, centered composition, framed image, solid, transparent, light, grayscale, monotone, two tone, documentary, still-life, product, text heavy, graphic design, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 7
+
+<img src="https://www.argentina.gob.ar/sites/default/files/mp-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three official Argentina tourism logos displayed side by side on a white background, featuring text and symbolic graphics.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, rule of third, solid, transparent, bright colors, two tone, complementary colors, graphic design, product, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 8
+
+<img src="https://www.argentina.gob.ar/sites/default/files/paseo_de_la_republica_adaptada.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle panoramic view of a lush green park with trees, grass, and blooming purple flowers under clear skies.
+- Keywords: bright, natural, light on subject, worm eye view, panorama view, low angle photo, textured, blurred, bright colors, analogous colors, complementary colors, landscape, botanical, amateur, photorealism, incomplete art, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.argentina.gob.ar/sites/default/files/ceibo-2.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Vibrant red flowers in close-up with a blurred green background, captured in natural light.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, vertical composition, blurred, textured, green, bright colors, complementary colors, analogous colors, botanical, still-life, amateur, photorealism, incomplete art, asymmetry, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast
+
+#### Image 10
+
+<img src="https://www.argentina.gob.ar/sites/default/files/km2026e898776.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man speaks to an audience in a brick-walled hall with a dog lying in the foreground; event appears formal and structured.
+- Keywords: bright, light on subject, soft, audience perspective, centered composition, rule of third, textured, solid, monotone, bright colors, analogous colors, group, live stage, candid, photorealism, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+

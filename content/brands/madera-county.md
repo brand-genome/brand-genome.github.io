@@ -157,3 +157,88 @@ visual_term_image_urls: {}
 ##### Brand Imagery
 
 - The standard circular logo in full color is the preferred configuration to be used in all branding applications. The standard logo is a key component and the one of the most visible parts of our identity. The logo must be used as provided and cannot be altered in any way.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://madera.objects.liquidweb.services/photos/13623-hike-to-belido-meadow-july-2019-svm-27-Rectangle-600x400.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant meadow of purple lupines and yellow flowers with green foliage, set against a blurred forest background under bright natural light.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, centered composition, blurred, textured, bright colors, complementary colors, analogous colors, botanical, landscape, still-life, photorealism, shallow depth of field, partly focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.maderacountywater.com/wp-content/uploads/2022/12/Almond-Blossom-3-KH-scaled.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of white blossoms on a tree branch with a blurred natural background, captured in soft natural light.
+- Keywords: natural, soft, light on subject, rule of third, centered composition, low angle photo, blurred, textured, gradient, pastel colors, monotone, two tone, botanical, landscape, still-life, photorealism, vintage, incomplete art, shallow depth of field, bokeh effect, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 3
+
+<img src="https://madera.objects.liquidweb.services/photos/bass-lake-madera-county-fall-2mb-34-Rectangle-600x400.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman walks along a lakeshore framed by yellow autumn leaves, with a forested mountain in the background under bright natural light.
+- Keywords: natural, bright, light on subject, framed image, rule of third, audience perspective, textured, blurred, background as frame, autumnal colors, bright colors, analogous colors, landscape, candid, amateur, photorealism, incomplete art, natural scene, wide angle shot, fully focused subject, multiple focal points, high contrast, negative space, asymmetry
+
+#### Image 4
+
+<img src="https://madera.objects.liquidweb.services/photos/24167-queens-inn-open-mic-night-600x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant gradient background with a vintage microphone and text promoting an Open Mic event at Queen's Inn by the river.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, high angle photo, gradient, solid, bright colors, complementary colors, sunset colors, graphic design, still-life, product, typography, text heavy, fully focused subject, close up shot, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://madera.objects.liquidweb.services/photos/20130-dji_0479-pano-Header-Short-1400x300.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A panoramic sunset view of a forested lake surrounded by mountains, with warm hues reflecting on the water and shoreline.
+- Keywords: natural, colored, light on subject, panorama view, bird eye view, high angle photo, textured, gradient, dark, sunset colors, analogous colors, autumnal colors, landscape, sky, photorealism, vintage, illustration, wide angle shot, multiple focal points, fully focused subject, long exposure, high saturation, high contrast
+
+#### Image 6
+
+<img src="https://madera.objects.liquidweb.services/photos/18750-dji_0634-1200x800.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a serene lake surrounded by forested hills under a bright blue sky with scattered clouds.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, panorama view, textured, gradient, aquatic colors, complementary colors, bright colors, landscape, sky, photorealism, illustration, wide angle shot, fully focused subject, multiple focal points, high contrast, high saturation, negative space
+
+#### Image 7
+
+<img src="https://madera.objects.liquidweb.services/photos/6338-bl-dining-tile-381x424.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of a cheeseburger with fries and a milkshake, served on a checkered tablecloth with condiment bottles in the background.
+- Keywords: moderate, natural, light on subject, low angle photo, centered composition, audience perspective, wood, textured, solid, bright colors, analogous colors, complementary colors, still-life, product, staged, photorealism, vintage, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, asymmetry
+
+#### Image 8
+
+<img src="https://madera.objects.liquidweb.services/photos/20234-mariposa_grove_training_day_steve_montalto-68-600x300.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wooden boardwalk winds through a majestic redwood forest, with towering trees and lush greenery under bright natural light.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, rule of third, textured, wood, blurred, analogous colors, bright colors, autumnal colors, landscape, botanical, historical, photorealism, vintage, text heavy, wide angle shot, multiple focal points, fully focused subject, vanishing point, high contrast, symmetric
+
+#### Image 9
+
+<img src="https://madera.objects.liquidweb.services/photos/13110-bass-lake-fishing-derby-2018-steve-montalto-16-1200x800.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A serene lakeside sunset with boats docked, trees lining the shore, and golden light reflecting on the water.
+- Keywords: natural, soft, colored, rule of third, centered composition, horizontal composition, gradient, textured, blurred, sunset colors, analogous colors, bright colors, landscape, sky, still-life, photorealism, vintage, illustration, wide angle shot, fully focused subject, multiple focal points, long exposure, high saturation, high contrast
+
+#### Image 10
+
+<img src="https://madera.objects.liquidweb.services/photos/5873-paid-ad-home-banner-best-western-oakhurst-381x424.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An advertisement for Best Western Plus Yosemite Gateway Inn featuring exterior and interior photos with contact details.
+- Keywords: moderate, natural, soft, centered composition, rule of third, audience perspective, solid, gradient, textured, bright colors, analogous colors, complementary colors, architectural, interior, landscape, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry, negative space
+

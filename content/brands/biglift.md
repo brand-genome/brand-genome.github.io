@@ -238,6 +238,91 @@ visual_term_image_urls: {}
 - The every-day Corporate typeface is Arial. This typeface is used in letters, e-mails, internet, Powerpoint presentations etc.
 - Example for lay-out Powerpoint presentations Text frame Chapters ARIAL BOLD IN CAPITALS Heading Arial Bold Body text Arial Regular
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.spliethoffgroup.com/media/hjiasmgp/reduce-emissions-now.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-based graphic with bold white and green lettering on a dark blue background promoting reduced shipping emissions.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, solid, dark, two tone, complementary colors, monotone, graphic design, typography, abstract, text heavy, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 2
+
+<img src="https://www.spliethoffgroup.com/media/5edhcbzc/capture.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large cargo ship floats calmly on still water under a clear sky, with text overlay indicating a sustainability report.
+- Keywords: natural, soft, light on subject, centered composition, horizontal composition, audience perspective, solid, gradient, light, monotone, aquatic colors, analogous colors, landscape, staged, product, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, negative space, symmetric, high contrast
+
+#### Image 3
+
+<img src="https://www.spliethoffgroup.com/media/agyntjbh/websaved_ff98795.jpg?rmode=max&amp;width=640&amp;height=360&amp;v=1da6fddf1fbfd90" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large yellow cargo ship named BIGLIFT sails on calm blue ocean waters under a clear sky.
+- Keywords: natural, bright, light on subject, centered composition, high angle photo, rule of third, solid, gradient, textured, bright colors, complementary colors, aquatic colors, landscape, action, architectural, photorealism, text heavy, typography, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.spliethoffgroup.com/media/tq0be5l0/transfennica_transfennica-logistics-wit.png?rmode=max&amp;width=1280&amp;height=720&amp;v=1da6bd921d71530" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and uniform visual field.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, bright colors, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 5
+
+<img src="https://www.spliethoffgroup.com/media/3dpb5a2x/tfl.jpg?rmode=max&amp;width=1280&amp;height=1533&amp;v=1da4f99ed080f90" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large yellow crane lifts a blue shipping container at dusk in a port, with other containers and trucks in the background.
+- Keywords: light on subject, hard, light glare, low angle photo, rule of third, altered perspective, dark, blurred, gradient, two tone, complementary colors, action, architectural, still-life, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, asymmetry
+
+#### Image 6
+
+<img src="https://www.spliethoffgroup.com/media/43nhrjia/websaved_spliethoff-men.jpg?width=1280&amp;height=1533&amp;v=1da6fd70a363f30" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three workers in orange safety gear stand on an industrial platform, smiling at the camera with a large structure behind them.
+- Keywords: natural, moderate, light on subject, low angle photo, centered composition, vertical composition, textured, blurred, bright, bright colors, analogous colors, two tone, group, portrait, candid, photorealism, staged, illustration, fully focused subject, wide angle shot, multiple focal points, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.spliethoffgroup.com/media/fiagrs4r/timelapse.jpg?rmode=max&amp;width=1280&amp;height=1533&amp;v=1da4f965eef22f0" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a yacht transport ship carrying numerous sailboats on deck, with clear blue water and hills in the background.
+- Keywords: bright, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, bright colors, aquatic colors, analogous colors, landscape, architectural, product, photorealism, typography, text heavy, wide angle shot, fully focused subject, multiple focal points, high contrast, symmetric, vanishing point
+
+#### Image 8
+
+<img src="https://www.spliethoffgroup.com/media/5uspsq34/windmills.jpg?rmode=max&amp;width=1280&amp;height=1533&amp;v=1dacc678f4bfab0" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of white wind turbine blades stored on blue metal racks under a bright, overcast sky.
+- Keywords: bright, natural, light glare, low angle photo, vertical composition, altered perspective, solid, light, monotone, two tone, pastel colors, architectural, still-life, product, photorealism, incomplete art, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.spliethoffgroup.com/media/z55dm0nb/extra-small-time-line_vertikaal-jan_2025.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A timeline infographic showcasing maritime shipping companies with photos of ships and key milestones from 1921 to 2024.
+- Keywords: natural, bright, light on subject, vertical composition, centered composition, rule of third, solid, transparent, light, bright colors, analogous colors, complementary colors, product, landscape, staged, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 10
+
+<img src="https://www.spliethoffgroup.com/media/ujkjsem3/lady-anneke.jpg?rmode=max&amp;width=1280&amp;height=1533&amp;v=1da4f9e669e5310" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red cargo ship named 'Wijne Barends' docked at an industrial port with wind turbine components and large buildings in the background.
+- Keywords: natural, soft, moderate, bird eye view, high angle photo, centered composition, textured, solid, dark, two tone, analogous colors, bright colors, architectural, landscape, still-life, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, neutral density filter
+
+
 ## Additional Properties
 
 | Property | Value |

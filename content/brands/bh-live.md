@@ -280,3 +280,88 @@ visual_term_image_urls: {}
 - bhlive Bournemouth International Centre Exeter Road. Bournemouth, BH2 5BH t: 01202 456400 bhlive.org.uk with compliments
 - bhlive Peter Gunn Chief Executive e: peter.gunn@bhlive.org uk tm 01234 567890 01202 456400 Bournemouth International Exeter Road, Centre, BH2 5BH Bournemouth, bhliveorguk
 - bhlive m: 01234 567890 bhlive Bournemouth International Centre. Exeter Road Bournemouth, BH2 5BH our social objectives bhlive.org.uk attract bigger entertainment Peter Gunn audiences Chief Executive deliver economic benefit
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="http://www.bhlive.org.uk/wp-content/uploads/2015/03/fry-it-2015_infographic.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic about fish and chips in the UK, highlighting statistics, history, records, and health benefits with illustrations and text.
+- Keywords: bright, moderate, light on subject, vertical composition, centered composition, audience perspective, solid, dark, gradient, two tone, complementary colors, bright colors, graphic design, illustration, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, artificial shadow, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.bhlive.org.uk/wp-content/uploads/2019/05/BHL_HomePage_AssetsForBen12-300x286.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of people in a gym setting, some in wheelchairs, holding textured balls, with posters in the background.
+- Keywords: natural, moderate, light on subject, audience perspective, rule of third, point of view shot, textured, blurred, wood, bright colors, complementary colors, analogous colors, candid, group, amateur, photorealism, vintage, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.bhlive.org.uk/wp-content/uploads/2025/08/sccwhitesquare-A4.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, appearing as a solid white canvas.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.bhlive.org.uk/wp-content/uploads/2021/04/Green-Lined-Climate-Change-Environment-Infographic-2-120x300.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An infographic with green and white design promoting sustainability initiatives across venues, cafes, and bars.
+- Keywords: bright, light on subject, soft, vertical composition, centered composition, audience perspective, solid, transparent, two tone, bright colors, analogous colors, graphic design, illustration, typography, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 5
+
+<img src="https://www.bhlive.org.uk/wp-content/uploads/2019/05/BHL_HomePage_AssetsForBen10-300x286.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Crystal star-shaped awards with 'bhive PLATINUM AWARDS 2018' text, illuminated with purple lighting, arranged in a row with blurred background.
+- Keywords: colored, light on subject, studio, low angle photo, centered composition, corner shot, blurred, gradient, dark, monotone, two tone, product, still-life, staged, typography, graphic design, text heavy, shallow depth of field, partly focused subject, bokeh effect, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://www.bhlive.org.uk/wp-content/uploads/2022/04/AFC_NEG_RGB.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A blank white image with no visible subjects, text, or details, presenting a minimalist and empty visual field.
+- Keywords: bright, light on subject, natural, centered composition, vertical composition, bird eye view, solid, transparent, monotone, grayscale, two tone, abstract, still-life, product, typography, text heavy, graphic design, fully focused subject, isolated focal point, wide angle shot, negative space, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.bhlive.org.uk/wp-content/uploads/2019/05/BHL_HomePage_AssetsForBen4-300x286.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women stretching on a red running track under an overcast sky, wearing athletic wear.
+- Keywords: natural, moderate, light on subject, rule of third, vertical composition, centered composition, blurred, textured, dark, monotone, two tone, grayscale, candid, action, sport, photorealism, asymmetry, incomplete art, fully focused subject, mid shot, shallow depth of field, high contrast, negative space
+
+#### Image 8
+
+<img src="https://www.bhlive.org.uk/wp-content/uploads/2019/05/BHL_HomePage_AssetsForBen8-300x286.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three individuals on stage, two boys and a man, interacting during what appears to be a live event or presentation.
+- Keywords: moderate, light on subject, soft, rule of third, centered composition, audience perspective, solid, light, textured, analogous colors, two tone, moderate colors, candid, group, live stage, photorealism, text heavy, incomplete art, mid shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.bhlive.org.uk/wp-content/uploads/2019/05/BHL_HomePage_AssetsForBen6-300x286.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A swimmer in mid-butterfly stroke, wearing goggles, with water splashing around, captured in bright, dynamic lighting.
+- Keywords: bright, natural, light on subject, low angle photo, centered composition, point of view shot, blurred, gradient, dark, aquatic colors, bright colors, complementary colors, action, portrait, underwater, photorealism, wave pattern, motion capture, close up shot, fully focused subject, shallow depth of field, high contrast, high saturation
+
+#### Image 10
+
+<img src="https://www.bhlive.org.uk/wp-content/uploads/2019/05/BHL_HomePage_AssetsForBen11-300x286.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A beautifully arranged salmon dish garnished with lemon slices, cherry tomatoes, and edible flowers, presented with vibrant colors and fresh herbs.
+- Keywords: bright, natural, light on subject, high angle photo, centered composition, vertical composition, blurred, textured, bright colors, complementary colors, analogous colors, still-life, product, botanical, photorealism, staged, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, high contrast, asymmetry
+

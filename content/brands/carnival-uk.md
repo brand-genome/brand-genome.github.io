@@ -297,3 +297,88 @@ visual_term_image_urls: {}
 ##### Employee Performance Guidelines
 
 - Expectation of employees • Sustained good performance in role, • Flexibility to attend key meetings * Consideration/mitigationof the impact stherei c "impacttherestof the team nor the terms of developing good business in • Integrity about the use of your time working relationships, collaboration and ■ Openness to challenge and a clear plan of how you will deliver your role with ■ escalation Timely of issues and requests • Honest and objective assessment about effectiveness of arrangement • Self-awarenessofworkingstylefor you
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.carnival.com/-/media/Images/explore/destinations/ports/carnival-alaska-port-juneau-1.jpg?im=AspectCrop=(582,417),xPosition=0.5;Resize=(582,417)" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Aerial view of a turquoise fjord surrounded by lush green mountains under a bright blue sky with distant snow-capped peaks.
+- Keywords: natural, bright, soft, bird eye view, high angle photo, panorama view, textured, gradient, blurred, aquatic colors, bright colors, analogous colors, landscape, sky, photorealism, illustration, incomplete art, wide angle shot, multiple focal points, fully focused subject, high contrast, vanishing point, negative space
+
+#### Image 2
+
+<img src="https://www.carnival.com/shop/medias/CAR-1002768-Thermal-Suite-1-Day-Pass-1392x5751.jpg?context=bWFzdGVyfGltYWdlc3w4NjMyNHxpbWFnZS9qcGVnfGFXMWhaMlZ6TDJnM1l5OW9ZVEF2T0Rnd05EUTNNekUzTmpBNU5DNXFjR2N8NzVmODljM2YxZTI3MmZlNmIzN2FmMzUyYzQ5YmM2MjNiMWUzYTZiYTg0ZWJmYmVkYTIyMTg4ZDY2MjM5MGQ5Nw&amp;w=400&amp;h=225" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women in white robes and towels smiling together in a spa setting, holding a glass of water.
+- Keywords: bright, soft, light on subject, centered composition, point of view shot, audience perspective, blurred, light, solid, monotone, pastel colors, bright colors, group, portrait, beauty, photorealism, staged, illustration, shallow depth of field, fully focused subject, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 3
+
+<img src="https://www.carnival.com/-/media/Images/Ships/LE/carnival-legend-aerial-2.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, low-angle view of the Carnival Legend cruise ship sailing on turquoise waters under a blue sky with scattered clouds.
+- Keywords: bright, natural, light on subject, low angle photo, panorama view, rule of third, textured, blurred, bright colors, aquatic colors, complementary colors, landscape, architectural, staged, photorealism, text heavy, typography, wide angle shot, fully focused subject, multiple focal points, high saturation, high contrast, negative space
+
+#### Image 4
+
+<img src="https://www.carnivalcorp.com/wp-content/uploads/2025/12/radishes-300x238.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Rows of radish plants in a raised garden bed with a red sign labeled 'radishes' in the foreground.
+- Keywords: bright, natural, light on subject, centered composition, vertical composition, high angle photo, textured, wood, solid, bright colors, analogous colors, two tone, botanical, amateur, still-life, typography, text heavy, photorealism, fully focused subject, wide angle shot, multiple focal points, vanishing point, symmetric, high contrast
+
+#### Image 5
+
+<img src="https://www.carnivalcorp.com/wp-content/uploads/2025/03/Digging-out-the-Lodge-1-2-768x510.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A red building covered in snow with icicles hanging from the roof, surrounded by deep snowdrifts under an overcast sky.
+- Keywords: natural, soft, moderate, low angle photo, centered composition, vertical composition, textured, solid, dark, two tone, analogous colors, bright colors, architectural, landscape, amateur, photorealism, vintage, incomplete art, wide angle shot, fully focused subject, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.carnival.com/-/media/CCLAU/cruise-to/moorea-hero-1.jpg?im=AspectCrop=(291,208),xPosition=0.5;Resize=(291,208)" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Overhead view of thatched-roof overwater bungalows surrounded by turquoise water and palm trees.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, gradient, bright colors, aquatic colors, analogous colors, landscape, architectural, botanical, photorealism, vintage, incomplete art, wide angle shot, multiple focal points, fully focused subject, high saturation, high contrast, symmetric
+
+#### Image 7
+
+<img src="https://www.carnivalcorp.com/wp-content/uploads/2026/04/COVER-PHOTO-ASIPONA-300x132.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of professionals in a modern office setting, gathered around desks with monitors, observing a presentation or briefing.
+- Keywords: bright, natural, light on subject, audience perspective, centered composition, high angle photo, blurred, textured, monotone, bright colors, analogous colors, group, candid, interior, photorealism, graphic design, text heavy, wide angle shot, multiple focal points, fully focused subject, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.carnival.com/-/media/CCLUS/Images/wedding-cruises/wedding-venues-tile-2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bride and groom share an intimate moment on a balcony under a clear blue sky, captured in bright natural light.
+- Keywords: natural, bright, light on subject, low angle photo, centered composition, framed image, solid, transparent, bright colors, pastel colors, complementary colors, bridal, portrait, staged, photorealism, fully focused subject, isolated focal point, shallow depth of field, high contrast, negative space
+
+#### Image 9
+
+<img src="https://www.carnivalcorp.com/wp-content/uploads/2026/05/Snapshot-SBN-Care-HERO-IMAGE-300x132.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A medical professional adjusts equipment while a child sits on an exam table with an adult nearby in a clinical setting.
+- Keywords: bright, light on subject, soft, audience perspective, rule of third, vertical composition, textured, wood, solid, bright colors, analogous colors, two tone, candid, interior, amateur, photorealism, incomplete art, asymmetry, mid shot, fully focused subject, multiple focal points, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.carnivalcorp.com/wp-content/uploads/2026/05/Snapshot-Cruise360-Lounge-Edited-2-300x132.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A wide-angle view of a Carnival cruise exhibition with tropical-themed displays, promotional booths, and blue carpeting in a bright, spacious indoor venue.
+- Keywords: bright, natural, soft, panorama view, audience perspective, high angle photo, textured, pattern, solid, bright colors, aquatic colors, analogous colors, interior, staged, architectural, graphic design, text heavy, typography, wide angle shot, multiple focal points, fully focused subject, asymmetry, high contrast, negative space
+

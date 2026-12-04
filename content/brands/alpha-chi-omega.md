@@ -194,3 +194,88 @@ visual_term_image_urls: {}
 - Similar to the primary and secondary Fraternity logos, the Foundation logo can be used with or without the tagline, in full color, in black or in white.
 - Similar to the primary and secondary Fraternity logos, the NHC logo can be used with or without the tagline, in full color, in black or in white.
 - Similar to the primary and secondary Fraternity logos, the Pearl Stone Partners logo can be used in one color (Scarlet), in black or in white.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.alphachiomega.org/ACOKentico/media/Images/Foundation/Member-Foundation.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Three women in matching white shirts with red text pose together, forming a heart with their hands in front of illuminated 'ALPHA' letters.
+- Keywords: bright, light on subject, soft, centered composition, point of view shot, audience perspective, textured, blurred, bright colors, analogous colors, two tone, group, portrait, candid, typography, text heavy, graphic design, close up shot, fully focused subject, shallow depth of field, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://www.alphachiomega.org/ACOKentico/media/Images/About%20Us/WhyAlphaChi_RSWE.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women gather around a table, studying books and laptops in a cozy, warmly lit indoor setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, audience perspective, blurred, textured, solid, pastel colors, analogous colors, bright colors, candid, group, interior, photorealism, text heavy, graphic design, shallow depth of field, multiple focal points, partly focused subject, asymmetry, high saturation
+
+#### Image 3
+
+<img src="https://www.alphachiomega.org/getmedia/9718636d-79b3-41c2-89c8-9955445d2550/Hurter_web.jpg?width=295&amp;height=267&amp;ext=.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professional headshot of a smiling woman in a red blazer with a neutral gray background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, textured, neutral, two tone, bright colors, complementary colors, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.alphachiomega.org/ACOKentico/media/Images/Member%20Experience/AlphaChiOmega_MP_Graphic_640x360-(1).png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage of Alpha Chi Omega merchandise featuring apparel, accessories, and models, with overlaid text promoting the collections.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, gradient, blurred, solid, pastel colors, analogous colors, monotone, product, fashion, portrait, typography, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, low saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://www.alphachiomega.org/getmedia/cfe10c1b-7585-447e-bdd5-5c5f1e0983e5/1998-2000_NationalCouncil.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A formal group portrait of eight women in professional attire, posed in an office setting with framed artwork and furniture.
+- Keywords: studio, soft, light on subject, centered composition, audience perspective, vertical composition, textured, solid, wood, analogous colors, bright colors, autumnal colors, group, portrait, staged, photorealism, vintage, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, symmetric, high saturation
+
+#### Image 6
+
+<img src="https://www.alphachiomega.org/ACOKentico/media/Images/About%20Us/DEI/CommunicationImage.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women smiling together outdoors in a garden with colorful flowers in the background.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, horizontal composition, textured, blurred, bright, pastel colors, bright colors, analogous colors, group, portrait, candid, photorealism, staged, amateur, shallow depth of field, fully focused subject, bokeh effect, high saturation, high contrast, asymmetry
+
+#### Image 7
+
+<img src="https://www.alphachiomega.org/getmedia/c1cfac61-49f0-4909-b7a6-15d4ff659f53/NewsTabImage.png?width=679&amp;height=566&amp;ext=.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Four women in stylish coats pose together indoors, each holding a black folder, smiling at the camera in a well-lit event space.
+- Keywords: moderate, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, dark, bright colors, pastel colors, analogous colors, group, portrait, staged, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.alphachiomega.org/ACOKentico/media/Images/Member%20Experience/Programming/Capstone_660x408.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grid of 16 video call participants, mostly women, smiling in individual frames with names and roles displayed below each.
+- Keywords: natural, soft, light on subject, centered composition, audience perspective, vertical composition, blurred, textured, solid, bright colors, pastel colors, analogous colors, portrait, group, candid, text heavy, graphic design, photorealism, fully focused subject, multiple focal points, close up shot, high contrast, symmetric, asymmetry
+
+#### Image 9
+
+<img src="https://www.alphachiomega.org/ACOKentico/media/Images/Rectangle-29-(1).png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Five women posing together outdoors on a patterned lawn in front of a building with greenery and benches.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, vertical composition, textured, pattern, solid, bright colors, analogous colors, complementary colors, group, portrait, staged, photorealism, graphic design, vintage, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://www.alphachiomega.org/getmedia/45b2d17d-0e07-4988-bac8-ee5494d43b69/GradTab.png?width=679&amp;height=566&amp;ext=.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A collage welcoming new alumnae with photos of graduates in caps and gowns, set against a soft pink background with decorative text and stars.
+- Keywords: natural, bright, light on subject, centered composition, vertical composition, framed image, solid, gradient, light, pastel colors, bright colors, complementary colors, group, portrait, candid, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, asymmetry, negative space
+

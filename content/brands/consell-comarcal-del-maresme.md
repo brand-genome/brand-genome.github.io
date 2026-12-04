@@ -250,3 +250,80 @@ visual_term_image_urls: {}
 - Sobre Din A4 format estandaritzat B4 (353x250 mm) d'ús general sense franqueig per a les necessitats que ho requereixin.
 - Consell Comarcal del Maresme disposa d'una carpeta dossier pròpia amb un grafisme acord a la resta de papereria d'aquesta mateixa àrea.
 - Aquesta carpeta té una mida oberta de 450x320 mm (mida tancada: 225x320 mm) i no té solapes. S'imprimeixen sobre un paper d'especialitat Conqueror verjurat blanc o similar.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.caadmaresme.com/img/admin/animals/24/7854/p_465792734_897895562484116_6031769255681788163_n.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray dog wearing a harness sits outdoors in bright sunlight, looking upward with mouth open.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, vertical composition, textured, solid, light, two tone, bright colors, portrait, candid, amateur, photorealism, incomplete art, vintage, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry
+
+#### Image 2
+
+<img src="https://www.caadmaresme.com/img/admin/animals/23/6658/p_382693360_1491613064935530_277936404856070851_n.heic.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up portrait of a black and white dog with a happy expression, standing on a textured ground in natural light.
+- Keywords: natural, bright, light on subject, centered composition, low angle photo, point of view shot, textured, solid, light, two tone, monotone, portrait, candid, amateur, photorealism, incomplete art, vintage, close up shot, fully focused subject, isolated focal point, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.caadmaresme.com/img/admin/animals/25/8785/20250503_112421.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gray kitten with blue eyes rests on a dark cat, nestled on a soft blanket, captured in a close-up, softly lit indoor setting.
+- Keywords: soft, light on subject, moderate, high angle photo, centered composition, vertical composition, solid, textured, dark, monotone, grayscale, two tone, portrait, candid, amateur, photorealism, incomplete art, vintage, close up shot, fully focused subject, shallow depth of field, low saturation, low contrast, asymmetry
+
+#### Image 4
+
+<img src="https://www.caadmaresme.com/img/admin/animals/26/9375/cairo.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A brown dog with large ears and light eyes looks up at the camera from a concrete surface under bright sunlight.
+- Keywords: natural, bright, light on subject, bird eye view, high angle photo, centered composition, textured, solid, light, monotone, analogous colors, bright colors, portrait, candid, amateur, photorealism, incomplete art, illustration, fully focused subject, close up shot, isolated focal point, high contrast, negative space
+
+#### Image 5
+
+<img src="https://www.caadmaresme.com/img/admin/animals/21/5078/p_264540766_430108278612559_7650821297563016907_n.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two dogs on a concrete patio, one standing alert with perked ears, the other partially visible in front, near a brick wall.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, bird eye view, textured, solid, light, monotone, analogous colors, dark, candid, amateur, portrait, photorealism, incomplete art, vintage, fully focused subject, mid shot, multiple focal points, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://www.caadmaresme.com/img/admin/animals/26/9396/p_20260409_153735.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleeping orange kitten being gently held, with a soft blurred background and natural lighting.
+- Keywords: soft, natural, light on subject, point of view shot, close up shot, centered composition, blurred, textured, pattern, pastel colors, analogous colors, monotone, candid, portrait, amateur, photorealism, incomplete art, vintage, shallow depth of field, isolated focal point, low contrast, negative space
+
+#### Image 7
+
+<img src="https://www.caadmaresme.com/img/admin/animals/26/9405/p_20260411_114104.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A newborn puppy with white and brown fur rests on a striped blanket, gently held by a gloved hand.
+- Keywords: soft, natural, light on subject, bird eye view, high angle photo, centered composition, textured, pattern, light, two tone, monotone, pastel colors, candid, amateur, portrait, photorealism, incomplete art, illustration, close up shot, fully focused subject, shallow depth of field, low contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://www.caadmaresme.com/img/admin/animals/26/9355/p_20260304_154046(0).jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A light-colored dog on a leash stands in a tiled room, tongue out, with a chair and cleaning supplies in the background.
+- Keywords: natural, moderate, light on subject, high angle photo, centered composition, audience perspective, textured, solid, light, monotone, pastel colors, candid, amateur, portrait, photorealism, incomplete art, vintage, fully focused subject, mid shot, isolated focal point, low saturation, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://www.caadmaresme.com/img/admin/animals/26/9397/20260411_114153.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A close-up of newborn puppies sleeping together on a soft, light-colored surface.
+- Keywords: soft, natural, light on subject, bird eye view, high angle photo, centered composition, textured, solid, light, monotone, two tone, grayscale, candid, amateur, portrait, photorealism, incomplete art, vintage, close up shot, fully focused subject, shallow depth of field, low contrast, asymmetry, negative space
+

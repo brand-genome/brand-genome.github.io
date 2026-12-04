@@ -308,3 +308,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://africa.unwomen.org/sites/default/files/styles/webp_only/public/2024-11/062a1771-2_0.jpg.webp?itok=uM_gnCXO" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women in blue shirts pose with toys in a colorful, staged children's playroom setting.
+- Keywords: bright, studio, light on subject, centered composition, audience perspective, vertical composition, solid, textured, bright colors, complementary colors, analogous colors, staged, group, portrait, photorealism, graphic design, text heavy, fully focused subject, mid shot, multiple focal points, high saturation, high contrast, symmetric
+
+#### Image 2
+
+<img src="https://africa.unwomen.org/sites/default/files/styles/webp_only/public/2026-03/image_1_0.jpeg.webp?itok=XOzIHRvS" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in colorful traditional attire writes in a notebook at a table, surrounded by water bottles and a clutch, in a formal indoor setting.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, vertical composition, pattern, textured, blurred, bright colors, complementary colors, analogous colors, portrait, candid, staged, photorealism, text heavy, incomplete art, fully focused subject, mid shot, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 3
+
+<img src="https://www.unwomen.org/sites/default/files/styles/webp_only/public/2024-02/unite-cta.jpg.webp?itok=IKKDf-GP" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustration of diverse women protesting, holding signs and raising fists, symbolizing feminism and inclusivity.
+- Keywords: bright, soft, light on subject, centered composition, audience perspective, vertical composition, gradient, solid, light, bright colors, complementary colors, analogous colors, group, illustration, abstract, graphic design, cartoon, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, asymmetry
+
+#### Image 4
+
+<img src="https://africa.unwomen.org/sites/default/files/styles/webp_only/public/2022-04/IMG_5537-1.JPG.webp?itok=JUtbUPf3" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women in colorful attire and face masks walk outdoors, carrying chickens and goods, in a rural setting.
+- Keywords: natural, bright, light on subject, audience perspective, centered composition, rule of third, textured, blurred, solid, bright colors, complementary colors, analogous colors, candid, group, street, photorealism, vintage, incomplete art, fully focused subject, multiple focal points, wide angle shot, high contrast, asymmetry
+
+#### Image 5
+
+<img src="https://www.unwomen.org/sites/default/files/styles/card_teaser/public/2026-05/varbanova-01-26-main-2048x1092.jpg.webp?itok=I76cCH5I" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green 'AMOUR PLUS' shirt engages with children in a classroom setting, pointing while holding a card.
+- Keywords: natural, light on subject, soft, audience perspective, rule of third, point of view shot, blurred, solid, bright, bright colors, analogous colors, complementary colors, candid, group, amateur, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://africa.unwomen.org/sites/default/files/2023-10/why-women-earn-less-article.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a hijab speaks into a microphone at a presentation on gender pay gap, with a large screen behind her displaying the topic.
+- Keywords: natural, light on subject, soft, centered composition, audience perspective, vertical composition, solid, dark, textured, bright colors, complementary colors, analogous colors, portrait, live stage, candid, text heavy, graphic design, typography, fully focused subject, mid shot, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://www.unwomen.org/sites/default/files/Headquarters/Images/Sections/About%20Us/Employment/Careers-02-Application-process-317x211-web-en.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a colorful headscarf writes on a whiteboard, with another person assisting, in a classroom setting.
+- Keywords: natural, moderate, light on subject, low angle photo, point of view shot, rule of third, textured, blurred, solid, bright colors, analogous colors, complementary colors, candid, portrait, street, photorealism, text heavy, incomplete art, close up shot, fully focused subject, shallow depth of field, high contrast, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://africa.unwomen.org/sites/default/files/2025-04/unwomen.znz-905.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of women in colorful attire raise their fists in celebration against a clear sky, conveying unity and empowerment.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, vertical composition, gradient, solid, light, bright colors, complementary colors, analogous colors, group, candid, portrait, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, high saturation, negative space
+
+#### Image 9
+
+<img src="https://africa.unwomen.org/sites/default/files/styles/latest_items_305x205/public/2026-06/image2.jpeg.webp?itok=HEy84uYt" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A large group of people posing together outdoors in front of a building, dressed in colorful traditional and casual attire.
+- Keywords: natural, bright, light on subject, centered composition, audience perspective, high angle photo, solid, textured, bright colors, analogous colors, complementary colors, group, candid, amateur, photorealism, text heavy, vintage, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric
+
+#### Image 10
+
+<img src="https://africa.unwomen.org/sites/default/files/styles/webp_only/public/2025-11/16_days_2025.png.webp?itok=xFIwJs2U" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a green sweater sits in front of traditional mud huts in a rural setting, with a blurred natural background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, audience perspective, blurred, textured, solid, bright colors, analogous colors, complementary colors, portrait, candid, amateur, photorealism, vintage, incomplete art, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, asymmetry
+

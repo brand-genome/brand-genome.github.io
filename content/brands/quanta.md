@@ -309,3 +309,88 @@ visual_term_image_urls: {}
 ##### Environmental Applications
 
 - This example demonstrates an environment that can be created within our graphic system.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://www.quantatw.com/Quanta/chinese/images/2023ESG_CN_2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A corporate governance document with a diagram showing organizational structure and text detailing board composition and diversity.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, two tone, monotone, aquatic colors, graphic design, typography, still-life, text heavy, fully focused subject, multiple focal points, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://www.quantatw.com/Quanta/chinese/images/about_executives_02.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A professionally dressed man in a suit and pink tie stands against a light, blurred background in a formal portrait.
+- Keywords: soft, light on subject, natural, centered composition, vertical composition, high angle photo, blurred, solid, light, monotone, pastel colors, two tone, portrait, staged, professional, photorealism, graphic design, text heavy, fully focused subject, shallow depth of field, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 3
+
+<img src="https://www.quantatw.com/Quanta/chinese/images/2023esg_CN4.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A text-heavy document displaying award information in a structured table format with blue headers and white background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, rule of third, solid, transparent, light, monotone, two tone, grayscale, still-life, product, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://www.quantatw.com/Quanta/chinese/images/search.gif" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized illustration of a magnifying glass with a light blue handle and lens, set against a plain light background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, point of view shot, solid, light, transparent, monotone, pastel colors, two tone, product, still-life, abstract, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 5
+
+<img src="https://www.quantatw.com/Quanta/chinese/images/product_2022_01.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A sleek convertible laptop with Windows interface displayed, set against a clean white background in a studio product shot.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, high angle photo, solid, light, two tone, monotone, bright colors, product, staged, still-life, photorealism, graphic design, text heavy, fully focused subject, wide angle shot, isolated focal point, symmetric, negative space, high contrast
+
+#### Image 6
+
+<img src="https://www.quantatw.com/Quanta/chinese/esg/ESG2024/images/cover.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Illustrated cover of Quanta Computer's 2021 Sustainability Report featuring a modern building with blue tones and green trees.
+- Keywords: bright, soft, light on subject, low angle photo, centered composition, altered perspective, gradient, solid, light, aquatic colors, analogous colors, two tone, architectural, illustration, graphic design, text heavy, fully focused subject, wide angle shot, multiple focal points, symmetric, negative space, high contrast
+
+#### Image 7
+
+<img src="https://www.quantatw.com/Quanta/chinese/images/about_organize_2024.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale organizational chart showing company hierarchy with departments and committees in Chinese text.
+- Keywords: bright, soft, light on subject, bird eye view, centered composition, vertical composition, solid, transparent, light, grayscale, monotone, two tone, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, negative space, high contrast
+
+#### Image 8
+
+<img src="https://www.quantatw.com/Quanta/chinese/images/about_company2019.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A low-angle view of a modern building with a large 'Quanta' sign on steps, under a glass and steel roof structure.
+- Keywords: natural, bright, light on subject, low angle photo, altered perspective, corner shot, textured, transparent, pattern, monotone, bright colors, two tone, architectural, product, interior, typography, text heavy, graphic design, wide angle shot, fully focused subject, multiple focal points, vanishing point, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://www.quantatw.com/Quanta/index/img/turn-400-3.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A bright, natural forest landscape with sunlight filtering through trees, overlaid with Chinese text promoting sustainability.
+- Keywords: natural, bright, light glare, panorama view, centered composition, vertical composition, blurred, textured, bright colors, analogous colors, green tones, landscape, botanical, staged, typography, graphic design, text heavy, wide angle shot, partly focused subject, bokeh effect, high saturation, high contrast, negative space
+
+#### Image 10
+
+<img src="https://www.quantatw.com/Quanta/chinese/images/audit_2019.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A green-themed organizational chart showing company governance structure with boxes and connecting lines.
+- Keywords: bright, soft, light on subject, vertical composition, centered composition, bird eye view, solid, transparent, light, monotone, bright colors, analogous colors, graphic design, abstract, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, negative space, high contrast
+

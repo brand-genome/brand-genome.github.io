@@ -77,6 +77,91 @@ visual_term_image_urls: {}
 
 *Guidelines data not available*
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://aigany.org/assets/media/2025/07/vibecoding_website-768x768.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vintage-style graphic of a retro computer with bold yellow text on a green background promoting a coding school.
+- Keywords: bright, studio, light on subject, bird eye view, centered composition, altered perspective, solid, textured, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, typography, vintage, fully focused subject, isolated focal point, close up shot, high saturation, high contrast, cut-out
+
+#### Image 2
+
+<img src="https://www.aigany.org/assets/media/2024/04/StudioHMVD-talk-Website-1024x1024.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A yellow telephone receiver against a dark background with bold yellow text about shutting down a business.
+- Keywords: dark, colored, light on subject, corner shot, centered composition, high angle photo, solid, textured, two tone, monotone, high contrast, still-life, product, graphic design, typography, text heavy, fully focused subject, close up shot, isolated focal point, negative space, asymmetry
+
+#### Image 3
+
+<img src="https://www.aigany.org/assets/media/2025/06/Website-6-1024x1024.jpeg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, colorful gradient background with bold black text promoting storytelling for designers.
+- Keywords: bright, colored, light on subject, centered composition, vertical composition, altered perspective, gradient, textured, bright colors, sunset colors, analogous colors, abstract, graphic design, typography, text heavy, fully focused subject, multiple focal points, isolated focal point, high saturation, high contrast, symmetric
+
+#### Image 4
+
+<img src="https://www.aigany.org/assets/media/2025/05/Kiyana-Stoutt-Headshot-768x768.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with braided hair wearing a colorful patterned top, holding white flowers against a dark blue background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, bright colors, complementary colors, analogous colors, portrait, fashion, beauty, photorealism, graphic design, text heavy, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, high saturation
+
+#### Image 5
+
+<img src="https://www.aigany.org/assets/media/2025/02/website_1500x1500-1024x1024.jpg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant, iridescent heart with text 'DIGITAL CONNECTIONS' and smaller hearts, set against a soft gradient background with digital design elements.
+- Keywords: bright, soft, colored, centered composition, vertical composition, altered perspective, gradient, transparent, pastel colors, bright colors, aquatic colors, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, high saturation, symmetric, negative space
+
+#### Image 6
+
+<img src="https://www.aigany.org/assets/media/2017/09/AIGA-Buildings-BG-375x241.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A high-angle, overexposed grayscale view of urban buildings with fire escapes, creating a minimalist architectural scene.
+- Keywords: bright, soft, light glare, low angle photo, vertical composition, altered perspective, solid, transparent, grayscale, monotone, two tone, architectural, street, abstract, photorealism, vintage, graphic design, fully focused subject, wide angle shot, multiple focal points, low contrast, low saturation, negative space
+
+#### Image 7
+
+<img src="https://aigany.org/assets/media/2022/07/Nicole_Motta-768x768.jpeg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A grayscale portrait of a woman with pulled-back hair, wearing a striped top, against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, point of view shot, solid, bright, light, grayscale, monotone, two tone, portrait, fashion, beauty, photorealism, vintage, graphic design, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 8
+
+<img src="https://www.aigany.org/assets/media/2025/10/AIGANY_MrBingo_Assets-02-1024x1024.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black-and-white illustrated portrait of a man with curly hair, accompanied by text at the bottom.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, high angle photo, solid, light, transparent, grayscale, monotone, two tone, portrait, illustration, abstract, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://www.aigany.org/assets/media/2025/02/headshot_YuJune_Final-768x768.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A black and white portrait of a smiling woman with long dark hair, softly lit against a plain dark background.
+- Keywords: soft, studio, light on subject, centered composition, vertical composition, point of view shot, solid, dark, blurred, grayscale, monotone, portrait, staged, beauty, photorealism, vintage, graphic design, close up shot, fully focused subject, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 10
+
+<img src="https://www.aigany.org/assets/media/2026/04/Untitled-86-768x768.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylish man in sunglasses and a black shirt poses in a bright, minimalist indoor setting with artwork in the background.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, solid, bright, blurred, monotone, two tone, dark, portrait, fashion, staged, photorealism, incomplete art, graphic design, shallow depth of field, fully focused subject, isolated focal point, high contrast, negative space, asymmetry
+
+
 ## Additional Properties
 
 | Property | Value |

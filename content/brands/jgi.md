@@ -237,3 +237,88 @@ visual_term_image_urls: {}
 - All poster layouts have 1" border clearance for framing. Size 42"x36" prints on standard plotter printer paper.
 - All poster layouts have 1" border clearance for framing Size 42"x36" prints on standard plotter printer paper
 - Color, text, information graphics and photography are tools to help make your point, not detract from it. Effects such as 3-D, gradients and unnecessary shadows add clutter, not visual interest. White space serves an important function by creating visual breathing room and focusing the viewer on your content.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://jgi.doe.gov/sites/default/files/inline-images/for%20presentation.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A group of five people posing together in front of scientific posters at an indoor exhibition or conference.
+- Keywords: bright, light on subject, soft, centered composition, audience perspective, vertical composition, textured, solid, bright colors, grayscale, complementary colors, group, portrait, amateur, photorealism, text heavy, graphic design, fully focused subject, wide angle shot, multiple focal points, high contrast, symmetric, negative space
+
+#### Image 2
+
+<img src="https://jgi.doe.gov/sites/default/files/styles/medium/public/2025-01/Simon-Roux-Metagenome.png.webp?itok=3cINkhSQ" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A circular-framed portrait of a smiling man with dark hair and beard, set against a neutral gray background.
+- Keywords: soft, light on subject, studio, centered composition, vertical composition, framed image, solid, dark, blurred, grayscale, monotone, two tone, portrait, staged, professional, photorealism, isolated focal point, close up shot, fully focused subject, shallow depth of field, symmetric, high contrast, negative space
+
+#### Image 3
+
+<img src="https://jgi.doe.gov/sites/default/files/styles/617x292/public/2025-01/Soybean-sequence-Minimal-Ripple-Graph-copy-2.png?itok=eRmt9TCn" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A graphic illustration showing a 3D bar chart with text highlighting 5,000+ studies directly supported and 100,000+ enabled downstream, alongside an article snippet.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, altered perspective, gradient, solid, light, analogous colors, bright colors, two tone, abstract, graphic design, still-life, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://jgi.doe.gov/sites/default/files/2024-12/SP_Microbial_LedeImage.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A gloved hand holds a petri dish with colorful bacterial colonies under bright, soft lighting in a lab setting.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, high angle photo, blurred, solid, light, bright colors, analogous colors, complementary colors, still-life, product, scientific, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, high saturation, asymmetry, negative space
+
+#### Image 5
+
+<img src="https://jgi.doe.gov/sites/default/files/inline-images/SP_Plant_LedeImage.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a green plant stem with purple and beige flowers, set against a soft blurred green background.
+- Keywords: natural, soft, light on subject, vertical composition, close up shot, centered composition, blurred, solid, light, analogous colors, two tone, botanical, still-life, amateur, photorealism, incomplete art, abstract, macro shot, shallow depth of field, isolated focal point, high contrast, asymmetry, negative space
+
+#### Image 6
+
+<img src="https://jgi.doe.gov/sites/default/files/styles/large/public/2025-09/Metabolomics_LedeImage_EcoFAB%20Metabolomics%20XBD-202301-014%20004.png.webp?itok=VcYDviwX" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand in a purple glove holds a transparent box containing a small green plant, set against a dark background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, point of view shot, solid, dark, transparent, two tone, complementary colors, monotone, product, still-life, botanical, photorealism, staged, incomplete art, fully focused subject, close up shot, isolated focal point, high contrast, negative space, symmetric
+
+#### Image 7
+
+<img src="https://jgi.doe.gov/sites/default/files/styles/medium/public/2024-12/Tina-Clarke-JLT_0.png.webp?itok=0yvOdeUD" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman with glasses in a navy top, framed in a circular cut-out with a blurred background.
+- Keywords: natural, soft, light on subject, centered composition, vertical composition, framed image, blurred, transparent, light, monotone, two tone, bright colors, portrait, staged, candid, photorealism, graphic design, text heavy, shallow depth of field, fully focused subject, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 8
+
+<img src="https://jgi.doe.gov/sites/default/files/styles/large/public/2025-09/Synthesis_LedeImage_MattHamilton%20SynBio%20XBD-202302-026%20021.jpeg.webp?itok=sKzkBVAP" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A scientist in a lab coat operates a machine with colorful internal lighting, viewed through a transparent enclosure.
+- Keywords: colored, light on subject, moderate, centered composition, vertical composition, framed image, transparent, textured, dark, aquatic colors, complementary colors, portrait, interior, staged, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, mid shot, high contrast, asymmetry, negative space
+
+#### Image 9
+
+<img src="https://jgi.doe.gov/sites/default/files/inline-images/SP_FungalAlgal_LedeImage.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Microscopic view of fungal hyphae and green algae cells, showcasing detailed cellular structures under bright illumination.
+- Keywords: bright, light on subject, soft, centered composition, vertical composition, bird eye view, transparent, solid, light, bright colors, two tone, monotone, botanical, scientific, microscopy, photorealism, macro shot, scientific visualization, fully focused subject, isolated focal point, high contrast, high saturation, symmetric
+
+#### Image 10
+
+<img src="https://jgi.doe.gov/sites/default/files/styles/657x404/public/2025-01/JG24_Chlamy_LedeImage.png?itok=FwmNJ-8h" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A stylized scientific illustration of glowing green cells with blue filaments against a dark textured background.
+- Keywords: colored, dark, light on subject, centered composition, altered perspective, vertical composition, textured, solid, two tone, complementary colors, aquatic colors, abstract, still-life, scientific, illustration, graphic design, incomplete art, fully focused subject, isolated focal point, shallow depth of field, high contrast, asymmetry, negative space
+

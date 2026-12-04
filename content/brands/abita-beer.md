@@ -191,6 +191,91 @@ visual_term_image_urls: {}
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://abita.com/wp-content/uploads/2024/03/purple-haze-tap-insert-1-768x768.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A vibrant outdoor drink setup featuring a Strawberry Lager bottle on a margarita glass labeled 'Abita Rita' with chips, under bright natural light.
+- Keywords: bright, natural, light on subject, centered composition, audience perspective, high angle photo, blurred, textured, bright colors, complementary colors, analogous colors, still-life, product, candid, photorealism, text heavy, graphic design, shallow depth of field, bokeh effect, isolated focal point, high saturation, high contrast, negative space
+
+#### Image 2
+
+<img src="https://abita.com/wp-content/uploads/2024/02/strawberry_tap_handle_2__large-1024x1024.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A purple beer tap handle with a strawberry-shaped top and 'Strawberry Lager' text by Abita, photographed against a plain light background.
+- Keywords: studio, soft, light on subject, centered composition, vertical composition, audience perspective, solid, light, bright, bright colors, complementary colors, two tone, product, still-life, staged, graphic design, text heavy, typography, fully focused subject, close up shot, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://abita.com/wp-content/uploads/2025/12/ABIT-0735-BMSOS-Bottle-1079x2048.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a brown glass bottle of Abita Bad Mother Shucker Oyster Stout with a black and yellow label, set against a white background.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, audience perspective, solid, transparent, light, two tone, analogous colors, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, cut-out, high contrast, negative space
+
+#### Image 4
+
+<img src="https://abita.com/wp-content/uploads/2026/01/FX1B0681-300x300.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand with dark red nails holds an Abita Amber Lager bottle sticker in front of blurred brewery tanks.
+- Keywords: natural, soft, light on subject, point of view shot, centered composition, vertical composition, blurred, textured, dark, autumnal colors, analogous colors, bright colors, product, still-life, candid, photorealism, graphic design, text heavy, shallow depth of field, isolated focal point, fully focused subject, bokeh effect, cut-out, high contrast
+
+#### Image 5
+
+<img src="https://abita.com/wp-content/uploads/2024/02/1693424183828-196x300.jpeg" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A promotional image of Abita Brewing's 'The Boot' beer with a new look, showcasing a can and glass against a blurred background.
+- Keywords: light on subject, soft, studio, centered composition, vertical composition, audience perspective, blurred, dark, textured, two tone, bright colors, complementary colors, product, still-life, staged, graphic design, typography, text heavy, shallow depth of field, bokeh effect, isolated focal point, high contrast, negative space, asymmetry
+
+#### Image 6
+
+<img src="https://abita.com/wp-content/uploads/2025/09/split-hero-right-scaled.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial brewery interior with stainless steel tanks, wheat mural walls, and labeled equipment under bright lighting.
+- Keywords: bright, light on subject, soft, low angle photo, rule of third, audience perspective, textured, pattern, gradient, bright colors, analogous colors, aquatic colors, architectural, interior, product, photorealism, graphic design, text heavy, wide angle shot, fully focused subject, multiple focal points, vanishing point, asymmetry, high contrast
+
+#### Image 7
+
+<img src="https://abita.com/wp-content/uploads/2024/02/IMG_0542-copy-scaled.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial brewery interior with large stainless steel fermentation tanks arranged in rows under moderate lighting.
+- Keywords: moderate, light on subject, soft, centered composition, rule of third, audience perspective, textured, dark, solid, grayscale, monotone, architectural, interior, still-life, photorealism, vintage, wide angle shot, fully focused subject, multiple focal points, high contrast, vanishing point, symmetric
+
+#### Image 8
+
+<img src="https://abita.com/wp-content/uploads/2024/02/ABIT-0209-Amber-Bottle_Label.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Abita Amber Lager beer label with bold red and gold typography, wheat imagery, and natural spring water emblem on a textured background.
+- Keywords: bright, soft, light on subject, centered composition, vertical composition, framed image, pattern, textured, light, two tone, analogous colors, autumnal colors, product, still-life, graphic design, typography, text heavy, fully focused subject, isolated focal point, multiple focal points, symmetric, high contrast, negative space
+
+#### Image 9
+
+<img src="https://abita.com/wp-content/uploads/2024/06/FX1B5981-scaled.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holds a 'Culture on Tap' sticker in front of a glowing purple fleur-de-lis neon sign on a brick wall.
+- Keywords: colored, light on subject, soft, point of view shot, centered composition, framed image, blurred, textured, dark, two tone, complementary colors, pastel colors, product, still-life, candid, typography, graphic design, text heavy, shallow depth of field, isolated focal point, bokeh effect, high contrast, asymmetry, negative space
+
+#### Image 10
+
+<img src="https://abita.com/wp-content/uploads/2024/08/Photo-Aug-14-2024-3-41-43-PM-e1724775605478-1024x1024.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Back view of a person with curly hair wearing a yellow Abita Beer cap under bright natural light.
+- Keywords: natural, bright, light on subject, point of view shot, centered composition, audience perspective, blurred, solid, light, bright colors, analogous colors, complementary colors, portrait, candid, fashion, photorealism, vintage, graphic design, shallow depth of field, isolated focal point, fully focused subject, high saturation, high contrast, negative space
+
+
 ## Additional Properties
 
 | Property | Value |

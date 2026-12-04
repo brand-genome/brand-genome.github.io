@@ -471,3 +471,64 @@ visual_term_image_urls: {}
 - Refer to BMWUSA.COM/Bmw i for specifications
 - Always use BMW i3 and BMW i3 with Range Extender (REx). Do not use “i3” or “i vehicles” or “i car” or “iSeries.”
 - Always use BMW i8 Plug-in Hybrid (PHEV).
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://cdn.trx.tradedealer.ru/1190/media/download/bmw-x2-2020/86djF3__frame-39-95.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Interior view of a BMW car showcasing brown leather seats, steering wheel, dashboard, and infotainment system in a studio setting.
+- Keywords: studio, bright, light on subject, point of view shot, centered composition, audience perspective, solid, dark, blurred, two tone, analogous colors, autumnal colors, product, interior, staged, photorealism, graphic design, text heavy, fully focused subject, multiple focal points, wide angle shot, symmetric, high contrast, negative space
+
+#### Image 2
+
+<img src="https://cdn.trx.tradedealer.ru/1190/media/download/article/N1Q6tB__17-v-spoke-768-jpg.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio shot of a white BMW sports car side profile with detailed wheel and sleek design, isolated on a clean background.
+- Keywords: studio, bright, light on subject, low angle photo, rule of third, centered composition, solid, transparent, light, monotone, pastel colors, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, cut-out
+
+#### Image 3
+
+<img src="https://cdn.trx.tradedealer.ru/1190/media/download/bmw-8-gran-coupe-f93/ZVi9YD__frame-1139.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A hand holding a smartphone near a car door handle, displaying a digital unlock interface with a clean, modern aesthetic.
+- Keywords: bright, soft, light on subject, point of view shot, centered composition, high angle photo, solid, light, monotone, two tone, bright colors, product, staged, still-life, photorealism, graphic design, illustration, close up shot, fully focused subject, isolated focal point, high contrast, symmetric, negative space
+
+#### Image 4
+
+<img src="https://cdn.trx.tradedealer.ru/1190/media/download/offers-and-services/p7bSLW__vrezka-9.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a gray BMW Motorsport jacket stands against a blurred city skyline, looking off to the side under natural light.
+- Keywords: natural, soft, light on subject, rule of third, vertical composition, centered composition, blurred, gradient, solid, monotone, two tone, analogous colors, fashion, portrait, product, photorealism, graphic design, staged, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 5
+
+<img src="https://cdn.trx.tradedealer.ru/1190/media/download/bmw-5-2020/wUXfy6__frame-267.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A highly detailed, studio-lit engine suspended in a gradient blue environment, showcasing intricate mechanical components with a futuristic aesthetic.
+- Keywords: studio, soft, light on subject, centered composition, altered perspective, low angle photo, gradient, solid, light, aquatic colors, monotone, two tone, product, still-life, abstract, photorealism, graphic design, illustration, fully focused subject, isolated focal point, shallow depth of field, negative space, high contrast, symmetric
+
+#### Image 6
+
+<img src="https://cdn.trx.tradedealer.ru/1190/media/download/bmw-x4/TcF4nz__frame-39-62.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Close-up of a BMW car interior featuring a sporty steering wheel, digital dashboard, and carbon fiber accents.
+- Keywords: bright, studio, light on subject, centered composition, point of view shot, audience perspective, textured, dark, solid, monotone, two tone, high contrast, product, interior, staged, photorealism, graphic design, text heavy, fully focused subject, close up shot, isolated focal point, symmetric, negative space
+
+#### Image 7
+
+<img src="https://cdn.trx.tradedealer.ru/1190/media/download/offers-and-services/E3Aic5__orig-zapcasti-2-3.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio photograph of a metallic automotive transmission with visible bolts, ports, and text labels, set against a clean white background.
+- Keywords: studio, soft, light on subject, centered composition, high angle photo, vertical composition, solid, bright, light, grayscale, monotone, two tone, product, still-life, staged, photorealism, graphic design, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, high contrast
+

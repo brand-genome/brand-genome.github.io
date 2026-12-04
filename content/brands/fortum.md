@@ -304,6 +304,91 @@ visual_term_image_urls: {}
 
 - Working site signs Typography: Fortum Sans Bold Logotype colour: Optimistic Green/White Text colour: Forest Green/White When informing about a construction work, take the opportunity to also use the space for a marketing message.
 
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://f.hubspotusercontent40.net/hubfs/9033695/Imported_Blog_Media/Muutto_5757%20%281%29%20%281%29-2.jpg" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Two women relaxing on a brown leather couch, one using a tablet, the other holding a camera, surrounded by plants and natural light.
+- Keywords: natural, bright, soft, rule of third, audience perspective, centered composition, blurred, textured, solid, bright colors, analogous colors, pastel colors, candid, interior, group, photorealism, illustration, shallow depth of field, partly focused subject, bokeh effect, asymmetry, high saturation
+
+#### Image 2
+
+<img src="https://yhdessa.fortum.fi/hs-fs/hubfs/Imported_Blog_Media/Muutto_6172%20(2)-Mar-15-2022-07-24-45-86-AM.jpg?width=1920&amp;name=Muutto_6172%20(2)-Mar-15-2022-07-24-45-86-AM.jpg" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling woman holding a potted plant in a woven basket, standing near a staircase in a bright, modern interior.
+- Keywords: natural, bright, light on subject, low angle photo, rule of third, vertical composition, blurred, solid, analogous colors, bright colors, two tone, portrait, interior, botanical, photorealism, staged, candid, shallow depth of field, fully focused subject, isolated focal point, negative space, asymmetry, high contrast
+
+#### Image 3
+
+<img src="https://9033695.fs1.hubspotusercontent-na1.net/hubfs/9033695/Fortum-stressinhallintaa%20opiskelijoille_kansi.jpg" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A woman in a yellow shirt sits on a bed, talking on her phone in a softly lit, modern bedroom with clothes hanging on a rack in the background.
+- Keywords: natural, soft, light on subject, rule of third, low angle photo, audience perspective, blurred, textured, solid, pastel colors, analogous colors, bright colors, candid, portrait, interior, photorealism, staged, incomplete art, shallow depth of field, fully focused subject, isolated focal point, asymmetry, negative space, high contrast
+
+#### Image 4
+
+<img src="https://9033695.fs1.hubspotusercontent-na1.net/hubfs/9033695/200423_FORTUM_13_106.jpg" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man with a beard sits on a gray sofa using a laptop, surrounded by cushions, with natural light from a large window in the background.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, centered composition, blurred, textured, light, monotone, analogous colors, pastel colors, interior, portrait, candid, photorealism, staged, illustration, shallow depth of field, isolated focal point, partly focused subject, negative space, asymmetry, low contrast
+
+#### Image 5
+
+<img src="https://9033695.fs1.hubspotusercontent-eu1.net/hub/9033695/hubfs/Sahkomarkkinoiden%20lautasmalli_Fortum-1.png?width=1200&amp;length=1200&amp;name=Sahkomarkkinoiden%20lautasmalli_Fortum-1.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: An illustrated infographic showing a circular energy system with solar, wind, and storage elements, labeled in Finnish.
+- Keywords: bright, natural, soft, bird eye view, centered composition, altered perspective, solid, transparent, pastel colors, bright colors, analogous colors, illustration, abstract, graphic design, text heavy, fully focused subject, multiple focal points, isolated focal point, symmetric, negative space, high saturation
+
+#### Image 6
+
+<img src="https://yhdessa.fortum.fi/hs-fs/hubfs/Imported_Blog_Media/Pikku-juttu_Janita-Autio8195-2%20(1)-Mar-15-2022-07-23-17-06-AM.jpg?width=1200&amp;name=Pikku-juttu_Janita-Autio8195-2%20(1)-Mar-15-2022-07-23-17-06-AM.jpg" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a yellow sweater gently holds a plant, eyes closed, surrounded by lush green foliage in a natural, serene setting.
+- Keywords: natural, soft, light on subject, framed image, rule of third, point of view shot, blurred, textured, dark, analogous colors, bright colors, two tone, portrait, botanical, candid, photorealism, illustration, shallow depth of field, bokeh effect, isolated focal point, high saturation, asymmetry, negative space
+
+#### Image 7
+
+<img src="https://f.hubspotusercontent40.net/hubfs/9033695/Imported_Blog_Media/Pikku-juttu_Janita-Autio1549-1-1.jpg" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A smiling couple sorts recyclables into bins on a rug in a cozy, plant-filled living room.
+- Keywords: natural, soft, light on subject, centered composition, rule of third, audience perspective, textured, wood, solid, analogous colors, pastel colors, bright colors, candid, interior, group, photorealism, staged, illustration, fully focused subject, multiple focal points, mid shot, high saturation, asymmetry, negative space
+
+#### Image 8
+
+<img src="https://f.hubspotusercontent40.net/hubfs/9033695/Imported_Blog_Media/mobile-4021-2.jpg" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A person in a green sweater holds a smartphone displaying an energy cost app, interacting with the screen in a softly lit indoor setting.
+- Keywords: natural, soft, light on subject, point of view shot, rule of third, high angle photo, blurred, solid, light, bright colors, analogous colors, two tone, candid, product, still-life, photorealism, text heavy, graphic design, shallow depth of field, isolated focal point, fully focused subject, negative space, high contrast, asymmetry
+
+#### Image 9
+
+<img src="https://yhdessa.fortum.fi/hs-fs/hubfs/diliara-garifullina-GaN3Xr75Pl4-unsplash.jpg?width=1200&amp;height=800&amp;name=diliara-garifullina-GaN3Xr75Pl4-unsplash.jpg" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Decorated gingerbread cookies on a dark surface with festive greenery and icing tools, softly lit and shallow depth of field.
+- Keywords: soft, natural, light on subject, high angle photo, corner shot, rule of third, blurred, textured, dark, monotone, analogous colors, pastel colors, still-life, product, staged, photorealism, incomplete art, vintage, shallow depth of field, partly focused subject, bokeh effect, asymmetry, low saturation, negative space
+
+#### Image 10
+
+<img src="https://f.hubspotusercontent40.net/hubfs/9033695/Imported_Blog_Media/Muutto_7510-3.jpg" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A man in a pink shirt waters indoor plants on a windowsill in a bright, modern kitchen.
+- Keywords: natural, soft, light on subject, rule of third, audience perspective, vertical composition, blurred, solid, light, pastel colors, bright colors, analogous colors, interior, candid, botanical, photorealism, staged, illustration, shallow depth of field, partly focused subject, bokeh effect, asymmetry, negative space, high saturation
+
+
 ## Additional Properties
 
 | Property | Value |

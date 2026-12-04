@@ -184,3 +184,88 @@ visual_term_image_urls: {}
 - Photography that shows visitor experiences within the context of land are encouraged.
 - Showcasing Indigenous makers creating art, food, or other experiences is encouraged.
 - Depictions of food, art, or other installations by Indigenous creators is encouraged.
+
+## Promotion Insights
+
+### Sample Images
+
+#### Image 1
+
+<img src="https://us.weberweb.com/fileadmin/user_upload/360degrees/slicer_4500/png/slicer_4500_360_04.png" alt="Image 1" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio-rendered industrial slicing machine with a blue control panel, shown against a clean white background.
+- Keywords: studio, bright, light on subject, centered composition, corner shot, high angle photo, solid, transparent, monotone, two tone, grayscale, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, cut-out, symmetric, high contrast
+
+#### Image 2
+
+<img src="https://us.weberweb.com/fileadmin/_processed_/e/a/csm_Effiziente_Etikettiertechnik___weLABEL_5000_und_5500_8f49b0b508.png" alt="Image 2" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial labeling machine applying labels to packaged products on a conveyor belt in a factory setting.
+- Keywords: bright, light on subject, soft, high angle photo, centered composition, rule of third, blurred, textured, light, bright colors, two tone, analogous colors, product, staged, still-life, photorealism, text heavy, graphic design, fully focused subject, multiple focal points, wide angle shot, high contrast, symmetric, negative space
+
+#### Image 3
+
+<img src="https://us.weberweb.com/_assets/faca368b1a6f7dbf8f0c12c85e6ec563/Images/ProductBrochureImages/weber-brochure-bannerImg-uid-1823.png" alt="Image 3" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacked blue and white product brochures for WePACK 4000 on a clean white background, showcasing branding and design.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, transparent, two tone, monotone, aquatic colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, close up shot, artificial shadow, negative space, symmetric
+
+#### Image 4
+
+<img src="https://us.weberweb.com/_assets/faca368b1a6f7dbf8f0c12c85e6ec563/Images/ProductBrochureImages/weber-brochure-bannerImg-uid-1713.png" alt="Image 4" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacked product brochures for Weiser weSORT 5000/7000 with blue and white design, displayed against a clean white background.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, light, two tone, monotone, aquatic colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 5
+
+<img src="https://us.weberweb.com/_assets/faca368b1a6f7dbf8f0c12c85e6ec563/Images/ProductBrochureImages/weber-brochure-bannerImg-uid-1714.png" alt="Image 5" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacked product brochures for Weiser weSORT 3000, featuring blue and white design with machine illustration and text overlay.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, transparent, two tone, monotone, aquatic colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 6
+
+<img src="https://us.weberweb.com/_assets/faca368b1a6f7dbf8f0c12c85e6ec563/Images/ProductBrochureImages/weber-brochure-bannerImg-uid-2024.png" alt="Image 6" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Stacked product brochures for WePRESs 5300 with blue and white design, featuring machine illustration and text overlay.
+- Keywords: bright, studio, light on subject, corner shot, centered composition, high angle photo, solid, light, two tone, analogous colors, bright colors, product, still-life, staged, graphic design, typography, text heavy, fully focused subject, isolated focal point, shallow depth of field, artificial shadow, negative space, symmetric
+
+#### Image 7
+
+<img src="https://us.weberweb.com/fileadmin/user_upload/360degrees/slicer_9500/png/weslice_9500_360_14.png" alt="Image 7" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio-rendered industrial machine, weSLICE 9500, with metallic gray and blue accents, displayed against a clean white background.
+- Keywords: studio, bright, light on subject, corner shot, centered composition, rule of third, solid, transparent, two tone, monotone, grayscale, product, staged, architectural, photorealism, graphic design, illustration, fully focused subject, wide angle shot, isolated focal point, cut-out, high contrast, negative space
+
+#### Image 8
+
+<img src="https://us.weberweb.com/fileadmin/_processed_/8/5/csm_Veganen_Aufschnitt_slicen___Slicer_305_22e99cc1a9.png" alt="Image 8" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A worker in a lab coat and hairnet operates a food processing machine, pressing buttons on a control panel while sausages are processed.
+- Keywords: bright, light on subject, soft, point of view shot, high angle photo, centered composition, blurred, textured, monotone, pastel colors, bright colors, staged, product, interior, photorealism, graphic design, typography, shallow depth of field, isolated focal point, fully focused subject, high contrast, negative space, asymmetry
+
+#### Image 9
+
+<img src="https://us.weberweb.com/fileadmin/user_upload/360degrees/weslice_1000/png/360_weslice_1000_24.png" alt="Image 9" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: A studio-rendered image of a Weber industrial slicing machine with a clean white background and visible branding.
+- Keywords: studio, bright, light on subject, centered composition, vertical composition, high angle photo, solid, transparent, grayscale, monotone, two tone, product, staged, still-life, photorealism, graphic design, illustration, fully focused subject, isolated focal point, wide angle shot, artificial shadow, negative space, cut-out
+
+#### Image 10
+
+<img src="https://us.weberweb.com/fileadmin/_processed_/c/6/csm_weDISPENSE___Weber_Portfolio_2f73fd664e.png" alt="Image 10" style="max-width: 300px; max-height: 300px; border-radius: 8px;">
+
+**Attributes:**
+- Caption: Industrial machine processing bacon strips on a blue conveyor belt with product packaging and brand text overlay.
+- Keywords: bright, studio, light on subject, high angle photo, corner shot, centered composition, solid, textured, dark, two tone, bright colors, analogous colors, product, staged, still-life, graphic design, typography, text heavy, fully focused subject, wide angle shot, multiple focal points, high contrast, negative space, symmetric
+
