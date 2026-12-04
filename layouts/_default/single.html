@@ -1,7 +1,25 @@
 {{ define "title" }}{{ .Title }}{{ end }}
 
 {{ define "main" }}
-<article class="brand-page">
+{{/* Per-brand accent: derive a subtle page accent from this brand's own top dominant color. */}}
+{{ $brandColorHex := dict
+    "black" "#1a1a1a" "blue" "#2563eb" "brown" "#6b4226" "cream" "#d8c9a3"
+    "cyan" "#06b6d4" "dark-blue" "#1a2a4a" "dark-brown" "#3d2317" "dark-gray" "#4a4a4a"
+    "dark-green" "#1f3d26" "dark-pink" "#a83e6c" "dark-red" "#7a1f1f" "emerald" "#10b779"
+    "gold" "#b8912a" "gray" "#8a8a8a" "green" "#2f7a3d" "lavender" "#9a81c4"
+    "light-blue" "#5a9bd8" "light-green" "#7cbf64" "lilac" "#b088c4" "maroon" "#6b1f2e"
+    "mud-green" "#5a5a2e" "mustard" "#b8943a" "off-white" "#c9bea8" "olive" "#6b6b2e"
+    "orange" "#e3772f" "pink" "#c6779a" "purple" "#7c3aed" "red" "#c62828"
+    "royal-blue" "#2a4ea8" "tan" "#a8824f" "turquoise" "#2aa894" "violet" "#8b5cf6"
+    "white" "#b0b0b0" "yellow" "#c9a93a"
+}}
+{{ $accent := "" }}
+{{ with .Params.dominant_colors }}
+    {{ with index $brandColorHex (index . 0) }}
+        {{ $accent = . }}
+    {{ end }}
+{{ end }}
+<article class="brand-page"{{ if $accent }} style="--brand-accent: {{ $accent }};"{{ end }}>
     <header class="brand-header">
         <h1 class="brand-title">{{ .Title }}</h1>
         {{ with .Params.wikidata_description }}

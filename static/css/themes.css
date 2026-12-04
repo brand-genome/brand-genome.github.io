@@ -1,0 +1,476 @@
+/* =============================================================================
+   Brand Genome — Alternate Themes
+   Each block below redeclares the CSS custom properties defined in
+   static/css/style.css for a given `data-theme` value on <html>, set by
+   static/js/theme-switcher.js (persisted to localStorage). Structural CSS,
+   layout, and every Hugo template stay identical across themes — only colors,
+   fonts, shape, and shadow/blur tokens change. A handful of themes need a few
+   extra scoped rules (Neo-Brutalist's flat pills, the Genome Lab's dotted
+   background, flattened hero text for non-gradient themes); those live at
+   the bottom of each theme's block.
+   ============================================================================= */
+
+/* =============================================================================
+   1. Modern SaaS / Dashboard — light, indigo/violet, soft elevated cards
+   ============================================================================= */
+html[data-theme="saas"] {
+    --color-bg: #f6f7fb;
+    --color-bg-alt: #eef0f6;
+    --color-card: #ffffff;
+    --color-text: #1e1e2e;
+    --color-text-light: #6b6b7b;
+    --color-link: #6366f1;
+    --color-link-hover: #4f46e5;
+    --color-link-visited: #7c3aed;
+    --color-border: #e4e4ec;
+    --color-border-light: #eceef5;
+    --color-report: #ef4444;
+
+    --color-sector: #4338ca;
+    --color-region: #0e7490;
+    --color-country: #0f766e;
+    --color-year: #7c3aed;
+    --color-industry: #be185d;
+    --color-type: #b45309;
+    --color-language: #0369a1;
+    --color-tag: #52525b;
+    --color-visual: #a21caf;
+    --color-human: #db2777;
+    --color-guideline: #15803d;
+
+    --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: 'Inter', var(--font-primary);
+    --heading-weight: 700;
+    --heading-letter-spacing: -0.01em;
+    --hero-gradient: linear-gradient(90deg, #6366f1, #a855f7);
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    --pill-tint: 10%;
+    --pill-tint-hover: 18%;
+    --card-border: 1px solid var(--color-border);
+
+    --shadow-rgb: 16, 24, 40;
+    --shadow-sm: 0 1px 3px rgba(var(--shadow-rgb), 0.08);
+    --shadow-md: 0 10px 24px rgba(var(--shadow-rgb), 0.10);
+    --shadow-lift: 0 16px 36px rgba(var(--shadow-rgb), 0.14);
+
+    --surface-blur: none;
+    --card-blur: none;
+}
+
+/* =============================================================================
+   2. Dark Knowledge-Graph — dark navy, neon node glow, Space Grotesk
+   ============================================================================= */
+html[data-theme="graph"] {
+    --color-bg: radial-gradient(ellipse at top, #121a2b 0%, #0a0e17 60%);
+    --color-bg-alt: #121930;
+    --color-card: #121930;
+    --color-text: #e5e7eb;
+    --color-text-light: #9ca3af;
+    --color-link: #63f1ff;
+    --color-link-hover: #38d9e8;
+    --color-link-visited: #a78bfa;
+    --color-border: #232c48;
+    --color-border-light: #1a2238;
+    --color-report: #ff6b6b;
+
+    --color-sector: #4ade80;
+    --color-region: #63f1ff;
+    --color-country: #2dd4bf;
+    --color-year: #a78bfa;
+    --color-industry: #f87171;
+    --color-type: #fbbf24;
+    --color-language: #38bdf8;
+    --color-tag: #9ca3af;
+    --color-visual: #f472b6;
+    --color-human: #f472b6;
+    --color-guideline: #4ade80;
+
+    --font-primary: 'Space Grotesk', 'Inter', sans-serif;
+    --font-display: 'Space Grotesk', var(--font-primary);
+    --font-mono: 'JetBrains Mono', monospace;
+    --heading-weight: 600;
+
+    --pill-tint: 14%;
+    --pill-tint-hover: 26%;
+    --pill-border: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+    --pill-glow: 0 0 10px color-mix(in srgb, currentColor 22%, transparent);
+    --card-border: 1px solid var(--color-border);
+
+    --shadow-rgb: 0, 0, 0;
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+    --shadow-lift: 0 16px 40px rgba(0, 0, 0, 0.5);
+
+    --surface-blur: none;
+    --card-blur: none;
+}
+
+/* =============================================================================
+   3. Editorial / Research-Lab — cream paper, serif, hairline borders
+   ============================================================================= */
+html[data-theme="editorial"] {
+    --color-bg: #faf7f0;
+    --color-bg-alt: #f3ede0;
+    --color-card: #ffffff;
+    --color-text: #2b2924;
+    --color-text-light: #8a7f6a;
+    --color-link: #8a2e2e;
+    --color-link-hover: #6e2424;
+    --color-link-visited: #5c584e;
+    --color-border: #e7e1d2;
+    --color-border-light: #efe9db;
+    --color-report: #8a2e2e;
+
+    --color-sector: #3f5d35;
+    --color-region: #2c5370;
+    --color-country: #2c5370;
+    --color-year: #7a5c1e;
+    --color-industry: #8a2e2e;
+    --color-type: #7a5c1e;
+    --color-language: #2c5370;
+    --color-tag: #5c584e;
+    --color-visual: #8a2e2e;
+    --color-human: #8a2e2e;
+    --color-guideline: #3f5d35;
+
+    --font-primary: 'Source Serif 4', Georgia, serif;
+    --font-display: 'Fraunces', var(--font-primary);
+    --heading-weight: 600;
+
+    --radius-sm: 2px;
+    --radius-md: 2px;
+    --radius-lg: 2px;
+    --radius-xl: 2px;
+    --pill-radius: 2px;
+    --pill-tint: 14%;
+    --pill-tint-hover: 24%;
+    --card-border: 1px solid var(--color-border);
+
+    --shadow-sm: none;
+    --shadow-md: 0 2px 6px rgba(60, 50, 30, 0.06);
+    --shadow-lift: 0 6px 16px rgba(60, 50, 30, 0.1);
+
+    --surface-blur: none;
+    --card-blur: none;
+}
+
+/* Editorial reads better with sans-serif UI chrome against the serif body copy */
+html[data-theme="editorial"] .site-nav a,
+html[data-theme="editorial"] .connection-link,
+html[data-theme="editorial"] .meta-badge,
+html[data-theme="editorial"] .tag-link,
+html[data-theme="editorial"] .meta-link,
+html[data-theme="editorial"] .term-count,
+html[data-theme="editorial"] .stat-label,
+html[data-theme="editorial"] .theme-switcher-toggle,
+html[data-theme="editorial"] .theme-option {
+    font-family: 'Inter', sans-serif;
+}
+
+/* =============================================================================
+   4. Bold Gradient / Glassmorphism — vibrant full-bleed gradient, frosted cards
+   ============================================================================= */
+html[data-theme="gradient"] {
+    --color-bg: linear-gradient(135deg, #4338ca 0%, #9333ea 35%, #db2777 70%, #ea580c 100%);
+    --color-bg-alt: rgba(255, 255, 255, 0.1);
+    --color-card: rgba(255, 255, 255, 0.14);
+    --color-text: #ffffff;
+    --color-text-light: rgba(255, 255, 255, 0.82);
+    --color-link: #ffffff;
+    --color-link-hover: #f5f3ff;
+    --color-link-visited: #f5f3ff;
+    --color-border: rgba(255, 255, 255, 0.3);
+    --color-border-light: rgba(255, 255, 255, 0.2);
+    --color-report: #ffffff;
+    --on-accent: #7c3aed;
+
+    /* Glass chips are intentionally monochrome-white; the gradient behind supplies the color */
+    --color-sector: #ffffff;
+    --color-region: #ffffff;
+    --color-country: #ffffff;
+    --color-year: #ffffff;
+    --color-industry: #ffffff;
+    --color-type: #ffffff;
+    --color-language: #ffffff;
+    --color-tag: #ffffff;
+    --color-visual: #ffffff;
+    --color-human: #ffffff;
+    --color-guideline: #ffffff;
+
+    --font-primary: 'Poppins', 'Inter', sans-serif;
+    --font-display: 'Poppins', var(--font-primary);
+    --heading-weight: 700;
+
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 22px;
+    --radius-xl: 28px;
+    --pill-tint: 20%;
+    --pill-tint-hover: 32%;
+    --card-border: 1px solid rgba(255, 255, 255, 0.3);
+
+    --shadow-rgb: 0, 0, 0;
+    --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.12);
+    --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.18);
+    --shadow-lift: 0 18px 40px rgba(0, 0, 0, 0.24);
+
+    --surface-blur: blur(12px);
+    --card-blur: blur(14px);
+}
+
+/* Nested small panels show a cropped slice of the page gradient — fine, but the
+   home "node" cards read better as a flat frosted chip instead */
+html[data-theme="gradient"] .kg-node-card {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* =============================================================================
+   A. Neo-Brutalist — flat vivid colors, thick black borders, hard offset shadows
+   ============================================================================= */
+html[data-theme="brutalist"] {
+    --color-bg: #fef9e7;
+    --color-bg-alt: #fdf3c8;
+    --color-card: #ffffff;
+    --color-text: #111111;
+    --color-text-light: #333333;
+    --color-link: #111111;
+    --color-link-hover: #2a2a2a;
+    --color-link-visited: #111111;
+    --color-border: #111111;
+    --color-border-light: #111111;
+    --color-report: #ff6bd6;
+    --on-accent: #fef9e7;
+
+    --color-sector: #111111;
+    --color-region: #111111;
+    --color-country: #111111;
+    --color-year: #111111;
+    --color-industry: #111111;
+    --color-type: #111111;
+    --color-language: #111111;
+    --color-tag: #111111;
+    --color-visual: #111111;
+    --color-human: #111111;
+    --color-guideline: #111111;
+
+    --font-primary: 'Space Grotesk', 'Inter', sans-serif;
+    --font-display: 'Archivo Black', var(--font-primary);
+    --heading-weight: 700;
+    --heading-transform: uppercase;
+    --heading-letter-spacing: 0.01em;
+
+    --radius-sm: 0;
+    --radius-md: 0;
+    --radius-lg: 0;
+    --radius-xl: 0;
+    --pill-radius: 0;
+    --card-border: 3px solid #111111;
+
+    --shadow-sm: 4px 4px 0 #111111;
+    --shadow-md: 6px 6px 0 #111111;
+    --shadow-lift: 8px 8px 0 #111111;
+
+    --surface-blur: none;
+    --card-blur: none;
+}
+
+/* Flat opaque pill colors replace the translucent-tint formula entirely */
+html[data-theme="brutalist"] .connection-link,
+html[data-theme="brutalist"] .tag-link,
+html[data-theme="brutalist"] .meta-link,
+html[data-theme="brutalist"] .term-count {
+    color: #111111;
+    font-weight: 700;
+    border: 2px solid #111111;
+}
+html[data-theme="brutalist"] .connection-link.sector,
+html[data-theme="brutalist"] .connection-link.revenue,
+html[data-theme="brutalist"] .tag-link,
+html[data-theme="brutalist"] .meta-link.sector { background: #7cff6b; }
+
+html[data-theme="brutalist"] .connection-link.region,
+html[data-theme="brutalist"] .connection-link.operating-income,
+html[data-theme="brutalist"] .connection-link.country,
+html[data-theme="brutalist"] .meta-link.region { background: #6bdcff; }
+
+html[data-theme="brutalist"] .connection-link.year,
+html[data-theme="brutalist"] .connection-link.net-profit,
+html[data-theme="brutalist"] .connection-link.language { background: #ffd66b; }
+
+html[data-theme="brutalist"] .connection-link.industry,
+html[data-theme="brutalist"] .connection-link.type { background: #ff6bd6; }
+
+html[data-theme="brutalist"] .connection-link.lighting,
+html[data-theme="brutalist"] .connection-link.perspective,
+html[data-theme="brutalist"] .connection-link.genre,
+html[data-theme="brutalist"] .connection-link.concept,
+html[data-theme="brutalist"] .connection-link.background,
+html[data-theme="brutalist"] .connection-link.color,
+html[data-theme="brutalist"] .connection-link.depth,
+html[data-theme="brutalist"] .connection-link.effect { background: #c6b6ff; }
+
+html[data-theme="brutalist"] .connection-link.hair,
+html[data-theme="brutalist"] .connection-link.expression,
+html[data-theme="brutalist"] .connection-link.clothing,
+html[data-theme="brutalist"] .connection-link.clothcolor,
+html[data-theme="brutalist"] .connection-link.pose,
+html[data-theme="brutalist"] .connection-link.gaze,
+html[data-theme="brutalist"] .connection-link.body { background: #ffb6d6; }
+
+html[data-theme="brutalist"] .connection-link.logo,
+html[data-theme="brutalist"] .connection-link.brandcolor,
+html[data-theme="brutalist"] .connection-link.typo,
+html[data-theme="brutalist"] .connection-link.imagery { background: #b6ffcf; }
+
+html[data-theme="brutalist"] .connection-link:hover,
+html[data-theme="brutalist"] .taxonomy-item:hover,
+html[data-theme="brutalist"] .list-item:hover,
+html[data-theme="brutalist"] .explore-card:hover,
+html[data-theme="brutalist"] .brand-card:hover {
+    transform: translate(-2px, -2px);
+}
+
+/* =============================================================================
+   B. Linear-style Monochrome + Neon — near-black UI, single lime accent
+   ============================================================================= */
+html[data-theme="linear"] {
+    --color-bg: #0a0a0b;
+    --color-bg-alt: #16161a;
+    --color-card: #111113;
+    --color-text: #e4e4e7;
+    --color-text-light: #8b8b93;
+    --color-link: #d6ff3f;
+    --color-link-hover: #c2eb2b;
+    --color-link-visited: #d6ff3f;
+    --color-border: #222225;
+    --color-border-light: #1a1a1d;
+    --color-report: #ff8787;
+    --on-accent: #0a0a0b;
+
+    /* Mostly monochrome pills, with neon pops reserved for visual/human/guideline */
+    --color-sector: #c9c9cf;
+    --color-region: #c9c9cf;
+    --color-country: #c9c9cf;
+    --color-year: #c9c9cf;
+    --color-industry: #c9c9cf;
+    --color-type: #c9c9cf;
+    --color-language: #c9c9cf;
+    --color-tag: #c9c9cf;
+    --color-visual: #d6ff3f;
+    --color-human: #ff6ad6;
+    --color-guideline: #4ade80;
+
+    --font-primary: 'Inter', -apple-system, sans-serif;
+    --font-display: 'Inter', var(--font-primary);
+    --font-mono: 'JetBrains Mono', monospace;
+    --heading-weight: 600;
+    --heading-letter-spacing: -0.01em;
+
+    --radius-sm: 7px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --radius-xl: 16px;
+    --pill-tint: 14%;
+    --pill-tint-hover: 26%;
+    --card-border: 1px solid var(--color-border);
+
+    --shadow-rgb: 0, 0, 0;
+    --shadow-sm: none;
+    --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.3);
+    --shadow-lift: 0 16px 32px rgba(0, 0, 0, 0.4);
+
+    --surface-blur: none;
+    --card-blur: none;
+}
+
+/* =============================================================================
+   C. DNA / Genome Lab (on-brand) — dotted lab grid, monospace trait tags
+   ============================================================================= */
+html[data-theme="dna"] {
+    --color-bg: radial-gradient(color-mix(in srgb, #0d9488 22%, transparent) 1px, transparent 1px) 0 0 / 18px 18px, #f7fbfa;
+    --color-bg-alt: #eaf4f1;
+    --color-card: #ffffff;
+    --color-text: #0f1d1a;
+    --color-text-light: #416158;
+    --color-link: #0d9488;
+    --color-link-hover: #0b7a70;
+    --color-link-visited: #7c3aed;
+    --color-border: #cfe6df;
+    --color-border-light: #e3f0ec;
+    --color-report: #7c3aed;
+
+    --color-sector: #0d9488;
+    --color-region: #4f46e5;
+    --color-country: #0d9488;
+    --color-year: #c2650a;
+    --color-industry: #be185d;
+    --color-type: #c2650a;
+    --color-language: #4f46e5;
+    --color-tag: #416158;
+    --color-visual: #7c3aed;
+    --color-human: #be185d;
+    --color-guideline: #0d9488;
+
+    --font-primary: 'Manrope', -apple-system, sans-serif;
+    --font-display: 'Manrope', var(--font-primary);
+    --font-mono: 'JetBrains Mono', monospace;
+    --heading-weight: 700;
+    --hero-gradient: linear-gradient(90deg, #0d9488, #7c3aed);
+
+    --radius-sm: 7px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    --pill-tint: 13%;
+    --pill-tint-hover: 24%;
+    --card-border: 1px solid var(--color-border);
+
+    --shadow-rgb: 13, 148, 136;
+    --shadow-sm: 0 2px 10px rgba(var(--shadow-rgb), 0.08);
+    --shadow-md: 0 8px 22px rgba(var(--shadow-rgb), 0.12);
+    --shadow-lift: 0 16px 36px rgba(var(--shadow-rgb), 0.16);
+
+    --surface-blur: none;
+    --card-blur: none;
+}
+
+/* Lowercase monospace "trait tag" look for the lab aesthetic */
+html[data-theme="dna"] .connection-link,
+html[data-theme="dna"] .tag-link,
+html[data-theme="dna"] .meta-link,
+html[data-theme="dna"] .term-count,
+html[data-theme="dna"] .taxonomy-item .term-name {
+    font-family: var(--font-mono);
+    text-transform: lowercase;
+    letter-spacing: 0.01em;
+}
+
+html[data-theme="dna"] .stat-card,
+html[data-theme="dna"] .brand-card,
+html[data-theme="dna"] .explore-card {
+    border-top: 3px solid var(--color-visual);
+}
+
+html[data-theme="dna"] .connections-section h2::before,
+html[data-theme="dna"] .home-qa-panel h2::before {
+    content: "// ";
+    opacity: 0.5;
+}
+
+/* =============================================================================
+   Shared overrides: flatten the gradient-clip hero heading for themes whose
+   type system (serif editorial, all-caps brutalist) doesn't want a color-clip
+   gradient run through it — plain solid heading color instead.
+   ============================================================================= */
+html[data-theme="editorial"] .home-hero h1,
+html[data-theme="brutalist"] .home-hero h1 {
+    background: none;
+    -webkit-background-clip: unset;
+    background-clip: unset;
+    -webkit-text-fill-color: unset;
+    color: var(--color-text);
+}
