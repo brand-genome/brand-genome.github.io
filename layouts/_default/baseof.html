@@ -4,11 +4,24 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>{{ block "title" . }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+        <!-- Apply the saved theme before any CSS loads, to avoid a flash of the default theme -->
+        <script>
+            (function () {
+                var VALID = ["warm","saas","graph","editorial","gradient","brutalist","linear","dna"];
+                try {
+                    var saved = localStorage.getItem("brandGenomeTheme");
+                    document.documentElement.setAttribute("data-theme", (saved && VALID.indexOf(saved) !== -1) ? saved : "warm");
+                } catch (e) {
+                    document.documentElement.setAttribute("data-theme", "warm");
+                }
+            })();
+        </script>
         {{ partial "head.html" . }}
         <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+        <link rel="stylesheet" href="{{ "css/themes.css" | relURL }}">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&family=Source+Code+Pro&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Source+Serif+4:wght@400;600&family=Archivo+Black&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     </head>
 <body>
     <header class="site-header">
@@ -49,5 +62,7 @@
     </a>
 
     <script src="{{ "js/search.js" | relURL }}"></script>
+    <script src="{{ "js/content-enhance.js" | relURL }}"></script>
+    <script src="{{ "js/theme-switcher.js" | relURL }}"></script>
 </body>
 </html>
