@@ -365,94 +365,16 @@
     {{ if or .Params.lightings .Params.perspectives .Params.photography_genres .Params.concepts }}
     <section class="connections-section visual-section" id="visual-attributes">
         <h2>👁️ Visual Attributes</h2>
-        
-        {{ with .Params.lightings }}
-        <div class="connection-group">
-            <h3 class="connection-type">Lighting</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/lightings/" | relURL }}{{ . | urlize }}/" class="connection-link lighting">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.perspectives }}
-        <div class="connection-group">
-            <h3 class="connection-type">Perspective</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/perspectives/" | relURL }}{{ . | urlize }}/" class="connection-link perspective">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.photography_genres }}
-        <div class="connection-group">
-            <h3 class="connection-type">Photography Genre</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/photography_genres/" | relURL }}{{ . | urlize }}/" class="connection-link genre">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.concepts }}
-        <div class="connection-group">
-            <h3 class="connection-type">Concept</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/concepts/" | relURL }}{{ . | urlize }}/" class="connection-link concept">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.image_backgrounds }}
-        <div class="connection-group">
-            <h3 class="connection-type">Background</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/image_backgrounds/" | relURL }}{{ . | urlize }}/" class="connection-link background">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.color_schemes }}
-        <div class="connection-group">
-            <h3 class="connection-type">Color Scheme</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/color_schemes/" | relURL }}{{ . | urlize }}/" class="connection-link color">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.depths }}
-        <div class="connection-group">
-            <h3 class="connection-type">Depth</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/depths/" | relURL }}{{ . | urlize }}/" class="connection-link depth">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.image_effects }}
-        <div class="connection-group">
-            <h3 class="connection-type">Image Effects</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/image_effects/" | relURL }}{{ . | urlize }}/" class="connection-link effect">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
+        {{ $imgRoot := .Params.visual_term_image_urls }}
+        {{ $promoCount := .Params.promotion_image_count }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.lightings "label" "💡 Lighting" "urlSegment" "lightings" "catClass" "lighting" "imageRoot" $imgRoot "categoryKey" "lightings" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.perspectives "label" "📐 Perspective" "urlSegment" "perspectives" "catClass" "perspective" "imageRoot" $imgRoot "categoryKey" "perspectives" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.photography_genres "label" "📷 Photography Genre" "urlSegment" "photography_genres" "catClass" "genre" "imageRoot" $imgRoot "categoryKey" "photography_genres" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.concepts "label" "💭 Concept" "urlSegment" "concepts" "catClass" "concept" "imageRoot" $imgRoot "categoryKey" "concepts" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.image_backgrounds "label" "🖼️ Background" "urlSegment" "image_backgrounds" "catClass" "background" "imageRoot" $imgRoot "categoryKey" "image_backgrounds" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.color_schemes "label" "🎨 Color Scheme" "urlSegment" "color_schemes" "catClass" "color" "imageRoot" $imgRoot "categoryKey" "color_schemes" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.depths "label" "🔍 Depth" "urlSegment" "depths" "catClass" "depth" "imageRoot" $imgRoot "categoryKey" "depths" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.image_effects "label" "✨ Image Effects" "urlSegment" "image_effects" "catClass" "effect" "imageRoot" $imgRoot "categoryKey" "image_effects" "promoCount" $promoCount) }}
     </section>
     {{ end }}
 
@@ -460,83 +382,15 @@
     {{ if or .Params.hair_styles .Params.facial_expressions .Params.clothing_styles .Params.posings }}
     <section class="connections-section human-section" id="human-attributes">
         <h2>👤 Human Attributes</h2>
-        
-        {{ with .Params.hair_styles }}
-        <div class="connection-group">
-            <h3 class="connection-type">Hair Style</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/hair_styles/" | relURL }}{{ . | urlize }}/" class="connection-link hair">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.facial_expressions }}
-        <div class="connection-group">
-            <h3 class="connection-type">Facial Expression</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/facial_expressions/" | relURL }}{{ . | urlize }}/" class="connection-link expression">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.clothing_styles }}
-        <div class="connection-group">
-            <h3 class="connection-type">Clothing Style</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/clothing_styles/" | relURL }}{{ . | urlize }}/" class="connection-link clothing">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.clothing_colors }}
-        <div class="connection-group">
-            <h3 class="connection-type">Clothing Color</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/clothing_colors/" | relURL }}{{ . | urlize }}/" class="connection-link clothcolor">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.posings }}
-        <div class="connection-group">
-            <h3 class="connection-type">Posing</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/posings/" | relURL }}{{ . | urlize }}/" class="connection-link pose">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.gazes }}
-        <div class="connection-group">
-            <h3 class="connection-type">Gaze</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/gazes/" | relURL }}{{ . | urlize }}/" class="connection-link gaze">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ with .Params.body_sections }}
-        <div class="connection-group">
-            <h3 class="connection-type">Body Section</h3>
-            <div class="connection-links">
-                {{ range . }}
-                <a href="{{ "/body_sections/" | relURL }}{{ . | urlize }}/" class="connection-link body">{{ . | humanize }}</a>
-                {{ end }}
-            </div>
-        </div>
-        {{ end }}
+        {{ $imgRoot := .Params.visual_term_image_urls }}
+        {{ $promoCount := .Params.promotion_image_count }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.hair_styles "label" "💇 Hair Style" "urlSegment" "hair_styles" "catClass" "hair" "imageRoot" $imgRoot "categoryKey" "hair_styles" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.facial_expressions "label" "😊 Facial Expression" "urlSegment" "facial_expressions" "catClass" "expression" "imageRoot" $imgRoot "categoryKey" "facial_expressions" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.clothing_styles "label" "👕 Clothing Style" "urlSegment" "clothing_styles" "catClass" "clothing" "imageRoot" $imgRoot "categoryKey" "clothing_styles" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.clothing_colors "label" "🌈 Clothing Color" "urlSegment" "clothing_colors" "catClass" "clothcolor" "imageRoot" $imgRoot "categoryKey" "clothing_colors" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.posings "label" "🕺 Posing" "urlSegment" "posings" "catClass" "pose" "imageRoot" $imgRoot "categoryKey" "posings" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.gazes "label" "👀 Gaze" "urlSegment" "gazes" "catClass" "gaze" "imageRoot" $imgRoot "categoryKey" "gazes" "promoCount" $promoCount) }}
+        {{ partial "attribute-distribution.html" (dict "terms" .Params.body_sections "label" "🧍 Body Section" "urlSegment" "body_sections" "catClass" "body" "imageRoot" $imgRoot "categoryKey" "body_sections" "promoCount" $promoCount) }}
     </section>
     {{ end }}
 

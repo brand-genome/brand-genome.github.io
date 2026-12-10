@@ -1,0 +1,18 @@
+{{/* Renders one attribute-distribution row (dot + name + % + bar). Shared
+     by attribute-distribution.html for both the always-visible rows and
+     the collapsed "show more" rows, so the markup only lives in one place. */}}
+{{ $urlSegment := .urlSegment }}
+{{ $term := .term }}
+{{ $pct := .pct }}
+<a href="{{ printf "/%s/" $urlSegment | relURL }}{{ $term | urlize }}/" class="swatch-row attr-dist-row">
+    <div class="swatch-dot attr-dist-dot"></div>
+    <div class="swatch-meta">
+        <div class="swatch-name">
+            <span>{{ $term | humanize }}</span>
+            <span>{{ printf "%.1f" $pct }}%</span>
+        </div>
+        <div class="swatch-bar-track">
+            <div class="swatch-bar-fill attr-dist-fill" style="width: {{ printf "%.1f" (math.Min $pct 100) }}%;"></div>
+        </div>
+    </div>
+</a>
