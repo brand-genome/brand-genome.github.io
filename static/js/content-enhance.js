@@ -246,10 +246,87 @@
         });
     }
 
+    function enhanceBrandGuidelines() {
+        var heading = null;
+        document.querySelectorAll('.content-section h2').forEach(function (h) {
+            if (h.textContent.trim() === 'Brand Guidelines') heading = h;
+        });
+        if (!heading) return;
+
+        var wrap = document.createElement('div');
+        wrap.className = 'guideline-wrap';
+
+        var toRemove = [];
+        var yearBlock = null;
+        var cardGrid = null;
+        var node = heading.nextElementSibling;
+
+        while (node && node.tagName !== 'H2') {
+            var next = node.nextElementSibling;
+            toRemove.push(node);
+
+            if (node.tagName === 'H3') {
+                yearBlock = document.createElement('div');
+                yearBlock.className = 'guideline-year-block';
+                var yearTitle = document.createElement('h3');
+                yearTitle.className = 'guideline-year-title';
+                yearTitle.textContent = node.textContent;
+                yearBlock.appendChild(yearTitle);
+                wrap.appendChild(yearBlock);
+                cardGrid = null;
+            } else if (node.tagName === 'H4' && yearBlock) {
+                var groupLabel = document.createElement('h4');
+                groupLabel.className = 'guideline-group-label';
+                groupLabel.textContent = node.textContent;
+                yearBlock.appendChild(groupLabel);
+                cardGrid = document.createElement('div');
+                cardGrid.className = 'guideline-card-grid';
+                yearBlock.appendChild(cardGrid);
+            } else if (node.tagName === 'H5') {
+                // A lone H5 with no preceding H4 still gets its own grid,
+                // rather than being silently dropped.
+                if (!yearBlock) {
+                    yearBlock = document.createElement('div');
+                    yearBlock.className = 'guideline-year-block';
+                    wrap.appendChild(yearBlock);
+                }
+                if (!cardGrid) {
+                    cardGrid = document.createElement('div');
+                    cardGrid.className = 'guideline-card-grid';
+                    yearBlock.appendChild(cardGrid);
+                }
+                var card = document.createElement('div');
+                card.className = 'guideline-card';
+                var cardTitle = document.createElement('h5');
+                cardTitle.className = 'guideline-card-title';
+                cardTitle.textContent = node.textContent;
+                card.appendChild(cardTitle);
+
+                // Pull in everything until the next heading — usually one
+                // <ul>, but this works just as well for plain paragraphs.
+                var content = next;
+                while (content && !/^H[2-5]$/.test(content.tagName)) {
+                    var contentNext = content.nextElementSibling;
+                    card.appendChild(content);
+                    content = contentNext;
+                }
+                cardGrid.appendChild(card);
+                next = content;
+            }
+            node = next;
+        }
+
+        heading.insertAdjacentElement('afterend', wrap);
+        toRemove.forEach(function (n) {
+            if (n.parentNode) n.parentNode.removeChild(n);
+        });
+    }
+
     function init() {
         enhanceColorAnalysis();
         enhanceToneDistribution();
         enhanceSampleImages();
+        enhanceBrandGuidelines();
     }
 
     if (document.readyState === 'loading') {

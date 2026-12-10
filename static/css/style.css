@@ -755,7 +755,20 @@ a:visited {
 .connection-link.tag { color: var(--color-tag); background: color-mix(in srgb, var(--color-tag) var(--pill-tint), transparent); }
 .connection-link.tag:hover { background: color-mix(in srgb, var(--color-tag) var(--pill-tint-hover), transparent); }
 
-/* Visual attribute colors */
+/* Visual attribute colors — each sub-category gets its own hue, derived by
+   blending the shared --color-visual with another theme-aware accent, so
+   every theme automatically gets a coordinated-but-distinct set without
+   needing per-theme overrides. Shared by both the pill links and the
+   attribute-distribution bars (attribute-distribution.html partial). */
+.connection-link.lighting, .attr-dist-group.lighting { --cat-color: color-mix(in srgb, var(--color-visual) 65%, var(--color-type) 35%); }
+.connection-link.perspective, .attr-dist-group.perspective { --cat-color: var(--color-visual); }
+.connection-link.genre, .attr-dist-group.genre { --cat-color: color-mix(in srgb, var(--color-visual) 65%, var(--color-human) 35%); }
+.connection-link.concept, .attr-dist-group.concept { --cat-color: color-mix(in srgb, var(--color-visual) 65%, var(--color-guideline) 35%); }
+.connection-link.background, .attr-dist-group.background { --cat-color: color-mix(in srgb, var(--color-visual) 65%, var(--color-industry) 35%); }
+.connection-link.color, .attr-dist-group.color { --cat-color: color-mix(in srgb, var(--color-visual) 65%, var(--color-country) 35%); }
+.connection-link.depth, .attr-dist-group.depth { --cat-color: color-mix(in srgb, var(--color-visual) 65%, var(--color-region) 35%); }
+.connection-link.effect, .attr-dist-group.effect { --cat-color: color-mix(in srgb, var(--color-visual) 65%, var(--color-year) 35%); }
+
 .connection-link.lighting,
 .connection-link.perspective,
 .connection-link.genre,
@@ -764,8 +777,8 @@ a:visited {
 .connection-link.color,
 .connection-link.depth,
 .connection-link.effect {
-    color: var(--color-visual);
-    background: color-mix(in srgb, var(--color-visual) var(--pill-tint), transparent);
+    color: var(--cat-color);
+    background: color-mix(in srgb, var(--cat-color) var(--pill-tint), transparent);
 }
 .connection-link.lighting:hover,
 .connection-link.perspective:hover,
@@ -775,10 +788,19 @@ a:visited {
 .connection-link.color:hover,
 .connection-link.depth:hover,
 .connection-link.effect:hover {
-    background: color-mix(in srgb, var(--color-visual) var(--pill-tint-hover), transparent);
+    background: color-mix(in srgb, var(--cat-color) var(--pill-tint-hover), transparent);
 }
 
-/* Human attribute colors */
+/* Human attribute colors — same per-sub-category hue derivation as Visual
+   Attributes, blended from --color-human instead of --color-visual. */
+.connection-link.hair, .attr-dist-group.hair { --cat-color: color-mix(in srgb, var(--color-human) 65%, var(--color-type) 35%); }
+.connection-link.expression, .attr-dist-group.expression { --cat-color: var(--color-human); }
+.connection-link.clothing, .attr-dist-group.clothing { --cat-color: color-mix(in srgb, var(--color-human) 65%, var(--color-guideline) 35%); }
+.connection-link.clothcolor, .attr-dist-group.clothcolor { --cat-color: color-mix(in srgb, var(--color-human) 65%, var(--color-industry) 35%); }
+.connection-link.pose, .attr-dist-group.pose { --cat-color: color-mix(in srgb, var(--color-human) 65%, var(--color-country) 35%); }
+.connection-link.gaze, .attr-dist-group.gaze { --cat-color: color-mix(in srgb, var(--color-human) 65%, var(--color-region) 35%); }
+.connection-link.body, .attr-dist-group.body { --cat-color: color-mix(in srgb, var(--color-human) 65%, var(--color-year) 35%); }
+
 .connection-link.hair,
 .connection-link.expression,
 .connection-link.clothing,
@@ -786,8 +808,8 @@ a:visited {
 .connection-link.pose,
 .connection-link.gaze,
 .connection-link.body {
-    color: var(--color-human);
-    background: color-mix(in srgb, var(--color-human) var(--pill-tint), transparent);
+    color: var(--cat-color);
+    background: color-mix(in srgb, var(--cat-color) var(--pill-tint), transparent);
 }
 .connection-link.hair:hover,
 .connection-link.expression:hover,
@@ -796,7 +818,7 @@ a:visited {
 .connection-link.pose:hover,
 .connection-link.gaze:hover,
 .connection-link.body:hover {
-    background: color-mix(in srgb, var(--color-human) var(--pill-tint-hover), transparent);
+    background: color-mix(in srgb, var(--cat-color) var(--pill-tint-hover), transparent);
 }
 
 /* Guidelines entity colors */
@@ -1452,6 +1474,222 @@ a:visited {
 .swatch-bar-fill {
     height: 100%;
     border-radius: var(--pill-radius);
+}
+
+.tone-bar {
+    display: flex;
+    height: 36px;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    margin: var(--spacing-md) 0 var(--spacing-sm);
+}
+
+.tone-seg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.tone-legend {
+    display: flex;
+    gap: var(--spacing-md);
+    font-size: 0.8125rem;
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-xl);
+}
+
+.tone-legend span {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+}
+
+.tone-legend i {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+/* =============================================================================
+   Brand Guidelines cards (progressive enhancement via content-enhance.js)
+   Each sub-section (Mission, Core Values, Brand Imagery, Logo Usage, etc.)
+   becomes its own card instead of flowing headings + bullet lists.
+   ============================================================================= */
+
+.guideline-year-block {
+    margin-bottom: var(--spacing-xl);
+}
+
+.guideline-year-title {
+    display: inline-block;
+    padding: 0.2rem 0.75rem;
+    margin-bottom: var(--spacing-md);
+    border-radius: var(--pill-radius);
+    font-size: 0.9rem;
+    color: var(--color-guideline);
+    background: color-mix(in srgb, var(--color-guideline) var(--pill-tint), transparent);
+}
+
+.guideline-group-label {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-text-light);
+    margin: var(--spacing-lg) 0 var(--spacing-sm);
+}
+
+.guideline-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.guideline-card {
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    border-top: 3px solid var(--color-guideline);
+    background: var(--color-card);
+    box-shadow: var(--shadow-sm);
+}
+
+.guideline-card-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--color-guideline);
+    margin: 0 0 var(--spacing-sm);
+}
+
+.guideline-card ul {
+    margin: 0;
+    padding-left: 1.1em;
+}
+
+.guideline-card li {
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin-bottom: 0.4rem;
+}
+
+.guideline-card li:last-child {
+    margin-bottom: 0;
+}
+
+/* =============================================================================
+   Color Analysis chart & Tone Distribution bar (content-enhance.js)
+   ============================================================================= */
+
+.color-analysis-chart {
+    margin: var(--spacing-md) 0 var(--spacing-xl);
+}
+
+.swatch-row {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-sm);
+}
+
+.swatch-dot {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12), var(--shadow-sm);
+}
+
+.swatch-meta {
+    flex: 1;
+    min-width: 0;
+}
+
+.swatch-name {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+}
+
+.swatch-bar-track {
+    height: 8px;
+    border-radius: var(--pill-radius);
+    background: var(--color-bg-alt);
+    overflow: hidden;
+}
+
+.swatch-bar-fill {
+    height: 100%;
+    border-radius: var(--pill-radius);
+}
+
+/* Attribute distribution bars (attribute-distribution.html partial) — same
+   swatch-row anatomy as Color Analysis, colored per category via the
+   --cat-color custom property set above, and still real links so taxonomy
+   navigation keeps working. */
+.attr-dist-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.attr-dist-row {
+    color: inherit;
+    border-radius: var(--radius-sm);
+    padding: 0.3rem var(--spacing-sm);
+    margin: 0 calc(-1 * var(--spacing-sm));
+    transition: background var(--transition);
+}
+
+.attr-dist-row:hover {
+    background: color-mix(in srgb, var(--cat-color) 8%, transparent);
+    text-decoration: none;
+}
+
+.attr-dist-dot {
+    background: var(--cat-color);
+}
+
+.attr-dist-fill {
+    background: var(--cat-color);
+}
+
+/* "Show N more" collapsible — native <details>, no JS, keeps every term
+   reachable while only showing the top ones by default. */
+.attr-dist-more {
+    margin-top: 0.2rem;
+}
+
+.attr-dist-more summary {
+    cursor: pointer;
+    list-style: none;
+    display: inline-block;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--cat-color);
+    padding: 0.35rem var(--spacing-sm);
+    border-radius: var(--radius-sm);
+}
+
+.attr-dist-more summary::-webkit-details-marker {
+    display: none;
+}
+
+.attr-dist-more summary::before {
+    content: "▸ ";
+}
+
+.attr-dist-more[open] summary::before {
+    content: "▾ ";
+}
+
+.attr-dist-more summary:hover {
+    background: color-mix(in srgb, var(--cat-color) 8%, transparent);
+    text-decoration: underline;
 }
 
 .tone-bar {
